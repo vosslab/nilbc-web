@@ -10,6 +10,12 @@ breadcrumb_parent: shows/index.md
 
 [Venue website](https://www.aapld.org/)
 
+[Library event listing](https://aapld.libnet.info/event/15263143)
+
+## Display
+
+- Advertised track length: about 200 feet
+
 ## At the show
 
 A colorful line-up of animal builds.

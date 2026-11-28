@@ -15,7 +15,7 @@ exhibit to your library.
 
 - [Find a show](https://vosslab.github.io/nilbc-web/shows/) for dates and venue details, or enter a
   ZIP code to look for shows within 10 miles. First time? See [what to expect at a show](https://vosslab.github.io/nilbc-web/shows/visiting/).
-- [Browse past shows](https://vosslab.github.io/nilbc-web/shows/archive/) or find a former host on the
+- [Browse past shows](https://vosslab.github.io/nilbc-web/shows/past-shows/) or find a former host on the
   [library show map](https://vosslab.github.io/nilbc-web/shows/library-map/).
 - [See what members build](https://vosslab.github.io/nilbc-web/builds/), from shared rail layouts to
   castles, spacecraft, and city streets.

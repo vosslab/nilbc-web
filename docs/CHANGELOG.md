@@ -24,6 +24,12 @@
 
 ### Behavior or Interface Changes
 
+- Give Past shows its own URL and a full-width table in IBM Plex Sans Condensed. Sort by village,
+  read dates year first, and see each show's documented display statistics alongside its title and
+  location.
+- Bring breadcrumbs, page titles, and opening content closer to the header on desktop and phone.
+- Align the menu title and close button at the top of the drawer and give navigation rows
+  consistent spacing and click targets.
 - Build the In the news directory from `data/news.yml` and group articles, television segments,
   and local guides with the newest coverage first. Load links to club updates from `data/social.yml`
   and refresh the local preview when files in `data/` change.
@@ -64,6 +70,9 @@
   visitors to the public schedule.
 - Add sourced show statistics and venue classifications. Merge duplicate Cary and Schaumburg
   library records while preserving event links.
+- Add advertised track lengths from the Palatine, Poplar Creek, Algonquin, and Schaumburg
+  libraries. Record the number of Gail Borden builders and the 2018 and 2019 Cantigny layouts
+  described in Brick Model Railroader's onsite reports.
 - Generate the gallery from `data/show_media.yml` and show album records. Link featured photos
   to their show pages and publish credited public album links.
 - Generate static collection regions locally into tracked Markdown, including the gallery,

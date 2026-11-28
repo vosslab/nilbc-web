@@ -6,4 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **October 8 - 10, 2010**
 
+St. Charles, IL
+
 [What to expect at a show](../visiting.md)

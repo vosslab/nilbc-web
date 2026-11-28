@@ -34,7 +34,7 @@ def test_cross_month_show_stays_up_through_its_last_day(monkeypatch: object) -> 
 
 	monkeypatch.setattr(shows, "_today", lambda: date(2027, 1, 3))
 	assert shows._calendar_html([show]) == ""
-	assert 'href="shows/archive/"' in shows._next_show_html([show])
+	assert 'href="shows/past-shows/"' in shows._next_show_html([show])
 
 
 def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object) -> None:
@@ -44,23 +44,25 @@ def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object
 
 	assert '<table class="show-archive">' in html
 	assert 'role="status"' in html
-	assert "Recorded display details" in html
+	assert 'data-sort="village">Village</th>' in html
 	assert "../2026-11-14-downers_grove_public_library/" in html
 	assert "2026-12-12-glenside_library" not in html
 
 
-def test_documented_track_length_appears_in_archive(monkeypatch: object) -> None:
+def test_archive_keeps_distinct_venue_and_recorded_statistics_with_the_show(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 	show = shows.Show(
-		"sample-show", "Sample show", "library", {"name": "Library"},
-		date(2018, 11, 3), date(2018, 11, 4), {"track_feet": 180},
+		"sample-show", "Sample show", "library", {"name": "Library", "city": "Exampleville"},
+		date(2018, 11, 30), date(2018, 12, 2), {"track_feet": 180, "track_feet_approximate": True},
 	)
 
 	archive = shows._archive_html([show])
 
-	assert "Recorded display details (1 shows)" in archive
+	assert '<time datetime="2018-11-30">2018, Nov 30\N{EN DASH}Dec 02</time>' in archive
+	assert '<span class="show-archive__venue">Library</span>' in archive
+	assert "<td>Exampleville</td>" in archive
 	assert "Track length (ft)" in archive
-	assert "<td>180</td>" in archive
+	assert '<td data-sort-value="180">About 180</td>' in archive
 
 
 def test_tentative_shows_stay_out_of_confirmed_public_views(monkeypatch: object) -> None:
@@ -164,4 +166,4 @@ def test_show_source_remains_editable_while_breadcrumb_follows_the_date(monkeypa
 
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 14))
 	assert shows.on_page_markdown(markdown, page, None, None) == markdown
-	assert page.meta["breadcrumb_parent"] == "shows/archive.md"
+	assert page.meta["breadcrumb_parent"] == "shows/past-shows.md"

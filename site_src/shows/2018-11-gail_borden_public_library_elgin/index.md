@@ -13,6 +13,7 @@ Elgin
 ## Display
 
 - Track length: 180 feet
+- Members exhibiting: 13 builders
 
 ## Photos
 

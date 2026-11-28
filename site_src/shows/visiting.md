@@ -21,5 +21,5 @@ The host sets the hours, parking, admission, and accessibility details. The
 
 ## More to explore
 
-Browse [upcoming shows](index.md), the [gallery](gallery.md), or the [show archive](archive.md).
+Browse [upcoming shows](index.md), the [gallery](gallery.md), or [past shows](past-shows.md).
 The [AFOL glossary](../glossary/index.md) explains building and train terms you may hear at the tables.

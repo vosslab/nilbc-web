@@ -1,6 +1,8 @@
-document.querySelectorAll(".show-archive").forEach((archive) => {
+const archive = document.querySelector(".show-archive");
+
+if (archive) {
   const body = archive.tBodies[0];
-  const status = archive.closest("[data-show-table]")?.querySelector("[data-sort-status]");
+  const status = document.querySelector("[data-sort-status]");
   const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
   let direction = -1;
   let activeColumn = 0;
@@ -29,7 +31,7 @@ document.querySelectorAll(".show-archive").forEach((archive) => {
 
   archive.querySelectorAll("th[data-sort]").forEach((header, column) => {
     const button = document.createElement("button");
-    const numeric = header.dataset.sort === "members" || header.dataset.sort === "track";
+    const numeric = ["date", "members", "track"].includes(header.dataset.sort);
     button.type = "button";
     button.textContent = header.textContent;
     header.replaceChildren(button);
@@ -47,4 +49,4 @@ document.querySelectorAll(".show-archive").forEach((archive) => {
       }
     });
   });
-});
+}

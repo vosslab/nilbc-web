@@ -8,4 +8,10 @@ breadcrumb_parent: shows/index.md
 
 Streamwood
 
+[Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)
+
+## Display
+
+- Advertised track length: about 200 feet
+
 [What to expect at a show](../visiting.md)

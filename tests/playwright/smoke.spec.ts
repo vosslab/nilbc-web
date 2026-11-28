@@ -98,7 +98,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
     await expect(page.getByText("New confirmed public dates will appear here.")).toBeVisible();
   }
 
-  await page.goto("/shows/archive/");
+  await page.goto("/shows/past-shows/");
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
   await expect(breadcrumbs.getByRole("link")).toHaveText(["Home", "Visit", "Past shows"]);
   await expect(breadcrumbs.getByRole("link", { name: "Past shows" })).toHaveAttribute(
@@ -109,11 +109,21 @@ test("visitors can find a show, its history, and booking details", async ({ page
   await expect(archive).toBeVisible();
   expect(await archive.locator("tbody tr").count()).toBeGreaterThan(1);
 
-  const venueButton = archive.getByRole("button", { name: "Venue and location", exact: true });
-  await venueButton.focus();
+  const dateButton = archive.getByRole("button", { name: "Date", exact: true });
+  await dateButton.click();
+  const dates = await archive
+    .locator("tbody time")
+    .evaluateAll((times) => times.map((time) => time.getAttribute("datetime")));
+  expect(dates).toEqual([...dates].sort());
+
+  const villageButton = archive.getByRole("button", { name: "Village", exact: true });
+  await villageButton.focus();
   await page.keyboard.press("Enter");
-  await expect(venueButton.locator("xpath=ancestor::th")).toHaveAttribute("aria-sort", "ascending");
-  await expect(page.getByRole("status")).toContainText("Sorted by Venue and location, ascending");
+  await expect(villageButton.locator("xpath=ancestor::th")).toHaveAttribute(
+    "aria-sort",
+    "ascending",
+  );
+  await expect(page.getByRole("status")).toContainText("Sorted by Village, ascending");
 
   const firstShow = archive.locator("tbody th a").first();
   await firstShow.click();
@@ -138,16 +148,11 @@ test("the show archive remains useful without its sorting enhancement", async ({
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
   await page.goto("/shows/archive/");
+  await expect(page).toHaveURL(/\/shows\/past-shows\/$/);
   await expect(page.getByRole("table", { name: /Every documented past club show/ })).toBeVisible();
-  await expect(page.getByRole("button", { name: "Venue and location", exact: true })).toHaveCount(
-    0,
-  );
+  await expect(page.getByRole("button", { name: "Village", exact: true })).toHaveCount(0);
   await expect(page.locator("tbody th a").first()).toHaveAttribute("href", /\.\.\/.+\//);
-  const details = page.locator("details.show-archive__details");
-  await details.locator("summary").click();
-  await expect(
-    page.getByRole("table", { name: /Recorded display details from past club shows/ }),
-  ).toBeVisible();
+  await expect(page.getByRole("columnheader", { name: "Members exhibiting" })).toBeVisible();
   await context.close();
 });
 
@@ -238,6 +243,35 @@ test("the drawer gives keyboard users the same navigation at desktop and phone w
     const drawer = page.getByRole("dialog", { name: "Site navigation" });
     const close = drawer.getByRole("button", { name: "Close navigation" });
     await expect(close).toBeFocused();
+    const drawerLayout = await drawer.evaluate((element) => {
+      const title = element.querySelector(".md-nav--primary > .md-nav__title");
+      const closeButton = element.querySelector(".site-drawer-close");
+      const rowTargets = [
+        ...element.querySelectorAll(
+          ".md-nav--primary > .md-nav__list > .md-nav__item > a.md-nav__link, .md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__container > :is(a.md-nav__link, .site-nav-section)",
+        ),
+      ];
+      if (!title || !closeButton || !rowTargets.length) {
+        throw new Error("Drawer structure changed");
+      }
+      const drawer = element.getBoundingClientRect();
+      const titleBox = title.getBoundingClientRect();
+      const closeBox = closeButton.getBoundingClientRect();
+      return {
+        titleTop: titleBox.top - drawer.top,
+        titleBottom: titleBox.bottom - drawer.top,
+        closeTop: closeBox.top - drawer.top,
+        closeBottom: closeBox.bottom - drawer.top,
+        rowHeights: rowTargets.map((row) => row.getBoundingClientRect().height),
+      };
+    });
+    expect(drawerLayout.titleTop).toBeLessThan(2);
+    expect(drawerLayout.closeTop).toBeGreaterThanOrEqual(drawerLayout.titleTop);
+    expect(drawerLayout.closeBottom).toBeLessThanOrEqual(drawerLayout.titleBottom);
+    expect(Math.min(...drawerLayout.rowHeights)).toBeGreaterThanOrEqual(44);
+    expect(
+      Math.max(...drawerLayout.rowHeights) - Math.min(...drawerLayout.rowHeights),
+    ).toBeLessThan(1);
     for (const name of ["Home", ...primaryLinks, "About"]) {
       await expect(drawer.getByRole("link", { name, exact: true })).toBeVisible();
     }
@@ -311,30 +345,50 @@ test("the Material path, footer, and menu routes remain available", async ({ pag
   await expect(drawer.getByRole("link", { name: "Builder of the Month" })).toBeVisible();
 });
 
-test("the archive sorts recorded figures before missing figures in either direction", async ({
+test("Past shows sorts recorded figures before missing figures in either direction", async ({
   page,
 }) => {
-  await page.goto("/shows/archive/");
-  const details = page.locator("details.show-archive__details");
-  await details.locator("summary").click();
-  const table = page.getByRole("table", { name: /Recorded display details from past club shows/ });
+  await page.goto("/shows/past-shows/");
+  const table = page.getByRole("table", { name: /Every documented past club show/ });
   const members = table.getByRole("button", { name: "Members exhibiting" });
   await expect(members).toBeVisible();
+  const column = await members.evaluate((button) => button.closest("th")!.cellIndex);
 
-  await table.evaluate((element: HTMLTableElement) => {
+  await table.evaluate((element: HTMLTableElement, index) => {
     const body = element.tBodies[0]!;
     const sample = [...body.rows].slice(0, 3);
     body.replaceChildren(...sample);
-    for (const [index, value] of ["10", "2", ""].entries()) {
-      const cell = sample[index]!.cells[2]!;
+    for (const [row, value] of ["10", "2", ""].entries()) {
+      const cell = sample[row]!.cells[index]!;
       cell.dataset.sortValue = value;
       cell.textContent = value || "Unrecorded";
     }
-  });
+  }, column);
 
-  const figures = table.locator("tbody tr > td:nth-child(3)");
+  const figures = table.locator(`tbody tr > td:nth-child(${column + 1})`);
   await members.click();
   await expect(figures).toHaveText(["2", "10", "Unrecorded"]);
   await members.click();
   await expect(figures).toHaveText(["10", "2", "Unrecorded"]);
+});
+
+test("Past shows uses the desktop width and scrolls inside the table on a phone", async ({
+  page,
+}) => {
+  await page.goto("/shows/past-shows/");
+  const region = page.getByRole("region", { name: /Every documented past club show/ });
+  await page.evaluate(() => document.fonts.ready);
+  for (const width of [1280, 1440, 390]) {
+    await page.setViewportSize({ width, height: 800 });
+    const layout = await region.evaluate((element) => ({
+      tableScrolls: element.scrollWidth > element.clientWidth,
+      pageScrolls: document.documentElement.scrollWidth > innerWidth,
+      gridWidth: element.closest(".md-main__inner")?.clientWidth,
+      font: getComputedStyle(element.querySelector("table")!).fontFamily,
+    }));
+    expect(layout.gridWidth).toBe(width);
+    expect(layout.pageScrolls).toBe(false);
+    expect(layout.tableScrolls).toBe(width === 390);
+    expect(layout.font).toContain("IBM Plex Sans Condensed");
+  }
 });

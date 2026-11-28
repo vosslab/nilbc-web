@@ -45,7 +45,7 @@ nav:
   - Home: index.md
   - Visit:
       - Visit: shows/index.md
-      - Past shows: shows/archive.md
+      - Past shows: shows/past-shows.md
       - Library show map: shows/library-map.md
       - Visiting a show: shows/visiting.md
       - Show gallery: shows/gallery.md

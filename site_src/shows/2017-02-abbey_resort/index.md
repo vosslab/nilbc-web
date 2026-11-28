@@ -6,4 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 4 - 5, 2017**
 
+Fontana, WI
+
 [What to expect at a show](../visiting.md)

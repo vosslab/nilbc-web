@@ -96,8 +96,9 @@ dates and public event link from its host.
 Add `name` only when the event needs a title different from its venue. Use `notes` for a short
 visitor-facing detail and a link to the source for any statistics. Add `members_exhibiting`,
 `track_feet` (the total installed track length in feet), and `layout_style` when a club record,
-host report, or first-hand coverage documents them. The archive table shows a dash for unrecorded
-statistics. Use `host_url` for one event page, or `host_links` with `label` and `url` for separate
+host report, or first-hand coverage documents them. Add `track_feet_approximate: true` for an
+estimate from the source. Past shows displays a dash for unrecorded statistics. Use `host_url`
+for one event page, or `host_links` with `label` and `url` for separate
 listings by day. Use `photos_url` and legacy `pictures` to link to public albums.
 
 The catalog contains confirmed and tentative shows. Keep its entries and individual show pages in

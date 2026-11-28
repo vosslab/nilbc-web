@@ -29,4 +29,4 @@ involve. What we bring depends on the venue and which members can take part.
 ## See what a show can be
 
 See photos from past exhibitions in the [show gallery](shows/gallery.md) and look up
-specific events in the [show archive](shows/archive.md).
+specific events in [past shows](shows/past-shows.md).

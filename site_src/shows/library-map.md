@@ -9,4 +9,4 @@ hide:
 
 <!-- library-show-map -->
 
-[Browse all past shows](archive.md) or [find an upcoming show](index.md).
+[Browse all past shows](past-shows.md) or [find an upcoming show](index.md).

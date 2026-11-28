@@ -18,7 +18,7 @@ LEGO is a trademark of the LEGO Group, which does not sponsor the club.
 
 ## A shared history
 
-The [show archive](../shows/archive.md) lists the recorded names and dates of our shows, going
+The [past shows](../shows/past-shows.md) list the recorded names and dates of our shows, going
 back to the club's first public displays.
 
 Our displays are temporary and change to fit each venue. Check the [show schedule](../shows/index.md)

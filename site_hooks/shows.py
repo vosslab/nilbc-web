@@ -105,16 +105,15 @@ def _today() -> date:
 	return datetime.now(CHICAGO).date()
 
 
-def _media(show_id: str) -> dict:
-	"""Return optional, reviewed public show media without making it required."""
+def _load_media() -> dict:
+	"""Load the reviewed public photographs by show ID."""
 	if not MEDIA_PATH.exists():
 		return {}
 	with MEDIA_PATH.open() as handle:
 		media = yaml.safe_load(handle) or {}
-	entry = media.get(show_id, {})
-	if not isinstance(entry, dict):
-		raise ValueError(f"show media for {show_id} must be a mapping")
-	return entry
+	if not isinstance(media, dict):
+		raise ValueError("data/show_media.yml needs a mapping keyed by show id")
+	return media
 
 
 def _validate_images(shows: list[Show]) -> None:
@@ -136,29 +135,27 @@ def _validate_images(shows: list[Show]) -> None:
 			valid_photo = len(relative) == 4 and relative[0] == "shows" and relative[1] in valid_ids and relative[2] == "photos"
 			if not (valid_brand or valid_layout or valid_photo):
 				raise ValueError(f"public image has an invalid location: assets/images/{asset.relative_to(image_root)}")
-	if not MEDIA_PATH.exists():
-		return
-	with MEDIA_PATH.open() as handle:
-		media = yaml.safe_load(handle) or {}
-	if not isinstance(media, dict):
-		raise ValueError("data/show_media.yml needs a mapping keyed by show id")
-	for show_id, entry in media.items():
+	for show_id, entry in _load_media().items():
 		if show_id not in valid_ids:
 			raise ValueError(f"show media names unknown show `{show_id}`")
 		if not isinstance(entry, dict):
 			raise ValueError(f"show media for {show_id} must be a mapping")
+		source_url = entry.get("source_url")
+		if source_url and (not isinstance(source_url, str) or urlparse(source_url).scheme not in {"http", "https"}):
+			raise ValueError(f"{show_id}: photo source needs an HTTP(S) URL")
 		for image in entry.get("images", []):
 			path = image.get("path") if isinstance(image, dict) else None
-			expected = f"assets/images/shows/{show_id}/photos/"
-			if not isinstance(path, str) or not path.startswith(expected):
+			expected = f"assets/images/shows/{show_id}/photos"
+			if not isinstance(path, str) or Path(path).parent.as_posix() != expected:
 				raise ValueError(f"{show_id}: show image must be under `{expected}`")
 			if not (ROOT / "site_src" / path).is_file():
 				raise ValueError(f"{show_id}: missing show image `{path}`")
-			if image.get("gallery"):
-				for dimension in ("width", "height"):
-					value = image.get(dimension)
-					if not isinstance(value, int) or value <= 0:
-						raise ValueError(f"{show_id}: gallery image needs a positive `{dimension}`")
+			if not isinstance(image.get("alt"), str) or not image["alt"].strip():
+				raise ValueError(f"{show_id}: describe what {path} shows")
+			for dimension in ("width", "height"):
+				value = image.get(dimension)
+				if not isinstance(value, int) or value <= 0:
+					raise ValueError(f"{show_id}: show image needs a positive `{dimension}`")
 
 
 def _label(show: Show) -> str:
@@ -206,7 +203,7 @@ def _next_show_html(shows: list[Show]) -> str:
 	if not upcoming:
 		return (
 			"<p class=\"next-show next-show--empty\">Our next public show will be announced here. "
-			"<a href=\"shows/archive/\">Explore past shows</a>.</p>"
+			"<a href=\"shows/past-shows/\">Explore past shows</a>.</p>"
 		)
 	show = upcoming[0]
 	venue = _venue_line(show, include_name=show.name != show.venue.get("name", show.name))
@@ -353,85 +350,87 @@ def _planned_html(shows: list[Show], today: date) -> str:
 
 
 def _archive_html(shows: list[Show]) -> str:
-	show_headings = (
-		("date", "Date"), ("name", "Show"), ("venue", "Venue and location"),
+	"""Render the complete past-show table with a keyboard-scrollable container."""
+	headings = (
+		("date", "Date"), ("name", "Show"), ("village", "Village"),
 		("region", "Region"), ("type", "Venue type"),
-	)
-	detail_headings = (
-		("date", "Date"), ("name", "Show"), ("members", "Members exhibiting"),
-		("track", "Track length (ft)"), ("layout", "Layout style"),
+		("members", "Members exhibiting"), ("track", "Track length (ft)"), ("layout", "Layout style"),
 	)
 	today = _today()
-	past_shows = [show for show in shows if show.end < today and is_confirmed(show)]
-	show_rows = []
-	detail_rows = []
-	for show in past_shows:
-		venue = show.venue
-		show_cells = (
-			_venue_line(show), venue.get("region"), str(venue.get("type") or "").capitalize(),
-		)
-		show_rows.append(_archive_row(show, show_cells))
-		detail_cells = (
-			show.data.get("members_exhibiting"), show.data.get("track_feet"), show.data.get("layout_style"),
-		)
-		if any(value not in (None, "") for value in detail_cells):
-			detail_rows.append(_archive_row(show, detail_cells))
-	archive = _archive_table(show_headings, show_rows, "Every documented past club show.", "show-archive")
-	if not detail_rows:
-		return archive
-	details = _archive_table(
-		detail_headings, detail_rows, "Recorded display details from past club shows.", "show-archive show-archive--details"
-	)
-	return (
-		f"<details class=\"show-archive__details\"><summary>Recorded display details "
-		f"({len(detail_rows)} shows)</summary><p>These figures appear only when a club record or "
-		"published source documents them. A dash means unrecorded.</p>"
-		f"{details}</details>{archive}"
-	)
-
-
-def _archive_table(
-	headings: tuple[tuple[str, str], ...], rows: list[str], caption: str, classes: str
-) -> str:
-	"""Render one keyboard-sortable archive table with its live status message."""
+	rows = [_archive_row(show) for show in shows if show.end < today and is_confirmed(show)]
 	headers = []
 	for key, label in headings:
 		order = ' aria-sort="descending"' if key == "date" else ""
 		headers.append(f'<th scope="col" data-sort="{key}"{order}>{label}</th>')
-	caption_id = "show-archive-details-caption" if "--details" in classes else "show-archive-caption"
-	return (
-		'<section class="show-archive__table" data-show-table>'
-		f'<div class="show-table-wrap" tabindex="0" role="region" aria-labelledby="{caption_id}">'
-		f'<table class="{classes}"><caption class="visually-hidden" id="{caption_id}">{caption}</caption>'
+	html = (
+		'<div class="show-table-wrap" tabindex="0" role="region" aria-labelledby="show-archive-caption">'
+		'<table class="show-archive"><caption class="visually-hidden" id="show-archive-caption">'
+		"Every documented past club show.</caption>"
 		f"<thead><tr>{''.join(headers)}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>"
-		'<p class="visually-hidden" role="status" data-sort-status></p></section>'
+		'<p class="visually-hidden" role="status" data-sort-status></p>'
 	)
+	return html
 
 
-def _archive_row(show: Show, cells: tuple[object, ...]) -> str:
-	"""Render the date and linked show title shared by archive tables."""
-	return (
-		f'<tr><td data-sort-value="{show.start.isoformat()}"><time datetime="{show.start.isoformat()}">'
-		f"{escape(_label(show))}</time></td>"
-		f"<th scope=\"row\"><a href=\"../{escape(show.id)}/\">{escape(show.name)}</a></th>"
-		f"{''.join(_archive_cell(value) for value in cells)}</tr>"
+def _archive_date_label(show: Show) -> str:
+	"""Use year-first dates and retain the full public date range."""
+	label = show.start.strftime("%Y, %b %d")
+	if show.start == show.end:
+		return label
+	if show.start.year != show.end.year:
+		end_format = "%Y, %b %d"
+	elif show.start.month != show.end.month:
+		end_format = "%b %d"
+	else:
+		end_format = "%d"
+	label += "\N{EN DASH}" + show.end.strftime(end_format)
+	return label
+
+
+def _archive_row(show: Show) -> str:
+	"""List distinct venue names beneath the title and use the catalog municipality."""
+	venue_name = show.venue.get("name", "")
+	venue = ""
+	if venue_name and venue_name.casefold() != show.name.casefold():
+		venue = f'<span class="show-archive__venue">{escape(venue_name)}</span>'
+	venue_type = show.venue.get("type")
+	cells = (
+		show.venue.get("city"), show.venue.get("region"),
+		venue_type.capitalize() if venue_type else None, show.data.get("members_exhibiting"),
 	)
+	track = show.data.get("track_feet")
+	if track is not None and show.data.get("track_feet_approximate"):
+		track_value = escape(str(track))
+		track_cell = f'<td data-sort-value="{track_value}">About {track_value}</td>'
+	else:
+		track_cell = _archive_cell(track)
+	date_key = show.start.strftime("%Y%m%d")
+	row = (
+		f'<tr><td data-sort-value="{date_key}"><time datetime="{show.start.isoformat()}">'
+		f"{escape(_archive_date_label(show))}</time></td>"
+		f'<th scope="row" data-sort-value="{escape(show.name)}">{_link(show, "../")}{venue}</th>'
+		f"{''.join(_archive_cell(value) for value in cells)}{track_cell}"
+		f"{_archive_cell(show.data.get('layout_style'))}</tr>"
+	)
+	return row
 
 
 def _archive_cell(value: object) -> str:
 	if value is None or value == "":
-		return '<td data-sort-value="">&#8212;</td>'
-	return f"<td>{escape(str(value))}</td>"
+		return '<td class="show-archive__unknown" data-sort-value="">&#8212;</td>'
+	cell = f"<td>{escape(str(value))}</td>"
+	return cell
 
 
 def gallery_markdown() -> str:
 	"""Render selected show photos and credited albums for the checked-in gallery."""
 	shows = catalog()
 	_validate_images(shows)
+	show_media = _load_media()
 	photos = []
 	albums = []
 	for show in shows:
-		media = _media(show.id)
+		media = show_media.get(show.id, {})
 		show_path = f"{show.id}/index.md"
 		title = f"{media.get('title', show.name)}, {show.start.strftime('%B %Y')}"
 		for image in media.get("images", []):
@@ -460,6 +459,46 @@ def gallery_markdown() -> str:
 	return markdown
 
 
+def show_photo_regions() -> dict[str, str]:
+	"""Generate only the photo region so the rest of each show page stays editable."""
+	regions = {}
+	for show_id, media in _load_media().items():
+		images = media.get("images", [])
+		if not images:
+			continue
+		parts = [_show_photo(images[0], lead=True)]
+		if len(images) > 1:
+			gallery = "\n".join(_show_photo(image, lead=False) for image in images[1:])
+			parts.extend(("## Show photos", f'<div class="show-photo-grid">\n{gallery}\n</div>'))
+		if media.get("source_url"):
+			parts.append(f"[Original club gallery](<{media['source_url']}>)")
+		regions[show_id] = "\n\n".join(parts)
+	return regions
+
+
+def _show_photo(photo: dict, lead: bool) -> str:
+	"""A linked photo with its actual dimensions and available attribution."""
+	path = escape(f"../../{photo['path']}")
+	classes = "show-photo"
+	priority = 'loading="lazy"'
+	if lead:
+		classes += " show-photo--lead"
+		if photo["height"] > photo["width"]:
+			classes += " show-photo--portrait"
+		priority = 'fetchpriority="high"'
+	caption = photo.get("caption", "")
+	if photo.get("credit"):
+		credit = f"Photo by {photo['credit']}."
+		caption = f"{caption} {credit}".strip()
+	caption_html = f"\n<figcaption>{escape(caption)}</figcaption>" if caption else ""
+	figure = (
+		f'<figure class="{classes}">\n<a href="{path}">'
+		f'<img src="{path}" alt="{escape(photo["alt"])}" width="{photo["width"]}" '
+		f'height="{photo["height"]}" {priority}></a>{caption_html}\n</figure>'
+	)
+	return figure
+
+
 def on_files(files: Files, config: MkDocsConfig) -> Files:
 	"""Validate public media and expose the ZIP data used by the browser."""
 	shows = catalog()
@@ -481,10 +520,10 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 		show = next((entry for entry in catalog() if entry.id == show_id), None)
 		if show is not None:
 			page.meta["breadcrumb_parent"] = (
-				"shows/archive.md" if is_confirmed(show) and show.end < _today() else "shows/index.md"
+				"shows/past-shows.md" if is_confirmed(show) and show.end < _today() else "shows/index.md"
 			)
 		return markdown
-	if page.file.src_uri not in ("index.md", "shows/index.md", "shows/archive.md"):
+	if page.file.src_uri not in ("index.md", "shows/index.md", "shows/past-shows.md"):
 		return markdown
 	shows = catalog()
 	if page.file.src_uri == "index.md":

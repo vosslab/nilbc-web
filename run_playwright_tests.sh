@@ -52,7 +52,7 @@ fi
 if [ "$FORCE_BUILD" -eq 1 ]; then
 	echo "==> --build flag set: rebuilding dist/..."
 	bash build_github_pages.sh
-elif [ ! -f dist/index.html ] || [ ! -f dist/shows/archive/index.html ]; then
+elif [ ! -f dist/index.html ] || [ ! -f dist/shows/past-shows/index.html ]; then
 	echo "==> Site output missing: running build_github_pages.sh..."
 	bash build_github_pages.sh
 fi

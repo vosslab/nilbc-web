@@ -41,6 +41,12 @@ def generated_outputs(root: pathlib.Path) -> dict[pathlib.Path, str]:
 		path = root / relative_path
 		markdown = outputs[path] if path in outputs else path.read_text(encoding="utf-8")
 		outputs[path] = replace_region(markdown, name, content)
+	photo_regions = site_hooks.shows.show_photo_regions()
+	for path in (root / "site_src" / "shows").glob("*/index.md"):
+		markdown = path.read_text(encoding="utf-8")
+		show_id = path.parent.name
+		if show_id in photo_regions or "<!-- BEGIN GENERATED: show-photos -->" in markdown:
+			outputs[path] = replace_region(markdown, "show-photos", photo_regions.get(show_id, ""))
 	outputs[root / "mkdocs_social.yml"] = site_hooks.news.footer_config()
 	return outputs
 

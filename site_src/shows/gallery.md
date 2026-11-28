@@ -33,5 +33,5 @@ Choose a photo to see when and where the club showed that display.
 
 <!-- END GENERATED: show-gallery -->
 
-Find dates and venues in the [show archive](archive.md). Visit an [upcoming show](index.md) to see a
+Find dates and venues in [past shows](past-shows.md). Visit an [upcoming show](index.md) to see a
 new display in person.

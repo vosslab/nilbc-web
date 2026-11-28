@@ -198,14 +198,6 @@ venues:
     type: library
     region: DuPage County
     website: https://www.bartlettlibrary.org/
-  20th_annual_lego_christmas_show_cantigny:
-    name: 20th Annual LEGO Christmas Show - Cantigny
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
-    type: park
-    region: DuPage County
   elk_grove_village_public_library:
     name: Elk Grove Village Public Library
     address: ''
@@ -224,29 +216,6 @@ venues:
     type: library
     region: McHenry County
     website: https://www.caryarealibrary.org/
-  brickworld:
-    name: Brickworld
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
-    type: convention
-  19th_annual_lego_christmas_show_cantigny:
-    name: 19th Annual LEGO Christmas Show - Cantigny
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
-    type: park
-    region: DuPage County
-  18th_annual_lego_christmas_show_cantigny:
-    name: 18th Annual LEGO Christmas Show - Cantigny
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
-    type: park
-    region: DuPage County
   nebraska_brick_days_council_bluffs_ia:
     name: Nebraska Brick Days - Council Bluffs, IA
     address: ''
@@ -263,14 +232,6 @@ venues:
     type: library
     region: DuPage County
     website: https://mybpl.org/
-  17th_annual_lego_christmas_show_cantigny:
-    name: 17th Annual LEGO Christmas Show - Cantigny
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
-    type: park
-    region: DuPage County
   gail_borden_public_library_elgin:
     name: Gail Borden Public Library (Elgin)
     address: ''
@@ -313,8 +274,8 @@ venues:
   abbey_resort:
     name: Abbey Resort
     address: ''
-    city: ''
-    state: ''
+    city: Fontana
+    state: WI
     postal_code: ''
     type: resort
     region: Southeast Wisconsin
@@ -421,8 +382,8 @@ venues:
   st_charles_scarecrow_fest:
     name: St. Charles Scarecrow Fest
     address: ''
-    city: ''
-    state: ''
+    city: St. Charles
+    state: IL
     postal_code: ''
     type: festival
     region: Kane County
@@ -663,6 +624,9 @@ events:
   start_date: '2026-05-02'
   end_date: '2026-05-03'
   status: confirmed
+  track_feet: 200
+  track_feet_approximate: true
+  notes: '[Library event listing](https://aapld.libnet.info/event/15263143)'
 - id: 2026-04-wheaton_public_library
   venue: wheaton_public_library
   start_date: '2026-04-11'
@@ -678,6 +642,9 @@ events:
   start_date: '2026-02-07'
   end_date: '2026-02-08'
   status: confirmed
+  track_feet: 200
+  track_feet_approximate: true
+  notes: '[Library winter program guide](https://issuu.com/schaumburglibrary/docs/winter_guide_2025)'
 - id: 2026-01-morton_arboretum
   venue: morton_arboretum
   start_date: '2026-01-24'
@@ -743,6 +710,9 @@ events:
   start_date: '2024-10-05'
   end_date: '2024-10-06'
   status: confirmed
+  track_feet: 200
+  track_feet_approximate: true
+  notes: '[Library fall newsletter](https://pclib.org/sitemedia/documents/newsletters/Fall_2024.pdf)'
 - id: 2024-09-geneva_public_library
   venue: geneva_public_library
   start_date: '2024-09-21'
@@ -758,6 +728,9 @@ events:
   start_date: '2024-05-04'
   end_date: '2024-05-05'
   status: confirmed
+  track_feet: 200
+  track_feet_approximate: true
+  notes: '[Library spring newsletter](https://static1.squarespace.com/static/5163522ce4b09de45a30cc05/t/6a3aff6050386d725fd6ad74/1782251388872/Mar-May%2B2024%2BPLD%2BNewsletter)'
 - id: 2024-04-huntley_area_public_library
   venue: huntley_area_public_library
   start_date: '2024-04-13'
@@ -830,7 +803,8 @@ events:
   end_date: '2023-01-15'
   status: confirmed
 - id: 2022-12-20th_annual_lego_christmas_show_cantigny
-  venue: 20th_annual_lego_christmas_show_cantigny
+  name: 20th Annual LEGO Christmas Show - Cantigny
+  venue: cantigny
   start_date: '2022-12-10'
   end_date: '2022-12-11'
   status: confirmed
@@ -845,7 +819,8 @@ events:
   end_date: '2022-09-18'
   status: confirmed
 - id: 2022-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: brickworld_chicago
   start_date: '2022-06-18'
   end_date: '2022-06-19'
   status: confirmed
@@ -859,13 +834,17 @@ events:
   start_date: '2022-03-05'
   end_date: '2022-03-06'
   status: confirmed
+  track_feet: 200
+  track_feet_approximate: true
+  notes: '[Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)'
 - id: 2022-02-geneva_public_library
   venue: geneva_public_library
   start_date: '2022-02-19'
   end_date: '2022-02-20'
   status: confirmed
 - id: 2021-12-19th_annual_lego_christmas_show_cantigny
-  venue: 19th_annual_lego_christmas_show_cantigny
+  name: 19th Annual LEGO Christmas Show - Cantigny
+  venue: cantigny
   start_date: '2021-12-04'
   end_date: '2021-12-05'
   status: confirmed
@@ -886,10 +865,13 @@ events:
   end_date: '2020-02-16'
   status: confirmed
 - id: 2019-12-18th_annual_lego_christmas_show_cantigny
-  venue: 18th_annual_lego_christmas_show_cantigny
+  name: 18th Annual LEGO Christmas Show - Cantigny
+  venue: cantigny
   start_date: '2019-12-14'
   end_date: '2019-12-15'
   status: confirmed
+  layout_style: Winter scenes, cityscapes, and a train yard
+  notes: '[Brick Model Railroader show report](https://brickmodelrailroader.com/index.php/2019/12/19/return-to-cantigny/)'
   pictures:
   - url: https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/
     title: 2019 Cantigny show album
@@ -902,7 +884,8 @@ events:
   status: confirmed
   host_url: https://www.dailyherald.com/20190910/submitted-content/library-invites-all-ages-to-lego-train-show-exhibit/
 - id: 2019-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: brickworld_chicago
   start_date: '2019-06-15'
   end_date: '2019-06-16'
   status: confirmed
@@ -926,10 +909,13 @@ events:
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2248764421855052&type=1&l=b18c68e7b7
 - id: 2018-12-17th_annual_lego_christmas_show_cantigny
-  venue: 17th_annual_lego_christmas_show_cantigny
+  name: 17th Annual LEGO Christmas Show - Cantigny
+  venue: cantigny
   start_date: '2018-12-08'
   end_date: '2018-12-09'
   status: confirmed
+  layout_style: Train layout with yard
+  notes: '[Brick Model Railroader show report](https://brickmodelrailroader.com/index.php/2018/12/14/2018-cantigny-park-christmas-train-show/)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2131325796932249&type=1&l=960cd3ab7a
   - url: https://www.flickr.com/photos/steampoweredbricks/albums/72157676650475428/
@@ -942,6 +928,7 @@ events:
   end_date: '2018-11-04'
   status: confirmed
   track_feet: 180
+  members_exhibiting: 13
   notes: '[Library annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2081250191939810&type=1&l=6ab833172d
@@ -955,7 +942,8 @@ events:
   - url: https://www.facebook.com/media/set/?set=a.2049172021814294&type=1&l=b88aa69884
   - url: https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-tingly-park-2018
 - id: 2018-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: brickworld_chicago
   start_date: '2018-06-16'
   end_date: '2018-06-17'
   status: confirmed
@@ -973,6 +961,9 @@ events:
   start_date: '2018-03-24'
   end_date: '2018-03-25'
   status: confirmed
+  track_feet: 200
+  track_feet_approximate: true
+  notes: '[Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2049201865144643&type=1&l=3091eeebef
 - id: 2018-03-nebraska_brick_days_council_bluffs_ia
@@ -1001,7 +992,8 @@ events:
   end_date: '2017-10-08'
   status: confirmed
 - id: 2017-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: brickworld_chicago
   start_date: '2017-06-17'
   end_date: '2017-06-18'
   status: confirmed
@@ -1044,7 +1036,8 @@ events:
   pictures:
   - url: https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-addison-2016
 - id: 2016-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: brickworld_chicago
   start_date: '2016-06-18'
   end_date: '2016-06-19'
   status: confirmed
@@ -1105,7 +1098,8 @@ events:
   end_date: '2015-09-13'
   status: confirmed
 - id: 2015-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: brickworld_chicago
   start_date: '2015-06-20'
   end_date: '2015-06-21'
   status: confirmed
@@ -1143,7 +1137,8 @@ events:
   pictures:
   - url: https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-crystal-lake-public-library-2014
 - id: 2014-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: brickworld_chicago
   start_date: '2014-06-14'
   end_date: '2014-06-15'
   status: confirmed
@@ -1274,7 +1269,8 @@ events:
   pictures:
   - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=483816
 - id: 2011-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: westin_north_shore_hotel
   start_date: '2011-06-18'
   end_date: '2011-06-19'
   status: confirmed
@@ -1322,7 +1318,8 @@ events:
   end_date: '2010-09-12'
   status: confirmed
 - id: 2010-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: westin_north_shore_hotel
   start_date: '2010-06-19'
   end_date: '2010-06-20'
   status: confirmed

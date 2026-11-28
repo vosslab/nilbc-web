@@ -6,4 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 16 - 17, 2013**
 
+Fontana, WI
+
 [What to expect at a show](../visiting.md)
