@@ -60,4 +60,12 @@ Northbrook, IL
 
 <!-- END GENERATED: show-photos -->
 
+## Display plan
+
+The final drawing shows a rounded perimeter loop around an open center.
+
+![A U-shaped display carries the main railway around broad rounded turns, with compact exhibit sections along its lower edge.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="756" loading="lazy" }
+
+Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-10-northbrook/layout.svg).
+
 [What to expect at a show](../visiting.md)

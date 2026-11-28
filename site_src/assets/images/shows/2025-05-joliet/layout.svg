@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 711"
+     role="img" aria-labelledby="layout-title layout-description">
+  <title id="layout-title">Joliet Public Library display plan, May 2025</title>
+  <desc id="layout-description">A large rectangular double-track route wraps the north and east sides of the display, with a lower lead and a compact southwest yard connection.</desc>
+  <style>
+    .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
+    .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
+    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .table, .track { vector-effect: non-scaling-stroke; }
+    .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
+  </style>
+  <rect id="frame" class="frame" x="1" y="1" width="718" height="709" rx="20" />
+  <g id="plan" transform="translate(48.000 38) scale(1.18631) translate(-202.000 -161.000)">
+    <g id="display-tables">
+      <path class="table" d="M202 161H728V245H202Z" />
+      <path class="table" d="M673 245H728V645H673Z" />
+      <path class="table" d="M397 546H673V645H397Z" />
+      <path class="table" d="M202 355H285V645H202Z" />
+      <path class="table" d="M246 590H532V645H246Z" />
+      <path class="table" d="M397 546H534V645H397Z" />
+    </g>
+    <g id="rail-routes">
+      <path class="track" d="M204 202C204 180 223 162 246 162H683C708 162 728 183 728 208V598C728 624 707 645 681 645H248V590H532" />
+      <path class="track" d="M219 202C219 188 231 177 246 177H682C699 177 713 191 713 208V598C713 616 699 630 681 630H248V575H532" />
+      <path class="track" d="M220 356V590C220 619 243 644 272 644H397" />
+    </g>
+  </g>
+  <g id="legend" class="legend" transform="translate(0 669)">
+    <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
+    <text x="117" y="1">Display tables</text>
+    <path class="track" d="M 407 -9 H 451" />
+    <text x="466" y="1">Rail routes</text>
+  </g>
+</svg>

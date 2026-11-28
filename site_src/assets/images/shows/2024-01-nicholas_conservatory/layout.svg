@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 558"
+     role="img" aria-labelledby="layout-title layout-description">
+  <title id="layout-title">Nicholas Conservatory &amp; Gardens display plan, January 2024</title>
+  <desc id="layout-description">A compact rectangular display wraps a double-track loop around an open center, with a three-track yard extending along the left side.</desc>
+  <style>
+    .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
+    .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
+    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .table, .track { vector-effect: non-scaling-stroke; }
+    .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
+  </style>
+  <rect id="frame" class="frame" x="1" y="1" width="718" height="556" rx="20" />
+  <g id="plan" transform="translate(48.000 38) scale(2.70130) translate(-188.000 -200.000)">
+    <g id="display-tables">
+      <path class="table" d="M188 200H418V254H188Z" />
+      <path class="table" d="M188 254H230V356H188Z" />
+      <path class="table" d="M230 302H418V356H230Z" />
+      <path class="table" d="M382 254H418V302H382Z" />
+    </g>
+    <g id="rail-routes">
+      <path class="track" d="M201 223C201 210 211 204 225 204H382C402 204 414 218 414 237V320C414 341 401 352 382 352H224C208 352 196 340 196 322V237C196 228 198 223 201 223" />
+      <path class="track" d="M204 234H333V317H204" />
+      <path class="track" d="M205 244H322V307H205" />
+    </g>
+  </g>
+  <g id="legend" class="legend" transform="translate(0 516)">
+    <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
+    <text x="117" y="1">Display tables</text>
+    <path class="track" d="M 407 -9 H 451" />
+    <text x="466" y="1">Rail routes</text>
+  </g>
+</svg>

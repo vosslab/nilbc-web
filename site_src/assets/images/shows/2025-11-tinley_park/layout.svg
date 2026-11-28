@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 756"
+     role="img" aria-labelledby="layout-title layout-description">
+  <title id="layout-title">Tinley Park Public Library display plan, November 2025</title>
+  <desc id="layout-description">A compact, tall rectangular railway follows the outside of a U-shaped display arrangement.</desc>
+  <style>
+    .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
+    .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
+    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .table, .track { vector-effect: non-scaling-stroke; }
+    .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
+  </style>
+  <rect id="frame" class="frame" x="1" y="1" width="718" height="754" rx="20" />
+  <g id="plan" transform="translate(161.600 38) scale(1.24000) translate(0.000 0.000)">
+    <g id="display-tables">
+      <path class="table" d="M0 0H320V500H0Z M72 72V428H248V72Z" />
+    </g>
+    <g id="rail-routes">
+      <path class="track" d="M48 18H272C291 18 304 34 304 53V447C304 466 291 482 272 482H48C29 482 16 466 16 447V53C16 34 29 18 48 18Z" />
+      <path class="track" d="M58 34H262C276 34 288 46 288 60V440C288 454 276 466 262 466H58C44 466 32 454 32 440V60C32 46 44 34 58 34Z" />
+    </g>
+  </g>
+  <g id="legend" class="legend" transform="translate(0 714)">
+    <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
+    <text x="117" y="1">Display tables</text>
+    <path class="track" d="M 407 -9 H 451" />
+    <text x="466" y="1">Rail routes</text>
+  </g>
+</svg>

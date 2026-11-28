@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 388"
+     role="img" aria-labelledby="layout-title layout-description">
+  <title id="layout-title">Morton Arboretum display plan, February 2024</title>
+  <desc id="layout-description">An elongated perimeter layout forms a rounded double-track loop, with a compact multi-track yard at its lower-left corner.</desc>
+  <style>
+    .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
+    .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
+    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .table, .track { vector-effect: non-scaling-stroke; }
+    .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
+  </style>
+  <rect id="frame" class="frame" x="1" y="1" width="718" height="386" rx="20" />
+  <g id="plan" transform="translate(48.000 38) scale(1.31646) translate(-217.000 -293.000)">
+    <g id="display-tables">
+      <path class="table" d="M218 294H689V363H218Z" />
+      <path class="table" d="M535 363H689V484H535Z" />
+      <path class="table" d="M218 416H535V484H218Z" />
+      <path class="table" d="M218 363H331V416H218Z" />
+    </g>
+    <g id="rail-routes">
+      <path class="track" d="M244 298H655C676 298 688 314 688 332V421C688 450 669 480 640 480H248C231 480 220 468 220 451V329C220 311 230 298 244 298" />
+      <path class="track" d="M245 307H642C665 307 679 323 679 340V415C679 438 662 470 636 470H252C237 470 228 461 228 447V340C228 320 235 307 245 307" />
+      <path class="track" d="M220 367H330V422H220" />
+    </g>
+  </g>
+  <g id="legend" class="legend" transform="translate(0 346)">
+    <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
+    <text x="117" y="1">Display tables</text>
+    <path class="track" d="M 407 -9 H 451" />
+    <text x="466" y="1">Rail routes</text>
+  </g>
+</svg>

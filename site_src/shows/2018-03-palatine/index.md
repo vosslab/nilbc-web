@@ -17,6 +17,7 @@ The [Daily Herald covered the Palatine show](https://www.dailyherald.com/2018/03
 ## Display
 
 - Advertised track length: about 200 feet
+- Cityscapes with running trains
 
 ## Photos
 

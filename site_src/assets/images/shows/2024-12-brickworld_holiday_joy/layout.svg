@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 756"
+     role="img" aria-labelledby="layout-title layout-description">
+  <title id="layout-title">Brickworld Holiday Joy display plan, December 2024</title>
+  <desc id="layout-description">The club railway forms a large squared loop with rounded corners, a long lower display run, and a compact connecting yard at one side.</desc>
+  <style>
+    .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
+    .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
+    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .table, .track { vector-effect: non-scaling-stroke; }
+    .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
+  </style>
+  <rect id="frame" class="frame" x="1" y="1" width="718" height="754" rx="20" />
+  <g id="plan" transform="translate(97.619 38) scale(0.95238) translate(-592.000 -403.000)">
+    <g id="display-tables">
+      <path class="table" d="M615 403H1142V495H615Z" />
+      <path class="table" d="M1049 403H1142V960H1049Z" />
+      <path class="table" d="M615 915H1142V1054H615Z" />
+      <path class="table" d="M592 468H652V807H592Z" />
+      <path class="table" d="M615 852H708V1054H615Z" />
+    </g>
+    <g id="rail-routes">
+      <path class="track" d="M631 469V438C631 418 646 405 668 405H1075C1115 405 1141 432 1141 471V976C1141 1021 1114 1050 1068 1050H678C642 1050 617 1025 617 990V864H637V809" />
+      <path class="track" d="M646 468V447C646 432 658 420 676 420H1067C1102 420 1125 442 1125 475V967C1125 1005 1102 1033 1062 1033H688C657 1033 635 1012 635 981V860H650V808" />
+      <path class="track" d="M616 468H652V807H616Z" />
+    </g>
+  </g>
+  <g id="legend" class="legend" transform="translate(0 714)">
+    <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
+    <text x="117" y="1">Display tables</text>
+    <path class="track" d="M 407 -9 H 451" />
+    <text x="466" y="1">Rail routes</text>
+  </g>
+</svg>

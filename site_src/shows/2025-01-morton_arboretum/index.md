@@ -10,4 +10,12 @@ breadcrumb_parent: shows/index.md
 
 [Venue website](https://mortonarb.org/)
 
+## Display plan
+
+The final drawing shows an open-center loop with a separate display.
+
+![A rounded double-track loop joins a compact open-center display with a separate straight display bank on the west side.](../../assets/images/shows/2025-01-morton_arboretum/layout.svg){ width="720" height="411" loading="lazy" }
+
+Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-01-morton_arboretum/layout.svg).
+
 [What to expect at a show](../visiting.md)

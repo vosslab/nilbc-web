@@ -9,19 +9,19 @@ because both August 2003 Day Out with Thomas weekends share one page.
 | Milestone | Owner | Status and evidence |
 | --- | --- | --- |
 | M1 Static build | Build and Pages | Local build emits `dist/`. [mkdocs.yml](../../../mkdocs.yml), [build_github_pages.sh](../../../build_github_pages.sh) |
-| M2 Show records | Catalog | The catalog supplies stable IDs for 136 NILTC-era shows and 18 confirmed or planned NILBC-era shows. [shows.yml](../../../data/shows.yml) |
+| M2 Show records | Catalog | The catalog supplies month-based IDs for 135 NILTC-era shows and 18 confirmed or planned NILBC-era shows. [shows.yml](../../../data/shows.yml) |
 | M3 Venue facts | Catalog | Reused verified venue details and public schedule links. Unrecorded statistics stay blank. [shows.yml](../../../data/shows.yml) |
 | M4 Homepage | Design, browser checks | Captured the first 1280 x 800 and 1440 x 900 desktop view and the 390 x 844 phone view. [Homepage source](../../../site_src/index.md) |
 | M5 Calendar | Show core | Generates confirmed shows using America/Chicago dates. Tests cover month boundaries and multi-day events. [test_show_hook.py](../../../tests/test_show_hook.py) |
-| M6 Show details | Show core, content | Built all 154 detail pages from the catalog and connected available media by show ID. [show_media.yml](../../../data/show_media.yml), [shows.py](../../../site_hooks/shows.py) |
+| M6 Show details | Show core, content | All 153 catalog events have an editable show page, including both public weekends of Day Out with Thomas on one page. [show_media.yml](../../../data/show_media.yml), [shows.py](../../../site_hooks/shows.py) |
 | M7 Archive | Show core, browser checks | Unified history and progressive table sorting. Browser tests cover keyboard sorting and browsing with JavaScript disabled. [smoke.spec.ts](../../../tests/playwright/smoke.spec.ts) |
 | M8 Visitor content | Content, audience reviewers | Added [member resources](../../../site_src/members/index.md) and verified the five [release audience routes](../../SITE_AUDIENCES.md) on desktop and phone viewports. |
 | M9 In the news | News catalog, maintenance | The build renders 40 published links and both social accounts from [news.yml](../../../data/news.yml) and [social.yml](../../../data/social.yml). [News page](../../../site_src/news/index.md) |
 | M10 Booking | Content | The host page explains the exhibit, what to include, and how to email the club. [Booking page](../../../site_src/book-us.md) |
-| M11 Drawing review | Layout review | Reviewed 47 private PDFs from 23 show folders. Final revision remains unverified for every show. The audit stays in `LOCAL_ONLY/version_e_layout_review.md`. |
-| M12 Layout artwork | Layout review, show core | Generic SVG template and optional show diagram support are ready. No drawings qualified for publication. [layout_template.svg](../../../devel/layout_template.svg) |
+| M11 Drawing review | Layout review | Selected Roger's highest revision letter for each show, using the latest upload for repeated letters. The 47-PDF source inventory for 23 shows stays in `LOCAL_ONLY/`. |
+| M12 Layout artwork | Layout review, show core | Added 23 editable SVG display plans to their show pages. Each plan includes an accessible description, revision credit, and a full-size link. [Example show page](../../../site_src/shows/2024-03-mount_prospect/index.md) |
 | M13 Release candidate | Manager, reviewers | Built the site locally and documented editing and release checks. See the [release candidate standard](../active/version_e.md#release-candidate-review), the [walkthrough evidence](#release-candidate-walkthrough), and [SITE_MAINTENANCE.md](../../SITE_MAINTENANCE.md). |
-| M14 Pages setup | Build and Pages | Prepared the inactive root template with a daily Chicago-time schedule for manual setup. [deploy-pages.yml](../../../deploy-pages.yml) |
+| M14 Pages setup | Build and Pages | The root template and installed workflow use the same minimal Pages build and daily Chicago-time schedule. The month-based show URLs are live. [Template](../../../deploy-pages.yml), [installed workflow](../../../.github/workflows/deploy-pages.yml) |
 
 ## Decisions and dependencies
 
@@ -36,10 +36,10 @@ because both August 2003 Day Out with Thomas weekends share one page.
 - Early records use contemporary club or organizer evidence and link to it where available.
   The [first display](https://news.lugnet.com/trains/org/niltc/?n=20) was March 2-3, 2002.
   Bensenville uses the [library's calendar](https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017).
-- A final-drawing marker or independent confirmation is required for a public diagram. Keep
-  source PDFs and revision notes private. Draw eligible diagrams as final revisions are verified.
-- The local release check precedes the site owner's manual Pages setup. Domain cutover is a
-  separate release.
+- The highest version letter identifies Roger's final drawing. Use the latest upload when
+  he posted that letter more than once. Keep source PDFs and the revision record private.
+- The configured Pages workflow publishes after a push to main. Run the release checks locally.
+  Domain cutover is a separate release.
 
 ## Local verification
 
@@ -71,4 +71,61 @@ public show, and a wide photo of the Barrington display. The phone view showed t
 links and the next show's date and venue. Both views had a public calendar on Visit. The Morton
 Arboretum show appeared in the confirmed member-only section with the host's admission rules.
 Upcoming Glenside and archived Northbrook shared the same event-page structure. Northbrook's
-photos showed the display. Diagram review is pending a verified final drawing.
+photos showed the display.
+
+The closeout build passed strict MkDocs, generated-content verification, 2,249 Python tests,
+and 14 Playwright tests. The five audience tasks passed at 1440 by 900 and 390 by 844. All 23
+display plans decoded on their matching show pages. The Mount Prospect plan fit both widths
+and opened as a standalone SVG. The current live Pages site serves the month-based URLs.
+
+## Remaining content and source handoff
+
+Use the exact show ID from [shows.yml](../../../data/shows.yml) when matching an album, report,
+or drawing. The opening month and town help locate the event. Confirm the year, dates, and venue
+inside the source before entering it. Follow the [maintenance guide](../../SITE_MAINTENANCE.md)
+for updates to the catalog, photos, and authored show pages.
+
+### Photos and show records
+
+- The archive has 134 past shows as of November 28, 2026. Eight have local photography.
+  Three have a documented exhibitor count, seven have a documented track length, and 29 have
+  a sourced layout style. Village and region are recorded for 133 shows and venue type for 129.
+  The newly corrected Mount Prospect show illustrates how to reconcile a date and a layout
+  description against its host records. [March 2024 Mount Prospect](../../../site_src/shows/2024-03-mount_prospect/index.md)
+- The local D&beta; archive already supplies the seven 2025&ndash;2026 photo sets, and the
+  club's 2016 Brickworld photo is also in the media catalog. Search the other shows first.
+  The legacy archive has exact-event external photo links for 37 shows. Look for the originals
+  and uploader credit in the matching Discord archive thread or [NILTC Facebook page](https://www.facebook.com/NILTC).
+  In the local legacy checkout, `design_d_revised/data/photo_shows.yml` and
+  `ARTIFACTS/discord_archive_shows/provenance.json` index the prior import.
+- Prioritize exhibit views that show the room or installed layout, then use closer photos for
+  individual builds. Take the event ID, original filename, public source link when available,
+  photographer credit, and evidence for reuse as a set. Put confirmed files under
+  `site_src/assets/images/shows/<event-id>/photos/` and register them in
+  [show_media.yml](../../../data/show_media.yml). Keep an attributed album link when the
+  original stays with its publisher. Keep restricted threads and source notes in private storage.
+- Search the same exact-event records for `members_exhibiting`, `track_feet`, and
+  `layout_style`. Use an actual exhibitor count and total installed track length, with the
+  existing approximate flag when the source gives an estimate. Show attendance, total club
+  membership, exhibit dimensions, and module assignments are separate facts. Prefer an
+  final drawing, installed description, or footage for a layout style. Record the basis beside the fact and
+  leave unsupported fields empty.
+- Add a credited exhibit image, any recovered facts, and the source links to that show's page.
+  Run the local content generator and show-page pytest from the maintenance guide. Check that
+  the archive row and generated media links resolve in the built site.
+
+### Roger's display plans
+
+The retained archive contains 47 PDFs across 23 shows. Compare the selected revision against
+its date and venue in the catalog and redraw the display footprint and rail routes using
+[layout_template.svg](../../../devel/layout_template.svg). Embed `layout.svg` on the matching
+show page and check its render at desktop and phone widths. For older archives, request the
+highest letter for each show and the most recent copy of that revision.
+
+### Booking minimum
+
+The [booking page](../../../site_src/book-us.md) gives the documented 2003 setup as a scale
+example and asks every host about usable floor space, circulation, truck access, and timing.
+The club's published standards describe a modular layout planned around the venue. Add a
+universal minimum only if a club record actually defines one, with usable dimensions and
+clearance for visitors. [Club layout standards](https://niltc.org/standards)

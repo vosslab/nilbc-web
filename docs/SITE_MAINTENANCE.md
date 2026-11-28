@@ -195,11 +195,12 @@ the updated Markdown, catalog, and images together. Edit the rest of the show pa
       height: 480
 ```
 
-Use [layout_template.svg](../devel/layout_template.svg) to begin a display plan. Create a diagram
-from the drawing identified as final for that event. Keep Roger's source PDF and revision evidence
-in ignored local storage. Label the SVG **Display plan** and draw the track, display areas, and
-public orientation points. Use photographs or another show record to support any claim about what
-was installed.
+Use [layout_template.svg](../devel/layout_template.svg) to begin a display plan. For the exact
+event, use Roger's highest revision letter. If he posted that letter more than once, use the
+most recent upload. Keep the source PDFs and revision record in ignored local storage.
+Draw the display footprint and visible rail routes with a short legend. Label it **Display
+plan**, describe its shape and routes in the image alt text, and link the SVG for zooming.
+Use an installed view or show report for any claim about how the show was set up.
 
 ## Update coverage and terms
 

@@ -58,4 +58,12 @@ breadcrumb_parent: shows/index.md
 
 [Venue website](https://www.ahml.info/)
 
+## Display plan
+
+The final drawing shows a double-track courtyard loop.
+
+![A compact courtyard layout wraps two parallel railway loops around a central visitor space.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="756" loading="lazy" }
+
+Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-12-arlington_heights/layout.svg).
+
 [What to expect at a show](../visiting.md)

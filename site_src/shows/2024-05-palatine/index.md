@@ -13,5 +13,12 @@ Palatine
 ## Display
 
 - Advertised track length: about 200 feet
+- Cityscapes with running trains
+
+## Display plan
+
+![A three-sided display wraps a broad double-track loop around an open center, anchored by a multi-track yard at the left end.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="421" loading="lazy" }
+
+Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-05-palatine/layout.svg).
 
 [What to expect at a show](../visiting.md)

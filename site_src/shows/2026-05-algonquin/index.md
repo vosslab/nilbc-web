@@ -64,4 +64,12 @@ breadcrumb_parent: shows/index.md
 
 - Advertised track length: about 200 feet
 
+## Display plan
+
+The final drawing shows a compact U-shaped display.
+
+![A compact U-shaped display forms a continuous rounded loop around an open central aisle.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="756" loading="lazy" }
+
+Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-05-algonquin/layout.svg).
+
 [What to expect at a show](../visiting.md)

@@ -50,11 +50,13 @@ venues:
     type: library
     region: DuPage County
   nebraska_brick_days:
-    name: Nebraska Brick Days
+    name: Brick Days Omaha
     address: ''
-    city: ''
-    state: ''
+    city: Council Bluffs
+    state: IA
     postal_code: ''
+    type: convention
+    region: Council Bluffs, IA
   st_charles_public_library:
     name: St. Charles Public Library
     address: ''
@@ -73,13 +75,6 @@ venues:
     website: https://mortonarb.org/
     type: garden
     region: DuPage County
-  brickworld_holiday_joy:
-    name: Brickworld - Holiday Joy
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
-    type: convention
   poplar_creek_public_library:
     name: Poplar Creek Public Library
     address: ''
@@ -129,13 +124,6 @@ venues:
     website: https://nicholasconservatory.com/admission
     type: garden
     region: Rockford
-  brickworld_holiday_joy_2:
-    name: Brickworld Holiday Joy
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
-    type: convention
   downers_grove_public_library:
     name: Downers Grove Public Library
     address: ''
@@ -215,13 +203,6 @@ venues:
     type: library
     region: McHenry County
     website: https://www.caryarealibrary.org/
-  nebraska_brick_days_council_bluffs_ia:
-    name: Nebraska Brick Days - Council Bluffs, IA
-    address: ''
-    city: Council Bluffs
-    state: IA
-    postal_code: ''
-    region: Council Bluffs, IA
   bloomingdale_public_library:
     name: Bloomingdale Public Library
     address: ''
@@ -373,11 +354,12 @@ venues:
     region: DuPage County
   lego_kidsfest_chicago:
     name: LEGO® Kidsfest - Chicago
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
+    address: McCormick Place, 2301 S. Lake Shore Drive
+    city: Chicago
+    state: IL
+    postal_code: '60616'
     type: convention
+    region: City of Chicago
   st_charles_scarecrow_fest:
     name: St. Charles Scarecrow Fest
     address: ''
@@ -598,11 +580,13 @@ events:
   start_date: '2026-11-14'
   end_date: '2026-11-15'
   status: confirmed
+  layout_style: Split display with a rounded rectangular loop
 - id: 2026-10-northbrook
   venue: northbrook_public_library
   start_date: '2026-10-17'
   end_date: '2026-10-18'
   status: confirmed
+  layout_style: Rounded perimeter loop around an open center
 - id: 2026-09-lake_zurich
   venue: ela_area_public_library
   start_date: '2026-09-12'
@@ -613,16 +597,19 @@ events:
   start_date: '2026-08-15'
   end_date: '2026-08-16'
   status: confirmed
+  layout_style: U-shaped display with a rounded return
 - id: 2026-06-brickworld
   venue: brickworld_chicago
   start_date: '2026-06-20'
   end_date: '2026-06-21'
   status: confirmed
+  layout_style: Wide U-shaped display with a perimeter route
 - id: 2026-05-algonquin
   venue: algonquin_public_library
   start_date: '2026-05-02'
   end_date: '2026-05-03'
   status: confirmed
+  layout_style: Compact U-shaped display
   track_feet: 200
   track_feet_approximate: true
   notes: '[Library event listing](https://aapld.libnet.info/event/15263143)'
@@ -631,11 +618,13 @@ events:
   start_date: '2026-04-11'
   end_date: '2026-04-12'
   status: confirmed
+  layout_style: Curved run with a compact return
 - id: 2026-03-aurora
   venue: aurora_public_library_santori_branch
   start_date: '2026-03-21'
   end_date: '2026-03-22'
   status: confirmed
+  layout_style: Long straight run with a return at each end
 - id: 2026-02-schaumburg
   venue: schaumburg_public_library_central
   start_date: '2026-02-07'
@@ -654,37 +643,44 @@ events:
   start_date: '2025-12-13'
   end_date: '2025-12-14'
   status: confirmed
+  layout_style: Double-track courtyard loop
 - id: 2025-11-tinley_park
   venue: tinley_park_public_library
   start_date: '2025-11-08'
   end_date: '2025-11-09'
   status: confirmed
+  layout_style: Compact rectangular double-track loop
 - id: 2025-10-oswego
   venue: oswego_public_library_oswego_campus
   start_date: '2025-10-25'
   end_date: '2025-10-26'
   status: confirmed
+  layout_style: Double-track loop around an open center
 - id: 2025-09-barrington
   venue: barrington_area_library
   start_date: '2025-09-06'
   end_date: '2025-09-07'
   status: confirmed
+  layout_style: Perimeter loop with an inner return
 - id: 2025-06-brickworld
   venue: brickworld_chicago
   start_date: '2025-06-14'
   end_date: '2025-06-15'
   status: confirmed
+  layout_style: Open-center loop with a spur and yard
 - id: 2025-05-joliet
   venue: joliet_public_library
   start_date: '2025-05-17'
   end_date: '2025-05-18'
   status: confirmed
+  layout_style: Perimeter loop with an inset rail lead
 - id: 2025-04-villa_park
   venue: villa_park_public_library
   start_date: '2025-04-26'
   end_date: '2025-04-27'
   status: confirmed
 - id: 2025-04-brick_days
+  name: Brick Days Omaha
   venue: nebraska_brick_days
   start_date: '2025-04-05'
   end_date: '2025-04-06'
@@ -699,11 +695,14 @@ events:
   start_date: '2025-01-25'
   end_date: '2025-01-26'
   status: confirmed
+  layout_style: Open-center loop with a separate display
 - id: 2024-12-brickworld_holiday_joy
-  venue: brickworld_holiday_joy
+  name: Brickworld Holiday Joy
+  venue: brickworld_chicago
   start_date: '2024-12-07'
   end_date: '2024-12-08'
   status: confirmed
+  layout_style: Rounded rectangular loop with a side yard
 - id: 2024-10-streamwood
   venue: poplar_creek_public_library
   start_date: '2024-10-05'
@@ -711,17 +710,20 @@ events:
   status: confirmed
   track_feet: 200
   track_feet_approximate: true
+  layout_style: Cityscapes with running trains
   notes: '[Library fall newsletter](https://pclib.org/sitemedia/documents/newsletters/Fall_2024.pdf)'
 - id: 2024-09-geneva
   venue: geneva_public_library
   start_date: '2024-09-21'
   end_date: '2024-09-22'
   status: confirmed
+  layout_style: Compact rectangular loop
 - id: 2024-06-brickworld
   venue: brickworld_chicago
   start_date: '2024-06-15'
   end_date: '2024-06-16'
   status: confirmed
+  layout_style: Open-center loop with an interior yard
 - id: 2024-05-palatine
   venue: palatine_public_library
   start_date: '2024-05-04'
@@ -729,34 +731,43 @@ events:
   status: confirmed
   track_feet: 200
   track_feet_approximate: true
+  layout_style: Cityscapes with running trains
   notes: '[Library spring newsletter](https://static1.squarespace.com/static/5163522ce4b09de45a30cc05/t/6a3aff6050386d725fd6ad74/1782251388872/Mar-May%2B2024%2BPLD%2BNewsletter)'
 - id: 2024-04-huntley
   venue: huntley_area_public_library
   start_date: '2024-04-13'
   end_date: '2024-04-14'
   status: confirmed
+  layout_style: Long double-track loop with a yard
 - id: 2024-03-brick_days
-  venue: nebraska_brick_days
+  name: Brick Days Omaha
+  venue: mid_america_center
   start_date: '2024-03-23'
   end_date: '2024-03-24'
   status: confirmed
 - id: 2024-03-mount_prospect
   venue: mount_prospect_public_library
-  start_date: '2024-03-07'
-  end_date: '2024-03-08'
+  start_date: '2024-03-09'
+  end_date: '2024-03-10'
   status: confirmed
+  hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
+  layout_style: LEGO city with a running train
+  notes: '[Library program guide](https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf) and [library Board report](https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)'
 - id: 2024-02-morton_arboretum
   venue: morton_arboretum
   start_date: '2024-02-24'
   end_date: '2024-02-25'
   status: confirmed
+  layout_style: Perimeter loop with a corner yard
 - id: 2024-01-nicholas_conservatory
   venue: nicholas_conservatory_gardens
   start_date: '2024-01-27'
   end_date: '2024-01-28'
   status: confirmed
+  layout_style: Rectangular loop with an interior yard
 - id: 2023-12-brickworld_holiday_joy
-  venue: brickworld_holiday_joy_2
+  name: Brickworld Holiday Joy
+  venue: brickworld_chicago
   start_date: '2023-12-16'
   end_date: '2023-12-17'
   status: confirmed
@@ -824,7 +835,8 @@ events:
   end_date: '2022-06-19'
   status: confirmed
 - id: 2022-04-brick_days
-  venue: nebraska_brick_days
+  name: Brick Days Omaha
+  venue: mid_america_center
   start_date: '2022-04-23'
   end_date: '2022-04-24'
   status: confirmed
@@ -835,6 +847,7 @@ events:
   status: confirmed
   track_feet: 200
   track_feet_approximate: true
+  layout_style: Cityscapes with running trains
   notes: '[Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)'
 - id: 2022-02-geneva
   venue: geneva_public_library
@@ -894,7 +907,8 @@ events:
   end_date: '2019-04-14'
   status: confirmed
 - id: 2019-03-brick_days
-  venue: nebraska_brick_days_council_bluffs_ia
+  name: Brick Days Omaha
+  venue: mid_america_center
   start_date: '2019-03-30'
   end_date: '2019-03-31'
   status: confirmed
@@ -965,11 +979,13 @@ events:
   status: confirmed
   track_feet: 200
   track_feet_approximate: true
+  layout_style: Cityscapes with running trains
   notes: '[Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2049201865144643&type=1&l=3091eeebef
 - id: 2018-03-brick_days
-  venue: nebraska_brick_days_council_bluffs_ia
+  name: Brick Days Omaha
+  venue: mid_america_center
   start_date: '2018-03-10'
   end_date: '2018-03-11'
   status: confirmed

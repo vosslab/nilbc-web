@@ -2,9 +2,15 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Nebraska Brick Days - Council Bluffs, IA
+# Brick Days Omaha
 
 **March 30 - 31, 2019**
+
+Mid-America Center
+
+Council Bluffs, IA
+
+[Brick Days event listing](https://www.lolugclub.org/events/list/?tribe-bar-date=2018-08-01)
 
 ## Photos
 

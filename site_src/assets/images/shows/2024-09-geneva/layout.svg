@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 455"
+     role="img" aria-labelledby="layout-title layout-description">
+  <title id="layout-title">Geneva Public Library display plan, September 2024</title>
+  <desc id="layout-description">A compact rounded rectangular railway wraps around a U-shaped run of display modules, with a deeper display block at one end.</desc>
+  <style>
+    .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
+    .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
+    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .table, .track { vector-effect: non-scaling-stroke; }
+    .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
+  </style>
+  <rect id="frame" class="frame" x="1" y="1" width="718" height="453" rx="20" />
+  <g id="plan" transform="translate(48.000 38) scale(1.01463) translate(-251.000 -411.000)">
+    <g id="display-tables">
+      <path class="table" d="M251 411H337V655H251Z" />
+      <path class="table" d="M379 499H809V583H379Z" />
+      <path class="table" d="M809 499H866V725H809Z" />
+      <path class="table" d="M251 642H809V725H251Z" />
+      <path class="table" d="M466 554H581V642H466Z" />
+    </g>
+    <g id="rail-routes">
+      <path class="track" d="M270 500H815C846 500 866 522 866 551V670C866 701 846 725 815 725H305C274 725 252 704 252 672V552C252 522 270 500 300 500Z" />
+      <path class="track" d="M270 516H802C830 516 849 535 849 561V663C849 689 830 708 802 708H313C285 708 269 688 269 661V560C269 535 285 516 313 516Z" />
+    </g>
+  </g>
+  <g id="legend" class="legend" transform="translate(0 413)">
+    <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
+    <text x="117" y="1">Display tables</text>
+    <path class="track" d="M 407 -9 H 451" />
+    <text x="466" y="1">Rail routes</text>
+  </g>
+</svg>

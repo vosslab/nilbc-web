@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 756"
+     role="img" aria-labelledby="layout-title layout-description">
+  <title id="layout-title">Poplar Creek Public Library display plan, October 2024</title>
+  <desc id="layout-description">A narrow U-shaped exhibit carries a double railway around an open middle, with a larger display block closing the top end.</desc>
+  <style>
+    .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
+    .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
+    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .table, .track { vector-effect: non-scaling-stroke; }
+    .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
+  </style>
+  <rect id="frame" class="frame" x="1" y="1" width="718" height="754" rx="20" />
+  <g id="plan" transform="translate(179.552 38) scale(1.54229) translate(-295.000 -234.000)">
+    <g id="display-tables">
+      <path class="table" d="M297 234H529V303H297Z" />
+      <path class="table" d="M295 329H332V636H295Z" />
+      <path class="table" d="M330 598H407V636H330Z" />
+      <path class="table" d="M446 599H524V636H446Z" />
+      <path class="table" d="M486 330H524V636H486Z" />
+      <path class="table" d="M466 407H524V523H466Z" />
+    </g>
+    <g id="rail-routes">
+      <path class="track" d="M304 243H515C523 243 529 250 529 259V300C529 317 522 329 510 329H505V606C505 621 496 630 483 630H341C322 630 307 619 307 602V350C307 337 297 326 297 311V260C297 250 300 243 304 243Z" />
+      <path class="track" d="M316 250H502C511 250 516 257 516 266V301C516 320 502 336 488 336V592C488 604 480 612 468 612H352C335 612 321 603 321 588V353C321 338 310 324 310 308V267C310 257 312 250 316 250Z" />
+    </g>
+  </g>
+  <g id="legend" class="legend" transform="translate(0 714)">
+    <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
+    <text x="117" y="1">Display tables</text>
+    <path class="track" d="M 407 -9 H 451" />
+    <text x="466" y="1">Rail routes</text>
+  </g>
+</svg>

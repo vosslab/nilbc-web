@@ -27,7 +27,9 @@ Write each show's page as its own Markdown document so its story, photos, and di
   locally with `source source_me.sh && python3 devel/generate_content.py`, including
   `mkdocs_social.yml` for Material's footer.
 - Migrate existing show pages into tracked Markdown once, then edit their content individually.
-- Review the 23 show folders in Roger's current archive and publish each eligible final drawing.
+- Recover exact-event photos and factual show metadata from reviewed public club sources.
+- Review the 23 show folders in Roger's current archive and publish a diagram when its final
+  revision can be independently corroborated.
 - Produce a tested Pages artifact with a Chicago-time rebuild schedule.
 
 ## Non-goals
@@ -51,10 +53,98 @@ Write each show's page as its own Markdown document so its story, photos, and di
 | 11 | Revision review | Compare Roger's archived drawings with available evidence. | Use final drawings only. |
 | 12 | Layout artwork | Prepare the template and draw eligible show diagrams. | Publish clean vectors. |
 | 13 | [Release candidate](#release-candidate-review) | Run integrated checks, the audience walkthrough, and a short visual review. | Verify real visitor tasks and record editing instructions. |
-| 14 | Pages release setup | Keep the template in the repository root for manual setup. | Maintain the minimal workflow and setup instructions. |
+| 14 | Pages release setup | Keep the root template and the installed Pages workflow to build and publish steps. | Publish the reviewed static artifact. |
+| 15 | Photo recovery | Add exact-event club photography with verified source and credit. | Give more show pages a useful view of the display. |
+| 16 | Archive facts | Recover documented venue facts and display statistics with provenance. | Make the archive more informative without inventing values. |
+| 17 | Final-layout evidence | Corroborate final drawing revisions against independent show evidence. | Identify a safe first diagram or record why none qualifies. |
+| 18 | Display diagrams | Draw an eligible final layout as a compact, editable SVG. | Help visitors and hosts understand a real exhibit. |
+| 19 | Booking facts | Publish documented room and loading guidance. | Help venues assess a practical fit before inquiring. |
+| 20 | Release verification | Review the built artifact through the five audience paths on desktop and phone. | Confirm the published site supports real visitor tasks. |
 
-Parallel-plan ready: yes. The catalog, brand, editorial content, and layout review can run
-independently. Integrate media after agreeing on show IDs.
+Parallel-plan ready: yes. Photo recovery, archive facts, layout corroboration, and booking-source
+research use separate evidence. Diagram work depends on an eligible drawing. The final review uses
+the built artifact after the evidence changes are integrated.
+
+## Closeout milestones
+
+### M15 Photo recovery
+
+Depends on M6 because catalog IDs identify the matching show page and image folder.
+
+Use the existing media schema for photos that match an exact show date and have a documented
+club-owned or permitted source. Preserve the source URL, credit, dimensions, and alt text.
+Generate the photo regions and gallery locally. Keep an external album as a linked source when
+reuse terms are unknown.
+
+Complete this milestone when every recoverable exact-event source has either become a credited
+local gallery or remains a source link with its reuse evidence recorded. The content generator,
+show-page tests, and built image links establish completion. A source without an exact event match,
+credit, or reuse evidence stays out of the local image collection.
+
+### M16 Archive facts
+
+Depends on M2 and M3 because facts attach to stable show and venue records.
+
+Search the reviewed club archive, organizer listings, and public coverage for village, venue type,
+region, members exhibiting, track feet, and layout style. Add a value only when the source
+supports that exact show. Store its citation with the record or detail page and leave unverified
+fields empty.
+
+Complete this milestone when all facts supported by the available source inventory are applied.
+The sortable archive and its individual show pages must render the same sourced values. The catalog
+checks and archive browser test provide the regression path. Unverified fields remain empty.
+
+### M17 Final-layout evidence
+
+Depends on M2 because a drawing must map to one canonical show ID.
+
+Match each retained Roger PDF to the exact show date and venue. Select the highest version
+letter. For repeated letters, select Roger's most recent upload. Record the chosen source
+privately. Treat the resulting diagram as the display plan. Use dated installation evidence
+for any statement about how the show was set up.
+
+Record the chosen drawing and explain any conflict in its internal date or venue. Continue
+independent content and release checks while resolving a conflict. Use the
+[source handoff](../workstreams/version_e_delivery.md#remaining-content-and-source-handoff) for
+the inventory and follow-up leads.
+
+### M18 Display diagrams
+
+Depends on M17 because SVG geometry represents a corroborated final drawing.
+
+Redraw the eligible layout as a concise SVG using the existing template and show image hierarchy.
+Show the track, principal display areas, public orientation, and a short legend. Keep source PDFs
+private. Render the SVG in the site at desktop and phone widths, and compare it against the
+retained drawing before publishing.
+
+Complete a diagram when it loads on the matching show page and matches the selected drawing.
+Record any geometry the source leaves unclear. The diagrams can ship independently.
+
+### M19 Booking facts
+
+Depends on M10 because the host page supplies the booking route.
+
+Use club records to publish a full-show room minimum only when the record identifies it as a
+requirement. Publish documented examples, dimensions, loading needs, and room-planning questions
+now. Keep the page clear that each venue receives a fit assessment when no general minimum exists.
+
+Complete this milestone when the booking page lets a venue provide usable dimensions, circulation,
+loading route, schedule, attendance, and budget, with every published numeric claim traceable to a
+club or host record. Missing universal dimensions remain an explicit fact instead of an invented
+threshold.
+
+### M20 Release verification
+
+Depends on M15, M16, M18, and M19 because it verifies the integrated visitor experience.
+
+Build the static artifact locally, run the content generator check, Python suite, and browser
+checks. Walk the five audience paths from Home at an ordinary desktop view and phone width. Check
+the current Pages artifact and public routes against the revision it reports.
+
+Complete this milestone when each audience can perform its task from the built artifact and the
+current Pages route serves its identified artifact. A failed path becomes a specific
+implementation task and the affected path is repeated. The workflow is already configured; local
+release verification does not wait for a person to remain available.
 
 ### Release candidate review
 
@@ -84,14 +174,14 @@ social footer config. Check that it preserves authored introductions and individ
 Keep next-show selection, upcoming listings, archive membership, and map membership current during
 the normal Pages build using the show catalog and Chicago-local date.
 Use the [release candidate review](#release-candidate-review) for the rendered desktop and
-phone layouts. Gate on behavior and meaningful visual defects.
-Record unresolved final-drawing evidence privately. Eligible diagrams can ship independently.
+phone layouts. Gate on behavior and meaningful visual defects. Check public facts against their
+sources before they enter the catalog. Record unresolved final-drawing evidence privately.
+Eligible diagrams can ship independently.
 
 ## Rollout and release checklist
 
-Keep the Pages workflow template at the repository root. The site owner sets up the workflow
-and Pages manually. Commit the locally generated collection output with its YAML source updates.
-Run content checks and release verification locally, and use the minimal Pages workflow to build
-and publish the reviewed static content with the date-sensitive views. Record live status
-after deployment and successful public route checks. See
-[SITE_MAINTENANCE.md](../../SITE_MAINTENANCE.md).
+Keep the Pages template at the repository root and the installed workflow under
+`.github/workflows/`. Keep the locally generated collection output with its YAML source updates.
+Run content checks and release verification locally. The existing workflow builds and publishes
+the reviewed static content with the date-sensitive views. Record live status after deployment
+and successful public route checks. See [SITE_MAINTENANCE.md](../../SITE_MAINTENANCE.md).

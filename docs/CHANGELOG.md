@@ -2,6 +2,7 @@
 
 ### Additions and New Features
 
+- Add 23 SVG display plans to their show pages using Roger Snow's final drawing revisions.
 - Build the Version E club site with NILBC branding, a next-show calendar, a unified show archive
   and individual show pages, news, member builds, and a host inquiry page.
 - Add the confirmed 2027 Brickworld Chicago weekend and the 2027&ndash;2028 planned shows, with
@@ -24,6 +25,8 @@
 
 ### Behavior or Interface Changes
 
+- Correct the March 2024 Mount Prospect dates and add documented venues and layout styles to
+  the past-show archive, including styles from the final display plans.
 - Use shorter month-based IDs for show pages and photos, and list both 2003 Day Out with
   Thomas weekends under one show with its exact public dates.
 - Use one verified location catalog for library pins and ZIP search, and take library towns
@@ -125,6 +128,8 @@
 
 ### Developer Tests and Notes
 
+- Record the remaining photo and archive facts, the source material to look for, and the
+  checks agents can run independently to finish each recovered show.
 - Define the five release audience paths and the desktop and phone review standard for Version E.
 - Make the README a public guide to the live club site, add a live homepage screenshot, and
   document how to update the site's content.
