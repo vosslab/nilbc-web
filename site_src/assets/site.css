@@ -52,57 +52,95 @@ body, .md-typeset {
   padding: .25rem;
 }
 .md-header__button.md-logo img { inline-size: 1.5rem; block-size: 1.5rem; }
-.md-header__button.md-logo span { display: none; }
-.md-header__title { overflow: clip; }
+.md-header__inner { padding-inline: .4rem; }
+.md-header__button.md-logo {
+  flex: 0 1 auto;
+  justify-content: flex-start;
+  min-inline-size: 0;
+  color: inherit;
+}
+.md-header__button.md-logo span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: .9rem;
+  font-weight: 750;
+}
+.md-header__button.md-logo img { flex-shrink: 0; }
+.md-header__button.site-drawer-trigger,
+.md-header__button[for="__drawer"] { display: block; margin-inline-end: auto; }
 /* Material switches from its compact trigger to the search field at 60em. */
 @media (width >= 60em) { .md-header__button.site-search-trigger { display: none; } }
 
-.md-header__button.site-drawer-trigger,
-.md-sidebar--primary .site-drawer-close,
-.club-primary-nav { display: none; }
-
-@media (width >= 68em) {
-  .md-header__inner { padding-inline: .8rem; }
-  .md-header__title,
-  .md-header__button[for="__drawer"],
-  .md-sidebar--primary { display: none; }
-  .md-header__button.md-logo span { display: inline; font-size: .8rem; font-weight: 800; }
-  .club-primary-nav {
-    flex: 1 1 auto;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    column-gap: .2rem;
-  }
+/* Keep the original Material drawer available before the script enhances it. */
+.md-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  display: none;
+  background: rgb(0 0 0 / .55);
 }
-
-.club-primary-nav a,
-.visit-nav a {
-  display: inline-flex;
-  align-items: center;
-  min-block-size: 2.2rem;
-  padding-inline: .45rem;
+[data-md-toggle="drawer"]:checked ~ .md-overlay {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+}
+.md-sidebar--primary {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-start: -12.1rem;
+  z-index: 5;
+  width: 12.1rem;
+  height: 100%;
+  padding-block: 0;
+  background: var(--md-default-bg-color);
+}
+[data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary { transform: translateX(12.1rem); }
+.site-navigation {
+  inset: 0 auto 0 0;
+  width: min(18rem, calc(100vw - 2rem));
+  height: 100%;
+  max-height: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--nilbc-ink);
+  background: var(--md-default-bg-color);
+  overscroll-behavior: contain;
+}
+.site-navigation::backdrop { background: rgb(0 0 0 / .55); }
+.site-navigation .md-sidebar--primary {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: auto;
+  transform: none;
+  box-shadow: none;
+}
+.site-navigation .md-sidebar__scrollwrap {
+  position: static;
+  height: auto !important;
+  margin-inline: 0;
+  overflow: visible;
+}
+.site-navigation .md-sidebar__inner { padding: 0 .8rem 1rem; }
+.site-navigation .md-nav--primary { position: static; height: auto; }
+.site-navigation .md-nav--primary > .md-nav__list {
+  height: auto;
+  max-height: none;
+  overflow: visible;
+}
+.site-navigation .md-nav--primary > .md-nav__title {
+  height: auto;
+  padding: .8rem 2.7rem .8rem .8rem;
+  color: var(--nilbc-ink);
+  background: var(--md-default-bg-color);
+  box-shadow: none;
   font-size: .8rem;
-  font-weight: 700;
-  text-decoration: none;
 }
-
-.club-primary-nav a { color: inherit; }
-.club-primary-nav a:hover { background: rgb(255 255 255 / .12); }
-.club-primary-nav a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
-.club-primary-nav a[aria-current],
-.visit-nav a[aria-current] { text-decoration: underline; text-decoration-thickness: .14em; text-underline-offset: .32em; }
-
-.visit-nav {
-  display: flex;
-  flex-wrap: wrap;
-  column-gap: .25rem;
-  border-block-end: 1px solid var(--nilbc-rule);
-}
-.md-typeset .visit-nav a { color: var(--nilbc-blue-deep); }
-.md-typeset .visit-nav a:hover { background: var(--nilbc-surface); }
-.visit-nav a:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: -2px; }
-.md-typeset .visit-nav + h1 { margin-block-start: .8rem; }
+.site-navigation .md-nav__title .md-logo { display: none; }
 
 .club-breadcrumbs { padding-block-start: .6rem; overflow: visible; }
 .club-breadcrumbs .md-path__list { flex-wrap: wrap; }
@@ -137,47 +175,43 @@ body, .md-typeset {
 .md-sidebar--primary .md-nav__container .site-nav-section .md-nav__icon { flex-shrink: 0; margin-inline: 0; }
 .md-sidebar--primary .site-nav-section:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: -2px; }
 
-/* Keep the Material drawer for widths where the global header needs more space. */
-@media (width < 68em) {
-  .md-header__button.site-drawer-trigger { display: block; }
-  .md-sidebar--primary .md-nav__item--nested > .md-nav {
-    position: static;
-    display: none;
-    block-size: auto;
-    transform: none;
-    transition: none;
-  }
-  .md-sidebar--primary .md-nav__item--nested > .md-nav__toggle:checked ~ .md-nav {
-    display: block;
-    transform: none;
-    transition: none;
-  }
-  .md-sidebar--primary .md-nav__item--nested > .md-nav > .md-nav__list { padding-inline-start: .9rem; }
-  .md-sidebar--primary .md-nav__item--nested > .md-nav > .md-nav__title { display: none; }
-  /* Keep the current page link in the drawer when Material adds its TOC shortcut. */
-  .md-sidebar--primary .md-nav__link[for="__toc"],
-  .md-sidebar--primary .md-nav__link[for="__toc"] ~ .md-nav { display: none; }
-  .md-sidebar--primary .md-nav__link[for="__toc"] + .md-nav__link { display: flex; }
-  .md-sidebar--primary .md-nav__toggle:checked ~ .md-nav__link .md-nav__icon::after { transform: rotate(90deg); }
-  .md-sidebar--primary .site-drawer-close {
-    position: absolute;
-    inset-block-start: .2rem;
-    inset-inline-end: .2rem;
-    z-index: 2;
-    display: grid;
-    place-items: center;
-    inline-size: 2.2rem;
-    block-size: 2.2rem;
-    border-radius: var(--nilbc-radius);
-    color: var(--nilbc-ink);
-    background: var(--nilbc-paper);
-    font-size: 1.35rem;
-  }
-  .md-sidebar--primary .site-drawer-close { cursor: pointer; }
-  .md-sidebar--primary .site-drawer-close:focus-visible {
-    outline: 2px solid var(--nilbc-blue);
-    outline-offset: -2px;
-  }
+.md-sidebar--primary .md-nav__item--nested > .md-nav {
+  position: static;
+  display: none;
+  block-size: auto;
+  transform: none;
+  transition: none;
+}
+.md-sidebar--primary .md-nav__item--nested > .md-nav__toggle:checked ~ .md-nav {
+  display: block;
+  transform: none;
+  transition: none;
+}
+.md-sidebar--primary .md-nav__item--nested > .md-nav > .md-nav__list { padding-inline-start: .9rem; }
+.md-sidebar--primary .md-nav__item--nested > .md-nav > .md-nav__title { display: none; }
+/* Keep the current page link in the drawer when Material adds its TOC shortcut. */
+.md-sidebar--primary .md-nav__link[for="__toc"],
+.md-sidebar--primary .md-nav__link[for="__toc"] ~ .md-nav { display: none; }
+.md-sidebar--primary .md-nav__link[for="__toc"] + .md-nav__link { display: flex; }
+.md-sidebar--primary .md-nav__toggle:checked ~ .md-nav__link .md-nav__icon::after { transform: rotate(90deg); }
+.md-sidebar--primary .site-drawer-close {
+  position: absolute;
+  inset-block-start: .2rem;
+  inset-inline-end: .2rem;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  inline-size: 2.2rem;
+  block-size: 2.2rem;
+  border-radius: var(--nilbc-radius);
+  color: var(--nilbc-ink);
+  background: var(--nilbc-paper);
+  font-size: 1.35rem;
+}
+.md-sidebar--primary .site-drawer-close { cursor: pointer; }
+.md-sidebar--primary .site-drawer-close:focus-visible {
+  outline: 2px solid var(--nilbc-blue);
+  outline-offset: -2px;
 }
 
 .md-typeset .home {
@@ -260,6 +294,22 @@ body, .md-typeset {
 .home-next-show { min-inline-size: 0; }
 .home-next-show > * { margin: 0; }
 
+.home-audiences {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem 1.2rem;
+  grid-column: 1 / -1;
+}
+.md-typeset .home-audiences a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.2rem;
+  color: var(--nilbc-blue-deep);
+  font-size: .8rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
 .home-builds {
   display: grid;
   grid-template-columns: minmax(0, .85fr) minmax(16rem, 1.15fr);
@@ -348,7 +398,6 @@ body, .md-typeset {
 }
 
 @media (width < 45rem) {
-  .visit-nav a { padding-inline: .3rem; }
   .md-content__inner:has(.home) { margin-block-start: .65rem; }
   .home-intro, .home-builds { grid-template-columns: 1fr; }
   .home-intro { padding-block-start: 0; }

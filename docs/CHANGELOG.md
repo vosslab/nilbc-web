@@ -69,6 +69,10 @@
 - Generate static collection regions locally into tracked Markdown, including the gallery,
   press coverage, social links, glossary, and builder profiles. Keep individual show pages
   independently editable and calculate date-sensitive listings during the site build.
+- Use one compact header with a hamburger menu at desktop and phone widths. Place breadcrumbs
+  above page headings, keep audience links on Home, and add useful show links within Visit.
+- Label the venue route For libraries & venues in the menu. Explain the offer on Home and the
+  booking page with Bring a LEGO exhibit to your library or event and a booking inquiry button.
 
 ### Developer Tests and Notes
 

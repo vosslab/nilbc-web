@@ -1,11 +1,32 @@
 .md-typeset .nearby-shows {
-  background: var(--nilbc-surface);
-  border: 1px solid var(--nilbc-rule);
-  border-radius: var(--nilbc-radius);
-  margin-block: 1rem;
-  padding: clamp(.7rem, 3vw, 1.25rem);
+  margin-block: .75rem;
 }
 
+.md-typeset .nearby-shows details {
+  margin: 0;
+  padding-inline: .75rem;
+  border: 1px solid var(--nilbc-rule);
+  border-radius: var(--nilbc-radius);
+  color: var(--nilbc-ink);
+  background: var(--nilbc-paper);
+  font: inherit;
+}
+
+.md-typeset .nearby-shows summary {
+  display: flex;
+  align-items: center;
+  min-block-size: 2.4rem;
+  margin-inline: -.75rem;
+  padding: .45rem 2rem .45rem .75rem;
+  color: var(--nilbc-blue-deep);
+  background: var(--nilbc-surface);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.md-typeset .nearby-shows summary::before { display: none; }
+.md-typeset .nearby-shows summary::after { top: calc(50% - .5rem); }
+.md-typeset .nearby-shows summary:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: -2px; }
 .md-typeset .nearby-shows h2 { margin-block: 0 .4rem; }
 .md-typeset .nearby-shows p { margin-block: .4rem .8rem; }
 .nearby-shows__label { display: block; font-weight: 700; margin-block-end: .3rem; }

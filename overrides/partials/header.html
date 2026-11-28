@@ -1,26 +1,12 @@
 <header class="md-header md-header--shadow" data-md-component="header">
   <div class="md-header__inner md-grid">
-    <a href="{{ nav.homepage.url | url }}" class="md-header__button md-logo" aria-label="NILBC Home" data-md-component="logo">
+    <a href="{{ nav.homepage.url | url }}" class="md-header__button md-logo" aria-label="Northern Illinois Brick Club home" data-md-component="logo">
       <img src="{{ config.theme.logo | url }}" alt="" width="64" height="64">
-      <span>NILBC</span>
+      <span>{{ config.site_name }}</span>
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       {% include ".icons/material/menu.svg" %}
     </label>
-    <div class="md-header__title" data-md-component="header-title">
-      <div class="md-header__ellipsis">
-        <div class="md-header__topic"><span class="md-ellipsis">{{ config.site_name }}</span></div>
-        <div class="md-header__topic"><span class="md-ellipsis">{{ page.title }}</span></div>
-      </div>
-    </div>
-    <nav class="club-primary-nav" aria-label="Primary navigation">
-      {% set routes = ["Visit", "Builds", "Join the club", "Host a display", "Member resources", "Press & coverage"] %}
-      {% for item in nav.items if item.title in routes %}
-        {% set landing = item.children | first if item.is_section else item %}
-        {% set show_section = item.title == "Visit" and page.file and page.file.src_uri.startswith("shows/") %}
-        <a href="{{ landing.url | url }}"{% if landing == page %} aria-current="page"{% elif item.active or show_section %} aria-current="location"{% endif %}>{{ item.title }}</a>
-      {% endfor %}
-    </nav>
     {% include "partials/palette.html" %}
     {% include "partials/javascripts/palette.html" %}
     {% if "material/search" in config.plugins and config.plugins["material/search"].config.enabled %}

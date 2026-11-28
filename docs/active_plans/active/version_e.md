@@ -64,9 +64,13 @@ what demonstrates each outcome in the [delivery ledger](../workstreams/version_e
 
 **Awesome.** Review the first ordinary 16:10 desktop view from the top of Home. Visitors can
 tell who NILBC is, see a real show photo, and spot the next confirmed public show and all five
-audience links. On a phone, look for the same links near the top and in the menu. Use Visit for
-the calendar and practical show details. Compare a representative upcoming show with an archived
-show for consistent layout, clear photos, and verified final diagrams where available.
+audience links. Use one compact header with a Home link, hamburger menu, search, and theme toggle
+at desktop and phone widths. On a phone, look for the audience links near the top and in the menu.
+At 1,180 and 1,440 pixels, verify the same menu behavior. Visit begins with `Home > Visit`, its
+heading, and show information, with contextual links to the archive, library map, and show photos.
+Use Visit for the calendar and practical show details. Compare a representative upcoming show
+with an archived show for consistent layout, clear photos, and verified final diagrams where
+available.
 
 Report the first unmet outcome in visitor terms, with the audience, device, and page. For
 example, "A host can't tell what to include in the booking email." The manager routes fixes

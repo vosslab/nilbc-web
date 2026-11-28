@@ -16,3 +16,5 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Generate static lists from YAML to Markdown locally, then commit and push the generated files.
 - Keep date-dependent content such as the next show in the GitHub Actions build.
 - Keep individual show pages editable so their content can vary from show to show.
+- Use the hamburger menu for site navigation and breadcrumbs for orientation. Keep the header
+  compact and let each audience choose its path from links on Home.

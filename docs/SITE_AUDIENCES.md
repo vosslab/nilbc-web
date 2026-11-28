@@ -11,7 +11,7 @@ Start each task at Home on desktop and phone.
 | --- | --- | --- | --- |
 | General public | Plan a visit to the next confirmed show. | Home > Find a show > [Visit](../site_src/shows/index.md) > show page > [What to expect at a show](../site_src/shows/visiting.md). | Find the show dates and venue, where to check hours, parking, and access, and what visitors can expect at the display. |
 | Potential members | See what members build together and find the first step to join. | Home > Explore builds > [Worlds we build](../site_src/builds/index.md) > [Join the club](../site_src/join/index.md). | Find examples of shared builds, confirm the minimum age of 18, and open a `Membership inquiry` email draft. |
-| Potential venues | Decide whether a display could fit an event and start an inquiry. | Home > [Host a display](../site_src/book-us.md) > [Show gallery](../site_src/shows/gallery.md) > return to Start a conversation. | See a real display, find the checklist of venue details to include, and open an `Exhibit invitation` email draft. |
+| Potential venues | Decide whether a display could fit an event and start an inquiry. | Home > [Bring a LEGO exhibit to your library or event](../site_src/book-us.md), or menu > For libraries & venues > [Show gallery](../site_src/shows/gallery.md) > return to Ask about booking an exhibit. | See a real display, find the checklist of venue details to include, and open an `Exhibit invitation` email draft. |
 | Current members | Prepare for a show. | Home > [Member resources](../site_src/members/index.md), then Visit > upcoming show page. | Locate the display standards and Brick Track Planner, and find published event dates, venue, and available visitor details. |
 | Media | Confirm the club and event facts for a story. | Home > [Press & coverage](../site_src/news/index.md) > [club background](../site_src/about/index.md), then Visit > upcoming show page. | Find the club's background, confirm event facts from the show page and host source, and follow a clearly attributed story to its original outlet. Find the media contact. |
 
@@ -32,10 +32,12 @@ with the coordinator.
   path in a local preview with a populated schedule.
 - Repeat using the keyboard and on a narrow phone viewport. Check that every action can be reached
   and activated, keyboard focus is visible, and the labels and completion details stay readable.
-- At 16:10 on desktop, check that Home shows the primary header, club introduction, and next
-  confirmed public show in the first view. At 1,180 and 1,440 pixels, follow Visit to the library
-  map without opening a separate menu. On a phone, check that the same destinations are easy to
-  scan in the drawer and that Visit carries the full calendar.
+- At 16:10 on desktop, check that Home shows the compact header, club introduction, next
+  confirmed public show, and audience links in the first view. At 1,180 and 1,440 pixels and on a
+  phone, use the same hamburger menu to find the site sections and return focus when it closes.
+- On Visit, check that the compact header is followed by `Home > Visit`, the heading, and show
+  information. Follow the contextual links to Past shows, Library map, and Show photos. Keep the
+  full calendar and ZIP finder easy to reach alongside the upcoming listings.
 - Treat Member resources as a public page for members and guests. Publish shareable standards,
   planning tools, approved show materials, and the public club contact. Keep private contacts,
   internal logistics, source drawings, and revision notes in club channels. Follow the diagram

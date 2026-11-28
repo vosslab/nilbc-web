@@ -3,10 +3,6 @@ const drawerLabel = document.querySelector('.md-header__button[for="__drawer"]')
 const sidebar = document.querySelector(".md-sidebar--primary");
 
 if (drawerToggle && drawerLabel && sidebar) {
-  const compactNavigation = matchMedia("(width < 68em)");
-  const outside = document.querySelectorAll(
-    ".md-header, .md-content, .md-sidebar--secondary, .md-footer, .md-top, [data-md-component=skip]",
-  );
   for (const item of sidebar.querySelectorAll(".md-nav__item--nested")) {
     const toggle = item.querySelector(":scope > .md-nav__toggle[id^='__nav_']");
     if (!toggle) continue;
@@ -43,50 +39,42 @@ if (drawerToggle && drawerLabel && sidebar) {
     return button;
   }
 
-  const trigger = addButton(drawerLabel, "site-drawer-trigger", () => drawerToggle.click());
+  const drawer = document.createElement("dialog");
+  drawer.id = "site-navigation";
+  drawer.className = "site-navigation";
+  drawer.setAttribute("aria-label", "Site navigation");
+  sidebar.before(drawer);
+  drawer.append(sidebar);
+
+  const trigger = addButton(drawerLabel, "site-drawer-trigger", () => drawer.showModal());
   trigger.setAttribute("aria-label", "Open navigation");
   trigger.setAttribute("aria-haspopup", "dialog");
-  sidebar.id = "site-navigation";
-  trigger.setAttribute("aria-controls", sidebar.id);
+  trigger.setAttribute("aria-controls", drawer.id);
+  trigger.setAttribute("aria-expanded", "false");
+  trigger.addEventListener("click", () => trigger.setAttribute("aria-expanded", "true"));
   drawerLabel.remove();
 
   const close = document.createElement("button");
   close.type = "button";
   close.className = "site-drawer-close";
   close.setAttribute("aria-label", "Close navigation");
+  close.setAttribute("autofocus", "");
   close.textContent = "\u00d7";
-  close.addEventListener("click", () => drawerToggle.click());
+  close.addEventListener("click", () => drawer.close());
   sidebar.prepend(close);
 
-  function syncDrawer() {
-    const wasOpen = trigger.getAttribute("aria-expanded") === "true";
-    const open = compactNavigation.matches && drawerToggle.checked;
-    trigger.setAttribute("aria-expanded", String(open));
-    sidebar.inert = compactNavigation.matches && !open;
-    for (const element of outside) element.inert = open;
-    if (open) {
-      sidebar.setAttribute("role", "dialog");
-      sidebar.setAttribute("aria-label", "Site navigation");
-      sidebar.setAttribute("aria-modal", "true");
-      if (!wasOpen) close.focus({ preventScroll: true });
-    } else {
-      sidebar.removeAttribute("role");
-      sidebar.removeAttribute("aria-label");
-      sidebar.removeAttribute("aria-modal");
-      if (wasOpen && compactNavigation.matches) trigger.focus({ preventScroll: true });
-    }
-  }
-
-  sidebar.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && compactNavigation.matches && drawerToggle.checked) {
-      event.preventDefault();
-      drawerToggle.click();
-    }
+  drawer.addEventListener("click", (event) => {
+    const bounds = drawer.getBoundingClientRect();
+    if (
+      event.clientX < bounds.left ||
+      event.clientX > bounds.right ||
+      event.clientY < bounds.top ||
+      event.clientY > bounds.bottom
+    )
+      drawer.close();
   });
-  drawerToggle.addEventListener("change", syncDrawer);
-  compactNavigation.addEventListener("change", () => {
-    if (!compactNavigation.matches && drawerToggle.checked) drawerToggle.click();
-    syncDrawer();
+  drawer.addEventListener("close", () => {
+    trigger.setAttribute("aria-expanded", "false");
+    trigger.focus({ preventScroll: true });
   });
-  syncDrawer();
 }

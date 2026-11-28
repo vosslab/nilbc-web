@@ -7,9 +7,13 @@ title: Visit
 Choose a show below. Before you go, check with the host about show hours, parking, admission, and
 accessibility.
 
+Browse [Past shows](archive.md), the [Library map](library-map.md), and [Show photos](gallery.md),
+or read [what to expect at a show](visiting.md).
+
 <div>
 <search class="nearby-shows" data-nearby-shows hidden>
-  <h2 id="nearby-shows-title">Find a show near you</h2>
+  <details>
+  <summary id="nearby-shows-title">Find a show near you by ZIP code</summary>
   <p id="nearby-shows-help">
     Enter a ZIP code to find confirmed public shows within 10 miles. Distances are straight-line
     estimates from the Census location for that ZIP code. Your ZIP stays in your browser.
@@ -45,6 +49,7 @@ accessibility.
     </div>
     <p class="nearby-shows__status" data-nearby-shows-status role="status"></p>
   </form>
+  </details>
 </search>
 </div>
 

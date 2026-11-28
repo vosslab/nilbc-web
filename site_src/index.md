@@ -26,6 +26,13 @@ hide:
 <!-- next-show -->
   </section>
 
+  <nav class="home-audiences" aria-label="Club information">
+    <a href="join/">Join the club</a>
+    <a href="book-us/">Bring a LEGO exhibit to your library or event</a>
+    <a href="members/">Member resources</a>
+    <a href="news/">Press &amp; coverage</a>
+  </nav>
+
   <section class="home-builds" aria-labelledby="home-builds-title">
     <figure class="home-builds__photo">
       <img src="assets/images/shows/2025-09-barrington_area_library/photos/barrington_yard_2025_thumb.webp" width="480" height="360" alt="A wide brick-built freight yard with trains, cranes, and containers at a club show.">

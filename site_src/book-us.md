@@ -1,9 +1,9 @@
 ---
-title: Host a display
+title: For libraries & venues
 description: Invite Northern Illinois Brick Club to bring a brick-built display to your library, museum, convention, or community event.
 ---
 
-# Host a display
+# Bring a LEGO exhibit to your library or event
 
 We bring family-friendly brick displays to libraries, museums, conventions, and community events
 across the Chicago area. A display can include running trains, city scenes, castles, spacecraft,
@@ -13,7 +13,9 @@ and creatures.
 
 ## Start a conversation
 
-[Email the club](mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation) and include the details below.
+[Ask about booking an exhibit](mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation){ .md-button .md-button--primary }
+
+Include these details in your email.
 
 - Your venue and proposed dates
 - The room dimensions and a floor plan, if available

@@ -4,27 +4,38 @@ const primaryLinks = [
   "Visit",
   "Builds",
   "Join the club",
-  "Host a display",
+  "For libraries & venues",
   "Member resources",
   "Press & coverage",
 ];
-
-const showLinks = ["Upcoming shows", "Past shows", "Library map", "Show photos", "What to expect"];
 
 test("Home leads with the next show and keeps the desktop routes consistent", async ({
   browser,
 }) => {
   for (const width of [1180, 1440]) {
-    const desktopContext = await browser.newContext({ viewport: { width, height: 800 } });
+    const desktopContext = await browser.newContext({
+      viewport: { width, height: Math.round(width / 1.6) },
+    });
     const desktop = await desktopContext.newPage();
     try {
       await desktop.goto("/");
       await desktop.evaluate(() => document.fonts.ready);
 
-      const primary = desktop.getByRole("navigation", { name: "Primary navigation" });
-      await expect(desktop.getByRole("link", { name: "NILBC Home" })).toBeVisible();
-      await expect(primary.getByRole("link")).toHaveText(primaryLinks);
-      await expect(desktop.locator(".md-sidebar--primary")).not.toBeVisible();
+      await expect(
+        desktop.getByRole("link", { name: "Northern Illinois Brick Club home" }),
+      ).toBeVisible();
+      await expect(desktop.getByRole("button", { name: "Open navigation" })).toBeVisible();
+      await expect(desktop.getByRole("navigation", { name: "Primary navigation" })).toHaveCount(0);
+      for (const name of [
+        "Join the club",
+        "Bring a LEGO exhibit to your library or event",
+        "Member resources",
+        "Press & coverage",
+      ]) {
+        await expect(
+          desktop.locator("article").getByRole("link", { name, exact: true }),
+        ).toBeInViewport();
+      }
       for (const firstView of [
         desktop.getByRole("heading", { level: 1 }),
         desktop.getByRole("link", { name: "Find a show" }),
@@ -58,9 +69,9 @@ test("visitors can find a show, its history, and booking details", async ({ page
   await expect(page.getByRole("heading", { name: "Many interests. One club." })).toBeFocused();
   await expect(page.getByRole("dialog", { name: "Site search" })).toHaveCount(1);
   await expect(
-    page.getByRole("navigation", { name: "Primary navigation" }).getByRole("link", {
-      name: "Host a display",
-    }),
+    page
+      .locator("article")
+      .getByRole("link", { name: "Bring a LEGO exhibit to your library or event", exact: true }),
   ).toBeVisible();
 
   const nextShow = await page
@@ -69,13 +80,14 @@ test("visitors can find a show, its history, and booking details", async ({ page
   const nextShowUrl = nextShow ? new URL(nextShow, page.url()).href : null;
   await page.getByRole("link", { name: "Find a show" }).click();
   await expect(page.getByRole("heading", { name: "Visit", level: 1 })).toBeVisible();
-  const showNavigation = page.getByRole("navigation", { name: "Show navigation" });
-  await expect(showNavigation.getByRole("link")).toHaveText(showLinks);
-  await expect(
-    page
-      .getByRole("navigation", { name: "Primary navigation" })
-      .getByRole("link", { name: "Visit" }),
-  ).toHaveAttribute("aria-current", "page");
+  await expect(page.getByRole("navigation", { name: "Show navigation" })).toHaveCount(0);
+  await expect(page.getByRole("navigation", { name: "Breadcrumbs" }).getByRole("link")).toHaveText([
+    "Home",
+    "Visit",
+  ]);
+  for (const name of [/^past shows$/i, /^library map$/i, /^show photos$/i]) {
+    await expect(page.locator("article").getByRole("link", { name, exact: true })).toBeVisible();
+  }
   if (nextShowUrl) {
     await expect(page.locator(".show-calendar")).toBeVisible();
     await page.locator(".show-list .show-card h3 a").first().click();
@@ -87,16 +99,6 @@ test("visitors can find a show, its history, and booking details", async ({ page
   }
 
   await page.goto("/shows/archive/");
-  await expect(
-    page.getByRole("navigation", { name: "Show navigation" }).getByRole("link", {
-      name: "Past shows",
-    }),
-  ).toHaveAttribute("aria-current", "page");
-  await expect(
-    page
-      .getByRole("navigation", { name: "Primary navigation" })
-      .getByRole("link", { name: "Visit" }),
-  ).toHaveAttribute("aria-current", "location");
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
   await expect(breadcrumbs.getByRole("link")).toHaveText(["Home", "Visit", "All shows"]);
   await expect(breadcrumbs.getByRole("link", { name: "All shows" })).toHaveAttribute(
@@ -121,19 +123,15 @@ test("visitors can find a show, its history, and booking details", async ({ page
   await expect(showBreadcrumbs.getByRole("link").nth(1)).toHaveText("Visit");
   await expect(showBreadcrumbs.getByRole("link").nth(2)).toHaveText("All shows");
   await expect(showBreadcrumbs.getByRole("link").last()).toHaveAttribute("aria-current", "page");
-  await expect(page.getByRole("navigation", { name: "Show navigation" })).toBeVisible();
-  await expect(
-    page
-      .getByRole("navigation", { name: "Primary navigation" })
-      .getByRole("link", { name: "Visit" }),
-  ).toHaveAttribute("aria-current", "location");
+  await expect(page.getByRole("button", { name: "Open navigation" })).toBeVisible();
 
   await page.goto("/book-us/");
-  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-  await expect(page.getByRole("link", { name: /Email the club/ })).toHaveAttribute(
-    "href",
-    /mailto:/,
-  );
+  await expect(
+    page.getByRole("heading", { name: "Bring a LEGO exhibit to your library or event", level: 1 }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Ask about booking an exhibit", exact: true }),
+  ).toHaveAttribute("href", "mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation");
 });
 
 test("the show archive remains useful without its sorting enhancement", async ({ browser }) => {
@@ -173,49 +171,65 @@ test("the compact header opens and closes site search from the keyboard", async 
   await expect(trigger).toBeFocused();
 });
 
-test("the compact drawer gives keyboard users access to the navigation sections", async ({
+test("the drawer gives keyboard users the same navigation at desktop and phone widths", async ({
   page,
 }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
+  const pageErrors: string[] = [];
+  page.on("pageerror", (error) => pageErrors.push(error.message));
 
-  await page.keyboard.press("Tab");
-  await expect(page.getByRole("link", { name: "Skip to content" })).toBeFocused();
-  await page.keyboard.press("Tab");
-  await expect(page.getByRole("link", { name: "NILBC Home", exact: true })).toBeFocused();
-  await page.keyboard.press("Tab");
-  const trigger = page.getByRole("button", { name: "Open navigation" });
-  await expect(trigger).toBeFocused();
-  await page.keyboard.press("Enter");
+  for (const width of [1180, 1440, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto("/");
 
-  const drawer = page.getByRole("dialog", { name: "Site navigation" });
-  await expect(drawer.getByRole("button", { name: "Close navigation" })).toBeFocused();
-  const visitPages = drawer.getByRole("button", { name: "Visit pages", exact: true });
-  await visitPages.focus();
-  await page.keyboard.press("Enter");
-  await expect(visitPages).toHaveAttribute("aria-expanded", "true");
-  for (const name of ["Home", ...primaryLinks]) {
-    await expect(drawer.getByRole("link", { name, exact: true })).toBeVisible();
+    await page.keyboard.press("Tab");
+    await expect(page.getByRole("link", { name: "Skip to content" })).toBeFocused();
+    await page.keyboard.press("Tab");
+    await expect(
+      page.getByRole("link", { name: "Northern Illinois Brick Club home", exact: true }),
+    ).toBeFocused();
+    await page.keyboard.press("Tab");
+    const trigger = page.getByRole("button", { name: "Open navigation" });
+    await expect(trigger).toBeFocused();
+    await page.keyboard.press("Enter");
+
+    const drawer = page.getByRole("dialog", { name: "Site navigation" });
+    const close = drawer.getByRole("button", { name: "Close navigation" });
+    await expect(close).toBeFocused();
+    for (const name of ["Home", ...primaryLinks, "About"]) {
+      await expect(drawer.getByRole("link", { name, exact: true })).toBeVisible();
+    }
+    const visitPages = drawer.getByRole("button", { name: "Visit pages", exact: true });
+    await visitPages.focus();
+    await page.keyboard.press("Enter");
+    await expect(visitPages).toHaveAttribute("aria-expanded", "true");
+    await page.keyboard.press("Tab");
+    await expect(drawer.getByRole("link", { name: "All shows" })).toBeFocused();
+    await expect(drawer.getByRole("link", { name: "Library show map" })).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(trigger).toBeFocused();
+    await expect(drawer).not.toBeVisible();
+
+    await page.keyboard.press("Enter");
+    await close.click();
+    await expect(trigger).toBeFocused();
+    await expect(trigger).toHaveAttribute("aria-expanded", "false");
+
+    await trigger.click();
+    await page.mouse.click(width - 8, 200);
+    await expect(drawer).not.toBeVisible();
+    await expect(trigger).toBeFocused();
+
+    await trigger.click();
+    await drawer.getByRole("link", { name: "For libraries & venues", exact: true }).click();
+    await expect(page).toHaveURL(/\/book-us\/$/);
+    await expect(
+      page.getByRole("heading", {
+        name: "Bring a LEGO exhibit to your library or event",
+        level: 1,
+      }),
+    ).toBeVisible();
+    expect(pageErrors).toEqual([]);
   }
-  await page.keyboard.press("Tab");
-  await expect(drawer.getByRole("link", { name: "All shows" })).toBeFocused();
-  await page.keyboard.press("Escape");
-  await expect(trigger).toBeFocused();
-  await expect(drawer).toHaveCount(0);
-
-  await page.keyboard.press("Enter");
-  await expect(page.getByRole("dialog", { name: "Site navigation" })).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(trigger).toBeFocused();
-
-  await page.goto("/book-us/");
-  const bookingTrigger = page.getByRole("button", { name: "Open navigation" });
-  await bookingTrigger.click();
-  await expect(
-    page
-      .getByRole("dialog", { name: "Site navigation" })
-      .getByRole("link", { name: "Host a display", exact: true }),
-  ).toBeVisible();
 });
 
 test("the Material path, footer, and menu routes remain available", async ({ page }) => {
