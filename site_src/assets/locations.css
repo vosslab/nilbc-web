@@ -83,7 +83,7 @@
 .library-map__graphic > svg {
   display: block;
   inline-size: 100%;
-  max-inline-size: 35rem;
+  max-inline-size: 31rem;
   block-size: auto;
   margin-inline: auto;
   border: 1px solid var(--nilbc-rule);

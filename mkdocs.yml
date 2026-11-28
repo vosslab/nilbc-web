@@ -60,6 +60,7 @@ hooks:
   - site_hooks/shows.py
   - site_hooks/news.py
   - site_hooks/glossary.py
+  - site_hooks/library_map.py
 
 markdown_extensions:
   - attr_list

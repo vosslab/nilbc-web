@@ -33,7 +33,7 @@ dating back to the club's first public event in March 2002.
   and the local preview reloads after data edits. Independent checks preserved the coverage,
   verified the generated links and confirmed the strict build works offline.
 - Early records use contemporary club or organizer evidence and link to it where available.
-  The [first display](https://news.lugnet.com/trains/org/niltc/?n=20) was March 2–3, 2002.
+  The [first display](https://news.lugnet.com/trains/org/niltc/?n=20) was March 2-3, 2002.
   Bensenville uses the [library's calendar](https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017).
 - A final-drawing marker or independent confirmation is required for a public diagram. Keep
   source PDFs and revision notes private. Draw eligible diagrams as final revisions are verified.

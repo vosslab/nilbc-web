@@ -8,13 +8,16 @@ import json
 import math
 from pathlib import Path
 import re
-from typing import TYPE_CHECKING
-
 import yaml
+from mkdocs.config.defaults import MkDocsConfig
+from mkdocs.structure.files import Files
+from mkdocs.structure.pages import Page
 
-
-if TYPE_CHECKING:
-	from shows import Show
+if __package__ == "site_hooks":
+	from site_hooks.shows import Show, _today, catalog
+else:
+	# MkDocs adds the hook directory to the import path while loading it.
+	from shows import Show, _today, catalog
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,17 +25,24 @@ LOCATION_DIRECTORY = ROOT / "data" / "locations"
 COUNTIES_PATH = LOCATION_DIRECTORY / "chicagoland_counties.json"
 MUNICIPALITIES_PATH = LOCATION_DIRECTORY / "municipalities.yml"
 LIBRARY_TOWNS_PATH = LOCATION_DIRECTORY / "library_towns.yml"
+MARKER = "<!-- library-show-map -->"
 
 MAP_WIDTH = 620
 MAP_HEIGHT = 650
 MAP_PADDING = 42
 LAKE_WIDTH = 100
 
-# Catalog city names that intentionally differ from the Census municipality labels.
-MUNICIPALITY_ALIASES = {
-	"Elk Grove": "Elk Grove Village",
-	"Mt. Prospect": "Mount Prospect",
-}
+# Keep the two county labels in the densest part of the map clear of town markers.
+COUNTY_LABEL_LOCATIONS = {"Cook": (-87.70, 41.84), "DuPage": (-88.16, 41.73)}
+
+
+def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Files) -> str:
+	"""Place the map only on the library history page."""
+	if page.file.src_uri != "shows/library-map.md":
+		return markdown
+	if markdown.count(MARKER) != 1:
+		raise ValueError(f"shows/library-map.md must contain one {MARKER} marker")
+	return markdown.replace(MARKER, render_library_map(catalog(), _today()))
 
 
 def render_library_map(shows: list[Show], today: date) -> str:
@@ -44,7 +54,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 	if not towns:
 		html = (
 			'<section class="library-map library-map__empty" aria-labelledby="library-map-heading">'
-		'<h2 id="library-map-heading">Past library hosts</h2>'
+		'<h2 class="visually-hidden" id="library-map-heading">Past library hosts</h2>'
 			"<p>Completed library shows will appear here as the catalog is mapped.</p>"
 			"</section>"
 		)
@@ -66,7 +76,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'<desc id="library-map-svg-description">County outlines and numbered links identify '
 		"communities where the club has displayed at a library. Lake Michigan is east of the map.</desc>"
 		f'<rect class="library-map__water" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
-		f'<text class="library-map__water-label" x="{MAP_WIDTH - LAKE_WIDTH / 2:.1f}" '
+		f'<text class="library-map__water-label" x="{MAP_WIDTH - LAKE_WIDTH + 10:.1f}" '
 		f'y="{MAP_PADDING + 28}" text-anchor="middle">Lake Michigan</text>'
 		f"{county_svg}{marker_svg}"
 		"</svg>"
@@ -157,7 +167,7 @@ def _library_towns(
 			city = show.venue.get("city")
 			if not isinstance(city, str):
 				continue
-			municipality = MUNICIPALITY_ALIASES.get(city, city)
+			municipality = city
 		if municipality not in municipalities:
 			continue
 		by_venue = towns.setdefault(municipality, {})
@@ -218,7 +228,11 @@ def _county_svg(counties: list[dict], projection: dict[str, float]) -> str:
 	parts = []
 	for county in counties:
 		paths = "".join(_ring_path(ring, projection) for ring in county["polygons"])
-		label_x, label_y = _county_label_position(county["polygons"], projection)
+		label_position = COUNTY_LABEL_LOCATIONS.get(county["name"])
+		if label_position is None:
+			label_x, label_y = _county_label_position(county["polygons"], projection)
+		else:
+			label_x, label_y = _point(*label_position, projection)
 		name = escape(county["name"])
 		parts.append(
 			f'<g class="library-map__county-group"><title>{name} County</title>'

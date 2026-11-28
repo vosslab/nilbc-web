@@ -7,8 +7,8 @@ hide:
 
 # Library show map
 
-See where we've brought a display in Chicagoland. Each pin marks a town with a recorded past
-library show. Select a pin or browse the town list to find the host library and show dates.
+Select a town on the map or in the list to find the libraries and shows we've recorded in
+Chicagoland.
 
 <!-- library-show-map -->
 

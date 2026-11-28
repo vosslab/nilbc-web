@@ -59,16 +59,16 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   expect(new URL(page.url()).search).toBe("");
   expect(indexRequests).toBe(1);
 
+  await page.getByRole("button", { name: "Show all upcoming shows" }).click();
+  await expect(status).toHaveText("Showing all upcoming shows.");
+  await expect(input).toBeFocused();
+
   await input.fill("99999");
   await page.getByRole("button", { name: "Find nearby shows" }).click();
   await expect(status).toHaveText(/ZIP code 99999 is not in the local location data/);
   await expect(cards).toHaveCount(3);
   for (const card of await cards.all()) await expect(card).toBeVisible();
   expect(indexRequests).toBe(1);
-
-  await page.getByRole("button", { name: "Show all upcoming shows" }).click();
-  await expect(status).toHaveText("Showing all upcoming shows.");
-  await expect(input).toBeFocused();
 
   await page.unroute("**/fixtures/zip-centroids.csv");
   await page.route("**/fixtures/zip-centroids.csv", (route) => route.fulfill({ status: 503 }));

@@ -15,13 +15,6 @@ from mkdocs.config.defaults import MkDocsConfig
 from mkdocs.structure.files import File, Files
 from mkdocs.structure.pages import Page
 
-if __package__ == "site_hooks":
-	from .library_map import render_library_map
-else:
-	# MkDocs adds the hook directory to the import path while loading it.
-	from library_map import render_library_map
-
-
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG_PATH = ROOT / "data" / "shows.yml"
 MEDIA_PATH = ROOT / "data" / "show_media.yml"
@@ -387,13 +380,11 @@ def on_files(files: Files, config: MkDocsConfig) -> Files:
 
 def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Files) -> str:
 	"""Replace data markers in authored pages with catalog-derived HTML."""
-	if page.file.src_uri not in ("index.md", "shows/index.md", "shows/archive.md", "shows/library-map.md"):
+	if page.file.src_uri not in ("index.md", "shows/index.md", "shows/archive.md"):
 		return markdown
 	shows = catalog()
 	if page.file.src_uri == "index.md":
 		return markdown.replace("<!-- next-show -->", _next_show_html(shows) + _calendar_html(shows))
 	if page.file.src_uri == "shows/index.md":
 		return markdown.replace("<!-- upcoming-shows -->", _upcoming_html(shows))
-	if page.file.src_uri == "shows/library-map.md":
-		return markdown.replace("<!-- library-show-map -->", render_library_map(shows, _today()))
 	return markdown.replace("<!-- show-archive -->", _archive_html(shows))
