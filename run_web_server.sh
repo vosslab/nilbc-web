@@ -49,18 +49,6 @@ cleanup() {
 # HUP covers the tool-shell-termination case.
 trap cleanup EXIT INT TERM HUP
 
-# Auto-install dependencies on missing node_modules.
-if [ ! -d node_modules ]; then
-	if [ -f devel/setup_typescript.sh ]; then
-		echo "node_modules missing. Running devel/setup_typescript.sh ..." >&2
-		bash devel/setup_typescript.sh
-	else
-		echo "node_modules missing and devel/setup_typescript.sh not found." >&2
-		echo "Install dependencies (npm install) or restore the setup script." >&2
-		exit 1
-	fi
-fi
-
 # Random port per session: each port is its own browser origin, so the
 # cache is effectively invalidated every run. PORT env var overrides.
 PORT="${PORT:-$((8000 + RANDOM % 1000))}"

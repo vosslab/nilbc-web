@@ -8,3 +8,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 [PROPAGATED HEADER - ENTRIES BELOW ARE YOURS]
 <!-- VENDORED HEADER: END -->
 
+- Keep the Pages template at the repository root for my manual setup. Give it the
+  build, artifact upload, and deployment steps. Run the release gates locally.
+- Phrase agent instructions as actions to take. Omit tools and actions outside
+  the task so the guidance stays focused.
+- Keep site records such as shows, press coverage, and social accounts in `data/`.
+  Generate the corresponding site content from those files at build time.

@@ -8,35 +8,37 @@ which owns local TypeScript maintenance.
 
 ## Build and upload with Pages
 
-Run release verification locally before pushing. Pages installs the committed dependencies,
-builds the site, uploads the artifact, and publishes it after the upload succeeds.
+Run release verification locally before pushing. Once the repository owner activates the
+workflow, Pages installs the site's dependencies, builds the site, uploads the artifact,
+and publishes it after the upload succeeds.
 
-- Use `./update_dependencies.sh` for local dependency refresh and audit. Complete the project's
+- Use the project's dependency refresh process. Complete the project's
   local release checks for types, lint, relevant test suites, and the production build before
   pushing to GitHub.
-- For the standard Pages seed, run `./check_codebase.sh` and `./build_github_pages.sh` locally.
+- For the standard Node Pages seed, run `./check_codebase.sh` locally.
+  Run `./build_github_pages.sh` for the published site.
   Run `./run_playwright_tests.sh` when the project has browser tests.
-- Commit the reviewed `package.json` and `package-lock.json` together.
-- The Pages workflow runs `npm ci --no-audit`, then
-  `./build_github_pages.sh`, then uploads `dist/` and deploys it.
-- `build_github_pages.sh` bundles the site and checks the required build inputs and outputs.
-  Keep release checks in the local verifier so publishing depends on the build and artifact.
+- For a Node build, commit the reviewed `package.json` and `package-lock.json` together
+  and run `npm ci --no-audit` in the workflow. For MkDocs, install the committed Python
+  requirements in the workflow.
+- Run `./build_github_pages.sh`, upload `dist/`, and deploy the uploaded artifact.
+- Keep the workflow gates limited to installing dependencies, building the site,
+  and producing the required artifact. Run tests, lint, and strict content validation locally.
 
-The workflow uses an explicit Node major validated by local maintenance. Update
-that value only after validating the newer major locally.
+Choose the workflow runtime for the project's build tools. Verify a runtime change
+with the production build and the relevant local checks.
 
-## Activate workflow seeds
+## Set up Pages manually
 
-The repository receives `deploy-pages.yml` at its root so propagation never overwrites
-an active workflow. To activate it, move it to:
+Keep the inactive `deploy-pages.yml` template at the repository root during site work.
+Prepare it for the site's build and leave activation to the repository owner.
 
-```text
-.github/workflows/deploy-pages.yml
-```
+1. In the repository's Pages settings, select **GitHub Actions** as the publishing source.
+2. Add the reviewed template at `.github/workflows/deploy-pages.yml`.
+3. Push the workflow to the default branch, then check the deployment and open the public URL.
 
-Keep custom workflows when they need a different build or artifact path. Update
-the equivalent install, build, upload, and deploy steps instead of replacing a
-working custom workflow.
+When the repository already has an active workflow, use its existing setup for intentional
+deployment changes. Adapt its install, build, upload, and deploy steps to the site's build.
 
 Leave GitHub's defaults and the repository's existing Dependabot setup unchanged;
 this template does not provide or recommend a replacement configuration.
@@ -44,6 +46,6 @@ this template does not provide or recommend a replacement configuration.
 ## Build contract
 
 `build_github_pages.sh` writes the complete publishable site to `dist/`. It must
-use installed local tools, verify its required source files, and leave
-`dist/index.html`, `dist/main.js`, and `dist/.nojekyll` ready for the Pages
-artifact action.
+use installed local tools, verify the site's required output, and leave
+`dist/index.html` ready for the Pages artifact action. The standard Node seed also
+checks its `dist/main.js` entry point. MkDocs emits its own pages and assets.

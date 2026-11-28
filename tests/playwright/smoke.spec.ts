@@ -1,0 +1,84 @@
+import { expect, test } from "@playwright/test";
+
+test("the 16:10 homepage first viewport includes every member-world card", async ({ browser }) => {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  const page = await context.newPage();
+  await page.goto("/");
+
+  const cards = page.locator(".home-photo");
+  await expect(cards).toHaveCount(3);
+  for (const card of await cards.all()) {
+    await expect(card).toBeVisible();
+    const bounds = await card.boundingBox();
+    expect(bounds).not.toBeNull();
+    expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(800);
+  }
+  await context.close();
+});
+
+test("visitors can find a show, its history, and booking details", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading", { name: "Many interests. One club." })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Book a display" })).toBeVisible();
+
+  await page.getByRole("link", { name: "Find a show" }).click();
+  await expect(page.getByRole("heading", { name: "Upcoming shows" })).toBeVisible();
+
+  await page.goto("/shows/archive/");
+  const archive = page.getByRole("table", { name: /Every documented past club show/ });
+  await expect(archive).toBeVisible();
+  expect(await archive.locator("tbody tr").count()).toBeGreaterThan(1);
+
+  const venueButton = archive.getByRole("button", { name: "Venue", exact: true });
+  await venueButton.focus();
+  await page.keyboard.press("Enter");
+  await expect(venueButton.locator("xpath=ancestor::th")).toHaveAttribute("aria-sort", "ascending");
+  await expect(page.getByRole("status")).toContainText("Sorted by Venue, ascending");
+
+  const firstShow = archive.locator("tbody th a").first();
+  await firstShow.click();
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+
+  await page.goto("/book-us/");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Email the club/ })).toHaveAttribute(
+    "href",
+    /mailto:/,
+  );
+});
+
+test("the show archive remains useful without its sorting enhancement", async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage();
+  await page.goto("/shows/archive/");
+  await expect(page.getByRole("table", { name: /Every documented past club show/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Venue", exact: true })).toHaveCount(0);
+  await expect(page.locator("tbody th a").first()).toHaveAttribute("href", /\.\.\/.+\//);
+  await context.close();
+});
+
+test("the archive sorts recorded figures before missing figures in either direction", async ({
+  page,
+}) => {
+  await page.goto("/shows/archive/");
+  const table = page.getByRole("table", { name: /Every documented past club show/ });
+  const members = table.getByRole("button", { name: "Members exhibiting" });
+  await expect(members).toBeVisible();
+
+  await table.evaluate((element: HTMLTableElement) => {
+    const body = element.tBodies[0]!;
+    const sample = [...body.rows].slice(0, 3);
+    body.replaceChildren(...sample);
+    for (const [index, value] of ["10", "2", ""].entries()) {
+      const cell = sample[index]!.cells[5]!;
+      cell.dataset.sortValue = value;
+      cell.textContent = value || "Unrecorded";
+    }
+  });
+
+  const figures = table.locator("tbody tr > td:nth-child(6)");
+  await members.click();
+  await expect(figures).toHaveText(["2", "10", "Unrecorded"]);
+  await members.click();
+  await expect(figures).toHaveText(["10", "2", "Unrecorded"]);
+});

@@ -1,0 +1,44 @@
+2026-10-17-northbrook_public_library:
+  title: Northbrook Public Library
+  description: City corners and rolling stock beside the tracks.
+  images:
+    - path: assets/images/shows/2026-10-17-northbrook_public_library/photos/northbrook_street_2026_thumb.webp
+      alt: A brick-built Japanese bookshop beside flower stands and elevated track.
+      caption: Japanese bookshop.
+2026-09-12-ela_area_public_library:
+  title: Ela Area Public Library
+  description: Castle scenes, trains, and spacecraft.
+  images:
+    - path: assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_castle_2026_thumb.webp
+      alt: A blue-roofed hall beside gray castle battlements and a livestock yard.
+      caption: Castle courtyard.
+    - path: assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_locomotive_2026_thumb.webp
+      alt: A red brick-built Canadian Pacific locomotive on display track.
+      caption: Canadian Pacific 7309.
+    - path: assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_spacecraft_2026_thumb.webp
+      alt: White, red, and black brick-built spacecraft on display stands.
+      caption: Space fleet.
+2026-05-algonquin_public_library:
+  title: Algonquin Area Public Library
+  description: A colorful line-up of animal builds.
+  images:
+    - path: assets/images/shows/2026-05-algonquin_public_library/photos/algonquin_animals_2026_thumb.webp
+      alt: Colorful brick-built animals in a woodland display.
+      caption: Animal line-up.
+2025-10-oswego_public_library_oswego_campus:
+  title: Oswego Public Library
+  description: Castles and fantasy scenes.
+  images:
+    - path: assets/images/shows/2025-10-oswego_public_library_oswego_campus/photos/oswego_fortress_2025_thumb.webp
+      alt: A gray brick-built fortress with towers, trees, and a drawbridge.
+      caption: Fortress.
+2025-09-barrington_area_library:
+  title: Barrington Area Library
+  description: Freight, harbor, and aircraft scenes.
+  images:
+    - path: assets/images/shows/2025-09-barrington_area_library/photos/barrington_harbor_2025_thumb.webp
+      alt: A busy brick-built harbor with boats, cranes, and containers.
+      caption: Harbor.
+    - path: assets/images/shows/2025-09-barrington_area_library/photos/barrington_yard_2025_thumb.webp
+      alt: A wide brick-built freight yard with trains, cranes, and containers.
+      caption: Freight yard.

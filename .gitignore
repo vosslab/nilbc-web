@@ -15,4 +15,7 @@ _temp*.?*
 # -------------------- LOCAL REPOSITORY RULES --------------------
 # ADD YOUR CUSTOM IGNORES BELOW
 # Propagation preserves this section.
-# Template-only ignores.
+/dist/
+/.venv/
+/test-results/
+__pycache__/

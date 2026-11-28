@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Verified show layout template
+
+  Copy this file only after a retained source identifies a drawing as the final
+  revision. Save the resulting public asset as:
+  site_src/assets/images/shows/<event-id>/layout.svg
+
+  Replace every generic dimension, label, and route in this example. Do not
+  include names, table IDs, contact details, access routes, or other private
+  planning notes. The public page should label the finished asset &#8220;Display
+  plan&#8221; unless the installed arrangement has been independently confirmed.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="layout-title layout-description">
+  <title id="layout-title">Editable display plan template</title>
+  <desc id="layout-description">A generic room outline containing an illustrative display footprint and a double-rail route. It is a coordinate example, not a plan for any real show.</desc>
+
+  <defs>
+    <style>
+      .room { fill: #f7f3ea; stroke: #24323d; stroke-width: 8; }
+      .display { fill: #e6d4ac; stroke: #7c4e22; stroke-width: 6; }
+      .rail-bed { fill: none; stroke: #374650; stroke-linecap: round; stroke-linejoin: round; stroke-width: 28; }
+      .rail { fill: none; stroke: #f7f3ea; stroke-linecap: round; stroke-linejoin: round; stroke-width: 5; }
+      .label { fill: #24323d; font-family: system-ui, sans-serif; font-size: 28px; font-weight: 700; }
+      .note { fill: #53636c; font-family: system-ui, sans-serif; font-size: 20px; }
+    </style>
+  </defs>
+
+  <!-- Replace this group with the verified public room boundary. -->
+  <g id="room-boundary" aria-label="Room boundary">
+    <rect class="room" x="70" y="70" width="1060" height="620" rx="18" />
+    <text class="label" x="110" y="128">Generic room outline</text>
+  </g>
+
+  <!-- Replace this group with a simplified verified display footprint. -->
+  <g id="display-footprint" aria-label="Display footprint">
+    <rect class="display" x="230" y="195" width="740" height="345" rx="14" />
+    <text class="label" x="275" y="258">Illustrative display footprint</text>
+    <text class="note" x="275" y="294">Replace labels and dimensions after verification.</text>
+  </g>
+
+  <!-- Replace this illustrative route with the final drawing's visible topology. -->
+  <g id="double-rail-route" aria-label="Illustrative double rail route">
+    <path class="rail-bed" d="M 385 410 H 815 C 875 410 875 325 815 325 H 385 C 325 325 325 470 385 470 H 815" />
+    <path class="rail" d="M 385 401 H 815 C 851 401 851 334 815 334 H 385 C 349 334 349 461 385 461 H 815" />
+    <path class="rail" d="M 385 419 H 815 C 899 419 899 316 815 316 H 385 C 301 316 301 479 385 479 H 815" />
+  </g>
+
+  <g id="template-notes" aria-label="Template notes">
+    <text class="note" x="110" y="645">Template only &#8212; not a real show layout.</text>
+  </g>
+</svg>

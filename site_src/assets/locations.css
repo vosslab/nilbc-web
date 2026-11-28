@@ -1,0 +1,149 @@
+.md-typeset .nearby-shows {
+  background: var(--nilbc-surface);
+  border: 1px solid var(--nilbc-rule);
+  border-radius: var(--nilbc-radius);
+  margin-block: 1rem;
+  padding: clamp(.7rem, 3vw, 1.25rem);
+}
+
+.md-typeset .nearby-shows h2 { margin-block: 0 .4rem; }
+.md-typeset .nearby-shows p { margin-block: .4rem .8rem; }
+.nearby-shows__label { display: block; font-weight: 700; margin-block-end: .3rem; }
+
+.nearby-shows__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem;
+}
+
+.nearby-shows__input,
+.nearby-shows__submit,
+.nearby-shows__clear {
+  min-block-size: 2.25rem;
+  max-inline-size: 100%;
+  padding: .3rem .65rem;
+  border: 1px solid var(--nilbc-muted);
+  border-radius: var(--nilbc-radius);
+  font: inherit;
+}
+
+.nearby-shows__input {
+  inline-size: 6.5rem;
+  background: var(--nilbc-paper);
+  color: var(--nilbc-ink);
+}
+
+.nearby-shows__submit {
+  border-color: var(--nilbc-blue-deep);
+  background: var(--nilbc-blue-deep);
+  color: var(--nilbc-paper);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nearby-shows__clear {
+  color: var(--nilbc-blue-deep);
+  background: var(--nilbc-paper);
+  cursor: pointer;
+}
+
+.nearby-shows__controls :focus-visible {
+  outline: 2px solid var(--nilbc-ink);
+  outline-offset: 2px;
+}
+
+.md-typeset .nearby-shows__status { margin-block: .65rem 0; font-weight: 650; }
+.md-typeset .nearby-shows__status:empty { margin: 0; }
+.md-typeset .nearby-shows__distance { color: var(--nilbc-blue-deep); font-weight: 700; }
+.show-card[hidden], .nearby-shows[hidden], .nearby-shows__clear[hidden] { display: none; }
+
+.md-typeset .library-map {
+  --map-water: #dceff5;
+  --map-land: #fcfbf3;
+  --map-line: #63808d;
+  --map-label: #314857;
+  margin: 1rem 0 1.3rem;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .library-map {
+  --map-water: #172f40;
+  --map-land: #263843;
+  --map-line: #8cabb9;
+  --map-label: #daecf4;
+}
+
+.md-typeset .library-map__graphic {
+  display: block;
+  inline-size: 100%;
+  margin: 0;
+  text-align: start;
+}
+
+.library-map__graphic > svg {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: 35rem;
+  block-size: auto;
+  margin-inline: auto;
+  border: 1px solid var(--nilbc-rule);
+  border-radius: var(--nilbc-radius);
+  background: var(--map-water);
+}
+
+.library-map__water { fill: var(--map-water); }
+.library-map__county { fill: var(--map-land); stroke: var(--map-line); stroke-width: 1.25; }
+
+.library-map__county-label,
+.library-map__water-label {
+  fill: var(--map-label);
+  font-size: 16px;
+  font-weight: 650;
+  pointer-events: none;
+}
+
+.library-map__water-label { font-style: italic; }
+.library-map__marker-pin { fill: var(--nilbc-blue-deep); stroke: var(--nilbc-paper); stroke-width: 1; }
+.library-map__marker-leader { stroke: var(--nilbc-blue-deep); stroke-width: 1; }
+.library-map__marker-pin, .library-map__marker-leader { pointer-events: none; }
+.library-map__marker-label-background { fill: var(--nilbc-blue-deep); stroke: var(--nilbc-paper); stroke-width: 1.8; }
+.library-map__marker-label { fill: var(--nilbc-paper); font-size: 13px; font-weight: 800; pointer-events: none; }
+
+.library-map__marker:is(:hover, :focus-visible) .library-map__marker-label-background {
+  fill: var(--nilbc-ink);
+  stroke: var(--nilbc-gold);
+  stroke-width: 3;
+}
+
+.md-typeset .library-map__graphic figcaption {
+  max-inline-size: none;
+  margin-inline: 0;
+  font-style: normal;
+}
+
+.md-typeset .library-map__legend-title { font-weight: 700; margin-block: .75rem .35rem; }
+.md-typeset .library-map__legend { columns: 8rem; column-gap: 1.15rem; margin-block: 0 .7rem; }
+.library-map__legend li { break-inside: avoid; }
+.library-map__legend a { display: inline-block; padding-block: .16rem; }
+
+.library-map__directory {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .8rem;
+  align-items: start;
+}
+
+.library-map__directory > h2 { grid-column: 1 / -1; }
+
+.library-map__town {
+  border: 1px solid var(--nilbc-rule);
+  border-radius: var(--nilbc-radius);
+  padding: .7rem .85rem;
+  scroll-margin-block-start: 4rem;
+}
+
+.library-map__town:target { border-color: var(--nilbc-blue-deep); background: var(--nilbc-surface); }
+.md-typeset .library-map__town h3 { margin-block: 0 .35rem; }
+.md-typeset .library-map__town h4 { margin-block: .45rem .2rem; }
+.md-typeset .library-map__shows { margin-block: .3rem 0; }
+.library-map__show-date { color: var(--nilbc-muted); }
