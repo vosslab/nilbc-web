@@ -4,6 +4,8 @@
 
 - Build the Version E club site with NILBC branding, a next-show calendar, a unified show archive
   and individual show pages, news, member builds, and a host inquiry page.
+- Add the confirmed 2027 Brickworld Chicago weekend and the 2027&ndash;2028 planned shows, with
+  individual pages and month-only dates where needed.
 - Organize public images by brand, club, and show. Add support for public SVG diagrams from
   verified final show drawings.
 - Add public Member resources and a media contact, document audience routes, and link to the
@@ -35,6 +37,14 @@
 - Reserve space for show photos in Builds, Book Us, and the gallery, and defer offscreen photos.
 - Prioritize the measured desktop homepage image and make the narrow-screen search trigger
   operable by keyboard.
+- Invite potential members to ask about quarterly meetings in the Schaumburg area or meet the
+  club at a public show.
+- Redraw Matchstick's favicon with a bolder face and outline for small light and dark browser tabs.
+- Make the compact navigation and its sections operable by keyboard. Keep focus out of the closed
+  navigation and search panels and return it to the menu button when the drawer closes.
+- Serve a smaller homepage train photo when it fits the card and defer the hidden mascot image on
+  phones.
+- Link from the Builds page to membership information.
 
 ### Developer Tests and Notes
 

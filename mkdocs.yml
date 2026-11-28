@@ -16,7 +16,7 @@ theme:
   custom_dir: overrides
   language: en
   logo: assets/images/brand/logo.webp
-  favicon: assets/images/brand/favicon.png
+  favicon: assets/images/brand/matchstick-favicon.png
   font: false
   features:
     - navigation.sections
@@ -72,6 +72,8 @@ extra_css:
   - assets/locations.css
 
 extra_javascript:
+  - path: assets/theme_navigation.js
+    defer: true
   - path: assets/theme_search.js
     defer: true
   - path: assets/archive.js

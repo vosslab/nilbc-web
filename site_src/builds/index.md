@@ -37,4 +37,6 @@ Starships, favorite stories, and imaginary worlds are part of the club too.
 
 The [show gallery](../shows/gallery.md) follows these worlds back to the exhibitions where they appeared.
 
+[Join the club](../join/index.md) to build and exhibit with other members.
+
 Building for a shared display? See the [member resources](../members/index.md) for display standards and track planning.

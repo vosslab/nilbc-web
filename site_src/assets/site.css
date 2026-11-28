@@ -39,9 +39,40 @@ body, .md-typeset {
 }
 
 .md-footer-meta { --md-footer-fg-color--lighter: rgb(255 255 255 / .65); }
-.md-header__button.site-search-trigger:focus-visible { outline: 2px solid currentColor; }
+.md-header__button:is(.site-search-trigger, .site-drawer-trigger):focus-visible { outline: 2px solid currentColor; }
 /* Material switches from its compact trigger to the search field at 60em. */
 @media (width >= 60em) { .md-header__button.site-search-trigger { display: none; } }
+
+.md-header__button.site-drawer-trigger,
+.md-sidebar--primary :is(.site-drawer-close, .site-nav-section) { display: none; }
+
+/* At Material's sidebar breakpoint, the same navigation becomes a drawer. */
+@media (width < 76.25em) {
+  .md-header__button.site-drawer-trigger { display: block; }
+  .md-sidebar--primary .site-nav-section { display: flex; inline-size: 100%; text-align: start; }
+  .md-sidebar--primary .site-nav-section.md-nav__title { color: var(--nilbc-ink); }
+  .md-sidebar--primary .site-nav-section + label { display: none; }
+  .md-sidebar--primary .md-nav__toggle:not(:checked) ~ .md-nav { visibility: hidden; }
+  .md-sidebar--primary .site-drawer-close {
+    position: absolute;
+    inset-block-start: .2rem;
+    inset-inline-end: .2rem;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    inline-size: 2.2rem;
+    block-size: 2.2rem;
+    border-radius: var(--nilbc-radius);
+    color: var(--nilbc-ink);
+    background: var(--nilbc-paper);
+    font-size: 1.35rem;
+  }
+  .md-sidebar--primary :is(.site-drawer-close, .site-nav-section) { cursor: pointer; }
+  .md-sidebar--primary :is(.site-drawer-close, .site-nav-section):focus-visible {
+    outline: 2px solid var(--nilbc-blue);
+    outline-offset: -2px;
+  }
+}
 
 .md-typeset .home {
   display: grid;

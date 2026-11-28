@@ -19,10 +19,11 @@ so update the source record instead of editing generated pages.
 
 ## Update a show
 
-Every public show has an event entry in [shows.yml](../data/shows.yml). Its `id`, `venue`,
-`start_date`, and `end_date` are required. Keep the stable ID after correcting a title or date.
-Use lowercase letters, numbers, underscores, and hyphens in an ID. Dates use quoted ISO format
-such as `'2027-02-06'`.
+Every public show has an event entry in [shows.yml](../data/shows.yml). Keep its `id` stable when
+you correct a title or date. Use lowercase letters, numbers, underscores, and hyphens in an ID.
+Use quoted ISO dates such as `'2027-02-06'` for the first and last days visitors can attend.
+For the usual weekend display, put Saturday in `start_date` and Sunday in `end_date`. Use the
+host's public dates for conventions.
 
 Start by finding an event with a similar venue and length. Add or update the venue under
 `venues:` before referring to it from `events:`. A venue normally includes its public name, city,
@@ -48,6 +49,12 @@ they come from a club record. The archive table shows a dash for unrecorded stat
 
 The homepage treats a show as current through its final day in America/Chicago. Set
 `status: cancelled` for a cancelled listing. Its existing detail URL stays available for reference.
+
+Use `status: tentative` for a show the club is planning. It appears under Planned shows with a
+detail page. Use `planned_month: '2028-11'` in place of `start_date` and `end_date` when you only
+know the month. When the dates and venue are ready for visitors, enter the exact dates, remove
+`planned_month`, and set `status: confirmed`. Confirmed dates feed the homepage and ZIP finder,
+and the show joins the archive after its final day.
 
 ### Typical show update
 

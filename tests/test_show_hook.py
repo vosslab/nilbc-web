@@ -1,6 +1,6 @@
 from datetime import date
 
-from site_hooks import shows
+from site_hooks import library_map, shows
 
 
 def test_catalog_creates_unique_public_show_pages() -> None:
@@ -53,3 +53,63 @@ def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object
 	assert 'role="status"' in html
 	assert "../2026-11-14-downers_grove_public_library/" in html
 	assert "2026-12-12-glenside_library" not in html
+
+
+def test_tentative_shows_stay_out_of_confirmed_public_views(monkeypatch: object) -> None:
+	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
+	confirmed_future = shows.Show(
+		"confirmed-future", "Confirmed future", "future-library",
+		{"name": "Future Library", "city": "Future Town", "type": "library"},
+		date(2026, 12, 12), date(2026, 12, 13), {},
+	)
+	tentative_future = shows.Show(
+		"tentative-future", "Tentative future", "tentative-library",
+		{"name": "Tentative Library", "city": "Tentative Town", "type": "library"},
+		date(2026, 12, 19), date(2026, 12, 20), {"status": "tentative"},
+	)
+	confirmed_past = shows.Show(
+		"confirmed-past", "Confirmed past", "past-library",
+		{"name": "Past Library", "city": "Past Town", "type": "library"},
+		date(2026, 10, 10), date(2026, 10, 11), {},
+	)
+	tentative_past = shows.Show(
+		"tentative-past", "Tentative past", "tentative-past-library",
+		{"name": "Tentative Past Library", "city": "Tentative Town", "type": "library"},
+		date(2026, 10, 17), date(2026, 10, 18), {"status": "tentative"},
+	)
+	entries = [confirmed_future, tentative_future, confirmed_past, tentative_past]
+
+	assert shows.is_confirmed(confirmed_future)
+	assert not shows.is_confirmed(tentative_future)
+	assert "Confirmed future" in shows._next_show_html(entries)
+	assert "Tentative future" not in shows._next_show_html(entries)
+	assert shows._calendar_html(entries).count("show-calendar__day--show") == 2
+	assert "Confirmed past" in shows._archive_html(entries)
+	assert "Tentative past" not in shows._archive_html(entries)
+
+	towns = library_map._library_towns(
+		entries,
+		date(2026, 11, 28),
+		{"Past Town": (42.0, -88.0), "Tentative Town": (42.1, -88.1)},
+		{},
+	)
+	assert list(towns) == ["Past Town"]
+
+
+def test_month_only_planned_show_uses_month_precision(monkeypatch: object) -> None:
+	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
+	planned = shows.Show(
+		"tinley-park", "Tinley Park", "tinley-park-library",
+		{"name": "Tinley Park Library", "city": "Tinley Park", "type": "library"},
+		date(2028, 11, 1), date(2028, 11, 30),
+		{"status": "tentative", "planned_month": "2028-11"},
+	)
+
+	html = shows._upcoming_html([planned])
+
+	assert 'id="planned-shows"' in html
+	assert 'datetime="2028-11"' in html
+	assert "November 2028" in html
+	assert 'href="tinley-park/"' in html
+	assert 'class="show-card"' not in html
+	assert "Planned show. Check back for confirmed dates and visitor information." in shows._detail_markdown(planned)

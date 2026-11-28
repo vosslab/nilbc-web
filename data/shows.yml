@@ -26,7 +26,7 @@ venues:
     region: Lake County
   brickworld_chicago:
     name: Brickworld - Chicago
-    address: Renaissance Schaumburg Convention Center
+    address: Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive
     city: Schaumburg
     state: IL
     postal_code: '60173'
@@ -486,7 +486,108 @@ venues:
     city: Wheeling
     state: IL
     type: hotel
+  mid_america_center:
+    name: Mid-America Center
+    city: Council Bluffs
+    state: IA
+    type: convention
+  schaumburg_location_pending:
+    name: Schaumburg, IL
+  aurora_location_pending:
+    name: Aurora, IL
+  tinley_park_location_pending:
+    name: Tinley Park, IL
 events:
+- id: 2028-11-tinley_park
+  name: Tinley Park display
+  venue: tinley_park_location_pending
+  planned_month: '2028-11'
+  status: tentative
+- id: 2028-08-12-mount_prospect_public_library
+  venue: mount_prospect_public_library
+  start_date: '2028-08-12'
+  end_date: '2028-08-13'
+  status: tentative
+- id: 2028-06-17-brickworld_chicago
+  venue: brickworld_chicago
+  start_date: '2028-06-17'
+  end_date: '2028-06-18'
+  status: tentative
+- id: 2028-04-15-aurora
+  name: Aurora display
+  venue: aurora_location_pending
+  start_date: '2028-04-15'
+  end_date: '2028-04-16'
+  status: tentative
+- id: 2028-03-04-morton_arboretum
+  venue: morton_arboretum
+  start_date: '2028-03-04'
+  end_date: '2028-03-05'
+  status: tentative
+  notes: Check with the Arboretum for admission and visitor hours once the event is announced.
+- id: 2028-02-19-barrington_area_library
+  venue: barrington_area_library
+  start_date: '2028-02-19'
+  end_date: '2028-02-20'
+  status: tentative
+- id: 2028-01-15-schaumburg
+  name: Schaumburg display
+  venue: schaumburg_location_pending
+  start_date: '2028-01-15'
+  end_date: '2028-01-16'
+  status: tentative
+- id: 2027-12-04-ahml
+  venue: ahml
+  start_date: '2027-12-04'
+  end_date: '2027-12-05'
+  status: tentative
+- id: 2027-11-06-cary_area_library
+  venue: cary_area_library
+  start_date: '2027-11-06'
+  end_date: '2027-11-07'
+  status: tentative
+- id: 2027-10-02-poplar_creek_public_library
+  venue: poplar_creek_public_library
+  start_date: '2027-10-02'
+  end_date: '2027-10-03'
+  status: tentative
+- id: 2027-09-11-joliet_public_library
+  venue: joliet_public_library
+  start_date: '2027-09-11'
+  end_date: '2027-09-12'
+  status: tentative
+- id: 2027-06-19-brickworld_chicago
+  venue: brickworld_chicago
+  start_date: '2027-06-19'
+  end_date: '2027-06-20'
+  status: confirmed
+  hours: Saturday 9 a.m. to 4 p.m. and Sunday 10 a.m. to 3 p.m.
+  host_url: https://brickworld.com/convention/deadlines
+- id: 2027-05-15-elk_grove_village_public_library
+  venue: elk_grove_village_public_library
+  start_date: '2027-05-15'
+  end_date: '2027-05-16'
+  status: tentative
+- id: 2027-05-01-brick_days_omaha
+  name: Brick Days Omaha
+  venue: mid_america_center
+  start_date: '2027-05-01'
+  end_date: '2027-05-02'
+  status: tentative
+  hours: Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
+  notes: The organizer has announced the convention. The club's display is still planned.
+  host_url: https://www.brickdays.com/brick-days-omaha
+- id: 2027-04-03-huntley_area_public_library
+  venue: huntley_area_public_library
+  start_date: '2027-04-03'
+  end_date: '2027-04-04'
+  status: tentative
+- id: 2027-03-06-morton_arboretum
+  venue: morton_arboretum
+  start_date: '2027-03-06'
+  end_date: '2027-03-07'
+  status: tentative
+  notes: Check with the Arboretum for admission and visitor hours once the event is announced.
 - id: 2027-02-06-bensenville_community_public_library
   venue: bensenville_community_public_library
   start_date: '2027-02-06'
