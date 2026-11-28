@@ -12,9 +12,9 @@ breadcrumb_parent: shows/index.md
 
 ## Display plan
 
-The final drawing shows a perimeter loop with a corner yard.
+The final drawing shows a long double-track perimeter loop.
 
-![An elongated perimeter layout forms a rounded double-track loop, with a compact multi-track yard at its lower-left corner.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="388" loading="lazy" }
+![Two parallel tracks loop around a long rectangular display with rounded corners.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="388" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2024-02-morton_arboretum/layout.svg).
 

@@ -12,9 +12,9 @@ breadcrumb_parent: shows/index.md
 
 ## Display plan
 
-The final drawing shows a rectangular loop with an interior yard.
+The final drawing shows a two compact track loops.
 
-![A compact rectangular display wraps a double-track loop around an open center, with a three-track yard extending along the left side.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="558" loading="lazy" }
+![Two compact table arrangements each carry a rounded track loop.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="352" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg).
 

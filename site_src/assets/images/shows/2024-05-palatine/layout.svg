@@ -2,11 +2,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 421"
      role="img" aria-labelledby="layout-title layout-description">
   <title id="layout-title">Palatine Public Library display plan, May 2024</title>
-  <desc id="layout-description">A three-sided display wraps a broad double-track loop around an open center, anchored by a multi-track yard at the left end.</desc>
+  <desc id="layout-description">A broad double-track loop follows the outside edges of the display tables.</desc>
   <style>
     .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
     .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
-    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .track { fill: none; stroke: #12636a; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
     .table, .track { vector-effect: non-scaling-stroke; }
     .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
   </style>
@@ -21,13 +21,12 @@
     <g id="rail-routes">
       <path class="track" d="M229 295H670C689 295 702 309 702 328V475C702 501 687 518 666 518H234C215 518 203 503 203 484V328C203 309 215 295 229 295" />
       <path class="track" d="M237 303H665C681 303 694 316 694 334V470C694 492 681 509 662 509H239C222 509 211 495 211 478V334C211 316 222 303 237 303" />
-      <path class="track" d="M205 314V486H292V477" />
     </g>
   </g>
   <g id="legend" class="legend" transform="translate(0 379)">
     <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
     <text x="117" y="1">Display tables</text>
     <path class="track" d="M 407 -9 H 451" />
-    <text x="466" y="1">Rail routes</text>
+    <text x="466" y="1">Main track</text>
   </g>
 </svg>

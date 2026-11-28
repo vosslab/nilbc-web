@@ -12,9 +12,9 @@ Joliet
 
 ## Display plan
 
-The final drawing shows a perimeter loop with an inset rail lead.
+The final drawing shows a double-track perimeter loop.
 
-![A large rectangular double-track route wraps the north and east sides of the display, with a lower lead and a compact southwest yard connection.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="711" loading="lazy" }
+![Two tracks loop around display tables on four sides of an open center.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="711" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-05-joliet/layout.svg).
 

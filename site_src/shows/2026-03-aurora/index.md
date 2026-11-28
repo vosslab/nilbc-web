@@ -14,7 +14,7 @@ breadcrumb_parent: shows/index.md
 
 The final drawing shows a long straight run with a return at each end.
 
-![A long straight exhibition railway uses paired return loops at both ends and a central crossover junction.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="212" loading="lazy" }
+![A loop on the left connects to a long run along the tables and a return at the far end.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="212" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-03-aurora/layout.svg).
 

@@ -46,7 +46,7 @@ breadcrumb_parent: shows/index.md
 
 The final drawing shows a curved run with a compact return.
 
-![A hooked display follows a broad curved run before turning into a compact rounded return at one end.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="756" loading="lazy" }
+![A curved run connects the rounded return tracks at opposite ends of the display.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="756" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg).
 

@@ -2,11 +2,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 383"
      role="img" aria-labelledby="layout-title layout-description">
   <title id="layout-title">Brickworld - Chicago display plan, June 2024</title>
-  <desc id="layout-description">A broad rectangular railway loops around a central open area, with display islands along both long edges and a multi-track yard on one side.</desc>
+  <desc id="layout-description">A broad rectangular track loop passes several banks of display tables around an open center.</desc>
   <style>
     .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
     .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
-    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .track { fill: none; stroke: #12636a; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
     .table, .track { vector-effect: non-scaling-stroke; }
     .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
   </style>
@@ -26,15 +26,12 @@
     </g>
     <g id="rail-routes">
       <path class="track" d="M103 400H1035C1080 400 1110 430 1110 475V715C1110 755 1080 780 1030 780H185C130 780 103 750 103 705V450C103 420 118 400 145 400Z" />
-      <path class="track" d="M692 542H1050V555H692Z" />
-      <path class="track" d="M692 557H1050V570H692Z" />
-      <path class="track" d="M692 572H1050V585H692Z" />
     </g>
   </g>
   <g id="legend" class="legend" transform="translate(0 341)">
     <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
     <text x="117" y="1">Display tables</text>
     <path class="track" d="M 407 -9 H 451" />
-    <text x="466" y="1">Rail routes</text>
+    <text x="466" y="1">Main track</text>
   </g>
 </svg>

@@ -12,9 +12,9 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 ## Display plan
 
-The final drawing shows an open-center loop with a spur and yard.
+The final drawing shows a stepped open-center double-track loop.
 
-![A broad rounded double-track loop surrounds a stepped open-center exhibit, with a central spur, a lower-left yard, and a separate vertical display bank.](../../assets/images/shows/2025-06-brickworld/layout.svg){ width="720" height="403" loading="lazy" }
+![Two tracks follow a stepped table arrangement around a large open center, beside a separate bank of tables.](../../assets/images/shows/2025-06-brickworld/layout.svg){ width="720" height="403" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2025-06-brickworld/layout.svg).
 

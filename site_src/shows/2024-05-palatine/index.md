@@ -17,7 +17,7 @@ Palatine
 
 ## Display plan
 
-![A three-sided display wraps a broad double-track loop around an open center, anchored by a multi-track yard at the left end.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="421" loading="lazy" }
+![A broad double-track loop follows the outside edges of the display tables.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="421" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-05-palatine/layout.svg).
 

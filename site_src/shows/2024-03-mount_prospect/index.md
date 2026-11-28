@@ -23,7 +23,7 @@ more than 1,860 people visited over the weekend.
 
 ## Display plan
 
-![A wide rectangular display carries a rounded double-track loop around an open center, with a short branch near the upper-right return.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="381" loading="lazy" }
+![Two tracks loop around the edges of a wide rectangular display.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="381" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2024-03-mount_prospect/layout.svg).
 

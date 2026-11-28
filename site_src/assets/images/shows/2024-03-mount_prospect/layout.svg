@@ -2,11 +2,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 381"
      role="img" aria-labelledby="layout-title layout-description">
   <title id="layout-title">Mount Prospect Public Library display plan, March 2024</title>
-  <desc id="layout-description">A wide rectangular display carries a rounded double-track loop around an open center, with a short branch near the upper-right return.</desc>
+  <desc id="layout-description">Two tracks loop around the edges of a wide rectangular display.</desc>
   <style>
     .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
     .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
-    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .track { fill: none; stroke: #12636a; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
     .table, .track { vector-effect: non-scaling-stroke; }
     .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
   </style>
@@ -21,13 +21,12 @@
     <g id="rail-routes">
       <path class="track" d="M252 256H646C665 256 675 272 675 290V391C675 413 659 427 639 427H261C243 427 230 413 230 393V292C230 272 240 256 252 256" />
       <path class="track" d="M253 264H640C658 264 667 278 667 296V388C667 405 655 419 637 419H264C248 419 238 405 238 389V295C238 278 244 264 253 264" />
-      <path class="track" d="M577 257V321H669" />
     </g>
   </g>
   <g id="legend" class="legend" transform="translate(0 339)">
     <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
     <text x="117" y="1">Display tables</text>
     <path class="track" d="M 407 -9 H 451" />
-    <text x="466" y="1">Rail routes</text>
+    <text x="466" y="1">Main track</text>
   </g>
 </svg>

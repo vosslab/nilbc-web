@@ -12,7 +12,7 @@ Downers Grove
 
 The final drawing shows a split display with a rounded rectangular loop.
 
-![The display combines an upper railway scene with a larger rounded rectangular loop below and a small adjoining exhibit section.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="585" loading="lazy" }
+![A double-track loop circles the main table arrangement, with separate display tables alongside.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="585" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-11-downers_grove/layout.svg).
 

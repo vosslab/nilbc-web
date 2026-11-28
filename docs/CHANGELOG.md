@@ -25,6 +25,7 @@
 
 ### Behavior or Interface Changes
 
+- Simplify display plans to the table footprints and main track.
 - Correct the March 2024 Mount Prospect dates and add documented venues and layout styles to
   the past-show archive, including styles from the final display plans.
 - Use shorter month-based IDs for show pages and photos, and list both 2003 Day Out with

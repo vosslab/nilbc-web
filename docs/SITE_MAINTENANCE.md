@@ -198,8 +198,9 @@ the updated Markdown, catalog, and images together. Edit the rest of the show pa
 Use [layout_template.svg](../devel/layout_template.svg) to begin a display plan. For the exact
 event, use Roger's highest revision letter. If he posted that letter more than once, use the
 most recent upload. Keep the source PDFs and revision record in ignored local storage.
-Draw the display footprint and visible rail routes with a short legend. Label it **Display
-plan**, describe its shape and routes in the image alt text, and link the SVG for zooming.
+Draw the table footprints and main track with a short legend. Simplify each layout to the
+routes that carry trains around the display or between its sections. Label it **Display
+plan**, describe its shape and main routes in the image alt text, and link the SVG for zooming.
 Use an installed view or show report for any claim about how the show was set up.
 
 ## Update coverage and terms

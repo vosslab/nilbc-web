@@ -2,31 +2,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 756"
      role="img" aria-labelledby="layout-title layout-description">
   <title id="layout-title">Wheaton Public Library display plan, April 2026</title>
-  <desc id="layout-description">A hooked display follows a broad curved run before turning into a compact rounded return at one end.</desc>
+  <desc id="layout-description">A curved run connects the rounded return tracks at opposite ends of the display.</desc>
   <style>
     .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
     .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
-    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .track { fill: none; stroke: #12636a; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
     .table, .track { vector-effect: non-scaling-stroke; }
     .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
   </style>
   <rect id="frame" class="frame" x="1" y="1" width="718" height="754" rx="20" />
   <g id="plan" transform="translate(98.605 38) scale(0.76543) translate(-37.000 -218.000)">
     <g id="display-tables">
-      <path class="table" d="M37 840H248V1028H37Z" />
-      <path class="table" d="M198 615H260V841H198Z" />
-      <path class="table" d="M198 615V486Q198 424 260 373Q354 295 474 261Q584 230 720 218V311Q606 319 511 349Q390 387 332 447Q279 499 260 615Z" />
-      <path class="table" d="M588 218H720V312H588Z" />
+      <path class="table" d="M37 840H91V1001H172V840H252V1028H37Z" />
+      <path class="table" d="M198 690H252V840H198Z" />
+      <path class="table" d="M172 612H252V692H172Z" />
+      <path class="table" d="M201 610C209 543 238 478 278 426C321 370 385 316 450 287C485 270 527 261 563 256L563 310C530 315 495 325 466 338C403 367 347 412 306 466C273 509 254 561 246 612Z" />
+      <path class="table" d="M562 257H588V218H720V311H562Z" />
     </g>
     <g id="rail-routes">
-      <path class="track" d="M51 1006V870Q51 847 74 847H204Q228 847 228 823V644Q228 604 246 565Q284 485 357 420Q452 335 566 296Q628 276 665 230" />
-      <path class="track" d="M60 1006V874Q60 856 78 856H198Q219 856 219 827V641Q219 598 238 559Q278 477 352 411Q447 326 563 287Q625 267 657 230" />
+      <path class="track" d="M243 795V620C253 465 415 324 558 301C597 296 615 218 662 220C724 219 725 306 662 307" />
+      <path class="track" d="M243 795C243 827 220 848 191 848H85C61 848 43 867 43 890V978C43 1002 62 1021 87 1021H193C220 1021 245 1001 245 976V899C245 874 222 848 191 848" />
     </g>
   </g>
   <g id="legend" class="legend" transform="translate(0 714)">
     <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
     <text x="117" y="1">Display tables</text>
     <path class="track" d="M 407 -9 H 451" />
-    <text x="466" y="1">Rail routes</text>
+    <text x="466" y="1">Main track</text>
   </g>
 </svg>

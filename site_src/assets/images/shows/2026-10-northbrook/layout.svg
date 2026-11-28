@@ -2,11 +2,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 756"
      role="img" aria-labelledby="layout-title layout-description">
   <title id="layout-title">Northbrook Public Library display plan, October 2026</title>
-  <desc id="layout-description">A U-shaped display carries the main railway around broad rounded turns, with compact exhibit sections along its lower edge.</desc>
+  <desc id="layout-description">A double-track loop surrounds the tables and crosses a short bridge between them.</desc>
   <style>
     .frame { fill: #f3f6f5; stroke: #aebfbc; stroke-width: 2; }
     .table { fill: #f3deb1; stroke: #845c2f; stroke-width: 2; }
-    .track { fill: none; stroke: #12636a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .track { fill: none; stroke: #12636a; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
     .table, .track { vector-effect: non-scaling-stroke; }
     .legend { fill: #213d41; font: 600 28px system-ui, sans-serif; }
   </style>
@@ -21,17 +21,14 @@
       <path class="table" d="M 627 1107 H 738 V 1180 H 627 Z" />
     </g>
     <g id="rail-routes">
-      <path class="track" d="M 263 781 C 263 739 296 712 337 712 H 662 C 705 712 736 743 736 784 V 1102 C 736 1141 707 1174 666 1174" />
-      <path class="track" d="M 263 1102 C 263 1145 294 1174 336 1174 H 462" />
-      <path class="track" d="M 337 724 H 661" />
-      <path class="track" d="M 275 781 V 1102" />
-      <path class="track" d="M 724 784 V 1102" />
+      <path class="track" d="M337 712H662C705 712 736 743 736 784V1102C736 1141 707 1174 666 1174H336C294 1174 263 1145 263 1102V781C263 739 296 712 337 712Z" />
+      <path class="track" d="M337 724H662C697 724 724 750 724 784V1102C724 1134 700 1164 666 1164H336C302 1164 275 1140 275 1102V781C275 746 302 724 337 724Z" />
     </g>
   </g>
   <g id="legend" class="legend" transform="translate(0 714)">
     <rect class="table" x="68" y="-20" width="35" height="22" rx="3" />
     <text x="117" y="1">Display tables</text>
     <path class="track" d="M 407 -9 H 451" />
-    <text x="466" y="1">Rail routes</text>
+    <text x="466" y="1">Main track</text>
   </g>
 </svg>

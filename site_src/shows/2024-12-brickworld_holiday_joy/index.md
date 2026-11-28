@@ -14,9 +14,9 @@ Schaumburg, IL
 
 ## Display plan
 
-The final drawing shows a rounded rectangular loop with a side yard.
+The final drawing shows a rounded rectangular double-track loop.
 
-![The club railway forms a large squared loop with rounded corners, a long lower display run, and a compact connecting yard at one side.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="756" loading="lazy" }
+![Two tracks form a rounded rectangular loop around the open center.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="756" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg).
 

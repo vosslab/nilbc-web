@@ -58,9 +58,9 @@ Barrington
 
 ## Display plan
 
-The final drawing shows a perimeter loop with an inner return.
+The final drawing shows a double-track perimeter loop.
 
-![A wide rounded double-track loop frames a long open-center display, with a short inner return at the south edge and a separate vertical display bank to the west.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="370" loading="lazy" }
+![Two tracks loop around the main display, with a separate row of tables alongside.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="370" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-09-barrington/layout.svg).
 

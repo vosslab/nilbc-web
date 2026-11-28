@@ -28,8 +28,8 @@ Write each show's page as its own Markdown document so its story, photos, and di
   `mkdocs_social.yml` for Material's footer.
 - Migrate existing show pages into tracked Markdown once, then edit their content individually.
 - Recover exact-event photos and factual show metadata from reviewed public club sources.
-- Review the 23 show folders in Roger's current archive and publish a diagram when its final
-  revision can be independently corroborated.
+- Review the 23 show folders in Roger's current archive and use the selected final revisions
+  to publish diagrams of their tables and main track.
 - Produce a tested Pages artifact with a Chicago-time rebuild schedule.
 
 ## Non-goals
@@ -113,7 +113,7 @@ the inventory and follow-up leads.
 Depends on M17 because SVG geometry represents a corroborated final drawing.
 
 Redraw the eligible layout as a concise SVG using the existing template and show image hierarchy.
-Show the track, principal display areas, public orientation, and a short legend. Keep source PDFs
+Show the table footprints, main track, and a short legend. Keep source PDFs
 private. Render the SVG in the site at desktop and phone widths, and compare it against the
 retained drawing before publishing.
 
