@@ -1,23 +1,14 @@
 import { expect, test, type Page } from "@playwright/test";
-import { fileURLToPath } from "node:url";
 
 // Selector contract: site_src/assets/nearby_shows.js and site_hooks/library_map.py.
 // The ZIP fixture stays inline so its location and expected distance are part of this behavior test.
-const NEARBY_SHOWS_SCRIPT = fileURLToPath(
-  new URL("../../site_src/assets/nearby_shows.js", import.meta.url),
-);
-
 const ZIP_FIXTURE = `zip,lat,lon
 11111,41.0000,-88.0000
 `;
 
 async function loadNearbyFixture(page: Page): Promise<void> {
-  // Keep the page on the test server's origin while loading an isolated fixture.
-  // The rendered page normally loads this script, so this route leaves its global names available
-  // only to the fixture's one explicit execution below.
-  await page.route("**/assets/nearby_shows.js", (route) => route.fulfill({ body: "" }));
-  await page.goto("/shows/");
-  await page.setContent(`
+  const fixture = `
+    <script defer src="/assets/nearby_shows.js"></script>
     <search data-nearby-shows hidden>
       <form data-nearby-shows-form data-zip-index="/fixtures/zip-centroids.csv">
         <label for="nearby-zip">U.S. ZIP code</label>
@@ -32,12 +23,23 @@ async function loadNearbyFixture(page: Page): Promise<void> {
       <article class="show-card" data-show-lat="41.2000" data-show-lon="-88.0000"><h2>Far show</h2></article>
       <article class="show-card"><h2>Unmapped show</h2></article>
     </div>
-  `);
-  await page.addScriptTag({ path: NEARBY_SHOWS_SCRIPT });
+  `;
+  await page.route(
+    "**/fixtures/nearby-shows.html",
+    (route) =>
+      route.fulfill({
+        contentType: "text/html",
+        body: fixture,
+      }),
+    { times: 1 },
+  );
+  await page.goto("/fixtures/nearby-shows.html");
   await expect(page.locator("[data-nearby-shows]")).toBeVisible();
 }
 
-test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback", async ({ page }) => {
+test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback", async ({
+  page,
+}) => {
   let indexRequests = 0;
   await page.route("**/fixtures/zip-centroids.csv", async (route) => {
     indexRequests += 1;
@@ -51,7 +53,9 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   await input.fill("11111");
   await page.getByRole("button", { name: "Find nearby shows" }).click();
 
-  await expect(status).toHaveText(/1 upcoming show is within 10 miles of 11111\. 1 upcoming show has no mapped location\./);
+  await expect(status).toHaveText(
+    /1 upcoming show is within 10 miles of 11111\. 1 upcoming show has no mapped location\./,
+  );
   await expect(cards.nth(0)).toBeVisible();
   await expect(cards.nth(1)).toBeHidden();
   await expect(cards.nth(2)).toBeHidden();
@@ -118,6 +122,8 @@ test("the library map links to a town and its show on desktop and touch screens"
   const touchHash = await touchMarker.getAttribute("href");
   await touchMarker.tap();
   await expect(touchPage).toHaveURL(new RegExp(`${touchHash}$`));
-  expect(await touchPage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  expect(
+    await touchPage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
+  ).toBe(true);
   await touch.close();
 });

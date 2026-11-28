@@ -28,3 +28,4 @@
   Chicago calendar dates after manual activation of the root workflow template.
 - Document manual Pages setup and keep release verification local.
 - Use the full town names Mount Prospect and Elk Grove Village in the show catalog.
+- Test the ZIP finder with the same JavaScript asset served by the site.
