@@ -5,13 +5,9 @@ import pathlib
 
 # PIP3 modules
 import yaml
-from mkdocs.config.defaults import MkDocsConfig
-from mkdocs.structure.files import Files
-from mkdocs.structure.pages import Page
 
 
 GLOSSARY_PATH = pathlib.Path(__file__).resolve().parent.parent / "data" / "glossary.yml"
-MARKER = "<!-- glossary -->"
 
 
 def _text(value: object, source: str) -> str:
@@ -21,7 +17,7 @@ def _text(value: object, source: str) -> str:
 	return value.strip()
 
 
-def _glossary_markdown() -> str:
+def glossary_markdown() -> str:
 	"""Read ordered glossary sections and turn them into ordinary Markdown."""
 	with GLOSSARY_PATH.open(encoding="utf-8") as handle:
 		sections = yaml.safe_load(handle)
@@ -46,12 +42,3 @@ def _glossary_markdown() -> str:
 			definition = _text(term.get("definition"), f"{term_source} definition")
 			output.extend((f"### {name}", definition))
 	return "\n\n".join(output)
-
-
-def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Files) -> str:
-	"""Place the authored glossary data on its public page."""
-	if page.file.src_uri != "glossary/index.md":
-		return markdown
-	if markdown.count(MARKER) != 1:
-		raise ValueError(f"glossary/index.md must contain one {MARKER} marker")
-	return markdown.replace(MARKER, _glossary_markdown())

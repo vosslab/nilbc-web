@@ -1,35 +1,41 @@
 import { expect, test } from "@playwright/test";
 
-const audienceLinks = [
+const primaryLinks = [
   "Visit",
+  "Builds",
   "Join the club",
   "Host a display",
   "Member resources",
   "Press & coverage",
 ];
 
-test("Home gives all five audiences a visible route and leads with the next show", async ({
+const showLinks = ["Upcoming shows", "Past shows", "Library map", "Show photos", "What to expect"];
+
+test("Home leads with the next show and keeps the desktop routes consistent", async ({
   browser,
 }) => {
-  const desktopContext = await browser.newContext({ viewport: { width: 1280, height: 800 } });
-  const desktop = await desktopContext.newPage();
-  try {
-    await desktop.goto("/");
-    await desktop.evaluate(() => document.fonts.ready);
+  for (const width of [1180, 1440]) {
+    const desktopContext = await browser.newContext({ viewport: { width, height: 800 } });
+    const desktop = await desktopContext.newPage();
+    try {
+      await desktop.goto("/");
+      await desktop.evaluate(() => document.fonts.ready);
 
-    const audience = desktop.getByRole("navigation", { name: "Audience navigation" });
-    await expect(audience.getByRole("link")).toHaveText(audienceLinks);
-    for (const firstView of [
-      audience,
-      desktop.getByRole("heading", { level: 1 }),
-      desktop.getByRole("link", { name: "Find a show" }),
-      desktop.locator(".next-show-card"),
-    ]) {
-      await expect(firstView).toBeInViewport({ ratio: 1 });
+      const primary = desktop.getByRole("navigation", { name: "Primary navigation" });
+      await expect(desktop.getByRole("link", { name: "NILBC Home" })).toBeVisible();
+      await expect(primary.getByRole("link")).toHaveText(primaryLinks);
+      await expect(desktop.locator(".md-sidebar--primary")).not.toBeVisible();
+      for (const firstView of [
+        desktop.getByRole("heading", { level: 1 }),
+        desktop.getByRole("link", { name: "Find a show" }),
+        desktop.locator(".next-show-card"),
+      ]) {
+        await expect(firstView).toBeInViewport({ ratio: 1 });
+      }
+      await expect(desktop.locator(".show-calendar")).toHaveCount(0);
+    } finally {
+      await desktopContext.close();
     }
-    await expect(desktop.locator(".show-calendar")).toHaveCount(0);
-  } finally {
-    await desktopContext.close();
   }
 
   const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
@@ -37,9 +43,6 @@ test("Home gives all five audiences a visible route and leads with the next show
   try {
     await phone.goto("/");
     await phone.evaluate(() => document.fonts.ready);
-    await expect(phone.getByRole("navigation", { name: "Audience navigation" })).toBeInViewport({
-      ratio: 1,
-    });
     await expect(phone.getByRole("link", { name: "Find a show" })).toBeInViewport();
     await expect(phone.locator(".next-show-card")).toBeInViewport({ ratio: 1 });
   } finally {
@@ -54,8 +57,11 @@ test("visitors can find a show, its history, and booking details", async ({ page
   await page.keyboard.press("Enter");
   await expect(page.getByRole("heading", { name: "Many interests. One club." })).toBeFocused();
   await expect(page.getByRole("dialog", { name: "Site search" })).toHaveCount(1);
-  const audience = page.getByRole("navigation", { name: "Audience navigation" });
-  await expect(audience.getByRole("link", { name: "Host a display" })).toBeVisible();
+  await expect(
+    page.getByRole("navigation", { name: "Primary navigation" }).getByRole("link", {
+      name: "Host a display",
+    }),
+  ).toBeVisible();
 
   const nextShow = await page
     .locator(".next-show-card h2 a")
@@ -63,6 +69,13 @@ test("visitors can find a show, its history, and booking details", async ({ page
   const nextShowUrl = nextShow ? new URL(nextShow, page.url()).href : null;
   await page.getByRole("link", { name: "Find a show" }).click();
   await expect(page.getByRole("heading", { name: "Visit", level: 1 })).toBeVisible();
+  const showNavigation = page.getByRole("navigation", { name: "Show navigation" });
+  await expect(showNavigation.getByRole("link")).toHaveText(showLinks);
+  await expect(
+    page
+      .getByRole("navigation", { name: "Primary navigation" })
+      .getByRole("link", { name: "Visit" }),
+  ).toHaveAttribute("aria-current", "page");
   if (nextShowUrl) {
     await expect(page.locator(".show-calendar")).toBeVisible();
     await page.locator(".show-list .show-card h3 a").first().click();
@@ -74,6 +87,16 @@ test("visitors can find a show, its history, and booking details", async ({ page
   }
 
   await page.goto("/shows/archive/");
+  await expect(
+    page.getByRole("navigation", { name: "Show navigation" }).getByRole("link", {
+      name: "Past shows",
+    }),
+  ).toHaveAttribute("aria-current", "page");
+  await expect(
+    page
+      .getByRole("navigation", { name: "Primary navigation" })
+      .getByRole("link", { name: "Visit" }),
+  ).toHaveAttribute("aria-current", "location");
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
   await expect(breadcrumbs.getByRole("link")).toHaveText(["Home", "Visit", "All shows"]);
   await expect(breadcrumbs.getByRole("link", { name: "All shows" })).toHaveAttribute(
@@ -98,6 +121,12 @@ test("visitors can find a show, its history, and booking details", async ({ page
   await expect(showBreadcrumbs.getByRole("link").nth(1)).toHaveText("Visit");
   await expect(showBreadcrumbs.getByRole("link").nth(2)).toHaveText("All shows");
   await expect(showBreadcrumbs.getByRole("link").last()).toHaveAttribute("aria-current", "page");
+  await expect(page.getByRole("navigation", { name: "Show navigation" })).toBeVisible();
+  await expect(
+    page
+      .getByRole("navigation", { name: "Primary navigation" })
+      .getByRole("link", { name: "Visit" }),
+  ).toHaveAttribute("aria-current", "location");
 
   await page.goto("/book-us/");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
@@ -137,16 +166,11 @@ test("the compact header opens and closes site search from the keyboard", async 
   await page.keyboard.press("Escape");
   await expect(trigger).toBeFocused();
   await expect(trigger).toHaveAttribute("aria-expanded", "false");
-  await page.keyboard.press("Tab");
-  const visit = page
-    .getByRole("navigation", { name: "Audience navigation" })
-    .getByRole("link", { name: "Visit" });
-  await expect(visit).toBeFocused();
   await page.keyboard.press("/");
   await expect(search).toBeFocused();
   await expect(trigger).toHaveAttribute("aria-expanded", "true");
   await page.keyboard.press("Escape");
-  await expect(visit).toBeFocused();
+  await expect(trigger).toBeFocused();
 });
 
 test("the compact drawer gives keyboard users access to the navigation sections", async ({
@@ -158,7 +182,7 @@ test("the compact drawer gives keyboard users access to the navigation sections"
   await page.keyboard.press("Tab");
   await expect(page.getByRole("link", { name: "Skip to content" })).toBeFocused();
   await page.keyboard.press("Tab");
-  await expect(page.getByRole("link", { name: "Home", exact: true }).first()).toBeFocused();
+  await expect(page.getByRole("link", { name: "NILBC Home", exact: true })).toBeFocused();
   await page.keyboard.press("Tab");
   const trigger = page.getByRole("button", { name: "Open navigation" });
   await expect(trigger).toBeFocused();
@@ -170,7 +194,7 @@ test("the compact drawer gives keyboard users access to the navigation sections"
   await visitPages.focus();
   await page.keyboard.press("Enter");
   await expect(visitPages).toHaveAttribute("aria-expanded", "true");
-  for (const name of ["Home", ...audienceLinks]) {
+  for (const name of ["Home", ...primaryLinks]) {
     await expect(drawer.getByRole("link", { name, exact: true })).toBeVisible();
   }
   await page.keyboard.press("Tab");

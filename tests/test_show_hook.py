@@ -1,4 +1,5 @@
 from datetime import date
+from types import SimpleNamespace
 
 from site_hooks import library_map, shows
 
@@ -9,6 +10,7 @@ def test_catalog_creates_unique_public_show_pages() -> None:
 	assert entries
 	assert len({entry.id for entry in entries}) == len(entries)
 	assert all(entry.start <= entry.end for entry in entries)
+	assert all((shows.ROOT / f"site_src/shows/{entry.id}/index.md").is_file() for entry in entries)
 
 
 def test_home_next_show_links_through_shows_directory(monkeypatch: object) -> None:
@@ -53,6 +55,19 @@ def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object
 	assert 'role="status"' in html
 	assert "../2026-11-14-downers_grove_public_library/" in html
 	assert "2026-12-12-glenside_library" not in html
+
+
+def test_documented_track_length_appears_in_archive(monkeypatch: object) -> None:
+	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
+	show = shows.Show(
+		"sample-show", "Sample show", "library", {"name": "Library"},
+		date(2018, 11, 3), date(2018, 11, 4), {"track_feet": 180},
+	)
+
+	archive = shows._archive_html([show])
+
+	assert "Track length (ft)" in archive
+	assert "<td>180</td>" in archive
 
 
 def test_tentative_shows_stay_out_of_confirmed_public_views(monkeypatch: object) -> None:
@@ -120,7 +135,6 @@ def test_member_only_show_stays_out_of_public_calendar_and_zip_cards(monkeypatch
 	public_list, restricted_list = visit_html.split('<section class="restricted-shows"', maxsplit=1)
 	assert "Member display" not in public_list
 	assert "Member display" in restricted_list
-	assert "Open only to host members with timed tickets." in shows._detail_markdown(member_only)
 
 
 def test_month_only_planned_show_uses_month_precision(monkeypatch: object) -> None:
@@ -139,4 +153,22 @@ def test_month_only_planned_show_uses_month_precision(monkeypatch: object) -> No
 	assert "November 2028" in html
 	assert 'href="tinley-park/"' in html
 	assert 'class="show-card"' not in html
-	assert "Planned show. Check back for confirmed dates and visitor information." in shows._detail_markdown(planned)
+
+
+
+def test_show_source_remains_editable_while_breadcrumb_follows_the_date(monkeypatch: object) -> None:
+	show = shows.Show(
+		"weekend", "Weekend", "library", {"name": "Library"},
+		date(2026, 12, 12), date(2026, 12, 13), {},
+	)
+	monkeypatch.setattr(shows, "catalog", lambda: [show])
+	page = SimpleNamespace(file=SimpleNamespace(src_uri="shows/weekend/index.md"), meta={})
+	markdown = "# My edited show page\n\nA member added this description.\n"
+	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 12))
+
+	assert shows.on_page_markdown(markdown, page, None, None) == markdown
+	assert page.meta["breadcrumb_parent"] == "shows/index.md"
+
+	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 14))
+	assert shows.on_page_markdown(markdown, page, None, None) == markdown
+	assert page.meta["breadcrumb_parent"] == "shows/archive.md"

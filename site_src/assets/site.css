@@ -42,49 +42,67 @@ body, .md-typeset {
 .md-footer a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
 .md-header__button:is(.md-logo, .site-search-trigger, .site-drawer-trigger):focus-visible { outline: 2px solid currentColor; }
 .md-header__button.md-logo {
-  display: grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .25rem;
   min-inline-size: 2.2rem;
   min-block-size: 2.2rem;
   margin-block: 0;
   padding: .25rem;
 }
 .md-header__button.md-logo img { inline-size: 1.5rem; block-size: 1.5rem; }
+.md-header__button.md-logo span { display: none; }
 .md-header__title { overflow: clip; }
 /* Material switches from its compact trigger to the search field at 60em. */
 @media (width >= 60em) { .md-header__button.site-search-trigger { display: none; } }
 
 .md-header__button.site-drawer-trigger,
-.md-sidebar--primary .site-drawer-close { display: none; }
+.md-sidebar--primary .site-drawer-close,
+.club-primary-nav { display: none; }
 
-.audience-nav {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: safe center;
-  justify-content: space-between;
-  gap: .25rem;
-  min-block-size: 2.8rem;
-  border-block-end: 1px solid var(--nilbc-rule);
+@media (width >= 68em) {
+  .md-header__inner { padding-inline: .8rem; }
+  .md-header__title,
+  .md-header__button[for="__drawer"],
+  .md-sidebar--primary { display: none; }
+  .md-header__button.md-logo span { display: inline; font-size: .8rem; font-weight: 800; }
+  .club-primary-nav {
+    flex: 1 1 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: .2rem;
+  }
 }
 
-.audience-nav a {
-  flex: 1 1 max-content;
-  display: grid;
-  place-items: center;
-  min-block-size: 2.5rem;
-  padding-inline: .55rem;
-  border-radius: var(--nilbc-radius);
-  color: var(--nilbc-blue-deep);
-  font-size: .82rem;
-  font-weight: 750;
-  line-height: 1.15;
-  text-align: center;
+.club-primary-nav a,
+.visit-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.2rem;
+  padding-inline: .45rem;
+  font-size: .8rem;
+  font-weight: 700;
   text-decoration: none;
 }
 
-.audience-nav a:hover { background: var(--nilbc-surface); }
-.audience-nav a[aria-current="page"] { box-shadow: inset 0 -.2rem 0 var(--nilbc-red); }
-.audience-nav a:focus-visible { outline: 3px solid var(--nilbc-gold); outline-offset: -3px; }
+.club-primary-nav a { color: inherit; }
+.club-primary-nav a:hover { background: rgb(255 255 255 / .12); }
+.club-primary-nav a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.club-primary-nav a[aria-current],
+.visit-nav a[aria-current] { text-decoration: underline; text-decoration-thickness: .14em; text-underline-offset: .32em; }
+
+.visit-nav {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: .25rem;
+  border-block-end: 1px solid var(--nilbc-rule);
+}
+.md-typeset .visit-nav a { color: var(--nilbc-blue-deep); }
+.md-typeset .visit-nav a:hover { background: var(--nilbc-surface); }
+.visit-nav a:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: -2px; }
+.md-typeset .visit-nav + h1 { margin-block-start: .8rem; }
 
 .club-breadcrumbs { padding-block-start: .6rem; overflow: visible; }
 .club-breadcrumbs .md-path__list { flex-wrap: wrap; }
@@ -119,8 +137,8 @@ body, .md-typeset {
 .md-sidebar--primary .md-nav__container .site-nav-section .md-nav__icon { flex-shrink: 0; margin-inline: 0; }
 .md-sidebar--primary .site-nav-section:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: -2px; }
 
-/* At Material's sidebar breakpoint, the same navigation becomes a drawer. */
-@media (width < 76.25em) {
+/* Keep the Material drawer for widths where the global header needs more space. */
+@media (width < 68em) {
   .md-header__button.site-drawer-trigger { display: block; }
   .md-sidebar--primary .md-nav__item--nested > .md-nav {
     position: static;
@@ -330,14 +348,7 @@ body, .md-typeset {
 }
 
 @media (width < 45rem) {
-  .audience-nav {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: .1rem .35rem;
-    padding-block: .15rem;
-  }
-  .audience-nav a { min-block-size: 2.2rem; }
-  .audience-nav a:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .visit-nav a { padding-inline: .3rem; }
   .md-content__inner:has(.home) { margin-block-start: .65rem; }
   .home-intro, .home-builds { grid-template-columns: 1fr; }
   .home-intro { padding-block-start: 0; }

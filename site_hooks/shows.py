@@ -5,7 +5,7 @@ from __future__ import annotations
 from calendar import monthrange
 from dataclasses import dataclass
 from datetime import datetime, date
-from html import escape, unescape
+from html import escape
 from pathlib import Path
 import re
 from urllib.parse import urlparse
@@ -154,6 +154,11 @@ def _validate_images(shows: list[Show]) -> None:
 				raise ValueError(f"{show_id}: show image must be under `{expected}`")
 			if not (ROOT / "site_src" / path).is_file():
 				raise ValueError(f"{show_id}: missing show image `{path}`")
+			if image.get("gallery"):
+				for dimension in ("width", "height"):
+					value = image.get(dimension)
+					if not isinstance(value, int) or value <= 0:
+						raise ValueError(f"{show_id}: gallery image needs a positive `{dimension}`")
 
 
 def _label(show: Show) -> str:
@@ -351,7 +356,7 @@ def _archive_html(shows: list[Show]) -> str:
 	headings = (
 		("date", "Date"), ("name", "Show"), ("venue", "Venue"),
 		("region", "Region"), ("type", "Venue type"), ("members", "Members exhibiting"),
-		("track", "Mainline track (ft)"), ("layout", "Layout style"),
+		("track", "Track length (ft)"), ("layout", "Layout style"),
 	)
 	headers = []
 	for key, label in headings:
@@ -365,7 +370,7 @@ def _archive_html(shows: list[Show]) -> str:
 		venue = show.venue
 		cells = (
 			venue.get("name"), venue.get("region"), str(venue.get("type") or "").capitalize(),
-			show.data.get("members_exhibiting"), show.data.get("mainline_feet"), show.data.get("layout_style"),
+			show.data.get("members_exhibiting"), show.data.get("track_feet"), show.data.get("layout_style"),
 		)
 		rows.append(
 			f'<tr><td data-sort-value="{show.start.isoformat()}"><time datetime="{show.start.isoformat()}">'
@@ -390,90 +395,50 @@ def _archive_cell(value: object) -> str:
 	return f"<td>{escape(str(value))}</td>"
 
 
-def _detail_markdown(show: Show) -> str:
-	venue = show.venue
-	listing = "shows/archive.md" if is_confirmed(show) and show.end < _today() else "shows/index.md"
-	lines = ["---", f"breadcrumb_parent: {listing}", "---", "", f"# {show.name}", "", f"**{_label(show)}**"]
-	if show.data.get("status") == "tentative":
-		lines.extend(["", "Planned show. Check back for confirmed dates and visitor information."])
-	if not is_public(show):
-		access_note = str(show.data.get("visitor_access_note", "Follow the host's admission rules."))
-		lines.extend(["", "## Admission", "", access_note])
-	lines.extend(["", venue.get("name", "")])
-	address_parts = (
-		venue.get("address"), venue.get("city"), venue.get("state"),
-		venue.get("postal_code"),
-	)
-	address = ", ".join(value for value in address_parts if value)
-	if address:
-		lines.extend(["", address])
-	if show.data.get("hours"):
-		lines.extend(["", "## Visitor hours", "", str(show.data["hours"])])
-	if show.data.get("notes"):
-		lines.extend(["", str(show.data["notes"])])
-	if venue.get("website"):
-		lines.extend(["", f"[Venue website]({venue['website']})"])
-	if show.data.get("host_url"):
-		lines.extend(["", f"[Event information from the host]({show.data['host_url']})"])
-	if show.data.get("layout_style"):
-		lines.extend(["", "## Display", "", f"Layout style: {show.data['layout_style']}."])
-	pictures = show.data.get("pictures", [])
-	links = []
-	for picture in pictures:
-		url = picture.get("url") if isinstance(picture, dict) else None
-		if isinstance(url, str) and urlparse(url).scheme in {"http", "https"}:
-			links.append(f"[Photo album]({url})")
-	photos_url = show.data.get("photos_url")
-	if isinstance(photos_url, str) and urlparse(photos_url).scheme in {"http", "https"}:
-		links.append(f"[Photo album]({photos_url})")
-	if links:
-		lines.extend(["", "## Photos", "", " * ".join(links)])
-	asset = ROOT / "site_src" / "assets" / "images" / "shows" / show.id / "layout.svg"
-	if asset.is_file():
-		layout_url = f"../../assets/images/shows/{show.id}/layout.svg"
-		lines.extend(
-			[
-				"", "## Display plan", "",
-				f"[![Simplified display plan for {show.name}.]({layout_url})]({layout_url})",
-			]
-		)
-		layout_description = _svg_description(asset)
-		if layout_description:
-			lines.extend(["", layout_description])
-	media = _media(show.id)
-	if media.get("description"):
-		lines.extend(["", "## At the show", "", str(media["description"])])
-	for image in media.get("images", []):
-		if not isinstance(image, dict) or not image.get("path") or not image.get("alt"):
-			raise ValueError(f"{show.id}: every show image needs path and alt")
-		caption = f"\n\n*{image['caption']}*" if image.get("caption") else ""
-		path = image["path"] if str(image["path"]).startswith("assets/") else "assets/" + image["path"]
-		lines.extend(["", f"![{image['alt']}](../../{path}){caption}"])
-	lines.extend(["", "[What to expect at a show](../visiting.md)"])
-	return "\n".join(lines) + "\n"
-
-
-def _svg_description(path: Path) -> str:
-	"""Read a short author-provided SVG description when one is present."""
-	match = re.search(r"<desc[^>]*>(.*?)</desc>", path.read_text(), flags=re.DOTALL)
-	if match is None:
-		return ""
-	description = re.sub(r"<[^>]+>", "", match.group(1))
-	return unescape(description).strip()
+def gallery_markdown() -> str:
+	"""Render selected show photos and credited albums for the checked-in gallery."""
+	shows = catalog()
+	_validate_images(shows)
+	photos = []
+	albums = []
+	for show in shows:
+		media = _media(show.id)
+		show_path = f"{show.id}/index.md"
+		title = f"{media.get('title', show.name)}, {show.start.strftime('%B %Y')}"
+		for image in media.get("images", []):
+			if not image.get("gallery"):
+				continue
+			loading = ' loading="lazy"' if photos else ""
+			attributes = f'width="{image["width"]}" height="{image["height"]}"{loading}'
+			photos.extend((
+				f"## [{title}]({show_path})",
+				f"[![{image['alt']}](../{image['path']}){{ {attributes} }}]({show_path})",
+			))
+		for album in show.data.get("pictures", []):
+			if not isinstance(album, dict) or not album.get("gallery"):
+				continue
+			url = album["url"]
+			if not isinstance(url, str) or urlparse(url).scheme not in {"http", "https"}:
+				raise ValueError(f"{show.id}: gallery album needs an HTTP(S) URL")
+			description = f' {album["description"]}' if album.get("description") else ""
+			albums.append(
+				f"- [{show.name}, {show.start.year}]({show_path}) &middot; "
+				f"[{album['title']}]({url}) by {album['credit']}.{description}"
+			)
+	if albums:
+		photos.extend(("## Historic public albums", "\n".join(albums)))
+	markdown = "\n\n".join(photos) + "\n"
+	return markdown
 
 
 def on_files(files: Files, config: MkDocsConfig) -> Files:
-	"""Generate one public page for each catalog show."""
+	"""Validate public media and expose the ZIP data used by the browser."""
 	shows = catalog()
 	_validate_images(shows)
 	# Material copies its default favicon even when the theme uses our brand icon.
 	default_favicon = files.get_file_from_path("assets/images/favicon.png")
 	if default_favicon is not None:
 		files.remove(default_favicon)
-	for show in shows:
-		files.append(
-			File.generated(config, f"shows/{show.id}/index.md", content=_detail_markdown(show))
-		)
 	files.append(File.generated(
 		config, "assets/data/zip_centroids.csv", abs_src_path=str(LOCATIONS / "zip_centroids.csv")
 	))
@@ -481,7 +446,15 @@ def on_files(files: Files, config: MkDocsConfig) -> Files:
 
 
 def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Files) -> str:
-	"""Replace data markers in authored pages with catalog-derived HTML."""
+	"""Render time-sensitive listings and assign the current show breadcrumb."""
+	if re.fullmatch(r"shows/[a-z0-9][a-z0-9_-]*/index\.md", page.file.src_uri):
+		show_id = page.file.src_uri.split("/")[1]
+		show = next((entry for entry in catalog() if entry.id == show_id), None)
+		if show is not None:
+			page.meta["breadcrumb_parent"] = (
+				"shows/archive.md" if is_confirmed(show) and show.end < _today() else "shows/index.md"
+			)
+		return markdown
 	if page.file.src_uri not in ("index.md", "shows/index.md", "shows/archive.md"):
 		return markdown
 	shows = catalog()

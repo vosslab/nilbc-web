@@ -11,14 +11,9 @@ import collections.abc
 
 # PIP3 modules
 import yaml
-from mkdocs.structure.pages import Page
-from mkdocs.structure.files import Files
-from mkdocs.config.defaults import MkDocsConfig
 
 
 DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
-PRESS_MARKER = "<!-- press-coverage -->"
-SOCIAL_MARKER = "<!-- social-links -->"
 SECTIONS = {"television": "Television", "article": "Articles", "guide": "Local guides"}
 SOCIAL_ICONS = {
 	"facebook": "fontawesome/brands/facebook-f",
@@ -115,7 +110,8 @@ def _load_catalog() -> list[dict]:
 	)
 
 
-def _social_sentence() -> str:
+def social_markdown() -> str:
+	"""Render the public club accounts for the committed news page."""
 	links = [
 		f'<a href="{html.escape(entry["url"])}">{html.escape(entry["name"])}</a>'
 		for entry in _read_entries("social.yml", ("name", "url"))
@@ -144,10 +140,9 @@ def _footer_social() -> list[dict[str, str]]:
 	return social
 
 
-def on_config(config: MkDocsConfig) -> MkDocsConfig:
-	"""Supply Material's social footer from the public social catalog."""
-	config["extra"]["social"] = _footer_social()
-	return config
+def footer_config() -> str:
+	"""Render Material's social links as a committed configuration fragment."""
+	return yaml.safe_dump({"extra": {"social": _footer_social()}}, sort_keys=False)
 
 
 def _entry_list(entries: collections.abc.Iterable[dict]) -> str:
@@ -169,14 +164,8 @@ def _decade(entry: dict) -> str:
 	return f"{day.year // 10 * 10}s" if day else "Undated"
 
 
-def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Files) -> str:
-	"""Insert the social links and press catalog on the authored news page."""
-	if page.file.src_uri != "news/index.md":
-		return markdown
-	for marker in (SOCIAL_MARKER, PRESS_MARKER):
-		if markdown.count(marker) != 1:
-			raise ValueError(f"news/index.md must contain one {marker} marker")
-
+def press_markdown() -> str:
+	"""Render attributed press coverage for the committed news page."""
 	entries = _load_catalog()
 	sections = []
 	for kind, heading in SECTIONS.items():
@@ -189,6 +178,4 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 				sections.extend([f"### {decade}", _entry_list(articles)])
 		else:
 			sections.append(_entry_list(matching))
-	return markdown.replace(SOCIAL_MARKER, _social_sentence()).replace(
-		PRESS_MARKER, "\n\n".join(sections)
-	)
+	return "\n\n".join(sections)

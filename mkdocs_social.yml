@@ -1,0 +1,8 @@
+extra:
+  social:
+  - icon: fontawesome/brands/instagram
+    link: https://www.instagram.com/niltc/
+    name: Instagram
+  - icon: fontawesome/brands/facebook-f
+    link: https://www.facebook.com/NILTC
+    name: Facebook

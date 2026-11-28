@@ -10,15 +10,12 @@
     <a class="md-skip" href="#home-title">Skip to content</a>
   {% endif %}
   {# Name Material's search dialog while keeping the upstream search markup and behavior. #}
-  {{ super()
-    | replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Site search"')
-    | replace('aria-label="' ~ config.site_name ~ '" data-md-component="logo"', 'aria-label="Home" data-md-component="logo"')
-    | replace(' alt="logo"', ' alt=""') }}
-  {% set audience_labels = ["Visit", "Join the club", "Host a display", "Member resources", "Press & coverage"] %}
-  <nav class="audience-nav md-grid" aria-label="Audience navigation">
-    {% for item in nav.items if item.title in audience_labels %}
-      {% set landing = item.children | first if item.is_section else item %}
-      <a href="{{ landing.url | url }}"{% if landing == page %} aria-current="page"{% endif %}>{{ item.title }}</a>
-    {% endfor %}
-  </nav>
+  {{ super() | replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Site search"') }}
+{% endblock %}
+
+{% block content %}
+  {% if page and page.file and page.file.src_uri.startswith("shows/") %}
+    {% include "partials/visit-navigation.html" %}
+  {% endif %}
+  {{ super() }}
 {% endblock %}

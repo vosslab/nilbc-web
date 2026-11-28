@@ -58,6 +58,17 @@
   Visit and Builds menus, and a club footer with page navigation and social links. Make the
   Matchstick icon a Home link in the upper-left header.
 - Edit public copy for clearer visitor directions, membership steps, and show descriptions.
+- Put the club's main routes in one desktop header. Link Visit to the schedule, archive, map,
+  gallery, and visitor guide.
+- Link Glenside's daily event pages, add the Nicholas Conservatory show hours, and send Brickworld
+  visitors to the public schedule.
+- Add sourced show statistics and venue classifications. Merge duplicate Cary and Schaumburg
+  library records while preserving event links.
+- Generate the gallery from `data/show_media.yml` and show album records. Link featured photos
+  to their show pages and publish credited public album links.
+- Generate static collection regions locally into tracked Markdown, including the gallery,
+  press coverage, social links, glossary, and builder profiles. Keep individual show pages
+  independently editable and calculate date-sensitive listings during the site build.
 
 ### Developer Tests and Notes
 

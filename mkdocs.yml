@@ -1,3 +1,5 @@
+INHERIT: mkdocs_social.yml
+
 site_name: Northern Illinois Brick Club
 site_description: See our brick-built worlds at public shows around northern Illinois.
 site_url: https://vosslab.github.io/nilbc-web/
@@ -47,14 +49,14 @@ nav:
       - Library show map: shows/library-map.md
       - Visiting a show: shows/visiting.md
       - Show photos: shows/gallery.md
-  - Join the club: join/index.md
-  - Host a display: book-us.md
-  - Member resources: members/index.md
-  - Press & coverage: news/index.md
   - Builds:
       - Worlds we build: builds/index.md
       - Builder of the Month: builds/builder-spotlights/index.md
       - AFOL glossary: glossary/index.md
+  - Join the club: join/index.md
+  - Host a display: book-us.md
+  - Member resources: members/index.md
+  - Press & coverage: news/index.md
   - About: about/index.md
 
 copyright: Northern Illinois Brick Club
@@ -67,10 +69,7 @@ plugins:
 
 hooks:
   - site_hooks/shows.py
-  - site_hooks/news.py
-  - site_hooks/glossary.py
   - site_hooks/library_map.py
-  - site_hooks/builder_spotlights.py
 
 markdown_extensions:
   - attr_list

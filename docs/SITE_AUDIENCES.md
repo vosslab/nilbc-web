@@ -32,9 +32,10 @@ with the coordinator.
   path in a local preview with a populated schedule.
 - Repeat using the keyboard and on a narrow phone viewport. Check that every action can be reached
   and activated, keyboard focus is visible, and the labels and completion details stay readable.
-- At 16:10 on desktop, check that Home shows all five audience links, the club introduction, and
-  the next confirmed public show in the first view. On a phone, check that the five links are easy
-  to scan near the top and in the menu. Check that Visit carries the full calendar.
+- At 16:10 on desktop, check that Home shows the primary header, club introduction, and next
+  confirmed public show in the first view. At 1,180 and 1,440 pixels, follow Visit to the library
+  map without opening a separate menu. On a phone, check that the same destinations are easy to
+  scan in the drawer and that Visit carries the full calendar.
 - Treat Member resources as a public page for members and guests. Publish shareable standards,
   planning tools, approved show materials, and the public club contact. Keep private contacts,
   internal logistics, source drawings, and revision notes in club channels. Follow the diagram

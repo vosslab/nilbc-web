@@ -16,7 +16,7 @@ def test_builder_spotlights_preserve_the_reviewed_archive() -> None:
 
 def test_builder_spotlights_mark_time_limited_descriptions_and_source_links() -> None:
 	"""Keep profile claims dated and route people to the original club posts."""
-	markdown = builder_spotlights._spotlights_markdown()
+	markdown = builder_spotlights.spotlights_markdown()
 
 	assert "As club president at the time" in markdown
 	assert "then in progress" in markdown
@@ -40,7 +40,7 @@ def test_builder_spotlights_allow_a_profile_pending_photo_links(monkeypatch: obj
 		}],
 	)
 
-	markdown = builder_spotlights._spotlights_markdown()
+	markdown = builder_spotlights.spotlights_markdown()
 
 	assert "Future Builder" in markdown
 	assert "Read the original Facebook post" in markdown

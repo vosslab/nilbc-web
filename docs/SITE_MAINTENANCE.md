@@ -1,22 +1,43 @@
 # Update the club website
 
 This guide is for the people who keep the public club website current. Most routine work is a
-small edit in `data/` followed by a local preview. The build creates pages from checked-in data,
-so update the source record instead of editing generated pages.
+small edit in `data/` followed by local generation and a preview. Collection pages have generated
+regions in tracked Markdown. Individual show pages have their own editable Markdown, with room
+for the details and photos available for that event.
 
 ## Choose the right file
 
 | When you need to change | Edit | What the site updates |
 | --- | --- | --- |
-| A show, venue, hours, or show statistics | [shows.yml](../data/shows.yml) | Next show, schedule, archive, and that show's page |
-| A show photo or its caption | [show_media.yml](../data/show_media.yml) and its show folder | That show's page |
-| Photos featured in the gallery | [gallery.md](../site_src/shows/gallery.md) | Show gallery |
-| A final display diagram | The show's `layout.svg` file | That show's display plan |
+| A show, venue, hours, or show statistics | [shows.yml](../data/shows.yml) and the show's Markdown | Listings and the individual show page |
+| An individual show's story or photos | `site_src/shows/<event-id>/index.md` and its show folder | That show's page |
+| Photos featured in the gallery | [show_media.yml](../data/show_media.yml) | Show gallery |
+| Public albums featured in the gallery | The event's `pictures` in [shows.yml](../data/shows.yml) | Show gallery |
+| A final display diagram | The show's `layout.svg` file and Markdown | That show's display plan |
 | Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | Press & coverage page and footer social links |
 | A builder spotlight | [builder_spotlights.yml](../data/builder_spotlights.yml) | Builder of the Month archive |
 | An AFOL word or definition | [glossary.yml](../data/glossary.yml) | AFOL glossary |
 | A regular public page | The matching file in [site_src](../site_src/) | Its published page |
 | A library map point or ZIP-search venue | The matching file in [data/locations](../data/locations/) | Map markers and nearby-show results |
+
+## Generate collection pages locally
+
+After editing a collection's YAML, generate its Markdown locally before previewing or publishing.
+Use the Python environment from the setup section below.
+
+```bash
+source source_me.sh && source .venv/bin/activate
+python3 devel/generate_content.py
+python3 devel/generate_content.py --check
+```
+
+This updates the generated regions in the show gallery, Press & coverage, glossary, and Builder of
+the Month pages. It also updates the tracked [mkdocs_social.yml](../mkdocs_social.yml) used for the
+native Material social footer. Review those files together with the YAML changes, then commit and
+push them. Keep authored introductions and closing paragraphs outside the generated regions.
+
+The next-show summary, Visit listings and calendar, past-show archive, and library map use the
+current Chicago date during the site build. The daily Pages rebuild keeps those views current.
 
 ## Update a show
 
@@ -31,6 +52,11 @@ Start by finding an event with a similar venue and length. Add or update the ven
 state, type, region, and verified public website or address when available. Use the existing
 region labels, such as Northwest Suburbs, North Suburbs, and Lake County.
 
+Create or edit `site_src/shows/<event-id>/index.md` for that event's public page. Use another show
+page as a starting point and tailor its headings, photos, practical details, and story to the show.
+When changing dates, hours, or venue facts, update both the catalog record and the event's page.
+The collection generator preserves individual show pages.
+
 This example uses the existing Bensenville venue. Use the same fields for a new event and enter the
 dates and public event link from its host.
 
@@ -44,15 +70,17 @@ dates and public event link from its host.
 ```
 
 Add `name` only when the event needs a title different from its venue. Use `notes` for a short
-visitor-facing detail. Add `members_exhibiting`, `mainline_feet`, and `layout_style` only when
-they come from a club record. The archive table shows a dash for unrecorded statistics. `host_url`,
-`photos_url`, and legacy `pictures` link readers to public sources.
+visitor-facing detail and a link to the source for any statistics. Add `members_exhibiting`,
+`track_feet` (the total installed track length in feet), and `layout_style` when a club record,
+host report, or first-hand coverage documents them. The archive table shows a dash for unrecorded
+statistics. Use `host_url` for one event page, or `host_links` with `label` and `url` for separate
+listings by day. Use `photos_url` and legacy `pictures` to link to public albums.
 
 The homepage treats a show as current through its final day in America/Chicago. Set
 `status: cancelled` for a cancelled listing. Its existing detail URL stays available for reference.
 
-Use `status: tentative` for a show the club is planning. It appears under Planned shows with a
-detail page. Use `planned_month: '2028-11'` in place of `start_date` and `end_date` when you only
+Use `status: tentative` for a show the club is planning. It appears under Planned shows and links
+to its Markdown page. Use `planned_month: '2028-11'` in place of `start_date` and `end_date` when you only
 know the month. When the dates and venue are ready for visitors, enter the exact dates, remove
 `planned_month`, and set `status: confirmed`. Confirmed dates feed the homepage and ZIP finder,
 and the show joins the archive after its final day.
@@ -61,11 +89,19 @@ When a host limits a confirmed show to its own members, set `visitor_access: mem
 Use `visitor_access_note` for the host's eligibility and ticket details. Visit lists these events
 in their own section, and the homepage, calendar, and ZIP search feature shows open to the public.
 
+The [show gallery](../site_src/shows/gallery.md) uses the show and media catalogs. To feature an
+external album, add `gallery: true`, a `title`, and a `credit` to its `pictures` entry in
+`shows.yml`. Add an optional
+`description` when the album shows a particular build rather than the whole event.
+Run the local collection generator to update the gallery, and add the album to the individual
+show's Markdown when it belongs there too.
+
 ### Typical show update
 
 When a host confirms new visitor hours, find the event ID in `shows.yml`, update `hours`, and
-check the upcoming list and show page in the preview. For a new event, verify the venue entry and
-add an item under `events:`. Then check that the date appears in the upcoming list and, when it is
+update its Markdown page, and check the upcoming list and show page in the preview. For a new
+event, verify the venue entry, add an item under `events:`, and create its Markdown page. Then
+check that the date appears in the upcoming list and, when it is
 the next show, on the homepage and its calendar.
 
 ## Add photos and diagrams
@@ -87,8 +123,10 @@ site_src/assets/
 
 Give each photo one canonical location. Add ordered photos to [show_media.yml](../data/show_media.yml),
 keyed by the catalog event ID. Provide a `path` relative to `site_src/`, concise `alt` text, and an
-optional `caption`. To feature a photo on Home or in the gallery, link to the same file from that
-page's Markdown.
+optional `caption`. Set `gallery: true` on a photo to feature it in the gallery, and provide its
+actual pixel `width` and `height`. The gallery links each photo to its show's page. Home
+uses the same image file through its own Markdown.
+Link the same image in the individual show's Markdown to include it on that page.
 
 ```yaml
 2027-10-16-example_public_library:
@@ -98,6 +136,9 @@ page's Markdown.
     - path: assets/images/shows/2027-10-16-example_public_library/photos/example_station.webp
       alt: A brick-built station beside a passenger train.
       caption: Station scene.
+      gallery: true
+      width: 640
+      height: 480
 ```
 
 Use [layout_template.svg](../devel/layout_template.svg) to begin a display plan. Create a diagram

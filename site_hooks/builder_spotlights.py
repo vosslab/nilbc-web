@@ -9,15 +9,10 @@ import re
 from urllib.parse import urlparse
 
 import yaml
-from mkdocs.config.defaults import MkDocsConfig
-from mkdocs.structure.files import Files
-from mkdocs.structure.pages import Page
 
 
 ROOT = Path(__file__).resolve().parent.parent
 SPOTLIGHTS_PATH = ROOT / "data" / "builder_spotlights.yml"
-MARKER = "<!-- builder-spotlights -->"
-PAGE_PATH = "builds/builder-spotlights/index.md"
 REQUIRED_FIELDS = {"id", "name", "published", "source_url", "summary"}
 OPTIONAL_FIELDS = {"photo_urls"}
 
@@ -110,7 +105,7 @@ def _photo_links_markdown(photo_urls: list[str]) -> str:
 	)
 
 
-def _spotlights_markdown() -> str:
+def spotlights_markdown() -> str:
 	"""Turn the checked-in archive into semantic, source-linked Markdown."""
 	entries = []
 	for spotlight in catalog():
@@ -125,12 +120,3 @@ def _spotlights_markdown() -> str:
 		if photo_urls:
 			entries.append(_photo_links_markdown(photo_urls))
 	return "\n\n".join(entries)
-
-
-def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Files) -> str:
-	"""Place the data-driven archive on its authored public page."""
-	if page.file.src_uri != PAGE_PATH:
-		return markdown
-	if markdown.count(MARKER) != 1:
-		raise ValueError(f"{PAGE_PATH} must contain one {MARKER} marker")
-	return markdown.replace(MARKER, _spotlights_markdown())

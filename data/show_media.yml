@@ -18,6 +18,9 @@
     - path: assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_spacecraft_2026_thumb.webp
       alt: White, red, and black brick-built spacecraft on display stands.
       caption: Space fleet.
+      gallery: true
+      width: 540
+      height: 720
 2026-05-algonquin_public_library:
   title: Algonquin Area Public Library
   description: A colorful line-up of animal builds.
@@ -25,6 +28,9 @@
     - path: assets/images/shows/2026-05-algonquin_public_library/photos/algonquin_animals_2026_thumb.webp
       alt: Colorful brick-built animals in a woodland display.
       caption: Animal line-up.
+      gallery: true
+      width: 640
+      height: 475
 2025-10-oswego_public_library_oswego_campus:
   title: Oswego Public Library
   description: Castles and fantasy scenes.
@@ -32,6 +38,9 @@
     - path: assets/images/shows/2025-10-oswego_public_library_oswego_campus/photos/oswego_fortress_2025_thumb.webp
       alt: A gray brick-built fortress with towers, trees, and a drawbridge.
       caption: Fortress.
+      gallery: true
+      width: 480
+      height: 640
 2025-09-barrington_area_library:
   title: Barrington Area Library
   description: Freight, harbor, and aircraft scenes.
@@ -42,3 +51,6 @@
     - path: assets/images/shows/2025-09-barrington_area_library/photos/barrington_yard_2025_thumb.webp
       alt: A wide brick-built freight yard with trains, cranes, and containers.
       caption: Freight yard.
+      gallery: true
+      width: 480
+      height: 360

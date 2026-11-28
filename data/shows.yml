@@ -32,6 +32,7 @@ venues:
     postal_code: '60173'
     website: https://brickworld.com/chicago
     type: convention
+    region: Northwest Suburbs
   joliet_public_library:
     name: Joliet Public Library
     address: ''
@@ -72,6 +73,7 @@ venues:
     postal_code: '60532'
     website: https://mortonarb.org/
     type: garden
+    region: DuPage County
   brickworld_holiday_joy:
     name: Brickworld - Holiday Joy
     address: ''
@@ -201,6 +203,8 @@ venues:
     city: ''
     state: ''
     postal_code: ''
+    type: park
+    region: DuPage County
   elk_grove_village_public_library:
     name: Elk Grove Village Public Library
     address: ''
@@ -211,7 +215,7 @@ venues:
     region: Northwest Suburbs
     website: https://www.egvpl.org/
   cary_area_library:
-    name: Cary Area Library
+    name: Cary Area Public Library
     address: ''
     city: Cary
     state: ''
@@ -232,21 +236,16 @@ venues:
     city: ''
     state: ''
     postal_code: ''
+    type: park
+    region: DuPage County
   18th_annual_lego_christmas_show_cantigny:
     name: 18th Annual LEGO Christmas Show - Cantigny
     address: ''
     city: ''
     state: ''
     postal_code: ''
-  schaumburg_public_library:
-    name: Schaumburg Public Library
-    address: ''
-    city: Schaumburg
-    state: ''
-    postal_code: ''
-    type: library
-    region: Northwest Suburbs
-    website: https://www.schaumburglibrary.org/
+    type: park
+    region: DuPage County
   nebraska_brick_days_council_bluffs_ia:
     name: Nebraska Brick Days - Council Bluffs, IA
     address: ''
@@ -268,6 +267,8 @@ venues:
     city: ''
     state: ''
     postal_code: ''
+    type: park
+    region: DuPage County
   gail_borden_public_library_elgin:
     name: Gail Borden Public Library (Elgin)
     address: ''
@@ -319,6 +320,8 @@ venues:
     state: IL
     postal_code: '60189'
     website: https://cantigny.org/plan-your-visit/location/
+    type: park
+    region: DuPage County
   addison_public_library:
     name: Addison Public Library
     address: ''
@@ -337,17 +340,19 @@ venues:
   geneva_history_center:
     name: Geneva History Center
     address: ''
-    city: ''
-    state: ''
+    city: Geneva
+    state: IL
     postal_code: ''
     type: museum
+    region: Kane County
   dupage_county_historical_museum:
     name: DuPage County Historical Museum
     address: ''
-    city: ''
-    state: ''
-    postal_code: ''
+    city: Wheaton
+    state: IL
+    postal_code: '60187'
     type: museum
+    region: DuPage County
   southland_model_train_show:
     name: Southland Model Train Show
     address: ''
@@ -373,9 +378,11 @@ venues:
   blackberry_farm:
     name: Blackberry Farm
     address: ''
-    city: ''
-    state: ''
+    city: Aurora
+    state: IL
     postal_code: ''
+    type: museum
+    region: Kane County
   wizard_world_chicago:
     name: Wizard World Chicago
     address: ''
@@ -391,15 +398,6 @@ venues:
     postal_code: ''
     type: library
     region: DuPage County
-  cary_area_public_library:
-    name: Cary Area Public Library
-    address: ''
-    city: Cary
-    state: ''
-    postal_code: ''
-    type: library
-    region: McHenry County
-    website: https://www.caryarealibrary.org/
   glen_ellyn_public_library:
     name: Glen Ellyn Public Library
     address: ''
@@ -422,10 +420,13 @@ venues:
     state: ''
     postal_code: ''
     type: festival
+    region: Kane County
   schaumburg_public_library_central:
     name: Schaumburg Township District Library
+    address: 130 S. Roselle Road
     city: Schaumburg
     state: IL
+    postal_code: '60193'
     type: library
     region: Northwest Suburbs
     website: https://www.schaumburglibrary.org/
@@ -451,21 +452,25 @@ venues:
     address: 200 S. Church Road
     postal_code: '60106'
     website: https://benlib.org/
+    region: DuPage County
   harper_college:
     name: Harper College
     city: Palatine
     state: IL
     type: college
+    region: Northwest Suburbs
   pheasant_run_resort:
     name: Pheasant Run Resort
     city: St. Charles
     state: IL
     type: resort
+    region: Kane County
   illinois_railway_museum:
     name: Illinois Railway Museum
     city: Union
     state: IL
     type: museum
+    region: McHenry County
   la_grange:
     name: La Grange
     state: IL
@@ -562,7 +567,7 @@ events:
   end_date: '2027-06-20'
   status: confirmed
   hours: Saturday 9 a.m. to 4 p.m. and Sunday 10 a.m. to 3 p.m.
-  host_url: https://brickworld.com/convention/deadlines
+  host_url: https://www.brickworld.com/convention-schedule
 - id: 2027-05-15-elk_grove_village_public_library
   venue: elk_grove_village_public_library
   start_date: '2027-05-15'
@@ -602,13 +607,18 @@ events:
   start_date: '2027-01-09'
   end_date: '2027-01-10'
   status: confirmed
+  hours: Saturday and Sunday 10 a.m. to 3 p.m.
 - id: 2026-12-12-glenside_library
   venue: glenside_library
   start_date: '2026-12-12'
   end_date: '2026-12-13'
   status: confirmed
-  hours: Sunday from 1 to 4 p.m. Check with the library for Saturday hours.
-  host_url: https://glenside.librarycalendar.com/index.php/events/month/2026/12
+  hours: Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
+  host_links:
+    - label: Saturday event information from the host
+      url: https://glenside.librarycalendar.com/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69347
+    - label: Sunday event information from the host
+      url: https://glenside.librarycalendar.com/index.php/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69348
 - id: 2026-11-14-downers_grove_public_library
   venue: downers_grove_public_library
   start_date: '2026-11-14'
@@ -864,11 +874,17 @@ events:
   start_date: '2019-12-14'
   end_date: '2019-12-15'
   status: confirmed
+  pictures:
+  - url: https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/
+    title: 2019 Cantigny show album
+    credit: Cale Leiphart
+    gallery: true
 - id: 2019-09-schaumburg_public_library
-  venue: schaumburg_public_library
+  venue: schaumburg_public_library_central
   start_date: '2019-09-21'
   end_date: '2019-09-22'
   status: confirmed
+  host_url: https://www.dailyherald.com/20190910/submitted-content/library-invites-all-ages-to-lego-train-show-exhibit/
 - id: 2019-06-brickworld
   venue: brickworld
   start_date: '2019-06-15'
@@ -900,11 +916,17 @@ events:
   status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2131325796932249&type=1&l=960cd3ab7a
+  - url: https://www.flickr.com/photos/steampoweredbricks/albums/72157676650475428/
+    title: 2018 Cantigny show album
+    credit: Cale Leiphart
+    gallery: true
 - id: 2018-11-gail_borden_public_library_elgin
   venue: gail_borden_public_library_elgin
   start_date: '2018-11-03'
   end_date: '2018-11-04'
   status: confirmed
+  track_feet: 180
+  notes: '[Library annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2081250191939810&type=1&l=6ab833172d
   - url: https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-elgin-2018
@@ -1184,7 +1206,7 @@ events:
   end_date: '2012-12-09'
   status: confirmed
 - id: 2012-10-cary_area_public_library
-  venue: cary_area_public_library
+  venue: cary_area_library
   start_date: '2012-10-20'
   end_date: '2012-10-21'
   status: confirmed
@@ -1215,6 +1237,8 @@ events:
   start_date: '2011-12-10'
   end_date: '2011-12-11'
   status: confirmed
+  members_exhibiting: 18
+  notes: '[Daily Herald show coverage](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)'
   pictures:
   - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126
 - id: 2011-10-glen_ellyn_public_library
@@ -1260,6 +1284,8 @@ events:
   start_date: '2010-12-11'
   end_date: '2010-12-12'
   status: confirmed
+  layout_style: Two loops
+  notes: '[Daily Herald show coverage](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)'
 - id: 2010-10-lego_kidsfest_chicago
   venue: lego_kidsfest_chicago
   start_date: '2010-10-29'
@@ -1280,6 +1306,12 @@ events:
   start_date: '2010-06-19'
   end_date: '2010-06-20'
   status: confirmed
+  pictures:
+  - url: https://www.flickr.com/photos/pepa_quin/albums/72157624347519408/
+    title: Planet Express album
+    credit: Matt De Lanoy
+    gallery: true
+    description: He built this model for the club display.
 - id: 2008-07-19-barrington_area_library
   venue: barrington_area_library
   start_date: '2008-07-19'
@@ -1384,4 +1416,5 @@ events:
   start_date: '2002-03-02'
   end_date: '2002-03-03'
   status: confirmed
-  notes: The club's first public display. [Club announcement](https://news.lugnet.com/trains/org/niltc/?n=20)
+  members_exhibiting: 5
+  notes: The club's first public display measured 17 by 22 feet. [Club history](https://niltc.org/about) and [show announcement](https://news.lugnet.com/trains/org/niltc/?n=20).

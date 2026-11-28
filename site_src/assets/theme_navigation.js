@@ -3,9 +3,9 @@ const drawerLabel = document.querySelector('.md-header__button[for="__drawer"]')
 const sidebar = document.querySelector(".md-sidebar--primary");
 
 if (drawerToggle && drawerLabel && sidebar) {
-  const compactNavigation = matchMedia("(width < 76.25em)");
+  const compactNavigation = matchMedia("(width < 68em)");
   const outside = document.querySelectorAll(
-    ".md-header, .audience-nav, .md-content, .md-sidebar--secondary, .md-footer, .md-top, [data-md-component=skip]",
+    ".md-header, .md-content, .md-sidebar--secondary, .md-footer, .md-top, [data-md-component=skip]",
   );
   for (const item of sidebar.querySelectorAll(".md-nav__item--nested")) {
     const toggle = item.querySelector(":scope > .md-nav__toggle[id^='__nav_']");
