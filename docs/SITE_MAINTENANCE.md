@@ -12,7 +12,7 @@ so update the source record instead of editing generated pages.
 | A show photo or its caption | [show_media.yml](../data/show_media.yml) and its show folder | That show's page |
 | Photos featured in the gallery | [gallery.md](../site_src/shows/gallery.md) | Show gallery |
 | A final display diagram | The show's `layout.svg` file | That show's display plan |
-| Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | Press & coverage page |
+| Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | Press & coverage page and footer social links |
 | A builder spotlight | [builder_spotlights.yml](../data/builder_spotlights.yml) | Builder of the Month archive |
 | An AFOL word or definition | [glossary.yml](../data/glossary.yml) | AFOL glossary |
 | A regular public page | The matching file in [site_src](../site_src/) | Its published page |

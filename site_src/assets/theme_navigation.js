@@ -5,31 +5,33 @@ const sidebar = document.querySelector(".md-sidebar--primary");
 if (drawerToggle && drawerLabel && sidebar) {
   const compactNavigation = matchMedia("(width < 76.25em)");
   const outside = document.querySelectorAll(
-    ".md-header, .audience-nav, .md-content, .md-sidebar--secondary, .md-footer, [data-md-component=skip]",
+    ".md-header, .audience-nav, .md-content, .md-sidebar--secondary, .md-footer, .md-top, [data-md-component=skip]",
   );
-  const rootTitle = sidebar.querySelector(".md-nav--primary > .md-nav__title");
-  const items = [...sidebar.querySelectorAll(".md-nav--primary > .md-nav__list > li")];
-  const groups = items.flatMap((item) => {
+  for (const item of sidebar.querySelectorAll(".md-nav__item--nested")) {
     const toggle = item.querySelector(":scope > .md-nav__toggle[id^='__nav_']");
-    if (!toggle) return [];
+    if (!toggle) continue;
 
     const nav = item.querySelector(":scope > .md-nav");
-    const label = item.querySelector(":scope > label.md-nav__link");
-    const backLabel = nav.querySelector(":scope > label.md-nav__title");
+    const label = item.querySelector(":scope > .md-nav__link label, :scope > label.md-nav__link");
+    const title = nav?.querySelector(":scope > label.md-nav__title");
+    if (!label || !title) continue;
+
+    const sectionName = title.textContent.trim();
     const forward = addButton(label, "site-nav-section", () => toggle.click());
-    const back = addButton(backLabel, "site-nav-section", () => toggle.click());
     nav.id = `site-nav-${toggle.id}`;
+    nav.removeAttribute("aria-labelledby");
     nav.removeAttribute("aria-expanded");
+    nav.setAttribute("aria-label", sectionName);
+    forward.setAttribute("aria-label", `${sectionName} pages`);
     forward.setAttribute("aria-controls", nav.id);
-    back.setAttribute("aria-label", `${backLabel.textContent.trim()}, back to main navigation`);
-    toggle.addEventListener("change", () => {
-      syncGroups();
-      if (compactNavigation.matches) {
-        (toggle.checked ? back : forward).focus({ preventScroll: true });
-      }
-    });
-    return [{ item, toggle, forward }];
-  });
+    const syncGroup = () => forward.setAttribute("aria-expanded", String(toggle.checked));
+    toggle.addEventListener("change", syncGroup);
+    syncGroup();
+    label.remove();
+  }
+  for (const link of sidebar.querySelectorAll("a.md-nav__link--active")) {
+    link.setAttribute("aria-current", "page");
+  }
 
   function addButton(label, className, onClick) {
     const button = document.createElement("button");
@@ -56,16 +58,6 @@ if (drawerToggle && drawerLabel && sidebar) {
   close.addEventListener("click", () => drawerToggle.click());
   sidebar.prepend(close);
 
-  function syncGroups() {
-    const active = compactNavigation.matches ? groups.find((group) => group.toggle.checked) : null;
-    rootTitle.inert = Boolean(active);
-    for (const item of items) item.inert = Boolean(active && item !== active.item);
-    for (const group of groups) {
-      group.forward.inert = active === group;
-      group.forward.setAttribute("aria-expanded", String(group.toggle.checked));
-    }
-  }
-
   function syncDrawer() {
     const wasOpen = trigger.getAttribute("aria-expanded") === "true";
     const open = compactNavigation.matches && drawerToggle.checked;
@@ -83,7 +75,6 @@ if (drawerToggle && drawerLabel && sidebar) {
       sidebar.removeAttribute("aria-modal");
       if (wasOpen && compactNavigation.matches) trigger.focus({ preventScroll: true });
     }
-    syncGroups();
   }
 
   sidebar.addEventListener("keydown", (event) => {

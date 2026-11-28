@@ -1,0 +1,25 @@
+{% macro crumb(target, label, current=false) %}
+  <li class="md-path__item">
+    <a href="{{ target.url | url }}" class="md-path__link"{% if current %} aria-current="page"{% endif %}>{{ label | e }}</a>
+  </li>
+{% endmacro %}
+
+{% if page and page.file and nav.homepage and not page.is_homepage and "path" not in (page.meta.hide or []) %}
+  {% set parent = nav.pages | selectattr("file.src_uri", "equalto", page.meta.breadcrumb_parent) | first %}
+  {% set trail = parent if parent else page %}
+  <nav class="md-path club-breadcrumbs" aria-label="Breadcrumbs">
+    <ol class="md-path__list" role="list">
+      {{ crumb(nav.homepage, "Home") }}
+      {% for section in trail.ancestors | reverse %}
+        {% set landing = section.children | first %}
+        {% if landing != trail %}
+          {{ crumb(landing, section.title) }}
+        {% endif %}
+      {% endfor %}
+      {% if parent %}
+        {{ crumb(parent, parent.title) }}
+      {% endif %}
+      {{ crumb(page, page.title, current=true) }}
+    </ol>
+  </nav>
+{% endif %}

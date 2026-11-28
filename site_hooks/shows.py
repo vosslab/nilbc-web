@@ -392,7 +392,8 @@ def _archive_cell(value: object) -> str:
 
 def _detail_markdown(show: Show) -> str:
 	venue = show.venue
-	lines = [f"# {show.name}", "", f"**{_label(show)}**"]
+	listing = "shows/archive.md" if is_confirmed(show) and show.end < _today() else "shows/index.md"
+	lines = ["---", f"breadcrumb_parent: {listing}", "---", "", f"# {show.name}", "", f"**{_label(show)}**"]
 	if show.data.get("status") == "tentative":
 		lines.extend(["", "Planned show. Check back for confirmed dates and visitor information."])
 	if not is_public(show):

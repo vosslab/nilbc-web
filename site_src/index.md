@@ -2,7 +2,6 @@
 title: Northern Illinois Brick Club
 description: Adult brick builders across northern Illinois, sharing trains, cities, castles, and more at public shows.
 hide:
-  - navigation
   - toc
 ---
 

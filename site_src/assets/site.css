@@ -39,12 +39,23 @@ body, .md-typeset {
 }
 
 .md-footer-meta { --md-footer-fg-color--lighter: rgb(255 255 255 / .65); }
-.md-header__button:is(.site-search-trigger, .site-drawer-trigger):focus-visible { outline: 2px solid currentColor; }
+.md-footer a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.md-header__button:is(.md-logo, .site-search-trigger, .site-drawer-trigger):focus-visible { outline: 2px solid currentColor; }
+.md-header__button.md-logo {
+  display: grid;
+  place-items: center;
+  min-inline-size: 2.2rem;
+  min-block-size: 2.2rem;
+  margin-block: 0;
+  padding: .25rem;
+}
+.md-header__button.md-logo img { inline-size: 1.5rem; block-size: 1.5rem; }
+.md-header__title { overflow: clip; }
 /* Material switches from its compact trigger to the search field at 60em. */
 @media (width >= 60em) { .md-header__button.site-search-trigger { display: none; } }
 
 .md-header__button.site-drawer-trigger,
-.md-sidebar--primary :is(.site-drawer-close, .site-nav-section) { display: none; }
+.md-sidebar--primary .site-drawer-close { display: none; }
 
 .audience-nav {
   display: flex;
@@ -75,13 +86,61 @@ body, .md-typeset {
 .audience-nav a[aria-current="page"] { box-shadow: inset 0 -.2rem 0 var(--nilbc-red); }
 .audience-nav a:focus-visible { outline: 3px solid var(--nilbc-gold); outline-offset: -3px; }
 
+.club-breadcrumbs { padding-block-start: .6rem; overflow: visible; }
+.club-breadcrumbs .md-path__list { flex-wrap: wrap; }
+.club-breadcrumbs .md-path__item { min-inline-size: 0; white-space: normal; }
+.club-breadcrumbs .md-path__item::before { flex-shrink: 0; }
+.club-breadcrumbs .md-path__link { color: var(--nilbc-muted); overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .15em; }
+.club-breadcrumbs .md-path__link:is(:hover, :focus-visible) { color: var(--nilbc-blue-deep); }
+.club-breadcrumbs .md-path__link:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: 2px; }
+.club-breadcrumbs .md-path__link[aria-current="page"] { color: var(--nilbc-ink); font-weight: 750; }
+.club-breadcrumbs + .md-content__inner { margin-block-start: .65rem; padding-block-start: 0; }
+@media (forced-colors: active) {
+  .club-breadcrumbs .md-path__item:not(:first-child)::before {
+    forced-color-adjust: none;
+    background-color: CanvasText;
+  }
+}
+
+.md-sidebar--primary .md-nav__container { align-items: center; }
+.md-sidebar--primary a[aria-current="page"] { font-weight: 700; }
+.md-sidebar--primary .site-nav-section {
+  display: flex;
+  text-align: start;
+  cursor: pointer;
+}
+.md-sidebar--primary .md-nav__container > .site-nav-section {
+  flex: 0 0 2.2rem;
+  justify-content: center;
+  align-items: center;
+  min-block-size: 2.2rem;
+  padding-inline: .35rem;
+}
+.md-sidebar--primary .md-nav__container .site-nav-section .md-nav__icon { flex-shrink: 0; margin-inline: 0; }
+.md-sidebar--primary .site-nav-section:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: -2px; }
+
 /* At Material's sidebar breakpoint, the same navigation becomes a drawer. */
 @media (width < 76.25em) {
   .md-header__button.site-drawer-trigger { display: block; }
-  .md-sidebar--primary .site-nav-section { display: flex; inline-size: 100%; text-align: start; }
-  .md-sidebar--primary .site-nav-section.md-nav__title { color: var(--nilbc-ink); }
-  .md-sidebar--primary .site-nav-section + label { display: none; }
-  .md-sidebar--primary .md-nav__toggle:not(:checked) ~ .md-nav { visibility: hidden; }
+  .md-sidebar--primary .md-nav__item--nested > .md-nav {
+    position: static;
+    display: none;
+    block-size: auto;
+    transform: none;
+    transition: none;
+  }
+  .md-sidebar--primary .md-nav__item--nested > .md-nav__toggle:checked ~ .md-nav {
+    display: block;
+    transform: none;
+    transition: none;
+  }
+  .md-sidebar--primary .md-nav__item--nested > .md-nav > .md-nav__list { padding-inline-start: .9rem; }
+  .md-sidebar--primary .md-nav__item--nested > .md-nav > .md-nav__title { display: none; }
+  /* Keep the current page link in the drawer when Material adds its TOC shortcut. */
+  .md-sidebar--primary .md-nav__link[for="__toc"],
+  .md-sidebar--primary .md-nav__link[for="__toc"] ~ .md-nav { display: none; }
+  .md-sidebar--primary .md-nav__link[for="__toc"] + .md-nav__link { display: flex; }
+  .md-sidebar--primary .md-nav__toggle:checked ~ .md-nav__link .md-nav__icon::after { transform: rotate(90deg); }
   .md-sidebar--primary .site-drawer-close {
     position: absolute;
     inset-block-start: .2rem;
@@ -96,8 +155,8 @@ body, .md-typeset {
     background: var(--nilbc-paper);
     font-size: 1.35rem;
   }
-  .md-sidebar--primary :is(.site-drawer-close, .site-nav-section) { cursor: pointer; }
-  .md-sidebar--primary :is(.site-drawer-close, .site-nav-section):focus-visible {
+  .md-sidebar--primary .site-drawer-close { cursor: pointer; }
+  .md-sidebar--primary .site-drawer-close:focus-visible {
     outline: 2px solid var(--nilbc-blue);
     outline-offset: -2px;
   }

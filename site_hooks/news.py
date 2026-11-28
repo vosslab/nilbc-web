@@ -20,6 +20,10 @@ DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
 PRESS_MARKER = "<!-- press-coverage -->"
 SOCIAL_MARKER = "<!-- social-links -->"
 SECTIONS = {"television": "Television", "article": "Articles", "guide": "Local guides"}
+SOCIAL_ICONS = {
+	"facebook": "fontawesome/brands/facebook-f",
+	"instagram": "fontawesome/brands/instagram",
+}
 
 
 class _NewsLoader(yaml.SafeLoader):
@@ -124,6 +128,26 @@ def _social_sentence() -> str:
 		separator = " and " if len(links) == 2 else ", and "
 		accounts = ", ".join(links[:-1]) + separator + links[-1]
 	return f"<p>Follow us on {accounts} for club updates and show photos.</p>"
+
+
+def _footer_social() -> list[dict[str, str]]:
+	"""Turn the public social catalog into Material's footer link format."""
+	entries = _read_entries("social.yml", ("name", "url"))
+	social = []
+	for entry in entries:
+		name = entry["name"]
+		social.append({
+			"icon": SOCIAL_ICONS.get(name.casefold(), "material/share-variant"),
+			"link": entry["url"],
+			"name": name,
+		})
+	return social
+
+
+def on_config(config: MkDocsConfig) -> MkDocsConfig:
+	"""Supply Material's social footer from the public social catalog."""
+	config["extra"]["social"] = _footer_social()
+	return config
 
 
 def _entry_list(entries: collections.abc.Iterable[dict]) -> str:

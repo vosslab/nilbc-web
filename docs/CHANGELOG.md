@@ -54,6 +54,9 @@
   Link to the Board's original downloadable bylaws DOCX.
 - Confirm the March 2027 Morton Arboretum show with advance timed tickets for Arboretum members.
   List it separately from upcoming public shows.
+- Adopt the Biology Problems website's Material navigation style. Add breadcrumbs, collapsible
+  Visit and Builds menus, and a club footer with page navigation and social links. Make the
+  Matchstick icon a Home link in the upper-left header.
 
 ### Developer Tests and Notes
 

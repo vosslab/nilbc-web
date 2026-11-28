@@ -15,11 +15,14 @@ theme:
   name: material
   custom_dir: overrides
   language: en
-  logo: assets/images/brand/logo.webp
+  logo: assets/images/brand/matchstick-head-favicon.png
   favicon: assets/images/brand/matchstick-head-favicon.png
   font: false
   features:
-    - navigation.sections
+    - navigation.path
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
   palette:
     - media: '(prefers-color-scheme)'
       toggle:
@@ -38,21 +41,26 @@ theme:
 
 nav:
   - Home: index.md
-  - Visit: shows/index.md
-  - Join the club: join/index.md
-  - Host a display: book-us.md
-  - Member resources: members/index.md
-  - Press & coverage: news/index.md
-  - Shows:
+  - Visit:
+      - Visit: shows/index.md
       - All shows: shows/archive.md
       - Library show map: shows/library-map.md
       - Visiting a show: shows/visiting.md
       - Show photos: shows/gallery.md
+  - Join the club: join/index.md
+  - Host a display: book-us.md
+  - Member resources: members/index.md
+  - Press & coverage: news/index.md
   - Builds:
       - Worlds we build: builds/index.md
       - Builder of the Month: builds/builder-spotlights/index.md
       - AFOL glossary: glossary/index.md
   - About: about/index.md
+
+copyright: Northern Illinois Brick Club
+
+extra:
+  generator: false
 
 plugins:
   - search
