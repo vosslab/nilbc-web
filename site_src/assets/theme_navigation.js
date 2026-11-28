@@ -1,5 +1,5 @@
 const drawerToggle = document.querySelector("#__drawer");
-const drawerLabel = document.querySelector('.md-header__button[for="__drawer"]');
+const drawerLabel = document.querySelector(".site-drawer-fallback-trigger");
 const sidebar = document.querySelector(".md-sidebar--primary");
 
 if (drawerToggle && drawerLabel && sidebar) {
@@ -45,6 +45,7 @@ if (drawerToggle && drawerLabel && sidebar) {
   drawer.setAttribute("aria-label", "Site navigation");
   sidebar.before(drawer);
   drawer.append(sidebar);
+  sidebar.querySelector(".site-drawer-fallback-close")?.remove();
 
   const trigger = addButton(drawerLabel, "site-drawer-trigger", () => drawer.showModal());
   trigger.setAttribute("aria-label", "Open navigation");

@@ -109,11 +109,11 @@ test("visitors can find a show, its history, and booking details", async ({ page
   await expect(archive).toBeVisible();
   expect(await archive.locator("tbody tr").count()).toBeGreaterThan(1);
 
-  const venueButton = archive.getByRole("button", { name: "Venue", exact: true });
+  const venueButton = archive.getByRole("button", { name: "Venue and location", exact: true });
   await venueButton.focus();
   await page.keyboard.press("Enter");
   await expect(venueButton.locator("xpath=ancestor::th")).toHaveAttribute("aria-sort", "ascending");
-  await expect(page.getByRole("status")).toContainText("Sorted by Venue, ascending");
+  await expect(page.getByRole("status")).toContainText("Sorted by Venue and location, ascending");
 
   const firstShow = archive.locator("tbody th a").first();
   await firstShow.click();
@@ -139,8 +139,51 @@ test("the show archive remains useful without its sorting enhancement", async ({
   const page = await context.newPage();
   await page.goto("/shows/archive/");
   await expect(page.getByRole("table", { name: /Every documented past club show/ })).toBeVisible();
-  await expect(page.getByRole("button", { name: "Venue", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Venue and location", exact: true })).toHaveCount(
+    0,
+  );
   await expect(page.locator("tbody th a").first()).toHaveAttribute("href", /\.\.\/.+\//);
+  const details = page.locator("details.show-archive__details");
+  await details.locator("summary").click();
+  await expect(
+    page.getByRole("table", { name: /Recorded display details from past club shows/ }),
+  ).toBeVisible();
+  await context.close();
+});
+
+test("the fallback navigation stays keyboard reachable without JavaScript", async ({ browser }) => {
+  const context = await browser.newContext({
+    javaScriptEnabled: false,
+    viewport: { width: 390, height: 844 },
+  });
+  const page = await context.newPage();
+  await page.goto("/");
+  await page.evaluate(() => window.scrollTo(0, 300));
+  const scrollBeforeNavigation = await page.evaluate(() => window.scrollY);
+
+  const trigger = page.getByRole("link", { name: "Open navigation" });
+  await trigger.focus();
+  await page.keyboard.press("Enter");
+  const navigation = page.getByRole("navigation", { name: "Navigation" });
+  await expect(navigation).toBeInViewport();
+  const close = navigation.getByRole("link", { name: "Close navigation" });
+  await expect(close).toBeVisible();
+  const home = navigation.getByRole("link", { name: "Home", exact: true });
+  await home.focus();
+  await page.keyboard.press("Tab");
+  await expect(navigation.getByRole("link", { name: "Visit", exact: true })).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(navigation.getByRole("link", { name: "Past shows", exact: true })).toBeFocused();
+  await page.keyboard.press("Tab");
+  const libraryMap = navigation.getByRole("link", { name: "Library show map", exact: true });
+  await expect(libraryMap).toBeFocused();
+  await libraryMap.focus();
+  await close.focus();
+  await page.keyboard.press("Enter");
+  await expect(navigation).not.toBeVisible();
+  await expect(page.locator("#site-navigation-closed")).toBeFocused();
+  await expect(page).toHaveURL(/#site-navigation-closed$/);
+  expect(await page.evaluate(() => window.scrollY)).toBe(scrollBeforeNavigation);
   await context.close();
 });
 
@@ -272,7 +315,9 @@ test("the archive sorts recorded figures before missing figures in either direct
   page,
 }) => {
   await page.goto("/shows/archive/");
-  const table = page.getByRole("table", { name: /Every documented past club show/ });
+  const details = page.locator("details.show-archive__details");
+  await details.locator("summary").click();
+  const table = page.getByRole("table", { name: /Recorded display details from past club shows/ });
   const members = table.getByRole("button", { name: "Members exhibiting" });
   await expect(members).toBeVisible();
 
@@ -281,13 +326,13 @@ test("the archive sorts recorded figures before missing figures in either direct
     const sample = [...body.rows].slice(0, 3);
     body.replaceChildren(...sample);
     for (const [index, value] of ["10", "2", ""].entries()) {
-      const cell = sample[index]!.cells[5]!;
+      const cell = sample[index]!.cells[2]!;
       cell.dataset.sortValue = value;
       cell.textContent = value || "Unrecorded";
     }
   });
 
-  const figures = table.locator("tbody tr > td:nth-child(6)");
+  const figures = table.locator("tbody tr > td:nth-child(3)");
   await members.click();
   await expect(figures).toHaveText(["2", "10", "Unrecorded"]);
   await members.click();

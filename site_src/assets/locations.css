@@ -81,18 +81,32 @@
 .show-card[hidden], .nearby-shows[hidden], .nearby-shows__clear[hidden] { display: none; }
 
 .md-typeset .library-map {
-  --map-water: #dceff5;
-  --map-land: #fcfbf3;
-  --map-line: #63808d;
+  --map-water: #71c6dc;
+  --map-land: #f6efe2;
+  --map-line: #b9aa9a;
   --map-label: #314857;
+  --map-road: #8c9094;
+  --map-place-0: #f4be5d;
+  --map-place-1: #d98677;
+  --map-place-2: #77b7a0;
+  --map-place-3: #92a9dc;
+  --map-place-4: #d998c4;
+  --map-place-5: #8dbbce;
   margin: 1rem 0 1.3rem;
 }
 
 [data-md-color-scheme="slate"] .md-typeset .library-map {
-  --map-water: #172f40;
+  --map-water: #1d5d76;
   --map-land: #263843;
-  --map-line: #8cabb9;
-  --map-label: #daecf4;
+  --map-line: #64818f;
+  --map-label: #e4f0f5;
+  --map-road: #98a5ab;
+  --map-place-0: #d8a44e;
+  --map-place-1: #be766a;
+  --map-place-2: #5d9e8a;
+  --map-place-3: #728bc4;
+  --map-place-4: #b778a1;
+  --map-place-5: #699eb2;
 }
 
 .md-typeset .library-map__graphic {
@@ -104,38 +118,45 @@
 
 .library-map__graphic > svg {
   display: block;
-  inline-size: 100%;
-  max-inline-size: 31rem;
+  inline-size: min(100%, 34rem, 75svh);
   block-size: auto;
   margin-inline: auto;
   border: 1px solid var(--nilbc-rule);
   border-radius: var(--nilbc-radius);
-  background: var(--map-water);
+  background: var(--map-land);
 }
 
+.library-map__land { fill: var(--map-land); }
 .library-map__water { fill: var(--map-water); }
-.library-map__county { fill: var(--map-land); stroke: var(--map-line); stroke-width: 1.25; }
+.library-map__county { fill: none; stroke: var(--map-line); stroke-width: 1.25; }
+.library-map__road { fill: none; stroke: var(--map-road); stroke-dasharray: 5 4; stroke-width: 2; opacity: .8; }
+.library-map__place { opacity: .78; stroke: var(--map-label); stroke-width: 1.1; }
+.library-map__place--0 { fill: var(--map-place-0); }
+.library-map__place--1 { fill: var(--map-place-1); }
+.library-map__place--2 { fill: var(--map-place-2); }
+.library-map__place--3 { fill: var(--map-place-3); }
+.library-map__place--4 { fill: var(--map-place-4); }
+.library-map__place--5 { fill: var(--map-place-5); }
 
 .library-map__county-label,
-.library-map__water-label {
+.library-map__context-label,
+.library-map__lake-label,
+.library-map__town-label {
   fill: var(--map-label);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 650;
   pointer-events: none;
 }
 
-.library-map__water-label { font-style: italic; }
-.library-map__marker-pin { fill: var(--nilbc-blue-deep); stroke: var(--nilbc-paper); stroke-width: 1; }
-.library-map__marker-leader { stroke: var(--nilbc-blue-deep); stroke-width: 1; }
-.library-map__marker-pin, .library-map__marker-leader { pointer-events: none; }
-.library-map__marker-label-background { fill: var(--nilbc-blue-deep); stroke: var(--nilbc-paper); stroke-width: 1.8; }
-.library-map__marker-label { fill: var(--nilbc-paper); font-size: 13px; font-weight: 800; pointer-events: none; }
-
-.library-map__marker:is(:hover, :focus-visible) .library-map__marker-label-background {
-  fill: var(--nilbc-ink);
-  stroke: var(--nilbc-gold);
-  stroke-width: 3;
-}
+.library-map__context-label { font-style: italic; }
+.library-map__lake-label { font-size: 20px; font-style: italic; }
+.library-map__road-label { fill: var(--map-label); font-size: 16px; font-weight: 800; paint-order: stroke; stroke: var(--map-land); stroke-width: 4px; }
+.library-map__town-label { font-size: 15px; font-weight: 800; paint-order: stroke; stroke: var(--map-land); stroke-width: 4px; }
+.library-map__marker-hit { fill: transparent; }
+.library-map__marker-pin { fill: var(--nilbc-blue-deep); stroke: var(--nilbc-paper); stroke-width: 3; pointer-events: none; }
+.library-map__marker:focus-visible { outline: none; }
+.library-map__marker:focus-visible .library-map__marker-pin,
+.library-map__marker:hover .library-map__marker-pin { fill: var(--nilbc-red); stroke: var(--nilbc-gold); stroke-width: 5; }
 
 .md-typeset .library-map__graphic figcaption {
   max-inline-size: none;
@@ -143,10 +164,8 @@
   font-style: normal;
 }
 
-.md-typeset .library-map__legend-title { font-weight: 700; margin-block: .75rem .35rem; }
-.md-typeset .library-map__legend { columns: 8rem; column-gap: 1.15rem; margin-block: 0 .7rem; }
-.library-map__legend li { break-inside: avoid; }
-.library-map__legend a { display: inline-block; padding-block: .16rem; }
+.md-typeset .library-map__directory-link { margin-block: .5rem .8rem; }
+.library-map__directory-link a { font-weight: 700; }
 
 .library-map__directory {
   display: grid;
@@ -169,3 +188,10 @@
 .md-typeset .library-map__town h4 { margin-block: .45rem .2rem; }
 .md-typeset .library-map__shows { margin-block: .3rem 0; }
 .library-map__show-date { color: var(--nilbc-muted); }
+
+@media (max-width: 44rem) {
+  .library-map__graphic > svg { inline-size: 100%; }
+  .library-map__county-label, .library-map__road-label, .library-map__town-label { display: none; }
+  .library-map__town-label--phone { display: block; font-size: 22px; }
+  .library-map__lake-label, .library-map__context-label { font-size: 20px; }
+}

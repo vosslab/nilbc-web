@@ -1,8 +1,6 @@
-const archive = document.querySelector(".show-archive");
-
-if (archive) {
+document.querySelectorAll(".show-archive").forEach((archive) => {
   const body = archive.tBodies[0];
-  const status = document.querySelector("[data-sort-status]");
+  const status = archive.closest("[data-show-table]")?.querySelector("[data-sort-status]");
   const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
   let direction = -1;
   let activeColumn = 0;
@@ -44,7 +42,9 @@ if (archive) {
         .querySelectorAll("th[aria-sort]")
         .forEach((header) => header.removeAttribute("aria-sort"));
       header.setAttribute("aria-sort", direction === 1 ? "ascending" : "descending");
-      status.textContent = `Sorted by ${button.textContent}, ${direction === 1 ? "ascending" : "descending"}, ${rows.length} shows`;
+      if (status) {
+        status.textContent = `Sorted by ${button.textContent}, ${direction === 1 ? "ascending" : "descending"}, ${rows.length} shows`;
+      }
     });
   });
-}
+});

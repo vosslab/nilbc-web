@@ -12,8 +12,8 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 Saturday 9 a.m. to 4 p.m. and Sunday 10 a.m. to 3 p.m.
 
-[Venue website](https://brickworld.com/chicago)
+You'll need a ticket for each day you visit. [Ticket information from Brickworld](https://brickworld.com/chicago)
 
-[Event information from the host](https://www.brickworld.com/convention-schedule)
+[Brickworld's weekend schedule](https://www.brickworld.com/convention-schedule)
 
 [What to expect at a show](../visiting.md)

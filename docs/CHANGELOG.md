@@ -76,6 +76,13 @@
 - Align the 2027 club name change and the Past shows and Show gallery labels across public
   pages. Remove repeated venue names on show pages, distinguish album links by source, and put
   Morton's location before its admission details. Refresh the README homepage screenshot.
+- Draw the towns that have hosted library shows as colored municipal shapes. Add the Lake
+  Michigan shoreline, Chicago, interstate routes, and a direct link to the town directory.
+- Keep the compact menu reachable by keyboard with JavaScript disabled. Show recorded archive
+  statistics in an optional section above the past-show table.
+- Add Nicholas Conservatory and Brickworld ticket details, the Algonquin animal display on
+  Builds, and the 2012 Cantigny builder interview. Identify documented venues and regions in
+  the archive and the working cog railway at the June 2002 St. Charles show.
 
 ### Developer Tests and Notes
 

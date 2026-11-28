@@ -18,7 +18,7 @@ for the details and photos available for that event.
 | A builder spotlight | [builder_spotlights.yml](../data/builder_spotlights.yml) | Builder of the Month archive |
 | An AFOL word or definition | [glossary.yml](../data/glossary.yml) | AFOL glossary |
 | A regular public page | The matching file in [site_src](../site_src/) | Its published page |
-| A library map point or ZIP-search venue | The matching file in [data/locations](../data/locations/) | Map markers and nearby-show results |
+| A library host, town outline, or ZIP-search venue | The matching file in [data/locations](../data/locations/) | Library map, directory, and nearby-show results |
 
 ## Generate collection pages locally
 
@@ -26,7 +26,7 @@ After editing a collection's YAML, generate its Markdown locally before previewi
 Use the Python environment from the setup section below.
 
 ```bash
-source source_me.sh && source .venv/bin/activate
+source source_me.sh
 python3 devel/generate_content.py
 python3 devel/generate_content.py --check
 ```
@@ -74,7 +74,7 @@ show and include its story, credited albums, or sourced display statistics. Chec
 Markdown against the catalog from the repo root:
 
 ```bash
-source source_me.sh && source .venv/bin/activate
+source source_me.sh
 python3 -m pytest -q tests/test_show_page_markdown.py
 ```
 
@@ -226,15 +226,22 @@ file contains the exterior rings for Cook, DuPage, Kane, Kendall, Lake, McHenry,
 [Census ZIP data](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2026.html) ·
 [Census county outlines](https://www2.census.gov/geo/tiger/GENZ2025/kml/cb_2025_us_county_500k.zip)
 
+The [local map geometry](../data/locations/chicagoland_context.json) supplies approximate town
+outlines, Lake Michigan, and the interstate lines. Match town names to `municipalities.yml`.
+The geometry uses longitude, latitude pairs. A town's representative point uses latitude,
+longitude. Keep the simplified geometry in the repository so previews and Pages builds can draw
+the map offline. The lake follows the western and southern shore of Lake Michigan from the
+Natural Earth 1:10 million lakes layer. [Census incorporated places](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4) ·
+[Natural Earth lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/) ·
+[Census interstates](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/0)
+
 ## Preview and check changes
 
-Set up the local Python environment once, then use the repository preview script. It rebuilds the
-same `dist/` artifact that GitHub Pages publishes.
+With MkDocs and Material installed for the local Python, use the repository preview script. It
+rebuilds the same `dist/` artifact that GitHub Pages publishes.
 
 ```bash
-source source_me.sh && python3 -m venv .venv
-source .venv/bin/activate
-python3 -m pip install -r pip_requirements.txt
+source source_me.sh
 PORT=8123 ./run_web_server.sh
 ```
 
@@ -242,11 +249,12 @@ Open `http://localhost:8123/` while the server is running. Review the page affec
 your change and the home page for a show update. Stop the server with `Ctrl+C` when finished.
 Use `python3 -m mkdocs serve` when a live rebuild while editing is more convenient.
 
-Before publishing a larger content update, run the local checks that match the change.
+For a fresh environment, install `pip_requirements.txt` and `pip_requirements-dev.txt` with
+`python3 -m pip install -r pip_requirements.txt -r pip_requirements-dev.txt`. Before publishing
+a larger content update, run the local checks that match the change.
 
 ```bash
-source source_me.sh && source .venv/bin/activate
-python3 -m pip install -r pip_requirements-dev.txt
+source source_me.sh
 python3 -m mkdocs build --strict
 python3 -m pytest tests/
 ./check_codebase.sh

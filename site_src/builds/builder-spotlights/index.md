@@ -9,6 +9,7 @@ Northern Illinois LEGO Train Club published these profiles from 2021 through 202
 Northern Illinois Brick Club's history.
 
 Each entry links to its original Facebook post and photographs.
+Facebook may ask you to sign in before it shows a post or photo.
 
 <!-- BEGIN GENERATED: builder-spotlights -->
 

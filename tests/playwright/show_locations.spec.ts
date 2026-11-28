@@ -94,6 +94,9 @@ test("the library map links to a town and its show on desktop and touch screens"
   const marker = page.locator(".library-map__marker").first();
   const townHash = await marker.getAttribute("href");
   expect(townHash).toMatch(/^#library-town-/);
+
+  // The colored municipal area and its dot are one generously sized town link.
+  await expect(marker.locator(".library-map__place, .library-map__marker-hit")).not.toHaveCount(0);
   await marker.focus();
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(new RegExp(`${townHash}$`));
@@ -104,6 +107,11 @@ test("the library map links to a town and its show on desktop and touch screens"
   await expect(showLink).toBeVisible();
   await showLink.click();
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+
+  await page.goto("/shows/library-map/");
+  const directoryLink = page.getByRole("link", { name: "Find a town in the list" });
+  await directoryLink.click();
+  await expect(page.getByRole("heading", { name: "Library show directory" })).toBeFocused();
 
   const noJavaScript = await browser.newContext({ javaScriptEnabled: false });
   const noJavaScriptPage = await noJavaScript.newPage();

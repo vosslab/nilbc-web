@@ -1,12 +1,13 @@
-<header class="md-header md-header--shadow" data-md-component="header">
+<header class="md-header md-header--shadow" id="site-navigation-closed" tabindex="-1" data-md-component="header">
   <div class="md-header__inner md-grid">
     <a href="{{ nav.homepage.url | url }}" class="md-header__button md-logo" aria-label="Northern Illinois Brick Club home" data-md-component="logo">
       <img src="{{ config.theme.logo | url }}" alt="" width="64" height="64">
       <span>{{ config.site_name }}</span>
     </a>
-    <label class="md-header__button md-icon" for="__drawer">
+    <a class="md-header__button md-icon site-drawer-fallback-trigger" href="#site-navigation-fallback">
       {% include ".icons/material/menu.svg" %}
-    </label>
+      <span class="visually-hidden">Open navigation</span>
+    </a>
     {% include "partials/palette.html" %}
     {% include "partials/javascripts/palette.html" %}
     {% if "material/search" in config.plugins and config.plugins["material/search"].config.enabled %}

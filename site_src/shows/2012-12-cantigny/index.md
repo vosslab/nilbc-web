@@ -10,4 +10,6 @@ breadcrumb_parent: shows/index.md
 
 [Venue website](https://cantigny.org/plan-your-visit/location/)
 
+[Watch the 2012 builder interview](https://www.youtube.com/watch?v=EHqW6MXctMo)
+
 [What to expect at a show](../visiting.md)

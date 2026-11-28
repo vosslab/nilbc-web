@@ -68,7 +68,7 @@ body, .md-typeset {
 }
 .md-header__button.md-logo img { flex-shrink: 0; }
 .md-header__button.site-drawer-trigger,
-.md-header__button[for="__drawer"] { display: block; margin-inline-end: auto; }
+.md-header__button.site-drawer-fallback-trigger { display: block; margin-inline-end: auto; }
 /* Material switches from its compact trigger to the search field at 60em. */
 @media (width >= 60em) { .md-header__button.site-search-trigger { display: none; } }
 
@@ -95,8 +95,13 @@ body, .md-typeset {
   height: 100%;
   padding-block: 0;
   background: var(--md-default-bg-color);
+  visibility: hidden;
 }
-[data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary { transform: translateX(12.1rem); }
+[data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary,
+.md-sidebar--primary:has(#site-navigation-fallback:target) {
+  visibility: visible;
+  transform: translateX(12.1rem);
+}
 .site-navigation {
   inset: 0 auto 0 0;
   width: min(18rem, calc(100vw - 2rem));
@@ -117,6 +122,7 @@ body, .md-typeset {
   width: 100%;
   height: auto;
   transform: none;
+  visibility: visible;
   box-shadow: none;
 }
 .site-navigation .md-sidebar__scrollwrap {
@@ -187,6 +193,13 @@ body, .md-typeset {
   transform: none;
   transition: none;
 }
+/* The CSS-only drawer exposes its complete link list instead of relying on hidden checkboxes. */
+.md-sidebar--primary:has(#site-navigation-fallback:target) .md-nav__item--nested > .md-nav {
+  display: block;
+}
+.md-sidebar--primary:has(#site-navigation-fallback:target) .md-nav__container > label[for^="__nav_"] {
+  display: none;
+}
 .md-sidebar--primary .md-nav__item--nested > .md-nav > .md-nav__list { padding-inline-start: .9rem; }
 .md-sidebar--primary .md-nav__item--nested > .md-nav > .md-nav__title { display: none; }
 /* Keep the current page link in the drawer when Material adds its TOC shortcut. */
@@ -209,6 +222,12 @@ body, .md-typeset {
   font-size: 1.35rem;
 }
 .md-sidebar--primary .site-drawer-close { cursor: pointer; }
+.md-sidebar--primary .site-drawer-fallback-close {
+  inline-size: auto;
+  padding-inline: .55rem;
+  font-size: .85rem;
+  text-decoration: none;
+}
 .md-sidebar--primary .site-drawer-close:focus-visible {
   outline: 2px solid var(--nilbc-blue);
   outline-offset: -2px;
@@ -390,6 +409,9 @@ body, .md-typeset {
 .show-archive button:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: 2px; }
 .show-archive th[aria-sort="ascending"] button::after { content: " \2191" / ""; }
 .show-archive th[aria-sort="descending"] button::after { content: " \2193" / ""; }
+.show-archive__details { margin-block: 1rem; }
+.show-archive__details > summary { color: var(--nilbc-blue-deep); cursor: pointer; font-weight: 700; }
+.show-archive__details > p { margin-block: .65rem; }
 @media (width >= 64rem) {
   .md-typeset .home { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: end; }
   .home-intro { grid-template-columns: minmax(0, 1fr) minmax(0, .32fr); border: 0; }

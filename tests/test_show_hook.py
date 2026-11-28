@@ -44,6 +44,7 @@ def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object
 
 	assert '<table class="show-archive">' in html
 	assert 'role="status"' in html
+	assert "Recorded display details" in html
 	assert "../2026-11-14-downers_grove_public_library/" in html
 	assert "2026-12-12-glenside_library" not in html
 
@@ -57,6 +58,7 @@ def test_documented_track_length_appears_in_archive(monkeypatch: object) -> None
 
 	archive = shows._archive_html([show])
 
+	assert "Recorded display details (1 shows)" in archive
 	assert "Track length (ft)" in archive
 	assert "<td>180</td>" in archive
 

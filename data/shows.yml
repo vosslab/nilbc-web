@@ -129,6 +129,7 @@ venues:
     postal_code: '61107'
     website: https://nicholasconservatory.com/admission
     type: garden
+    region: Rockford
   brickworld_holiday_joy_2:
     name: Brickworld Holiday Joy
     address: ''
@@ -249,9 +250,10 @@ venues:
   nebraska_brick_days_council_bluffs_ia:
     name: Nebraska Brick Days - Council Bluffs, IA
     address: ''
-    city: ''
-    state: ''
+    city: Council Bluffs
+    state: IA
     postal_code: ''
+    region: Council Bluffs, IA
   bloomingdale_public_library:
     name: Bloomingdale Public Library
     address: ''
@@ -288,15 +290,17 @@ venues:
   chicago_choral_artists_fundraiser_show_oak_park_il:
     name: Chicago Choral Artists Fundraiser Show - Oak Park, IL
     address: ''
-    city: ''
-    state: ''
+    city: Oak Park
+    state: IL
     postal_code: ''
+    region: Near West Suburbs
   16th_annual_lego_christmas_show_warrenville_il:
     name: 16th Annual LEGO Christmas Show - Warrenville, IL
     address: ''
-    city: ''
-    state: ''
+    city: Warrenville
+    state: IL
     postal_code: ''
+    region: DuPage County
   ela_area_public_library:
     name: Ela Area Public Library
     address: ''
@@ -313,6 +317,7 @@ venues:
     state: ''
     postal_code: ''
     type: resort
+    region: Southeast Wisconsin
   cantigny:
     name: Cantigny
     address: 1S151 Winfield Road
@@ -334,9 +339,10 @@ venues:
   chicago_choral_artists_fundraiser_river_forest:
     name: Chicago Choral Artists Fundraiser - River Forest
     address: ''
-    city: ''
-    state: ''
+    city: River Forest
+    state: IL
     postal_code: ''
+    region: Near West Suburbs
   geneva_history_center:
     name: Geneva History Center
     address: ''
@@ -383,13 +389,12 @@ venues:
     postal_code: ''
     type: museum
     region: Kane County
-  wizard_world_chicago:
-    name: Wizard World Chicago
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
+  donald_e_stephens_convention_center:
+    name: Donald E. Stephens Convention Center
+    city: Rosemont
+    state: IL
     type: convention
+    region: Northwest Suburbs
   helen_plum_library_lombard:
     name: Helen Plum Library - Lombard
     address: ''
@@ -435,6 +440,7 @@ venues:
     city: Northbrook
     state: IL
     type: library
+    region: North Suburbs
   glenside_library:
     name: Glenside Library
     city: Glendale Heights
@@ -473,12 +479,15 @@ venues:
     region: McHenry County
   la_grange:
     name: La Grange
+    city: La Grange
     state: IL
+    region: Near West Suburbs
   lyons_township_high_school_fieldhouse:
     name: Lyons Township High School Fieldhouse
     city: La Grange
     state: IL
     type: school
+    region: Near West Suburbs
   cinergy_center:
     name: Cinergy Center
     address: 525 Elm Street
@@ -486,16 +495,19 @@ venues:
     state: OH
     postal_code: '45202'
     type: convention
+    region: Cincinnati, OH
   westin_north_shore_hotel:
     name: Westin North Shore Hotel
     city: Wheeling
     state: IL
     type: hotel
+    region: North Suburbs
   mid_america_center:
     name: Mid-America Center
     city: Council Bluffs
     state: IA
     type: convention
+    region: Council Bluffs, IA
   schaumburg_location_pending:
     name: Schaumburg, IL
   aurora_location_pending:
@@ -608,6 +620,8 @@ events:
   end_date: '2027-01-10'
   status: confirmed
   hours: Saturday and Sunday 10 a.m. to 3 p.m.
+  notes: Included with regular admission.
+  host_url: https://nicholasconservatory.com/sinnissippi-station/
 - id: 2026-12-12-glenside_library
   venue: glenside_library
   start_date: '2026-12-12'
@@ -790,7 +804,8 @@ events:
   end_date: '2023-06-18'
   status: confirmed
 - id: 2023-04-nebraska_brick_days
-  venue: nebraska_brick_days
+  name: Nebraska Brick Days
+  venue: mid_america_center
   start_date: '2023-04-22'
   end_date: '2023-04-23'
   status: confirmed
@@ -860,7 +875,8 @@ events:
   end_date: '2021-10-10'
   status: confirmed
 - id: 2021-07-nebraska_brick_days
-  venue: nebraska_brick_days
+  name: Nebraska Brick Days
+  venue: mid_america_center
   start_date: '2021-07-24'
   end_date: '2021-07-25'
   status: confirmed
@@ -1171,12 +1187,14 @@ events:
   end_date: '2013-09-22'
   status: confirmed
 - id: 2013-08-wizard_world_chicago
-  venue: wizard_world_chicago
+  name: Wizard World Chicago
+  venue: donald_e_stephens_convention_center
   start_date: '2013-08-10'
   end_date: '2013-08-11'
   status: confirmed
 - id: 2013-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: brickworld_chicago
   start_date: '2013-06-15'
   end_date: '2013-06-16'
   status: confirmed
@@ -1205,6 +1223,7 @@ events:
   start_date: '2012-12-08'
   end_date: '2012-12-09'
   status: confirmed
+  notes: '[Watch the 2012 builder interview](https://www.youtube.com/watch?v=EHqW6MXctMo)'
 - id: 2012-10-cary_area_public_library
   venue: cary_area_library
   start_date: '2012-10-20'
@@ -1218,7 +1237,8 @@ events:
   end_date: '2012-09-16'
   status: confirmed
 - id: 2012-06-brickworld
-  venue: brickworld
+  name: Brickworld
+  venue: westin_north_shore_hotel
   start_date: '2012-06-16'
   end_date: '2012-06-17'
   status: confirmed
@@ -1409,7 +1429,10 @@ events:
   start_date: '2002-06-27'
   end_date: '2002-06-29'
   status: confirmed
+  layout_style: Modular with a cog railway
   notes: '[Club report](https://news.lugnet.com/announce/?n=1675)'
+  pictures:
+  - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798
 - id: 2002-03-02-high_wheeler_train_show
   name: High Wheeler Train Show
   venue: harper_college

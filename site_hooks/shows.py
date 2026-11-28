@@ -353,39 +353,68 @@ def _planned_html(shows: list[Show], today: date) -> str:
 
 
 def _archive_html(shows: list[Show]) -> str:
-	headings = (
-		("date", "Date"), ("name", "Show"), ("venue", "Venue"),
-		("region", "Region"), ("type", "Venue type"), ("members", "Members exhibiting"),
+	show_headings = (
+		("date", "Date"), ("name", "Show"), ("venue", "Venue and location"),
+		("region", "Region"), ("type", "Venue type"),
+	)
+	detail_headings = (
+		("date", "Date"), ("name", "Show"), ("members", "Members exhibiting"),
 		("track", "Track length (ft)"), ("layout", "Layout style"),
 	)
+	today = _today()
+	past_shows = [show for show in shows if show.end < today and is_confirmed(show)]
+	show_rows = []
+	detail_rows = []
+	for show in past_shows:
+		venue = show.venue
+		show_cells = (
+			_venue_line(show), venue.get("region"), str(venue.get("type") or "").capitalize(),
+		)
+		show_rows.append(_archive_row(show, show_cells))
+		detail_cells = (
+			show.data.get("members_exhibiting"), show.data.get("track_feet"), show.data.get("layout_style"),
+		)
+		if any(value not in (None, "") for value in detail_cells):
+			detail_rows.append(_archive_row(show, detail_cells))
+	archive = _archive_table(show_headings, show_rows, "Every documented past club show.", "show-archive")
+	if not detail_rows:
+		return archive
+	details = _archive_table(
+		detail_headings, detail_rows, "Recorded display details from past club shows.", "show-archive show-archive--details"
+	)
+	return (
+		f"<details class=\"show-archive__details\"><summary>Recorded display details "
+		f"({len(detail_rows)} shows)</summary><p>These figures appear only when a club record or "
+		"published source documents them. A dash means unrecorded.</p>"
+		f"{details}</details>{archive}"
+	)
+
+
+def _archive_table(
+	headings: tuple[tuple[str, str], ...], rows: list[str], caption: str, classes: str
+) -> str:
+	"""Render one keyboard-sortable archive table with its live status message."""
 	headers = []
 	for key, label in headings:
 		order = ' aria-sort="descending"' if key == "date" else ""
 		headers.append(f'<th scope="col" data-sort="{key}"{order}>{label}</th>')
-	today = _today()
-	rows = []
-	for show in shows:
-		if show.end >= today or not is_confirmed(show):
-			continue
-		venue = show.venue
-		cells = (
-			venue.get("name"), venue.get("region"), str(venue.get("type") or "").capitalize(),
-			show.data.get("members_exhibiting"), show.data.get("track_feet"), show.data.get("layout_style"),
-		)
-		rows.append(
-			f'<tr><td data-sort-value="{show.start.isoformat()}"><time datetime="{show.start.isoformat()}">'
-			f"{escape(_label(show))}</time></td>"
-			f"<th scope=\"row\"><a href=\"../{escape(show.id)}/\">"
-			f"{escape(show.name)}</a></th>"
-			f"{''.join(_archive_cell(value) for value in cells)}</tr>"
-		)
+	caption_id = "show-archive-details-caption" if "--details" in classes else "show-archive-caption"
 	return (
-		"<p>A dash means unrecorded.</p>"
-		"<div class=\"show-table-wrap\" tabindex=\"0\" role=\"region\" aria-labelledby=\"show-archive-caption\">"
-		"<table class=\"show-archive\">"
-		"<caption class=\"visually-hidden\" id=\"show-archive-caption\">Every documented past club show.</caption>"
-		f"<thead><tr>{''.join(headers)}</tr></thead><tbody>{''.join(rows)}</tbody></table>"
-		"</div><p class=\"visually-hidden\" role=\"status\" data-sort-status></p>"
+		'<section class="show-archive__table" data-show-table>'
+		f'<div class="show-table-wrap" tabindex="0" role="region" aria-labelledby="{caption_id}">'
+		f'<table class="{classes}"><caption class="visually-hidden" id="{caption_id}">{caption}</caption>'
+		f"<thead><tr>{''.join(headers)}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>"
+		'<p class="visually-hidden" role="status" data-sort-status></p></section>'
+	)
+
+
+def _archive_row(show: Show, cells: tuple[object, ...]) -> str:
+	"""Render the date and linked show title shared by archive tables."""
+	return (
+		f'<tr><td data-sort-value="{show.start.isoformat()}"><time datetime="{show.start.isoformat()}">'
+		f"{escape(_label(show))}</time></td>"
+		f"<th scope=\"row\"><a href=\"../{escape(show.id)}/\">{escape(show.name)}</a></th>"
+		f"{''.join(_archive_cell(value) for value in cells)}</tr>"
 	)
 
 

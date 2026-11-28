@@ -29,6 +29,8 @@ Castles, animals, and characters appear alongside the trains.
 
 Animals and characters give builders another way to tell a story in a display.
 
+![Colorful brick-built animals in a woodland display.](../assets/images/shows/2026-05-algonquin_public_library/photos/algonquin_animals_2026_thumb.webp){ width="640" height="475" loading="lazy" }
+
 ## Screen and story { #screen }
 
 Members also bring starships and models based on favorite stories.
