@@ -1,6 +1,6 @@
 # Version E delivery ledger
 
-[Approved plan](../active/version_e.md). The local release candidate contains 138 show details
+[Approved plan](../active/version_e.md). The local release candidate contains 154 show details
 dating back to the club's first public event in March 2002.
 
 ## Milestone evidence
@@ -8,13 +8,13 @@ dating back to the club's first public event in March 2002.
 | Milestone | Owner | Status and evidence |
 | --- | --- | --- |
 | M1 Static build | Build and Pages | Local build emits `dist/`. [mkdocs.yml](../../../mkdocs.yml), [build_github_pages.sh](../../../build_github_pages.sh) |
-| M2 Show records | Catalog | The catalog supplies stable IDs for 136 NILTC-era shows and two scheduled NILBC-era shows. [shows.yml](../../../data/shows.yml) |
+| M2 Show records | Catalog | The catalog supplies stable IDs for 136 NILTC-era shows and 18 confirmed or planned NILBC-era shows. [shows.yml](../../../data/shows.yml) |
 | M3 Venue facts | Catalog | Reused verified venue details and public schedule links. Unrecorded statistics stay blank. [shows.yml](../../../data/shows.yml) |
 | M4 Homepage | Design, browser checks | Captured the first 1280 x 800 and 1440 x 900 desktop view and the 390 x 844 phone view. [Homepage source](../../../site_src/index.md) |
 | M5 Calendar | Show core | Generates confirmed shows using America/Chicago dates. Tests cover month boundaries and multi-day events. [test_show_hook.py](../../../tests/test_show_hook.py) |
-| M6 Show details | Show core, content | Built all 138 detail pages from the catalog and connected available media by show ID. [show_media.yml](../../../data/show_media.yml), [shows.py](../../../site_hooks/shows.py) |
+| M6 Show details | Show core, content | Built all 154 detail pages from the catalog and connected available media by show ID. [show_media.yml](../../../data/show_media.yml), [shows.py](../../../site_hooks/shows.py) |
 | M7 Archive | Show core, browser checks | Unified history and progressive table sorting. Browser tests cover keyboard sorting and browsing with JavaScript disabled. [smoke.spec.ts](../../../tests/playwright/smoke.spec.ts) |
-| M8 Visitor content | Content, audience reviewers | Added [member resources](../../../site_src/members/index.md) and verified all six [audience routes](../../SITE_AUDIENCES.md) with desktop keyboard and phone-width input. |
+| M8 Visitor content | Content, audience reviewers | Added [member resources](../../../site_src/members/index.md) and verified the five [release audience routes](../../SITE_AUDIENCES.md) on desktop and phone viewports. |
 | M9 In the news | News catalog, maintenance | The build renders 40 published links and both social accounts from [news.yml](../../../data/news.yml) and [social.yml](../../../data/social.yml). [News page](../../../site_src/news/index.md) |
 | M10 Booking | Content | The host page explains the exhibit, what to include, and how to email the club. [Booking page](../../../site_src/book-us.md) |
 | M11 Drawing review | Layout review | Reviewed 47 private PDFs from 23 show folders. Final revision remains unverified for every show. The audit stays in `LOCAL_ONLY/version_e_layout_review.md`. |
@@ -59,13 +59,15 @@ The November 28, 2026 local preview check started at Home on a 1280 x 800 deskto
 
 | Audience | Observed outcome |
 | --- | --- |
-| General public | Found the December 12-13 Glenside Library show, address, posted hours, host link, and visitor guide. On a phone, the guide is under Shows in the menu. |
-| Potential members | Reached shared display examples and the membership inquiry draft link. |
+| General public | Found the December 12-13 Glenside Library show, address, available hours, host link, and the visitor guide linked from the show page. |
+| Potential members | Reached shared display examples, found the 18+ eligibility rule and family show link above the membership inquiry, and verified the Board's original DOCX link. |
 | Potential venues | Viewed a show photo, found the inquiry checklist, and verified the exhibit invitation draft link. |
 | Current members | Found the club standards, Brick Track Planner, and the published Glenside show details. |
 | Media | Found the club's founding history, the Glenside host's event link, the media contact, and coverage attributed to the Chicago Tribune. |
 
-The first desktop view showed the club identity, next show, all three show photos, and primary
-routes. The phone view showed the next show and its date and venue, with the address and hours on
-the show page. Upcoming Glenside and archived Northbrook shared the same event-page structure.
-Northbrook's photos showed the display. Diagram review is pending a verified final drawing.
+The first desktop view showed the club identity, all five audience links, the next confirmed
+public show, and a wide photo of the Barrington display. The phone view showed the five audience
+links and the next show's date and venue. Both views had a public calendar on Visit. The Morton
+Arboretum show appeared in the confirmed member-only section with the host's admission rules.
+Upcoming Glenside and archived Northbrook shared the same event-page structure. Northbrook's
+photos showed the display. Diagram review is pending a verified final drawing.

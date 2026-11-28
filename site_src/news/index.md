@@ -1,16 +1,16 @@
 ---
-title: In the news
+title: Press & coverage
 description: Newspaper stories, television segments, and local guides about the Northern Illinois Brick Club, formerly NILTC.
 ---
 
-# In the news
+# Press & coverage
 
 Newspaper stories and television segments about the Northern Illinois Brick Club and our shows.
 Earlier coverage uses the club's former name, Northern Illinois LEGO Train Club (NILTC).
 
 <!-- social-links -->
 
-[Contact us for media inquiries](../about/index.md#media-inquiries).
+Read the [club's background](../about/index.md) or [contact us for media inquiries](../about/index.md#media-inquiries).
 
 <!-- press-coverage -->
 

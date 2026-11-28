@@ -586,8 +586,11 @@ events:
   venue: morton_arboretum
   start_date: '2027-03-06'
   end_date: '2027-03-07'
-  status: tentative
-  notes: Check with the Arboretum for admission and visitor hours once the event is announced.
+  status: confirmed
+  visitor_access: members_only
+  visitor_access_note: Open only to Morton Arboretum members. Buy timed tickets online in advance through the Arboretum.
+  host_url: https://mortonarb.org/explore/activities/events/lego-trains/
+  hours: Saturday, 8 a.m.-6 p.m. and Sunday, 8 a.m.-4 p.m.
 - id: 2027-02-06-bensenville_community_public_library
   venue: bensenville_community_public_library
   start_date: '2027-02-06'

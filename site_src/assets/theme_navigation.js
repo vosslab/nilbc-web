@@ -5,7 +5,7 @@ const sidebar = document.querySelector(".md-sidebar--primary");
 if (drawerToggle && drawerLabel && sidebar) {
   const compactNavigation = matchMedia("(width < 76.25em)");
   const outside = document.querySelectorAll(
-    ".md-header, .md-content, .md-sidebar--secondary, .md-footer, [data-md-component=skip]",
+    ".md-header, .audience-nav, .md-content, .md-sidebar--secondary, .md-footer, [data-md-component=skip]",
   );
   const rootTitle = sidebar.querySelector(".md-nav--primary > .md-nav__title");
   const items = [...sidebar.querySelectorAll(".md-nav--primary > .md-nav__list > li")];

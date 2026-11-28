@@ -23,4 +23,4 @@ There is no permanent display. Each [show](../shows/index.md) is assembled for i
 
 For interviews or questions about Northern Illinois Brick Club and its shows,
 email [niltc.contact@gmail.com](mailto:niltc.contact@gmail.com?subject=Media%20inquiry).
-For past coverage, see [In the news](../news/index.md).
+For past stories, see [Press & coverage](../news/index.md).

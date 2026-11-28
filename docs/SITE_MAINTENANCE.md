@@ -12,7 +12,8 @@ so update the source record instead of editing generated pages.
 | A show photo or its caption | [show_media.yml](../data/show_media.yml) and its show folder | That show's page |
 | Photos featured in the gallery | [gallery.md](../site_src/shows/gallery.md) | Show gallery |
 | A final display diagram | The show's `layout.svg` file | That show's display plan |
-| Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | In the news page |
+| Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | Press & coverage page |
+| A builder spotlight | [builder_spotlights.yml](../data/builder_spotlights.yml) | Builder of the Month archive |
 | An AFOL word or definition | [glossary.yml](../data/glossary.yml) | AFOL glossary |
 | A regular public page | The matching file in [site_src](../site_src/) | Its published page |
 | A library map point or ZIP-search venue | The matching file in [data/locations](../data/locations/) | Map markers and nearby-show results |
@@ -55,6 +56,10 @@ detail page. Use `planned_month: '2028-11'` in place of `start_date` and `end_da
 know the month. When the dates and venue are ready for visitors, enter the exact dates, remove
 `planned_month`, and set `status: confirmed`. Confirmed dates feed the homepage and ZIP finder,
 and the show joins the archive after its final day.
+
+When a host limits a confirmed show to its own members, set `visitor_access: members_only`.
+Use `visitor_access_note` for the host's eligibility and ticket details. Visit lists these events
+in their own section, and the homepage, calendar, and ZIP search feature shows open to the public.
 
 ### Typical show update
 
@@ -121,12 +126,21 @@ account. Update [glossary.yml](../data/glossary.yml) to add a term under its exi
 Each term has a `term` and a plain-language `definition`. Use a short show-related example when it
 helps a new visitor understand the word. Keep published term names stable so links still work.
 
+For the [Builder of the Month archive](../site_src/builds/builder-spotlights/index.md), update
+[builder_spotlights.yml](../data/builder_spotlights.yml). Keep the original credited name and date,
+write a short summary in your own words, and link to the original post and photos. Store source
+transcriptions and editorial notes in ignored local storage.
+
 ## Edit public prose
 
 Public pages live under [site_src](../site_src/). Open the page that matches the route in the site
 navigation, change the Markdown or front matter, and preview it. Write for a visitor who is new to
 the club. Keep dates, prices, accessibility details, and contact information tied to a verified
 source. Link to the show record or host page when information is specific to one event.
+
+Use the [Board's bylaws (DOCX)](https://niltc.org/wp-content/uploads/2024/10/NILTC-BYLAWS-v2.0.docx)
+for eligibility and the application process. Link directly to Board-published DOCX files on
+NILTC.org. Check the [published membership page](https://niltc.org/membership) when updating dues.
 
 ## Maintain map and ZIP data
 

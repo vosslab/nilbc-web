@@ -11,4 +11,10 @@
   {% endif %}
   {# Name Material's search dialog while keeping the upstream search markup and behavior. #}
   {{ super() | replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Site search"') }}
+  {% set audience_labels = ["Visit", "Join the club", "Host a display", "Member resources", "Press & coverage"] %}
+  <nav class="audience-nav md-grid" aria-label="Audience navigation">
+    {% for item in nav.items if item.title in audience_labels %}
+      <a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </nav>
 {% endblock %}

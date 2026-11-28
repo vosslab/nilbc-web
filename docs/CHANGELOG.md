@@ -19,6 +19,8 @@
 - Expand the Bricks & Minifigs listing to include Algonquin and other verified regional stores.
 - Map Chicagoland communities that hosted library shows and link to the show history by town.
 - Let visitors filter upcoming shows to 10 miles from a U.S. ZIP code in their browser.
+- Archive 12 Builder of the Month interviews with dated summaries, original posts, and
+  134 original photo links.
 
 ### Behavior or Interface Changes
 
@@ -45,6 +47,13 @@
 - Serve a smaller homepage train photo when it fits the card and defer the hidden mascot image on
   phones.
 - Link from the Builds page to membership information.
+- Give Matchstick a round red head and a transparent background in the browser tab icon.
+- Put the five audience routes and a compact next-show summary on Home. Move the full calendar
+  to Visit and feature one wide show photo on Home.
+- Restore the 18-and-older membership requirement, inquiry steps, dues, and Board approval details.
+  Link to the Board's original downloadable bylaws DOCX.
+- Confirm the March 2027 Morton Arboretum show with advance timed tickets for Arboretum members.
+  List it separately from upcoming public shows.
 
 ### Developer Tests and Notes
 

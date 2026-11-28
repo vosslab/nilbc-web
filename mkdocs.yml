@@ -16,7 +16,7 @@ theme:
   custom_dir: overrides
   language: en
   logo: assets/images/brand/logo.webp
-  favicon: assets/images/brand/matchstick-favicon.png
+  favicon: assets/images/brand/matchstick-head-favicon.png
   font: false
   features:
     - navigation.sections
@@ -38,20 +38,20 @@ theme:
 
 nav:
   - Home: index.md
+  - Visit: shows/index.md
+  - Join the club: join/index.md
+  - Host a display: book-us.md
+  - Member resources: members/index.md
+  - Press & coverage: news/index.md
   - Shows:
-      - Upcoming shows: shows/index.md
       - All shows: shows/archive.md
       - Library show map: shows/library-map.md
       - Visiting a show: shows/visiting.md
       - Show photos: shows/gallery.md
   - Builds:
       - Worlds we build: builds/index.md
+      - Builder of the Month: builds/builder-spotlights/index.md
       - AFOL glossary: glossary/index.md
-  - In the news: news/index.md
-  - Join:
-      - Joining the club: join/index.md
-      - Member resources: members/index.md
-  - Book Us: book-us.md
   - About: about/index.md
 
 plugins:
@@ -62,6 +62,7 @@ hooks:
   - site_hooks/news.py
   - site_hooks/glossary.py
   - site_hooks/library_map.py
+  - site_hooks/builder_spotlights.py
 
 markdown_extensions:
   - attr_list

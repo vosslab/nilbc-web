@@ -96,6 +96,33 @@ def test_tentative_shows_stay_out_of_confirmed_public_views(monkeypatch: object)
 	assert list(towns) == ["Past Town"]
 
 
+def test_member_only_show_stays_out_of_public_calendar_and_zip_cards(monkeypatch: object) -> None:
+	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
+	member_only = shows.Show(
+		"member-display", "Member display", "garden",
+		{"name": "Garden", "city": "Lisle", "type": "garden"},
+		date(2026, 12, 5), date(2026, 12, 6),
+		{
+			"visitor_access": "members_only",
+			"visitor_access_note": "Open only to host members with timed tickets.",
+		},
+	)
+	public_show = shows.Show(
+		"public-show", "Public show", "library",
+		{"name": "Library", "city": "Lisle", "type": "library"},
+		date(2026, 12, 12), date(2026, 12, 13), {},
+	)
+
+	assert not shows.is_public(member_only)
+	assert 'href="shows/public-show/"' in shows._next_show_html([member_only, public_show])
+	assert "Member display" not in shows._calendar_html([member_only, public_show])
+	visit_html = shows._upcoming_html([member_only, public_show])
+	public_list, restricted_list = visit_html.split('<section class="restricted-shows"', maxsplit=1)
+	assert "Member display" not in public_list
+	assert "Member display" in restricted_list
+	assert "Open only to host members with timed tickets." in shows._detail_markdown(member_only)
+
+
 def test_month_only_planned_show_uses_month_precision(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 	planned = shows.Show(

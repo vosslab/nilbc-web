@@ -1,9 +1,9 @@
 ---
-title: Book us
+title: Host a display
 description: Invite Northern Illinois Brick Club to bring a brick-built display to your library, museum, convention, or community event.
 ---
 
-# Book Northern Illinois Brick Club
+# Host a display
 
 Northern Illinois Brick Club brings family-friendly brick displays to libraries, museums, conventions, and community events across the Chicago area. A display can include running trains, city scenes, castles, spacecraft, creatures, and the small details visitors enjoy discovering together.
 

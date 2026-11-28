@@ -57,10 +57,10 @@ independently. Integrate media after agreeing on show IDs.
 what demonstrates each outcome in the [delivery ledger](../workstreams/version_e_delivery.md).
 
 **Awesome.** Review the first ordinary 16:10 desktop view from the top of Home. Visitors can
-tell who NILBC is, see what members build in real show photos, and spot the next show and
-primary routes. On a phone, find the next show and read its practical details. Compare a
-representative upcoming show with an archived show. They use a consistent layout, and any
-published photos or verified final diagrams help explain what visitors see at the display.
+tell who NILBC is, see a real show photo, and spot the next confirmed public show and all five
+audience links. On a phone, look for the same links near the top and in the menu. Use Visit for
+the calendar and practical show details. Compare a representative upcoming show with an archived
+show for consistent layout, clear photos, and verified final diagrams where available.
 
 Report the first unmet outcome in visitor terms, with the audience, device, and page. For
 example, "A host can't tell what to include in the booking email." The manager routes fixes

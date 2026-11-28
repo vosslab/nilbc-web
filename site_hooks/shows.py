@@ -64,6 +64,9 @@ def catalog() -> list[Show]:
 		start, end = _schedule_dates(event, show_id)
 		if end < start:
 			raise ValueError(f"{show_id}: end_date is before start_date")
+		visitor_access = event.get("visitor_access", "public")
+		if visitor_access not in {"public", "members_only"}:
+			raise ValueError(f"{show_id}: visitor_access must be `public` or `members_only`")
 		name = event.get("name") or venues[venue_id].get("name", show_id)
 		shows.append(
 			Show(show_id, name, venue_id, venues[venue_id], start, end, event)
@@ -163,10 +166,10 @@ def _label(show: Show) -> str:
 	return f"{show.start.strftime('%B %-d, %Y')} - {show.end.strftime('%B %-d, %Y')}"
 
 
-def _venue_line(show: Show) -> str:
+def _venue_line(show: Show, include_name: bool = True) -> str:
 	venue = show.venue
-	place = ", ".join(value for value in (venue.get("city"), venue.get("state")) if value)
-	return f"{venue.get('name', show.name)}{f', {place}' if place else ''}"
+	name = venue.get("name", show.name) if include_name else ""
+	return ", ".join(value for value in (name, venue.get("city"), venue.get("state")) if value)
 
 
 def _link(show: Show, prefix: str = "") -> str:
@@ -178,11 +181,17 @@ def is_confirmed(show: Show) -> bool:
 	return show.data.get("status", "confirmed") == "confirmed"
 
 
+def is_public(show: Show) -> bool:
+	"""Return whether a confirmed listing is open to the general public."""
+	return show.data.get("visitor_access", "public") == "public"
+
+
 def _upcoming(shows: list[Show], today: date) -> list[Show]:
+	"""Return confirmed future shows that a general visitor can attend."""
 	upcoming = (
 		show
 		for show in shows
-		if show.end >= today and is_confirmed(show)
+		if show.end >= today and is_confirmed(show) and is_public(show)
 	)
 	return sorted(upcoming, key=lambda show: show.start)
 
@@ -195,12 +204,13 @@ def _next_show_html(shows: list[Show]) -> str:
 			"<a href=\"shows/archive/\">Explore past shows</a>.</p>"
 		)
 	show = upcoming[0]
+	venue = _venue_line(show, include_name=show.name != show.venue.get("name", show.name))
+	location = f"<br>{escape(venue)}" if venue else ""
 	return (
 		"<section class=\"next-show-card\" aria-labelledby=\"next-show-title\">"
 		"<p class=\"next-show-card__label\">Next show</p>"
 		f"<h2 id=\"next-show-title\">{_link(show, 'shows/')}</h2>"
-		f"<p><time datetime=\"{show.start.isoformat()}\">{escape(_label(show))}</time><br>{escape(_venue_line(show))}</p>"
-		"<p><a href=\"shows/\">See every upcoming show</a></p></section>"
+		f"<p><time datetime=\"{show.start.isoformat()}\">{escape(_label(show))}</time>{location}</p></section>"
 	)
 
 
@@ -258,9 +268,10 @@ def _show_coordinates(venue_id: str, points: dict) -> str:
 def _upcoming_html(shows: list[Show]) -> str:
 	today = _today()
 	upcoming = _upcoming(shows, today)
+	restricted = _restricted_html(shows, today)
 	planned = _planned_html(shows, today)
 	if not upcoming:
-		return "<p>New confirmed public dates will appear here.</p>" + planned
+		return "<p>New confirmed public dates will appear here.</p>" + restricted + planned
 	with (LOCATIONS / "show_venues.yml").open(encoding="utf-8") as handle:
 		points = yaml.safe_load(handle)
 	if not isinstance(points, dict):
@@ -270,12 +281,49 @@ def _upcoming_html(shows: list[Show]) -> str:
 		hours = f"<p>{escape(str(show.data['hours']))}</p>" if show.data.get("hours") else ""
 		items.append(
 			f'<article class="show-card"{_show_coordinates(show.venue_id, points)}>'
-			f"<h2>{_link(show)}</h2>"
+			f"<h3>{_link(show)}</h3>"
 			f"<p><time datetime=\"{show.start.isoformat()}\">"
 			f"{escape(_label(show))}</time><br>{escape(_venue_line(show))}</p>"
 			f"{hours}</article>"
 		)
-	return "<div class=\"show-list\">" + "".join(items) + "</div>" + planned
+	return (
+		'<div class="visit-schedule">'
+		'<section class="show-list" aria-labelledby="public-shows-title">'
+		'<h2 id="public-shows-title">Upcoming public shows</h2>'
+		f'{"".join(items)}</section>{_calendar_html(shows)}</div>'
+		f'{restricted}{planned}'
+	)
+
+
+def _restricted_html(shows: list[Show], today: date) -> str:
+	"""List confirmed host-member displays apart from public visitor listings."""
+	restricted = sorted(
+		(
+			show for show in shows
+			if show.end >= today and is_confirmed(show) and not is_public(show)
+		),
+		key=lambda show: show.start,
+	)
+	if not restricted:
+		return ""
+	items = []
+	for show in restricted:
+		note = escape(str(show.data.get("visitor_access_note", "")))
+		item = (
+			"<article>"
+			f"<h3>{_link(show)}</h3>"
+			f"<p><time datetime=\"{show.start.isoformat()}\">{escape(_label(show))}</time><br>"
+			f"{escape(_venue_line(show))}</p>"
+		)
+		if note:
+			item += f"<p>{note}</p>"
+		items.append(item + "</article>")
+	return (
+		'<section class="restricted-shows" aria-labelledby="restricted-shows-title">'
+		'<h2 id="restricted-shows-title">Confirmed member-only displays</h2>'
+		"<p>Check the host's admission requirements before planning your visit.</p>"
+		f"{''.join(items)}</section>"
+	)
 
 
 def _planned_html(shows: list[Show], today: date) -> str:
@@ -347,6 +395,9 @@ def _detail_markdown(show: Show) -> str:
 	lines = [f"# {show.name}", "", f"**{_label(show)}**"]
 	if show.data.get("status") == "tentative":
 		lines.extend(["", "Planned show. Check back for confirmed dates and visitor information."])
+	if not is_public(show):
+		access_note = str(show.data.get("visitor_access_note", "Follow the host's admission rules."))
+		lines.extend(["", "## Admission", "", access_note])
 	lines.extend(["", venue.get("name", "")])
 	address_parts = (
 		venue.get("address"), venue.get("city"), venue.get("state"),
@@ -397,6 +448,7 @@ def _detail_markdown(show: Show) -> str:
 		caption = f"\n\n*{image['caption']}*" if image.get("caption") else ""
 		path = image["path"] if str(image["path"]).startswith("assets/") else "assets/" + image["path"]
 		lines.extend(["", f"![{image['alt']}](../../{path}){caption}"])
+	lines.extend(["", "[What to expect at a show](../visiting.md)"])
 	return "\n".join(lines) + "\n"
 
 
@@ -433,7 +485,7 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 		return markdown
 	shows = catalog()
 	if page.file.src_uri == "index.md":
-		return markdown.replace("<!-- next-show -->", _next_show_html(shows) + _calendar_html(shows))
+		return markdown.replace("<!-- next-show -->", _next_show_html(shows))
 	if page.file.src_uri == "shows/index.md":
 		return markdown.replace("<!-- upcoming-shows -->", _upcoming_html(shows))
 	return markdown.replace("<!-- show-archive -->", _archive_html(shows))
