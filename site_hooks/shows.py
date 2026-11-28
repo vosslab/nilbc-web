@@ -208,7 +208,7 @@ def _next_show_html(shows: list[Show]) -> str:
 	location = f"<br>{escape(venue)}" if venue else ""
 	return (
 		"<section class=\"next-show-card\" aria-labelledby=\"next-show-title\">"
-		"<p class=\"next-show-card__label\">Next show</p>"
+		"<p class=\"next-show-card__label\">Next public show</p>"
 		f"<h2 id=\"next-show-title\">{_link(show, 'shows/')}</h2>"
 		f"<p><time datetime=\"{show.start.isoformat()}\">{escape(_label(show))}</time>{location}</p></section>"
 	)

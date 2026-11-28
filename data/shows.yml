@@ -575,7 +575,7 @@ events:
   end_date: '2027-05-02'
   status: tentative
   hours: Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
-  notes: The organizer has announced the convention. The club's display is still planned.
+  notes: The organizer has announced the convention dates. Our display is tentative.
   host_url: https://www.brickdays.com/brick-days-omaha
 - id: 2027-04-03-huntley_area_public_library
   venue: huntley_area_public_library
@@ -588,7 +588,7 @@ events:
   end_date: '2027-03-07'
   status: confirmed
   visitor_access: members_only
-  visitor_access_note: Open only to Morton Arboretum members. Buy timed tickets online in advance through the Arboretum.
+  visitor_access_note: The show is open to Morton Arboretum members only. Buy a timed ticket online in advance from the Arboretum.
   host_url: https://mortonarb.org/explore/activities/events/lego-trains/
   hours: Saturday, 8 a.m.-6 p.m. and Sunday, 8 a.m.-4 p.m.
 - id: 2027-02-06-bensenville_community_public_library
@@ -607,7 +607,7 @@ events:
   start_date: '2026-12-12'
   end_date: '2026-12-13'
   status: confirmed
-  hours: Sunday 1:00 p.m. to 4:00 p.m.; check the venue for Saturday hours.
+  hours: Sunday from 1 to 4 p.m. Check with the library for Saturday hours.
   host_url: https://glenside.librarycalendar.com/index.php/events/month/2026/12
 - id: 2026-11-14-downers_grove_public_library
   venue: downers_grove_public_library

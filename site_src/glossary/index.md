@@ -25,12 +25,10 @@ for the club's display standards and track planner.
 
 ## Further reading
 
-- Common fan shorthand and names to search when you need a particular piece.
-  [BrickLink terms](https://www.bricklink.com/help.asp?helpID=973) and
-  [Studio's part names](https://studiohelp.bricklink.com/hc/en-us/articles/6502499385111-Finding-parts)
-- How landscaped sections join and how train curves fit together.
-  [MILS](https://www.abellon.net/MILS/) and
-  [L-Gauge track geometry](https://l-gauge.org/wiki/index.php/Track_Geometry)
-- Ways to find pieces when you know their numbers or have a digital design.
-  [LEGO's part number guide](https://www.lego.com/en-us/service/help-topics/article/identifying-lego-set-and-piece-numbers) and
-  [Studio's guide to Wanted Lists](https://studiohelp.bricklink.com/hc/en-us/articles/5705925898135-Upload-as-a-Wanted-List)
+- Look up fan shorthand in [BrickLink's glossary](https://www.bricklink.com/help.asp?helpID=973).
+  Use [Studio's part names](https://studiohelp.bricklink.com/hc/en-us/articles/6502499385111-Finding-parts)
+  when you're searching for a particular piece.
+- See how landscaped sections join in the [MILS guide](https://www.abellon.net/MILS/) and how train
+  curves fit together in [L-Gauge track geometry](https://l-gauge.org/wiki/index.php/Track_Geometry).
+- Find a set or piece number with [LEGO's part number guide](https://www.lego.com/en-us/service/help-topics/article/identifying-lego-set-and-piece-numbers).
+  For a digital design, see [Studio's guide to Wanted Lists](https://studiohelp.bricklink.com/hc/en-us/articles/5705925898135-Upload-as-a-Wanted-List).

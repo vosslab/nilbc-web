@@ -5,19 +5,24 @@ description: Northern Illinois Brick Club is an independent group of adult brick
 
 # About Northern Illinois Brick Club
 
-Northern Illinois Brick Club is an independent group of adult brick builders who share their work at public shows across the region.
+Northern Illinois Brick Club is an independent group of adult brick builders. We share our work
+at public shows across the region.
 
 ## One club, a new name
 
-The club began in 2001 as Northern Illinois LEGO Train Club, or NILTC. In 2027 it became Northern Illinois Brick Club, or NILBC. The new name welcomes the trains, cities, castles, spacecraft, creatures, and other worlds members have always built.
+The club began in 2001 as Northern Illinois LEGO Train Club (NILTC). From 2027 on, the same club
+goes by Northern Illinois Brick Club (NILBC). The name reflects what members have always built,
+from trains and cities to castles, spacecraft, and creatures.
 
-The club is independent. LEGO is a trademark of the LEGO Group, which does not sponsor the club.
+LEGO is a trademark of the LEGO Group, which does not sponsor the club.
 
 ## A shared history
 
-The [show archive](../shows/archive.md) brings together the club's first exhibitions and recent shows. It preserves the recorded names and dates for each event.
+The [show archive](../shows/archive.md) lists the recorded names and dates of our shows, going
+back to the club's first public displays.
 
-There is no permanent display. Each [show](../shows/index.md) is assembled for its venue and then becomes a new chance to see members' work together.
+Our displays are temporary and change to fit each venue. Check the [show schedule](../shows/index.md)
+to see where we'll be next.
 
 ## Media inquiries
 

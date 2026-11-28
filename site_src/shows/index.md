@@ -4,14 +4,15 @@ title: Visit
 
 # Visit
 
-Find a public club display, then check the host's visitor details before you go.
+Choose a show below. Before you go, check with the host about show hours, parking, admission, and
+accessibility.
 
 <div>
 <search class="nearby-shows" data-nearby-shows hidden>
   <h2 id="nearby-shows-title">Find a show near you</h2>
   <p id="nearby-shows-help">
-    Find confirmed public shows within 10 miles of your ZIP code. Distances are straight-line
-    estimates from its Census location. Your ZIP stays in your browser.
+    Enter a ZIP code to find confirmed public shows within 10 miles. Distances are straight-line
+    estimates from the Census location for that ZIP code. Your ZIP stays in your browser.
   </p>
   <form
     class="nearby-shows__form"
@@ -48,5 +49,3 @@ Find a public club display, then check the host's visitor details before you go.
 </div>
 
 <!-- upcoming-shows -->
-
-Every host sets its own visitor hours, parking, and access policies. Check the venue website before traveling.

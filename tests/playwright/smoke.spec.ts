@@ -23,7 +23,7 @@ test("Home gives all five audiences a visible route and leads with the next show
       audience,
       desktop.getByRole("heading", { level: 1 }),
       desktop.getByRole("link", { name: "Find a show" }),
-      desktop.locator(".home-next-show"),
+      desktop.locator(".next-show-card"),
     ]) {
       await expect(firstView).toBeInViewport({ ratio: 1 });
     }
@@ -41,7 +41,7 @@ test("Home gives all five audiences a visible route and leads with the next show
       ratio: 1,
     });
     await expect(phone.getByRole("link", { name: "Find a show" })).toBeInViewport();
-    await expect(phone.locator(".home-next-show")).toBeInViewport({ ratio: 1 });
+    await expect(phone.locator(".next-show-card")).toBeInViewport({ ratio: 1 });
   } finally {
     await phoneContext.close();
   }

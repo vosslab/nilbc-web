@@ -1,12 +1,13 @@
 ---
 title: Builder of the Month
-description: A source-linked archive of Northern Illinois LEGO Train Club Builder of the Month profiles from 2021 through 2023.
+description: Builder of the Month profiles from 2021 through 2023, with links to the original Facebook posts.
 ---
 
 # Builder of the Month
 
-These profiles were published by Northern Illinois LEGO Train Club from 2021 through 2023. They remain part of Northern Illinois Brick Club's shared history.
+Northern Illinois LEGO Train Club published these profiles from 2021 through 2023. They're part of
+Northern Illinois Brick Club's history.
 
-Each entry includes links to its original post and photographs on Facebook.
+Each entry links to its original Facebook post and photographs.
 
 <!-- builder-spotlights -->

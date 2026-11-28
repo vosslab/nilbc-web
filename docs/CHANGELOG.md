@@ -57,6 +57,7 @@
 - Adopt the Biology Problems website's Material navigation style. Add breadcrumbs, collapsible
   Visit and Builds menus, and a club footer with page navigation and social links. Make the
   Matchstick icon a Home link in the upper-left header.
+- Edit public copy for clearer visitor directions, membership steps, and show descriptions.
 
 ### Developer Tests and Notes
 

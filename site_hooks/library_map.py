@@ -68,7 +68,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 	html = (
 		'<section class="library-map" aria-labelledby="library-map-heading">'
 		'<h2 id="library-map-heading">Past library hosts</h2>'
-		f"<p>{place_count} Chicagoland communities and {show_count} completed library shows.</p>"
+		f"<p>{place_count} Chicagoland communities have hosted {show_count} recorded library shows.</p>"
 		'<figure class="library-map__graphic">'
 		f'<svg viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}" role="group" '
 		'aria-labelledby="library-map-svg-title library-map-svg-description">'

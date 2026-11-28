@@ -5,7 +5,7 @@ description: Explore the trains, cities, castles, spacecraft, and characters tha
 
 # Worlds we build
 
-Trains run through many of our displays, and members build much more. Every public show brings together a new mix of layouts, scenes, and small details.
+Trains run through many of our displays. Members also bring cities, castles, spacecraft, and character builds. Each public show combines work from different builders.
 
 ## Trains and rail yards { #trains }
 
@@ -15,29 +15,29 @@ Shared track lets locomotives and [rolling stock](../glossary/index.md#rolling-s
 
 ## Cities and landmarks { #cities }
 
-City blocks, local places, and street scenes reward a closer look.
+Builders create city blocks, familiar local places, and street scenes.
 
 ![A brick-built Japanese bookshop beside flower stands and an elevated railway.](../assets/images/shows/2026-10-17-northbrook_public_library/photos/northbrook_street_2026_thumb.webp){ width="720" height="540" loading="lazy" }
 
 ## Castles { #castles }
 
-Castles, animals, and characters add unexpected corners to a club display.
+Castles, animals, and characters appear alongside the trains.
 
 ![A blue-roofed hall beside gray castle battlements and a livestock yard.](../assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_castle_2026_thumb.webp){ width="537" height="720" loading="lazy" }
 
 ## Creatures and characters { #creatures }
 
-Animals, characters, and unexpected companions give a display its personality.
+Animals and characters give builders another way to tell a story in a display.
 
 ## Screen and story { #screen }
 
-Starships, favorite stories, and imaginary worlds are part of the club too.
+Members also bring starships and models based on favorite stories.
 
 ![White, red, and black brick-built spacecraft on display stands.](../assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_spacecraft_2026_thumb.webp){ width="540" height="720" loading="lazy" }
 
-The [show gallery](../shows/gallery.md) follows these worlds back to the exhibitions where they appeared.
+Browse the [show gallery](../shows/gallery.md) to see these models at past exhibitions.
 
-Meet club members in the [Builder of the Month archive](builder-spotlights/index.md).
+Meet builders in the [Builder of the Month archive](builder-spotlights/index.md).
 
 [Join the club](../join/index.md) to build and exhibit with other members.
 

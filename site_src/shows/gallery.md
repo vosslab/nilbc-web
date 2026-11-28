@@ -1,11 +1,11 @@
 ---
 title: Show gallery
-description: A selection of real Northern Illinois Brick Club displays from recent public shows.
+description: Photos from recent Northern Illinois Brick Club shows.
 ---
 
 # Show gallery
 
-Every show combines a different set of builds. These photographs offer a glimpse of displays from recent exhibitions.
+These photographs show a few recent club displays.
 
 ## Barrington Area Library, September 2025
 
@@ -23,4 +23,5 @@ Every show combines a different set of builds. These photographs offer a glimpse
 
 ![A white, red, and black space fleet built from bricks.](../assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_spacecraft_2026_thumb.webp){ width="540" height="720" loading="lazy" }
 
-Find the dates and places in the [show archive](archive.md). Visit a future show to see the next layout in person.
+Find dates and venues in the [show archive](archive.md). Visit an [upcoming show](index.md) to see a
+new display in person.

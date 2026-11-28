@@ -22,7 +22,7 @@ hide:
     </figure>
   </section>
 
-  <section class="home-next-show" aria-label="Next show">
+  <section class="home-next-show" aria-label="Next public show">
 <!-- next-show -->
   </section>
 
@@ -32,9 +32,8 @@ hide:
       <figcaption>Freight yard at Barrington Area Library.</figcaption>
     </figure>
     <div class="home-builds__copy">
-      <p class="eyebrow">What we build</p>
-      <h2 id="home-builds-title">A whole club in one display.</h2>
-      <p>Trains connect member-built cities, stories, landscapes, and surprises. Every show is different because every builder brings a point of view.</p>
+      <h2 id="home-builds-title">What we build together</h2>
+      <p>Members bring their own trains, towns, and castles. We set them up together, so the display changes from show to show.</p>
       <a class="home-button" href="builds/">Explore builds</a>
     </div>
   </section>

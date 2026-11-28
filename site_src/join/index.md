@@ -1,6 +1,6 @@
 ---
 title: Join the club
-description: Northern Illinois Brick Club welcomes adult builders with trains, towns, castles, spacecraft, and other family-friendly brick creations.
+description: Learn how to join Northern Illinois Brick Club, what members build together, and what to include in your first email.
 ---
 
 # Join the club
@@ -8,19 +8,18 @@ description: Northern Illinois Brick Club welcomes adult builders with trains, t
 **Membership is open to builders age 18 or older.** Families and young builders are welcome at
 our public shows. [Find a public show](../shows/index.md).
 
-Northern Illinois Brick Club is for adult builders who want to make, learn, and exhibit together.
-Trains remain part of our shows, and builders with every kind of brick project are welcome.
+We welcome builders with all kinds of brick projects.
 
 ## What members do
 
 - Bring builds to public shows and help assemble shared displays.
-- Work on collaborative rail, city, and castle layouts.
+- Build rail, city, and castle layouts together.
 - Trade ideas about building techniques, lighting, parts, and stories.
 - Meet other adult builders from northern Illinois and southern Wisconsin.
 
 ## Start your application
 
-Tell us a little about yourself in your first email:
+Use your first email to tell us a little about yourself.
 
 - Your name and age.
 - The area where you live.
@@ -31,15 +30,15 @@ Tell us a little about yourself in your first email:
 
 ## What happens next
 
-We'll invite you to meet the club and bring a build or two to share. General membership meetings
-are held quarterly, usually in the Schaumburg area. After that introduction, complete a membership
-application. The Board must approve each application under the
+We'll invite you to a club meeting and ask you to bring a build or two to share. We hold general
+membership meetings quarterly, usually in the Schaumburg area. After you meet the club, fill out a
+membership application. The Board must approve each application under the
 [Club bylaws (DOCX)](https://niltc.org/wp-content/uploads/2024/10/NILTC-BYLAWS-v2.0.docx).
 
 ## Annual dues
 
 Current annual dues are **$50 for individual membership** and **$75 for joint membership**.
 Joint membership covers additional eligible adults who live at the same address as a member.
-Dues are paid when the application is completed.
+Pay your dues when you complete the application.
 
 Already a member or planning to exhibit with us? See the [member resources](../members/index.md).
