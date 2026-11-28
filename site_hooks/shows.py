@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from calendar import monthrange
 from dataclasses import dataclass
 from datetime import datetime, date
 from html import escape, unescape
@@ -48,7 +49,7 @@ def catalog() -> list[Show]:
 	for event in events:
 		if not isinstance(event, dict):
 			raise ValueError("each catalog event must be a mapping")
-		for key in ("id", "venue", "start_date", "end_date"):
+		for key in ("id", "venue"):
 			if key not in event:
 				raise ValueError(f"catalog event needs `{key}`")
 		show_id = event["id"]
@@ -60,8 +61,7 @@ def catalog() -> list[Show]:
 		venue_id = event["venue"]
 		if venue_id not in venues:
 			raise ValueError(f"{show_id}: unknown venue `{venue_id}`")
-		start = _date(event["start_date"], show_id, "start_date")
-		end = _date(event["end_date"], show_id, "end_date")
+		start, end = _schedule_dates(event, show_id)
 		if end < start:
 			raise ValueError(f"{show_id}: end_date is before start_date")
 		name = event.get("name") or venues[venue_id].get("name", show_id)
@@ -69,6 +69,22 @@ def catalog() -> list[Show]:
 			Show(show_id, name, venue_id, venues[venue_id], start, end, event)
 		)
 	return sorted(shows, key=lambda show: (show.start, show.id), reverse=True)
+
+
+def _schedule_dates(event: dict, show_id: str) -> tuple[date, date]:
+	"""Use month bounds for listing and expiry when the planned weekend is unknown."""
+	if "planned_month" not in event:
+		return (
+			_date(event.get("start_date"), show_id, "start_date"),
+			_date(event.get("end_date"), show_id, "end_date"),
+		)
+	month = event["planned_month"]
+	if not isinstance(month, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}", month):
+		raise ValueError(f"{show_id}: planned_month needs a YYYY-MM value")
+	if event.get("status") != "tentative" or {"start_date", "end_date"} & event.keys():
+		raise ValueError(f"{show_id}: use planned_month for tentative shows without exact dates")
+	start = _date(f"{month}-01", show_id, "planned_month")
+	return start, start.replace(day=monthrange(start.year, start.month)[1])
 
 
 def _date(value: object, show_id: str, field: str) -> date:
@@ -138,6 +154,8 @@ def _validate_images(shows: list[Show]) -> None:
 
 
 def _label(show: Show) -> str:
+	if "planned_month" in show.data:
+		return show.start.strftime("%B %Y")
 	if show.start == show.end:
 		return show.start.strftime("%B %-d, %Y")
 	if show.start.year == show.end.year and show.start.month == show.end.month:
@@ -155,11 +173,16 @@ def _link(show: Show, prefix: str = "") -> str:
 	return f"<a href=\"{escape(prefix + show.id)}/\">{escape(show.name)}</a>"
 
 
+def is_confirmed(show: Show) -> bool:
+	"""Include legacy catalog entries that predate the status field."""
+	return show.data.get("status", "confirmed") == "confirmed"
+
+
 def _upcoming(shows: list[Show], today: date) -> list[Show]:
 	upcoming = (
 		show
 		for show in shows
-		if show.end >= today and show.data.get("status") != "cancelled"
+		if show.end >= today and is_confirmed(show)
 	)
 	return sorted(upcoming, key=lambda show: show.start)
 
@@ -211,7 +234,7 @@ def _calendar_html(shows: list[Show]) -> str:
 		"<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>"
 		"<span>Thu</span><span>Fri</span><span>Sat</span></div>"
 		f"<div class=\"show-calendar__days\">{''.join(cells)}</div>"
-		"<p class=\"show-calendar__key\"><span aria-hidden=\"true\">&#9679;</span> Show days</p></section>"
+		"<p class=\"show-calendar__key\">Circled dates are show days.</p></section>"
 	)
 
 
@@ -233,9 +256,11 @@ def _show_coordinates(venue_id: str, points: dict) -> str:
 
 
 def _upcoming_html(shows: list[Show]) -> str:
-	upcoming = _upcoming(shows, _today())
+	today = _today()
+	upcoming = _upcoming(shows, today)
+	planned = _planned_html(shows, today)
 	if not upcoming:
-		return "<p>New public dates will appear here.</p>"
+		return "<p>New confirmed public dates will appear here.</p>" + planned
 	with (LOCATIONS / "show_venues.yml").open(encoding="utf-8") as handle:
 		points = yaml.safe_load(handle)
 	if not isinstance(points, dict):
@@ -250,7 +275,28 @@ def _upcoming_html(shows: list[Show]) -> str:
 			f"{escape(_label(show))}</time><br>{escape(_venue_line(show))}</p>"
 			f"{hours}</article>"
 		)
-	return "<div class=\"show-list\">" + "".join(items) + "</div>"
+	return "<div class=\"show-list\">" + "".join(items) + "</div>" + planned
+
+
+def _planned_html(shows: list[Show], today: date) -> str:
+	planned = sorted(
+		(show for show in shows if show.end >= today and show.data.get("status") == "tentative"),
+		key=lambda show: show.start,
+	)
+	if not planned:
+		return ""
+	items = []
+	for show in planned:
+		date_value = show.data.get("planned_month") or show.start.isoformat()
+		items.append(
+			f'<li><time datetime="{date_value}">{escape(_label(show))}</time> '
+			f'&ndash; {_link(show)}</li>'
+		)
+	return (
+		'<h2 id="planned-shows">Planned shows</h2>'
+		'<p>Dates and venues may change. Check back for confirmation before making plans.</p>'
+		f"<ul>{''.join(items)}</ul>"
+	)
 
 
 def _archive_html(shows: list[Show]) -> str:
@@ -266,7 +312,7 @@ def _archive_html(shows: list[Show]) -> str:
 	today = _today()
 	rows = []
 	for show in shows:
-		if show.end >= today or show.data.get("status") == "cancelled":
+		if show.end >= today or not is_confirmed(show):
 			continue
 		venue = show.venue
 		cells = (
@@ -298,7 +344,10 @@ def _archive_cell(value: object) -> str:
 
 def _detail_markdown(show: Show) -> str:
 	venue = show.venue
-	lines = [f"# {show.name}", "", f"**{_label(show)}**", "", venue.get("name", "")]
+	lines = [f"# {show.name}", "", f"**{_label(show)}**"]
+	if show.data.get("status") == "tentative":
+		lines.extend(["", "Planned show. Check back for confirmed dates and visitor information."])
+	lines.extend(["", venue.get("name", "")])
 	address_parts = (
 		venue.get("address"), venue.get("city"), venue.get("state"),
 		venue.get("postal_code"),

@@ -13,6 +13,7 @@ validation:
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   logo: assets/images/brand/logo.webp
   favicon: assets/images/brand/favicon.png
@@ -71,6 +72,8 @@ extra_css:
   - assets/locations.css
 
 extra_javascript:
+  - path: assets/theme_search.js
+    defer: true
   - path: assets/archive.js
     defer: true
   - path: assets/nearby_shows.js

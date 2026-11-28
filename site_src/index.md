@@ -10,7 +10,7 @@ hide:
   <section class="home-intro" aria-labelledby="home-title">
     <div class="home-intro__copy">
       <p class="eyebrow">Northern Illinois Brick Club</p>
-      <h1 id="home-title">Many interests.<br><em>One club.</em></h1>
+      <h1 id="home-title" tabindex="-1">Many interests.<br><em>One club.</em></h1>
       <p class="home-intro__lede">Adult brick builders sharing trains, cities, castles, and more at shows across northern Illinois.</p>
       <p class="rename-note">Formerly Northern Illinois LEGO Train Club.</p>
       <nav class="home-actions" aria-label="Start here">
@@ -34,13 +34,13 @@ hide:
     </div>
     <div class="home-gallery__grid">
       <a class="home-photo" href="builds/#trains">
-        <img src="assets/images/shows/2026-10-17-northbrook_public_library/photos/purple_train.webp" width="1600" height="1173" alt="Purple train car on a club display." fetchpriority="high">
+        <img src="assets/images/shows/2026-10-17-northbrook_public_library/photos/purple_train.webp" width="1600" height="1173" alt="Purple train car on a club display.">
         <span>Trains</span>
       </a>
       <a class="home-photo" href="builds/#cities">
         <img src="assets/images/shows/2026-10-17-northbrook_public_library/photos/northbrook_street.webp"
           srcset="assets/images/shows/2026-10-17-northbrook_public_library/photos/northbrook_street_2026_thumb.webp 720w, assets/images/shows/2026-10-17-northbrook_public_library/photos/northbrook_street.webp 1600w"
-          sizes="(min-width: 60rem) 31vw, 46vw" width="1600" height="1200" alt="Brick-built city street with detailed storefronts.">
+          sizes="(min-width: 60rem) 31vw, 46vw" width="1600" height="1200" alt="Brick-built city street with detailed storefronts." fetchpriority="high">
         <span>Cities</span>
       </a>
       <a class="home-photo" href="builds/#castles">

@@ -7,8 +7,8 @@ title: Upcoming shows
 <search class="nearby-shows" data-nearby-shows hidden>
   <h2 id="nearby-shows-title">Find a show near you</h2>
   <p id="nearby-shows-help">
-    Find upcoming shows within 10 miles of an approximate Census ZIP point. Distances are
-    straight-line estimates. Your ZIP stays in your browser.
+    Enter a five-digit U.S. ZIP code to find confirmed shows within 10 miles of its approximate
+    Census location. Distances are straight-line estimates. Your ZIP stays in your browser.
   </p>
   <form
     class="nearby-shows__form"
@@ -26,6 +26,8 @@ title: Upcoming shows
         autocomplete="postal-code"
         inputmode="numeric"
         enterkeyhint="search"
+        autocapitalize="none"
+        autocorrect="off"
         spellcheck="false"
         pattern="[0-9]{5}"
         maxlength="5"

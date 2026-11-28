@@ -20,12 +20,13 @@
 .nearby-shows__input,
 .nearby-shows__submit,
 .nearby-shows__clear {
-  min-block-size: 2.25rem;
+  min-block-size: max(2.25rem, 48px);
   max-inline-size: 100%;
   padding: .3rem .65rem;
   border: 1px solid var(--nilbc-muted);
   border-radius: var(--nilbc-radius);
   font: inherit;
+  font-size: max(1em, 16px);
 }
 
 .nearby-shows__input {

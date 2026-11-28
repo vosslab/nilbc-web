@@ -7,7 +7,7 @@ description: Invite Northern Illinois Brick Club to bring a brick-built display 
 
 Northern Illinois Brick Club brings family-friendly brick displays to libraries, museums, conventions, and community events across the Chicago area. A display can include running trains, city scenes, castles, spacecraft, creatures, and the small details visitors enjoy discovering together.
 
-![A busy brick-built harbor from a Barrington Area Library display.](assets/images/shows/2025-09-barrington_area_library/photos/barrington_harbor_2025_thumb.webp)
+![A busy brick-built harbor from a Barrington Area Library display.](assets/images/shows/2025-09-barrington_area_library/photos/barrington_harbor_2025_thumb.webp){ width="640" height="480" }
 
 ## Start a conversation
 

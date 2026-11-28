@@ -18,7 +18,11 @@ test("the 16:10 homepage first viewport includes every member-world card", async
 
 test("visitors can find a show, its history, and booking details", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Many interests. One club." })).toBeVisible();
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("link", { name: "Skip to content" })).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("heading", { name: "Many interests. One club." })).toBeFocused();
+  await expect(page.getByRole("dialog", { name: "Site search" })).toHaveCount(1);
   await expect(page.getByRole("link", { name: "Book a display" })).toBeVisible();
 
   await page.getByRole("link", { name: "Find a show" }).click();
@@ -55,6 +59,27 @@ test("the show archive remains useful without its sorting enhancement", async ({
   await expect(page.getByRole("button", { name: "Venue", exact: true })).toHaveCount(0);
   await expect(page.locator("tbody th a").first()).toHaveAttribute("href", /\.\.\/.+\//);
   await context.close();
+});
+
+test("the compact header opens and closes site search from the keyboard", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+
+  await page.getByRole("link", { name: "Skip to content" }).focus();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("heading", { level: 1 })).toBeFocused();
+
+  const trigger = page.getByRole("button", { name: "Open site search" });
+  await trigger.focus();
+  await page.keyboard.press("Enter");
+  const search = page.getByRole("textbox", { name: "Search", exact: true });
+  await expect(search).toBeFocused();
+  await expect(page.getByText("Type to start searching")).toBeVisible();
+  await search.pressSequentially("Library");
+  await expect(page.locator(".md-search-result__list li a").first()).toBeVisible();
+
+  await page.keyboard.press("Escape");
+  await expect(trigger).toBeFocused();
 });
 
 test("the archive sorts recorded figures before missing figures in either direction", async ({

@@ -19,7 +19,7 @@ dating back to the club's first public event in March 2002.
 | M10 Booking | Content | The host page explains the exhibit, what to include, and how to email the club. [Booking page](../../../site_src/book-us.md) |
 | M11 Drawing review | Layout review | Reviewed 47 private PDFs from 23 show folders. Final revision remains unverified for every show. The audit stays in `LOCAL_ONLY/version_e_layout_review.md`. |
 | M12 Layout artwork | Layout review, show core | Generic SVG template and optional show diagram support are ready. No drawings qualified for publication. [layout_template.svg](../../../devel/layout_template.svg) |
-| M13 Release candidate | Manager, reviewers | Built the site locally and documented editing and release checks. [SITE_MAINTENANCE.md](../../SITE_MAINTENANCE.md) |
+| M13 Release candidate | Manager, reviewers | Built the site locally and documented editing and release checks. See the [release candidate standard](../active/version_e.md#release-candidate-review), the [walkthrough evidence](#release-candidate-walkthrough), and [SITE_MAINTENANCE.md](../../SITE_MAINTENANCE.md). |
 | M14 Pages setup | Build and Pages | Prepared the inactive root template with a daily Chicago-time schedule for manual setup. [deploy-pages.yml](../../../deploy-pages.yml) |
 
 ## Decisions and dependencies
@@ -51,3 +51,21 @@ dating back to the club's first public event in March 2002.
 - First-viewport captures are in the local QA directory `/tmp/nilbc-version-e-qa/`, including
   `final-home-1280x800.png`, `final-home-1440x900.png`, and `final-home-390x844.png`. The archive
   phone recheck is in `final-archive-390x844-fixed.png`.
+
+### Release candidate walkthrough
+
+The November 28, 2026 local preview check started at Home on a 1280 x 800 desktop and a
+390 x 844 phone viewport. The same site-side outcomes were available on both.
+
+| Audience | Observed outcome |
+| --- | --- |
+| General public | Found the December 12-13 Glenside Library show, address, posted hours, host link, and visitor guide. On a phone, the guide is under Shows in the menu. |
+| Potential members | Reached shared display examples and the membership inquiry draft link. |
+| Potential venues | Viewed a show photo, found the inquiry checklist, and verified the exhibit invitation draft link. |
+| Current members | Found the club standards, Brick Track Planner, and the published Glenside show details. |
+| Media | Found the club's founding history, the Glenside host's event link, the media contact, and coverage attributed to the Chicago Tribune. |
+
+The first desktop view showed the club identity, next show, all three show photos, and primary
+routes. The phone view showed the next show and its date and venue, with the address and hours on
+the show page. Upcoming Glenside and archived Northbrook shared the same event-page structure.
+Northbrook's photos showed the display. Diagram review is pending a verified final drawing.

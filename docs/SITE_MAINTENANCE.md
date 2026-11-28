@@ -1,108 +1,162 @@
-# Maintain the club website
+# Update the club website
 
-## Build and preview
+This guide is for the people who keep the public club website current. Most routine work is a
+small edit in `data/` followed by a local preview. The build creates pages from checked-in data,
+so update the source record instead of editing generated pages.
 
-Use the same Python environment for the preview and the production build.
+## Choose the right file
 
-```bash
-source source_me.sh && python3 -m venv .venv
-source .venv/bin/activate
-python3 -m pip install -r pip_requirements.txt
-./build_github_pages.sh
-./run_web_server.sh
-```
-
-The build publishes `site_src/` and the show pages generated from the catalog.
-GitHub Pages receives the complete `dist/` directory.
-Use `python3 -m mkdocs serve` for a live preview that rebuilds when files in `data/` change.
+| When you need to change | Edit | What the site updates |
+| --- | --- | --- |
+| A show, venue, hours, or show statistics | [shows.yml](../data/shows.yml) | Next show, schedule, archive, and that show's page |
+| A show photo or its caption | [show_media.yml](../data/show_media.yml) and its show folder | That show's page |
+| Photos featured in the gallery | [gallery.md](../site_src/shows/gallery.md) | Show gallery |
+| A final display diagram | The show's `layout.svg` file | That show's display plan |
+| Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | In the news page |
+| An AFOL word or definition | [glossary.yml](../data/glossary.yml) | AFOL glossary |
+| A regular public page | The matching file in [site_src](../site_src/) | Its published page |
+| A library map point or ZIP-search venue | The matching file in [data/locations](../data/locations/) | Map markers and nearby-show results |
 
 ## Update a show
 
-Edit [shows.yml](../data/shows.yml) and reuse the appropriate venue entry.
-Assign each new event a stable ID. Keep that ID after correcting the name or dates.
-Use ISO calendar dates for the inclusive public exhibition dates. Enter visitor hours
-from the host and use the host's public event URL where available. The homepage keeps
-a running show through its last day in America/Chicago.
+Every public show has an event entry in [shows.yml](../data/shows.yml). Its `id`, `venue`,
+`start_date`, and `end_date` are required. Keep the stable ID after correcting a title or date.
+Use lowercase letters, numbers, underscores, and hyphens in an ID. Dates use quoted ISO format
+such as `'2027-02-06'`.
 
-Venue regions come from verified club records. Use the local region labels already
-in use, such as Northwest Suburbs, North Suburbs, or Lake County. Add exhibitor counts
-when the count represents members who exhibited. Mainline length is the documented
-length of the mainline tracks in feet. Leave missing values blank.
+Start by finding an event with a similar venue and length. Add or update the venue under
+`venues:` before referring to it from `events:`. A venue normally includes its public name, city,
+state, type, region, and verified public website or address when available. Use the existing
+region labels, such as Northwest Suburbs, North Suburbs, and Lake County.
 
-## Maintain the map and ZIP search
-
-- For a new regional library, add its show venue ID and municipality to
-  [library_towns.yml](../data/locations/library_towns.yml). Add the Census place point to
-  [municipalities.yml](../data/locations/municipalities.yml) if the town is new. The map
-  uses the show catalog and adds a library appearance once its last public day has passed.
-- For ZIP search, look up the actual host address in the [Census Geocoder](https://geocoding.geo.census.gov/geocoder/)
-  and add the venue ID, latitude, longitude, and official venue link to
-  [show_venues.yml](../data/locations/show_venues.yml). The schedule still displays shows whose
-  venue distance is unavailable.
-- The checked-in [ZIP index](../data/locations/zip_centroids.csv) comes from Census Gazetteer
-  ZCTAs. To refresh it, export `GEOID`, `INTPTLAT`, and `INTPTLONG` as `zip,lat,lon`, preserving
-  the five-digit ZIP strings. The browser downloads this public index on the first search.
-  [2026 Census Gazetteer files](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2026.html)
-- The [county outlines](../data/locations/chicagoland_counties.json) are exterior rings from the
-  Census cartographic boundary file. Keep Cook, DuPage, Kane, Kendall, Lake, McHenry, and Will.
-  [2025 county boundaries](https://www2.census.gov/geo/tiger/GENZ2025/kml/cb_2025_us_county_500k.zip)
-
-## Add press coverage
-
-Add one entry per article, TV segment, or local guide in [news.yml](../data/news.yml).
-Set `kind` to `article`, `television`, or `guide`. Give the outlet, title, and
-direct URL in `outlet`, `title`, and `url`. Use a quoted `YYYY-MM-DD` publication
-date when known and omit `date` otherwise.
+This example uses the existing Bensenville venue. Use the same fields for a new event and enter the
+dates and public event link from its host.
 
 ```yaml
-- kind: television
-  outlet: KETV
-  title: Building creativity with Legos
-  url: https://www.ketv.com/article/building-creativity-with-legos/19399686
-  date: '2018-03-11'
+- id: 2027-02-06-bensenville_community_public_library
+  venue: bensenville_community_public_library
+  start_date: '2027-02-06'
+  end_date: '2027-02-07'
+  status: confirmed
+  host_url: https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017
 ```
 
-The site groups coverage by kind at build time and lists dated entries newest first.
-Edit [social.yml](../data/social.yml) to update the display order, `name`, or `url` of the
-club's social accounts shown on the news page.
+Add `name` only when the event needs a title different from its venue. Use `notes` for a short
+visitor-facing detail. Add `members_exhibiting`, `mainline_feet`, and `layout_style` only when
+they come from a club record. The archive table shows a dash for unrecorded statistics. `host_url`,
+`photos_url`, and legacy `pictures` link readers to public sources.
 
-## Update the AFOL glossary
+The homepage treats a show as current through its final day in America/Chicago. Set
+`status: cancelled` for a cancelled listing. Its existing detail URL stays available for reference.
 
-Add or edit terms in [glossary.yml](../data/glossary.yml). Each section has an ordered `terms`
-list with a `term` and a `definition`. Use a short example when it helps someone recognize
-the part, technique, or track feature at a show. Keep published term headings stable so
-existing links still open the right definition.
+### Typical show update
 
-## Store images by show
+When a host confirms new visitor hours, find the event ID in `shows.yml`, update `hours`, and
+check the upcoming list and show page in the preview. For a new event, verify the venue entry and
+add an item under `events:`. Then check that the date appears in the upcoming list and, when it is
+the next show, on the homepage and its calendar.
+
+## Add photos and diagrams
+
+Put every public image in its owner-specific folder. This keeps the image collection navigable as
+the show history grows.
 
 ```text
 site_src/assets/
   fonts/atkinson/
   images/
     brand/                         logo and mascot
-    club/                          club-wide photos
+    club/                          club-wide images
     shows/
       <catalog-event-id>/
-        photos/                    show photographs and their web renditions
-        layout.svg                 a schematic derived from the final drawing
+        photos/                    show photographs and web renditions
+        layout.svg                 final display diagram
 ```
 
-Give each photo one canonical location. Reuse the file on the homepage, in the gallery,
-and on its show page. Add ordered show photos and their alternative text to
-[show_media.yml](../data/show_media.yml), keyed by catalog event ID.
+Give each photo one canonical location. Add ordered photos to [show_media.yml](../data/show_media.yml),
+keyed by the catalog event ID. Provide a `path` relative to `site_src/`, concise `alt` text, and an
+optional `caption`. To feature a photo on Home or in the gallery, link to the same file from that
+page's Markdown.
 
-Use [layout_template.svg](../devel/layout_template.svg) to start a new diagram. Establish
-the final source revision from the available records and keep the source PDF and
-revision evidence in ignored local storage. Describe the public-facing display
-geometry and omit setup details or personal information. Use the planned-layout
-label unless the installed layout is independently documented. The site identifies
-the diagram from the event ID and gives it a larger standalone view.
+```yaml
+2027-10-16-example_public_library:
+  title: Example Public Library
+  description: A short introduction to the display.
+  images:
+    - path: assets/images/shows/2027-10-16-example_public_library/photos/example_station.webp
+      alt: A brick-built station beside a passenger train.
+      caption: Station scene.
+```
 
-## Release to GitHub Pages
+Use [layout_template.svg](../devel/layout_template.svg) to begin a display plan. Create a diagram
+only from the final drawing for that event. Keep Roger's source PDF and revision evidence in
+ignored local storage. The public SVG should explain the display geometry without setup details or
+personal information. Use a planned-layout label unless an installed layout is independently
+documented.
 
-Run the strict build and the local tests before publishing. Install the development
-requirements for pytest, and use `npm install` and `npx playwright install chromium`
-for the browser smoke test.
+## Update coverage and terms
+
+Add one entry per article, television segment, or local guide to [news.yml](../data/news.yml).
+Use `article`, `television`, or `guide` for `kind`. Provide an outlet, title, and direct public
+URL. Include a quoted publication date when known. The site groups entries by type and lists dated
+coverage newest first.
+
+```yaml
+- kind: television
+  outlet: Example News
+  title: A visit to the club's LEGO train display
+  url: https://example.org/local-news/lego-trains
+  date: '2027-10-18'
+```
+
+Update [social.yml](../data/social.yml) to change the display order, `name`, or `url` of a club
+account. Update [glossary.yml](../data/glossary.yml) to add a term under its existing section.
+Each term has a `term` and a plain-language `definition`. Use a short show-related example when it
+helps a new visitor understand the word. Keep published term names stable so links still work.
+
+## Edit public prose
+
+Public pages live under [site_src](../site_src/). Open the page that matches the route in the site
+navigation, change the Markdown or front matter, and preview it. Write for a visitor who is new to
+the club. Keep dates, prices, accessibility details, and contact information tied to a verified
+source. Link to the show record or host page when information is specific to one event.
+
+## Maintain map and ZIP data
+
+For a new regional library, add its show venue ID and municipality to
+[library_towns.yml](../data/locations/library_towns.yml). Add a Census place point to
+[municipalities.yml](../data/locations/municipalities.yml) when the town is new. The map draws a
+library appearance after its final public day.
+
+For ZIP search, look up the host address in the
+[Census Geocoder](https://geocoding.geo.census.gov/geocoder/) and add the venue ID, latitude,
+longitude, and official venue link to [show_venues.yml](../data/locations/show_venues.yml). The
+schedule still displays a show when its distance is unavailable.
+
+The checked-in [zip_centroids.csv](../data/locations/zip_centroids.csv) comes from Census
+Gazetteer ZCTAs. To refresh it, export `GEOID`, `INTPTLAT`, and `INTPTLONG` as `zip,lat,lon` while
+preserving five-digit ZIP strings. The [chicagoland_counties.json](../data/locations/chicagoland_counties.json)
+file contains the exterior rings for Cook, DuPage, Kane, Kendall, Lake, McHenry, and Will counties.
+[Census ZIP data](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2026.html) ·
+[Census county outlines](https://www2.census.gov/geo/tiger/GENZ2025/kml/cb_2025_us_county_500k.zip)
+
+## Preview and check changes
+
+Set up the local Python environment once, then use the repository preview script. It rebuilds the
+same `dist/` artifact that GitHub Pages publishes.
+
+```bash
+source source_me.sh && python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r pip_requirements.txt
+PORT=8123 ./run_web_server.sh
+```
+
+Open `http://localhost:8123/` while the server is running. Review the page affected by
+your change and the home page for a show update. Stop the server with `Ctrl+C` when finished.
+Use `python3 -m mkdocs serve` when a live rebuild while editing is more convenient.
+
+Before publishing a larger content update, run the local checks that match the change.
 
 ```bash
 source source_me.sh && source .venv/bin/activate
@@ -110,15 +164,35 @@ python3 -m pip install -r pip_requirements-dev.txt
 python3 -m mkdocs build --strict
 python3 -m pytest tests/
 ./check_codebase.sh
-./run_playwright_tests.sh --build
 ```
 
-The root [deploy-pages.yml](../deploy-pages.yml) is the inactive workflow template.
-During manual setup, install the template under `.github/workflows/` and select
-GitHub Actions as the repository's Pages source. Once activated, a push to `main`
-runs the build, upload, and deployment. The workflow also has a daily Chicago-time
-schedule and a manual dispatch. Check the project URL after deployment.
+Run `./run_playwright_tests.sh --build` when a browser-facing feature or layout changes. Install
+its dependencies with `npm install` and `npx playwright install chromium` when needed.
 
-Review the upstream migration path before Material for MkDocs maintenance ends on
-May 5, 2027. The site keeps its public Markdown and show catalog independent of the theme.
-[Material maintenance notice](https://squidfunk.github.io/mkdocs-material/)
+## Refresh the README screenshot
+
+Refresh the README screenshot after a significant homepage update is live. Use Playwright with
+Chromium installed and the `cwebp` command available.
+
+```bash
+npx playwright screenshot --color-scheme=light --viewport-size=1280,800 \
+  --wait-for-selector '.home-photo img' \
+  https://vosslab.github.io/nilbc-web/ /tmp/nilbc_homepage.png
+cwebp -q 90 /tmp/nilbc_homepage.png -o /tmp/nilbc_homepage.webp
+cp /tmp/nilbc_homepage.webp docs/screenshots/nilbc_homepage.webp
+```
+
+Review the resulting image before committing it. The README links to the captured live site.
+
+## Publish to GitHub Pages
+
+The root [deploy-pages.yml](../deploy-pages.yml) is an inactive workflow template kept in the
+repository root for manual setup. To activate deployment, copy it to `.github/workflows/` and
+select GitHub Actions as the repository's Pages source. Once active, a push to `main` builds,
+uploads, and deploys the site. The workflow stays intentionally small because local checks provide
+the detailed quality gate.
+
+After deployment, open [the live site](https://vosslab.github.io/nilbc-web/) and confirm the
+changed public page. The workflow also runs on a daily Chicago-time schedule and supports manual
+dispatch. Review the upstream migration path before Material for MkDocs maintenance ends on
+May 5, 2027. [Material maintenance notice](https://squidfunk.github.io/mkdocs-material/)

@@ -44,16 +44,33 @@ Keep one copy of each asset under its club-wide or show-specific folder.
 | 10 | Booking | Explain the exhibit and inquiry details. | Give hosts a direct email path. |
 | 11 | Revision review | Compare Roger's archived drawings with available evidence. | Use final drawings only. |
 | 12 | Layout artwork | Prepare the template and draw eligible show diagrams. | Publish clean vectors. |
-| 13 | Release candidate | Run integrated checks and record editing instructions. | Deliver a verified artifact. |
+| 13 | [Release candidate](#release-candidate-review) | Run integrated checks, the audience walkthrough, and a short visual review. | Verify real visitor tasks and record editing instructions. |
 | 14 | Pages release setup | Keep the template in the repository root for manual setup. | Prepare the inactive workflow and setup instructions. |
 
 Parallel-plan ready: yes. The catalog, brand, editorial content, and layout review can run
 independently. Integrate media after agreeing on show IDs.
 
+### Release candidate review
+
+**Complete.** An independent reviewer starts at Home and completes the
+[five audience paths](../../SITE_AUDIENCES.md#five-release-paths) on desktop and phone. Record
+what demonstrates each outcome in the [delivery ledger](../workstreams/version_e_delivery.md).
+
+**Awesome.** Review the first ordinary 16:10 desktop view from the top of Home. Visitors can
+tell who NILBC is, see what members build in real show photos, and spot the next show and
+primary routes. On a phone, find the next show and read its practical details. Compare a
+representative upcoming show with an archived show. They use a consistent layout, and any
+published photos or verified final diagrams help explain what visitors see at the display.
+
+Report the first unmet outcome in visitor terms, with the audience, device, and page. For
+example, "A host can't tell what to include in the booking email." The manager routes fixes
+and repeats the affected paths or views before closing the review.
+
 ## Test and verification strategy
 
 Check routes, asset placement, calendar boundaries, sorting, and private-source exclusion.
-Review rendered desktop and phone layouts. Gate on behavior and meaningful visual defects.
+Use the [release candidate review](#release-candidate-review) for the rendered desktop and
+phone layouts. Gate on behavior and meaningful visual defects.
 Record unresolved final-drawing evidence privately. Eligible diagrams can ship independently.
 
 ## Rollout and release checklist

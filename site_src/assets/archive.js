@@ -3,6 +3,7 @@ const archive = document.querySelector(".show-archive");
 if (archive) {
   const body = archive.tBodies[0];
   const status = document.querySelector("[data-sort-status]");
+  const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
   let direction = -1;
   let activeColumn = 0;
 
@@ -19,7 +20,7 @@ if (archive) {
     if (!rightValue) return -1;
     const difference = numeric
       ? Number(leftValue) - Number(rightValue)
-      : leftValue.localeCompare(rightValue, undefined, { numeric: true });
+      : collator.compare(leftValue, rightValue);
     return direction * difference;
   }
 

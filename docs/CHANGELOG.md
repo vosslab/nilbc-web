@@ -29,3 +29,15 @@
 - Document manual Pages setup and keep release verification local.
 - Use the full town names Mount Prospect and Elk Grove Village in the show catalog.
 - Test the ZIP finder with the same JavaScript asset served by the site.
+- Remove the legacy guitar-display photo from the Join page and public assets.
+- Improve keyboard access, link cues, and contrast across the public pages. Clarify ZIP entry,
+  enlarge archive sort buttons, and mark calendar show days by shape as well as color.
+- Reserve space for show photos in Builds, Book Us, and the gallery, and defer offscreen photos.
+- Prioritize the measured desktop homepage image and make the narrow-screen search trigger
+  operable by keyboard.
+
+### Developer Tests and Notes
+
+- Define the five release audience paths and the desktop and phone review standard for Version E.
+- Make the README a public guide to the live club site, add a live homepage screenshot, and
+  document how to update the site's content.

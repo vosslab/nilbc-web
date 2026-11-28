@@ -75,11 +75,6 @@ if (nearbySection && showList) {
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        status.textContent = "Enter a five-digit U.S. ZIP code.";
-        return;
-      }
 
       const zip = input.value.trim();
       const currentSearch = ++searchNumber;

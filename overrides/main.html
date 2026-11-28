@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block site_meta %}
+  {{ super() }}
+  <meta name="color-scheme" content="light dark">
+{% endblock %}
+
+{% block header %}
+  {% if page and page.is_homepage and page.toc | first is not defined %}
+    <a class="md-skip" href="#home-title">Skip to content</a>
+  {% endif %}
+  {# Name Material's search dialog while keeping the upstream search markup and behavior. #}
+  {{ super() | replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Site search"') }}
+{% endblock %}
