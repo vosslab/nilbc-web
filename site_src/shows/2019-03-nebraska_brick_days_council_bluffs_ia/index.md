@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **March 30 - 31, 2019**
 
-Nebraska Brick Days - Council Bluffs, IA
-
 ## Photos
 
 [Photo album](https://www.pirzyk.org/zenphoto/index.php?album=lego/nebraska-brick-days-2019)

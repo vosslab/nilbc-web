@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **November 3 - 4, 2018**
 
-Gail Borden Public Library (Elgin)
-
 Elgin
 
 [Library annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17)
@@ -18,6 +16,6 @@ Elgin
 
 ## Photos
 
-[Photo album](https://www.facebook.com/media/set/?set=a.2081250191939810&type=1&l=6ab833172d) * [Photo album](https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-elgin-2018)
+[Photo album on Facebook](https://www.facebook.com/media/set/?set=a.2081250191939810&type=1&l=6ab833172d) · [Photo album on Pirzyk.org](https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-elgin-2018)
 
 [What to expect at a show](../visiting.md)

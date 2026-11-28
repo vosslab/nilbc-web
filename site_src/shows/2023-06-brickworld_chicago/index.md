@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **June 17 - 18, 2023**
 
-Brickworld - Chicago
-
 Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL, 60173
 
 [Venue website](https://brickworld.com/chicago)

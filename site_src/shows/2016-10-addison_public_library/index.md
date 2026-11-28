@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **October 8 - 9, 2016**
 
-Addison Public Library
-
 Addison
 
 [Venue website](https://www.addisonlibrary.org/)

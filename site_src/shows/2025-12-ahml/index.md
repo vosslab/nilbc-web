@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **December 13 - 14, 2025**
 
-Arlington Heights Memorial Library
-
 500 N. Dunton Ave., Arlington Heights, IL, 60004
 
 [Venue website](https://www.ahml.info/)

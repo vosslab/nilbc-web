@@ -1,0 +1,70 @@
+"""Keep visitor facts in individually written show pages consistent with the catalog."""
+
+import re
+
+import markdown_it
+import markdown_it.tree
+import mkdocs.utils.meta
+import pytest
+
+import site_hooks.shows as shows
+
+
+SHOWS_DIR = shows.ROOT / "site_src" / "shows"
+CATALOG = shows.catalog()
+
+
+def words(text: str) -> str:
+	return " ".join(re.findall(r"\d+\.\d+|\w+", text.casefold()))
+
+
+def prose(node: markdown_it.tree.SyntaxTreeNode) -> str:
+	return words(" ".join(child.content for child in node.walk() if child.type == "text"))
+
+
+def test_show_directories_match_the_catalog() -> None:
+	pages = {page.parent.name for page in SHOWS_DIR.glob("*/index.md")}
+	assert pages == {show.id for show in CATALOG}, "Keep one individual page per catalog entry"
+
+
+@pytest.mark.parametrize("show", CATALOG, ids=lambda show: show.id)
+def test_individual_show_markdown(show: shows.Show) -> None:
+	status = show.data.get("status", "confirmed")
+	assert status in {"confirmed", "tentative"}, "The catalog contains confirmed and tentative shows"
+	body, _ = mkdocs.utils.meta.get_data((SHOWS_DIR / show.id / "index.md").read_text(encoding="utf-8"))
+	tree = markdown_it.tree.SyntaxTreeNode(markdown_it.MarkdownIt().parse(body))
+	headings = [prose(node) for node in tree.children if node.tag == "h1"]
+	assert len(headings) == 1 and words(show.name) in headings[0], f"Identify {show.name} in one main heading"
+	paragraphs = [prose(node) for node in tree.walk() if node.type in {"paragraph", "heading"}]
+	text = " " + " ".join(paragraphs) + " "
+
+	date = shows._label(show)
+	assert f" {words(date)} " in re.sub(r"\b(to|through) ", "", text), f"Check the public dates: {date}"
+	facts = (
+		show.venue["name"], show.venue.get("city"), show.venue.get("address"),
+		show.data.get("hours"), show.data.get("layout_style"),
+	)
+	for fact in facts:
+		if fact:
+			assert f" {words(fact)} " in text, f"Include the catalog detail: {fact}"
+	if status == "tentative":
+		assert re.search(r"\b(planned|tentative)\b", text), "Identify the show as planned or tentative"
+	if not shows.is_public(show):
+		assert re.search(r"\bmembers? only\b", text), "Explain the host's members-only admission"
+	for field, unit in {
+		"members_exhibiting": r"\b(members?|exhibitors?|builders?)\b",
+		"track_feet": r"\b(feet|foot|ft)\b",
+	}.items():
+		value = show.data.get(field)
+		if value is not None:
+			assert any(str(value) in p.split() and re.search(unit, p) for p in paragraphs), f"Check {field}: {value}"
+
+	links = {node.attrs["href"] for node in tree.walk() if node.type == "link"}
+	assert any(url.partition("#")[0] == "../visiting.md" for url in links), "Link to the visitor guide"
+	host_urls = [link["url"] for link in show.data.get("host_links", [])]
+	if show.data.get("host_url"):
+		host_urls.append(show.data["host_url"])
+	for url in host_urls:
+		assert url in links, f"Link to the host listing: {url}"
+	for image in (node for node in tree.walk() if node.type == "image"):
+		assert image.content.strip(), f"Describe the show image: {image.attrs['src']}"

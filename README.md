@@ -1,13 +1,14 @@
 # Northern Illinois Brick Club
 
-Northern Illinois Brick Club, formerly Northern Illinois LEGO Train Club, brings brick-built
-trains, cities, and castles to public venues. Find the next show, explore shows going back to 2002,
-or learn how to join or host a display.
+In 2027, Northern Illinois LEGO Train Club takes the name Northern Illinois Brick Club. Since our
+first public display in 2002, we've brought trains, cities, and castles to venues across the
+region. Find our next show, browse past displays, or learn how to join the club or bring an
+exhibit to your library.
 
 **[Visit the Northern Illinois Brick Club website](https://vosslab.github.io/nilbc-web/)**
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Club homepage with a next-show calendar and photos of brick-built trains, a city street, and a castle](docs/screenshots/nilbc_homepage.webp)
+![Matchstick beside the next public show, with links for club visitors and a photo of the Barrington freight yard below.](docs/screenshots/nilbc_homepage.webp)
 <!-- screenshots:end -->
 
 ## Explore the club
@@ -20,8 +21,8 @@ or learn how to join or host a display.
   castles, spacecraft, and city streets.
 - [Join the club](https://vosslab.github.io/nilbc-web/join/) if you're an adult builder who wants to
   make and exhibit with others.
-- [Book a display](https://vosslab.github.io/nilbc-web/book-us/) for a library, museum, convention,
-  or community event.
+- [Bring a LEGO exhibit](https://vosslab.github.io/nilbc-web/book-us/) to a library, museum,
+  convention, or community event.
 
 ## Maintain the site
 

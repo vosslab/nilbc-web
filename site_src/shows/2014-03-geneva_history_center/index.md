@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **March 8 - 9, 2014**
 
-Geneva History Center
-
 Geneva, IL
 
 [What to expect at a show](../visiting.md)

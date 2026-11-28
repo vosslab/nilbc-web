@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **April 11 - 12, 2026**
 
-Wheaton Public Library
-
 225 N. Cross St., Wheaton, IL, 60187
 
 [Venue website](https://www.wheatonlibrary.org/)

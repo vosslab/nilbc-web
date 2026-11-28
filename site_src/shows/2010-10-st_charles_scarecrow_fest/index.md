@@ -6,6 +6,4 @@ breadcrumb_parent: shows/index.md
 
 **October 8 - 10, 2010**
 
-St. Charles Scarecrow Fest
-
 [What to expect at a show](../visiting.md)

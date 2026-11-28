@@ -7,7 +7,7 @@ title: Visit
 Choose a show below. Before you go, check with the host about show hours, parking, admission, and
 accessibility.
 
-Browse [Past shows](archive.md), the [Library map](library-map.md), and [Show photos](gallery.md),
+Browse [Past shows](archive.md), the [Library map](library-map.md), and [Show gallery](gallery.md),
 or read [what to expect at a show](visiting.md).
 
 <div>

@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **December 10 - 11, 2016**
 
-Cantigny
-
 1S151 Winfield Road, Wheaton, IL, 60189
 
 [Venue website](https://cantigny.org/plan-your-visit/location/)

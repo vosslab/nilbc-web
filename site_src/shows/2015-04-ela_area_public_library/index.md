@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **April 18 - 19, 2015**
 
-Ela Area Public Library
-
 Lake Zurich
 
 [Venue website](https://www.eapl.org/)

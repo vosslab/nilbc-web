@@ -85,7 +85,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
     "Home",
     "Visit",
   ]);
-  for (const name of [/^past shows$/i, /^library map$/i, /^show photos$/i]) {
+  for (const name of [/^past shows$/i, /^library map$/i, /^show gallery$/i]) {
     await expect(page.locator("article").getByRole("link", { name, exact: true })).toBeVisible();
   }
   if (nextShowUrl) {
@@ -100,8 +100,8 @@ test("visitors can find a show, its history, and booking details", async ({ page
 
   await page.goto("/shows/archive/");
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
-  await expect(breadcrumbs.getByRole("link")).toHaveText(["Home", "Visit", "All shows"]);
-  await expect(breadcrumbs.getByRole("link", { name: "All shows" })).toHaveAttribute(
+  await expect(breadcrumbs.getByRole("link")).toHaveText(["Home", "Visit", "Past shows"]);
+  await expect(breadcrumbs.getByRole("link", { name: "Past shows" })).toHaveAttribute(
     "aria-current",
     "page",
   );
@@ -121,7 +121,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
   const showBreadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
   await expect(showBreadcrumbs.getByRole("link").first()).toHaveText("Home");
   await expect(showBreadcrumbs.getByRole("link").nth(1)).toHaveText("Visit");
-  await expect(showBreadcrumbs.getByRole("link").nth(2)).toHaveText("All shows");
+  await expect(showBreadcrumbs.getByRole("link").nth(2)).toHaveText("Past shows");
   await expect(showBreadcrumbs.getByRole("link").last()).toHaveAttribute("aria-current", "page");
   await expect(page.getByRole("button", { name: "Open navigation" })).toBeVisible();
 
@@ -203,7 +203,7 @@ test("the drawer gives keyboard users the same navigation at desktop and phone w
     await page.keyboard.press("Enter");
     await expect(visitPages).toHaveAttribute("aria-expanded", "true");
     await page.keyboard.press("Tab");
-    await expect(drawer.getByRole("link", { name: "All shows" })).toBeFocused();
+    await expect(drawer.getByRole("link", { name: "Past shows" })).toBeFocused();
     await expect(drawer.getByRole("link", { name: "Library show map" })).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(trigger).toBeFocused();

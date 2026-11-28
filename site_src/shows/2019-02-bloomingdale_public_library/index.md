@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 23 - 24, 2019**
 
-Bloomingdale Public Library
-
 Bloomingdale
 
 [Venue website](https://mybpl.org/)

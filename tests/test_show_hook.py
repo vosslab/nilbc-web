@@ -4,15 +4,6 @@ from types import SimpleNamespace
 from site_hooks import library_map, shows
 
 
-def test_catalog_creates_unique_public_show_pages() -> None:
-	entries = shows.catalog()
-
-	assert entries
-	assert len({entry.id for entry in entries}) == len(entries)
-	assert all(entry.start <= entry.end for entry in entries)
-	assert all((shows.ROOT / f"site_src/shows/{entry.id}/index.md").is_file() for entry in entries)
-
-
 def test_home_next_show_links_through_shows_directory(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 

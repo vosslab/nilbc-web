@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **September 12 - 13, 2026**
 
-Ela Area Public Library
-
 Lake Zurich
 
 [Venue website](https://www.eapl.org/)

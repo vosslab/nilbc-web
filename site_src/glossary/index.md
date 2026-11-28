@@ -59,7 +59,7 @@ A fan's name for the years they spent away from the hobby before picking it up a
 
 ### Stud
 
-One of the round bumps pieces click onto. Builders also measure in studs. A 2 x 4 brick is two studs wide and four long.
+One of the round bumps that pieces click onto. Builders also measure in studs. A 2 x 4 brick is two studs wide and four long.
 
 ### Brick
 

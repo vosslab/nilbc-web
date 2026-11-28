@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **June 14 - 15, 2014**
 
-Brickworld
-
 ## Photos
 
 [Photo album](https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2014)

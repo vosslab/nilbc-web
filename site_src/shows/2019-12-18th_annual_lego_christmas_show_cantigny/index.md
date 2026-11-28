@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **December 14 - 15, 2019**
 
-18th Annual LEGO Christmas Show - Cantigny
-
 ## Photos
 
 [Cantigny show album](https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/) by Cale Leiphart

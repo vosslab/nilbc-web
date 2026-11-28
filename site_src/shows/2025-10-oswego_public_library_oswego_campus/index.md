@@ -2,11 +2,9 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Oswego Public Library - Oswego Campus.
+# Oswego Public Library - Oswego Campus
 
 **October 25 - 26, 2025**
-
-Oswego Public Library - Oswego Campus.
 
 Oswego
 

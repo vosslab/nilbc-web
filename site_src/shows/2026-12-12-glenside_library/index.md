@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **December 12 - 13, 2026**
 
-Glenside Library
-
 25 E Fullerton Ave, Glendale Heights, IL, 60139
 
 ## Visitor hours

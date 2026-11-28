@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 13 - 14, 2016**
 
-Abbey Resort
-
 ## Photos
 
 [Photo album](https://www.pirzyk.org/zenphoto/index.php?album=lego/all-star-lego-show-2016)

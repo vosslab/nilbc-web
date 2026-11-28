@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **September 21 - 22, 2019**
 
-Schaumburg Township District Library
-
 130 S. Roselle Road, Schaumburg, IL, 60193
 
 [Venue website](https://www.schaumburglibrary.org/)

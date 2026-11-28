@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **May 2 - 3, 2026**
 
-Algonquin Public Library
-
 2600 Harnish Drive, Algonquin, IL, 60102
 
 [Venue website](https://www.aapld.org/)

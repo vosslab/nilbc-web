@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **October 11 - 12, 2014**
 
-Crystal Lake Public Library
-
 Crystal Lake
 
 ## Photos

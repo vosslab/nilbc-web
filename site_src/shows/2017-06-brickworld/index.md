@@ -6,6 +6,4 @@ breadcrumb_parent: shows/index.md
 
 **June 17 - 18, 2017**
 
-Brickworld
-
 [What to expect at a show](../visiting.md)

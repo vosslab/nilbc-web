@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **October 20 - 21, 2012**
 
-Cary Area Public Library
-
 Cary
 
 [Venue website](https://www.caryarealibrary.org/)

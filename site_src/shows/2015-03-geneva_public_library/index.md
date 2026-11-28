@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **March 7 - 8, 2015**
 
-Geneva Public Library
-
 Geneva
 
 ## Photos

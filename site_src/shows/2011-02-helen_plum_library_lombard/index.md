@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 26 - 27, 2011**
 
-Helen Plum Library - Lombard
-
 Lombard
 
 [What to expect at a show](../visiting.md)

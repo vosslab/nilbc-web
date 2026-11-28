@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **December 11 - 12, 2010**
 
-Cantigny
-
 1S151 Winfield Road, Wheaton, IL, 60189
 
 [Daily Herald show coverage](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)

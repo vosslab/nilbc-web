@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **April 30, 2011 - May 1, 2011**
 
-Geneva History Center
-
 Geneva, IL
 
 ## Photos

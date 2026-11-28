@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **March 5 - 6, 2016**
 
-Geneva History Center
-
 Geneva, IL
 
 ## Photos

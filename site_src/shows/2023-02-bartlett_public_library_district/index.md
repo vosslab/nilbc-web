@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 18 - 19, 2023**
 
-Bartlett Public Library District
-
 Bartlett
 
 [Venue website](https://www.bartlettlibrary.org/)

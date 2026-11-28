@@ -45,10 +45,10 @@ nav:
   - Home: index.md
   - Visit:
       - Visit: shows/index.md
-      - All shows: shows/archive.md
+      - Past shows: shows/archive.md
       - Library show map: shows/library-map.md
       - Visiting a show: shows/visiting.md
-      - Show photos: shows/gallery.md
+      - Show gallery: shows/gallery.md
   - Builds:
       - Worlds we build: builds/index.md
       - Builder of the Month: builds/builder-spotlights/index.md

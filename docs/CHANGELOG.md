@@ -73,9 +73,14 @@
   above page headings, keep audience links on Home, and add useful show links within Visit.
 - Label the venue route For libraries & venues in the menu. Explain the offer on Home and the
   booking page with Bring a LEGO exhibit to your library or event and a booking inquiry button.
+- Align the 2027 club name change and the Past shows and Show gallery labels across public
+  pages. Remove repeated venue names on show pages, distinguish album links by source, and put
+  Morton's location before its admission details. Refresh the README homepage screenshot.
 
 ### Developer Tests and Notes
 
 - Define the five release audience paths and the desktop and phone review standard for Version E.
 - Make the README a public guide to the live club site, add a live homepage screenshot, and
   document how to update the site's content.
+- Check each individual show's Markdown against the catalog with local pytest. Document the
+  visitor facts that belong on every show page and the details editors can add for each event.

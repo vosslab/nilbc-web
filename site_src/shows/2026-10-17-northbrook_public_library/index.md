@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **October 17 - 18, 2026**
 
-Northbrook Public Library
-
 Northbrook, IL
 
 ## At the show

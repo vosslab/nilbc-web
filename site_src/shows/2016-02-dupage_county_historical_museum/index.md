@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 20 - 21, 2016**
 
-DuPage County Historical Museum
-
 Wheaton, IL, 60187
 
 ## Photos

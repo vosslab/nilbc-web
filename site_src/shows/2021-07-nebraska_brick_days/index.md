@@ -6,6 +6,4 @@ breadcrumb_parent: shows/index.md
 
 **July 24 - 25, 2021**
 
-Nebraska Brick Days
-
 [What to expect at a show](../visiting.md)

@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **September 9 - 10, 2023**
 
-Arlington Heights Memorial Library
-
 500 N. Dunton Ave., Arlington Heights, IL, 60004
 
 [Venue website](https://www.ahml.info/)

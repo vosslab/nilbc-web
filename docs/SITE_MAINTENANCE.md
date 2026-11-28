@@ -57,6 +57,30 @@ page as a starting point and tailor its headings, photos, practical details, and
 When changing dates, hours, or venue facts, update both the catalog record and the event's page.
 The collection generator preserves individual show pages.
 
+### What every show page needs
+
+- Give the page one main heading that identifies the catalog show. Put the public dates and
+  venue where a visitor can find them. Include the town and street address when recorded.
+  A venue named in the heading needs no second introduction.
+- Use the same dates as the listing. A month-only listing such as **November 2028** stays
+  month-only. Label a planned show clearly and update the wording once it is confirmed.
+  For a members-only display, say whose members can attend.
+- Include the published visitor hours and link to each event listing supplied by the host.
+  Link to the [visitor guide](../site_src/shows/visiting.md) from the show page. Give each
+  show photo or diagram alt text that describes what it shows.
+
+A sparse archive entry can stop there. When there is more to tell, choose headings that fit the
+show and include its story, credited albums, or sourced display statistics. Check the tracked
+Markdown against the catalog from the repo root:
+
+```bash
+source source_me.sh && source .venv/bin/activate
+python3 -m pytest -q tests/test_show_page_markdown.py
+```
+
+Each failing case names the event ID and the missing or conflicting detail. Check the club
+record or host listing, then correct the page, the catalog, or both.
+
 This example uses the existing Bensenville venue. Use the same fields for a new event and enter the
 dates and public event link from its host.
 
@@ -76,8 +100,8 @@ host report, or first-hand coverage documents them. The archive table shows a da
 statistics. Use `host_url` for one event page, or `host_links` with `label` and `url` for separate
 listings by day. Use `photos_url` and legacy `pictures` to link to public albums.
 
-The homepage treats a show as current through its final day in America/Chicago. Set
-`status: cancelled` for a cancelled listing. Its existing detail URL stays available for reference.
+The catalog contains confirmed and tentative shows. Keep its entries and individual show pages in
+step. The homepage treats a show as current through its final day in America/Chicago.
 
 Use `status: tentative` for a show the club is planning. It appears under Planned shows and links
 to its Markdown page. Use `planned_month: '2028-11'` in place of `start_date` and `end_date` when you only
@@ -101,8 +125,8 @@ show's Markdown when it belongs there too.
 When a host confirms new visitor hours, find the event ID in `shows.yml`, update `hours`, and
 update its Markdown page, and check the upcoming list and show page in the preview. For a new
 event, verify the venue entry, add an item under `events:`, and create its Markdown page. Then
-check that the date appears in the upcoming list and, when it is
-the next show, on the homepage and its calendar.
+check the upcoming list on Visit. When this is the next confirmed public show, check the summary
+on Home and the highlighted dates on the Visit calendar.
 
 ## Add photos and diagrams
 
@@ -233,18 +257,19 @@ its dependencies with `npm install` and `npx playwright install chromium` when n
 
 ## Refresh the README screenshot
 
-Refresh the README screenshot after a significant homepage update is live. Use Playwright with
+Refresh the README screenshot when the homepage changes. Capture the local Pages preview started
+by `PORT=8123 ./run_web_server.sh` or use the live site URL after deployment. Use Playwright with
 Chromium installed and the `cwebp` command available.
 
 ```bash
 npx playwright screenshot --color-scheme=light --viewport-size=1280,800 \
-  --wait-for-selector '.home-photo img' \
-  https://vosslab.github.io/nilbc-web/ /tmp/nilbc_homepage.png
+  --wait-for-selector '.home-builds__photo img' \
+  http://localhost:8123/ /tmp/nilbc_homepage.png
 cwebp -q 90 /tmp/nilbc_homepage.png -o /tmp/nilbc_homepage.webp
 cp /tmp/nilbc_homepage.webp docs/screenshots/nilbc_homepage.webp
 ```
 
-Review the resulting image before committing it. The README links to the captured live site.
+Review the image and its alt text together. Keep the public site link prominent in the README.
 
 ## Publish to GitHub Pages
 

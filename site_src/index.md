@@ -11,7 +11,7 @@ hide:
       <p class="eyebrow">Northern Illinois Brick Club</p>
       <h1 id="home-title" tabindex="-1">Many interests.<br><em>One club.</em></h1>
       <p class="home-intro__lede">See running trains, brick-built cities, castles, and more at our public shows across northern Illinois.</p>
-      <p class="rename-note">Formerly Northern Illinois LEGO Train Club.</p>
+      <p class="rename-note">The same club, called Northern Illinois LEGO Train Club until 2027.</p>
       <div class="home-actions">
         <a class="home-button home-button--primary" href="shows/">Find a show</a>
       </div>

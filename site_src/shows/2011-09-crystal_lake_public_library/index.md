@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **September 10 - 11, 2011**
 
-Crystal Lake Public Library
-
 Crystal Lake
 
 ## Photos

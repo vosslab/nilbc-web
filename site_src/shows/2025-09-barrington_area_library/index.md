@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **September 6 - 7, 2025**
 
-Barrington Area Library
-
 Barrington
 
 ## At the show

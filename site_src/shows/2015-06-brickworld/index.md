@@ -6,6 +6,4 @@ breadcrumb_parent: shows/index.md
 
 **June 20 - 21, 2015**
 
-Brickworld
-
 [What to expect at a show](../visiting.md)

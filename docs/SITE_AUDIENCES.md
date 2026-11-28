@@ -36,7 +36,7 @@ with the coordinator.
   confirmed public show, and audience links in the first view. At 1,180 and 1,440 pixels and on a
   phone, use the same hamburger menu to find the site sections and return focus when it closes.
 - On Visit, check that the compact header is followed by `Home > Visit`, the heading, and show
-  information. Follow the contextual links to Past shows, Library map, and Show photos. Keep the
+  information. Follow the contextual links to Past shows, Library map, and Show gallery. Keep the
   full calendar and ZIP finder easy to reach alongside the upcoming listings.
 - Treat Member resources as a public page for members and guests. Publish shareable standards,
   planning tools, approved show materials, and the public club contact. Keep private contacts,

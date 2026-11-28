@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **March 24 - 25, 2018**
 
-Palatine Public Library
-
 Palatine
 
 ## Photos

@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **October 9 - 10, 2021**
 
-Tinley Park Public Library
-
 Tinley Park
 
 [What to expect at a show](../visiting.md)

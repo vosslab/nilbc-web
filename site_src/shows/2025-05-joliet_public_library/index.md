@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **May 17 - 18, 2025**
 
-Joliet Public Library
-
 Joliet
 
 [Venue website](https://www.jolietlibrary.org/)

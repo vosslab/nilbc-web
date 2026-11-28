@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **September 17 - 18, 2022**
 
-Cary Area Public Library
-
 Cary
 
 [Venue website](https://www.caryarealibrary.org/)

@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **April 7 - 8, 2018**
 
-Oak Lawn Public Library
-
 Oak Lawn
 
 ## Photos

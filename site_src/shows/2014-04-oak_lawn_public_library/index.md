@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **April 12 - 13, 2014**
 
-Oak Lawn Public Library
-
 Oak Lawn
 
 ## Photos

@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **March 11 - 12, 2017**
 
-Geneva Public Library
-
 Geneva
 
 ## Photos

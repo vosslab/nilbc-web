@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 12 - 13, 2005**
 
-Geneva Public Library
-
 Geneva
 
 [Club announcement](https://news.lugnet.com/trains/?n=24035)

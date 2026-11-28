@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **March 22 - 23, 2025**
 
-St. Charles Public Library
-
 St. Charles
 
 [Venue website](https://www.scpld.org/)

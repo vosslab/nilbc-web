@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **October 22 - 23, 2022**
 
-Elk Grove Village Public Library
-
 Elk Grove Village
 
 [Venue website](https://www.egvpl.org/)

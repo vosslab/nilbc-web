@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **March 12 - 13, 2011**
 
-Geneva Public Library
-
 Geneva
 
 ## Photos

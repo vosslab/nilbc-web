@@ -43,7 +43,7 @@ Write each show's page as its own Markdown document so its story, photos, and di
 | 3 | Venue facts | Add verified venues, regions, and statistics. | Preserve unknown values. |
 | 4 | Homepage | Apply branding and reuse curated images. | Reach the primary tasks from Home. |
 | 5 | Calendar | Calculate the Chicago-local month and upcoming listing during the site build. | Show confirmed dates. |
-| 6 | Detail pages | Keep a tracked, individually authored Markdown page per event. | Link available photos and layouts. |
+| 6 | Detail pages | Keep one individually authored Markdown page for each confirmed or tentative show in the catalog. | Link available photos and layouts. |
 | 7 | Archive | Add progressive sorting to the table. | Browse with a keyboard or no script. |
 | 8 | Visitor content | Migrate shows, builds, and membership material; generate collection sections locally. | Verify the five audience paths. |
 | 9 | In the news | Generate outside coverage and social links locally from `data/`, then commit the output. | Preserve source attribution. |

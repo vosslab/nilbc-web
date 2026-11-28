@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 21 - 22, 2015**
 
-St. Charles Public Library
-
 St. Charles
 
 [Venue website](https://www.scpld.org/)

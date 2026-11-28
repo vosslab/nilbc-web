@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **June 16 - 17, 2018**
 
-Brickworld
-
 ## Photos
 
 [Photo album](https://www.facebook.com/media/set/?set=a.2049215021809994&type=1&l=377e952776)

@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **January 27 - 28, 2024**
 
-Nicholas Conservatory & Gardens
-
 1354 N 2nd Street, Rockford, IL, 61107
 
 [Venue website](https://nicholasconservatory.com/admission)

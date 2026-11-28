@@ -6,8 +6,6 @@ breadcrumb_parent: shows/index.md
 
 **February 6 - 7, 2027**
 
-Bensenville Community Public Library
-
 200 S. Church Road, Bensenville, IL, 60106
 
 [Venue website](https://benlib.org/)
