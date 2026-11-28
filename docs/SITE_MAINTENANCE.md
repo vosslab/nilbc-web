@@ -15,7 +15,7 @@ for the details and photos available for that event.
 | Public albums featured in the gallery | The event's `pictures` in [shows.yml](../data/shows.yml) | Show gallery |
 | A final display diagram | The show's `layout.svg` file and Markdown | That show's display plan |
 | Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | Press & coverage page and footer social links |
-| A builder spotlight | [builder_spotlights.yml](../data/builder_spotlights.yml) | Builder of the Month archive |
+| A builder profile | [builder_profiles.yml](../data/builder_profiles.yml) | Builder profiles |
 | An AFOL word or definition | [glossary.yml](../data/glossary.yml) | AFOL glossary |
 | A regular public page | The matching file in [site_src](../site_src/) | Its published page |
 | A library host, town outline, or ZIP-search venue | The matching file in [data/locations](../data/locations/) | Library map, directory, and nearby-show results |
@@ -41,11 +41,19 @@ current Chicago date during the site build. The daily Pages rebuild keeps those 
 
 ## Update a show
 
-Every public show has an event entry in [shows.yml](../data/shows.yml). Keep its `id` stable when
-you correct a title or date. Use lowercase letters, numbers, underscores, and hyphens in an ID.
-Use quoted ISO dates such as `'2027-02-06'` for the first and last days visitors can attend.
-For the usual weekend display, put Saturday in `start_date` and Sunday in `end_date`. Use the
-host's public dates for conventions.
+Give each show one entry in [shows.yml](../data/shows.yml) and one folder named
+`YYYY-MM-short_name`, such as `2025-12-arlington_heights` or `2028-06-brickworld`. Use the
+month the show opens to visitors. Use lowercase words separated by underscores in the short
+name. For a library show, spell out the town, as in `mount_prospect`. For a named event or
+landmark, use its familiar short name, as in `cantigny` or `morton_arboretum`. Add a branch
+or event qualifier only when two separate shows would otherwise get the same ID.
+
+Use quoted ISO dates such as `'2027-02-06'` for the first and last public days. For a typical
+weekend, put Saturday in `start_date` and Sunday in `end_date`. When one show opens on two
+or more separate weekends, keep one entry and use `date_ranges` in place of those fields.
+List each public interval in order as a pair of dates, for example
+`[['2003-08-15', '2003-08-17'], ['2003-08-23', '2003-08-24']]`. Use the host's public
+dates for conventions.
 
 Start by finding an event with a similar venue and length. Add or update the venue under
 `venues:` before referring to it from `events:`. A venue normally includes its public name, city,
@@ -55,6 +63,8 @@ region labels, such as Northwest Suburbs, North Suburbs, and Lake County.
 Create or edit `site_src/shows/<event-id>/index.md` for that event's public page. Use another show
 page as a starting point and tailor its headings, photos, practical details, and story to the show.
 When changing dates, hours, or venue facts, update both the catalog record and the event's page.
+If the opening month changes, update the ID, page and image folders, media data, and links
+together. The catalog keeps the official show, venue, and branch names.
 The collection generator preserves individual show pages.
 
 ### What every show page needs
@@ -64,7 +74,7 @@ The collection generator preserves individual show pages.
   A venue named in the heading needs no second introduction.
 - Use the same dates as the listing. A month-only listing such as **November 2028** stays
   month-only. Label a planned show clearly and update the wording once it is confirmed.
-  For a members-only display, say whose members can attend.
+  For a member-only show, say whose members can attend.
 - Include the published visitor hours and link to each event listing supplied by the host.
   Link to the [visitor guide](../site_src/shows/visiting.md) from the show page. Give each
   show photo or diagram alt text that describes what it shows.
@@ -85,7 +95,7 @@ This example uses the existing Bensenville venue. Use the same fields for a new 
 dates and public event link from its host.
 
 ```yaml
-- id: 2027-02-06-bensenville_community_public_library
+- id: 2027-02-bensenville
   venue: bensenville_community_public_library
   start_date: '2027-02-06'
   end_date: '2027-02-07'
@@ -101,8 +111,9 @@ estimate from the source. Past shows displays a dash for unrecorded statistics. 
 for one event page, or `host_links` with `label` and `url` for separate
 listings by day. Use `photos_url` and legacy `pictures` to link to public albums.
 
-The catalog contains confirmed and tentative shows. Keep its entries and individual show pages in
-step. The homepage treats a show as current through its final day in America/Chicago.
+Each catalog entry declares `status: confirmed` or `status: tentative`. Keep the entry and its
+individual show page in step. The homepage treats a show as current through its final day
+in America/Chicago.
 
 Use `status: tentative` for a show the club is planning. It appears under Planned shows and links
 to its Markdown page. Use `planned_month: '2028-11'` in place of `start_date` and `end_date` when you only
@@ -147,18 +158,36 @@ site_src/assets/
 ```
 
 Give each photo one canonical location. Add ordered photos to [show_media.yml](../data/show_media.yml),
-keyed by the catalog event ID. Provide a `path` relative to `site_src/`, concise `alt` text, and an
-optional `caption`. Set `gallery: true` on a photo to feature it in the gallery, and provide its
-actual pixel `width` and `height`. The gallery links each photo to its show's page. Home
-uses the same image file through its own Markdown.
-Link the same image in the individual show's Markdown to include it on that page.
+keyed by the catalog event ID. Put a wide photo of the actual display first. Include the `path`
+relative to `site_src/`, concise `alt` text, and the image's actual pixel `width` and `height`.
+Add a `caption`, a documented `credit`, and the original public gallery as `source_url` when
+available. Use thumbnails for the photo grid. When a thumbnail has a larger version, place both
+in the same show folder and set `full_path` to its larger file. Set `gallery: true` on one photo
+to feature it on the main Show gallery page.
+
+For a photo shared through Flickr's Embed feature, use the provided image and link back to the
+original Flickr photo or album. Give it a caption, photo credit, descriptive alt text, and
+dimensions. Keep these figures in the individual show's Markdown.
+
+For footage that identifies an exact show, add a `show-video` link around the YouTube preview
+image and a visible play label. Credit the uploader in the caption and include a direct
+YouTube link. Use [the Addison page](../site_src/shows/2016-10-addison/index.md)
+as an example.
+
+On the individual show page, put these markers after the show date and location. Run the local
+collection generator to check the photo paths and metadata and fill the photo region. Commit
+the updated Markdown, catalog, and images together. Edit the rest of the show page in Markdown.
+
+```markdown
+<!-- BEGIN GENERATED: show-photos -->
+<!-- END GENERATED: show-photos -->
+```
 
 ```yaml
-2027-10-16-example_public_library:
+2027-10-exampleville:
   title: Example Public Library
-  description: A short introduction to the display.
   images:
-    - path: assets/images/shows/2027-10-16-example_public_library/photos/example_station.webp
+    - path: assets/images/shows/2027-10-exampleville/photos/example_station.webp
       alt: A brick-built station beside a passenger train.
       caption: Station scene.
       gallery: true
@@ -167,10 +196,10 @@ Link the same image in the individual show's Markdown to include it on that page
 ```
 
 Use [layout_template.svg](../devel/layout_template.svg) to begin a display plan. Create a diagram
-only from the final drawing for that event. Keep Roger's source PDF and revision evidence in
-ignored local storage. The public SVG should explain the display geometry without setup details or
-personal information. Use a planned-layout label unless an installed layout is independently
-documented.
+from the drawing identified as final for that event. Keep Roger's source PDF and revision evidence
+in ignored local storage. Label the SVG **Display plan** and draw the track, display areas, and
+public orientation points. Use photographs or another show record to support any claim about what
+was installed.
 
 ## Update coverage and terms
 
@@ -192,8 +221,8 @@ account. Update [glossary.yml](../data/glossary.yml) to add a term under its exi
 Each term has a `term` and a plain-language `definition`. Use a short show-related example when it
 helps a new visitor understand the word. Keep published term names stable so links still work.
 
-For the [Builder of the Month archive](../site_src/builds/builder-spotlights/index.md), update
-[builder_spotlights.yml](../data/builder_spotlights.yml). Keep the original credited name and date,
+For [Builder profiles](../site_src/builds/builder-profiles/index.md), update
+[builder_profiles.yml](../data/builder_profiles.yml). Keep the original credited name and date,
 write a short summary in your own words, and link to the original post and photos. Store source
 transcriptions and editorial notes in ignored local storage.
 
@@ -210,15 +239,29 @@ NILTC.org. Check the [published membership page](https://niltc.org/membership) w
 
 ## Maintain map and ZIP data
 
-For a new regional library, add its show venue ID and municipality to
-[library_towns.yml](../data/locations/library_towns.yml). Add a Census place point to
-[municipalities.yml](../data/locations/municipalities.yml) when the town is new. The map draws a
-library appearance after its final public day.
+The venue record in [shows.yml](../data/shows.yml) identifies the host and its city. Add a Census
+place point to [municipalities.yml](../data/locations/municipalities.yml) when the town is new.
+The map draws a library appearance after its final public day.
+
+Put a verified venue address, coordinates, and source in
+[venue_locations.yml](../data/locations/venue_locations.yml). Coordinates are `[latitude,
+longitude]`. The show finder uses these coordinates for nearby upcoming public shows, and the map
+uses them for library-building pins and directions. A library without a verified location still
+appears in the directory with its municipality marker.
+
+In [library_service_areas.json](../data/locations/library_service_areas.json), each service
+area lists matching catalog venue IDs in `venues`. Match the library operator rather than
+the town name. The map shades areas with completed shows. The boundary snapshot is a simplified
+rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
+which requires attribution and disclosure of the derived change. The Nov. 28, 2026 snapshot
+keeps shapes intersecting the map frame, simplified at 0.001 degrees in WGS84. On refresh,
+keep interior rings and preserve the reviewed `venues` joins.
+[Boundary source layer](https://services.arcgis.com/R0IGaIgf2sox9aCY/ArcGIS/rest/services/IL_Boundary_Layers/FeatureServer/11)
 
 For ZIP search, look up the host address in the
-[Census Geocoder](https://geocoding.geo.census.gov/geocoder/) and add the venue ID, latitude,
-longitude, and official venue link to [show_venues.yml](../data/locations/show_venues.yml). The
-schedule still displays a show when its distance is unavailable.
+[Census Geocoder](https://geocoding.geo.census.gov/geocoder/) and add its verified result to
+[venue_locations.yml](../data/locations/venue_locations.yml). The schedule still displays a show
+when its distance is unavailable.
 
 The checked-in [zip_centroids.csv](../data/locations/zip_centroids.csv) comes from Census
 Gazetteer ZCTAs. To refresh it, export `GEOID`, `INTPTLAT`, and `INTPTLONG` as `zip,lat,lon` while
@@ -227,10 +270,10 @@ file contains the exterior rings for Cook, DuPage, Kane, Kendall, Lake, McHenry,
 [Census ZIP data](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2026.html) ·
 [Census county outlines](https://www2.census.gov/geo/tiger/GENZ2025/kml/cb_2025_us_county_500k.zip)
 
-The [local map geometry](../data/locations/chicagoland_context.json) supplies approximate town
-outlines, Lake Michigan, and the interstate lines. Match town names to `municipalities.yml`.
-The geometry uses longitude, latitude pairs. A town's representative point uses latitude,
-longitude. Keep the simplified geometry in the repository so previews and Pages builds can draw
+The [local map geometry](../data/locations/chicagoland_context.json) supplies
+Lake Michigan, the interstate lines, and the Chicago label position. Boundary geometry uses
+longitude, latitude pairs. Town and branch points use latitude, longitude.
+Keep the simplified geometry in the repository so previews and Pages builds can draw
 the map offline. The lake follows the western and southern shore of Lake Michigan from the
 Natural Earth 1:10 million lakes layer. [Census incorporated places](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4) ·
 [Natural Earth lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/) ·
@@ -271,7 +314,7 @@ by `PORT=8123 ./run_web_server.sh` or use the live site URL after deployment. Us
 Chromium installed and the `cwebp` command available.
 
 ```bash
-npx playwright screenshot --color-scheme=light --viewport-size=1280,800 \
+npx playwright screenshot --color-scheme=light --viewport-size=1440,900 \
   --wait-for-selector '.home-builds__photo img' \
   http://localhost:8123/ /tmp/nilbc_homepage.png
 cwebp -q 90 /tmp/nilbc_homepage.png -o /tmp/nilbc_homepage.webp

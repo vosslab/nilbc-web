@@ -2,7 +2,7 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Tinley Park display
+# Tinley Park show
 
 **November 2028**
 

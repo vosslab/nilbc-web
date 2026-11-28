@@ -35,7 +35,7 @@ hide:
 
   <section class="home-builds" aria-labelledby="home-builds-title">
     <figure class="home-builds__photo">
-      <img src="assets/images/shows/2025-09-barrington_area_library/photos/barrington_yard_2025_thumb.webp" width="480" height="360" alt="A wide brick-built freight yard with trains, cranes, and containers at a club show.">
+      <img src="assets/images/shows/2025-09-barrington/photos/barrington_yard_2025_thumb.webp" width="480" height="360" alt="A wide brick-built freight yard with trains, cranes, and containers at a club show.">
       <figcaption>Freight yard at Barrington Area Library.</figcaption>
     </figure>
     <div class="home-builds__copy">

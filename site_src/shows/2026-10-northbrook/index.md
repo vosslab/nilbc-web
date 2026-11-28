@@ -1,0 +1,63 @@
+---
+breadcrumb_parent: shows/index.md
+---
+
+# Northbrook Public Library
+
+**October 17 - 18, 2026**
+
+Northbrook, IL
+
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp" alt="A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Japanese bookshop.</figcaption>
+</figure>
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_coffee_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_coffee_2026_thumb.webp" alt="A white Seven Brew coffee shop with a blue roof, drive-through cars, minifigures, flowering borders, and railway track." width="640" height="480" loading="lazy"></a>
+<figcaption>Trackside coffee.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026_thumb.webp" alt="Hat-wearing minifigures with brown paddles gather beside a white doorway and a tan boat on green brick terrain." width="720" height="540" loading="lazy"></a>
+<figcaption>Boating party.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_cottage_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_cottage_2026_thumb.webp" alt="A brown brick-built cottage with a black tiled roof, green shutters, pumpkins, flowers, trees, and costumed minifigures." width="640" height="480" loading="lazy"></a>
+<figcaption>Autumn cottage.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_depot_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_depot_2026_thumb.webp" alt="A gray brick-built railway depot with a steep roof, dormers, open brown doors, and a blue-and-white locomotive numbered 2476 on the tracks." width="480" height="360" loading="lazy"></a>
+<figcaption>At the depot.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_crane_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_crane_2026_thumb.webp" alt="A yellow rail-yard crane beside a red freight wagon, signal-box building, red loader, and white-and-blue utility truck; a sign invites visitors to ask about interior details." width="480" height="377" loading="lazy"></a>
+<figcaption>Freight handling.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_freight_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_freight_2026_thumb.webp" alt="Brick-built freight cars on parallel tracks, including a brown Hershey&#x27;s Chocolate and Cocoa car and a yellow Miller High Life car." width="480" height="360" loading="lazy"></a>
+<figcaption>Freight cars.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_tower_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_tower_2026_thumb.webp" alt="A tall dark-red and black brick-built skyscraper with ornate gold panels and a Northern Illinois sign above streets filled with minifigures and vehicles." width="407" height="640" loading="lazy"></a>
+<figcaption>Club corner.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/purple_train.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_purple_train_2026_thumb.webp" alt="A purple piano-shaped railcar bearing the words Purple Rain, with a musician minifigure standing on its raised keyboard." width="480" height="352" loading="lazy"></a>
+<figcaption>Prince&#x27;s Purple Rain railcar.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_1999_railcar_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_1999_railcar_2026_thumb.webp" alt="A white railcar with large colorful 1999 numerals and party decorations, displayed on track." width="480" height="357" loading="lazy"></a>
+<figcaption>1999 celebration railcar.</figcaption>
+</figure>
+</div>
+
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-10-17-northbrook) &middot; Credit: NILTC archive; uploaded by Kerbear.
+
+<!-- END GENERATED: show-photos -->
+
+[What to expect at a show](../visiting.md)

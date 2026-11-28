@@ -95,7 +95,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
     await page.getByRole("link", { name: "What to expect at a show" }).click();
     await expect(page.getByRole("heading", { name: "Visiting a show", level: 1 })).toBeVisible();
   } else {
-    await expect(page.getByText("New confirmed public dates will appear here.")).toBeVisible();
+    await expect(page.getByText("Check back for our next public show.")).toBeVisible();
   }
 
   await page.goto("/shows/past-shows/");
@@ -147,8 +147,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
 test("the show archive remains useful without its sorting enhancement", async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
-  await page.goto("/shows/archive/");
-  await expect(page).toHaveURL(/\/shows\/past-shows\/$/);
+  await page.goto("/shows/past-shows/");
   await expect(page.getByRole("table", { name: /Every documented past club show/ })).toBeVisible();
   await expect(page.getByRole("button", { name: "Village", exact: true })).toHaveCount(0);
   await expect(page.locator("tbody th a").first()).toHaveAttribute("href", /\.\.\/.+\//);
@@ -217,6 +216,29 @@ test("the compact header opens and closes site search from the keyboard", async 
   await expect(trigger).toHaveAttribute("aria-expanded", "true");
   await page.keyboard.press("Escape");
   await expect(trigger).toBeFocused();
+});
+
+test("the theme switch follows the device until a visitor overrides it", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.goto("/");
+
+  const body = page.locator("body");
+  const themeSwitch = page.getByRole("banner").getByRole("button", {
+    name: /(?:light|dark) (?:mode|color scheme)/i,
+  });
+  await expect(body).toHaveAttribute("data-md-color-scheme", "slate");
+  await themeSwitch.press("Enter");
+  await expect(body).toHaveAttribute("data-md-color-scheme", "default");
+
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.reload();
+  await expect(body).toHaveAttribute("data-md-color-scheme", "default");
+  await themeSwitch.press("Space");
+  await expect(body).toHaveAttribute("data-md-color-scheme", "slate");
+
+  await page.emulateMedia({ colorScheme: "light" });
+  await expect(body).toHaveAttribute("data-md-color-scheme", "default");
 });
 
 test("the drawer gives keyboard users the same navigation at desktop and phone widths", async ({
@@ -310,20 +332,20 @@ test("the drawer gives keyboard users the same navigation at desktop and phone w
 });
 
 test("the Material path, footer, and menu routes remain available", async ({ page }) => {
-  await page.goto("/builds/builder-spotlights/");
+  await page.goto("/builds/builder-profiles/");
 
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
-  await expect(breadcrumbs.getByRole("link")).toHaveText([
-    "Home",
-    "Builds",
-    "Builder of the Month",
-  ]);
-  await expect(breadcrumbs.getByRole("link", { name: "Builder of the Month" })).toHaveAttribute(
+  await expect(breadcrumbs.getByRole("link")).toHaveText(["Home", "Builds", "Builder profiles"]);
+  await expect(breadcrumbs.getByRole("link", { name: "Builder profiles" })).toHaveAttribute(
     "aria-current",
     "page",
   );
 
-  const footer = page.locator(".md-footer");
+  const footer = page.getByRole("contentinfo");
+  await expect(footer.getByRole("link", { name: "niltc.contact@gmail.com" })).toHaveAttribute(
+    "href",
+    "mailto:niltc.contact@gmail.com",
+  );
   await expect(footer.getByRole("link", { name: "Instagram" })).toHaveAttribute(
     "href",
     "https://www.instagram.com/niltc/",
@@ -342,7 +364,7 @@ test("the Material path, footer, and menu routes remain available", async ({ pag
   await expect(buildsPages).toHaveAttribute("aria-expanded", "false");
   await buildsPages.click();
   await expect(buildsPages).toHaveAttribute("aria-expanded", "true");
-  await expect(drawer.getByRole("link", { name: "Builder of the Month" })).toBeVisible();
+  await expect(drawer.getByRole("link", { name: "Builder profiles" })).toBeVisible();
 });
 
 test("Past shows sorts recorded figures before missing figures in either direction", async ({
@@ -390,5 +412,30 @@ test("Past shows uses the desktop width and scrolls inside the table on a phone"
     expect(layout.pageScrolls).toBe(false);
     expect(layout.tableScrolls).toBe(width === 390);
     expect(layout.font).toContain("IBM Plex Sans Condensed");
+  }
+});
+
+test("an archived show leads with photos and links to the full images", async ({ browser }) => {
+  const context = await browser.newContext({
+    javaScriptEnabled: false,
+    viewport: { width: 390, height: 844 },
+  });
+  try {
+    const page = await context.newPage();
+    await page.goto("/shows/2026-10-northbrook/");
+
+    const lead = page.locator(".show-photo--lead img");
+    await expect(lead).toBeVisible();
+    await expect(lead).toHaveAttribute("fetchpriority", "high");
+    await expect(lead).toHaveAttribute("alt", /\S/);
+    await expect(page.getByRole("heading", { name: "Show photos", level: 2 })).toBeVisible();
+    const photo = page.locator(".show-photo-grid a").first();
+    await expect(photo.getByRole("img")).toHaveAttribute("loading", "lazy");
+    await photo.focus();
+    const imageUrl = await photo.evaluate((link: HTMLAnchorElement) => link.href);
+    await page.keyboard.press("Enter");
+    await expect(page).toHaveURL(imageUrl);
+  } finally {
+    await context.close();
   }
 });

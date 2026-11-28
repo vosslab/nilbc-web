@@ -4,19 +4,39 @@ from types import SimpleNamespace
 from site_hooks import library_map, shows
 
 
+def make_show(
+	show_id: str,
+	name: str,
+	venue_id: str,
+	venue: dict,
+	start: date,
+	end: date,
+	data: dict,
+	date_ranges: tuple[tuple[date, date], ...] | None = None,
+) -> shows.Show:
+	"""Build a show with one normalized public date range by default."""
+	return shows.Show(show_id, name, venue_id, venue, date_ranges or ((start, end),), data)
+
+
 def test_home_next_show_links_through_shows_directory(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 
 	html = shows._next_show_html(shows.catalog())
 
-	assert 'href="shows/2026-12-12-glenside_library/"' in html
+	assert 'href="shows/2026-12-glendale_heights/"' in html
 
 
 def test_calendar_marks_each_same_month_show(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 1))
 	entries = [
-		shows.Show("first", "First", "venue", {"name": "Venue"}, date(2026, 12, 2), date(2026, 12, 2), {}),
-		shows.Show("second", "Second", "venue", {"name": "Venue"}, date(2026, 12, 20), date(2026, 12, 21), {}),
+		make_show(
+			"first", "First", "venue", {"name": "Venue"}, date(2026, 12, 2), date(2026, 12, 2),
+			{"status": "confirmed"},
+		),
+		make_show(
+			"second", "Second", "venue", {"name": "Venue"}, date(2026, 12, 20), date(2026, 12, 21),
+			{"status": "confirmed"},
+		),
 	]
 
 	html = shows._calendar_html(entries)
@@ -25,7 +45,9 @@ def test_calendar_marks_each_same_month_show(monkeypatch: object) -> None:
 
 
 def test_cross_month_show_stays_up_through_its_last_day(monkeypatch: object) -> None:
-	show = shows.Show("weekend", "Weekend", "venue", {}, date(2026, 12, 31), date(2027, 1, 2), {})
+	show = make_show(
+		"weekend", "Weekend", "venue", {}, date(2026, 12, 31), date(2027, 1, 2), {"status": "confirmed"},
+	)
 	monkeypatch.setattr(shows, "_today", lambda: date(2027, 1, 2))
 
 	html = shows._calendar_html([show])
@@ -37,6 +59,24 @@ def test_cross_month_show_stays_up_through_its_last_day(monkeypatch: object) -> 
 	assert 'href="shows/past-shows/"' in shows._next_show_html([show])
 
 
+def test_disjoint_show_weekends_keep_one_show_and_mark_only_public_days(monkeypatch: object) -> None:
+	show = make_show(
+		"thomas", "Day Out with Thomas", "museum", {"name": "Museum"},
+		date(2003, 8, 15), date(2003, 8, 24), {"status": "confirmed"},
+		((date(2003, 8, 15), date(2003, 8, 17)), (date(2003, 8, 23), date(2003, 8, 24))),
+	)
+	monkeypatch.setattr(shows, "_today", lambda: date(2003, 8, 19))
+
+	calendar = shows._calendar_html([show])
+
+	assert "August 15-17 and 23-24, 2003" in shows._next_show_html([show])
+	assert calendar.count("show-calendar__day--show") == 5
+	assert 'class="show-calendar__day show-calendar__day--show" datetime="2003-08-19"' not in calendar
+
+	monkeypatch.setattr(shows, "_today", lambda: date(2003, 8, 25))
+	assert "2003, Aug 15-17 and 23-24" in shows._archive_html([show])
+
+
 def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 
@@ -45,15 +85,16 @@ def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object
 	assert '<table class="show-archive">' in html
 	assert 'role="status"' in html
 	assert 'data-sort="village">Village</th>' in html
-	assert "../2026-11-14-downers_grove_public_library/" in html
-	assert "2026-12-12-glenside_library" not in html
+	assert "../2026-11-downers_grove/" in html
+	assert "2026-12-glendale_heights" not in html
 
 
 def test_archive_keeps_distinct_venue_and_recorded_statistics_with_the_show(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
-	show = shows.Show(
+	show = make_show(
 		"sample-show", "Sample show", "library", {"name": "Library", "city": "Exampleville"},
-		date(2018, 11, 30), date(2018, 12, 2), {"track_feet": 180, "track_feet_approximate": True},
+		date(2018, 11, 30), date(2018, 12, 2),
+		{"status": "confirmed", "track_feet": 180, "track_feet_approximate": True},
 	)
 
 	archive = shows._archive_html([show])
@@ -67,22 +108,22 @@ def test_archive_keeps_distinct_venue_and_recorded_statistics_with_the_show(monk
 
 def test_tentative_shows_stay_out_of_confirmed_public_views(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
-	confirmed_future = shows.Show(
+	confirmed_future = make_show(
 		"confirmed-future", "Confirmed future", "future-library",
 		{"name": "Future Library", "city": "Future Town", "type": "library"},
-		date(2026, 12, 12), date(2026, 12, 13), {},
+		date(2026, 12, 12), date(2026, 12, 13), {"status": "confirmed"},
 	)
-	tentative_future = shows.Show(
+	tentative_future = make_show(
 		"tentative-future", "Tentative future", "tentative-library",
 		{"name": "Tentative Library", "city": "Tentative Town", "type": "library"},
 		date(2026, 12, 19), date(2026, 12, 20), {"status": "tentative"},
 	)
-	confirmed_past = shows.Show(
+	confirmed_past = make_show(
 		"confirmed-past", "Confirmed past", "past-library",
 		{"name": "Past Library", "city": "Past Town", "type": "library"},
-		date(2026, 10, 10), date(2026, 10, 11), {},
+		date(2026, 10, 10), date(2026, 10, 11), {"status": "confirmed"},
 	)
-	tentative_past = shows.Show(
+	tentative_past = make_show(
 		"tentative-past", "Tentative past", "tentative-past-library",
 		{"name": "Tentative Past Library", "city": "Tentative Town", "type": "library"},
 		date(2026, 10, 17), date(2026, 10, 18), {"status": "tentative"},
@@ -101,26 +142,26 @@ def test_tentative_shows_stay_out_of_confirmed_public_views(monkeypatch: object)
 		entries,
 		date(2026, 11, 28),
 		{"Past Town": (42.0, -88.0), "Tentative Town": (42.1, -88.1)},
-		{},
 	)
 	assert list(towns) == ["Past Town"]
 
 
 def test_member_only_show_stays_out_of_public_calendar_and_zip_cards(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
-	member_only = shows.Show(
+	member_only = make_show(
 		"member-display", "Member display", "garden",
 		{"name": "Garden", "city": "Lisle", "type": "garden"},
 		date(2026, 12, 5), date(2026, 12, 6),
 		{
+			"status": "confirmed",
 			"visitor_access": "members_only",
 			"visitor_access_note": "Open only to host members with timed tickets.",
 		},
 	)
-	public_show = shows.Show(
+	public_show = make_show(
 		"public-show", "Public show", "library",
 		{"name": "Library", "city": "Lisle", "type": "library"},
-		date(2026, 12, 12), date(2026, 12, 13), {},
+		date(2026, 12, 12), date(2026, 12, 13), {"status": "confirmed"},
 	)
 
 	assert not shows.is_public(member_only)
@@ -134,7 +175,7 @@ def test_member_only_show_stays_out_of_public_calendar_and_zip_cards(monkeypatch
 
 def test_month_only_planned_show_uses_month_precision(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
-	planned = shows.Show(
+	planned = make_show(
 		"tinley-park", "Tinley Park", "tinley-park-library",
 		{"name": "Tinley Park Library", "city": "Tinley Park", "type": "library"},
 		date(2028, 11, 1), date(2028, 11, 30),
@@ -152,9 +193,9 @@ def test_month_only_planned_show_uses_month_precision(monkeypatch: object) -> No
 
 
 def test_show_source_remains_editable_while_breadcrumb_follows_the_date(monkeypatch: object) -> None:
-	show = shows.Show(
+	show = make_show(
 		"weekend", "Weekend", "library", {"name": "Library"},
-		date(2026, 12, 12), date(2026, 12, 13), {},
+		date(2026, 12, 12), date(2026, 12, 13), {"status": "confirmed"},
 	)
 	monkeypatch.setattr(shows, "catalog", lambda: [show])
 	page = SimpleNamespace(file=SimpleNamespace(src_uri="shows/weekend/index.md"), meta={})

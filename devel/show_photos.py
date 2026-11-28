@@ -1,0 +1,143 @@
+"""Validate and render the check-in-ready show photographs and photo gallery."""
+
+from html import escape
+import pathlib
+from urllib.parse import urlparse
+
+import yaml
+
+from site_hooks.shows import Show
+
+
+def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
+	"""Read the photo catalog and validate its public assets before generation."""
+	with (root / "data" / "show_media.yml").open() as handle:
+		media = yaml.safe_load(handle) or {}
+	if not isinstance(media, dict):
+		raise ValueError("data/show_media.yml needs a mapping keyed by show id")
+	image_root = root / "site_src" / "assets" / "images"
+	valid_ids = {show.id for show in shows}
+	if image_root.exists():
+		for asset in image_root.rglob("*"):
+			if not asset.is_file():
+				continue
+			relative = asset.relative_to(image_root).parts
+			valid_brand = len(relative) == 2 and relative[0] in {"brand", "club"}
+			valid_layout = (
+				len(relative) == 3
+				and relative[0] == "shows"
+				and relative[1] in valid_ids
+				and relative[2] == "layout.svg"
+			)
+			valid_photo = len(relative) == 4 and relative[0] == "shows" and relative[1] in valid_ids and relative[2] == "photos"
+			if not (valid_brand or valid_layout or valid_photo):
+				raise ValueError(f"public image has an invalid location: assets/images/{asset.relative_to(image_root)}")
+	for show_id, entry in media.items():
+		if show_id not in valid_ids:
+			raise ValueError(f"show media names unknown show `{show_id}`")
+		if not isinstance(entry, dict):
+			raise ValueError(f"show media for {show_id} must be a mapping")
+		source_url = entry.get("source_url")
+		if source_url and (not isinstance(source_url, str) or urlparse(source_url).scheme not in {"http", "https"}):
+			raise ValueError(f"{show_id}: photo source needs an HTTP(S) URL")
+		expected = f"assets/images/shows/{show_id}/photos"
+		for image in entry.get("images", []):
+			if not isinstance(image, dict):
+				raise ValueError(f"{show_id}: show image needs a mapping")
+			paths = [image.get("path")]
+			if "full_path" in image:
+				paths.append(image["full_path"])
+			for path in paths:
+				if not isinstance(path, str) or pathlib.Path(path).parent.as_posix() != expected:
+					raise ValueError(f"{show_id}: show image must be under `{expected}`")
+				if not (root / "site_src" / path).is_file():
+					raise ValueError(f"{show_id}: missing show image `{path}`")
+			if not isinstance(image.get("alt"), str) or not image["alt"].strip():
+				raise ValueError(f"{show_id}: describe what {image['path']} shows")
+			for dimension in ("width", "height"):
+				value = image.get(dimension)
+				if not isinstance(value, int) or value <= 0:
+					raise ValueError(f"{show_id}: show image needs a positive `{dimension}`")
+	return media
+
+
+def gallery_markdown(shows: list[Show], show_media: dict) -> str:
+	"""Render selected show photos and credited albums for the checked-in gallery."""
+	photos = []
+	albums = []
+	for show in shows:
+		media = show_media.get(show.id, {})
+		show_path = f"{show.id}/index.md"
+		title = f"{media.get('title', show.name)}, {show.start.strftime('%B %Y')}"
+		for image in media.get("images", []):
+			if not image.get("gallery"):
+				continue
+			loading = ' loading="lazy"' if photos else ""
+			attributes = f'width="{image["width"]}" height="{image["height"]}"{loading}'
+			photos.extend((
+				f"## [{title}]({show_path})",
+				f"[![{image['alt']}](../{image['path']}){{ {attributes} }}]({show_path})",
+			))
+		for album in show.data.get("pictures", []):
+			if not isinstance(album, dict) or not album.get("gallery"):
+				continue
+			url = album["url"]
+			if not isinstance(url, str) or urlparse(url).scheme not in {"http", "https"}:
+				raise ValueError(f"{show.id}: gallery album needs an HTTP(S) URL")
+			description = f' {album["description"]}' if album.get("description") else ""
+			albums.append(
+				f"- [{show.name}, {show.start.year}]({show_path}) &middot; "
+				f"[{album['title']}]({url}) by {album['credit']}.{description}"
+			)
+	if albums:
+		photos.extend(("## Historic public albums", "\n".join(albums)))
+	markdown = "\n\n".join(photos) + "\n"
+	return markdown
+
+
+def show_photo_regions(show_media: dict) -> dict[str, str]:
+	"""Generate only the photo region so the rest of each show page stays editable."""
+	regions = {}
+	for show_id, media in show_media.items():
+		images = media.get("images", [])
+		if not images:
+			continue
+		credits = {image.get("credit") for image in images}
+		common_credit = images[0].get("credit") if len(credits) == 1 else None
+		parts = [_show_photo(images[0], lead=True, common_credit=common_credit)]
+		if len(images) > 1:
+			gallery = "\n".join(_show_photo(image, lead=False, common_credit=common_credit) for image in images[1:])
+			parts.extend(("## Show photos", f'<div class="show-photo-grid">\n{gallery}\n</div>'))
+		source = []
+		if media.get("source_url"):
+			source.append(f"[Original club photos]({media['source_url']})")
+		if common_credit:
+			source.append(f"Credit: {common_credit}.")
+		if source:
+			parts.append(" &middot; ".join(source))
+		regions[show_id] = "\n\n".join(parts)
+	return regions
+
+
+def _show_photo(photo: dict, lead: bool, common_credit: str | None) -> str:
+	"""A linked photo with its actual dimensions and available attribution."""
+	path = escape(f"../../{photo['path']}")
+	full_path = escape(f"../../{photo.get('full_path', photo['path'])}")
+	classes = "show-photo"
+	priority = 'loading="lazy"'
+	if lead:
+		classes += " show-photo--lead"
+		if photo["height"] > photo["width"]:
+			classes += " show-photo--portrait"
+		priority = 'fetchpriority="high"'
+	caption = photo.get("caption", "")
+	if photo.get("credit") and photo["credit"] != common_credit:
+		credit = f"Credit: {photo['credit']}."
+		caption = f"{caption} {credit}".strip()
+	caption_html = f"\n<figcaption>{escape(caption)}</figcaption>" if caption else ""
+	figure = (
+		f'<figure class="{classes}">\n<a href="{full_path}">'
+		f'<img src="{path}" alt="{escape(photo["alt"])}" width="{photo["width"]}" '
+		f'height="{photo["height"]}" {priority}></a>{caption_html}\n</figure>'
+	)
+	return figure

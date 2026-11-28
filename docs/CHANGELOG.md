@@ -24,6 +24,32 @@
 
 ### Behavior or Interface Changes
 
+- Use shorter month-based IDs for show pages and photos, and list both 2003 Day Out with
+  Thomas weekends under one show with its exact public dates.
+- Use one verified location catalog for library pins and ZIP search, and take library towns
+  from the show catalog. Require each show to declare its status.
+- Remove unreferenced images, unused photo descriptions, and unused JavaScript build dependencies.
+  Load archive sorting, ZIP search, and video controls on the pages that use them.
+- Show Illinois library service areas on the static map and link verified library buildings
+  to their show history and directions. Keep the A-Z directory and approximate town markers.
+- Give prospective hosts a booking checklist for usable room dimensions, truck access,
+  setup and public hours, expected attendance, and budget.
+- Replace the tall page-navigation footer with a compact row for the club, email, and social links.
+- Put the Matchstick Home link and menu before the club name, emphasize NILBC, and place the
+  light/dark switch beside Search. Follow the device's theme by default.
+- Give the public README an evergreen opening, a working route to Past shows, and an updated
+  homepage screenshot.
+- Label members-only events "Member-only Shows" and use "show" for events throughout the site.
+- Add credited photo previews, playable show footage, and sourced exhibit details to older
+  show pages.
+- Rename the former monthly spotlight collection to Builder profiles and retain the 12
+  original profiles and source links.
+- Use a transparent head crop from the brick-built Matchstick image for the browser tab and
+  the Home button.
+- Add lead photos and credited galleries to individual past-show pages, using the club's
+  date-matched D-beta photo archive. Generate only the photo regions in local Markdown.
+- Validate photo paths and dimensions in the local content generator. The Pages build uses
+  the checked-in photo regions. Use `/shows/past-shows/` as the sole archive route.
 - Give Past shows its own URL and a full-width table in IBM Plex Sans Condensed. Sort by village,
   read dates year first, and see each show's documented display statistics alongside its title and
   location.
@@ -68,6 +94,10 @@
   gallery, and visitor guide.
 - Link Glenside's daily event pages, add the Nicholas Conservatory show hours, and send Brickworld
   visitors to the public schedule.
+- Recover 17 unavailable Pirzyk photo albums through date-matched Wayback snapshots and identify
+  them clearly as archived albums on their historical show pages.
+- Label the June 2002 Train Collectors Association album consistently with the other historical
+  show pages.
 - Add sourced show statistics and venue classifications. Merge duplicate Cary and Schaumburg
   library records while preserving event links.
 - Add advertised track lengths from the Palatine, Poplar Creek, Algonquin, and Schaumburg

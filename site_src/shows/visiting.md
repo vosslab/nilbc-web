@@ -1,6 +1,6 @@
 ---
 title: Visiting a show
-description: Tips for enjoying a Northern Illinois Brick Club display at a library, museum, convention, or community event.
+description: Check hours and admission before you go, and learn what to expect at a Northern Illinois Brick Club show.
 ---
 
 # Visiting a show

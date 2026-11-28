@@ -1,0 +1,160 @@
+# Verified venue locations shared by the show finder and library-history map.
+#
+# Coordinates are [latitude, longitude]. Sources publish the venue address;
+# Census Geocoder Public_AR_Current matched each location on 2026-11-28 unless
+# the source is the venue's own map.
+
+addison_public_library:
+  address: 4 Friendship Plaza, Addison, IL 60101
+  coordinates: [41.933113, -87.994138]
+  source: https://www.addisonlibrary.org/
+
+ahml:
+  address: 500 N Dunton Ave, Arlington Heights, IL 60004
+  coordinates: [42.087439, -87.982956]
+  source: https://www.ahml.info/
+
+algonquin_public_library:
+  address: 2600 Harnish Dr, Algonquin, IL 60102
+  coordinates: [42.161309, -88.346429]
+  source: https://www.aapld.org/
+
+aurora_public_library_santori_branch:
+  address: 101 S River St, Aurora, IL 60506
+  coordinates: [41.757166, -88.319400]
+  source: https://www.aurorapubliclibrary.org/SantoriLibrary-13452
+
+barrington_area_library:
+  address: 505 N Northwest Hwy, Barrington, IL 60010
+  coordinates: [42.158819, -88.128249]
+  source: https://www.balibrary.org/
+
+bartlett_public_library_district:
+  address: 800 S Bartlett Rd, Bartlett, IL 60103
+  coordinates: [41.977217, -88.183726]
+  source: https://www.bartlettlibrary.org/
+
+bensenville_community_public_library:
+  address: 200 S Church Rd, Bensenville, IL 60106
+  coordinates: [41.953043, -87.950731]
+  source: https://benlib.org/
+
+bloomingdale_public_library:
+  address: 101 Fairfield Way, Bloomingdale, IL 60108
+  coordinates: [41.957546, -88.072885]
+  source: https://mybpl.org/
+
+brickworld_chicago:
+  address: Renaissance Schaumburg Convention Center, 1551 N Thoreau Drive, Schaumburg, IL 60173
+  coordinates: [42.062759, -88.042713]
+  source: https://www.marriott.com/en-us/hotels/chirs-renaissance-schaumburg-convention-center-hotel/overview/
+
+cary_area_library:
+  address: 1606 Three Oaks Rd, Cary, IL 60013
+  coordinates: [42.220995, -88.230796]
+  source: https://www.caryarealibrary.org/visit/
+
+crystal_lake_public_library:
+  address: 126 W Paddock St, Crystal Lake, IL 60014
+  coordinates: [42.239356, -88.323420]
+  source: https://www.clpl.org/
+
+downers_grove_public_library:
+  address: 1050 Curtiss St, Downers Grove, IL 60515
+  coordinates: [41.793793, -88.010881]
+  source: https://www.dglibrary.org/
+
+ela_area_public_library:
+  address: 275 Mohawk Trl, Lake Zurich, IL 60047
+  coordinates: [42.193542, -88.087713]
+  source: https://www.eapl.org/
+
+elk_grove_village_public_library:
+  address: 1001 Wellington Ave, Elk Grove Village, IL 60007
+  coordinates: [42.002158, -88.008648]
+  source: https://www.egvpl.org/
+
+gail_borden_public_library_elgin:
+  address: 270 N Grove Ave, Elgin, IL 60120
+  coordinates: [42.041974, -88.286959]
+  source: https://www.gailborden.info/
+
+glen_ellyn_public_library:
+  address: 400 Duane St, Glen Ellyn, IL 60137
+  coordinates: [41.875504, -88.071353]
+  source: https://gepl.org/
+
+glenside_library:
+  address: 25 E Fullerton Ave, Glendale Heights, IL 60139
+  coordinates: [41.917144, -88.090427]
+  source: https://glensidepld.org/
+
+huntley_area_public_library:
+  address: 11000 Ruth Rd, Huntley, IL 60142
+  coordinates: [42.168252, -88.412793]
+  source: https://huntleylibrary.org/
+
+itasca_community_library:
+  address: 500 W Irving Park Rd, Itasca, IL 60143
+  coordinates: [41.971347, -88.019869]
+  source: https://www.itascalibrary.org/
+
+mount_prospect_public_library:
+  address: 10 S Emerson St, Mount Prospect, IL 60056
+  coordinates: [42.066067, -87.935494]
+  source: https://mppl.org/
+
+nicholas_conservatory_gardens:
+  address: 1354 N 2nd Street, Rockford, IL 61107
+  coordinates: [42.281697, -89.071219]
+  source: https://nicholasconservatory.com/admission
+
+northbrook_public_library:
+  address: 1201 Cedar Ln, Northbrook, IL 60062
+  coordinates: [42.130935, -87.831513]
+  source: https://www.northbrook.info/
+
+oak_lawn_public_library:
+  address: 9427 Raymond Ave, Oak Lawn, IL 60453
+  coordinates: [41.721096, -87.752742]
+  source: https://www.oaklawnlibrary.org/
+
+oswego_public_library_oswego_campus:
+  address: 32 W Jefferson St, Oswego, IL 60543
+  coordinates: [41.684820, -88.350464]
+  source: https://www.oswego.lib.il.us/
+
+palatine_public_library:
+  address: 700 N North Ct, Palatine, IL 60067
+  coordinates: [42.121842, -88.036866]
+  source: https://www.palatinelibrary.org/
+
+poplar_creek_public_library:
+  address: 1405 S Park Ave, Streamwood, IL 60107
+  coordinates: [42.008553, -88.175450]
+  source: https://poplarcreeklibrary.org/
+
+schaumburg_public_library_central:
+  address: 130 S Roselle Rd, Schaumburg, IL 60193
+  coordinates: [42.025361, -88.080009]
+  source: https://www.schaumburglibrary.org/
+
+st_charles_public_library:
+  address: 1 S 6th Ave, St. Charles, IL 60174
+  coordinates: [41.913737, -88.307633]
+  source: https://www.scpld.org/
+
+tinley_park_public_library:
+  address: 7851 Timber Dr, Tinley Park, IL 60477
+  coordinates: [41.562747, -87.810470]
+  source: https://tinleyparklibrary.org/
+
+villa_park_public_library:
+  address: 305 S Ardmore Ave, Villa Park, IL 60181
+  coordinates: [41.884488, -87.978912]
+  source: https://www.villapark.lib.il.us/
+
+wheaton_public_library:
+  address: 225 N Cross St, Wheaton, IL 60187
+  coordinates: [41.866732, -88.107036]
+  source: https://www.wheatonlibrary.org/about/location-hours

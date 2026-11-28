@@ -1,15 +1,31 @@
 <header class="md-header md-header--shadow" id="site-navigation-closed" tabindex="-1" data-md-component="header">
   <div class="md-header__inner md-grid">
-    <a href="{{ nav.homepage.url | url }}" class="md-header__button md-logo" aria-label="Northern Illinois Brick Club home" data-md-component="logo">
+    <a href="{{ nav.homepage.url | url }}" class="md-header__button md-logo" aria-label="{{ config.site_name }} home" data-md-component="logo">
       <img src="{{ config.theme.logo | url }}" alt="" width="64" height="64">
-      <span>{{ config.site_name }}</span>
     </a>
     <a class="md-header__button md-icon site-drawer-fallback-trigger" href="#site-navigation-fallback">
       {% include ".icons/material/menu.svg" %}
       <span class="visually-hidden">Open navigation</span>
     </a>
-    {% include "partials/palette.html" %}
+    <span class="site-club-name">{{ config.site_name }} <strong>(NILBC)</strong></span>
+    {# Material manages the palette while the header exposes one light/dark action. #}
+    <div hidden>{% include "partials/palette.html" %}</div>
     {% include "partials/javascripts/palette.html" %}
+    <script>
+      if (!document.body.dataset.mdColorMedia && matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.body.dataset.mdColorScheme = "slate";
+      }
+    </script>
+    <button class="md-header__button md-icon site-palette-toggle" type="button" hidden>
+      <span class="site-theme-dark" title="Switch to dark mode">
+        {% include ".icons/material/weather-night.svg" %}
+        <span class="visually-hidden">Switch to dark mode</span>
+      </span>
+      <span class="site-theme-light" title="Switch to light mode">
+        {% include ".icons/material/weather-sunny.svg" %}
+        <span class="visually-hidden">Switch to light mode</span>
+      </span>
+    </button>
     {% if "material/search" in config.plugins and config.plugins["material/search"].config.enabled %}
       <label class="md-header__button md-icon" for="__search">
         {% include ".icons/material/magnify.svg" %}

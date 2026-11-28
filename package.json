@@ -13,18 +13,14 @@
 	},
 	"devDependencies": {
 		"@types/node": ">=26.6.11",
-		"esbuild": ">=0.28.2",
 		"typescript": ">=7.0.2",
 		"oxlint": ">=1.95.0",
 		"oxlint-tsgolint": ">=7.0.2009",
 		"playwright": ">=1.65.1",
 		"prettier": ">=3.10.1",
-		"tsx": ">=4.23.15",
 		"@playwright/test": ">=1.65.1"
 	},
 	"allowScripts": {
-		"esbuild@0.28.2": true,
-		"fsevents@2.3.2": true,
-		"fsevents@2.3.3": true
+		"fsevents@2.3.2": true
 	}
 }

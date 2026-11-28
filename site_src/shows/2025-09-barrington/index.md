@@ -1,0 +1,59 @@
+---
+breadcrumb_parent: shows/index.md
+---
+
+# Barrington Area Library
+
+**September 6 - 7, 2025**
+
+Barrington
+
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_landscape_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_landscape_2025.webp" alt="A brick-built rocky hill with dense green and yellow foliage, blue water, a small sailboat, railway tracks, and a yellow lattice tower." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Riverside railway.</figcaption>
+</figure>
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025_thumb.webp" alt="A white-and-blue brick-built yacht on blue water with minifigures, an orca, a gray whale, a dolphin, and a shark beside a railway and street." width="640" height="480" loading="lazy"></a>
+<figcaption>Whales in the harbor.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_yard_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_yard_2025_thumb.webp" alt="A broad brick-built rail yard with parallel and curved tracks, container trains, CP and Conrail locomotives, cranes, cargo stacks, and an engine shed." width="480" height="360" loading="lazy"></a>
+<figcaption>Freight yard.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_aircraft_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_aircraft_2025_thumb.webp" alt="Gray, white, and green brick-built helicopters and a blue-and-white aircraft on a large gray-and-black tarmac beside railway tracks." width="640" height="480" loading="lazy"></a>
+<figcaption>On the airfield.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025_thumb.webp" alt="An orange BNSF gantry crane above container wagons, with Metra coaches and tank cars on parallel tracks." width="480" height="360" loading="lazy"></a>
+<figcaption>Intermodal gantry crane.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_metra_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_metra_2025_thumb.webp" alt="Blue-and-orange Metra locomotive 162 with silver bilevel coaches beside stacked containers and blue freight wagons." width="480" height="360" loading="lazy"></a>
+<figcaption>Metra at the container terminal.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025_thumb.webp" alt="Curving railway tracks beside a waterfront city, with red-and-gold and black locomotives behind the buildings." width="480" height="360" loading="lazy"></a>
+<figcaption>City railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_containers_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_containers_2025_thumb.webp" alt="Parallel tracks with blue Conrail and red Canadian Pacific locomotives, gray tank cars, lettered wagons, and stacked containers." width="480" height="360" loading="lazy"></a>
+<figcaption>Container and tank trains.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025_thumb.webp" alt="Metra locomotive 162 and tank cars alongside an ACME loading depot, a control tower, forklifts, and delivery trucks." width="480" height="360" loading="lazy"></a>
+<figcaption>Railway depot.</figcaption>
+</figure>
+</div>
+
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-09-06-barrington) &middot; Credit: NILTC archive; uploaded by Jason C.
+
+<!-- END GENERATED: show-photos -->
+
+[What to expect at a show](../visiting.md)

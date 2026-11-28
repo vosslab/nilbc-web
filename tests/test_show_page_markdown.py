@@ -29,8 +29,6 @@ def test_show_directories_match_the_catalog() -> None:
 
 @pytest.mark.parametrize("show", CATALOG, ids=lambda show: show.id)
 def test_individual_show_markdown(show: shows.Show) -> None:
-	status = show.data.get("status", "confirmed")
-	assert status in {"confirmed", "tentative"}, "The catalog contains confirmed and tentative shows"
 	body, _ = mkdocs.utils.meta.get_data((SHOWS_DIR / show.id / "index.md").read_text(encoding="utf-8"))
 	tree = markdown_it.tree.SyntaxTreeNode(markdown_it.MarkdownIt().parse(body))
 	headings = [prose(node) for node in tree.children if node.tag == "h1"]
@@ -47,7 +45,7 @@ def test_individual_show_markdown(show: shows.Show) -> None:
 	for fact in facts:
 		if fact:
 			assert f" {words(fact)} " in text, f"Include the catalog detail: {fact}"
-	if status == "tentative":
+	if show.data["status"] == "tentative":
 		assert re.search(r"\b(planned|tentative)\b", text), "Identify the show as planned or tentative"
 	if not shows.is_public(show):
 		assert re.search(r"\bmembers? only\b", text), "Explain the host's members-only admission"

@@ -1,0 +1,15 @@
+<footer class="md-footer site-footer">
+  <div class="site-footer__inner md-grid">
+    <a class="site-footer__brand" href="{{ nav.homepage.url | url }}">
+      <img src="{{ config.theme.logo | url }}" width="28" height="28" alt="" loading="lazy">
+      {{ config.site_name }}
+    </a>
+    <address class="site-footer__contact">
+      <a class="site-footer__email" href="mailto:niltc.contact@gmail.com">
+        <span class="md-icon" aria-hidden="true">{% include ".icons/material/email-outline.svg" %}</span>
+        niltc.contact@gmail.com
+      </a>
+      {% include "partials/social.html" %}
+    </address>
+  </div>
+</footer>

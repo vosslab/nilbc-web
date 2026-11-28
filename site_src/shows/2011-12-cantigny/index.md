@@ -12,6 +12,12 @@ breadcrumb_parent: shows/index.md
 
 [Venue website](https://cantigny.org/plan-your-visit/location/)
 
+## Ten years at Cantigny
+
+Roger Snow built a nine-foot Willis Tower for the tenth annual show. The
+[Daily Herald's show report](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)
+also described the model of Cantigny's own visitor center and a bright blue Rickenbacker bass.
+
 ## Display
 
 - Members exhibiting: 18

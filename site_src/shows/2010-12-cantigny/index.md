@@ -12,6 +12,13 @@ breadcrumb_parent: shows/index.md
 
 [Venue website](https://cantigny.org/plan-your-visit/location/)
 
+## Two loops through a brick city
+
+Trains ran through villages and city blocks on two loops. The
+[Daily Herald's preview](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)
+described a Willis Tower model more than 12 feet tall and a doughnut-truck crash down on
+the street.
+
 ## Display
 
 - Layout style: Two loops

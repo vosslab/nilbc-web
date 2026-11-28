@@ -10,6 +10,6 @@ Fontana, WI
 
 ## Photos
 
-[Photo album](https://www.pirzyk.org/zenphoto/index.php?album=lego/all-star-lego-show-2016)
+[Archived photo album on Pirzyk.org](https://web.archive.org/web/20230324182716/https://www.pirzyk.org/zenphoto/index.php?album=lego/all-star-lego-show-2016)
 
 [What to expect at a show](../visiting.md)

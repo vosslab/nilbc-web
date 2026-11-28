@@ -15,7 +15,7 @@ or read [what to expect at a show](visiting.md).
   <details>
   <summary id="nearby-shows-title">Find a show near you by ZIP code</summary>
   <p id="nearby-shows-help">
-    Enter a ZIP code to find confirmed public shows within 10 miles. Distances are straight-line
+    Enter a ZIP code to find upcoming public shows within 10 miles. Distances are straight-line
     estimates from the Census location for that ZIP code. Your ZIP stays in your browser.
   </p>
   <form

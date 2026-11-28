@@ -5,28 +5,39 @@ description: Invite Northern Illinois Brick Club to bring a brick-built display 
 
 # Bring a LEGO exhibit to your library or event
 
-We bring family-friendly brick displays to libraries, museums, conventions, and community events
-across the Chicago area. A display can include running trains, city scenes, castles, spacecraft,
-and creatures.
+We bring running LEGO trains, city scenes, castles, spacecraft, and creatures to libraries,
+museums, conventions, and community events across the Chicago area.
 
-![A busy brick-built harbor from a Barrington Area Library display.](assets/images/shows/2025-09-barrington_area_library/photos/barrington_harbor_2025_thumb.webp){ width="640" height="480" }
+## Room and loading requirements
 
-## Start a conversation
+We plan each layout around the room, with space for visitors to move around the exhibit.
+For a sense of scale, our 2003 show at the Illinois Railway Museum used a 30-by-30-foot
+exhibit inside a 40-by-40-foot tent. [Club history](https://niltc.org/about)
+
+If your room is small or has an unusual shape, send us the measurements anyway.
+We'll see what kind of show would fit.
+
+- **Usable floor space.** Send the clear length and width in feet. A floor plan or sketch helps.
+  Mark doors, columns, fixed furniture, and the accessible route visitors will use.
+- **Truck access.** Tell us where the truck can unload and park, and how we get from there to the
+  room. Note any steps, narrow doorways, or elevators along the route.
+
+## What to send us
+
+Along with your room and loading details, include:
+
+- Your venue's name and address, plus a contact name and the best way to reach them.
+- Your proposed dates, public hours, and when we can get into the room to set up and pack up.
+  For weekend library shows, we plan for Friday setup and public hours on Saturday and Sunday.
+- Expected attendance and your event budget.
+
+We'll confirm the exhibit size, schedule, and fee with you. If a LEGO building class would be
+a better fit for your space, let us know you're interested.
 
 [Ask about booking an exhibit](mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation){ .md-button .md-button--primary }
 
-Include these details in your email.
-
-- Your venue and proposed dates
-- The room dimensions and a floor plan, if available
-- Expected public hours and audience
-- Loading, parking, and accessibility details
-- A contact name and the best way to reach you
-
-We'll talk with you about what might fit your space, when we're available, and what setup would
-involve. What we bring depends on the venue and which members can take part.
-
 ## See what a show can be
 
-See photos from past exhibitions in the [show gallery](shows/gallery.md) and look up
-specific events in [past shows](shows/past-shows.md).
+![A busy brick-built harbor at the September 2025 Barrington Area Library show.](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025_thumb.webp){ width="640" height="480" }
+
+See the [show gallery](shows/gallery.md) and browse [past shows](shows/past-shows.md).

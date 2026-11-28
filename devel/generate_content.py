@@ -21,19 +21,22 @@ def replace_region(markdown: str, name: str, content: str) -> str:
 
 def generated_outputs(root: pathlib.Path) -> dict[pathlib.Path, str]:
 	"""Render and validate every output before writing any file."""
-	import site_hooks.builder_spotlights
+	import site_hooks.builder_profiles
 	import site_hooks.glossary
 	import site_hooks.news
 	import site_hooks.shows
+	import show_photos
 
+	shows = site_hooks.shows.catalog()
+	media = show_photos.load_media(root, shows)
 	regions = (
-		("site_src/shows/gallery.md", "show-gallery", site_hooks.shows.gallery_markdown()),
+		("site_src/shows/gallery.md", "show-gallery", show_photos.gallery_markdown(shows, media)),
 		("site_src/news/index.md", "press-coverage", site_hooks.news.press_markdown()),
 		("site_src/news/index.md", "social-links", site_hooks.news.social_markdown()),
 		("site_src/glossary/index.md", "glossary", site_hooks.glossary.glossary_markdown()),
 		(
-			"site_src/builds/builder-spotlights/index.md", "builder-spotlights",
-			site_hooks.builder_spotlights.spotlights_markdown(),
+			"site_src/builds/builder-profiles/index.md", "builder-profiles",
+			site_hooks.builder_profiles.profiles_markdown(),
 		),
 	)
 	outputs = {}
@@ -41,11 +44,12 @@ def generated_outputs(root: pathlib.Path) -> dict[pathlib.Path, str]:
 		path = root / relative_path
 		markdown = outputs[path] if path in outputs else path.read_text(encoding="utf-8")
 		outputs[path] = replace_region(markdown, name, content)
-	photo_regions = site_hooks.shows.show_photo_regions()
+	photo_regions = show_photos.show_photo_regions(media)
+	photo_marker = "<!-- BEGIN GENERATED: show-photos -->"
 	for path in (root / "site_src" / "shows").glob("*/index.md"):
 		markdown = path.read_text(encoding="utf-8")
 		show_id = path.parent.name
-		if show_id in photo_regions or "<!-- BEGIN GENERATED: show-photos -->" in markdown:
+		if show_id in photo_regions or photo_marker in markdown:
 			outputs[path] = replace_region(markdown, "show-photos", photo_regions.get(show_id, ""))
 	outputs[root / "mkdocs_social.yml"] = site_hooks.news.footer_config()
 	return outputs

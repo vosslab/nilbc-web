@@ -23,23 +23,13 @@ theme:
   features:
     - navigation.path
     - navigation.indexes
-    - navigation.footer
     - navigation.top
   palette:
     - media: '(prefers-color-scheme)'
-      toggle:
-        icon: material/theme-light-dark
-        name: Use light color scheme
     - media: '(prefers-color-scheme: light)'
       scheme: default
-      toggle:
-        icon: material/weather-sunny
-        name: Use dark color scheme
     - media: '(prefers-color-scheme: dark)'
       scheme: slate
-      toggle:
-        icon: material/weather-night
-        name: Use system color scheme
 
 nav:
   - Home: index.md
@@ -51,15 +41,13 @@ nav:
       - Show gallery: shows/gallery.md
   - Builds:
       - Worlds we build: builds/index.md
-      - Builder of the Month: builds/builder-spotlights/index.md
+      - Builder profiles: builds/builder-profiles/index.md
       - AFOL glossary: glossary/index.md
   - Join the club: join/index.md
   - For libraries & venues: book-us.md
   - Member resources: members/index.md
   - Press & coverage: news/index.md
   - About: about/index.md
-
-copyright: Northern Illinois Brick Club
 
 extra:
   generator: false
@@ -80,11 +68,9 @@ extra_css:
   - assets/locations.css
 
 extra_javascript:
+  - path: assets/theme_palette.js
+    defer: true
   - path: assets/theme_navigation.js
     defer: true
   - path: assets/theme_search.js
-    defer: true
-  - path: assets/archive.js
-    defer: true
-  - path: assets/nearby_shows.js
     defer: true

@@ -86,24 +86,23 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   expect(new URL(page.url()).search).toBe("");
 });
 
-test("the library map links to a town and its show on desktop and touch screens", async ({
-  browser,
-  page,
-}) => {
+test("the library map leads to a branch, directions, and its show", async ({ browser, page }) => {
   await page.goto("/shows/library-map/");
-  const marker = page.locator(".library-map__marker").first();
-  const townHash = await marker.getAttribute("href");
-  expect(townHash).toMatch(/^#library-town-/);
-
-  // The colored municipal area and its dot are one generously sized town link.
-  await expect(marker.locator(".library-map__place, .library-map__marker-hit")).not.toHaveCount(0);
+  const marker = page.locator('.library-map__marker[href^="#library-venue-"]').first();
+  const branchHash = await marker.getAttribute("href");
+  await expect(page.getByRole("list", { name: "Map key" })).toContainText("Library service area");
+  await expect(page.locator(".library-map__district--host").first()).toBeVisible();
   await marker.focus();
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(new RegExp(`${townHash}$`));
+  await expect(page).toHaveURL(new RegExp(`${branchHash}$`));
 
-  const town = page.locator(townHash!);
-  await expect(town).toBeVisible();
-  const showLink = town.locator(".library-map__shows a").first();
+  const branch = page.locator(branchHash!);
+  await expect(branch).toBeFocused();
+  await expect(branch.getByRole("link", { name: /^Directions to/ })).toHaveAttribute(
+    "href",
+    /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&destination=/,
+  );
+  const showLink = branch.locator(".library-map__shows a").first();
   await expect(showLink).toBeVisible();
   await showLink.click();
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
@@ -118,6 +117,11 @@ test("the library map links to a town and its show on desktop and touch screens"
   await noJavaScriptPage.goto("/shows/");
   await expect(noJavaScriptPage.locator(".show-list .show-card").first()).toBeVisible();
   await expect(noJavaScriptPage.locator("[data-nearby-shows]")).toBeHidden();
+  await noJavaScriptPage.goto("/shows/library-map/");
+  await noJavaScriptPage.getByRole("link", { name: "Find a town in the list" }).click();
+  await expect(
+    noJavaScriptPage.getByRole("heading", { name: "Library show directory" }),
+  ).toBeFocused();
   await noJavaScript.close();
 
   const touch = await browser.newContext({

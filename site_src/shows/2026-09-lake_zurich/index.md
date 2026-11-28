@@ -1,0 +1,65 @@
+---
+breadcrumb_parent: shows/index.md
+---
+
+# Ela Area Public Library
+
+**September 12 - 13, 2026**
+
+Lake Zurich
+
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp" alt="A red brick-built Canadian Pacific diesel locomotive numbered 7309, with gray handrails and a black underframe, on display track." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Canadian Pacific 7309.</figcaption>
+</figure>
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_castle.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026_thumb.webp" alt="A blue-roofed timbered hall beside gray castle battlements, with a horse cart, townspeople, and cattle in a fenced yard." width="537" height="720" loading="lazy"></a>
+<figcaption>Castle courtyard.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_market_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_market_2026_thumb.webp" alt="Minifigures hold green vegetables beside a market cart beneath a dark-red-and-cream striped canopy; a white chicken stands nearby." width="669" height="720" loading="lazy"></a>
+<figcaption>Market stall at Ela Area, September 2026.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_facade_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_facade_2026_thumb.webp" alt="A gray brick-built facade with arched windows, brown flower boxes, blue shop awnings, and a sidewalk bench." width="431" height="640" loading="lazy"></a>
+<figcaption>Flowers above the shop.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_interior_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_interior_2026_thumb.webp" alt="A black-and-white brick-built room with bookcases, trophies, a checkerboard floor, and a minifigure in a wheelchair." width="480" height="640" loading="lazy"></a>
+<figcaption>The trophy room.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_aquarium_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_aquarium_2026_thumb.webp" alt="A brick-built John G. Shedd Aquarium entrance with white columns, gray steps, minifigure visitors, and an American flag." width="402" height="640" loading="lazy"></a>
+<figcaption>Chicago&#x27;s Shedd Aquarium.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_spider_riders_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_spider_riders_2026_thumb.webp" alt="Three green-faced minifigures with crested helmets ride black spiders across white terrain, carrying spears beside brick-built evergreen trees." width="513" height="640" loading="lazy"></a>
+<figcaption>Spider patrol.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_characters_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_characters_2026_thumb.webp" alt="Two brick-built characters with oversized round eyes and snouts, wearing blue-and-white and yellow space suits." width="720" height="540" loading="lazy"></a>
+<figcaption>Space explorers.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_dog_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_dog_2026_thumb.webp" alt="A white brick-built dog with upright ears, a black nose, a raised tail, and a red chest emblem." width="688" height="720" loading="lazy"></a>
+<figcaption>Superhero dog.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026_thumb.webp" alt="A white brick-built spacecraft with a transparent blue cockpit, with black-and-green and red spacecraft behind it." width="540" height="720" loading="lazy"></a>
+<figcaption>Space fleet.</figcaption>
+</figure>
+</div>
+
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area) &middot; Credit: NILTC archive; uploaded by Kerbear.
+
+<!-- END GENERATED: show-photos -->
+
+[Venue website](https://www.eapl.org/)
+
+[What to expect at a show](../visiting.md)

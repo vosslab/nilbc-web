@@ -9,8 +9,19 @@ breadcrumb_parent: shows/index.md
 Brickworld - Chicago at Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive,
 Schaumburg, IL, 60173
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2016-06-brickworld/photos/paris_night.webp"><img src="../../assets/images/shows/2016-06-brickworld/photos/paris_night.webp" alt="A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night." width="900" height="600" fetchpriority="high"></a>
+<figcaption>Paris at Brickworld 2016.</figcaption>
+</figure>
+
+[Original club photos](https://niltc.org/wp-content/uploads/2017/02/Brickworld_2016_wol.jpg) &middot; Credit: NILTC / niltc.org.
+
+<!-- END GENERATED: show-photos -->
+
 ## Photos
 
-[Photo album on Facebook](https://www.facebook.com/photo.php?fbid=10153908601338292&set=a.10153908601113292.1073742017.626358291&type=3) · [Photo album on Pirzyk.org](https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2016)
+[Photo album on Facebook](https://www.facebook.com/photo.php?fbid=10153908601338292&set=a.10153908601113292.1073742017.626358291&type=3) · [Archived photo album on Pirzyk.org](https://web.archive.org/web/20230324180423/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2016)
 
 [What to expect at a show](../visiting.md)

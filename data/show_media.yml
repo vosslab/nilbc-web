@@ -1,56 +1,438 @@
-2026-10-17-northbrook_public_library:
+2026-10-northbrook:
   title: Northbrook Public Library
-  description: City corners and rolling stock beside the tracks.
+  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-10-17-northbrook
   images:
-    - path: assets/images/shows/2026-10-17-northbrook_public_library/photos/northbrook_street_2026_thumb.webp
-      alt: A brick-built Japanese bookshop beside flower stands and elevated track.
-      caption: Japanese bookshop.
-2026-09-12-ela_area_public_library:
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp
+    alt: A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track.
+    caption: Japanese bookshop.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_coffee_2026_thumb.webp
+    alt: A white Seven Brew coffee shop with a blue roof, drive-through cars, minifigures, flowering borders, and railway track.
+    caption: Trackside coffee.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2026-10-northbrook/photos/northbrook_coffee_2026.webp
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026_thumb.webp
+    alt: Hat-wearing minifigures with brown paddles gather beside a white doorway and a tan boat on green brick terrain.
+    caption: Boating party.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 720
+    height: 540
+    full_path: assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_cottage_2026_thumb.webp
+    alt: A brown brick-built cottage with a black tiled roof, green shutters, pumpkins, flowers, trees, and costumed minifigures.
+    caption: Autumn cottage.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2026-10-northbrook/photos/northbrook_cottage_2026.webp
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_depot_2026_thumb.webp
+    alt: A gray brick-built railway depot with a steep roof, dormers, open brown doors, and a blue-and-white locomotive numbered 2476 on the tracks.
+    caption: At the depot.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2026-10-northbrook/photos/northbrook_depot_2026.webp
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_crane_2026_thumb.webp
+    alt: A yellow rail-yard crane beside a red freight wagon, signal-box building, red loader, and white-and-blue utility truck; a sign invites visitors to ask about interior details.
+    caption: Freight handling.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 377
+    full_path: assets/images/shows/2026-10-northbrook/photos/northbrook_crane_2026.webp
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_freight_2026_thumb.webp
+    alt: Brick-built freight cars on parallel tracks, including a brown Hershey's Chocolate and Cocoa car and a yellow Miller High Life car.
+    caption: Freight cars.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2026-10-northbrook/photos/northbrook_freight_2026.webp
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_tower_2026_thumb.webp
+    alt: A tall dark-red and black brick-built skyscraper with ornate gold panels and a Northern Illinois sign above streets filled with minifigures and vehicles.
+    caption: Club corner.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 407
+    height: 640
+    full_path: assets/images/shows/2026-10-northbrook/photos/northbrook_tower_2026.webp
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_purple_train_2026_thumb.webp
+    alt: A purple piano-shaped railcar bearing the words Purple Rain, with a musician minifigure standing on its raised keyboard.
+    caption: Prince's Purple Rain railcar.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 352
+    full_path: assets/images/shows/2026-10-northbrook/photos/purple_train.webp
+  - path: assets/images/shows/2026-10-northbrook/photos/northbrook_1999_railcar_2026_thumb.webp
+    alt: A white railcar with large colorful 1999 numerals and party decorations, displayed on track.
+    caption: 1999 celebration railcar.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 357
+    full_path: assets/images/shows/2026-10-northbrook/photos/northbrook_1999_railcar_2026.webp
+2026-09-lake_zurich:
   title: Ela Area Public Library
-  description: Castle scenes, trains, and spacecraft.
+  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area
   images:
-    - path: assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_castle_2026_thumb.webp
-      alt: A blue-roofed hall beside gray castle battlements and a livestock yard.
-      caption: Castle courtyard.
-    - path: assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_locomotive_2026_thumb.webp
-      alt: A red brick-built Canadian Pacific locomotive on display track.
-      caption: Canadian Pacific 7309.
-    - path: assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_spacecraft_2026_thumb.webp
-      alt: White, red, and black brick-built spacecraft on display stands.
-      caption: Space fleet.
-      gallery: true
-      width: 540
-      height: 720
-2026-05-algonquin_public_library:
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp
+    alt: A red brick-built Canadian Pacific diesel locomotive numbered 7309, with gray handrails and a black underframe, on display track.
+    caption: Canadian Pacific 7309.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026_thumb.webp
+    alt: A blue-roofed timbered hall beside gray castle battlements, with a horse cart, townspeople, and cattle in a fenced yard.
+    caption: Castle courtyard.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 537
+    height: 720
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_castle.webp
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_market_2026_thumb.webp
+    alt: Minifigures hold green vegetables beside a market cart beneath a dark-red-and-cream striped canopy; a white chicken stands nearby.
+    caption: Market stall at Ela Area, September 2026.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 669
+    height: 720
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_market_2026.webp
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_facade_2026_thumb.webp
+    alt: A gray brick-built facade with arched windows, brown flower boxes, blue shop awnings, and a sidewalk bench.
+    caption: Flowers above the shop.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 431
+    height: 640
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_facade_2026.webp
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_interior_2026_thumb.webp
+    alt: A black-and-white brick-built room with bookcases, trophies, a checkerboard floor, and a minifigure in a wheelchair.
+    caption: The trophy room.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_interior_2026.webp
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_aquarium_2026_thumb.webp
+    alt: A brick-built John G. Shedd Aquarium entrance with white columns, gray steps, minifigure visitors, and an American flag.
+    caption: Chicago's Shedd Aquarium.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 402
+    height: 640
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_aquarium_2026.webp
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_spider_riders_2026_thumb.webp
+    alt: Three green-faced minifigures with crested helmets ride black spiders across white terrain, carrying spears beside brick-built evergreen trees.
+    caption: Spider patrol.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 513
+    height: 640
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_spider_riders_2026.webp
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_characters_2026_thumb.webp
+    alt: Two brick-built characters with oversized round eyes and snouts, wearing blue-and-white and yellow space suits.
+    caption: Space explorers.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 720
+    height: 540
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_characters_2026.webp
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_dog_2026_thumb.webp
+    alt: A white brick-built dog with upright ears, a black nose, a raised tail, and a red chest emblem.
+    caption: Superhero dog.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 688
+    height: 720
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_dog_2026.webp
+  - path: assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026_thumb.webp
+    alt: A white brick-built spacecraft with a transparent blue cockpit, with black-and-green and red spacecraft behind it.
+    caption: Space fleet.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 540
+    height: 720
+    full_path: assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp
+2026-05-algonquin:
   title: Algonquin Area Public Library
-  description: A colorful line-up of animal builds.
+  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-05-02-algonquin
   images:
-    - path: assets/images/shows/2026-05-algonquin_public_library/photos/algonquin_animals_2026_thumb.webp
-      alt: Colorful brick-built animals in a woodland display.
-      caption: Animal line-up.
-      gallery: true
-      width: 640
-      height: 475
-2025-10-oswego_public_library_oswego_campus:
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp
+    alt: Colorful brick-built animals on white stepped shelves, including a moose, giraffe, zebra, purple elephant, and red-and-yellow horse.
+    caption: Animal portraits.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 1600
+    height: 1188
+    gallery: true
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_classic_space_2026_thumb.webp
+    alt: A blue-and-gray brick-built spacecraft with swept wings, yellow cockpit canopy, and twin engine cannons beside a sign reading Inspired By Classic Space 1978.
+    caption: Classic Space, reimagined.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 576
+    height: 640
+    full_path: assets/images/shows/2026-05-algonquin/photos/algonquin_classic_space_2026.webp
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026_thumb.webp
+    alt: A blue-and-yellow brick-built Blue Angels jet numbered 3, with cockpit canopy and landing gear, on a gray display base.
+    caption: Blue and yellow, from the nose to the tail.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 462
+    full_path: assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026.webp
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_cars_2026_thumb.webp
+    alt: Yellow, orange, red, and maroon brick-built sports cars on a gray tiled base beside a brick building; the yellow convertible has a minifigure driver.
+    caption: Sports car lineup.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 439
+    full_path: assets/images/shows/2026-05-algonquin/photos/algonquin_cars_2026.webp
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_cyclist_2026_thumb.webp
+    alt: A bearded minifigure in a straw hat rides a black bicycle with a gray bird on its rear rack beside a landscaped path and blue water.
+    caption: A feathered passenger.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 448
+    full_path: assets/images/shows/2026-05-algonquin/photos/algonquin_cyclist_2026.webp
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_food_stall_2026_thumb.webp
+    alt: A brown brick-built food stall with a red-and-white awning, squirrel topper, pretzel, croissant, rabbit, and bearded vendor among evergreen branches.
+    caption: Woodland snack stop.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 485
+    full_path: assets/images/shows/2026-05-algonquin/photos/algonquin_food_stall_2026.webp
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_steam_locomotive_2026_thumb.webp
+    alt: A black steam locomotive numbered 607 with a United States Army tender and colorful freight cars on parallel tracks.
+    caption: Steam locomotive 607 and freight cars.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 356
+    full_path: assets/images/shows/2026-05-algonquin/photos/algonquin_steam_locomotive_2026.webp
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_character_trains_2026_thumb.webp
+    alt: A blue character locomotive beside pink and brown character-themed railcars on display track.
+    caption: Character-themed engines and railcars.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 444
+    height: 480
+    full_path: assets/images/shows/2026-05-algonquin/photos/algonquin_character_trains_2026.webp
+  - path: assets/images/shows/2026-05-algonquin/photos/algonquin_industrial_freight_2026_thumb.webp
+    alt: Black Ford-branded freight cars in front of a brick industrial building, with a cream-and-brown railcar behind.
+    caption: Freight loading.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2026-05-algonquin/photos/algonquin_industrial_freight_2026.webp
+2026-04-wheaton:
+  title: Wheaton Public Library
+  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-04-11-wheaton
+  images:
+  - path: assets/images/shows/2026-04-wheaton/photos/wheaton_horses_2026.webp
+    alt: Two white horse figures stand on a landscaped riverbank with blue water, gray rocks, green plants, and a forested cliff.
+    caption: Horses by the river.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2026-04-wheaton/photos/wheaton_eloise_2026_thumb.webp
+    alt: A tan-and-brown brick-built sailboat named Eloise with white sails, black rigging, and two minifigures on blue brick water.
+    caption: Eloise under sail.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 608
+    height: 640
+    full_path: assets/images/shows/2026-04-wheaton/photos/wheaton_eloise_2026.webp
+  - path: assets/images/shows/2026-04-wheaton/photos/wheaton_barn_2026_thumb.webp
+    alt: A red brick-built barn with white doors and exposed tan roof framing, worker minifigures, a gray silo, trees, and landscaped paths.
+    caption: Barn raising.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 522
+    height: 640
+    full_path: assets/images/shows/2026-04-wheaton/photos/wheaton_barn_2026.webp
+  - path: assets/images/shows/2026-04-wheaton/photos/wheaton_carrots_2026_thumb.webp
+    alt: A brown brick-built market stall with an orange-and-white canopy, carrot-filled crates, a green-hatted vendor, and a white rabbit.
+    caption: Carrot stall.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2026-04-wheaton/photos/wheaton_carrots_2026.webp
+  - path: assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026_thumb.webp
+    alt: A blue Thomas-style steam engine numbered 1 with a smiling gray face, red buffer beam, and coal tender beside a station canopy.
+    caption: Blue engine at the station.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 360
+    height: 480
+    full_path: assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp
+2025-12-arlington_heights:
+  title: Arlington Heights Memorial Library
+  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-12-13-arlington-heights
+  images:
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp
+    alt: Red-and-white striped market stalls, crowds of minifigures, snowy trees, and a red sleigh in a brick-built winter fair.
+    caption: Winter fair.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_tudor_2025_thumb.webp
+    alt: A brick-built medieval half-timbered house beside vegetable beds, flowers, rabbits, trees, and minifigures.
+    caption: Timbered garden house.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2025-12-arlington_heights/photos/arlington_tudor_2025.webp
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_garden_2025_thumb.webp
+    alt: Two archer minifigures stand among flowers, barrels, a wooden well frame, and stone buildings in a brick-built garden.
+    caption: Medieval garden.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2025-12-arlington_heights/photos/arlington_garden_2025.webp
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_castle_guard_2025_thumb.webp
+    alt: Blue-cloaked minifigures cross gray battlements toward a pale timber-accented building, with an armored guard, trees, and a path.
+    caption: On the battlements.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2025-12-arlington_heights/photos/arlington_castle_guard_2025.webp
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_dinosaurs_2025_thumb.webp
+    alt: Large dinosaur figures crowd a brick-built Hole Foods Market, surrounded by minifigures, shopping carts, produce, and street vehicles.
+    caption: Dinosaur grocery run.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2025-12-arlington_heights/photos/arlington_dinosaurs_2025.webp
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_sailboat_2025_thumb.webp
+    alt: A white-and-blue brick-built sailboat with a tan sail and cargo rests on blue water beside a brown dock and dense green trees.
+    caption: Woodland harbor.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 360
+    height: 640
+    full_path: assets/images/shows/2025-12-arlington_heights/photos/arlington_sailboat_2025.webp
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_multitrack_2025_thumb.webp
+    alt: A blue-and-orange Metra locomotive leads several parallel tracks of brick-built trains, including a small black-and-red steam engine, silver passenger coaches, and freight cars.
+    caption: Metra on the main line.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2025-12-arlington_heights/photos/arlington_multitrack_2025.webp
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_cnrail_8744_2025_thumb.webp
+    alt: A blue brick-built CN Rail diesel locomotive numbered 8744 on the nearest track, with other blue rail equipment and parallel tracks behind it.
+    caption: CN Rail 8744.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2025-12-arlington_heights/photos/arlington_cnrail_8744_2025.webp
+  - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_santa_2025_thumb.webp
+    alt: A brick-built Santa in a red sleigh pulled by brown reindeer above a black-and-white Carvana tower and blue car-shaped sign.
+    caption: Santa takes the high road.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2025-12-arlington_heights/photos/arlington_santa_2025.webp
+2025-10-oswego:
   title: Oswego Public Library
-  description: Castles and fantasy scenes.
+  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-10-25-oswego
   images:
-    - path: assets/images/shows/2025-10-oswego_public_library_oswego_campus/photos/oswego_fortress_2025_thumb.webp
-      alt: A gray brick-built fortress with towers, trees, and a drawbridge.
-      caption: Fortress.
-      gallery: true
-      width: 480
-      height: 640
-2025-09-barrington_area_library:
+  - path: assets/images/shows/2025-10-oswego/photos/oswego_spider_2025.webp
+    alt: A large brown brick-built spider carrying tan spiderlings stands over a forest diorama with plants, rocks, water, and a red mushroom.
+    caption: Woodland spider.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2025-10-oswego/photos/oswego_fortress_2025_thumb.webp
+    alt: A large gray brick-built fantasy castle with towers, a drawbridge, dragon, carts, minifigures, and landscaped ground at a public display.
+    caption: Castle and drawbridge.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2025-10-oswego/photos/oswego_fortress_2025.webp
+  - path: assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025_thumb.webp
+    alt: A tall purple-and-lavender brick-built haunted castle with transparent turret towers, pink foliage, minifigure scenes, and a black stepped base.
+    caption: Purple towers.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025.webp
+  - path: assets/images/shows/2025-10-oswego/photos/oswego_hippogriff_2025_thumb.webp
+    alt: A bearded minifigure holding a lantern faces a gray hippogriff on green terrain beside a dark brick wall and spider pieces.
+    caption: Hippogriff encounter.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2025-10-oswego/photos/oswego_hippogriff_2025.webp
+  - path: assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025_thumb.webp
+    alt: An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains.
+    caption: Heavy lift.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 640
+    height: 640
+    full_path: assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp
+2025-09-barrington:
   title: Barrington Area Library
-  description: Freight, harbor, and aircraft scenes.
+  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-09-06-barrington
   images:
-    - path: assets/images/shows/2025-09-barrington_area_library/photos/barrington_harbor_2025_thumb.webp
-      alt: A busy brick-built harbor with boats, cranes, and containers.
-      caption: Harbor.
-    - path: assets/images/shows/2025-09-barrington_area_library/photos/barrington_yard_2025_thumb.webp
-      alt: A wide brick-built freight yard with trains, cranes, and containers.
-      caption: Freight yard.
-      gallery: true
-      width: 480
-      height: 360
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_landscape_2025.webp
+    alt: A brick-built rocky hill with dense green and yellow foliage, blue water, a small sailboat, railway tracks, and a yellow lattice tower.
+    caption: Riverside railway.
+    credit: NILTC archive; uploaded by Jason C
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025_thumb.webp
+    alt: A white-and-blue brick-built yacht on blue water with minifigures, an orca, a gray whale, a dolphin, and a shark beside a railway and street.
+    caption: Whales in the harbor.
+    credit: NILTC archive; uploaded by Jason C
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_yard_2025_thumb.webp
+    alt: A broad brick-built rail yard with parallel and curved tracks, container trains, CP and Conrail locomotives, cranes, cargo stacks, and an engine shed.
+    caption: Freight yard.
+    credit: NILTC archive; uploaded by Jason C
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2025-09-barrington/photos/barrington_yard_2025.webp
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_aircraft_2025_thumb.webp
+    alt: Gray, white, and green brick-built helicopters and a blue-and-white aircraft on a large gray-and-black tarmac beside railway tracks.
+    caption: On the airfield.
+    credit: NILTC archive; uploaded by Jason C
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2025-09-barrington/photos/barrington_aircraft_2025.webp
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025_thumb.webp
+    alt: An orange BNSF gantry crane above container wagons, with Metra coaches and tank cars on parallel tracks.
+    caption: Intermodal gantry crane.
+    credit: NILTC archive; uploaded by Jason C
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_metra_2025_thumb.webp
+    alt: Blue-and-orange Metra locomotive 162 with silver bilevel coaches beside stacked containers and blue freight wagons.
+    caption: Metra at the container terminal.
+    credit: NILTC archive; uploaded by Jason C
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2025-09-barrington/photos/barrington_metra_2025.webp
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025_thumb.webp
+    alt: Curving railway tracks beside a waterfront city, with red-and-gold and black locomotives behind the buildings.
+    caption: City railway.
+    credit: NILTC archive; uploaded by Jason C
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025.webp
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_containers_2025_thumb.webp
+    alt: Parallel tracks with blue Conrail and red Canadian Pacific locomotives, gray tank cars, lettered wagons, and stacked containers.
+    caption: Container and tank trains.
+    credit: NILTC archive; uploaded by Jason C
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2025-09-barrington/photos/barrington_containers_2025.webp
+  - path: assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025_thumb.webp
+    alt: Metra locomotive 162 and tank cars alongside an ACME loading depot, a control tower, forklifts, and delivery trucks.
+    caption: Railway depot.
+    credit: NILTC archive; uploaded by Jason C
+    width: 480
+    height: 360
+    full_path: assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp
+2016-06-brickworld:
+  title: Brickworld Chicago
+  source_url: https://niltc.org/wp-content/uploads/2017/02/Brickworld_2016_wol.jpg
+  images:
+  - path: assets/images/shows/2016-06-brickworld/photos/paris_night.webp
+    alt: A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night.
+    caption: Paris at Brickworld 2016.
+    credit: NILTC / niltc.org
+    width: 900
+    height: 600
+    gallery: true

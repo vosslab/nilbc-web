@@ -8,23 +8,24 @@ import json
 import math
 from pathlib import Path
 import re
+from urllib.parse import quote_plus
 import yaml
 from mkdocs.config.defaults import MkDocsConfig
 from mkdocs.structure.files import Files
 from mkdocs.structure.pages import Page
 
 if __package__ == "site_hooks":
-	from site_hooks.shows import Show, _today, catalog, is_confirmed
+	from site_hooks.shows import Show, _ranges_label, _today, catalog, is_confirmed, venue_locations
 else:
 	# MkDocs adds the hook directory to the import path while loading it.
-	from shows import Show, _today, catalog, is_confirmed
+	from shows import Show, _ranges_label, _today, catalog, is_confirmed, venue_locations
 
 
 ROOT = Path(__file__).resolve().parent.parent
 LOCATION_DIRECTORY = ROOT / "data" / "locations"
 COUNTIES_PATH = LOCATION_DIRECTORY / "chicagoland_counties.json"
 MUNICIPALITIES_PATH = LOCATION_DIRECTORY / "municipalities.yml"
-LIBRARY_TOWNS_PATH = LOCATION_DIRECTORY / "library_towns.yml"
+LIBRARY_DISTRICTS_PATH = LOCATION_DIRECTORY / "library_service_areas.json"
 CONTEXT_PATH = LOCATION_DIRECTORY / "chicagoland_context.json"
 MARKER = "<!-- library-show-map -->"
 
@@ -62,8 +63,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 	counties = _load_counties()
 	context = _load_context()
 	municipalities = _load_municipalities()
-	overrides = _load_library_towns()
-	towns = _library_towns(shows, today, municipalities, overrides)
+	towns = _library_towns(shows, today, municipalities)
 	if not towns:
 		html = (
 			'<section class="library-map library-map__empty" aria-labelledby="library-map-heading">'
@@ -73,11 +73,14 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		)
 		return html
 	projection = _projection()
+	locations = venue_locations()
+	host_venues = {venue_id for venues in towns.values() for venue_id in venues}
+	district_svg = _district_svg(host_venues, projection)
 	county_svg = _county_svg(counties, projection)
 	context_svg = _context_svg(context, projection)
-	place_svg = _place_svg(towns, municipalities, context["places"], projection)
+	marker_svg = _markers_svg(towns, municipalities, locations, projection)
 	label_svg = _orientation_labels_svg(context, towns, municipalities, projection)
-	directory = _directory_html(towns)
+	directory = _directory_html(towns, locations)
 	place_count = len(towns)
 	show_count = sum(len(show_list) for venues in towns.values() for show_list in venues.values())
 	html = (
@@ -87,15 +90,27 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'<p class="library-map__directory-link"><a href="#library-map-directory-heading">Find a town in the list</a></p>'
 		'<figure class="library-map__graphic">'
 		f'<svg viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}" role="group" '
-		'aria-labelledby="library-map-svg-title library-map-svg-description">'
+		'aria-labelledby="library-map-svg-title" aria-describedby="library-map-svg-description">'
 		'<title id="library-map-svg-title">Map of past library shows in Chicagoland</title>'
-		'<desc id="library-map-svg-description">Colored municipal shapes and dots link to communities where '
-		"the club has shown at libraries. The complete directory follows below. Lake Michigan, "
-		"Chicago, and selected interstates provide regional orientation.</desc>"
+		'<desc id="library-map-svg-description">Shading marks Illinois library service areas that '
+		"have hosted shows. Pins link to library or town entries in the directory below.</desc>"
+		'<g aria-hidden="true">'
 		f'<rect class="library-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
-		f"{county_svg}{context_svg}{place_svg}{label_svg}"
+		f"{district_svg}{county_svg}{context_svg}</g>{marker_svg}"
+		f'<g aria-hidden="true">{label_svg}</g>'
 		"</svg>"
-		'<figcaption>Select a colored town to see its libraries and past shows.</figcaption>'
+		'<figcaption>'
+		'<ul class="library-map__legend" role="list" aria-label="Map key">'
+		'<li><span class="library-map__key library-map__key--host" aria-hidden="true"></span>'
+		"Past host district</li>"
+		'<li><span class="library-map__key library-map__key--district" aria-hidden="true"></span>Library service area</li>'
+		'<li><span class="library-map__key library-map__key--branch" aria-hidden="true"></span>Library building</li>'
+		'<li><span class="library-map__key library-map__key--approximate" aria-hidden="true"></span>Town center</li>'
+		"</ul>"
+		'<p>Select a pin to see past shows. Illinois service areas can cross town lines. '
+		'Simplified boundaries from the '
+		'<a href="https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367">'
+		"Illinois Broadband Office and Connected Nation</a>.</p></figcaption>"
 		"</figure>"
 		'<section class="library-map__directory" aria-labelledby="library-map-directory-heading">'
 		'<h2 id="library-map-directory-heading" tabindex="-1">Library show directory</h2>'
@@ -183,39 +198,19 @@ def _load_municipalities() -> dict[str, tuple[float, float]]:
 	return municipalities
 
 
-def _load_library_towns() -> dict[str, str]:
-	"""Load the reviewed catalog-venue to municipality assignments."""
-	with LIBRARY_TOWNS_PATH.open() as handle:
-		raw = yaml.safe_load(handle)
-	if not isinstance(raw, dict):
-		raise ValueError("library_towns.yml needs a mapping of venue ids to municipalities")
-	overrides = {}
-	for venue_id, municipality in raw.items():
-		if not isinstance(venue_id, str) or not isinstance(municipality, str):
-			raise ValueError("library_towns.yml needs string venue ids and municipality names")
-		overrides[venue_id] = municipality
-	return overrides
-
-
 def _library_towns(
 	shows: list[Show],
 	today: date,
 	municipalities: dict[str, tuple[float, float]],
-	overrides: dict[str, str],
 ) -> dict[str, dict[str, list[Show]]]:
-	"""Group only completed, active library shows by their displayed municipality."""
+	"""Group completed library shows by their catalog municipality."""
 	towns: dict[str, dict[str, list[Show]]] = {}
 	for show in shows:
-		if show.end >= today or not is_confirmed(show):
+		if show.end >= today or not is_confirmed(show) or show.venue.get("type") != "library":
 			continue
-		municipality = overrides.get(show.venue_id)
-		if municipality is None:
-			if show.venue.get("type") != "library":
-				continue
-			city = show.venue.get("city")
-			if not isinstance(city, str):
-				continue
-			municipality = city
+		municipality = show.venue.get("city")
+		if not isinstance(municipality, str):
+			continue
 		if municipality not in municipalities:
 			continue
 		by_venue = towns.setdefault(municipality, {})
@@ -224,8 +219,6 @@ def _library_towns(
 		for show_list in by_venue.values():
 			show_list.sort(key=lambda show: (show.start, show.id), reverse=True)
 	return dict(sorted(towns.items(), key=lambda item: item[0].casefold()))
-
-
 def _projection() -> dict[str, float]:
 	"""Frame the host cluster and Chicago at a legible regional scale."""
 	minimum_longitude, maximum_longitude, minimum_latitude, maximum_latitude = MAP_BOUNDS
@@ -281,6 +274,24 @@ def _county_svg(counties: list[dict], projection: dict[str, float]) -> str:
 	return "".join(parts)
 
 
+def _district_svg(host_venues: set[str], projection: dict[str, float]) -> str:
+	"""Draw local service-area boundaries and shade districts with completed shows."""
+	with LIBRARY_DISTRICTS_PATH.open() as handle:
+		districts = json.load(handle)
+	parts = []
+	for district in districts:
+		name = escape(district["library"])
+		rings = district["polygons"]
+		for ring in rings:
+			_validate_ring(ring, name)
+		path = "".join(_ring_path(ring, projection) for ring in rings)
+		class_name = "library-map__district"
+		if host_venues.intersection(district.get("venues", [])):
+			class_name += " library-map__district--host"
+		parts.append(f'<path class="{class_name}" fill-rule="evenodd" d="{path}"><title>{name}</title></path>')
+	return "".join(parts)
+
+
 def _context_svg(context: dict, projection: dict[str, float]) -> str:
 	"""Draw noninteractive water, road, and city context behind library communities."""
 	parts = []
@@ -297,36 +308,45 @@ def _context_svg(context: dict, projection: dict[str, float]) -> str:
 	return "".join(parts)
 
 
-def _place_svg(
+def _markers_svg(
 	towns: dict[str, dict[str, list[Show]]],
 	municipalities: dict[str, tuple[float, float]],
-	places: dict[str, list],
+	locations: dict[str, dict],
 	projection: dict[str, float],
 ) -> str:
-	"""Draw approximate municipal areas as the map's colorful primary layer."""
+	"""Link verified building points and use town centers for other recorded venues."""
 	parts = []
-	for index, (town, venues) in enumerate(towns.items()):
-		rings = places.get(town)
-		x, y = _point(municipalities[town][1], municipalities[town][0], projection)
-		anchor = _town_anchor(town)
-		show_count = sum(len(show_list) for show_list in venues.values())
-		venue_count = len(venues)
-		label = f"{town}: {venue_count} library venue"
-		if venue_count != 1:
-			label += "s"
-		label += f", {show_count} completed show"
-		if show_count != 1:
-			label += "s"
-		contents = [f'<title>{escape(label)}</title>']
-		if rings:
-			path = "".join(_ring_path(ring, projection) for ring in rings)
-			contents.append(
-				f'<path class="library-map__place library-map__place--{index % 6}" fill-rule="evenodd" d="{path}" />'
+	for town, venues in towns.items():
+		if any(venue_id not in locations for venue_id in venues):
+			latitude, longitude = municipalities[town]
+			x, y = _point(longitude, latitude, projection)
+			parts.append(
+				_marker_link(x, y, _town_anchor(town), f"{town}: town center", approximate=True)
 			)
-		contents.append(f'<circle class="library-map__marker-hit" cx="{x:.1f}" cy="{y:.1f}" r="15" />')
-		contents.append(f'<circle class="library-map__marker-pin" cx="{x:.1f}" cy="{y:.1f}" r="7" />')
-		parts.append(f'<a class="library-map__marker" href="#{anchor}" aria-label="{escape(label)}">{"".join(contents)}</a>')
+		for venue_id, show_list in venues.items():
+			location = locations.get(venue_id)
+			if location is None:
+				continue
+			coordinates = location["coordinates"]
+			latitude, longitude = coordinates
+			x, y = _point(longitude, latitude, projection)
+			parts.append(_marker_link(x, y, _venue_anchor(venue_id), _venue_name(show_list[0])))
 	return "".join(parts)
+
+
+def _marker_link(x: float, y: float, anchor: str, label: str, *, approximate: bool = False) -> str:
+	"""Render a named SVG link with a visible dot and larger pointer target."""
+	class_name = "library-map__marker"
+	if approximate:
+		class_name += " library-map__marker--approximate"
+	label_html = escape(label)
+	return (
+		f'<a class="{class_name}" href="#{anchor}" aria-label="{label_html}">'
+		f"<title>{label_html}</title>"
+		f'<circle class="library-map__marker-hit" cx="{x:.1f}" cy="{y:.1f}" r="15" />'
+		f'<circle class="library-map__marker-pin" cx="{x:.1f}" cy="{y:.1f}" r="7" />'
+		"</a>"
+	)
 
 
 def _orientation_labels_svg(
@@ -389,7 +409,7 @@ def _county_label_position(
 	return position
 
 
-def _directory_html(towns: dict[str, dict[str, list[Show]]]) -> str:
+def _directory_html(towns: dict[str, dict[str, list[Show]]], locations: dict[str, dict]) -> str:
 	"""Create the no-JavaScript A-Z directory backing every map marker."""
 	entries = []
 	for town, venues in towns.items():
@@ -398,9 +418,16 @@ def _directory_html(towns: dict[str, dict[str, list[Show]]]) -> str:
 			show_links = []
 			for show in show_list:
 				show_links.append(_show_link(show))
-			venue_name = escape(_venue_name(show_list[0]))
+			venue_name = _venue_name(show_list[0])
+			location = locations.get(venue_id)
+			address = location["address"] if location is not None else None
+			directions = ""
+			if address is not None:
+				url = f"https://www.google.com/maps/dir/?api=1&destination={quote_plus(address)}"
+				directions = f'<p><a href="{escape(url)}">Directions to {escape(address)}</a></p>'
 			venue_html.append(
-				f'<li><h4>{venue_name}</h4><ul class="library-map__shows">'
+				f'<li class="library-map__venue" id="{_venue_anchor(venue_id)}" tabindex="-1">'
+				f'<h4>{escape(venue_name)}</h4>{directions}<ul class="library-map__shows">'
 				f"{''.join(show_links)}</ul></li>"
 			)
 		entries.append(
@@ -438,6 +465,8 @@ def _venue_name(show: Show) -> str:
 
 def _date_label(show: Show) -> str:
 	"""Format a show date range in a compact, scan-friendly form."""
+	if len(show.date_ranges) > 1:
+		return _ranges_label(show.date_ranges, "%b %-d")
 	if show.start == show.end:
 		label = show.start.strftime("%b %-d, %Y")
 	elif show.start.year == show.end.year and show.start.month == show.end.month:
@@ -452,3 +481,8 @@ def _town_anchor(town: str) -> str:
 	slug = re.sub(r"[^a-z0-9]+", "-", town.casefold()).strip("-")
 	anchor = f"library-town-{slug}"
 	return anchor
+
+
+def _venue_anchor(venue_id: str) -> str:
+	"""Use the catalog key for a stable library directory destination."""
+	return f"library-venue-{escape(venue_id)}"

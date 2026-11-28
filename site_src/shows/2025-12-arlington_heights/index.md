@@ -1,0 +1,61 @@
+---
+breadcrumb_parent: shows/index.md
+---
+
+# Arlington Heights Memorial Library
+
+**December 13 - 14, 2025**
+
+500 N. Dunton Ave., Arlington Heights, IL, 60004
+
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp" alt="Red-and-white striped market stalls, crowds of minifigures, snowy trees, and a red sleigh in a brick-built winter fair." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Winter fair. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_tudor_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_tudor_2025_thumb.webp" alt="A brick-built medieval half-timbered house beside vegetable beds, flowers, rabbits, trees, and minifigures." width="480" height="640" loading="lazy"></a>
+<figcaption>Timbered garden house. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_garden_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_garden_2025_thumb.webp" alt="Two archer minifigures stand among flowers, barrels, a wooden well frame, and stone buildings in a brick-built garden." width="640" height="480" loading="lazy"></a>
+<figcaption>Medieval garden. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_castle_guard_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_castle_guard_2025_thumb.webp" alt="Blue-cloaked minifigures cross gray battlements toward a pale timber-accented building, with an armored guard, trees, and a path." width="640" height="480" loading="lazy"></a>
+<figcaption>On the battlements. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_dinosaurs_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_dinosaurs_2025_thumb.webp" alt="Large dinosaur figures crowd a brick-built Hole Foods Market, surrounded by minifigures, shopping carts, produce, and street vehicles." width="640" height="480" loading="lazy"></a>
+<figcaption>Dinosaur grocery run. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_sailboat_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_sailboat_2025_thumb.webp" alt="A white-and-blue brick-built sailboat with a tan sail and cargo rests on blue water beside a brown dock and dense green trees." width="360" height="640" loading="lazy"></a>
+<figcaption>Woodland harbor. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_multitrack_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_multitrack_2025_thumb.webp" alt="A blue-and-orange Metra locomotive leads several parallel tracks of brick-built trains, including a small black-and-red steam engine, silver passenger coaches, and freight cars." width="480" height="360" loading="lazy"></a>
+<figcaption>Metra on the main line. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_cnrail_8744_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_cnrail_8744_2025_thumb.webp" alt="A blue brick-built CN Rail diesel locomotive numbered 8744 on the nearest track, with other blue rail equipment and parallel tracks behind it." width="480" height="360" loading="lazy"></a>
+<figcaption>CN Rail 8744. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_santa_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_santa_2025_thumb.webp" alt="A brick-built Santa in a red sleigh pulled by brown reindeer above a black-and-white Carvana tower and blue car-shaped sign." width="640" height="480" loading="lazy"></a>
+<figcaption>Santa takes the high road. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
+</figure>
+</div>
+
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-12-13-arlington-heights)
+
+<!-- END GENERATED: show-photos -->
+
+[Venue website](https://www.ahml.info/)
+
+[What to expect at a show](../visiting.md)

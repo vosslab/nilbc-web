@@ -1,7 +1,8 @@
 # Version E delivery ledger
 
-[Approved plan](../active/version_e.md). The local release candidate contains 154 show details
-dating back to the club's first public event in March 2002.
+[Approved plan](../active/version_e.md). The initial release candidate contained 154 show pages
+dating back to the club's first public event in March 2002. The catalog now has 153 shows
+because both August 2003 Day Out with Thomas weekends share one page.
 
 ## Milestone evidence
 

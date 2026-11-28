@@ -5,30 +5,46 @@ description: Photos from recent Northern Illinois Brick Club shows.
 
 # Show gallery
 
-Choose a photo to see when and where the club showed that display.
+Choose a photo to open that show's page.
 
 <!-- BEGIN GENERATED: show-gallery -->
 
-## [Ela Area Public Library, September 2026](2026-09-12-ela_area_public_library/index.md)
+## [Northbrook Public Library, October 2026](2026-10-northbrook/index.md)
 
-[![White, red, and black brick-built spacecraft on display stands.](../assets/images/shows/2026-09-12-ela_area_public_library/photos/ela_spacecraft_2026_thumb.webp){ width="540" height="720" }](2026-09-12-ela_area_public_library/index.md)
+[![A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp){ width="1600" height="1200" }](2026-10-northbrook/index.md)
 
-## [Algonquin Area Public Library, May 2026](2026-05-algonquin_public_library/index.md)
+## [Ela Area Public Library, September 2026](2026-09-lake_zurich/index.md)
 
-[![Colorful brick-built animals in a woodland display.](../assets/images/shows/2026-05-algonquin_public_library/photos/algonquin_animals_2026_thumb.webp){ width="640" height="475" loading="lazy" }](2026-05-algonquin_public_library/index.md)
+[![A red brick-built Canadian Pacific diesel locomotive numbered 7309, with gray handrails and a black underframe, on display track.](../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp){ width="1600" height="1200" loading="lazy" }](2026-09-lake_zurich/index.md)
 
-## [Oswego Public Library, October 2025](2025-10-oswego_public_library_oswego_campus/index.md)
+## [Algonquin Area Public Library, May 2026](2026-05-algonquin/index.md)
 
-[![A gray brick-built fortress with towers, trees, and a drawbridge.](../assets/images/shows/2025-10-oswego_public_library_oswego_campus/photos/oswego_fortress_2025_thumb.webp){ width="480" height="640" loading="lazy" }](2025-10-oswego_public_library_oswego_campus/index.md)
+[![Colorful brick-built animals on white stepped shelves, including a moose, giraffe, zebra, purple elephant, and red-and-yellow horse.](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp){ width="1600" height="1188" loading="lazy" }](2026-05-algonquin/index.md)
 
-## [Barrington Area Library, September 2025](2025-09-barrington_area_library/index.md)
+## [Wheaton Public Library, April 2026](2026-04-wheaton/index.md)
 
-[![A wide brick-built freight yard with trains, cranes, and containers.](../assets/images/shows/2025-09-barrington_area_library/photos/barrington_yard_2025_thumb.webp){ width="480" height="360" loading="lazy" }](2025-09-barrington_area_library/index.md)
+[![Two white horse figures stand on a landscaped riverbank with blue water, gray rocks, green plants, and a forested cliff.](../assets/images/shows/2026-04-wheaton/photos/wheaton_horses_2026.webp){ width="1600" height="1200" loading="lazy" }](2026-04-wheaton/index.md)
+
+## [Arlington Heights Memorial Library, December 2025](2025-12-arlington_heights/index.md)
+
+[![Red-and-white striped market stalls, crowds of minifigures, snowy trees, and a red sleigh in a brick-built winter fair.](../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp){ width="1600" height="1200" loading="lazy" }](2025-12-arlington_heights/index.md)
+
+## [Oswego Public Library, October 2025](2025-10-oswego/index.md)
+
+[![A large brown brick-built spider carrying tan spiderlings stands over a forest diorama with plants, rocks, water, and a red mushroom.](../assets/images/shows/2025-10-oswego/photos/oswego_spider_2025.webp){ width="1600" height="1200" loading="lazy" }](2025-10-oswego/index.md)
+
+## [Barrington Area Library, September 2025](2025-09-barrington/index.md)
+
+[![A brick-built rocky hill with dense green and yellow foliage, blue water, a small sailboat, railway tracks, and a yellow lattice tower.](../assets/images/shows/2025-09-barrington/photos/barrington_landscape_2025.webp){ width="1600" height="1200" loading="lazy" }](2025-09-barrington/index.md)
+
+## [Brickworld Chicago, June 2016](2016-06-brickworld/index.md)
+
+[![A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night.](../assets/images/shows/2016-06-brickworld/photos/paris_night.webp){ width="900" height="600" loading="lazy" }](2016-06-brickworld/index.md)
 
 ## Historic public albums
 
-- [18th Annual LEGO Christmas Show - Cantigny, 2019](2019-12-18th_annual_lego_christmas_show_cantigny/index.md) &middot; [2019 Cantigny show album](https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/) by Cale Leiphart.
-- [17th Annual LEGO Christmas Show - Cantigny, 2018](2018-12-17th_annual_lego_christmas_show_cantigny/index.md) &middot; [2018 Cantigny show album](https://www.flickr.com/photos/steampoweredbricks/albums/72157676650475428/) by Cale Leiphart.
+- [18th Annual LEGO Christmas Show - Cantigny, 2019](2019-12-cantigny/index.md) &middot; [2019 Cantigny show album](https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/) by Cale Leiphart.
+- [17th Annual LEGO Christmas Show - Cantigny, 2018](2018-12-cantigny/index.md) &middot; [2018 Cantigny show album](https://www.flickr.com/photos/steampoweredbricks/albums/72157676650475428/) by Cale Leiphart.
 - [Brickworld, 2010](2010-06-brickworld/index.md) &middot; [Planet Express album](https://www.flickr.com/photos/pepa_quin/albums/72157624347519408/) by Matt De Lanoy. He built this model for the club display.
 
 <!-- END GENERATED: show-gallery -->

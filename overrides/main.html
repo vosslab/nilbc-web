@@ -12,3 +12,16 @@
   {# Name Material's search dialog while keeping the upstream search markup and behavior. #}
   {{ super() | replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Site search"') }}
 {% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  {% if page and page.file.src_uri == "shows/past-shows.md" %}
+    <script src="{{ 'assets/archive.js' | url }}" defer></script>
+  {% endif %}
+  {% if page and page.file.src_uri == "shows/index.md" %}
+    <script src="{{ 'assets/nearby_shows.js' | url }}" defer></script>
+  {% endif %}
+  {% if page and "show-video" in page.content %}
+    <script src="{{ 'assets/show_video.js' | url }}" defer></script>
+  {% endif %}
+{% endblock %}
