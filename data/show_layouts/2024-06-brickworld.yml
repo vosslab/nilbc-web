@@ -241,17 +241,17 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [1184, 0, 128, 32]
 labels:
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Kevin, display: kevin-2, areas: [2]}
-  - {first_name: Michael, display: michael, areas: [1]}
-  - {first_name: Steve, display: steve, areas: [1]}
-  - {first_name: DT, display: dt, areas: [1]}
-  - {first_name: Celeste, display: celeste, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [1]}
-  - {first_name: Mike, display: mike, areas: [1]}
-  - {first_name: Stash, display: stash, areas: [1]}
-  - {first_name: Kerry, display: kerry, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [2]}
+  - Anna
+  - Mark
+  - {first_name: Kevin, display: kevin-2}
+  - Michael
+  - Steve
+  - DT
+  - Celeste
+  - {first_name: Roger, areas: [1]}
+  - Mike
+  - Stash
+  - Kerry
+  - Neil
+  - Matt
+  - {first_name: Roger, areas: [2]}

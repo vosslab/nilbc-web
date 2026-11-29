@@ -33,7 +33,7 @@ The main tracks totaled about 230 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two open display islands each carry a double-track loop.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="334" loading="lazy" }](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
+[![Two open display islands each carry a double-track loop.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="285" loading="lazy" }](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

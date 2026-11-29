@@ -33,7 +33,7 @@ The main tracks totaled about 200 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks follow the display perimeter around a large open center.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="360" loading="lazy" }](../../assets/images/shows/2024-02-morton_arboretum/layout.svg)
+[![Two tracks follow the display perimeter around a large open center.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="318" loading="lazy" }](../../assets/images/shows/2024-02-morton_arboretum/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

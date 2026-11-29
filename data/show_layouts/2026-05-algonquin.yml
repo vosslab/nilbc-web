@@ -123,12 +123,12 @@ bridges:
   - routes: [outer, inner]
     deck: [188, 0, 136, 32]
 labels:
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [2]}
-  - {first_name: Tyler, display: tyler, areas: [1]}
-  - {first_name: Kerry, display: kerry, areas: [2]}
-  - {first_name: Stash, display: stash, areas: [2]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Mark, display: mark/2, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
+  - Jason
+  - Susan
+  - Roger
+  - Tyler
+  - Kerry
+  - Stash
+  - Mark
+  - {first_name: Mark, display: mark/2}
+  - Neil

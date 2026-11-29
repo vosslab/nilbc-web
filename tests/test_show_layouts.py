@@ -1,5 +1,6 @@
 """Behavioral contracts for public, planner-derived show layout SVGs."""
 
+import dataclasses
 import json
 import pathlib
 import re
@@ -17,6 +18,9 @@ from show_layouts.track import Piece, Trace, build_route, load_planner_assets
 
 ROOT = pathlib.Path(__file__).parents[1]
 ASSETS = load_planner_assets(ROOT / "data/show_layouts/planner_assets.json")
+TEST_PALETTE = Palette("lego", {
+	"adam": "#0055bf", "alex": "#0055bf", "anne": "#0055bf", "kerry": "#648754",
+}, ("#0055bf", "#0a3463", "#648754", "#4b9f4a", "#f4f4f4", "#a0a5a9"))
 
 
 def _layout_file(tmp_path: pathlib.Path, body: str) -> pathlib.Path:
@@ -177,13 +181,15 @@ def test_svg_accepts_track_across_touching_tables(tmp_path: pathlib.Path) -> Non
 def test_tall_display_rotates_with_its_labels_and_crops_to_the_long_layout(tmp_path: pathlib.Path) -> None:
 	layout = load_layout(_layout_file(tmp_path, _yaml(
 		"title: Narrow display", "description: Track runs between the two ends of the table.",
-		"revision: A", "tables: [[32, -64, 32, 480]]",
-		"routes: [{id: mainline, points: [[48, -48], [48, 404]]}]",
-		"displays: [{member: alex, areas: [[32, -64, 32, 480]]}]", "labels: [Alex]",
+		"revision: A", "tables: [[0, -64, 128, 480]]",
+		"routes: [{id: mainline, points: [[16, -48], [16, 404]]}]",
+		"displays: [{member: alex, areas: [[0, -64, 128, 480]]}]", "labels: [Alex]",
 	)))
-	plan = render_svg(layout, ASSETS)
+	plan = render_svg(layout, ASSETS, TEST_PALETTE)
 	root = element_tree.fromstring(plan.svg)  # nosec B314
 	assert plan.height < plan.width / 3
+	unlabeled = render_svg(dataclasses.replace(layout, labels=()), ASSETS, TEST_PALETTE)
+	assert element_tree.fromstring(unlabeled.svg).get("viewBox") == root.get("viewBox")  # nosec B314
 	detail_width, detail_height = int(root.get("width")), int(root.get("height"))
 	assert detail_width > plan.width
 	assert detail_width * plan.height == detail_height * plan.width
@@ -193,10 +199,10 @@ def test_tall_display_rotates_with_its_labels_and_crops_to_the_long_layout(tmp_p
 	text = label.find("{*}text")
 	label_x, label_y = float(text.get("x")), float(text.get("y"))
 	assert -416 < label_x < 64
-	assert 32 < label_y < 64
+	assert 0 < label_y < 128
 	left, top, width, height = map(float, root.get("viewBox").split())
 	assert left < -416 < 64 < left + width
-	assert top < 32 < label_y < top + height
+	assert top < 0 < label_y < top + height
 
 
 def test_svg_accepts_a_bridge_between_arms_of_one_table(tmp_path: pathlib.Path) -> None:
@@ -332,10 +338,8 @@ def test_labels_resolve_to_display_areas_and_can_select_one_named_module(tmp_pat
 
 
 @pytest.mark.parametrize(("label", "reason"), [
-	("{first_name: Alex, at: [20, 20]}", "unknown or private"),
-	("{first_name: Alex, display: alex/1}", "positive variant"),
+	("{first_name: Alex, display: alex/2}", "no matching display"),
 	("{first_name: Alex, areas: [2]}", "select areas"),
-	("{first_name: Alex, areas: [1, 1]}", "cannot repeat"),
 ])
 def test_labels_require_a_reviewed_display_reference(
 	tmp_path: pathlib.Path, label: str, reason: str,
@@ -373,10 +377,10 @@ def test_svg_clips_member_area_tints_to_the_table_and_uses_palette_fill(tmp_path
 
 def test_public_exhibits_decorate_deduplicated_member_list_not_svg_labels(tmp_path: pathlib.Path) -> None:
 	layout = load_layout(_layout_file(tmp_path, _yaml(
-		"title: Public", "description: Public plan", "revision: A", "tables: [[0, 0, 64, 64]]",
-		"routes: [{id: mainline, points: [[8, 32], [56, 32]]}]",
+		"title: Public", "description: Public plan", "revision: A", "tables: [[0, 0, 128, 64]]",
+		"routes: [{id: mainline, points: [[8, 32], [120, 32]]}]",
 		"displays: [{member: adam, areas: [[0, 0, 32, 64], [32, 0, 16, 64], [48, 0, 16, 64]]},",
-		"{member: kerry, areas: [[0, 0, 64, 64]]}]",
+		"{member: kerry, areas: [[64, 0, 64, 64]]}]",
 		"labels: [{first_name: Adam, exhibit: Castle Collab, areas: [1]},",
 		"{first_name: Adam, exhibit: Castle Collab, areas: [2]},",
 		"{first_name: Adam, exhibit: Train Yard, areas: [3]}, Kerry]",
@@ -390,7 +394,7 @@ def test_public_exhibits_decorate_deduplicated_member_list_not_svg_labels(tmp_pa
 	assert [(exhibitor.first_name, exhibitor.exhibit) for exhibitor in layout.exhibitors] == [
 		("Adam", "Castle Collab"), ("Adam", "City of Lights"), ("Kerry", "Garden Railway"),
 	]
-	assert "Castle Collab" not in render_svg(layout, ASSETS).svg
+	assert "Castle Collab" not in render_svg(layout, ASSETS, TEST_PALETTE).svg
 
 
 def test_svg_escapes_public_text_and_is_reproducible(tmp_path: pathlib.Path) -> None:
@@ -400,8 +404,8 @@ def test_svg_escapes_public_text_and_is_reproducible(tmp_path: pathlib.Path) -> 
 		"routes: [{id: mainline, points: [[8, 24], [56, 24]]}]",
 		"displays: [{member: anne, areas: [[0, 0, 64, 64]]}]", 'labels: ["Anne"]',
 	)))
-	first = render_svg(layout, ASSETS)
-	second = render_svg(layout, ASSETS)
+	first = render_svg(layout, ASSETS, TEST_PALETTE)
+	second = render_svg(layout, ASSETS, TEST_PALETTE)
 	assert first == second
 	assert "&lt;North &amp; Loop&gt;" in first.svg
 	assert "&lt;not markup&gt; &amp; still a public description" in first.svg

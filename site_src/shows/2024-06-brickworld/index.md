@@ -34,7 +34,7 @@ The main tracks totaled about 220 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two main tracks loop around an open floor area, with two bridges and a six-track yard.](../../assets/images/shows/2024-06-brickworld/layout.svg){ width="720" height="347" loading="lazy" }](../../assets/images/shows/2024-06-brickworld/layout.svg)
+[![Two main tracks loop around an open floor area, with two bridges and a six-track yard.](../../assets/images/shows/2024-06-brickworld/layout.svg){ width="720" height="318" loading="lazy" }](../../assets/images/shows/2024-06-brickworld/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

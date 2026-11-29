@@ -71,7 +71,7 @@ The main tracks totaled about 180 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks circle the main display. A smaller loop winds among another group of tables. More exhibits stand beyond the tracks.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="529" loading="lazy" }](../../assets/images/shows/2026-11-downers_grove/layout.svg)
+[![Two tracks circle the main display. A smaller loop winds among another group of tables. More exhibits stand beyond the tracks.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="542" loading="lazy" }](../../assets/images/shows/2026-11-downers_grove/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

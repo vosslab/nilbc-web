@@ -77,7 +77,7 @@ The main tracks totaled about 230 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks circle the display and cross short bridges between table sections.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="260" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
+[![Two tracks circle the display and cross short bridges between table sections.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="288" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

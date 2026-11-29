@@ -135,15 +135,15 @@ routes:
       - [127, 22]
       - [577, 22]
 labels:
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Kerry, display: kerry, areas: [1]}
-  - {first_name: Stash, display: stash, areas: [1]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Scott, display: scott-2, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [1]}
-  - {first_name: Tyler, display: tyler, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
+  - Mark
+  - Kerry
+  - Stash
+  - Susan
+  - {first_name: Scott, display: scott-2}
+  - Roger
+  - Tyler
+  - Derek
+  - Matt
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [215, 1369, 116, 39]

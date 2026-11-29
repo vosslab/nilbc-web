@@ -33,7 +33,7 @@ The main tracks totaled about 140 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks run side by side around the display and cross short bridges between tables.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="397" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
+[![Two tracks run side by side around the display and cross short bridges between tables.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="395" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

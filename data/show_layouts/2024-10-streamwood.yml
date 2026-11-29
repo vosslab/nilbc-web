@@ -155,16 +155,16 @@ bridges:
   - routes: [outer, inner]
     deck: [1312, 272, 32, 128]
 labels:
-  - {first_name: Roger, display: roger, areas: [2]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: Stash, display: stash, areas: [1]}
-  - {first_name: Kerry, display: kerry, areas: [1]}
-  - {first_name: Michael, display: michael, areas: [1]}
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Joel, display: joel, areas: [1]}
-  - {first_name: Steve, display: steve, areas: [1]}
-  - {first_name: DT, display: dt, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [2]}
+  - Roger
+  - Derek
+  - Matt
+  - Neil
+  - Stash
+  - Kerry
+  - Michael
+  - Jason
+  - {first_name: Mark, areas: [1]}
+  - Joel
+  - Steve
+  - DT
+  - {first_name: Mark, areas: [2]}

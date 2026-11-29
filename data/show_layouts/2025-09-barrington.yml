@@ -90,16 +90,16 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [384, 640, 128, 32]
 labels:
-  - {first_name: Roger, display: roger, areas: [1]}
-  - {first_name: Eric, display: eric, areas: [1]}
-  - {first_name: Kerry, display: kerry, areas: [1]}
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Roger, display: roger/2, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [2]}
-  - {first_name: Matt, display: matt, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: Rob, display: rob, areas: [1]}
-  - {first_name: Derek, display: derek/2, areas: [1]}
-  - {first_name: Adam, display: adam, areas: [1]}
+  - Roger
+  - Eric
+  - Kerry
+  - Jason
+  - Anna
+  - {first_name: Roger, display: roger/2}
+  - {first_name: Mark, areas: [1]}
+  - {first_name: Mark, areas: [2]}
+  - Matt
+  - Neil
+  - Rob
+  - {first_name: Derek, display: derek/2}
+  - Adam

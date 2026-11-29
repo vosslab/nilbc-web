@@ -34,7 +34,7 @@ The main tracks totaled about 220 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two main tracks loop around a broad open center, with a separate row of display tables.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="297" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
+[![Two main tracks loop around a broad open center, with a separate row of display tables.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="302" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

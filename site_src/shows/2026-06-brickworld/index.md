@@ -33,7 +33,7 @@ The main tracks totaled about 240 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks circle a wide open center and cross short bridges.](../../assets/images/shows/2026-06-brickworld/layout.svg){ width="720" height="298" loading="lazy" }](../../assets/images/shows/2026-06-brickworld/layout.svg)
+[![Two tracks circle a wide open center and cross short bridges.](../../assets/images/shows/2026-06-brickworld/layout.svg){ width="720" height="287" loading="lazy" }](../../assets/images/shows/2026-06-brickworld/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

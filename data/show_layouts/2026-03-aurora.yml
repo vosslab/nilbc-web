@@ -185,18 +185,18 @@ routes:
       - [129, 23]
       - [1343, 23]
 labels:
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Anna, display: anna, areas: [2]}
-  - {first_name: Tyler, display: tyler, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [2]}
-  - {first_name: Mark, display: mark/2, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Michael, display: michael, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Scott, display: scott-1, areas: [1]}
+  - Jason
+  - Anna
+  - Tyler
+  - Roger
+  - {first_name: Mark, display: mark/2}
+  - Mark
+  - Michael
+  - Neil
+  - Susan
+  - Matt
+  - Derek
+  - {first_name: Scott, display: scott-1}
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [374, 346, 148, 38]

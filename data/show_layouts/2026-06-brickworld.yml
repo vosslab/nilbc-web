@@ -140,17 +140,17 @@ bridges:
   - routes: [outer, inner]
     deck: [1632, 284, 32, 104]
 labels:
-  - {first_name: Anna, display: anna, areas: [2]}
-  - {first_name: Jason, display: jason, areas: [2]}
-  - {first_name: Kerry, display: kerry, areas: [2]}
-  - {first_name: Kerry, display: kerry, areas: [3]}
-  - {first_name: Celeste, display: celeste, areas: [1]}
-  - {first_name: Leslie, display: leslie, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [3]}
-  - {first_name: Matt, display: matt, areas: [5]}
-  - {first_name: Stash, display: stash, areas: [2]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Steve, display: steve, areas: [1]}
-  - {first_name: Jim, display: jim, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
+  - Anna
+  - Jason
+  - {first_name: Kerry, areas: [1, 2]}
+  - {first_name: Kerry, areas: [3]}
+  - Celeste
+  - Leslie
+  - Derek
+  - {first_name: Matt, areas: [1, 2, 3, 4]}
+  - {first_name: Matt, areas: [5]}
+  - Stash
+  - Susan
+  - Steve
+  - Jim
+  - Neil

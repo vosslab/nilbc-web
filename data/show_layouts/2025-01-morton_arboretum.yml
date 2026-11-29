@@ -1,5 +1,5 @@
 title: Morton Arboretum show layout, January 2025
-description: Two tracks circle the main display and cross a short bridge. A separate island of tables includes Castle Collab.
+description: Two tracks circle the main display and cross a short bridge. Five builders share the Castle Collab island.
 revision: D
 tables:
   - [0, 0, 187.5, 125]
@@ -126,20 +126,20 @@ bridges:
   - routes: [outer, inner]
     deck: [642.5, 40, 122.5, 35]
 labels:
-  - {first_name: Michael, display: michael, areas: [1]}
-  - {first_name: Adam, exhibit: Castle Collab, display: adam, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [2]}
-  - {first_name: Kerry, display: kerry, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [2]}
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Jim, display: jim, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [1]}
-  - {first_name: Lisa, display: lisa, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [2]}
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Scott, display: scott-1, areas: [1]}
-  - {first_name: DT, display: dt, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Michael, exhibit: Castle Collab}
+  - {first_name: Adam, exhibit: Castle Collab}
+  - {first_name: Derek, areas: [2], exhibit: Castle Collab}
+  - {first_name: Kerry, exhibit: Castle Collab}
+  - {first_name: Roger, areas: [2], exhibit: Castle Collab}
+  - Jason
+  - Jim
+  - Neil
+  - {first_name: Roger, areas: [1]}
+  - Lisa
+  - {first_name: Derek, areas: [1]}
+  - {first_name: Mark, areas: [1]}
+  - {first_name: Mark, areas: [2]}
+  - Anna
+  - {first_name: Scott, display: scott-1}
+  - DT
+  - Matt

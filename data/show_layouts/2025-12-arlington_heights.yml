@@ -165,21 +165,21 @@ routes:
       - [158, 23]
       - [802, 23]
 labels:
-  - {first_name: Roger, exhibit: White Castle, display: roger, areas: [1]}
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
-  - {first_name: Joellen, display: joellen, areas: [1]}
-  - {first_name: Scott, display: scott-2, areas: [1]}
-  - {first_name: Eric, display: eric, areas: [1]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: DT, display: dt, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [3]}
-  - {first_name: Steve, display: steve, areas: [1]}
-  - {first_name: Kerry, display: kerry, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Stash, display: stash, areas: [1]}
+  - {first_name: Roger, exhibit: White Castle, areas: [1, 2]}
+  - Jason
+  - Matt
+  - Joellen
+  - {first_name: Scott, display: scott-2}
+  - Eric
+  - Susan
+  - Mark
+  - Neil
+  - DT
+  - {first_name: Roger, areas: [3]}
+  - Steve
+  - Kerry
+  - Derek
+  - Stash
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [470, 1207, 148, 41]

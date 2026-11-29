@@ -73,6 +73,11 @@ class Display:
 	roger_color: str | None = None
 
 
+def display_key(member: str, variant: int) -> str:
+	"""Use the member key alone for the first build and a suffix for later builds."""
+	return member if variant == 1 else f"{member}/{variant}"
+
+
 @dataclasses.dataclass(frozen=True)
 class Layout:
 	title: str
@@ -271,19 +276,6 @@ def _displays(path: pathlib.Path, value: object) -> tuple[Display, ...]:
 	return tuple(displays)
 
 
-def _display_reference(path: pathlib.Path, value: object, name: str) -> tuple[str, int]:
-	"""Parse a public display key such as ``mark`` or ``mark/2``."""
-	reference = _text(path, value, name)
-	member, slash, variant_text = reference.partition("/")
-	if not MEMBER_KEY.fullmatch(member):
-		raise _error(path, f"{name} must name a public display")
-	if not slash:
-		return member, 1
-	if not variant_text.isdecimal() or int(variant_text) < 2:
-		raise _error(path, f"{name} must use a positive variant such as mark/2")
-	return member, int(variant_text)
-
-
 def _label(
 	path: pathlib.Path,
 	value: object,
@@ -294,26 +286,23 @@ def _label(
 	name = f"labels[{index}]"
 	if isinstance(value, str):
 		data = {"first_name": value}
-	elif isinstance(value, dict):
+	else:
 		data = _mapping(path, value, name)
 		_fields(path, data, LABEL_FIELDS, name)
-	else:
-		raise _error(path, f"{name} must be a first name or mapping")
 	if "first_name" not in data:
 		raise _error(path, f"{name} needs first_name")
 	first_name = _first_name(path, data["first_name"], f"{name}.first_name")
 	reference_value = data.get("display", first_name.casefold())
-	member, variant = _display_reference(path, reference_value, f"{name}.display")
-	matches = [display for display in displays if (display.member, display.variant) == (member, variant)]
+	matches = [display for display in displays if display_key(display.member, display.variant) == reference_value]
 	if not matches:
 		raise _error(path, f"{name}.display {reference_value!r} has no matching display")
 	if len(matches) != 1:
 		raise _error(path, f"{name}.display {reference_value!r} is ambiguous; add distinct display variants")
 	display = matches[0]
-	area_indices = data.get("areas")
-	if area_indices is None:
+	if "areas" not in data:
 		areas = display.areas
 	else:
+		area_indices = data["areas"]
 		if not isinstance(area_indices, list) or not area_indices:
 			raise _error(path, f"{name}.areas must be a non-empty list of area numbers")
 		if any(isinstance(area, bool) or not isinstance(area, int) for area in area_indices):

@@ -28,10 +28,11 @@ routes:
   - id: mainline
     closed: true
     points: [[8, 8], [56, 8], [56, 56], [8, 56], [8, 8]]
-labels:
-  - {first_name: Alex, at: [8, 8]}
-  - {first_name: Blake, at: [24, 8]}
-  - {first_name: Casey, at: [40, 8]}
+displays:
+  - {member: alex, areas: [[0, 0, 20, 64]]}
+  - {member: blake, areas: [[20, 0, 20, 64]]}
+  - {member: casey, areas: [[40, 0, 24, 64]]}
+labels: [Alex, Blake, Casey]
 """, encoding="utf-8")
 	(assignment_directory / "reviewed.yml").write_text("""revision: A
 source: 2026-01-01-example/final.pdf
@@ -85,7 +86,8 @@ description: A supported route.
 revision: A
 tables: [[0, 0, 64, 64]]
 routes: [{id: mainline, closed: true, points: [[8, 8], [56, 8], [56, 56], [8, 56], [8, 8]]}]
-labels: [{first_name: Alex, at: [8, 8]}]
+displays: [{member: alex, areas: [[0, 0, 64, 64]]}]
+labels: [Alex]
 """, encoding="utf-8")
 	(assignment_directory / "reviewed.yml").write_text("""revision: A
 source: example/final.pdf

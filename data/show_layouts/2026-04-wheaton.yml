@@ -244,15 +244,15 @@ routes:
       - [403.8, 1517.3]
       - [388.6, 1515.9]
 labels:
-  - {first_name: Kerry, display: kerry, areas: [2]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Jason, display: jason, areas: [4]}
-  - {first_name: Neil, display: neil, areas: [3]}
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [4]}
-  - {first_name: Mark, display: mark, areas: [3]}
-  - {first_name: Mark, display: mark/2, areas: [2]}
-  - {first_name: Roger, display: roger, areas: [6]}
+  - Kerry
+  - Derek
+  - Jason
+  - Neil
+  - Anna
+  - Matt
+  - Mark
+  - {first_name: Mark, display: mark/2}
+  - Roger
 bridges:
   - routes: [curved-mainline, compact-return]
     deck: [123.3, 1486, 137.6, 34.8]

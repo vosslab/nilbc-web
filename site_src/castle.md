@@ -1,13 +1,14 @@
 # Collaborative castle display
 
 Build a medieval or fantasy scene that joins other members' modules into one display. The shared
-road and terrain let members add their modules in different combinations from show to show. The
-display can stand on its own at club shows, travel to events such as Nebraska Brick Days and
+road and terrain let members add their modules in different combinations from show to show. At
+club shows, Castle Collab occupies its own island of tables. It can travel to Nebraska Brick Days and
 BrickFair Virginia, or appear at a virtual Brickworld show.
 
 ## Module size and layout
 
-- Build your module 60 inches deep and 15, 30, 45, or 60 inches wide.
+- Build your module 60 inches deep and 15, 30, 45, or 60 inches wide. Each builder fills the
+  island from one long edge to the other. Modules join side by side along its length.
 - Along the 60-inch depth, aim for four submodules in this order: standard, standard, road,
   standard.
 - On both sides of the third submodule, align the road opening with studs 17 through 32. You can

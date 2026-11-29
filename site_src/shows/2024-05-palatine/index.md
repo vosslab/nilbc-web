@@ -39,7 +39,7 @@ The main tracks totaled about 230 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks follow the outside of a broad, courtyard-like display.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="416" loading="lazy" }](../../assets/images/shows/2024-05-palatine/layout.svg)
+[![Two tracks follow the outside of a broad, courtyard-like display.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="375" loading="lazy" }](../../assets/images/shows/2024-05-palatine/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

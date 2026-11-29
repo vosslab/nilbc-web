@@ -212,20 +212,20 @@ bridges:
   - routes: [upper]
     deck: [412, 256, 104, 32]
 labels:
-  - {first_name: Roger, display: roger, areas: [1]}
-  - {first_name: Kerry, display: kerry, areas: [1]}
-  - {first_name: Scott, display: scott-1, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
-  - {first_name: DT, display: dt, areas: [1]}
-  - {first_name: Steve, display: steve, areas: [1]}
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Yash, display: yash, areas: [1]}
-  - {first_name: Tyler, display: tyler, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Chris, display: chris, areas: [1]}
-  - {first_name: Stash, display: stash, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [2]}
-  - {first_name: Scott, display: scott-2, areas: [1]}
+  - Roger
+  - Kerry
+  - {first_name: Scott, display: scott-1}
+  - {first_name: Matt, areas: [1]}
+  - DT
+  - Steve
+  - Anna
+  - Jason
+  - Yash
+  - Tyler
+  - Derek
+  - Susan
+  - Chris
+  - Stash
+  - Mark
+  - {first_name: Matt, areas: [2]}
+  - {first_name: Scott, display: scott-2}

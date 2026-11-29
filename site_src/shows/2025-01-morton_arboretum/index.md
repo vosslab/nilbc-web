@@ -29,16 +29,16 @@ breadcrumb_parent: shows/index.md
 ## Show layout {#display-plan}
 
 A pair of tracks circled the main display and crossed a short bridge.
-A separate group of tables included Castle Collab.
+Five builders joined their medieval scenes on a separate island for [Castle Collab](../../castle.md).
 The main tracks totaled about 160 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks circle the main display and cross a short bridge. A separate island of tables includes Castle Collab.](../../assets/images/shows/2025-01-morton_arboretum/layout.svg){ width="720" height="349" loading="lazy" }](../../assets/images/shows/2025-01-morton_arboretum/layout.svg)
+[![Two tracks circle the main display and cross a short bridge. Five builders share the Castle Collab island.](../../assets/images/shows/2025-01-morton_arboretum/layout.svg){ width="720" height="345" loading="lazy" }](../../assets/images/shows/2025-01-morton_arboretum/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 
-Adam (Castle Collab), Anna, Derek, DT, Jason, Jim, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Scott.
+Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Jason, Jim, Kerry (Castle Collab), Lisa, Mark, Matt, Michael (Castle Collab), Neil, Roger (Castle Collab), Scott.
 
 <!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-01-morton_arboretum/layout.svg). Builder areas: Michael, Adam, Derek, Kerry, Roger, Jason, Jim, Neil, Roger, Lisa, Derek, Mark, Mark, Anna, Scott, DT, Matt. -->
 

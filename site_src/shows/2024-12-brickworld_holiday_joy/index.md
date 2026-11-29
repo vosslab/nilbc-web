@@ -31,18 +31,18 @@ Schaumburg, IL
 ## Show layout {#display-plan}
 
 Trains ran on paired tracks around the club and Matrix LUG displays.
-Members also built Castle Collab and City of Lights.
+Six builders shared the [Castle Collab](../../castle.md) island. Jim brought City of Lights.
 The main tracks totaled about 250 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Pairs of tracks loop around the NILTC and Matrix LUG displays, crossing short bridges between tables.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="460" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
+[![Pairs of tracks loop around the NILTC and Matrix LUG displays, crossing short bridges between tables. A separate island holds Castle Collab.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="719" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 
 Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of Lights), Kerry (Castle Collab), Kevin, Lisa, Mark, Matt (Matrix LUG), Michael (Castle Collab), Mike, Neil, Roger (Matrix LUG, Castle Collab), Scott, Steve (Castle Collab).
 
-<!-- Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Lisa, DT, Steve, Jason, Anna, Neil, Eric, Mark, Scott, Kevin, Mike, Matt, Roger, Jim. -->
+<!-- Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Lisa, DT, Steve, Jason, Anna, Neil, Eric, Mark, Scott, Kevin, Mike, Matt, Roger, Jim, Adam, Steve, Kerry, Roger, Derek, Michael. -->
 
 <!-- END GENERATED: show-layout -->
 

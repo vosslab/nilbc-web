@@ -125,14 +125,14 @@ bridges:
   - routes: [outer, inner]
     deck: [780, 1122, 168, 39]
 labels:
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [4]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [2]}
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: DT, display: dt, areas: [1]}
-  - {first_name: Steve, display: steve, areas: [1]}
+  - Neil
+  - Susan
+  - Roger
+  - {first_name: Mark, areas: [1]}
+  - {first_name: Mark, areas: [2]}
+  - Jason
+  - Anna
+  - Matt
+  - Derek
+  - DT
+  - Steve

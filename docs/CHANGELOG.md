@@ -2,6 +2,9 @@
 
 ### Behavior or Interface Changes
 
+- Place builders' names on their display areas or in a nearby aisle. The maps crop to the
+  tables and bridges. Map the detached Castle Collab island at Holiday Joy and credit the five
+  full-depth member sections on Morton's January 2025 castle island.
 - Rebuild Scott's Aurora turnaround with the R120 corner return from Brick Track Planner.
   Connect its two lanes to the long display and include only the track symbols each show uses.
 - Credit builders under "Members with a display" on show pages. Describe the tracks, bridges,

@@ -34,7 +34,7 @@ The main tracks totaled about 300 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![One track circles a group of tables. The outer track continues along a long row of displays before looping back.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="130" loading="lazy" }](../../assets/images/shows/2026-03-aurora/layout.svg)
+[![One track circles a group of tables. The outer track continues along a long row of displays before looping back.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="117" loading="lazy" }](../../assets/images/shows/2026-03-aurora/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

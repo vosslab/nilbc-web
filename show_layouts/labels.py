@@ -69,15 +69,22 @@ def _fit(
 			placed = PlacedLabel(name, (x, y + 0.25 * size), size, box, None)
 			if part.covers(box):
 				return placed
-			if not allow_aisle or other_tables.intersects(box):
+			if not allow_aisle:
 				continue
 			overlap = box.intersection(part).area / box.area
+			# A name centered on its owner can straddle a seam at a tight inside curve.
+			crosses_seam = other_tables.intersects(box)
+			if crosses_seam and not part.covers(box.centroid):
+				continue
 			distance = box.distance(part)
-			score = (-overlap, distance, math.hypot(x - cx, y - cy))
+			score = (crosses_seam and overlap < 0.5, -overlap, distance, math.hypot(x - cx, y - cy))
 			if best_score is not None and score >= best_score:
 				continue
 			if distance > 0:
-				leader = shapely.shortest_line(box, part)
+				# Aim toward the module's middle so adjacent builders never share an endpoint.
+				leader = shapely.shortest_line(box, part.representative_point()).difference(part)
+				if leader.geom_type != "LineString":
+					continue
 				if blocked.intersects(leader) or other_tables.intersects(leader):
 					continue
 				placed = dataclasses.replace(placed, leader=leader)

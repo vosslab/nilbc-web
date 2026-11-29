@@ -119,25 +119,25 @@ bridges:
   - routes: [outer, inner]
     deck: [672, 0, 128, 32]
 labels:
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [1]}
-  - {first_name: Roger, display: roger, areas: [1]}
-  - {first_name: Scott, display: scott-1, areas: [1]}
-  - {first_name: DT, display: dt, areas: [1]}
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Celeste, display: celeste, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Mark, display: mark/3, areas: [1]}
-  - {first_name: Mark, display: mark/2, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Leslie, display: leslie, areas: [1]}
-  - {first_name: Kevin, display: kevin-2, areas: [1]}
-  - {first_name: Matt, display: matt, areas: [2]}
-  - {first_name: Roger, display: roger/2, areas: [1]}
-  - {first_name: Kerry, display: kerry, areas: [1]}
-  - {first_name: Derek, display: derek/2, areas: [1]}
-  - {first_name: Adam, display: adam, areas: [1]}
-  - {first_name: Lisa, display: lisa, areas: [1]}
-  - {first_name: Michael, display: michael, areas: [1]}
-  - {first_name: Adam, display: adam/2, areas: [1]}
+  - Neil
+  - {first_name: Matt, areas: [1]}
+  - Roger
+  - {first_name: Scott, display: scott-1}
+  - DT
+  - Anna
+  - Celeste
+  - Derek
+  - {first_name: Mark, display: mark/3}
+  - {first_name: Mark, display: mark/2}
+  - Mark
+  - Susan
+  - Leslie
+  - {first_name: Kevin, display: kevin-2}
+  - {first_name: Matt, areas: [2]}
+  - {first_name: Roger, display: roger/2}
+  - Kerry
+  - {first_name: Derek, display: derek/2}
+  - Adam
+  - Lisa
+  - Michael
+  - {first_name: Adam, display: adam/2}

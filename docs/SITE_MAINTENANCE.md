@@ -377,16 +377,17 @@ routes:
 bridges:
   - routes: [north, south]
     deck: [184, 32, 48, 64]
+displays:
+  - {member: neil, areas: [[0, 0, 192, 128]]}
 labels:
-  - {first_name: Alex, at: [96, 104], leader: [80, 96]}
+  - Neil
 ```
 
 `tables` accepts either `[x, y, width, height]` rectangles or a polygon of `[x, y]` points.
 Each route has an `id` and uses either a `start` plus `segments`, or a `points` centerline. A
 catalog segment names its `part`, optional repeat `count`, and optional entry port. A `trace`
-lists the centerline points that follow the preceding segment. `labels` accept only public first
-names plus an anchor and optional leader endpoint. A bridge names the route IDs it carries and a
-rectangle or polygon `deck`.
+lists the centerline points that follow the preceding segment. A bridge names the route IDs
+it carries and a rectangle or polygon `deck`.
 
 Trace each builder's display boundary from the final Modules panel. A module can span several
 tables, end halfway across one, or sit on a detached island. This example shows Mark's two
@@ -396,6 +397,9 @@ Northbrook displays in stud coordinates.
 displays:
   - {member: mark, areas: [[0, 0, 192, 192]]}
   - {member: mark, variant: 2, areas: [[192, 0, 192, 128]]}
+labels:
+  - Mark
+  - {first_name: Mark, display: mark/2}
 ```
 
 Use the same member key for both builds and a separate variant for each documented display.
@@ -403,6 +407,19 @@ Keep common infrastructure and areas with unknown ownership neutral. Color fills
 table surfaces. Compare any uncolored strip with the PDF's module dimensions. A transposed
 width and depth can leave a strip even when the label sits in the right place. When correcting
 a measured boundary, also update the matching private footage assignment.
+
+Use a public first name in `labels` to identify the matching display. Python places the name on
+that member's table space, allowing it to straddle an edge or use a nearby aisle on crowded maps.
+The tables and bridges determine the crop. When a member also has a detached exhibit, select
+the relevant entries in that display's `areas` list, counting from 1. For instance, Arlington's
+main display uses `{first_name: Roger, areas: [1, 2], exhibit: White Castle}` and his island
+uses `{first_name: Roger, areas: [3]}`.
+
+For a confirmed Castle Collab island, trace each member's section all the way across its
+60-inch depth. Read the names on both sides of Roger's drawing in order along the island.
+A member can bring several modules. Use their total assigned space for the name and credit
+each builder on that island with `exhibit: Castle Collab`. See the
+[castle module standard](../site_src/castle.md).
 
 ### Change the baseplate palette
 

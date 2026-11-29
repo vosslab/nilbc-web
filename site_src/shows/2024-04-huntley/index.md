@@ -71,7 +71,7 @@ The main tracks totaled about 290 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks surround a long display with an open center.](../../assets/images/shows/2024-04-huntley/layout.svg){ width="720" height="286" loading="lazy" }](../../assets/images/shows/2024-04-huntley/layout.svg)
+[![Two tracks surround a long display with an open center.](../../assets/images/shows/2024-04-huntley/layout.svg){ width="720" height="246" loading="lazy" }](../../assets/images/shows/2024-04-huntley/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

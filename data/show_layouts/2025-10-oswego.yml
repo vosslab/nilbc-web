@@ -67,11 +67,11 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [960, 224, 32, 128]
 labels:
-  - {first_name: Mark, display: mark, areas: [1]}
-  - {first_name: Celeste, display: celeste, areas: [1]}
-  - {first_name: Tyler, display: tyler, areas: [1]}
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Susan, display: susan, areas: [1]}
-  - {first_name: Stash, display: stash, areas: [1]}
-  - {first_name: Derek, display: derek, areas: [1]}
-  - {first_name: Jason, display: jason, areas: [1]}
+  - Mark
+  - Celeste
+  - Tyler
+  - Anna
+  - Susan
+  - Stash
+  - Derek
+  - Jason

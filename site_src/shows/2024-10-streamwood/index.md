@@ -79,7 +79,7 @@ The main tracks totaled about 200 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around an open center, with short bridges spanning gaps.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="418" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
+[![Two tracks loop around an open center, with short bridges spanning gaps.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="450" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

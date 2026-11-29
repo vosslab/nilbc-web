@@ -70,7 +70,7 @@ The main tracks totaled about 190 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around the display tables, with a short bridge across a gap.](../../assets/images/shows/2024-09-geneva/layout.svg){ width="720" height="389" loading="lazy" }](../../assets/images/shows/2024-09-geneva/layout.svg)
+[![Two tracks loop around the display tables, with a short bridge across a gap.](../../assets/images/shows/2024-09-geneva/layout.svg){ width="720" height="399" loading="lazy" }](../../assets/images/shows/2024-09-geneva/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 

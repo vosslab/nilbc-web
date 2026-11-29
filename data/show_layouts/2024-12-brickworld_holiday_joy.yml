@@ -1,5 +1,5 @@
 title: Brickworld Holiday Joy show layout, December 2024
-description: Pairs of tracks loop around the NILTC and Matrix LUG displays, crossing short bridges between tables.
+description: Pairs of tracks loop around the NILTC and Matrix LUG displays, crossing short bridges between tables. A separate island holds Castle Collab.
 revision: F
 tables:
   - [1146, 0, 130, 130]
@@ -56,8 +56,17 @@ tables:
   - [258, 776, 128, 194]
   - [0, 970, 194, 130]
   - [194, 970, 192, 130]
-  # The detached 60-by-230-inch Castle Collab display below Matrix LUG.
-  - [40, 1670, 192, 736]
+  # The detached 60-inch-deep Castle Collab table sections.
+  - [28, 1548, 192, 96]
+  - [28, 1644, 192, 96]
+  - [28, 1740, 192, 48]
+  - [28, 1788, 192, 48]
+  - [28, 1836, 192, 96]
+  - [28, 1932, 192, 48]
+  - [28, 1980, 192, 96]
+  - [28, 2076, 192, 96]
+  - [28, 2172, 192, 96]
+  - [28, 2268, 192, 16]
 displays:
   # Matrix LUG remains outside NILTC's footage measurement, but its members' table areas
   # belong in the public color treatment.
@@ -77,7 +86,7 @@ displays:
   - member: dt
     areas: [[1276, 0, 226, 194]]
   - member: steve
-    areas: [[1502, 0, 258, 194], [40, 1862, 192, 48]]
+    areas: [[1502, 0, 258, 194], [28, 1740, 192, 48]]
   - member: jason
     areas: [[1760, 0, 228, 194]]
   - member: anna
@@ -95,17 +104,17 @@ displays:
   - member: mike
     areas: [[1098, 842, 130, 194]]
   - member: kerry
-    areas: [[40, 1910, 192, 96]]
+    areas: [[28, 1836, 192, 96]]
   - member: derek
-    areas: [[40, 2006, 192, 48]]
+    areas: [[28, 1932, 192, 48]]
   - member: michael
-    areas: [[40, 2054, 192, 48]]
+    areas: [[28, 1788, 192, 48]]
   - member: adam
-    areas: [[40, 2102, 192, 288], [40, 2390, 192, 16]]
+    areas: [[28, 1980, 192, 304]]
   - member: roger
     variant: 2
     roger_color: '#FFBF00'
-    areas: [[40, 1670, 192, 192]]
+    areas: [[28, 1548, 192, 192]]
 routes:
   - id: niltc_outer
     closed: true
@@ -261,23 +270,23 @@ bridges:
   - routes: [matrix_outer, matrix_inner]
     deck: [764, 742, 154, 34]
 labels:
-  - {first_name: Lisa, display: lisa, areas: [1]}
-  - {first_name: DT, display: dt, areas: [1]}
-  - {first_name: Steve, display: steve, areas: [1]}
-  - {first_name: Jason, display: jason, areas: [1]}
-  - {first_name: Anna, display: anna, areas: [1]}
-  - {first_name: Neil, display: neil, areas: [1]}
-  - {first_name: Eric, display: eric, areas: [1]}
-  - {first_name: Mark, display: mark, areas: [2]}
-  - {first_name: Scott, display: scott, areas: [1]}
-  - {first_name: Kevin, display: kevin, areas: [1]}
-  - {first_name: Mike, display: mike, areas: [1]}
-  - {first_name: Matt, exhibit: Matrix LUG, display: matt, areas: [2]}
-  - {first_name: Roger, exhibit: Matrix LUG, display: roger, areas: [2]}
-  - {first_name: Jim, exhibit: City of Lights, display: jim, areas: [4]}
-  - {first_name: Adam, exhibit: Castle Collab, display: adam}
-  - {first_name: Steve, exhibit: Castle Collab, display: steve, areas: [2]}
-  - {first_name: Kerry, exhibit: Castle Collab, display: kerry}
+  - Lisa
+  - DT
+  - {first_name: Steve, areas: [1]}
+  - Jason
+  - Anna
+  - Neil
+  - Eric
+  - Mark
+  - Scott
+  - Kevin
+  - Mike
+  - {first_name: Matt, exhibit: Matrix LUG}
+  - {first_name: Roger, exhibit: Matrix LUG}
+  - {first_name: Jim, exhibit: City of Lights}
+  - {first_name: Adam, exhibit: Castle Collab}
+  - {first_name: Steve, exhibit: Castle Collab, areas: [2]}
+  - {first_name: Kerry, exhibit: Castle Collab}
   - {first_name: Roger, exhibit: Castle Collab, display: roger/2}
-  - {first_name: Derek, exhibit: Castle Collab, display: derek}
-  - {first_name: Michael, exhibit: Castle Collab, display: michael}
+  - {first_name: Derek, exhibit: Castle Collab}
+  - {first_name: Michael, exhibit: Castle Collab}

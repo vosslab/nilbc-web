@@ -87,7 +87,7 @@ class Palette:
 
 	def fill(self, member: str, variant: int, roger_color: str | None) -> str:
 		"""Return the color for one mapped display, including a drawing-specific CAD swatch."""
-		key = member if variant == 1 else f"{member}/{variant}"
+		key = show_layouts.model.display_key(member, variant)
 		if key not in self.colors:
 			raise ValueError(f"Add a color assignment for {key!r} in show_layout_palettes.yml")
 		if self.name == "roger" and roger_color is not None:
