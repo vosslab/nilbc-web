@@ -9,6 +9,7 @@ or event.
 ## Screenshots
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
+![Club homepage with Matchstick, the next public show, and a brick-built freight yard at Barrington Area Library.](docs/screenshots/nilbc_homepage.webp)
 <!-- screenshots:end -->
 
 See the full desktop and phone collection in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
@@ -31,8 +32,8 @@ See the full desktop and phone collection in [docs/SCREENSHOTS.md](docs/SCREENSH
 
 ## Preview and update the site
 
-From the repository root, use Python 3.12 to install the site dependencies and start the Pages
-preview.
+From the repository root in Bash, use Python 3.12 to install the site dependencies and start the
+Pages preview.
 
 ```bash
 source source_me.sh
@@ -41,7 +42,8 @@ PORT=8123 ./run_web_server.sh
 ```
 
 Open [the local homepage](http://localhost:8123/) and choose **Find a show** to check the upcoming
-list. For editing shows, photos, and other content, see [docs/SITE_MAINTENANCE.md](docs/SITE_MAINTENANCE.md).
+list. See [docs/SITE_MAINTENANCE.md](docs/SITE_MAINTENANCE.md) to edit shows, photos, and other
+content.
 
 ## License
 

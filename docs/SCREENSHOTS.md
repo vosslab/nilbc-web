@@ -18,6 +18,7 @@ and the homepage also has routes for joining, hosting, member resources, and pre
 [Open Home](https://vosslab.github.io/nilbc-web/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
+![Club homepage with Matchstick, the next public show, and a photo of a brick-built freight yard.](screenshots/nilbc_homepage.webp)
 <!-- screenshots:end -->
 
 ## Visit on a phone
@@ -27,6 +28,7 @@ the venue, or use the ZIP finder to look within 10 miles.
 [Open Visit](https://vosslab.github.io/nilbc-web/shows/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
+![Phone view of Visit with the ZIP finder and the Glenside Library show dates, hours, and highlighted calendar days.](screenshots/nilbc_visit_phone.webp)
 <!-- screenshots:end -->
 
 ## Past shows
@@ -36,6 +38,7 @@ the table also shows how many builders exhibited and details about the track and
 [Open Past shows](https://vosslab.github.io/nilbc-web/shows/past-shows/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
+![Past shows sorted newest first, with columns for village, venue type, and track details.](screenshots/nilbc_past_shows.webp)
 <!-- screenshots:end -->
 
 ## Library show map
@@ -45,14 +48,17 @@ library service areas, and Lake Michigan to help visitors get their bearings.
 [Open the library map](https://vosslab.github.io/nilbc-web/shows/library-map/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
+![Library show map with past host districts shaded in gold, blue library pins, and the Lake Michigan shoreline.](screenshots/nilbc_library_map.webp)
 <!-- screenshots:end -->
 
 ## A show page
 
 Every show has a page with its dates and venue. Archive pages add photos, track plans, and
 exhibit details where the club has them.
+[Open the September 2025 Barrington show](https://vosslab.github.io/nilbc-web/shows/2025-09-barrington/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
+![Barrington Area Library show dates, a brick-built riverside railway, and a plan of the display tables and two track loops.](screenshots/nilbc_show_detail.webp)
 <!-- screenshots:end -->
 
 ## For libraries and venues
@@ -62,9 +68,43 @@ from room dimensions and truck access to dates and budget.
 [Open the booking page](https://vosslab.github.io/nilbc-web/book-us/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
+![Booking page with room and truck access requirements, an inquiry checklist, and the booking email button.](screenshots/nilbc_booking.webp)
 <!-- screenshots:end -->
 
 ## Refresh the collection
 
-Capture the built preview after changes to the pages shown here. Follow the preview setup
-in [SITE_MAINTENANCE.md](SITE_MAINTENANCE.md).
+Start the local preview in one terminal from the repository root. See
+[SITE_MAINTENANCE.md](SITE_MAINTENANCE.md) for Python and Playwright setup.
+
+```bash
+source source_me.sh
+PORT=8123 ./run_web_server.sh
+```
+
+In a second terminal, use the installed Playwright Chromium and `cwebp` to recapture the views.
+
+```bash
+(
+  set -e
+  capture_dir=$(mktemp -d /tmp/nilbc-screenshots.XXXXXX)
+  trap 'rm -rf -- "$capture_dir"' EXIT
+
+  capture() {
+    local slug=$1 route=$2 selector=$3 viewport=${4:-1440,900}
+    npx playwright screenshot --color-scheme=light --viewport-size="$viewport" \
+      --wait-for-selector "$selector" "http://localhost:8123/$route" "$capture_dir/$slug.png"
+    cwebp -q 90 "$capture_dir/$slug.png" -o "$capture_dir/$slug.webp"
+    cp "$capture_dir/$slug.webp" "docs/screenshots/$slug.webp"
+  }
+
+  capture nilbc_homepage '' '.home-builds__photo img'
+  capture nilbc_visit_phone shows/ '#upcoming-shows-title' 390,844
+  capture nilbc_past_shows shows/past-shows/ '.show-archive tbody tr'
+  capture nilbc_library_map shows/library-map/ '.library-map__graphic svg'
+  capture nilbc_show_detail shows/2025-09-barrington/ 'img[src$="layout.svg"]'
+  capture nilbc_booking book-us/ '#room-and-loading-requirements'
+)
+```
+
+Review each WebP at full size and update its alt text if the visible content changes.
+The homepage image also appears in the README.
