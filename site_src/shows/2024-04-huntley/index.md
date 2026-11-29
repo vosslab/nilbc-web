@@ -76,8 +76,8 @@ The main routes in the plan add up to about 290 feet of track.
 
 ### Members on the display plan
 
-Anna, Derek, Jason, Kerry, Mark, Neil, Roger, Stash.
+Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Scott, Stash, Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2024-04-huntley/layout.svg). Builder areas: Roger, Stash, Kerry, Derek, Neil, Anna, Jason, Mark. -->
+<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2024-04-huntley/layout.svg). Builder areas: Roger, Stash, Kerry, Derek, Neil, Anna, Jason, Mark, DT, Steve, Lisa, Michael, Joel, Scott. -->
 
 <!-- END GENERATED: show-layout -->

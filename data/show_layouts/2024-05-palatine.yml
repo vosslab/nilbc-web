@@ -86,6 +86,12 @@ labels:
   - first_name: Anna
     at: [1526.4, 422.4]
     leader: [1328, 441.6]
+  - first_name: Matt
+    at: [320, 720]
+    leader: [320, 576]
+  - first_name: Eric
+    at: [576, 720]
+    leader: [576, 576]
   - first_name: Michael
     at: [896, 748.8]
     leader: [896, 547.2]

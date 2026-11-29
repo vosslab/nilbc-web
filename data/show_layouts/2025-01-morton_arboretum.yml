@@ -99,6 +99,13 @@ bridges:
 labels:
   - first_name: Michael
     at: [95, 17.5]
+  - first_name: Adam
+    exhibit: Castle Collab
+    at: [95, 187.5]
+  - first_name: Derek
+    at: [95, 351.5]
+  - first_name: Kerry
+    at: [95, 422]
   - first_name: Roger
     at: [95, 562.5]
   - first_name: Jason
@@ -121,5 +128,7 @@ labels:
     at: [1432.5, 160]
   - first_name: Scott
     at: [840, 150]
+  - first_name: DT
+    at: [1030, 150]
   - first_name: Matt
     at: [1247.5, 102.5]

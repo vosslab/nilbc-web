@@ -38,9 +38,9 @@ The main routes in the plan add up to about 160 feet of track.
 
 ### Members on the display plan
 
-Anna, Derek, Jason, Jim, Lisa, Mark, Matt, Michael, Neil, Roger, Scott.
+Adam (Castle Collab), Anna, Derek, DT, Jason, Jim, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Scott.
 
-<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-01-morton_arboretum/layout.svg). Builder areas: Michael, Roger, Jason, Jim, Neil, Roger, Lisa, Derek, Mark, Mark, Anna, Scott, Matt. -->
+<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-01-morton_arboretum/layout.svg). Builder areas: Michael, Adam, Derek, Kerry, Roger, Jason, Jim, Neil, Roger, Lisa, Derek, Mark, Mark, Anna, Scott, DT, Matt. -->
 
 <!-- END GENERATED: show-layout -->
 

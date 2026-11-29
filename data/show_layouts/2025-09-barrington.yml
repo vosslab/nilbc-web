@@ -76,4 +76,3 @@ labels:
   - {first_name: Rob, at: [-400, 73.6]}
   - {first_name: Derek, at: [-400, 224]}
   - {first_name: Adam, at: [-400, 425.6]}
-  - {first_name: Adam, at: [-224, 697.6], leader: [-320, 704]}

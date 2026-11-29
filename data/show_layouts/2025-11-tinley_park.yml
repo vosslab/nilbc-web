@@ -118,8 +118,13 @@ routes:
 labels:
   - {first_name: Mark, at: [430, -54]}
   - {first_name: Kerry, at: [-42, 340], leader: [80, 345]}
+  - {first_name: Stash, at: [-42, 820], leader: [80, 820]}
   - {first_name: Susan, at: [177, 1455]}
   - {first_name: Scott, at: [515, 1455]}
+  - {first_name: Roger, at: [758, 360], leader: [660, 360]}
+  - {first_name: Tyler, at: [758, 860], leader: [660, 860]}
+  - {first_name: Derek, at: [758, 1015], leader: [660, 1015]}
+  - {first_name: Matt, at: [758, 1170], leader: [660, 1170]}
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [215, 1369, 116, 39]

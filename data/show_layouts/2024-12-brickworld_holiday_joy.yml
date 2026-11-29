@@ -213,6 +213,8 @@ bridges:
 labels:
   - first_name: Lisa
     at: [1218, 78]
+  - first_name: DT
+    at: [1389, 115]
   - first_name: Steve
     at: [1618, 126]
   - first_name: Jason
@@ -233,5 +235,15 @@ labels:
     at: [1206, 996]
   - first_name: Matt
     at: [194, 222]
+    exhibit: Matrix LUG
   - first_name: Roger
     at: [514, 672]
+    exhibit: Matrix LUG
+exhibitors:
+  - {first_name: Adam, exhibit: Castle Collab}
+  - {first_name: Steve, exhibit: Castle Collab}
+  - {first_name: Kerry, exhibit: Castle Collab}
+  - {first_name: Roger, exhibit: Castle Collab}
+  - {first_name: Derek, exhibit: Castle Collab}
+  - {first_name: Michael, exhibit: Castle Collab}
+  - {first_name: Jim, exhibit: City of Lights}

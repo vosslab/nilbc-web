@@ -35,6 +35,28 @@ class Label:
 	first_name: str
 	at: Point
 	leader: Point | None
+	exhibit: str | None = None
+
+
+@dataclasses.dataclass(frozen=True)
+class Exhibitor:
+	"""A public exhibit credit that intentionally has no location on the plan."""
+	first_name: str
+	exhibit: str
+
+
+def member_roster(credits: tuple[Label | Exhibitor, ...]) -> str:
+	"""Format alphabetized public member credits with source-order exhibits."""
+	exhibits_by_member: dict[str, list[str]] = {}
+	for credit in credits:
+		exhibits_by_member.setdefault(credit.first_name, [])
+		exhibit = getattr(credit, "exhibit", None)
+		if exhibit and exhibit not in exhibits_by_member[credit.first_name]:
+			exhibits_by_member[credit.first_name].append(exhibit)
+	return ", ".join(
+		f"{name} ({', '.join(exhibits_by_member[name])})" if exhibits_by_member[name] else name
+		for name in sorted(exhibits_by_member, key=str.casefold)
+	)
 
 
 @dataclasses.dataclass(frozen=True)
@@ -53,14 +75,17 @@ class Layout:
 	routes: tuple[Route, ...]
 	labels: tuple[Label, ...]
 	bridges: tuple[Bridge, ...]
+	exhibitors: tuple[Exhibitor, ...] = ()
 
 
-ROOT_FIELDS = {"title", "description", "revision", "schematic", "tables", "routes", "labels", "bridges"}
+ROOT_FIELDS = {"title", "description", "revision", "schematic", "tables", "routes", "labels", "bridges", "exhibitors"}
 ROUTE_FIELDS = {"id", "points", "start", "segments", "closed"}
 SEGMENT_FIELDS = {"part", "count", "entry", "trace"}
-LABEL_FIELDS = {"first_name", "at", "leader"}
+LABEL_FIELDS = {"first_name", "at", "leader", "exhibit"}
+EXHIBITOR_FIELDS = {"first_name", "exhibit"}
 BRIDGE_FIELDS = {"routes", "deck"}
 FIRST_NAME = re.compile(r"[A-Za-z]+(?:[-'][A-Za-z]+)*\Z")
+EXHIBIT = re.compile(r"[A-Za-z0-9][A-Za-z0-9 &'()-]*\Z")
 ROUTE_ID = re.compile(r"[a-z][a-z0-9_-]*\Z")
 
 
@@ -87,6 +112,22 @@ def _text(path: pathlib.Path, value: object, name: str) -> str:
 	if any(ord(character) < 32 or ord(character) > 126 for character in value):
 		raise _error(path, f"{name} must use printable ASCII")
 	return value
+
+
+def _first_name(path: pathlib.Path, value: object, name: str) -> str:
+	"""Return one public-facing first name."""
+	result = _text(path, value, name)
+	if not FIRST_NAME.fullmatch(result):
+		raise _error(path, f"{name} must be one public first name")
+	return result
+
+
+def _exhibit(path: pathlib.Path, value: object, name: str) -> str:
+	"""Return a safe public exhibit title."""
+	result = _text(path, value, name)
+	if not EXHIBIT.fullmatch(result):
+		raise _error(path, f"{name} must be a public display name")
+	return result
 
 
 def _number(path: pathlib.Path, value: object, name: str) -> float:
@@ -211,11 +252,23 @@ def load_layout(path: pathlib.Path) -> Layout:
 		_fields(path, label, LABEL_FIELDS, f"labels[{index}]")
 		if "first_name" not in label or "at" not in label:
 			raise _error(path, f"labels[{index}] needs first_name and at")
-		name = _text(path, label["first_name"], f"labels[{index}].first_name")
-		if not FIRST_NAME.fullmatch(name):
-			raise _error(path, f"labels[{index}].first_name must be one public first name")
+		name = _first_name(path, label["first_name"], f"labels[{index}].first_name")
 		leader = _point(path, label["leader"], f"labels[{index}].leader") if "leader" in label else None
-		labels.append(Label(name, _point(path, label["at"], f"labels[{index}].at"), leader))
+		exhibit = _exhibit(path, label["exhibit"], f"labels[{index}].exhibit") if "exhibit" in label else None
+		labels.append(Label(name, _point(path, label["at"], f"labels[{index}].at"), leader, exhibit))
+	exhibitors_value = data.get("exhibitors", [])
+	if not isinstance(exhibitors_value, list):
+		raise _error(path, "exhibitors must be a list")
+	exhibitors: list[Exhibitor] = []
+	for index, value in enumerate(exhibitors_value):
+		exhibitor = _mapping(path, value, f"exhibitors[{index}]")
+		_fields(path, exhibitor, EXHIBITOR_FIELDS, f"exhibitors[{index}]")
+		if "first_name" not in exhibitor or "exhibit" not in exhibitor:
+			raise _error(path, f"exhibitors[{index}] needs first_name and exhibit")
+		exhibitors.append(Exhibitor(
+			_first_name(path, exhibitor["first_name"], f"exhibitors[{index}].first_name"),
+			_exhibit(path, exhibitor["exhibit"], f"exhibitors[{index}].exhibit"),
+		))
 	bridges_value = data.get("bridges", [])
 	if not isinstance(bridges_value, list):
 		raise _error(path, "bridges must be a list")
@@ -243,4 +296,5 @@ def load_layout(path: pathlib.Path) -> Layout:
 		routes,
 		tuple(labels),
 		tuple(bridges),
+		tuple(exhibitors),
 	)

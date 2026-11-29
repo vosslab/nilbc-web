@@ -8,7 +8,7 @@ import xml.etree.ElementTree as element_tree
 import pytest
 import shapely
 
-from show_layouts.model import load_layout
+from show_layouts.model import load_layout, member_roster
 from show_layouts.support import route_centerlines
 from show_layouts.svg import render_svg
 from show_layouts.track import Piece, Trace, build_route, load_planner_assets
@@ -302,6 +302,33 @@ def test_public_input_rejects_private_fields_and_unsafe_builder_names(tmp_path: 
 	))
 	with pytest.raises(ValueError, match="public first name"):
 		load_layout(unsafe_name)
+	unsafe_exhibit = _layout_file(tmp_path, _yaml(
+		"title: Public", "description: Public plan", "revision: A", "tables: [[0, 0, 64, 64]]",
+		"routes: [{id: mainline, points: [[0, 0], [20, 0]]}]",
+		"labels: [{first_name: Alex, exhibit: '<script>', at: [1, 1]}]",
+	))
+	with pytest.raises(ValueError, match="public display name"):
+		load_layout(unsafe_exhibit)
+
+
+def test_public_exhibits_decorate_deduplicated_member_list_not_svg_labels(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Public", "description: Public plan", "revision: A", "tables: [[0, 0, 64, 64]]",
+		"routes: [{id: mainline, points: [[8, 32], [56, 32]]}]",
+		"labels: [{first_name: Adam, exhibit: Castle Collab, at: [1, 1]},",
+		"{first_name: Adam, exhibit: Castle Collab, at: [2, 1]},",
+		"{first_name: Adam, exhibit: Train Yard, at: [3, 1]}, {first_name: Kerry, at: [4, 1]}]",
+		"exhibitors: [{first_name: Adam, exhibit: Castle Collab},",
+		"{first_name: Adam, exhibit: City of Lights}, {first_name: Kerry, exhibit: Garden Railway}]",
+	)))
+	assert member_roster((*layout.labels, *layout.exhibitors)) == (
+		"Adam (Castle Collab, Train Yard, City of Lights), Kerry (Garden Railway)"
+	)
+	assert len(layout.labels) == 4
+	assert [(exhibitor.first_name, exhibitor.exhibit) for exhibitor in layout.exhibitors] == [
+		("Adam", "Castle Collab"), ("Adam", "City of Lights"), ("Kerry", "Garden Railway"),
+	]
+	assert "Castle Collab" not in render_svg(layout, ASSETS).svg
 
 
 def test_svg_escapes_public_text_and_is_reproducible(tmp_path: pathlib.Path) -> None:

@@ -34,13 +34,13 @@ The main routes in the plan add up to about 140 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two railway routes follow the display perimeter, crossing narrow spans between table sections.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="372" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
+[![Two railway routes follow the display perimeter, crossing narrow spans between table sections.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="397" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
 
 ### Members on the display plan
 
-Kerry, Mark, Scott, Susan.
+Derek, Kerry, Mark, Matt, Roger, Scott, Stash, Susan, Tyler.
 
-<!-- Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2025-11-tinley_park/layout.svg). Builder areas: Mark, Kerry, Susan, Scott. -->
+<!-- Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2025-11-tinley_park/layout.svg). Builder areas: Mark, Kerry, Stash, Susan, Scott, Roger, Tyler, Derek, Matt. -->
 
 <!-- END GENERATED: show-layout -->
 

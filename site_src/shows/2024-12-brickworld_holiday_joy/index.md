@@ -40,9 +40,9 @@ The main routes in the plan add up to about 250 feet of track.
 
 ### Members on the display plan
 
-Anna, Eric, Jason, Kevin, Lisa, Mark, Matt, Mike, Neil, Roger, Scott, Steve.
+Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of Lights), Kerry (Castle Collab), Kevin, Lisa, Mark, Matt (Matrix LUG), Michael (Castle Collab), Mike, Neil, Roger (Matrix LUG, Castle Collab), Scott, Steve (Castle Collab).
 
-<!-- Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Lisa, Steve, Jason, Anna, Neil, Eric, Mark, Scott, Kevin, Mike, Matt, Roger. -->
+<!-- Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Lisa, DT, Steve, Jason, Anna, Neil, Eric, Mark, Scott, Kevin, Mike, Matt, Roger. -->
 
 <!-- END GENERATED: show-layout -->
 

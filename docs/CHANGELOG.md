@@ -2,13 +2,17 @@
 
 ### Additions and New Features
 
+- Add private, per-show mainline footage records derived from Roger Snow's final module assignments.
+  Restore first names omitted from the public plans, credit exhibits such as Castle Collab,
+  and record shared bridge spans separately from member footage.
 - Add venue boxes to show pages with a compact Chicagoland map and Google Maps directions
   where the show location is known.
 - Add [SCREENSHOTS.md](SCREENSHOTS.md) with desktop and phone views of the club website.
   Refresh the README preview and document how to recapture the collection.
 - Migrate the public WordPress content, display standards, club downloads, and archive
   references to the MkDocs site. Link club pages and files to their local replacements.
-- Add a reproducible Brick Track Planner-backed generator for public show display diagrams.
+- Document LLM-supervised interpretation and independent visual review of Roger's PDFs.
+  The Brick Track Planner-backed generator renders the reviewed YAML into public show diagrams.
 - Add the club's show rules sign to the visitor guide alongside the written rules.
 - Add 23 SVG display plans to their show pages using Roger Snow's final drawing revisions.
 - Add reusable, credited venue exterior photos for matching future and sparse show pages. Crop

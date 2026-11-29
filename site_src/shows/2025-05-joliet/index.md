@@ -80,9 +80,9 @@ The main routes in the plan add up to about 150 feet of track.
 
 ### Members on the display plan
 
-Anna, Derek, Jason, Mark, Matt, Neil, Roger, Steve, Susan.
+Anna, Derek, DT, Jason, Mark, Matt, Neil, Roger, Steve, Susan.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-05-joliet/layout.svg). Builder areas: Neil, Susan, Roger, Mark, Mark, Jason, Anna, Matt, Derek, Steve. -->
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-05-joliet/layout.svg). Builder areas: Neil, Susan, Roger, Mark, Mark, Jason, Anna, Matt, Derek, DT, Steve. -->
 
 <!-- END GENERATED: show-layout -->
 

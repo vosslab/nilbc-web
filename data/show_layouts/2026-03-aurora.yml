@@ -194,6 +194,8 @@ labels:
   - {first_name: Anna, at: [278, 429]}
   - {first_name: Tyler, at: [602, 429]}
   - {first_name: Roger, at: [1035, 414]}
+  - {first_name: Mark, at: [1696, 413]}
+  - {first_name: Mark, at: [1888, 270]}
   - {first_name: Michael, at: [2019, 413]}
   - {first_name: Neil, at: [2279, 413]}
   - {first_name: Susan, at: [2584, 400]}

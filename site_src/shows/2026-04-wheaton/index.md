@@ -39,9 +39,9 @@ The main routes in the plan add up to about 190 feet of track.
 
 ### Members on the display plan
 
-Anna, Jason, Mark, Matt, Neil, Roger.
+Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg). Builder areas: Jason, Neil, Anna, Matt, Mark, Roger. -->
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg). Builder areas: Kerry, Derek, Jason, Neil, Anna, Matt, Mark, Mark, Roger. -->
 
 <!-- END GENERATED: show-layout -->
 

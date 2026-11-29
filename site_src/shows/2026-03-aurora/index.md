@@ -38,9 +38,9 @@ The main routes in the plan add up to about 300 feet of track.
 
 ### Members on the display plan
 
-Anna, Derek, Jason, Matt, Michael, Neil, Roger, Scott, Susan, Tyler.
+Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott, Susan, Tyler.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-03-aurora/layout.svg). Builder areas: Jason, Anna, Tyler, Roger, Michael, Neil, Susan, Matt, Derek, Scott. -->
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-03-aurora/layout.svg). Builder areas: Jason, Anna, Tyler, Roger, Mark, Mark, Michael, Neil, Susan, Matt, Derek, Scott. -->
 
 <!-- END GENERATED: show-layout -->
 

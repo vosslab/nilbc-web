@@ -87,13 +87,13 @@ The main routes in the plan add up to about 190 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around an open rectangular display with a stepped lower return.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="370" loading="lazy" }](../../assets/images/shows/2024-03-mount_prospect/layout.svg)
+[![Two tracks loop around an open rectangular display with a stepped lower return.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="364" loading="lazy" }](../../assets/images/shows/2024-03-mount_prospect/layout.svg)
 
 ### Members on the display plan
 
-Kerry, Lisa, Michael, Roger, Steve.
+Andrew, Derek, Eric, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2024-03-mount_prospect/layout.svg). Builder areas: Steve, Kerry, Lisa, Michael, Roger. -->
+<!-- Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2024-03-mount_prospect/layout.svg). Builder areas: Steve, Kerry, Lisa, Michael, Roger, Neil, Matt, Derek, Andrew, Eric, Mark, Stash, Michael. -->
 
 <!-- END GENERATED: show-layout -->
 

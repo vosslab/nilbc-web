@@ -23,7 +23,8 @@ def replace_region(markdown: str, name: str, content: str) -> str:
 def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
 	"""Return the public embed for one generated display plan."""
 	labels = getattr(layout, "labels", ())
-	names = [label.first_name for label in labels]
+	exhibitors = getattr(layout, "exhibitors", ())
+	credits = (*labels, *exhibitors)
 	description = getattr(layout, "description")
 	revision = html.escape(getattr(layout, "revision"), quote=False)
 	width = getattr(rendered, "width")
@@ -31,9 +32,11 @@ def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
 	path = f"../../assets/images/shows/{show_id}/layout.svg"
 	image = f"[![{description}]({path}){{ width=\"{width}\" height=\"{height}\" loading=\"lazy\" }}]({path})"
 	note = f"Simplified from Roger Snow's final drawing (revision {revision}). [Open full-size plan]({path})."
-	if names:
-		note += f" Builder areas: {', '.join(names)}."
-		members = ", ".join(sorted(set(names), key=str.casefold))
+	if labels:
+		note += f" Builder areas: {', '.join(label.first_name for label in labels)}."
+	if credits:
+		import show_layouts.model
+		members = show_layouts.model.member_roster(credits)
 		image += f"\n\n### Members on the display plan\n\n{members}."
 	return f"{image}\n\n<!-- {note} -->"
 

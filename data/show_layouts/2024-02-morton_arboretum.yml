@@ -60,6 +60,18 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [288, 0, 96, 32]
 labels:
+  - first_name: Kevin
+    at: [144, 96]
+  - first_name: Mark
+    at: [544, 80]
+  - first_name: Matt
+    at: [704, 80]
+  - first_name: Jim
+    at: [1088, 80]
+  - first_name: Steve
+    at: [1276, 248]
+  - first_name: Scott
+    at: [1264, 448]
   - first_name: Roger
     at: [134.4, 419.2]
   - first_name: Andrew

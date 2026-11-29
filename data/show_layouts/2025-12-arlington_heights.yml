@@ -136,14 +136,21 @@ routes:
       - [158, 23]
       - [802, 23]
 labels:
-  - {first_name: Roger, at: [450, -46]}
+  - {first_name: Roger, at: [450, -46], exhibit: White Castle}
+  - {first_name: Jason, at: [-62, 144], leader: [96, 144]}
+  - {first_name: Matt, at: [-62, 488], leader: [96, 488]}
+  - {first_name: Joellen, at: [-62, 760], leader: [96, 760]}
+  - {first_name: Scott, at: [-62, 1050], leader: [96, 1050]}
   - {first_name: Eric, at: [350, 1295]}
   - {first_name: Susan, at: [676, 1295]}
   - {first_name: Mark, at: [844, 1295]}
-  - {first_name: Steve, at: [1516, 337]}
-  - {first_name: Kerry, at: [1516, 465]}
-  - {first_name: Derek, at: [1516, 593]}
-  - {first_name: Stash, at: [1516, 748]}
+  - {first_name: Neil, at: [666, 385], leader: [832, 385]}
+  - {first_name: DT, at: [666, 760], leader: [832, 760]}
+  - {first_name: Roger, at: [1360, 225]}
+  - {first_name: Steve, at: [1516, 337], leader: [1424, 377]}
+  - {first_name: Kerry, at: [1516, 465], leader: [1424, 449]}
+  - {first_name: Derek, at: [1516, 593], leader: [1424, 545]}
+  - {first_name: Stash, at: [1516, 748], leader: [1424, 737]}
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [470, 1207, 148, 41]

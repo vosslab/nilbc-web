@@ -307,11 +307,12 @@ responsive image sizes that fit the content column.
 
 ### Layout diagrams
 
-Display plans are generated from public-safe YAML in
-`data/show_layouts/<event-id>.yml`. The checked-in SVG is an output. Its compact schematic track,
-rails, ties, and baseplate pattern come from the local Brick Track Planner export. Refresh that
-bundle only when the planner changes. By default, the command uses the sibling
-`../brick-track-planner` checkout:
+Each new or revised Roger Snow PDF needs an LLM to read the drawing and interpret it.
+The LLM records that interpretation in `data/show_layouts/<event-id>.yml`. Rendering that
+reviewed YAML with the same Brick Track Planner asset bundle produces the same site SVG.
+The planner supplies track geometry, rails, ties, and the baseplate pattern. Refresh the
+bundle when the planner changes. The export command uses the sibling `../brick-track-planner`
+checkout by default.
 
 ```sh
 node devel/export_planner_layout_assets.mjs
@@ -322,6 +323,12 @@ node devel/export_planner_layout_assets.mjs --planner /path/to/brick-track-plann
 For a new drawing, select Roger's highest revision letter for the exact event. Use the most recent
 upload if he posted the same letter more than once. Keep the PDF filename, upload metadata,
 calibration image, source links, and any uncertain interpretation in ignored local storage.
+
+Use Poppler to give the LLM two views of the source. `pdftotext -layout "$pdf" -` helps locate
+names and dimensions. `pdftoppm -f 1 -l 1 -singlefile -r 200 -png "$pdf" "$work/page-1"`
+renders page one for visual inspection. Set `pdf` to the selected file and `work` to a private
+scratch directory. Inspect every sheet and zoom in on rotated captions, colored marks, and
+detached displays. Keep any retained review images in WebP format.
 
 Register Roger's Modules and Tables views to the same scale, origin, and orientation. Use a full
 baseplate or printed 10-inch grid for scale and match shared corners or dimensions to check the
@@ -396,12 +403,60 @@ show page before generation:
 <!-- END GENERATED: show-layout -->
 ```
 
-After the generator passes its track support check, compare the full-size SVG with the aligned
-source views. Confirm that the table edges, continuous routes, and any bridge match the source.
+After the generator passes its track support check, have a second LLM read the original PDF
+independently and compare it with the full-size SVG and the show-page credits. Follow each loop
+through its turns and bridges, and match each named module or exhibit to its credit. A supported
+route can still be the wrong route, and an omitted island can pass every geometry check. Resolve
+discrepancies against the drawing, correct the YAML, regenerate, and compare again. Keep any
+attribution the source leaves unclear in the private review notes.
 Open the built page at phone and desktop widths and check that the tables, routes, deck, baseplates,
 and labels remain legible. Omit doubtful builder labels. Use an installed view or report for
 claims about the installed display. When a plan-based main-track estimate is available, state the
 rounded feet beside the plan.
+
+### Measure each member's mainline
+
+For the club's footage records, use the final drawing as the displayed arrangement. Read the
+**Modules** panel for every assignment, including detached islands and collaborations. A name on
+the **Tables** panel can identify the table's owner. Keep the spelling and initials that distinguish
+members. Record a joint assignment together when the drawing gives no individual split.
+Read any red table marks against the table boundaries, module caption, and drawn track. At
+Brickworld Chicago, a single marked table can sit inside a larger named module carrying mainline.
+
+Keep one private file at `LOCAL_ONLY/member_track/assignments/<event-id>.yml`. Record the
+`revision`, the PDF `source` relative to `LOCAL_ONLY/niltc-roger-snow-layouts/`, and a `members`
+mapping. Each entry has `areas` in the same stud coordinates as the layout YAML. For example,
+`Alex: {areas: [[128, 0, 192, 128]]}` describes a 60-by-40-inch module. Polygons work for angled
+tables. Follow printed module boundaries even where they bisect a table. When someone builds
+two distinct displays, keep one member entry and use a `displays` mapping from each display's
+name to its list of areas. A shared show can select the club's closed `routes` by ID.
+
+Credit each exhibitor, including people on detached islands. Set `exhibit: Castle Collab`
+when the collaboration credit is confirmed. The report prints the exhibit beside any mainline
+footage and leaves footage blank for exhibit-only entries. A labeled island footprint alone
+establishes an island display. Use a specific build title when the drawing or a participant
+identifies it. Mark an unclear track assignment `status: unresolved` and explain it in `note`.
+For a household identified only by surname, record the group privately with `public_name: null`
+and an explanatory note. An ordinary verified first name belongs on the public diagram whether
+that member contributed track or an exhibit. Public label entries can include a confirmed
+`exhibit` to credit the collaboration on the show page. When a separate exhibit sits outside
+the diagram, list its contributors in the public layout's `exhibitors` section using
+`{first_name: Alex, exhibit: Castle Collab}`. This adds a page credit without a map pin.
+
+Have the reviewing LLM transcribe the final PDF roster, including freestanding displays and text outside
+the table outlines. Save the selected PDF's relative `source` path and independent `members` list in
+`LOCAL_ONLY/member_track/pdf_rosters.yml`. Record original captions, shared identities, and
+exclusions there when they need explanation. The report compares this list with the assignments,
+then checks the public diagram for each publishable first name. If a name differs, return to the
+final drawing to reconcile it before regenerating.
+
+Run `source source_me.sh && python3 devel/member_track.py` to regenerate `member_footage.csv`
+and `show_totals.csv` under `LOCAL_ONLY/member_track/`. The report measures each closed running
+line through each member's area, including the actual path around a curve. A double-track
+straight contributes twice its length. The show total includes shared bridge gaps and unassigned
+track. Yards and sidings are outside this tally. The drawing scale is 32 studs per 10 inches.
+Footage is an estimate, rounded to tenths of a foot for the report.
+Keep the assignment files with the club's PDF archive when backing up the ledger.
 
 ## Update coverage and terms
 

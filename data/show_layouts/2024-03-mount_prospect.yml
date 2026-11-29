@@ -77,3 +77,27 @@ labels:
     leader: [940.8, 467.2]
   - first_name: Roger
     at: [1270.4, 147.2]
+  - first_name: Neil
+    at: [96, -54.4]
+    leader: [96, 92.8]
+  - first_name: Matt
+    at: [288, -54.4]
+    leader: [288, 92.8]
+  - first_name: Derek
+    at: [448, -54.4]
+    leader: [448, 92.8]
+  - first_name: Andrew
+    at: [560, -54.4]
+    leader: [560, 92.8]
+  - first_name: Eric
+    at: [704, -54.4]
+    leader: [704, 92.8]
+  - first_name: Mark
+    at: [-64, 352]
+    leader: [64, 352]
+  - first_name: Stash
+    at: [448, 646.4]
+    leader: [448, 480]
+  - first_name: Michael
+    at: [1433.6, 352]
+    leader: [1408, 352]

@@ -108,3 +108,20 @@ labels:
   - first_name: Mark
     at: [1868.8, 720]
     leader: [1875.2, 563.2]
+  - first_name: DT
+    at: [656, 672]
+    leader: [656, 544]
+  - first_name: Steve
+    at: [768, 672]
+    leader: [768, 544]
+  - first_name: Lisa
+    at: [896, 672]
+    leader: [896, 544]
+  - first_name: Michael
+    at: [1024, 544]
+  - first_name: Joel
+    at: [1152, 672]
+    leader: [1152, 544]
+  - first_name: Scott
+    at: [2272, 422.4]
+    leader: [2080, 422.4]

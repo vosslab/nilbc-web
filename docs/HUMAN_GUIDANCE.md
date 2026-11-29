@@ -16,5 +16,7 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Generate static lists from YAML to Markdown locally, then commit and push the generated files.
 - Keep date-dependent content such as the next show in the GitHub Actions build.
 - Keep individual show pages editable so their content can vary from show to show.
+- Use an LLM to supervise the conversion from Roger's PDF to the site SVG. The tools help the
+  LLM parse and interpret each drawing. The renderer reproduces the reviewed layout.
 - Use the hamburger menu for site navigation and breadcrumbs for orientation. Keep the header
   compact and let each audience choose its path from links on Home.

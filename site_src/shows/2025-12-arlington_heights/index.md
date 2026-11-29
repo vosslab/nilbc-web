@@ -34,13 +34,13 @@ The main routes in the plan add up to about 150 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two railway routes wrap the compact U-shaped display. A separate column of builder tables stands beside it.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="649" loading="lazy" }](../../assets/images/shows/2025-12-arlington_heights/layout.svg)
+[![Two railway routes wrap the compact U-shaped display. A separate column of builder tables stands beside it.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="585" loading="lazy" }](../../assets/images/shows/2025-12-arlington_heights/layout.svg)
 
 ### Members on the display plan
 
-Derek, Eric, Kerry, Mark, Roger, Stash, Steve, Susan.
+Derek, DT, Eric, Jason, Joellen, Kerry, Mark, Matt, Neil, Roger (White Castle), Scott, Stash, Steve, Susan.
 
-<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-12-arlington_heights/layout.svg). Builder areas: Roger, Eric, Susan, Mark, Steve, Kerry, Derek, Stash. -->
+<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-12-arlington_heights/layout.svg). Builder areas: Roger, Jason, Matt, Joellen, Scott, Eric, Susan, Mark, Neil, DT, Roger, Steve, Kerry, Derek, Stash. -->
 
 <!-- END GENERATED: show-layout -->
 

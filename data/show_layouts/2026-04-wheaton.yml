@@ -223,11 +223,14 @@ routes:
       - [403.8, 1517.3]
       - [388.6, 1515.9]
 labels:
+  - {first_name: Kerry, at: [448, 1326]}
+  - {first_name: Derek, at: [416, 1006]}
   - {first_name: Jason, at: [640, 731]}
   - {first_name: Neil, at: [797, 494], leader: [752, 455]}
   - {first_name: Anna, at: [708, 577], leader: [667, 550]}
   - {first_name: Matt, at: [970, 344]}
   - {first_name: Mark, at: [1144, 286]}
+  - {first_name: Mark, at: [1440, 128]}
   - {first_name: Roger, at: [582, 1694]}
 bridges:
   - routes: [curved-mainline, compact-return]

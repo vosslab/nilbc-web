@@ -38,9 +38,9 @@ The main routes in the plan add up to about 200 feet of track.
 
 ### Members on the display plan
 
-Andrew, Derek, Michael, Neil, Roger.
+Andrew, Derek, Jim, Kevin, Mark, Matt, Michael, Neil, Roger, Scott, Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2024-02-morton_arboretum/layout.svg). Builder areas: Roger, Andrew, Derek, Neil, Michael. -->
+<!-- Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2024-02-morton_arboretum/layout.svg). Builder areas: Kevin, Mark, Matt, Jim, Steve, Scott, Roger, Andrew, Derek, Neil, Michael. -->
 
 <!-- END GENERATED: show-layout -->
 

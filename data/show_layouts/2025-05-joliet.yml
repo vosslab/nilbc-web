@@ -122,5 +122,7 @@ labels:
     at: [1191, 348]
   - first_name: Derek
     at: [201, 75]
+  - first_name: DT
+    at: [333, 100]
   - first_name: Steve
     at: [594, 108]

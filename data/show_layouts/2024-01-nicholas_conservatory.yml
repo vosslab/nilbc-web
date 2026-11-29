@@ -107,3 +107,30 @@ labels:
   - first_name: Joel
     at: [1526.4, 675.2]
     leader: [1526.4, 489.6]
+  - first_name: Derek
+    at: [576, -110]
+    leader: [576, 92.8]
+  - first_name: Steve
+    at: [672, -54.4]
+    leader: [672, 92.8]
+  - first_name: DT
+    at: [752, -54.4]
+    leader: [752, 92.8]
+  - first_name: Kerry
+    at: [185.6, 640]
+    leader: [185.6, 448]
+  - first_name: Stash
+    at: [313.6, 640]
+    leader: [313.6, 448]
+  - first_name: Mark
+    at: [928, 294.4]
+    leader: [992, 294.4]
+  - first_name: Anna
+    at: [1520, -54.4]
+    leader: [1520, 60]
+  - first_name: Lisa
+    at: [1747.2, 294.4]
+    leader: [1680, 294.4]
+  - first_name: Roger
+    at: [1747.2, 560]
+    leader: [1680, 560]
