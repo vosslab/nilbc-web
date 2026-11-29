@@ -2,6 +2,8 @@
 
 ### Additions and New Features
 
+- Add [SCREENSHOTS.md](SCREENSHOTS.md) with desktop and phone views of the club website.
+  Refresh the README preview and document how to recapture the collection.
 - Migrate the public WordPress content, display standards, club downloads, and archive
   references to the MkDocs site. Link club pages and files to their local replacements.
 - Add the club's show rules sign to the visitor guide alongside the written rules.
@@ -32,6 +34,8 @@
 
 ### Behavior or Interface Changes
 
+- Archive the 2017 brick-built road-power guide and clarify that the club now runs
+  battery-powered trains and has retired its 9-volt track.
 - List ZIP search matches below the form, nearest first, with show links, dates, towns,
   and estimated distances.
 - Simplify public show editing: catalog inclusion approves publication, month-only dates use

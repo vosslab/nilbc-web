@@ -1,13 +1,13 @@
 ---
-description: Jim Pirzyk's Brickworld Chicago presentation and LEGO Digital Designer models for routing power through brick-built roads.
+description: Archive of Jim Pirzyk's 2017 Brickworld Chicago road-power presentation and LEGO Digital Designer models.
 ---
 
-# Power distribution through brick-built roads
+# Historic road-power project
 
-Jim Pirzyk presented this approach at [Brickworld Chicago in 2017](../shows/2017-06-brickworld/index.md).
-A road module can carry power to streetlights and other accessories in a brick-built city.
-The harness makes setup quick, keeps resistance low as more modules are added, and can be
-removed if a section needs repair.
+Jim Pirzyk presented this project at [Brickworld Chicago in 2017](../shows/2017-06-brickworld/index.md).
+His design carries power to streetlights and other accessories in a brick-built city.
+
+Today, the club runs trains on batteries and has retired its 9-volt track.
 
 ## Downloads
 

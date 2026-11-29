@@ -423,21 +423,10 @@ python3 -m pytest tests/
 Run `./run_playwright_tests.sh --build` when a browser-facing feature or layout changes. Install
 its dependencies with `npm install` and `npx playwright install chromium` when needed.
 
-## Refresh the README screenshot
+## Refresh the website screenshots
 
-Refresh the README screenshot when the homepage changes. Capture the local Pages preview started
-by `PORT=8123 ./run_web_server.sh` or use the live site URL after deployment. Use Playwright with
-Chromium installed and the `cwebp` command available.
-
-```bash
-npx playwright screenshot --color-scheme=light --viewport-size=1440,900 \
-  --wait-for-selector '.home-builds__photo img' \
-  http://localhost:8123/ /tmp/nilbc_homepage.png
-cwebp -q 90 /tmp/nilbc_homepage.png -o /tmp/nilbc_homepage.webp
-cp /tmp/nilbc_homepage.webp docs/screenshots/nilbc_homepage.webp
-```
-
-Review the image and its alt text together. Keep the public site link prominent in the README.
+Follow [SCREENSHOTS.md](SCREENSHOTS.md) to refresh the affected views after a design change.
+The README and screenshot collection share the homepage image.
 
 ## Publish to GitHub Pages
 

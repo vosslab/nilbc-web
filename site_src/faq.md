@@ -39,8 +39,8 @@ also spot official LEGO sets among the vehicles and trains. Explore [what member
 
 ## How are the trains powered?
 
-When the club started, LEGO's 9-volt trains drew power from metal rails. We now run battery-powered
-trains on track that uses the same gauge.
+When the club started, LEGO's 9-volt trains drew power from metal rails. Today, NILBC runs
+battery-powered trains. The club retired its 9-volt track and removed it from its inventory.
 
 On our standard double-track turns, the outside curve has a radius of 120 studs (R120) and the
 inside curve has a radius of 104 studs (R104). Those third-party curves are wider than LEGO's R40

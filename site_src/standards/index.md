@@ -19,15 +19,18 @@ dimensions and connection points with the show coordinator before you build.
 - [Plexiglas](plexiglas.md) gives the dimensions for clear barriers and their fit in the table trim.
 - [Skirting](skirting.md) explains how to remove and pack the cloth skirts at teardown.
 
-## Builds, trains, and roads
+## Builds and trains
 
 - [Themes](themes.md) explains how individual displays fit into the shared layout.
 - [Track specifications](track-specifications.md) covers mainline placement and curves.
 - [Train specifications](train-specifications.md) covers rolling stock and operation on the shared track.
 - [Collaborative castle display](../castle.md) explains how to contribute a compatible medieval module.
 - [Collaborative skyscraper display](skyscrapers.md) covers city blocks and street connections.
-- [Power distribution through brick-built roads](power-distribution-through-brick-built-roads.md)
-  includes Jim Pirzyk's presentation and downloadable model files.
+
+## From the archive
+
+- [Historic road-power project](power-distribution-through-brick-built-roads.md)
+  preserves Jim Pirzyk's 2017 presentation and model files for lighting brick-built streets.
 
 ## LEGO train references
 

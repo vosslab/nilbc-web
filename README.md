@@ -1,13 +1,17 @@
 # Northern Illinois Brick Club
 
-Find a LEGO show near you and see the trains, cities, and castles our members build together.
-Browse shows dating back to 2002, learn how to join, or invite us to your library or event.
+Find LEGO shows across northern Illinois and see the trains, cities, and castles our members
+build together. Browse shows dating back to 2002, learn how to join, or invite us to your library
+or event.
 
 **[Visit the Northern Illinois Brick Club website](https://vosslab.github.io/nilbc-web/)**
 
+## Screenshots
+
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Club homepage with Matchstick, the next public show, and a brick-built freight yard at Barrington Area Library.](docs/screenshots/nilbc_homepage.webp)
 <!-- screenshots:end -->
+
+See the full desktop and phone collection in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
 
 ## Explore the club
 
@@ -22,12 +26,22 @@ Browse shows dating back to 2002, learn how to join, or invite us to your librar
   make and exhibit with others.
 - [Bring a LEGO exhibit](https://vosslab.github.io/nilbc-web/book-us/) to a library, museum,
   convention, or community event.
-- [Read about the club](https://vosslab.github.io/nilbc-web/about/) and how it got started.
+- [Read about the club](https://vosslab.github.io/nilbc-web/about/) and how it got started, or browse
+  [press coverage](https://vosslab.github.io/nilbc-web/news/).
 
-## Update the website
+## Preview and update the site
 
-See [docs/SITE_MAINTENANCE.md](docs/SITE_MAINTENANCE.md) for editing shows, photos, and other content
-and previewing the changes locally.
+From the repository root, use Python 3.12 to install the site dependencies and start the Pages
+preview.
+
+```bash
+source source_me.sh
+python3 -m pip install -r pip_requirements.txt
+PORT=8123 ./run_web_server.sh
+```
+
+Open [the local homepage](http://localhost:8123/) and choose **Find a show** to check the upcoming
+list. For editing shows, photos, and other content, see [docs/SITE_MAINTENANCE.md](docs/SITE_MAINTENANCE.md).
 
 ## License
 
