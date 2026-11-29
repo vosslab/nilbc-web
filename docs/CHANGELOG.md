@@ -38,7 +38,10 @@
 
 ### Behavior or Interface Changes
 
-- Draw the 32-stud baseplate edges in light gray so the grid shows up at show-page sizes.
+- Remove optional member curves from the display plans and show both tracks at Wheaton's compact
+  return. Update Wheaton's planned track estimate to 190 feet. Double the size of the linked SVG
+  while preserving the show-page preview dimensions.
+- Draw the 32-stud baseplate edges with a translucent light gray hairline.
 - Turn portrait display plans clockwise for landscape viewing. Crop each SVG around the layout,
   upright builder names, and legend.
 - List members named on each display plan alphabetically, once per first name. Keep the drawing

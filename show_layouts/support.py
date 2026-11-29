@@ -63,11 +63,10 @@ def _footprint(
 	return footprint, round_strokes
 
 
-def _table_centerlines(
+def route_centerlines(
 	items: tuple[show_layouts.track.Piece | show_layouts.track.Trace, ...],
-	tables: shapely.Geometry,
 ) -> shapely.Geometry:
-	"""Find route centerline segments that approach a bridge from a table."""
+	"""Return the centerlines of the placed track pieces and traced spans in studs."""
 	centerlines = []
 	for item in items:
 		if isinstance(item, show_layouts.track.Trace):
@@ -80,7 +79,15 @@ def _table_centerlines(
 			for (lx, ly), (rx, ry) in zip(footprint[:len(footprint) // 2], reversed(footprint))
 		]
 		centerlines.append(midpoints)
-	on_tables = shapely.MultiLineString(centerlines).intersection(tables)
+	return shapely.MultiLineString(centerlines)
+
+
+def _table_centerlines(
+	items: tuple[show_layouts.track.Piece | show_layouts.track.Trace, ...],
+	tables: shapely.Geometry,
+) -> shapely.Geometry:
+	"""Find route centerline segments that approach a bridge from a table."""
+	on_tables = route_centerlines(items).intersection(tables)
 	# A single touching vertex does not provide an approach from the table.
 	segments = [part for part in shapely.get_parts(on_tables) if part.length > _DISTANCE_EPSILON]
 	supported = shapely.union_all(segments)

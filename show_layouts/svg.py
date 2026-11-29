@@ -16,11 +16,12 @@ import show_layouts.track
 
 
 LABEL_SIZE_PX = 15
+STANDALONE_SCALE = 2
 
 
 @dataclasses.dataclass(frozen=True)
 class RenderedLayout:
-	"""The standalone SVG and its intrinsic display size."""
+	"""The standalone SVG and the dimensions used to embed it on a show page."""
 
 	svg: str
 	width: int
@@ -370,7 +371,8 @@ def render_svg(
 .table-base {{ fill: #9daf91; }}
 .table-tint {{ fill: #b8c7ad; opacity: .44; }}
 .table-edge {{ fill: none; stroke: #42543e; stroke-width: 1.6; }}
-.plate-seam {{ fill: none; stroke: #dedede; stroke-width: .85px; vector-effect: non-scaling-stroke; }}
+.plate-seam {{ fill: none; stroke: #dedede; stroke-width: .5px; stroke-opacity: .65;
+	vector-effect: non-scaling-stroke; }}
 .display-table, .planner-track, .traced-track, .bridge {{ vector-effect: non-scaling-stroke; }}
 .planner-track, .traced-track {{
 	--track-bed: #889088; --track-rail: #1d2825; --track-tie: #e7e4cf;
@@ -399,7 +401,8 @@ def render_svg(
 	svg = (
 		'<?xml version="1.0" encoding="UTF-8"?>'
 		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{_number(left)} {_number(top)} '
-		f'{_number(content_width)} {_number(content_height)}" width="{width}" height="{height}" '
+		f'{_number(content_width)} {_number(content_height)}" '
+		f'width="{width * STANDALONE_SCALE}" height="{height * STANDALONE_SCALE}" '
 		'role="img" aria-labelledby="layout-title layout-description">'
 		f'<title id="layout-title">{title}</title>'
 		f'<desc id="layout-description">{description}</desc>'

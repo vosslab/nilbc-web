@@ -597,7 +597,7 @@ events:
   venue: wheaton_public_library
   start_date: '2026-04-11'
   end_date: '2026-04-12'
-  planned_main_track_feet: 160
+  planned_main_track_feet: 190
   layout_style: Linear with end loops
 - id: 2026-03-aurora
   venue: aurora_public_library_santori_branch

@@ -6,8 +6,10 @@ import re
 import xml.etree.ElementTree as element_tree
 
 import pytest
+import shapely
 
 from show_layouts.model import load_layout
+from show_layouts.support import route_centerlines
 from show_layouts.svg import render_svg
 from show_layouts.track import Piece, Trace, build_route, load_planner_assets
 
@@ -105,6 +107,27 @@ def test_explicit_closed_route_rejects_an_unclosed_piece_sequence(tmp_path: path
 		build_route(layout.routes[0], ASSETS)
 
 
+def test_public_sidings_connect_to_a_running_circuit() -> None:
+	for source in sorted((ROOT / "data/show_layouts").glob("*.yml")):
+		layout = load_layout(source)
+		if all(route.closed for route in layout.routes):
+			continue
+		running = []
+		sidings = {}
+		for route in layout.routes:
+			# Round away placement drift so adjacent pieces have a shared endpoint.
+			line = shapely.set_precision(route_centerlines(build_route(route, ASSETS)), 0.0001)
+			if route.closed:
+				running.append(line)
+			else:
+				sidings[route.id] = line
+		while sidings:
+			track = shapely.union_all(running)
+			joined = [key for key, line in sidings.items() if line.boundary.distance(track) <= 0.05]
+			assert joined, f"{source.stem}: trace the junctions or remove detached routes {list(sidings)}"
+			running.extend(sidings.pop(key) for key in joined)
+
+
 @pytest.mark.parametrize("route", [
 	"{id: mainline, points: [[24, 24], [24, 24]]}",
 	"{id: mainline, start: [24, 24, 0], segments: [{trace: [[24, 24]]}]}",
@@ -161,6 +184,9 @@ def test_tall_display_rotates_with_its_labels_and_crops_to_the_long_layout(tmp_p
 	plan = render_svg(layout, ASSETS)
 	root = element_tree.fromstring(plan.svg)  # nosec B314
 	assert plan.height < plan.width / 3
+	detail_width, detail_height = int(root.get("width")), int(root.get("height"))
+	assert detail_width > plan.width
+	assert detail_width * plan.height == detail_height * plan.width
 	footprint = root.find(".//{*}g[@id='display-tables']/..")
 	assert footprint.get("transform") == "rotate(90)"
 	label = root.find(".//{*}g[@class='builder-label']")

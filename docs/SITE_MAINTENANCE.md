@@ -336,6 +336,12 @@ Track Planner S16 straights and 11.25-degree R104 or R120 sections where they fi
 Trace the centerline where an exact part sequence would distort the source. Resolve any unclear
 table or bridge geometry against the source before publishing the plan.
 
+Roger sometimes draws optional curves inside a member's module to record what that builder can
+bring. Follow each running line through the neighboring modules before tracing it. Include a
+yard or siding where its track joins the layout. Leave unused curve options out of the SVG.
+If the layout tests flag a detached route, check its endpoints against the drawing. Trace the
+missing junction if the drawing shows one.
+
 The two tables in this example leave a 32-stud gap. The bridge overlaps each table by 8 studs
 and carries both routes.
 
@@ -379,9 +385,9 @@ source source_me.sh && python3 devel/generate_content.py --check
 ```
 
 The first command writes the SVG and the marked `show-layout` region in the matching show page.
-The diagram links to the full-size SVG. The page lists the first names on the plan alphabetically,
-once per name. The Markdown comment preserves the drawing credit, revision, and original area
-labels. The SVG also carries the credit in its metadata.
+The diagram links to a 1,440-pixel-wide SVG for closer inspection. The page lists the first names
+on the plan alphabetically, once per name. The Markdown comment preserves the drawing credit,
+revision, and original area labels. The SVG also carries the credit in its metadata.
 The second reports every stale generated layout and collection file. Add the marker pair to a new
 show page before generation:
 
