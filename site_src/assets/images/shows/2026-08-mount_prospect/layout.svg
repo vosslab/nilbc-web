@@ -3,7 +3,7 @@
 .table-base { fill: #9daf91; }
 .table-tint { fill: #b8c7ad; opacity: .44; }
 .table-edge { fill: none; stroke: #42543e; stroke-width: 1.6; }
-.plate-seam { fill: none; stroke: #dce8cc; stroke-width: .32; opacity: .58; }
+.plate-seam { fill: none; stroke: #dedede; stroke-width: .85px; vector-effect: non-scaling-stroke; }
 .display-table, .planner-track, .traced-track, .bridge { vector-effect: non-scaling-stroke; }
 .planner-track, .traced-track {
 	--track-bed: #889088; --track-rail: #1d2825; --track-tie: #e7e4cf;

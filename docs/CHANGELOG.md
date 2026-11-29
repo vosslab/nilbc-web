@@ -38,6 +38,7 @@
 
 ### Behavior or Interface Changes
 
+- Draw the 32-stud baseplate edges in light gray so the grid shows up at show-page sizes.
 - Turn portrait display plans clockwise for landscape viewing. Crop each SVG around the layout,
   upright builder names, and legend.
 - List members named on each display plan alphabetically, once per first name. Keep the drawing
