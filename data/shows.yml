@@ -36,7 +36,7 @@ venues:
     name: Joliet Public Library
     address: ''
     city: Joliet
-    state: ''
+    state: IL
     postal_code: ''
     type: library
     region: Will County
@@ -79,7 +79,7 @@ venues:
     name: Geneva Public Library
     address: ''
     city: Geneva
-    state: ''
+    state: IL
     postal_code: ''
     type: library
     region: Kane County
@@ -332,7 +332,7 @@ venues:
     name: Helen Plum Library - Lombard
     address: ''
     city: Lombard
-    state: ''
+    state: IL
     postal_code: ''
     type: library
     region: DuPage County
@@ -444,10 +444,16 @@ venues:
     region: Council Bluffs, IA
   schaumburg_location_pending:
     name: Schaumburg, IL
+    city: Schaumburg
+    state: IL
   aurora_location_pending:
     name: Aurora, IL
+    city: Aurora
+    state: IL
   tinley_park_location_pending:
     name: Tinley Park, IL
+    city: Tinley Park
+    state: IL
 events:
 - id: 2028-11-tinley_park
   name: Tinley Park show

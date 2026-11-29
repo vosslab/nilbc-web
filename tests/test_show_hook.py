@@ -27,6 +27,66 @@ def test_home_next_show_links_through_shows_directory(monkeypatch: object) -> No
 	assert 'href="shows/2026-12-glendale_heights/"' in html
 
 
+def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: object) -> None:
+	past_shows = [
+		make_show("recent", "Recent show", "library", {}, date(2026, 11, 15), date(2026, 11, 15), {}),
+		make_show("older", "Older show", "library", {}, date(2026, 10, 18), date(2026, 10, 18), {}),
+	]
+	media = {
+		show.id: {"images": [
+			{"path": "unmarked.webp", "alt": "A photo from the show", "width": 480, "height": 360},
+			{
+				"path": f"{show.id}.webp", "alt": f"A display at {show.name}", "width": 480, "height": 360,
+				"gallery": True,
+			},
+		]}
+		for show in past_shows
+	}
+	monkeypatch.setattr(shows, "show_media", lambda root: media)
+
+	first_week = shows._past_show_spotlight_html(past_shows, date(2026, 11, 30))
+	midweek = shows._past_show_spotlight_html(past_shows, date(2026, 12, 2))
+	next_week = shows._past_show_spotlight_html(past_shows, date(2026, 12, 7))
+
+	featured = []
+	for html in (first_week, midweek, next_week):
+		linked_shows = [show.id for show in past_shows if f'href="shows/{show.id}/"' in html]
+		assert len(linked_shows) == 1
+		assert len(re.findall(r"<img\b", html)) == 1
+		assert f'src="{linked_shows[0]}.webp"' in html
+		featured.append(linked_shows[0])
+	assert featured[0] == featured[1]
+	assert featured[0] != featured[2]
+
+
+def test_past_show_spotlight_keeps_browse_links_when_no_show_qualifies(monkeypatch: object) -> None:
+	entries = [
+		make_show("future", "Future show", "library", {}, date(2026, 12, 10), date(2026, 12, 10), {}),
+		make_show("closing", "Closing show", "library", {}, date(2026, 11, 29), date(2026, 11, 30), {}),
+		make_show(
+			"member-only", "Member-only show", "library", {}, date(2026, 11, 15), date(2026, 11, 15),
+			{"visitor_access": "members_only"},
+		),
+		make_show("unmarked", "Unmarked show", "library", {}, date(2026, 11, 8), date(2026, 11, 8), {}),
+	]
+	media = {
+		show.id: {"images": [{
+			"path": f"{show.id}.webp", "alt": f"A display at {show.name}", "width": 480, "height": 360,
+			"gallery": show.id != "unmarked",
+		}]}
+		for show in entries
+	}
+	monkeypatch.setattr(shows, "show_media", lambda root: media)
+
+	html = shows._past_show_spotlight_html(entries, date(2026, 12, 2))
+
+	assert 'href="shows/past-shows/"' in html
+	assert 'href="builds/"' in html
+	assert not re.search(r"<img\b", html)
+	assert all(f'href="shows/{show.id}/"' not in html for show in entries)
+	assert 'href="shows/closing/"' in shows._past_show_spotlight_html(entries, date(2026, 12, 7))
+
+
 def test_visit_groups_shows_in_date_order_and_marks_each_day(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 1))
 	entries = [
@@ -150,7 +210,7 @@ def test_archive_keeps_distinct_venue_and_recorded_statistics_with_the_show(monk
 	assert "170" not in reported_row
 
 
-def test_member_only_show_has_explicit_access_in_visit_and_stays_out_of_public_views(monkeypatch: object) -> None:
+def test_member_only_show_has_explicit_access_and_stays_out_of_next_public_show(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 	monkeypatch.setattr(shows, "venue_locations", lambda: {
 		"garden": {"coordinates": [41.1, -88.1]},
@@ -177,7 +237,7 @@ def test_member_only_show_has_explicit_access_in_visit_and_stays_out_of_public_v
 	assert visit_html.count('class="visit-month"') == 1
 	assert visit_html.count("show-calendar__day--show") == 4
 	assert 'class="show-card__access"><strong>Open only to host members with timed tickets.' in visit_html
-	assert 'data-show-id="member-display">' in visit_html
+	assert 'data-show-id="member-display" data-zip-eligible data-show-lat="41.1"' in visit_html
 	assert 'data-show-id="public-show" data-zip-eligible data-show-lat="41.2"' in visit_html
 
 
@@ -225,3 +285,46 @@ def test_show_source_remains_editable_while_breadcrumb_follows_the_date(monkeypa
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 14))
 	assert shows.on_page_markdown(markdown, page, None, None) == markdown
 	assert page.meta["breadcrumb_parent"] == "shows/past-shows.md"
+
+
+def test_show_page_sets_chronological_neighbors(monkeypatch: object) -> None:
+	newest = make_show(
+		"2027-01-newest", "Newest", "library", {"name": "Library"},
+		date(2027, 1, 10), date(2027, 1, 11), {},
+	)
+	middle = make_show(
+		"2026-12-middle", "Middle", "library", {"name": "Library"},
+		date(2026, 12, 12), date(2026, 12, 13), {},
+	)
+	oldest = make_show(
+		"2026-11-oldest", "Oldest", "library", {"name": "Library"},
+		date(2026, 11, 1), date(2026, 11, 30), {"month": "2026-11"},
+	)
+	monkeypatch.setattr(shows, "catalog", lambda: [newest, middle, oldest])
+	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 14))
+
+	def page_for(show: shows.Show) -> SimpleNamespace:
+		return SimpleNamespace(file=SimpleNamespace(src_uri=f"shows/{show.id}/index.md"), meta={})
+
+	middle_page = page_for(middle)
+	assert shows.on_page_markdown("# Middle", middle_page, None, None) == "# Middle"
+	assert middle_page.meta["show_previous"] == {
+		"url": "shows/2026-11-oldest/",
+		"name": "Oldest",
+		"month": "Nov 2026",
+	}
+	assert middle_page.meta["show_next"] == {
+		"url": "shows/2027-01-newest/",
+		"name": "Newest",
+		"month": "Jan 2027",
+	}
+
+	newest_page = page_for(newest)
+	shows.on_page_markdown("# Newest", newest_page, None, None)
+	assert newest_page.meta["show_previous"]["name"] == "Middle"
+	assert "show_next" not in newest_page.meta
+
+	oldest_page = page_for(oldest)
+	shows.on_page_markdown("# Oldest", oldest_page, None, None)
+	assert "show_previous" not in oldest_page.meta
+	assert oldest_page.meta["show_next"]["name"] == "Middle"

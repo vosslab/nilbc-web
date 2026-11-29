@@ -4,17 +4,12 @@ from html import escape
 import pathlib
 from urllib.parse import urlparse
 
-import yaml
-
-from site_hooks.shows import Show
+from site_hooks.shows import Show, show_media
 
 
 def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 	"""Read the photo catalog and validate its public assets before generation."""
-	with (root / "data" / "show_media.yml").open() as handle:
-		media = yaml.safe_load(handle) or {}
-	if not isinstance(media, dict):
-		raise ValueError("data/show_media.yml needs a mapping keyed by show id")
+	media = show_media(root)
 	image_root = root / "site_src" / "assets" / "images"
 	valid_ids = {show.id for show in shows}
 	venue_ids = {show.venue_id for show in shows}
@@ -23,7 +18,7 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 			if not asset.is_file():
 				continue
 			relative = asset.relative_to(image_root).parts
-			valid_shared_image = len(relative) == 2 and relative[0] in {"brand", "club", "standards"}
+			valid_shared_image = len(relative) == 2 and relative[0] in {"brand", "builders", "club", "standards"}
 			valid_layout = (
 				len(relative) == 3
 				and relative[0] == "shows"

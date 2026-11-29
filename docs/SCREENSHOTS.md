@@ -15,10 +15,11 @@ Select a screenshot to see it at full size.
 
 Matchstick greets visitors alongside the next public show. **Find a show** opens the schedule,
 and the homepage also has routes for joining, hosting, member resources, and press.
+The homepage spotlights a past show with a photo from the archive.
 [Open Home](https://vosslab.github.io/nilbc-web/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Club homepage with Matchstick, the next public show, and a photo of a brick-built freight yard.](screenshots/nilbc_homepage.webp)
+![Club homepage with Matchstick, the next public show, and brick-built animals from the Algonquin library show.](screenshots/nilbc_homepage.webp)
 <!-- screenshots:end -->
 
 ## Visit on a phone
@@ -53,12 +54,13 @@ library service areas, and Lake Michigan to help visitors get their bearings.
 
 ## A show page
 
-Every show has a page with its dates and venue. Archive pages add photos, track plans, and
-exhibit details where the club has them.
+Every show has a page with its dates and venue. The venue box gives visitors an address,
+directions, and a compact Chicagoland map where the club has location records. Archive pages
+add photos, track plans, and exhibit details where available.
 [Open the September 2025 Barrington show](https://vosslab.github.io/nilbc-web/shows/2025-09-barrington/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Barrington Area Library show dates, a brick-built riverside railway, and a plan of the display tables and two track loops.](screenshots/nilbc_show_detail.webp)
+![Barrington show page with a riverside railway photo, a library address and map pin, and a display plan.](screenshots/nilbc_show_detail.webp)
 <!-- screenshots:end -->
 
 ## For libraries and venues
@@ -97,11 +99,11 @@ In a second terminal, use the installed Playwright Chromium and `cwebp` to recap
     cp "$capture_dir/$slug.webp" "docs/screenshots/$slug.webp"
   }
 
-  capture nilbc_homepage '' '.home-builds__photo img'
+  capture nilbc_homepage '' '.home-spotlight > img'
   capture nilbc_visit_phone shows/ '#upcoming-shows-title' 390,844
   capture nilbc_past_shows shows/past-shows/ '.show-archive tbody tr'
   capture nilbc_library_map shows/library-map/ '.library-map__graphic svg'
-  capture nilbc_show_detail shows/2025-09-barrington/ 'img[src$="layout.svg"]'
+  capture nilbc_show_detail shows/2025-09-barrington/ 'img[src$="layout.svg"]' 1488,930
   capture nilbc_booking book-us/ '#room-and-loading-requirements'
 )
 ```

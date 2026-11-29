@@ -11,7 +11,7 @@ for the details and photos available for that event.
 | --- | --- | --- |
 | A show, venue, hours, or show statistics | [shows.yml](../data/shows.yml) and the show's Markdown | Listings and the individual show page |
 | An individual show's story or photos | `site_src/shows/<event-id>/index.md` and its show folder | That show's page |
-| Photos featured in the gallery | [show_media.yml](../data/show_media.yml) | Show gallery |
+| Photos featured in the gallery | [show_media.yml](../data/show_media.yml) | Show gallery and homepage spotlight |
 | A reusable venue exterior photo | [venue_photos.yml](../data/venue_photos.yml) and `site_src/assets/images/venues/` | Matching future or sparse show pages |
 | Public albums featured in the gallery | The event's `pictures` in [shows.yml](../data/shows.yml) | Show gallery |
 | A final display diagram | The show's `layout.svg` file and Markdown | That show's display plan |
@@ -19,7 +19,7 @@ for the details and photos available for that event.
 | A builder profile | [builder_profiles.yml](../data/builder_profiles.yml) | Builder profiles |
 | An AFOL word or definition | [glossary.yml](../data/glossary.yml) | AFOL glossary |
 | A regular public page | The matching file in [site_src](../site_src/) | Its published page |
-| A library host, town outline, or ZIP-search venue | The matching file in [data/locations](../data/locations/) | Library map, directory, and nearby-show results |
+| A venue address or location, library boundary, or town point | The matching file in [data/locations](../data/locations/) | Show venue boxes, library map, and nearby-show results |
 
 ## Generate collection pages locally
 
@@ -110,8 +110,9 @@ Every entry in `data/shows.yml` is approved for publication and the catalog has 
 Use `month: '2028-11'` when the days are unknown, or exact dates when the host has published them.
 The public schedule uses one chronology grouped by month, with compact calendars for exact dates
 and a members-only badge where applicable. Home features exact-date public shows; the ZIP finder
-includes located exact-date public shows. A month-only entry has no calendar. The homepage treats
-a show as current through its final day in America/Chicago. For members-only events, set
+includes nearby shows with exact dates and shows membership requirements on each result. A month-only
+entry has no calendar. The homepage treats a show as current through its final day in
+America/Chicago. For members-only events, set
 `visitor_access: members_only` and use `visitor_access_note` for eligibility and ticket details.
 
 Add `name` only when the event needs a title different from its venue. Use `notes` for a short
@@ -160,6 +161,7 @@ site_src/assets/
   fonts/atkinson/
   images/
     brand/                         logo and mascot
+    builders/                      photos sourced specifically for builder profiles
     club/                          club-wide images
     shows/
       <catalog-event-id>/
@@ -176,7 +178,9 @@ relative to `site_src/`, concise `alt` text, and the image's actual pixel `width
 Add a `caption`, a documented `credit`, and the original public gallery as `source_url` when
 available. Use thumbnails for the photo grid. When a thumbnail has a larger version, place both
 in the same show folder and set `full_path` to its larger file. Set `gallery: true` on one photo
-to feature it on the main Show gallery page.
+per show to feature it in the Show gallery. The homepage spotlight rotates among those photos
+from completed public shows. A new selection takes effect each Monday through the existing GitHub
+Pages builds.
 
 For a photo shared through Flickr's Embed feature, use the provided image and link back to the
 original Flickr photo or album. Give it a caption, photo credit, descriptive alt text, and
@@ -336,8 +340,13 @@ helps a new visitor understand the word. Keep published term names stable so lin
 
 For [Builder profiles](../site_src/builds/builder-profiles/index.md), update
 [builder_profiles.yml](../data/builder_profiles.yml). Keep the original credited name and date,
-write a short summary in your own words, and link to the original post and photos. Store source
-transcriptions and editorial notes in ignored local storage.
+write a short summary in your own words, and link to the original post and photos. For an image
+you can attribute and reuse, add a `photo` with its `path` relative to `site_src/`, actual `width`
+and `height`, `alt`, `caption`, and `credit`. Include the original photo's `source_url` and its
+`license` and `license_url` when applicable. Reuse a photo's existing site path or put a new
+photo in `assets/images/builders/`, named for the profile ID. Profiles with photos appear first.
+Run the collection generator to update the page. Store source transcriptions and editorial notes
+in ignored local storage.
 
 ## Edit public prose
 
@@ -361,9 +370,12 @@ The map draws a library appearance after its final public day.
 
 Put a verified venue address, coordinates, and source in
 [venue_locations.yml](../data/locations/venue_locations.yml). Coordinates are `[latitude,
-longitude]`. The show finder uses these coordinates for nearby upcoming public shows, and the map
-uses them for library-building pins and directions. A library without a verified location still
-appears in the directory with its municipality marker.
+longitude]`. Show pages use the same venue record for the mini map and Google Maps directions.
+The ZIP finder measures distances to those points, and the library map uses them for building pins.
+When the show venue is known only by town, set its `city` and `state` in the catalog.
+The box labels the pin as a town center when the town is on the map. Keep the
+historic address for an older show if a venue has moved, and use a town pin when the branch is
+uncertain.
 
 In [library_service_areas.json](../data/locations/library_service_areas.json), each service
 area lists matching catalog venue IDs in `venues`. Match the library operator rather than
@@ -374,10 +386,10 @@ keeps shapes intersecting the map frame, simplified at 0.001 degrees in WGS84. O
 keep interior rings and preserve the reviewed `venues` joins.
 [Boundary source layer](https://services.arcgis.com/R0IGaIgf2sox9aCY/ArcGIS/rest/services/IL_Boundary_Layers/FeatureServer/11)
 
-For ZIP search, look up the host address in the
-[Census Geocoder](https://geocoding.geo.census.gov/geocoder/) and add its verified result to
-[venue_locations.yml](../data/locations/venue_locations.yml). The schedule still displays a show
-when its distance is unavailable.
+For ZIP search, use the host's official map or look up the host address in the
+[Census Geocoder](https://geocoding.geo.census.gov/geocoder/). Add the verified point to
+[venue_locations.yml](../data/locations/venue_locations.yml). The full schedule includes shows
+whose distances are unavailable.
 
 The checked-in [zip_centroids.csv](../data/locations/zip_centroids.csv) comes from Census
 Gazetteer ZCTAs. To refresh it, export `GEOID`, `INTPTLAT`, and `INTPTLONG` as `zip,lat,lon` while

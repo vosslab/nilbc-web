@@ -31,15 +31,5 @@ description: Adult brick builders across northern Illinois, sharing trains, citi
     <a href="news/">Press &amp; coverage</a>
   </nav>
 
-  <section class="home-builds" aria-labelledby="home-builds-title">
-    <figure class="home-builds__photo">
-      <img src="assets/images/shows/2025-09-barrington/photos/barrington_yard_2025_thumb.webp" width="480" height="360" alt="A wide brick-built freight yard with trains, cranes, and containers at a club show.">
-      <figcaption>Freight yard at Barrington Area Library.</figcaption>
-    </figure>
-    <div class="home-builds__copy">
-      <h2 id="home-builds-title">What we build together</h2>
-      <p>Members bring their own trains, towns, and castles. We set them up together, so the display changes from show to show.</p>
-      <a class="home-button" href="builds/">Explore builds</a>
-    </div>
-  </section>
+<!-- past-show-spotlight -->
 </div>

@@ -7,6 +7,15 @@ description: Explore the trains, cities, castles, spacecraft, and characters tha
 
 Trains run through many of our displays. Members also bring cities, castles, spacecraft, and character builds. Each public show combines work from different builders.
 
+<aside class="matchstick-note" markdown="1">
+
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+
+**Matchstick**
+I go straight to the [castles](#castles). Show me a tower and I'll show you where a dragon would land.
+
+</aside>
+
 ## Trains and rail yards { #trains }
 
 Shared track lets locomotives and [rolling stock](../glossary/index.md#rolling-stock) travel through a changing landscape.

@@ -42,6 +42,16 @@
   source_url: https://www.facebook.com/NILTC/posts/pfbid0tyCoMmxZ2T5fZg57673kCPRRLVbgFuLWqe3t2sFsa8DrQzNEAmoqVyDqTqrL2QAtl
   summary: Matt shared the inspiration for Chateau Guillard and how its LEGO trees
     became a test for a future forest scene.
+  photo:
+    path: assets/images/builders/matt-delanoy.jpg
+    width: 1024
+    height: 662
+    alt: A gray LEGO castle with blue roofs and orange trees beside a moat.
+    caption: Château Guillard - South side
+    credit: Matt De Lanoy
+    source_url: https://www.flickr.com/photos/pepa_quin/51699768576/
+    license: CC BY-ND 2.0
+    license_url: https://creativecommons.org/licenses/by-nd/2.0/
   photo_urls:
   - https://www.facebook.com/photo/?fbid=4963462480385219&set=pcb.4963470287051105
   - https://www.facebook.com/photo/?fbid=4963463030385164&set=pcb.4963470287051105
@@ -63,6 +73,13 @@
   summary: Roger explained how he built the NeotroN Off World Mining Camp with climbing
     trains and black lights, and described then-planned revisions to his Sears / Willis
     Tower.
+  photo:
+    path: assets/images/standards/skyscrapers_display.webp
+    width: 600
+    height: 381
+    alt: A black LEGO skyscraper with twin antennas rises above a city display.
+    caption: Roger Snow's nine-foot Sears Tower in the club skyline.
+    credit: NILTC archive
   photo_urls:
   - https://www.facebook.com/photo/?fbid=5176849105713221&set=pcb.5176855992379199
   - https://www.facebook.com/photo/?fbid=5176849195713212&set=pcb.5176855992379199
@@ -137,6 +154,13 @@
   source_url: https://www.facebook.com/NILTC/posts/pfbid05tQUL4p19EqD2uw7oJYebdiMfMsNeqHUMRPciqJQGCtT8SApd99aVPuFTZSpyiLRl
   summary: JIM shared how the Eiffel Tower, Chicago's Prudential Building, and Illinois
     cornfields inspired his LEGO builds.
+  photo:
+    path: assets/images/shows/2016-06-brickworld/photos/paris_night.webp
+    width: 900
+    height: 600
+    alt: White lights outline a LEGO Eiffel Tower above a dark Paris street scene.
+    caption: The LEGO Eiffel Tower, lit by JIM at Brickworld Chicago 2016.
+    credit: Northern Illinois LEGO Train Club
   photo_urls:
   - https://www.facebook.com/photo/?fbid=5820458981352227&set=pcb.5820466394684819
   - https://www.facebook.com/photo/?fbid=5820459291352196&set=pcb.5820466394684819
@@ -206,6 +230,13 @@
   source_url: https://www.facebook.com/NILTC/posts/pfbid0cKnbNC6rEg6qV3xnraQbswmKpM4aKJFT5Fg6oXubQ4mKJsRmA7dh9T6zkfHD5u9nl
   summary: Chris talked about getting curves and small details right, from a car fender
     to a LEGO guitar, and previewed his narrow-gauge train layout then in progress.
+  photo:
+    path: assets/images/club/brick_guitar_exhibit.webp
+    width: 958
+    height: 701
+    alt: Three builders pose with brick-built guitars, with a white V-shaped guitar in the center.
+    caption: Chris Rozek's white Gibson Flying V is the center guitar.
+    credit: NILTC archive
   photo_urls:
   - https://www.facebook.com/photo/?fbid=519355367057582&set=pcb.519361490390303
   - https://www.facebook.com/photo/?fbid=519355453724240&set=pcb.519361490390303

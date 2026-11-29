@@ -6,9 +6,15 @@ description: Plan your visit and enjoy a Northern Illinois Brick Club show.
 
 # Visiting a show
 
-Follow a train around the layout, see what you can spot beside the tracks, and ask a builder about
-a model that catches your eye. Builders enjoy sharing techniques, favorite details, and stories
-about their projects.
+<aside class="matchstick-note" markdown="1">
+
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+
+**Matchstick**
+Pick a train to follow and see what you spot along the tracks. Find a tiny detail you like?
+Ask a builder how they made it!
+
+</aside>
 
 ## Before you go
 

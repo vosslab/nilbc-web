@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from calendar import monthrange
 from dataclasses import dataclass
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 from html import escape
 from pathlib import Path
 import re
@@ -89,6 +89,17 @@ def catalog() -> list[Show]:
 			Show(show_id, name, venue_id, venues[venue_id], date_ranges, event)
 		)
 	return sorted(shows, key=lambda show: (show.start, show.id), reverse=True)
+
+
+def show_media(root: Path) -> dict:
+	"""Read the checked-in photo catalog keyed by show ID."""
+	with (root / "data" / "show_media.yml").open(encoding="utf-8") as handle:
+		media = yaml.safe_load(handle)
+	if media is None:
+		media = {}
+	if not isinstance(media, dict):
+		raise ValueError("data/show_media.yml needs a mapping keyed by show id")
+	return media
 
 
 def _schedule_dates(event: dict, show_id: str) -> tuple[tuple[date, date], ...]:
@@ -184,7 +195,10 @@ def _ranges_label(
 def _venue_line(show: Show, include_name: bool = True) -> str:
 	venue = show.venue
 	name = venue.get("name", show.name) if include_name else ""
-	return ", ".join(value for value in (name, venue.get("city"), venue.get("state")) if value)
+	place = ", ".join(value for value in (venue.get("city"), venue.get("state")) if value)
+	if name and place and name != place:
+		return f"{name}, {place}"
+	return place or name
 
 
 def _link(show: Show, prefix: str = "") -> str:
@@ -223,6 +237,46 @@ def _next_show_html(shows: list[Show]) -> str:
 		f"<h2 id=\"next-show-title\">{_link(show, 'shows/')}</h2>"
 		f"<p><time datetime=\"{show.start.isoformat()}\">{escape(_label(show))}</time>{location}</p></section>"
 	)
+
+
+def _past_show_spotlight_html(shows: list[Show], today: date) -> str:
+	"""Feature one gallery photo from the public show archive for the week."""
+	# Freeze eligibility at Monday so a show ending midweek cannot change that week's photo.
+	monday = today - timedelta(days=today.weekday())
+	media = show_media(ROOT)
+	eligible = []
+	for show in shows:
+		if not (show.is_past(monday) and is_public(show)):
+			continue
+		images = media.get(show.id, {}).get("images", [])
+		photo = next((image for image in images if image.get("gallery")), None)
+		if photo is not None:
+			eligible.append((show, photo))
+	links = (
+		'<div class="home-spotlight__links"><a href="shows/past-shows/">All past shows</a> '
+		'<a href="builds/">Explore builds</a></div>'
+	)
+	if not eligible:
+		html = (
+			'<article class="home-spotlight home-spotlight--empty" aria-labelledby="past-show-spotlight-title">'
+			'<div class="home-spotlight__copy"><h2 id="past-show-spotlight-title">From past shows</h2>'
+			f'{links}</div></article>'
+		)
+		return html
+	week_index = (monday.toordinal() - 1) // 7
+	show, photo = eligible[week_index % len(eligible)]
+	caption = photo.get("caption")
+	caption_html = f'<p class="home-spotlight__caption">{escape(caption)}</p>' if caption else ""
+	html = (
+		'<article class="home-spotlight" aria-labelledby="past-show-spotlight-title">'
+		f'<img src="{escape(photo["path"])}" alt="{escape(photo["alt"])}" '
+		f'width="{photo["width"]:d}" height="{photo["height"]:d}" fetchpriority="high">'
+		'<div class="home-spotlight__copy"><p class="eyebrow">From past shows</p>'
+		f'<h2 id="past-show-spotlight-title">{_link(show, "shows/")}</h2>'
+		f'<p><time datetime="{show.start:%Y-%m}">{show.start:%B %Y}</time></p>'
+		f'{caption_html}{links}</div></article>'
+	)
+	return html
 
 
 def _next_month(month_start: date) -> date:
@@ -406,7 +460,7 @@ def _show_card(show: Show, locations: dict[str, dict]) -> str:
 	if not is_public(show):
 		note = show.data.get("visitor_access_note", "Open to members of the host venue only.")
 		note_html = f'<p class="show-card__access"><strong>{escape(str(note))}</strong></p>'
-	elif show.has_exact_dates:
+	if show.has_exact_dates:
 		zip_attrs = f' data-zip-eligible{_show_coordinates(show.venue_id, locations)}'
 	html = (
 		f'<article class="show-card" data-show-id="{escape(show.id)}"{zip_attrs}>'
@@ -512,20 +566,33 @@ def on_files(files: Files, config: MkDocsConfig) -> Files:
 
 
 def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Files) -> str:
-	"""Render time-sensitive listings and assign the current show breadcrumb."""
+	"""Render time-sensitive listings and set navigation for each show page."""
 	if re.fullmatch(r"shows/[a-z0-9][a-z0-9_-]*/index\.md", page.file.src_uri):
 		show_id = page.file.src_uri.split("/")[1]
-		show = next((entry for entry in catalog() if entry.id == show_id), None)
-		if show is not None:
+		shows = catalog()
+		for index, show in enumerate(shows):
+			if show.id != show_id:
+				continue
 			page.meta["breadcrumb_parent"] = (
 				"shows/past-shows.md" if show.is_past(_today()) else "shows/index.md"
 			)
+			# The catalog sorts from newest to oldest.
+			for key, neighbor_index in (("show_previous", index + 1), ("show_next", index - 1)):
+				if 0 <= neighbor_index < len(shows):
+					neighbor = shows[neighbor_index]
+					page.meta[key] = {
+						"url": f"shows/{neighbor.id}/",
+						"name": neighbor.name,
+						"month": neighbor.start.strftime("%b %Y"),
+					}
+			break
 		return markdown
 	if page.file.src_uri not in ("index.md", "shows/index.md", "shows/past-shows.md"):
 		return markdown
 	shows = catalog()
 	if page.file.src_uri == "index.md":
-		return markdown.replace("<!-- next-show -->", _next_show_html(shows))
+		markdown = markdown.replace("<!-- next-show -->", _next_show_html(shows))
+		return markdown.replace("<!-- past-show-spotlight -->", _past_show_spotlight_html(shows, _today()))
 	if page.file.src_uri == "shows/index.md":
 		return markdown.replace("<!-- upcoming-shows -->", _upcoming_html(shows))
 	return markdown.replace("<!-- show-archive -->", _archive_html(shows))

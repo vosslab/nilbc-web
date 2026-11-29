@@ -19,7 +19,14 @@ We welcome builders with all kinds of brick projects.
 
 ## Start your application
 
-Use your first email to tell us a little about yourself.
+<aside class="matchstick-note" markdown="1">
+
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+
+**Matchstick**
+Half-built castle on the table? Tell us about it when you introduce yourself in your first email.
+
+</aside>
 
 - Your name and age.
 - The area where you live.

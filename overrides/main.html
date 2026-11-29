@@ -13,6 +13,28 @@
   {{ super() | replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Site search"') }}
 {% endblock %}
 
+{% block content %}
+  {% if page and (page.meta.show_previous or page.meta.show_next) %}
+    <nav class="show-sequence" aria-label="Shows by date">
+      {% if page.meta.show_previous %}
+        {% set previous = page.meta.show_previous %}
+        <a href="{{ previous.url | url }}" rel="prev">
+          <span class="show-sequence__direction"><span aria-hidden="true">&laquo;</span> Previous show</span>
+          {{ previous.name | e }} <span class="show-sequence__month">({{ previous.month }})</span>
+        </a>
+      {% endif %}
+      {% if page.meta.show_next %}
+        {% set next_show = page.meta.show_next %}
+        <a href="{{ next_show.url | url }}" rel="next">
+          <span class="show-sequence__direction">Next show <span aria-hidden="true">&raquo;</span></span>
+          {{ next_show.name | e }} <span class="show-sequence__month">({{ next_show.month }})</span>
+        </a>
+      {% endif %}
+    </nav>
+  {% endif %}
+  {{ super() }}
+{% endblock %}
+
 {% block scripts %}
   {{ super() }}
   {% if page and page.file.src_uri == "shows/past-shows.md" %}

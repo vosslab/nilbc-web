@@ -2,6 +2,8 @@
 
 ### Additions and New Features
 
+- Add venue boxes to show pages with a compact Chicagoland map and Google Maps directions
+  where the show location is known.
 - Add [SCREENSHOTS.md](SCREENSHOTS.md) with desktop and phone views of the club website.
   Refresh the README preview and document how to recapture the collection.
 - Migrate the public WordPress content, display standards, club downloads, and archive
@@ -29,11 +31,16 @@
 - Expand the Bricks & Minifigs listing to include Algonquin and other verified regional stores.
 - Map Chicagoland communities that hosted library shows and link to the show history by town.
 - Let visitors filter upcoming shows to 10 miles from a U.S. ZIP code in their browser.
+- Add compact on-page speech bubble notes from Matchstick to the visitor guide, Builds, and Join.
 - Archive 12 Builder of the Month interviews with dated summaries, original posts, and
   134 original photo links.
 
 ### Behavior or Interface Changes
 
+- Put credited build photos first on Builder profiles and keep the original posts and photo links.
+- Replace the fixed homepage photo with a weekly spotlight from the public show archive.
+- Include the Morton Arboretum in ZIP search and show membership requirements in nearby results.
+- Add previous and next links to show pages in chronological order across the full catalog.
 - Archive the 2017 brick-built road-power guide and clarify that the club now runs
   battery-powered trains and has retired its 9-volt track.
 - List ZIP search matches below the form, nearest first, with show links, dates, towns,

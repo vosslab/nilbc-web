@@ -11,7 +11,7 @@ import re
 from urllib.parse import quote_plus
 import yaml
 from mkdocs.config.defaults import MkDocsConfig
-from mkdocs.structure.files import Files
+from mkdocs.structure.files import File, Files
 from mkdocs.structure.pages import Page
 
 if __package__ == "site_hooks":
@@ -28,6 +28,11 @@ MUNICIPALITIES_PATH = LOCATION_DIRECTORY / "municipalities.yml"
 LIBRARY_DISTRICTS_PATH = LOCATION_DIRECTORY / "library_service_areas.json"
 CONTEXT_PATH = LOCATION_DIRECTORY / "chicagoland_context.json"
 MARKER = "<!-- library-show-map -->"
+SHOW_PAGE_PATTERN = re.compile(r"shows/([a-z0-9][a-z0-9_-]*)/index\.md")
+VENUE_MAP_ASSET = "assets/maps/chicagoland.svg"
+
+# MkDocs calls on_files before rendering pages. It creates this complete card mapping once.
+SHOW_VENUE_CARDS: dict[str, str] = {}
 
 MAP_WIDTH = 680
 MAP_HEIGHT = 590
@@ -49,13 +54,31 @@ ROAD_LABEL_LOCATIONS = {
 }
 
 
+def on_files(files: Files, config: MkDocsConfig) -> Files:
+	"""Generate the single regional map image shared by individual show pages."""
+	global SHOW_VENUE_CARDS
+	locations = venue_locations()
+	municipalities = _load_municipalities()
+	SHOW_VENUE_CARDS = {
+		show.id: _show_venue_html(show, locations, municipalities) for show in catalog()
+	}
+	files.append(File.generated(config, VENUE_MAP_ASSET, content=_venue_map_base_svg()))
+	return files
+
+
 def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Files) -> str:
-	"""Place the map only on the library history page."""
-	if page.file.src_uri != "shows/library-map.md":
+	"""Render the full library map or append a compact venue box to each show page."""
+	if page.file.src_uri == "shows/library-map.md":
+		if markdown.count(MARKER) != 1:
+			raise ValueError(f"shows/library-map.md must contain one {MARKER} marker")
+		return markdown.replace(MARKER, render_library_map(catalog(), _today()))
+	show_match = SHOW_PAGE_PATTERN.fullmatch(page.file.src_uri)
+	if show_match is None:
 		return markdown
-	if markdown.count(MARKER) != 1:
-		raise ValueError(f"shows/library-map.md must contain one {MARKER} marker")
-	return markdown.replace(MARKER, render_library_map(catalog(), _today()))
+	show_id = show_match.group(1)
+	if show_id not in SHOW_VENUE_CARDS:
+		raise ValueError(f"{show_id}: generated show page has no venue card")
+	return _append_to_show_intro(markdown, SHOW_VENUE_CARDS[show_id], show_id)
 
 
 def render_library_map(shows: list[Show], today: date) -> str:
@@ -117,6 +140,157 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		f"{directory}</section></section>"
 	)
 	return html
+
+
+def _append_to_show_intro(markdown: str, venue_box: str, show_id: str) -> str:
+	"""Put venue information last in the show-intro without editing every page."""
+	intro_start = markdown.find('<div class="show-intro"')
+	if intro_start < 0:
+		raise ValueError(f"{show_id}: show page needs a show-intro div")
+	depth = 0
+	for match in re.finditer(r"</?div\b[^>]*>", markdown[intro_start:], re.IGNORECASE):
+		if match.group().startswith("</"):
+			depth -= 1
+		else:
+			depth += 1
+		if depth == 0:
+			closing_offset = intro_start + match.start()
+			return markdown[:closing_offset] + venue_box + "\n" + markdown[closing_offset:]
+	raise ValueError(f"{show_id}: show-intro div does not close")
+
+
+def _show_venue_html(
+	show: Show,
+	locations: dict[str, dict],
+	municipalities: dict[str, tuple[float, float]],
+) -> str:
+	"""Render one self-contained venue card with an exact or town-center map pin."""
+	venue = show.venue
+	venue_name = _venue_name(show)
+	location = locations.get(show.venue_id)
+	address = _venue_address(venue, location)
+	town = venue.get("city")
+	state = venue.get("state")
+	coordinate = None
+	if location is not None:
+		coordinate = location["coordinates"]
+	elif state == "IL":
+		coordinate = municipalities.get(town)
+
+	parts = [
+		'<aside class="show-venue" aria-label="Show venue">',
+		f'<p class="show-venue__name">{escape(venue_name)}</p>',
+	]
+	if address:
+		parts.append(f'<p class="show-venue__address">{escape(address)}</p>')
+	in_map = coordinate is not None and _is_in_map(coordinate)
+	if coordinate is not None and not in_map:
+		parts.append("<p>This venue is outside the Chicagoland map.</p>")
+	elif in_map and location is None:
+		parts.append(f"<p>Approximate pin: {escape(town)} town center.</p>")
+	parts.append(_venue_map_link(address, town, state))
+	if in_map:
+		parts.append(_venue_pin_svg(coordinate, exact=location is not None))
+	parts.append("</aside>")
+	html = "".join(parts)
+	return html
+
+
+def _venue_address(venue: dict, location: dict | None) -> str | None:
+	"""Use the verified location address or a complete address in the catalog."""
+	if location is not None:
+		return location["address"]
+	street = venue.get("address")
+	town = venue.get("city")
+	state = venue.get("state")
+	if not (street and town and state):
+		return None
+	address = f"{street}, {town}, {state}"
+	if venue.get("postal_code"):
+		address += f" {venue['postal_code']}"
+	return address
+
+
+def _is_in_map(coordinate: list[float] | tuple[float, float]) -> bool:
+	"""Return whether latitude/longitude falls inside the shared Chicagoland frame."""
+	latitude, longitude = coordinate
+	minimum_longitude, maximum_longitude, minimum_latitude, maximum_latitude = MAP_BOUNDS
+	return minimum_latitude <= latitude <= maximum_latitude and minimum_longitude <= longitude <= maximum_longitude
+
+
+def _venue_map_link(address: str | None, town: str | None, state: str | None) -> str:
+	"""Link only to the recorded address or the clearly identified town area."""
+	if address:
+		url = f"https://www.google.com/maps/dir/?api=1&destination={quote_plus(address)}"
+		return f'<p><a href="{escape(url)}">Directions in Google Maps</a></p>'
+	if town and state:
+		area = f"{town}, {state}"
+		url = f"https://www.google.com/maps/search/?api=1&query={quote_plus(area)}"
+		return f'<p><a href="{escape(url)}">View {escape(town)} on Google Maps</a></p>'
+	return ""
+
+
+def _venue_pin_svg(coordinate: list[float] | tuple[float, float], exact: bool) -> str:
+	"""Place a pin over the shared local SVG while keeping the map decorative."""
+	latitude, longitude = coordinate
+	x, y = _point(longitude, latitude, _projection())
+	pin_class = "show-venue__pin"
+	if not exact:
+		pin_class += " show-venue__pin--approximate"
+	asset_href = "../../" + VENUE_MAP_ASSET
+	html = (
+		f'<svg class="show-venue__map" viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}" '
+		'aria-hidden="true" focusable="false">'
+		f'<image href="{asset_href}" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
+		f'<circle class="{pin_class}" cx="{x:.1f}" cy="{y:.1f}" r="16" />'
+		"</svg>"
+	)
+	return html
+
+
+def _venue_map_base_svg() -> str:
+	"""Build the quiet local map base used behind each show-page venue pin."""
+	projection = _projection()
+	counties = _load_counties()
+	context = _load_context()
+	county_paths = "".join(
+		f'<path class="venue-map__county" d="{_ring_path(ring, projection)}" />'
+		for county in counties for ring in county["polygons"]
+	)
+	lake_paths = "".join(_ring_path(ring, projection) for ring in context["lake"])
+	road_paths = "".join(
+		f'<path class="venue-map__road" d="{_line_path(line, projection)}" />'
+		for lines in context["roads"].values() for line in lines
+	)
+	chicago = context["places"].get("Chicago")
+	labels = _venue_map_labels(chicago, projection)
+	svg = (
+		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}">'
+		"<style>"
+		".venue-map__land{fill:#f5efe4}.venue-map__water{fill:#91d1e0}"
+		".venue-map__county{fill:none;stroke:#9b8d7d;stroke-width:3}"
+		".venue-map__road{fill:none;stroke:#c9b9a8;stroke-width:3;stroke-linecap:round}"
+		".venue-map__label{fill:#425765;font:600 32px 'Atkinson Hyperlegible Next',sans-serif;letter-spacing:.02em}"
+		".venue-map__lake-label{fill:#14566a;font:italic 30px 'Atkinson Hyperlegible Next',sans-serif}"
+		"</style>"
+		f'<rect class="venue-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
+		f'<path class="venue-map__water" fill-rule="evenodd" d="{lake_paths}" />'
+		f"{road_paths}{county_paths}{labels}</svg>"
+	)
+	return svg
+
+
+def _venue_map_labels(chicago: list[list[list[float]]] | None, projection: dict[str, float]) -> str:
+	"""Add only the two labels that remain readable on a small show-page map."""
+	parts = []
+	if chicago:
+		x, y = _county_label_position(chicago, projection)
+		parts.append(f'<text class="venue-map__label" x="{x:.1f}" y="{y:.1f}" text-anchor="middle">Chicago</text>')
+	lake_x, lake_y = _point(-87.35, 42.14, projection)
+	parts.append(
+		f'<text class="venue-map__lake-label" x="{lake_x:.1f}" y="{lake_y:.1f}" text-anchor="middle">Lake Michigan</text>'
+	)
+	return "".join(parts)
 
 
 def _load_counties() -> list[dict]:

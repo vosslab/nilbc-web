@@ -4,6 +4,11 @@
 # Census Geocoder Public_AR_Current matched each location on 2026-11-28 unless
 # the source is the venue's own map.
 
+abbey_resort:
+  address: 269 Fontana Blvd, Fontana, WI 53125
+  coordinates: [42.549004, -88.575675]
+  source: https://www.theabbeyresort.com/resort/directions/
+
 addison_public_library:
   address: 4 Friendship Plaza, Addison, IL 60101
   coordinates: [41.933113, -87.994138]
@@ -29,6 +34,11 @@ barrington_area_library:
   coordinates: [42.158819, -88.128249]
   source: https://www.balibrary.org/
 
+blackberry_farm:
+  address: 100 S Barnes Rd, Aurora, IL 60506
+  coordinates: [41.764884, -88.391011]
+  source: https://www.foxvalleyparkdistrict.org/venue/blackberry-farm/
+
 bartlett_public_library_district:
   address: 800 S Bartlett Rd, Bartlett, IL 60103
   coordinates: [41.977217, -88.183726]
@@ -49,6 +59,11 @@ cary_area_library:
   coordinates: [42.220995, -88.230796]
   source: https://www.caryarealibrary.org/visit/
 
+cantigny:
+  address: 1S151 Winfield Rd, Wheaton, IL 60189
+  coordinates: [41.856041, -88.161212]
+  source: https://cantigny.org/plan-your-visit/location/
+
 crystal_lake_public_library:
   address: 126 W Paddock St, Crystal Lake, IL 60014
   coordinates: [42.239356, -88.323420]
@@ -58,6 +73,16 @@ downers_grove_public_library:
   address: 1050 Curtiss St, Downers Grove, IL 60515
   coordinates: [41.793793, -88.010881]
   source: https://www.dglibrary.org/
+
+donald_e_stephens_convention_center:
+  address: 5555 N River Rd, Rosemont, IL 60018
+  coordinates: [41.979703, -87.862091]
+  source: https://rosemont.com/desconvention/attend/
+
+dupage_county_historical_museum:
+  address: 102 E Wesley St, Wheaton, IL 60187
+  coordinates: [41.866073, -88.106531]
+  source: https://dupagehistory.org/dupage-county-historical-museum/
 
 ela_area_public_library:
   address: 275 Mohawk Trl, Lake Zurich, IL 60047
@@ -84,6 +109,21 @@ glenside_library:
   coordinates: [41.917144, -88.090427]
   source: https://glensidepld.org/
 
+geneva_history_center:
+  address: 113 S Third St, Geneva, IL 60134
+  coordinates: [41.886674, -88.308075]
+  source: https://genevahistorymuseum.org/contact
+
+fox_river_valley_public_library_dundee:
+  address: 555 Barrington Ave, East Dundee, IL 60118
+  coordinates: [42.103327, -88.267134]
+  source: https://www.frvpld.info/branch/dundee-library
+
+harper_college:
+  address: Building M, 1200 W Algonquin Rd, Palatine, IL 60067
+  coordinates: [42.081453, -88.072626]
+  source: https://events.harpercollege.edu/health-and-wellness-center
+
 huntley_area_public_library:
   address: 11000 Ruth Rd, Huntley, IL 60142
   coordinates: [42.168252, -88.412793]
@@ -93,6 +133,26 @@ itasca_community_library:
   address: 500 W Irving Park Rd, Itasca, IL 60143
   coordinates: [41.971347, -88.019869]
   source: https://www.itascalibrary.org/
+
+illinois_railway_museum:
+  address: 7000 Olson Rd, Union, IL 60180
+  coordinates: [42.227140, -88.530604]
+  source: https://www.irm.org/contact/
+
+lyons_township_high_school_fieldhouse:
+  address: North Campus Fieldhouse, 100 S Brainard Ave, La Grange, IL 60525
+  coordinates: [41.812136, -87.879550]
+  source: https://www.lths.net/student-resources12/assistant-principals-office/must-see-nc
+
+mid_america_center:
+  address: 1 Arena Way, Council Bluffs, IA 51501
+  coordinates: [41.238519, -95.890479]
+  source: https://www.councilbluffs-ia.gov/106/Arena-Convention-Center-Commission
+
+morton_arboretum:
+  address: 4100 Illinois Route 53, Lisle, IL 60532
+  coordinates: [41.814298, -88.070923]
+  source: https://mortonarb.org/location/visitor-center/
 
 mount_prospect_public_library:
   address: 10 S Emerson St, Mount Prospect, IL 60056
@@ -139,6 +199,11 @@ schaumburg_public_library_central:
   coordinates: [42.025361, -88.080009]
   source: https://www.schaumburglibrary.org/
 
+southland_model_train_show:
+  address: Harold L. Richards High School, 10601 S Central Ave, Oak Lawn, IL 60453
+  coordinates: [41.699688, -87.759506]
+  source: https://www.nasg.org/Dispatch/BackIssues/NASG_DISPATCH_2015_09.pdf
+
 st_charles_public_library:
   address: 1 S 6th Ave, St. Charles, IL 60174
   coordinates: [41.913737, -88.307633]
@@ -158,3 +223,8 @@ wheaton_public_library:
   address: 225 N Cross St, Wheaton, IL 60187
   coordinates: [41.866732, -88.107036]
   source: https://www.wheatonlibrary.org/about/location-hours
+
+westin_north_shore_hotel:
+  address: 601 N Milwaukee Ave, Wheeling, IL 60090
+  coordinates: [42.150241, -87.913236]
+  source: https://www.marriott.com/en-us/hotels/chiow-the-westin-chicago-north-shore/overview/

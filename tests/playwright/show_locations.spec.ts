@@ -39,7 +39,13 @@ async function loadNearbyFixture(page: Page): Promise<void> {
           <p><time class="show-card__when" datetime="2027-01-30">January 30, 2027</time> *
             <span class="show-card__location">Faraway, IL</span></p>
         </article>
-        <article class="show-card" data-show-id="member"><h4><a href="/shows/member-show/">Member show</a></h4></article>
+        <article class="show-card" data-show-id="member" data-zip-eligible data-show-lat="41.0750"
+          data-show-lon="-88.0000">
+          <h4><a href="/shows/member-show/">Member show</a></h4>
+          <p><time class="show-card__when" datetime="2027-01-31">January 31, 2027</time> *
+            <span class="show-card__location">Members Garden, IL</span></p>
+          <p class="show-card__access"><strong>Open only to host members with timed tickets.</strong></p>
+        </article>
         <time class="show-calendar__day--show" datetime="2027-01-30">30
           <span data-calendar-show="far">Far show</span>
         </time>
@@ -98,11 +104,11 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   await page.getByRole("button", { name: "Find nearby shows" }).click();
 
   await expect(status).toHaveText(
-    /2 upcoming shows are within 10 miles of 11111\. 1 upcoming show has no mapped location\./,
+    /3 upcoming shows are within 10 miles of 11111\. 1 upcoming show has no mapped location\./,
   );
   await expect(results).toBeVisible();
   const resultItems = results.getByRole("listitem");
-  await expect(resultItems).toHaveCount(2);
+  await expect(resultItems).toHaveCount(3);
   await expect(resultItems.nth(0)).toContainText("Schaumburg Public Library");
   await expect(resultItems.nth(0)).toContainText("Schaumburg, IL");
   await expect(resultItems.nth(0)).toContainText("January 30-31, 2027");
@@ -111,11 +117,16 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
     "href",
     "/shows/2027-01-schaumburg/",
   );
-  await expect(resultItems.nth(1)).toContainText("Arlington Heights Memorial Library");
-  await expect(resultItems.nth(1)).toContainText("Arlington Heights, IL");
-  await expect(resultItems.nth(1)).toContainText("February 6-7, 2027");
-  await expect(resultItems.nth(1)).toContainText("6.9 miles away");
-  await expect(resultItems.nth(1).getByRole("link")).toHaveAttribute(
+  await expect(resultItems.nth(1)).toContainText("Member show");
+  await expect(resultItems.nth(1)).toContainText("Members Garden, IL");
+  await expect(resultItems.nth(1)).toContainText("January 31, 2027");
+  await expect(resultItems.nth(1)).toContainText("Open only to host members with timed tickets.");
+  await expect(resultItems.nth(1).getByRole("link")).toHaveAttribute("href", "/shows/member-show/");
+  await expect(resultItems.nth(2)).toContainText("Arlington Heights Memorial Library");
+  await expect(resultItems.nth(2)).toContainText("Arlington Heights, IL");
+  await expect(resultItems.nth(2)).toContainText("February 6-7, 2027");
+  await expect(resultItems.nth(2)).toContainText("6.9 miles away");
+  await expect(resultItems.nth(2).getByRole("link")).toHaveAttribute(
     "href",
     "/shows/2027-02-arlington-heights/",
   );
@@ -124,11 +135,11 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   for (const card of await schaumburgCards.all()) await expect(card).toBeVisible();
   await expect(page.locator('.show-card[data-show-id="arlington-heights"]')).toBeVisible();
   await expect(page.locator('.show-card[data-show-id="far"]')).toBeHidden();
-  await expect(page.locator('.show-card[data-show-id="member"]')).toBeHidden();
+  await expect(page.locator('.show-card[data-show-id="member"]')).toBeVisible();
   await expect(months.last()).toBeHidden();
   await expect(firstDay).not.toHaveClass(/show-calendar__day--show/);
   await expect(secondDay).toHaveClass(/show-calendar__day--show/);
-  await expect(secondDay.getByText("Member show")).toBeHidden();
+  await expect(secondDay.getByText("Member show")).toBeVisible();
   expect(new URL(page.url()).search).toBe("");
   expect(indexRequests).toBe(1);
 
@@ -214,4 +225,72 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
     await touchPage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
   ).toBe(true);
   await touch.close();
+});
+
+test("show pages pair their real venue with a compact local map", async ({ browser }) => {
+  const desktop = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const desktopPage = await desktop.newPage();
+  await desktopPage.goto("/shows/2025-09-barrington/");
+
+  const intro = desktopPage.locator(".show-intro");
+  const leadPhoto = intro.locator(".show-photo--lead");
+  const venue = desktopPage.getByRole("complementary", { name: "Show venue" });
+  await expect(intro.locator(".show-intro__facts")).toContainText("September 6 - 7, 2025");
+  await expect(leadPhoto).toBeVisible();
+  await expect(venue).toBeVisible();
+  await expect(venue.locator("svg.show-venue__map")).toBeVisible();
+  await expect(venue.locator(".show-venue__pin:not(.show-venue__pin--approximate)")).toBeVisible();
+  const mapAssetHref = await venue.locator(".show-venue__map image").getAttribute("href");
+  expect(mapAssetHref).not.toBeNull();
+  const mapAsset = await desktopPage.request.get(new URL(mapAssetHref!, desktopPage.url()).href);
+  expect(mapAsset.ok()).toBe(true);
+  expect(mapAsset.headers()["content-type"]).toContain("image/svg+xml");
+  await expect(venue).toContainText("Barrington Area Library");
+  await expect(venue).toContainText("505 N Northwest Hwy, Barrington, IL 60010");
+  await expect(venue.getByRole("link", { name: /directions/i })).toHaveAttribute(
+    "href",
+    /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&destination=/,
+  );
+
+  const [leadPhotoBox, venueBox] = await Promise.all([
+    leadPhoto.boundingBox(),
+    venue.boundingBox(),
+  ]);
+  expect(leadPhotoBox).not.toBeNull();
+  expect(venueBox).not.toBeNull();
+  expect(venueBox!.x).toBeGreaterThan(leadPhotoBox!.x);
+  await desktop.close();
+
+  const phone = await browser.newContext({
+    javaScriptEnabled: false,
+    viewport: { width: 390, height: 844 },
+  });
+  const phonePage = await phone.newPage();
+  await phonePage.goto("/shows/2025-09-barrington/");
+  const phoneIntro = phonePage.locator(".show-intro");
+  const phoneMedia = phoneIntro.locator(".show-intro__media");
+  const phoneVenue = phonePage.getByRole("complementary", { name: "Show venue" });
+  await expect(phoneMedia).toBeVisible();
+  await expect(phoneVenue).toBeVisible();
+  const [mediaBox, phoneVenueBox] = await Promise.all([
+    phoneMedia.boundingBox(),
+    phoneVenue.boundingBox(),
+  ]);
+  expect(mediaBox).not.toBeNull();
+  expect(phoneVenueBox).not.toBeNull();
+  expect(phoneVenueBox!.y).toBeGreaterThanOrEqual(mediaBox!.y + mediaBox!.height);
+  expect(
+    await phonePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
+  ).toBe(true);
+
+  await phonePage.goto("/shows/2028-11-tinley_park/");
+  const pendingVenue = phonePage.getByRole("complementary", { name: "Show venue" });
+  await expect(pendingVenue).toBeVisible();
+  await expect(pendingVenue).toContainText(/approximate.*Tinley Park/i);
+  await expect(pendingVenue.locator(".show-venue__pin--approximate")).toBeVisible();
+  const townLookup = pendingVenue.getByRole("link", { name: /Tinley Park.*Google Maps/i });
+  await expect(townLookup).toHaveAttribute("href", /^https:\/\/www\.google\.com\/maps\//);
+  await expect(townLookup).not.toHaveAttribute("href", /\/maps\/dir\//);
+  await expect(pendingVenue.getByRole("link", { name: /directions/i })).toHaveCount(0);
+  await phone.close();
 });

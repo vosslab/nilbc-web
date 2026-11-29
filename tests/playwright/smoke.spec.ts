@@ -62,6 +62,69 @@ test("Home leads with the next show and keeps the desktop routes consistent", as
   }
 });
 
+// Spotlight selectors follow site_src/index.md:14, site_hooks/shows.py:255,
+// site_hooks/shows.py:270, and the photo rendering in devel/show_photos.py:141.
+test("the home spotlight connects visitors to a past show and its photo without JavaScript", async ({
+  browser,
+}) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  try {
+    const page = await context.newPage();
+    const findShow = page.getByRole("link", { name: "Find a show", exact: true });
+    const spotlight = page.locator(".home-spotlight");
+    const featured = spotlight.getByRole("heading", { level: 2 }).getByRole("link");
+    const photo = spotlight.getByRole("img");
+    const archive = spotlight.getByRole("link", { name: "All past shows", exact: true });
+    const builds = spotlight.getByRole("link", { name: "Explore builds", exact: true });
+
+    for (const width of [1440, 390]) {
+      await page.setViewportSize({ width, height: 844 });
+      await page.goto("/");
+      await page.evaluate(() => document.fonts.ready);
+      await expect(findShow).toBeInViewport();
+      await expect(featured).toBeVisible();
+      await expect(archive).toBeVisible();
+      await expect(builds).toBeVisible();
+      const [findShowBox, spotlightBox] = await Promise.all([
+        findShow.boundingBox(),
+        spotlight.boundingBox(),
+      ]);
+      expect(spotlightBox!.y).toBeGreaterThanOrEqual(findShowBox!.y + findShowBox!.height);
+      await photo.scrollIntoViewIfNeeded();
+      await expect(photo).toHaveAccessibleName(/\S/);
+      await expect
+        .poll(() => photo.evaluate((image: HTMLImageElement) => image.naturalWidth))
+        .toBeGreaterThan(0);
+      const photoUrl = await photo.evaluate((image: HTMLImageElement) => image.currentSrc);
+      expect(new URL(photoUrl).origin).toBe(new URL(page.url()).origin);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+        width,
+      );
+    }
+
+    const showTitle = await featured.innerText();
+    const photoDescription = (await photo.getAttribute("alt"))!;
+    await featured.click();
+    await expect(
+      page.getByRole("heading", { level: 1, name: showTitle, exact: true }),
+    ).toBeVisible();
+    const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
+    await expect(breadcrumbs.getByRole("link", { name: "Past shows", exact: true })).toBeVisible();
+    await expect(
+      page.locator("figure.show-photo").getByRole("img", { name: photoDescription, exact: true }),
+    ).toBeVisible();
+
+    await page.goBack();
+    await archive.click();
+    await expect(page.getByRole("heading", { level: 1, name: "Past shows" })).toBeVisible();
+    await page.goBack();
+    await builds.click();
+    await expect(page.getByRole("heading", { level: 1, name: "Worlds we build" })).toBeVisible();
+  } finally {
+    await context.close();
+  }
+});
+
 test("visitors can find a show, its history, and booking details", async ({ page }) => {
   await page.goto("/");
   await page.keyboard.press("Tab");

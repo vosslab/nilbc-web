@@ -101,11 +101,13 @@ if (nearbySection && showList && results) {
         const link = card.querySelector("h4 a").cloneNode(true);
         const date = card.querySelector(".show-card__when").cloneNode(true);
         const location = card.querySelector(".show-card__location")?.textContent;
+        const accessNote = card.querySelector(".show-card__access strong")?.cloneNode(true);
         const details = document.createElement("span");
         details.className = "nearby-shows__result-details";
         if (location) details.append(`${location} · `);
         details.append(date, ` · ${distance.toFixed(1)} miles away`);
         item.append(link, details);
+        if (accessNote) item.append(accessNote);
         results.append(item);
       }
       results.hidden = seen.size === 0;
@@ -158,7 +160,7 @@ if (nearbySection && showList && results) {
       const unmappedCount = upcomingShows.size - locatedShowIds.size;
       const matchText = matchCount
         ? `${matchCount} upcoming ${matchCount === 1 ? "show is" : "shows are"} within 10 miles of ${zip}.`
-        : `No upcoming shows are within 10 miles of ${zip}.`;
+        : `No mapped shows are within 10 miles of ${zip}.`;
       const unmappedText = unmappedCount
         ? ` ${unmappedCount} upcoming ${unmappedCount === 1 ? "show has" : "shows have"} no mapped location.`
         : "";

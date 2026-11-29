@@ -9,7 +9,7 @@ or event.
 ## Screenshots
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Club homepage with Matchstick, the next public show, and a brick-built freight yard at Barrington Area Library.](docs/screenshots/nilbc_homepage.webp)
+![Club homepage with Matchstick, the next public show, and brick-built animals from the Algonquin library show.](docs/screenshots/nilbc_homepage.webp)
 <!-- screenshots:end -->
 
 See the full desktop and phone collection in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
