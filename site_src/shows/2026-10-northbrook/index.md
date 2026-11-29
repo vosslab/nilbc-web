@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Northbrook Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **October 17 - 18, 2026**
 
 Northbrook, IL
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-photos -->
 
@@ -14,6 +20,23 @@ Northbrook, IL
 <a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp" alt="A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Japanese bookshop.</figcaption>
 </figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Display plan
+
+The final drawing shows a double-track rectangular loop with a short bridge between tables.
+
+The main routes in the plan add up to about 170 feet of track.
+
+[![A double-track loop surrounds the tables and crosses a short bridge between them.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2026-10-northbrook/layout.svg)
+
+<!-- Simplified from Roger Snow's final drawing (revision A). -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
 
@@ -56,16 +79,14 @@ Northbrook, IL
 </figure>
 </div>
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-10-17-northbrook) &middot; Credit: NILTC archive; uploaded by Kerbear.
+<!-- END GENERATED: show-photo-gallery -->
 
-<!-- END GENERATED: show-photos -->
+## External links
 
-## Display plan
+<!-- BEGIN GENERATED: show-photo-credit -->
 
-The final drawing shows a double-track rectangular loop with a short bridge between tables.
+### Photo credit
 
-The main routes in the plan add up to about 170 feet of track.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-10-17-northbrook) &middot; Photos by NILTC archive; uploaded by Kerbear.
 
-![A double-track loop surrounds the tables and crosses a short bridge between them.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="756" loading="lazy" }
-
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-10-northbrook/layout.svg).
+<!-- END GENERATED: show-photo-credit -->

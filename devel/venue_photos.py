@@ -55,17 +55,25 @@ def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 
 
 def venue_photo_markdown(show: Show, photo: dict) -> str:
-	"""Render the cropped venue photo with a link to its source and license."""
+	"""Render the linked venue photo and identify the building in the caption."""
 	path = escape(f"../../assets/images/venues/{show.venue_id}.webp")
 	return (
 		'<figure class="show-photo show-photo--lead show-photo--venue">\n'
 		f'<a href="{path}"><img src="{path}" alt="{escape(photo["alt"])}" '
 		f'width="{photo["width"]}" height="{photo["height"]}" fetchpriority="high"></a>\n'
 		"<figcaption><strong>Venue photo.</strong> "
-		f"{escape(show.venue.get('name', show.name))}, {photo['year']}. "
+		f"{escape(show.venue.get('name', show.name))}, {photo['year']}.</figcaption>\n"
+		"</figure>"
+	)
+
+
+def venue_photo_credit(photo: dict) -> str:
+	"""Keep the original photograph, credit, license and changes together."""
+	credit = (
+		"### Photo credit\n\n<p>"
 		f'<a href="{escape(photo["source_url"])}">{escape(photo["title"])}</a> '
 		f"by {escape(photo['credit'])}. "
 		f'<a href="{escape(photo["license_url"])}">{escape(photo["license"])}</a>. '
-		"Cropped to 16:10 and converted to WebP.</figcaption>\n"
-		"</figure>"
+		"Cropped to 16:10 and converted to WebP.</p>"
 	)
+	return credit

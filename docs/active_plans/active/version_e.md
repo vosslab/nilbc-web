@@ -44,8 +44,8 @@ Write each show's page as its own Markdown document so its story, photos, and di
 | 2 | Show records | Reconcile the source lists and stable IDs. | Account for each event. |
 | 3 | Venue facts | Add verified venues, regions, and statistics. | Preserve unknown values. |
 | 4 | Homepage | Apply branding and reuse curated images. | Reach the primary tasks from Home. |
-| 5 | Calendar | Calculate the Chicago-local month and upcoming listing during the site build. | Show confirmed dates. |
-| 6 | Detail pages | Keep one individually authored Markdown page for each confirmed or tentative show in the catalog. | Link available photos and layouts. |
+| 5 | Calendar | Calculate the Chicago-local month and upcoming listing during the site build. | Show one month-grouped chronology with exact-date calendars and members-only badges. |
+| 6 | Detail pages | Keep one individually authored Markdown page for every approved catalog show. | Lead with a show photo or video, venue exterior, or exact-date calendar; keep display plans secondary. |
 | 7 | Archive | Add progressive sorting to the table. | Browse with a keyboard or no script. |
 | 8 | Visitor content | Migrate shows, builds, and membership material; generate collection sections locally. | Verify the five audience paths. |
 | 9 | In the news | Generate outside coverage and social links locally from `data/`, then commit the output. | Preserve source attribution. |
@@ -184,8 +184,9 @@ social footer config. Check that it preserves authored introductions and individ
 Keep next-show selection, upcoming listings, archive membership, and map membership current during
 the normal Pages build using the show catalog and Chicago-local date.
 Use the [release candidate review](#release-candidate-review) for the rendered desktop and
-phone layouts. Gate on behavior and meaningful visual defects. Check public facts against their
-sources before they enter the catalog. Record unresolved final-drawing evidence privately.
+phone layouts. Keep full-width reflow without a right-side table of contents. Gate on behavior and
+meaningful visual defects. Check public facts against their sources before they enter the catalog.
+Record unresolved final-drawing evidence privately.
 Eligible diagrams can ship independently.
 
 ## Rollout and release checklist

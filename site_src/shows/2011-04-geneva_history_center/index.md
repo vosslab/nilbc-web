@@ -4,17 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Geneva History Center
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 30, 2011 - May 1, 2011**
 
 Geneva, IL
 
-## At the History Center
-
-The [Daily Herald previewed the Geneva show](https://www.dailyherald.com/2011/04/26/lego-train-show-comes-to-geneva/) ahead of its opening weekend.
-
-## Photos
-
-[Brickshelf photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -22,8 +20,8 @@ The [Daily Herald previewed the Geneva show](https://www.dailyherald.com/2011/04
 <section class="show-calendar" aria-labelledby="show-calendar-2011-04-geneva_history_center-2011-04">
 <h2 id="show-calendar-2011-04-geneva_history_center-2011-04">April 2011</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -66,8 +64,8 @@ The [Daily Herald previewed the Geneva show](https://www.dailyherald.com/2011/04
 <section class="show-calendar" aria-labelledby="show-calendar-2011-04-geneva_history_center-2011-05">
 <h2 id="show-calendar-2011-04-geneva_history_center-2011-05">May 2011</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <time class="show-calendar__day show-calendar__day--show" datetime="2011-05-01">1<span class="visually-hidden">: Geneva History Center</span></time>
 <time class="show-calendar__day" datetime="2011-05-02">2</time>
@@ -106,3 +104,11 @@ The [Daily Herald previewed the Geneva show](https://www.dailyherald.com/2011/04
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Daily Herald previewed the Geneva show](https://www.dailyherald.com/2011/04/26/lego-train-show-comes-to-geneva/)
+- [Brickshelf photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573)

@@ -4,13 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Bensenville Community Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **February 6 - 7, 2027**
 
 200 S. Church Road, Bensenville, IL, 60106
 
-[Bensenville Community Public Library](https://benlib.org/)
-
-[Event information from the host](https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -18,8 +20,8 @@ breadcrumb_parent: shows/index.md
 <section class="show-calendar" aria-labelledby="show-calendar-2027-02-bensenville-2027-02">
 <h2 id="show-calendar-2027-02-bensenville-2027-02">February 2027</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <time class="show-calendar__day" datetime="2027-02-01">1</time>
@@ -56,3 +58,11 @@ breadcrumb_parent: shows/index.md
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Bensenville Community Public Library](https://benlib.org/)
+- [Event information from the host](https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017)

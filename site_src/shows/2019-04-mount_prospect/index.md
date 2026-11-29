@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Mount Prospect Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 13 - 14, 2019**
 
 Mount Prospect
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -14,8 +20,8 @@ Mount Prospect
 <section class="show-calendar" aria-labelledby="show-calendar-2019-04-mount_prospect-2019-04">
 <h2 id="show-calendar-2019-04-mount_prospect-2019-04">April 2019</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <time class="show-calendar__day" datetime="2019-04-01">1</time>
@@ -54,3 +60,6 @@ Mount Prospect
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>

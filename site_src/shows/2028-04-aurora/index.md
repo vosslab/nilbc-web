@@ -4,11 +4,17 @@ breadcrumb_parent: shows/index.md
 
 # Aurora show
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 15 - 16, 2028**
 
-Planned show. Check back for confirmed dates and visitor information.
-
 Aurora, IL
+
+Venue to be announced.
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -16,8 +22,8 @@ Aurora, IL
 <section class="show-calendar" aria-labelledby="show-calendar-2028-04-aurora-2028-04">
 <h2 id="show-calendar-2028-04-aurora-2028-04">April 2028</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -56,8 +62,11 @@ Aurora, IL
 <time class="show-calendar__day" datetime="2028-04-29">29</time>
 <time class="show-calendar__day" datetime="2028-04-30">30</time>
 </div>
-<p class="show-calendar__key">Circled dates are planned show days.</p>
+<p class="show-calendar__key">Circled dates are show days.</p>
 </section>
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>

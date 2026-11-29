@@ -4,13 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Fox River Valley Public Library - Dundee
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 1 - 2, 2023**
 
 East Dundee
 
-## In the news
-
-The [Chicago Tribune's Dundee coverage](https://www.chicagotribune.com/2023/04/01/lego-displays-creating-elaborate-scenes-traveled-by-model-trains-on-display-at-dundee-library/) focused on the detailed scenes that trains traveled through at the library.
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -18,8 +20,8 @@ The [Chicago Tribune's Dundee coverage](https://www.chicagotribune.com/2023/04/0
 <section class="show-calendar" aria-labelledby="show-calendar-2023-04-east_dundee-2023-04">
 <h2 id="show-calendar-2023-04-east_dundee-2023-04">April 2023</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -63,3 +65,14 @@ The [Chicago Tribune's Dundee coverage](https://www.chicagotribune.com/2023/04/0
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## In the news
+
+The Chicago Tribune highlighted the detailed scenes that trains traveled through at the library.
+
+## External links
+
+- [Chicago Tribune's Dundee coverage](https://www.chicagotribune.com/2023/04/01/lego-displays-creating-elaborate-scenes-traveled-by-model-trains-on-display-at-dundee-library/)

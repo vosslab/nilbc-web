@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Crystal Lake Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **September 21 - 22, 2013**
 
 Crystal Lake
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -14,8 +20,8 @@ Crystal Lake
 <section class="show-calendar" aria-labelledby="show-calendar-2013-09-crystal_lake-2013-09">
 <h2 id="show-calendar-2013-09-crystal_lake-2013-09">September 2013</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <time class="show-calendar__day" datetime="2013-09-01">1</time>
 <time class="show-calendar__day" datetime="2013-09-02">2</time>
@@ -53,3 +59,6 @@ Crystal Lake
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>

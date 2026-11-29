@@ -4,19 +4,18 @@ breadcrumb_parent: shows/index.md
 
 # Glenside Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **December 12 - 13, 2026**
 
 25 E Fullerton Ave, Glendale Heights, IL, 60139
 
-## Visitor hours
-
+**Visitor hours**<br>
 Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
 
-[Glenside Library](https://glensidepld.org/)
-
-[Saturday event information from the host](https://glenside.librarycalendar.com/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69347)
-
-[Sunday event information from the host](https://glenside.librarycalendar.com/index.php/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69348)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -24,8 +23,8 @@ Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
 <section class="show-calendar" aria-labelledby="show-calendar-2026-12-glendale_heights-2026-12">
 <h2 id="show-calendar-2026-12-glendale_heights-2026-12">December 2026</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -66,3 +65,12 @@ Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Glenside Library](https://glensidepld.org/)
+- [Saturday event information from the host](https://glenside.librarycalendar.com/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69347)
+- [Sunday event information from the host](https://glenside.librarycalendar.com/index.php/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69348)

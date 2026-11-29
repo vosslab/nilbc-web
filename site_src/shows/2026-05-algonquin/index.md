@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Algonquin Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **May 2 - 3, 2026**
 
 2600 Harnish Drive, Algonquin, IL, 60102
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-photos -->
 
@@ -14,6 +20,27 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp" alt="Colorful brick-built animals on white stepped shelves, including a moose, giraffe, zebra, purple elephant, and red-and-yellow horse." width="1600" height="1188" fetchpriority="high"></a>
 <figcaption>Animal portraits.</figcaption>
 </figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Display
+
+- Advertised track length: about 200 feet
+
+## Display plan
+
+The final drawing shows a double-track rectangular loop.
+
+The main routes in the plan add up to about 160 feet of track.
+
+[![A double-track loop runs around the rectangular display and crosses a narrow gap between tables.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2026-05-algonquin/layout.svg)
+
+<!-- Simplified from Roger Snow's final drawing (revision A). -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
 
@@ -52,24 +79,17 @@ breadcrumb_parent: shows/index.md
 </figure>
 </div>
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-05-02-algonquin) &middot; Credit: NILTC archive; uploaded by Kerbear.
+<!-- END GENERATED: show-photo-gallery -->
 
-<!-- END GENERATED: show-photos -->
+## External links
 
-[Algonquin Public Library](https://www.aapld.org/)
+- [Algonquin Public Library](https://www.aapld.org/)
+- [Library event listing](https://aapld.libnet.info/event/15263143)
 
-[Library event listing](https://aapld.libnet.info/event/15263143)
+<!-- BEGIN GENERATED: show-photo-credit -->
 
-## Display
+### Photo credit
 
-- Advertised track length: about 200 feet
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-05-02-algonquin) &middot; Photos by NILTC archive; uploaded by Kerbear.
 
-## Display plan
-
-The final drawing shows a double-track rectangular loop.
-
-The main routes in the plan add up to about 160 feet of track.
-
-![A double-track loop runs around the rectangular display and crosses a narrow gap between tables.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="756" loading="lazy" }
-
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-05-algonquin/layout.svg).
+<!-- END GENERATED: show-photo-credit -->

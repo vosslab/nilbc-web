@@ -4,13 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Crystal Lake Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **October 11 - 12, 2014**
 
 Crystal Lake
 
-## Photos
-
-[Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204183529/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-crystal-lake-public-library-2014)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -18,8 +20,8 @@ Crystal Lake
 <section class="show-calendar" aria-labelledby="show-calendar-2014-10-crystal_lake-2014-10">
 <h2 id="show-calendar-2014-10-crystal_lake-2014-10">October 2014</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -61,3 +63,10 @@ Crystal Lake
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204183529/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-crystal-lake-public-library-2014)

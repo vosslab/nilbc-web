@@ -30,6 +30,12 @@
 
 ### Behavior or Interface Changes
 
+- Simplify public show editing: catalog inclusion approves publication, month-only dates use
+  `month`, and the schedule uses one month-grouped chronology with exact-date calendars and
+  members-only badges. Refresh the photo, calendar, and attribution guidance for show pages.
+- Use compact 16:10 lead media or an exact-date calendar after the show heading; put external links
+  and photo credits at the bottom, keep drawing provenance in Markdown comments, and use a
+  full-width layout without a right-side table of contents or oversized media.
 - Keep the visitor guide on Visit and remove its repeated link from individual show pages. State
   that visitors do not touch models or trains, keep clear of the display barrier, and may take
   photos.
@@ -142,6 +148,8 @@
 
 ### Developer Tests and Notes
 
+- Record venue press kits and official exterior photo leads in
+  [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
 - Point delivery and maintenance documentation at the installed Pages workflow.
 - Record the remaining photo and archive facts, the source material to look for, and the
   checks agents can run independently to finish each recovered show.

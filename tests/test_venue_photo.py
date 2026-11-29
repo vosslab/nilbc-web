@@ -18,7 +18,8 @@ def test_venue_photo_reuses_one_credited_asset_for_each_nicholas_show() -> None:
 		figure = region.split("<!-- END GENERATED: venue-photo -->", 1)[0]
 		assert f'<a href="{asset}"><img src="{asset}"' in figure
 		assert "Venue photo." in figure
-		assert photo["credit"] in figure
-		assert photo["source_url"] in figure
-		assert photo["license"] in figure
-		assert photo["license_url"] in figure
+		credit = page.split("## External links", 1)[1]
+		assert photo["credit"] in credit
+		assert photo["source_url"] in credit
+		assert photo["license"] in credit
+		assert photo["license_url"] in credit

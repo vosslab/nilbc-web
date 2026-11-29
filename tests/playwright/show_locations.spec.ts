@@ -19,9 +19,28 @@ async function loadNearbyFixture(page: Page): Promise<void> {
       </form>
     </search>
     <div class="show-list">
-      <article class="show-card" data-show-lat="41.0500" data-show-lon="-88.0000"><h2>Near show</h2></article>
-      <article class="show-card" data-show-lat="41.2000" data-show-lon="-88.0000"><h2>Far show</h2></article>
-      <article class="show-card"><h2>Unmapped show</h2></article>
+      <section class="visit-month">
+        <article class="show-card" data-show-id="near" data-zip-eligible data-show-lat="41.0500"
+          data-show-lon="-88.0000"><h2>Near show</h2></article>
+        <article class="show-card" data-show-id="far" data-zip-eligible data-show-lat="41.2000"
+          data-show-lon="-88.0000"><h2>Far show</h2></article>
+        <article class="show-card" data-show-id="member"><h2>Member show</h2></article>
+        <time class="show-calendar__day--show" datetime="2027-01-30">30
+          <span data-calendar-show="far">Far show</span>
+        </time>
+        <time class="show-calendar__day--show" datetime="2027-01-31">31
+          <span data-calendar-show="near">Near show</span>
+          <span data-calendar-show="member">Member show</span>
+        </time>
+      </section>
+      <section class="visit-month">
+        <article class="show-card" data-show-id="near" data-zip-eligible data-show-lat="41.0500"
+          data-show-lon="-88.0000"><h2>Near show continued</h2></article>
+      </section>
+      <section class="visit-month">
+        <article class="show-card" data-show-id="unmapped" data-zip-eligible><h2>Unmapped show</h2></article>
+        <article class="show-card" data-show-id="month-only"><h2>Month-only show</h2></article>
+      </section>
     </div>
   `;
   await page.route(
@@ -48,6 +67,9 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   await loadNearbyFixture(page);
 
   const cards = page.locator(".show-card");
+  const months = page.locator(".visit-month");
+  const firstDay = page.locator('time[datetime="2027-01-30"]');
+  const secondDay = page.locator('time[datetime="2027-01-31"]');
   const input = page.getByLabel("U.S. ZIP code");
   const status = page.getByRole("status");
   await input.fill("11111");
@@ -56,21 +78,28 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   await expect(status).toHaveText(
     /1 upcoming show is within 10 miles of 11111\. 1 upcoming show has no mapped location\./,
   );
-  await expect(cards.nth(0)).toBeVisible();
-  await expect(cards.nth(1)).toBeHidden();
-  await expect(cards.nth(2)).toBeHidden();
-  await expect(cards.nth(0).getByText(/miles away/)).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Near show", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Near show continued" })).toBeVisible();
+  await expect(page.getByText(/miles away/)).toHaveCount(2);
+  await expect(page.getByRole("heading", { name: "Far show" })).toBeHidden();
+  await expect(page.getByRole("heading", { name: "Member show" })).toBeHidden();
+  await expect(months.last()).toBeHidden();
+  await expect(firstDay).not.toHaveClass(/show-calendar__day--show/);
+  await expect(secondDay).toHaveClass(/show-calendar__day--show/);
+  await expect(secondDay.getByText("Member show")).toBeHidden();
   expect(new URL(page.url()).search).toBe("");
   expect(indexRequests).toBe(1);
 
   await page.getByRole("button", { name: "Show all upcoming shows" }).click();
   await expect(status).toHaveText("Showing all upcoming shows.");
   await expect(input).toBeFocused();
+  await expect(months.last()).toBeVisible();
+  await expect(firstDay).toHaveClass(/show-calendar__day--show/);
+  await expect(secondDay.getByText("Member show")).toBeVisible();
 
   await input.fill("99999");
   await page.getByRole("button", { name: "Find nearby shows" }).click();
   await expect(status).toHaveText(/ZIP code 99999 is not in the local location data/);
-  await expect(cards).toHaveCount(3);
   for (const card of await cards.all()) await expect(card).toBeVisible();
   expect(indexRequests).toBe(1);
 

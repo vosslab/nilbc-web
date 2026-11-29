@@ -15,10 +15,10 @@ from mkdocs.structure.files import Files
 from mkdocs.structure.pages import Page
 
 if __package__ == "site_hooks":
-	from site_hooks.shows import Show, _ranges_label, _today, catalog, is_confirmed, venue_locations
+	from site_hooks.shows import Show, _ranges_label, _today, catalog, venue_locations
 else:
 	# MkDocs adds the hook directory to the import path while loading it.
-	from shows import Show, _ranges_label, _today, catalog, is_confirmed, venue_locations
+	from shows import Show, _ranges_label, _today, catalog, venue_locations
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -206,7 +206,7 @@ def _library_towns(
 	"""Group completed library shows by their catalog municipality."""
 	towns: dict[str, dict[str, list[Show]]] = {}
 	for show in shows:
-		if show.end >= today or not is_confirmed(show) or show.venue.get("type") != "library":
+		if not show.is_past(today) or show.venue.get("type") != "library":
 			continue
 		municipality = show.venue.get("city")
 		if not isinstance(municipality, str):

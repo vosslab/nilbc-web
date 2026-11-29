@@ -4,17 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Poplar Creek Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **March 5 - 6, 2022**
 
 Streamwood
 
-[Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)
-
-## Display
-
-- Advertised track length: about 200 feet
-
-Cityscapes and running trains filled the display.
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -22,8 +20,8 @@ Cityscapes and running trains filled the display.
 <section class="show-calendar" aria-labelledby="show-calendar-2022-03-streamwood-2022-03">
 <h2 id="show-calendar-2022-03-streamwood-2022-03">March 2022</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -64,3 +62,16 @@ Cityscapes and running trains filled the display.
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## Display
+
+- Advertised track length: about 200 feet
+
+Cityscapes and running trains filled the display.
+
+## External links
+
+- [Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)

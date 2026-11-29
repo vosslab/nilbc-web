@@ -4,17 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Oak Lawn Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 7 - 8, 2018**
 
 Oak Lawn
 
-## In the library
-
-The [Chicago Tribune covered the show at Oak Lawn Library](https://www.chicagotribune.com/2018/04/09/creative-freedom-on-display-at-massive-lego-display-in-oak-lawn/).
-
-## Photos
-
-[Club Facebook photo album](https://www.facebook.com/media/set/?set=a.2049208635143966&type=1&l=04fd870669)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -22,8 +20,8 @@ The [Chicago Tribune covered the show at Oak Lawn Library](https://www.chicagotr
 <section class="show-calendar" aria-labelledby="show-calendar-2018-04-oak_lawn-2018-04">
 <h2 id="show-calendar-2018-04-oak_lawn-2018-04">April 2018</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <time class="show-calendar__day" datetime="2018-04-01">1</time>
 <time class="show-calendar__day" datetime="2018-04-02">2</time>
@@ -61,3 +59,11 @@ The [Chicago Tribune covered the show at Oak Lawn Library](https://www.chicagotr
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Chicago Tribune covered the show at Oak Lawn Library](https://www.chicagotribune.com/2018/04/09/creative-freedom-on-display-at-massive-lego-display-in-oak-lawn/)
+- [Club Facebook photo album](https://www.facebook.com/media/set/?set=a.2049208635143966&type=1&l=04fd870669)

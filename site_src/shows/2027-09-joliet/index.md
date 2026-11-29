@@ -4,15 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Joliet Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **September 11 - 12, 2027**
-
-Planned show. Check back for confirmed dates and visitor information.
-
-Joliet Public Library
 
 Joliet
 
-[Joliet Public Library](https://www.jolietlibrary.org/)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -20,8 +20,8 @@ Joliet
 <section class="show-calendar" aria-labelledby="show-calendar-2027-09-joliet-2027-09">
 <h2 id="show-calendar-2027-09-joliet-2027-09">September 2027</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -57,8 +57,15 @@ Joliet
 <time class="show-calendar__day" datetime="2027-09-29">29</time>
 <time class="show-calendar__day" datetime="2027-09-30">30</time>
 </div>
-<p class="show-calendar__key">Circled dates are planned show days.</p>
+<p class="show-calendar__key">Circled dates are show days.</p>
 </section>
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Joliet Public Library](https://www.jolietlibrary.org/)

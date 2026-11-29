@@ -1,15 +1,13 @@
 ---
 title: Northern Illinois Brick Club
 description: Adult brick builders across northern Illinois, sharing trains, cities, castles, and more at public shows.
-hide:
-  - toc
 ---
 
 <div class="home">
   <section class="home-intro" aria-labelledby="home-title">
     <div class="home-intro__copy">
       <p class="eyebrow">Northern Illinois Brick Club</p>
-      <h1 id="home-title" tabindex="-1">Many interests.<br><em>One club.</em></h1>
+      <h1 id="home-title" tabindex="-1">Many interests. <em>One club.</em></h1>
       <p class="home-intro__lede">See running trains, brick-built cities, castles, and more at our public shows across northern Illinois.</p>
       <p class="rename-note">The same club, called Northern Illinois LEGO Train Club until 2027.</p>
       <div class="home-actions">

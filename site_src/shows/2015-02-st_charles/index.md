@@ -4,11 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # St. Charles Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **February 21 - 22, 2015**
 
 St. Charles
 
-[St. Charles Public Library](https://www.scpld.org/)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -16,8 +20,8 @@ St. Charles
 <section class="show-calendar" aria-labelledby="show-calendar-2015-02-st_charles-2015-02">
 <h2 id="show-calendar-2015-02-st_charles-2015-02">February 2015</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <time class="show-calendar__day" datetime="2015-02-01">1</time>
 <time class="show-calendar__day" datetime="2015-02-02">2</time>
@@ -53,3 +57,10 @@ St. Charles
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [St. Charles Public Library](https://www.scpld.org/)

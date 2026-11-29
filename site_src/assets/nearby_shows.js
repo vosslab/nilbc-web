@@ -3,8 +3,11 @@ const showList = document.querySelector(".show-list");
 
 if (nearbySection && showList) {
   const cards = [...showList.querySelectorAll(".show-card")];
+  const eligibleCards = cards.filter((card) => card.hasAttribute("data-zip-eligible"));
 
-  if (cards.length) {
+  if (eligibleCards.length) {
+    const months = showList.querySelectorAll(".visit-month");
+    const markedDays = showList.querySelectorAll(".show-calendar__day--show");
     const form = nearbySection.querySelector("[data-nearby-shows-form]");
     const input = form.querySelector("#nearby-zip");
     const clearButton = nearbySection.querySelector("[data-nearby-shows-clear]");
@@ -12,16 +15,36 @@ if (nearbySection && showList) {
     let zipCentroids;
     let searchNumber = 0;
 
-    function showAll() {
+    function updateVisibility(visibleCards) {
+      const visibleShows = new Set([...visibleCards].map((card) => card.dataset.showId));
       cards.forEach((card) => {
-        card.hidden = false;
+        card.hidden = !visibleCards.has(card);
+      });
+      months.forEach((month) => {
+        month.hidden = !month.querySelector(".show-card:not([hidden])");
+      });
+      markedDays.forEach((day) => {
+        const showLabels = day.querySelectorAll("[data-calendar-show]");
+        showLabels.forEach((label) => {
+          label.hidden = !visibleShows.has(label.dataset.calendarShow);
+        });
+        day.classList.toggle(
+          "show-calendar__day--show",
+          day.querySelector("[data-calendar-show]:not([hidden])") !== null,
+        );
+      });
+    }
+
+    function showAll() {
+      updateVisibility(new Set(cards));
+      cards.forEach((card) => {
         card.querySelector("[data-nearby-shows-distance]")?.remove();
       });
       clearButton.hidden = true;
     }
 
     function mappedShows() {
-      return cards.flatMap((card) => {
+      return eligibleCards.flatMap((card) => {
         const latitude = Number(card.dataset.showLat);
         const longitude = Number(card.dataset.showLon);
         if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return [];
@@ -109,15 +132,16 @@ if (nearbySection && showList) {
       const nearbyMatches = matches.filter((show) => show.distance <= 10);
       const nearbyCards = new Set(nearbyMatches.map((show) => show.card));
 
-      cards.forEach((card) => {
-        card.hidden = !nearbyCards.has(card);
-      });
+      updateVisibility(nearbyCards);
       nearbyMatches.forEach((show) => showDistance(show.card, show.distance));
       clearButton.hidden = false;
 
-      const unmappedCount = cards.length - locatedShows.length;
-      const matchText = nearbyMatches.length
-        ? `${nearbyMatches.length} upcoming ${nearbyMatches.length === 1 ? "show is" : "shows are"} within 10 miles of ${zip}.`
+      const upcomingShows = new Set(eligibleCards.map((card) => card.dataset.showId));
+      const locatedShowIds = new Set(locatedShows.map(({ card }) => card.dataset.showId));
+      const matchCount = new Set(nearbyMatches.map(({ card }) => card.dataset.showId)).size;
+      const unmappedCount = upcomingShows.size - locatedShowIds.size;
+      const matchText = matchCount
+        ? `${matchCount} upcoming ${matchCount === 1 ? "show is" : "shows are"} within 10 miles of ${zip}.`
         : `No upcoming shows are within 10 miles of ${zip}.`;
       const unmappedText = unmappedCount
         ? ` ${unmappedCount} upcoming ${unmappedCount === 1 ? "show has" : "shows have"} no mapped location.`

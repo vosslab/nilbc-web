@@ -4,11 +4,13 @@ breadcrumb_parent: shows/index.md
 
 # Chicago Choral Artists Fundraiser Show - Oak Park, IL
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **February 17 - 18, 2018**
 
-## Photos
-
-[Photo album](https://www.facebook.com/media/set/?set=a.1762340673830765&type=1&l=6bd2bb6bd3)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -16,8 +18,8 @@ breadcrumb_parent: shows/index.md
 <section class="show-calendar" aria-labelledby="show-calendar-2018-02-choral_fundraiser-2018-02">
 <h2 id="show-calendar-2018-02-choral_fundraiser-2018-02">February 2018</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -57,3 +59,10 @@ breadcrumb_parent: shows/index.md
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Show photo album](https://www.facebook.com/media/set/?set=a.1762340673830765&type=1&l=6bd2bb6bd3)

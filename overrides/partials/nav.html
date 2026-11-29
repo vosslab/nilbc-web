@@ -3,9 +3,6 @@
 {% if "navigation.tabs" in features %}
   {% set class = class ~ " md-nav--lifted" %}
 {% endif %}
-{% if "toc.integrate" in features %}
-  {% set class = class ~ " md-nav--integrated" %}
-{% endif %}
 <nav class="{{ class }}" id="site-navigation-fallback" aria-label="{{ lang.t('nav') }}" data-md-level="0">
   <a class="site-drawer-close site-drawer-fallback-close" href="#site-navigation-closed" aria-label="Close navigation">Close</a>
   <label class="md-nav__title" for="__drawer">

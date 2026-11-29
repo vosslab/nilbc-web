@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Barrington Area Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **September 6 - 7, 2025**
 
 Barrington
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-photos -->
 
@@ -14,6 +20,23 @@ Barrington
 <a href="../../assets/images/shows/2025-09-barrington/photos/barrington_landscape_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_landscape_2025.webp" alt="A brick-built rocky hill with dense green and yellow foliage, blue water, a small sailboat, railway tracks, and a yellow lattice tower." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Riverside railway.</figcaption>
 </figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Display plan
+
+The final drawing shows a double-track rectangular loop with a separate row of tables.
+
+The main routes in the plan add up to about 220 feet of track.
+
+[![Two tracks loop around the main display, with a separate row of tables alongside.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="370" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
+
+<!-- Simplified from Roger Snow's final drawing (revision B). -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
 
@@ -52,16 +75,14 @@ Barrington
 </figure>
 </div>
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-09-06-barrington) &middot; Credit: NILTC archive; uploaded by Jason C.
+<!-- END GENERATED: show-photo-gallery -->
 
-<!-- END GENERATED: show-photos -->
+## External links
 
-## Display plan
+<!-- BEGIN GENERATED: show-photo-credit -->
 
-The final drawing shows a double-track rectangular loop with a separate row of tables.
+### Photo credit
 
-The main routes in the plan add up to about 220 feet of track.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-09-06-barrington) &middot; Photos by NILTC archive; uploaded by Jason C.
 
-![Two tracks loop around the main display, with a separate row of tables alongside.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="370" loading="lazy" }
-
-Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-09-barrington/layout.svg).
+<!-- END GENERATED: show-photo-credit -->

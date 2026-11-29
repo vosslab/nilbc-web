@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Ela Area Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **September 12 - 13, 2026**
 
 Lake Zurich
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-photos -->
 
@@ -14,6 +20,13 @@ Lake Zurich
 <a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp" alt="A red brick-built Canadian Pacific diesel locomotive numbered 7309, with gray handrails and a black underframe, on display track." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Canadian Pacific 7309.</figcaption>
 </figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
 
@@ -56,8 +69,16 @@ Lake Zurich
 </figure>
 </div>
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area) &middot; Credit: NILTC archive; uploaded by Kerbear.
+<!-- END GENERATED: show-photo-gallery -->
 
-<!-- END GENERATED: show-photos -->
+## External links
 
-[Ela Area Public Library](https://www.eapl.org/)
+- [Ela Area Public Library](https://www.eapl.org/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area) &middot; Photos by NILTC archive; uploaded by Kerbear.
+
+<!-- END GENERATED: show-photo-credit -->

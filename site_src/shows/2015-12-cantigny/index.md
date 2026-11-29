@@ -4,27 +4,35 @@ breadcrumb_parent: shows/index.md
 
 # Cantigny
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **December 12 - 13, 2015**
 
 1S151 Winfield Road, Wheaton, IL, 60189
 
-[Cantigny](https://cantigny.org/plan-your-visit/location/)
-
-## Setting up at Cantigny
+</div>
+<div class="show-intro__media">
 
 <figure class="show-photo show-photo--lead">
 <a class="show-video" href="https://www.youtube.com/watch?v=sub_Cp9ksCs">
-<img src="https://i.ytimg.com/vi/sub_Cp9ksCs/hq720.jpg" srcset="https://i.ytimg.com/vi/sub_Cp9ksCs/mqdefault.jpg 320w, https://i.ytimg.com/vi/sub_Cp9ksCs/hq720.jpg 1280w" sizes="(width < 50rem) calc(100vw - 2rem), 55rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
+<img src="https://i.ytimg.com/vi/sub_Cp9ksCs/hq720.jpg" srcset="https://i.ytimg.com/vi/sub_Cp9ksCs/mqdefault.jpg 320w, https://i.ytimg.com/vi/sub_Cp9ksCs/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
 <span>Watch the Cantigny setup</span></a>
-<figcaption>Builders prepare the display on the Friday before the holiday show. Video by 187-J4CK4L. <a href="https://www.youtube.com/watch?v=sub_Cp9ksCs">Watch on YouTube</a>.</figcaption>
+<figcaption>Builders prepare the display on the Friday before the holiday show. Video by 187-J4CK4L.</figcaption>
 </figure>
+
+</div>
+</div>
 
 ## A battleship and city scenes
 
 The holiday show featured a 26-foot model of the USS Missouri and small jokes tucked into the
-city. The [Daily Herald show report](https://www.dailyherald.com/20151213/news/lego-fans-flock-to-cantignys-annual-show/)
-describes SpongeBob in a rooftop hot tub and Superman circling the Willis Tower.
+city, including SpongeBob in a rooftop hot tub and Superman circling the Willis Tower.
 
-## Photos
+## External links
 
-[Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304191034/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2015) · [Photo album on Facebook](https://www.facebook.com/media/set/?set=a.10153488743158292.1073742005.626358291&type=3)
+- [Watch on YouTube](https://www.youtube.com/watch?v=sub_Cp9ksCs)
+- [Cantigny](https://cantigny.org/plan-your-visit/location/)
+- [Daily Herald show report](https://www.dailyherald.com/20151213/news/lego-fans-flock-to-cantignys-annual-show/)
+- [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304191034/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2015)
+- [Photo album on Facebook](https://www.facebook.com/media/set/?set=a.10153488743158292.1073742005.626358291&type=3)

@@ -4,17 +4,17 @@ breadcrumb_parent: shows/index.md
 
 # High Wheeler Train Show
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **March 2 - 3, 2002**
 
 Harper College
 
 Palatine, IL
 
-The club's first public display measured 17 by 22 feet. [Club history](https://niltc.org/about) and [show announcement](https://news.lugnet.com/trains/org/niltc/?n=20).
-
-## Display
-
-- Members exhibiting: 5
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -22,8 +22,8 @@ The club's first public display measured 17 by 22 feet. [Club history](https://n
 <section class="show-calendar" aria-labelledby="show-calendar-2002-03-high_wheeler-2002-03">
 <h2 id="show-calendar-2002-03-high_wheeler-2002-03">March 2002</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -67,3 +67,17 @@ The club's first public display measured 17 by 22 feet. [Club history](https://n
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## Display
+
+The club's first public display measured 17 by 22 feet.
+
+- Members exhibiting: 5
+
+## External links
+
+- [Club history](https://niltc.org/about)
+- [Show announcement](https://news.lugnet.com/trains/org/niltc/?n=20)

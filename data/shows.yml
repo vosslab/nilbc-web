@@ -452,94 +452,77 @@ events:
 - id: 2028-11-tinley_park
   name: Tinley Park show
   venue: tinley_park_location_pending
-  planned_month: '2028-11'
-  status: tentative
+  month: '2028-11'
 - id: 2028-08-mount_prospect
   venue: mount_prospect_public_library
   start_date: '2028-08-12'
   end_date: '2028-08-13'
-  status: tentative
 - id: 2028-06-brickworld
   name: Brickworld - Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2028-06-17'
   end_date: '2028-06-18'
-  status: tentative
 - id: 2028-04-aurora
   name: Aurora show
   venue: aurora_location_pending
   start_date: '2028-04-15'
   end_date: '2028-04-16'
-  status: tentative
 - id: 2028-03-morton_arboretum
   venue: morton_arboretum
   start_date: '2028-03-04'
   end_date: '2028-03-05'
-  status: tentative
   notes: Check with the Arboretum for admission and visitor hours once the event is announced.
 - id: 2028-02-barrington
   venue: barrington_area_library
   start_date: '2028-02-19'
   end_date: '2028-02-20'
-  status: tentative
 - id: 2028-01-schaumburg
   name: Schaumburg show
   venue: schaumburg_location_pending
   start_date: '2028-01-15'
   end_date: '2028-01-16'
-  status: tentative
 - id: 2027-12-arlington_heights
   venue: ahml
   start_date: '2027-12-04'
   end_date: '2027-12-05'
-  status: tentative
 - id: 2027-11-cary
   venue: cary_area_library
   start_date: '2027-11-06'
   end_date: '2027-11-07'
-  status: tentative
 - id: 2027-10-streamwood
   venue: poplar_creek_public_library
   start_date: '2027-10-02'
   end_date: '2027-10-03'
-  status: tentative
 - id: 2027-09-joliet
   venue: joliet_public_library
   start_date: '2027-09-11'
   end_date: '2027-09-12'
-  status: tentative
 - id: 2027-06-brickworld
   name: Brickworld - Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2027-06-19'
   end_date: '2027-06-20'
-  status: confirmed
   hours: Saturday 9 a.m. to 4 p.m. and Sunday 10 a.m. to 3 p.m.
   host_url: https://www.brickworld.com/convention-schedule
 - id: 2027-05-elk_grove_village
   venue: elk_grove_village_public_library
   start_date: '2027-05-15'
   end_date: '2027-05-16'
-  status: tentative
 - id: 2027-05-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
   start_date: '2027-05-01'
   end_date: '2027-05-02'
-  status: tentative
   hours: Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
-  notes: The convention dates are set. The club's participation is tentative.
   host_url: https://www.brickdays.com/brick-days-omaha
 - id: 2027-04-huntley
   venue: huntley_area_public_library
   start_date: '2027-04-03'
   end_date: '2027-04-04'
-  status: tentative
 - id: 2027-03-morton_arboretum
   venue: morton_arboretum
   start_date: '2027-03-06'
   end_date: '2027-03-07'
-  status: confirmed
   visitor_access: members_only
   visitor_access_note: The show is open to Morton Arboretum members only. Buy a timed ticket online in advance from the Arboretum.
   host_url: https://mortonarb.org/explore/activities/events/lego-trains/
@@ -548,13 +531,11 @@ events:
   venue: bensenville_community_public_library
   start_date: '2027-02-06'
   end_date: '2027-02-07'
-  status: confirmed
   host_url: https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017
 - id: 2027-01-nicholas_conservatory
   venue: nicholas_conservatory_gardens
   start_date: '2027-01-09'
   end_date: '2027-01-10'
-  status: confirmed
   hours: Saturday and Sunday 10 a.m. to 3 p.m.
   notes: Included with regular admission.
   host_url: https://nicholasconservatory.com/sinnissippi-station/
@@ -562,7 +543,6 @@ events:
   venue: glenside_library
   start_date: '2026-12-12'
   end_date: '2026-12-13'
-  status: confirmed
   hours: Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
   host_links:
     - label: Saturday event information from the host
@@ -573,26 +553,22 @@ events:
   venue: downers_grove_public_library
   start_date: '2026-11-14'
   end_date: '2026-11-15'
-  status: confirmed
   planned_main_track_feet: 180
   layout_style: Double-track rectangular loop
 - id: 2026-10-northbrook
   venue: northbrook_public_library
   start_date: '2026-10-17'
   end_date: '2026-10-18'
-  status: confirmed
   planned_main_track_feet: 170
   layout_style: Double-track rectangular loop
 - id: 2026-09-lake_zurich
   venue: ela_area_public_library
   start_date: '2026-09-12'
   end_date: '2026-09-13'
-  status: confirmed
 - id: 2026-08-mount_prospect
   venue: mount_prospect_public_library
   start_date: '2026-08-15'
   end_date: '2026-08-16'
-  status: confirmed
   planned_main_track_feet: 230
   layout_style: Double-track rectangular loop
 - id: 2026-06-brickworld
@@ -600,14 +576,12 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2026-06-20'
   end_date: '2026-06-21'
-  status: confirmed
   planned_main_track_feet: 240
   layout_style: Double-track rectangular loop
 - id: 2026-05-algonquin
   venue: algonquin_public_library
   start_date: '2026-05-02'
   end_date: '2026-05-03'
-  status: confirmed
   planned_main_track_feet: 160
   layout_style: Double-track rectangular loop
   track_feet: 200
@@ -617,21 +591,18 @@ events:
   venue: wheaton_public_library
   start_date: '2026-04-11'
   end_date: '2026-04-12'
-  status: confirmed
   planned_main_track_feet: 160
   layout_style: Linear with end loops
 - id: 2026-03-aurora
   venue: aurora_public_library_santori_branch
   start_date: '2026-03-21'
   end_date: '2026-03-22'
-  status: confirmed
   planned_main_track_feet: 300
   layout_style: Loop with a linear extension
 - id: 2026-02-schaumburg
   venue: schaumburg_public_library_central
   start_date: '2026-02-07'
   end_date: '2026-02-08'
-  status: confirmed
   track_feet: 200
   track_feet_approximate: true
   notes: '[Library winter program guide](https://issuu.com/schaumburglibrary/docs/winter_guide_2025)'
@@ -639,33 +610,28 @@ events:
   venue: morton_arboretum
   start_date: '2026-01-24'
   end_date: '2026-01-25'
-  status: confirmed
 - id: 2025-12-arlington_heights
   venue: ahml
   start_date: '2025-12-13'
   end_date: '2025-12-14'
-  status: confirmed
   planned_main_track_feet: 150
   layout_style: Double-track rectangular loop
 - id: 2025-11-tinley_park
   venue: tinley_park_public_library
   start_date: '2025-11-08'
   end_date: '2025-11-09'
-  status: confirmed
   planned_main_track_feet: 140
   layout_style: Double-track rectangular loop
 - id: 2025-10-oswego
   venue: oswego_public_library_oswego_campus
   start_date: '2025-10-25'
   end_date: '2025-10-26'
-  status: confirmed
   planned_main_track_feet: 160
   layout_style: Double-track rectangular loop
 - id: 2025-09-barrington
   venue: barrington_area_library
   start_date: '2025-09-06'
   end_date: '2025-09-07'
-  status: confirmed
   planned_main_track_feet: 220
   layout_style: Double-track rectangular loop
 - id: 2025-06-brickworld
@@ -673,37 +639,31 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2025-06-14'
   end_date: '2025-06-15'
-  status: confirmed
   planned_main_track_feet: 220
   layout_style: Double-track rectangular loop
 - id: 2025-05-joliet
   venue: joliet_public_library
   start_date: '2025-05-17'
   end_date: '2025-05-18'
-  status: confirmed
   planned_main_track_feet: 150
   layout_style: Double-track rectangular loop
 - id: 2025-04-villa_park
   venue: villa_park_public_library
   start_date: '2025-04-26'
   end_date: '2025-04-27'
-  status: confirmed
 - id: 2025-04-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
   start_date: '2025-04-05'
   end_date: '2025-04-06'
-  status: confirmed
 - id: 2025-03-st_charles
   venue: st_charles_public_library
   start_date: '2025-03-22'
   end_date: '2025-03-23'
-  status: confirmed
 - id: 2025-01-morton_arboretum
   venue: morton_arboretum
   start_date: '2025-01-25'
   end_date: '2025-01-26'
-  status: confirmed
   planned_main_track_feet: 160
   layout_style: Double-track rectangular loop
 - id: 2024-12-brickworld_holiday_joy
@@ -711,14 +671,12 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2024-12-07'
   end_date: '2024-12-08'
-  status: confirmed
   planned_main_track_feet: 250
   layout_style: Double-track rectangular loop
 - id: 2024-10-streamwood
   venue: poplar_creek_public_library
   start_date: '2024-10-05'
   end_date: '2024-10-06'
-  status: confirmed
   planned_main_track_feet: 200
   track_feet: 200
   track_feet_approximate: true
@@ -728,7 +686,6 @@ events:
   venue: geneva_public_library
   start_date: '2024-09-21'
   end_date: '2024-09-22'
-  status: confirmed
   planned_main_track_feet: 190
   layout_style: Double-track rectangular loop
 - id: 2024-06-brickworld
@@ -736,14 +693,12 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2024-06-15'
   end_date: '2024-06-16'
-  status: confirmed
   planned_main_track_feet: 220
   layout_style: Double-track rectangular loop
 - id: 2024-05-palatine
   venue: palatine_public_library
   start_date: '2024-05-04'
   end_date: '2024-05-05'
-  status: confirmed
   planned_main_track_feet: 230
   track_feet: 200
   track_feet_approximate: true
@@ -753,7 +708,6 @@ events:
   venue: huntley_area_public_library
   start_date: '2024-04-13'
   end_date: '2024-04-14'
-  status: confirmed
   planned_main_track_feet: 290
   layout_style: Double-track rectangular loop
 - id: 2024-03-brick_days
@@ -761,12 +715,10 @@ events:
   venue: mid_america_center
   start_date: '2024-03-23'
   end_date: '2024-03-24'
-  status: confirmed
 - id: 2024-03-mount_prospect
   venue: mount_prospect_public_library
   start_date: '2024-03-09'
   end_date: '2024-03-10'
-  status: confirmed
   planned_main_track_feet: 190
   hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
   layout_style: Double-track rectangular loop
@@ -775,14 +727,12 @@ events:
   venue: morton_arboretum
   start_date: '2024-02-24'
   end_date: '2024-02-25'
-  status: confirmed
   planned_main_track_feet: 200
   layout_style: Double-track rectangular loop
 - id: 2024-01-nicholas_conservatory
   venue: nicholas_conservatory_gardens
   start_date: '2024-01-27'
   end_date: '2024-01-28'
-  status: confirmed
   planned_main_track_feet: 230
   layout_style: Dual loops
 - id: 2023-12-brickworld_holiday_joy
@@ -790,84 +740,69 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2023-12-16'
   end_date: '2023-12-17'
-  status: confirmed
 - id: 2023-09-downers_grove
   venue: downers_grove_public_library
   start_date: '2023-09-30'
   end_date: '2023-10-01'
-  status: confirmed
 - id: 2023-09-arlington_heights
   venue: ahml
   start_date: '2023-09-09'
   end_date: '2023-09-10'
-  status: confirmed
 - id: 2023-06-brickworld
   name: Brickworld - Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2023-06-17'
   end_date: '2023-06-18'
-  status: confirmed
 - id: 2023-04-brick_days
   name: Nebraska Brick Days
   venue: mid_america_center
   start_date: '2023-04-22'
   end_date: '2023-04-23'
-  status: confirmed
 - id: 2023-04-east_dundee
   venue: fox_river_valley_public_library_dundee
   start_date: '2023-04-01'
   end_date: '2023-04-02'
-  status: confirmed
 - id: 2023-03-villa_park
   venue: villa_park_public_library
   start_date: '2023-03-11'
   end_date: '2023-03-12'
-  status: confirmed
 - id: 2023-02-bartlett
   venue: bartlett_public_library_district
   start_date: '2023-02-18'
   end_date: '2023-02-19'
-  status: confirmed
 - id: 2023-01-nicholas_conservatory
   venue: nicholas_conservatory_gardens
   start_date: '2023-01-14'
   end_date: '2023-01-15'
-  status: confirmed
 - id: 2022-12-cantigny
   name: 20th Annual LEGO Christmas Show - Cantigny
   venue: cantigny
   start_date: '2022-12-10'
   end_date: '2022-12-11'
-  status: confirmed
   layout_style: Dual loops
 - id: 2022-10-elk_grove_village
   venue: elk_grove_village_public_library
   start_date: '2022-10-22'
   end_date: '2022-10-23'
-  status: confirmed
 - id: 2022-09-cary
   venue: cary_area_library
   start_date: '2022-09-17'
   end_date: '2022-09-18'
-  status: confirmed
   layout_style: Dual loops
 - id: 2022-06-brickworld
   name: Brickworld
   venue: renaissance_schaumburg_convention_center
   start_date: '2022-06-18'
   end_date: '2022-06-19'
-  status: confirmed
 - id: 2022-04-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
   start_date: '2022-04-23'
   end_date: '2022-04-24'
-  status: confirmed
 - id: 2022-03-streamwood
   venue: poplar_creek_public_library
   start_date: '2022-03-05'
   end_date: '2022-03-06'
-  status: confirmed
   track_feet: 200
   track_feet_approximate: true
   notes: '[Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)'
@@ -875,35 +810,29 @@ events:
   venue: geneva_public_library
   start_date: '2022-02-19'
   end_date: '2022-02-20'
-  status: confirmed
 - id: 2021-12-cantigny
   name: 19th Annual LEGO Christmas Show - Cantigny
   venue: cantigny
   start_date: '2021-12-04'
   end_date: '2021-12-05'
-  status: confirmed
 - id: 2021-10-tinley_park
   venue: tinley_park_public_library
   start_date: '2021-10-09'
   end_date: '2021-10-10'
-  status: confirmed
 - id: 2021-07-brick_days
   name: Nebraska Brick Days
   venue: mid_america_center
   start_date: '2021-07-24'
   end_date: '2021-07-25'
-  status: confirmed
 - id: 2020-02-arlington_heights
   venue: ahml
   start_date: '2020-02-15'
   end_date: '2020-02-16'
-  status: confirmed
 - id: 2019-12-cantigny
   name: 18th Annual LEGO Christmas Show - Cantigny
   venue: cantigny
   start_date: '2019-12-14'
   end_date: '2019-12-15'
-  status: confirmed
   notes: '[Brick Model Railroader show report](https://brickmodelrailroader.com/index.php/2019/12/19/return-to-cantigny/)'
   pictures:
   - url: https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/
@@ -914,25 +843,21 @@ events:
   venue: schaumburg_public_library_central
   start_date: '2019-09-21'
   end_date: '2019-09-22'
-  status: confirmed
   host_url: https://www.dailyherald.com/20190910/submitted-content/library-invites-all-ages-to-lego-train-show-exhibit/
 - id: 2019-06-brickworld
   name: Brickworld
   venue: renaissance_schaumburg_convention_center
   start_date: '2019-06-15'
   end_date: '2019-06-16'
-  status: confirmed
 - id: 2019-04-mount_prospect
   venue: mount_prospect_public_library
   start_date: '2019-04-13'
   end_date: '2019-04-14'
-  status: confirmed
 - id: 2019-03-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
   start_date: '2019-03-30'
   end_date: '2019-03-31'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20231204204224/https://www.pirzyk.org/zenphoto/index.php?album=lego/nebraska-brick-days-2019
     title: Archived photo album on Pirzyk.org
@@ -940,7 +865,6 @@ events:
   venue: bloomingdale_public_library
   start_date: '2019-02-23'
   end_date: '2019-02-24'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2248764421855052&type=1&l=b18c68e7b7
 - id: 2018-12-cantigny
@@ -948,7 +872,6 @@ events:
   venue: cantigny
   start_date: '2018-12-08'
   end_date: '2018-12-09'
-  status: confirmed
   notes: '[Brick Model Railroader show report](https://brickmodelrailroader.com/index.php/2018/12/14/2018-cantigny-park-christmas-train-show/)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2131325796932249&type=1&l=960cd3ab7a
@@ -960,7 +883,6 @@ events:
   venue: gail_borden_public_library_elgin
   start_date: '2018-11-03'
   end_date: '2018-11-04'
-  status: confirmed
   track_feet: 180
   members_exhibiting: 13
   notes: '[Library annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17)'
@@ -972,7 +894,6 @@ events:
   venue: tinley_park_public_library
   start_date: '2018-10-13'
   end_date: '2018-10-14'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2049172021814294&type=1&l=b88aa69884
   - url: https://web.archive.org/web/20231204201537/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-tingly-park-2018
@@ -982,21 +903,18 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2018-06-16'
   end_date: '2018-06-17'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2049215021809994&type=1&l=377e952776
 - id: 2018-04-oak_lawn
   venue: oak_lawn_public_library
   start_date: '2018-04-07'
   end_date: '2018-04-08'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2049208635143966&type=1&l=04fd870669
 - id: 2018-03-palatine
   venue: palatine_public_library
   start_date: '2018-03-24'
   end_date: '2018-03-25'
-  status: confirmed
   track_feet: 200
   track_feet_approximate: true
   notes: '[Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)'
@@ -1007,19 +925,16 @@ events:
   venue: mid_america_center
   start_date: '2018-03-10'
   end_date: '2018-03-11'
-  status: confirmed
 - id: 2018-02-choral_fundraiser
   venue: chicago_choral_artists_fundraiser_show_oak_park_il
   start_date: '2018-02-17'
   end_date: '2018-02-18'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.1762340673830765&type=1&l=6bd2bb6bd3
 - id: 2017-12-warrenville_lego_christmas
   venue: 16th_annual_lego_christmas_show_warrenville_il
   start_date: '2017-12-09'
   end_date: '2017-12-10'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.1675567022508131&type=1&l=7e404cd1f0
   - url: https://web.archive.org/web/20231204183703/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-christmas-2017
@@ -1028,23 +943,19 @@ events:
   venue: elk_grove_village_public_library
   start_date: '2017-10-07'
   end_date: '2017-10-08'
-  status: confirmed
 - id: 2017-06-brickworld
   name: Brickworld
   venue: renaissance_schaumburg_convention_center
   start_date: '2017-06-17'
   end_date: '2017-06-18'
-  status: confirmed
 - id: 2017-04-lake_zurich
   venue: ela_area_public_library
   start_date: '2017-04-22'
   end_date: '2017-04-23'
-  status: confirmed
 - id: 2017-03-geneva
   venue: geneva_public_library
   start_date: '2017-03-11'
   end_date: '2017-03-12'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20230324180853/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-geneva-library-2017
     title: Archived photo album on Pirzyk.org
@@ -1052,7 +963,6 @@ events:
   venue: ahml
   start_date: '2017-02-11'
   end_date: '2017-02-12'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20240304191414/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-arlington-heights-library-2017
     title: Archived photo album on Pirzyk.org
@@ -1060,12 +970,10 @@ events:
   venue: abbey_resort
   start_date: '2017-02-04'
   end_date: '2017-02-05'
-  status: confirmed
 - id: 2016-12-cantigny
   venue: cantigny
   start_date: '2016-12-10'
   end_date: '2016-12-11'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20230324183927/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2016
     title: Archived photo album on Pirzyk.org
@@ -1073,7 +981,6 @@ events:
   venue: addison_public_library
   start_date: '2016-10-08'
   end_date: '2016-10-09'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20240304175115/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-addison-2016
     title: Archived photo album on Pirzyk.org
@@ -1082,7 +989,6 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2016-06-18'
   end_date: '2016-06-19'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/photo.php?fbid=10153908601338292&set=a.10153908601113292.1073742017.626358291&type=3
   - url: https://web.archive.org/web/20230324180423/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2016
@@ -1091,35 +997,30 @@ events:
   venue: chicago_choral_artists_fundraiser_river_forest
   start_date: '2016-05-14'
   end_date: '2016-05-15'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.10153831285978292.1073742015.626358291&type=3
 - id: 2016-04-oak_lawn
   venue: oak_lawn_public_library
   start_date: '2016-04-09'
   end_date: '2016-04-10'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.10153753162323292.1073742013.626358291&type=3
 - id: 2016-03-geneva_history_center
   venue: geneva_history_center
   start_date: '2016-03-05'
   end_date: '2016-03-06'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.10153650371833292.1073742010.626358291&type=3
 - id: 2016-02-dupage_history_museum
   venue: dupage_county_historical_museum
   start_date: '2016-02-20'
   end_date: '2016-02-21'
-  status: confirmed
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.10153619284983292.1073742009.626358291&type=3
 - id: 2016-02-abbey_resort
   venue: abbey_resort
   start_date: '2016-02-13'
   end_date: '2016-02-14'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20230324182716/https://www.pirzyk.org/zenphoto/index.php?album=lego/all-star-lego-show-2016
     title: Archived photo album on Pirzyk.org
@@ -1127,7 +1028,6 @@ events:
   venue: cantigny
   start_date: '2015-12-12'
   end_date: '2015-12-13'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20240304191034/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2015
     title: Archived photo album on Pirzyk.org
@@ -1136,23 +1036,19 @@ events:
   venue: southland_model_train_show
   start_date: '2015-10-10'
   end_date: '2015-10-11'
-  status: confirmed
 - id: 2015-09-itasca
   venue: itasca_community_library
   start_date: '2015-09-12'
   end_date: '2015-09-13'
-  status: confirmed
 - id: 2015-06-brickworld
   name: Brickworld
   venue: renaissance_schaumburg_convention_center
   start_date: '2015-06-20'
   end_date: '2015-06-21'
-  status: confirmed
 - id: 2015-04-lake_zurich
   venue: ela_area_public_library
   start_date: '2015-04-18'
   end_date: '2015-04-19'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20240418234806/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-lake-zurich-public-library-2015
     title: Archived photo album on Pirzyk.org
@@ -1160,7 +1056,6 @@ events:
   venue: geneva_public_library
   start_date: '2015-03-07'
   end_date: '2015-03-08'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20240304192421/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-geneva-library-2015
     title: Archived photo album on Pirzyk.org
@@ -1168,12 +1063,10 @@ events:
   venue: st_charles_public_library
   start_date: '2015-02-21'
   end_date: '2015-02-22'
-  status: confirmed
 - id: 2014-12-cantigny
   venue: cantigny
   start_date: '2014-12-13'
   end_date: '2014-12-14'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20231204193234/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2014
     title: Archived photo album on Pirzyk.org
@@ -1181,7 +1074,6 @@ events:
   venue: crystal_lake_public_library
   start_date: '2014-10-11'
   end_date: '2014-10-12'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20231204183529/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-crystal-lake-public-library-2014
     title: Archived photo album on Pirzyk.org
@@ -1190,7 +1082,6 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2014-06-14'
   end_date: '2014-06-15'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20240304185114/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2014
     title: Archived photo album on Pirzyk.org
@@ -1198,12 +1089,10 @@ events:
   venue: blackberry_farm
   start_date: '2014-04-26'
   end_date: '2014-04-27'
-  status: confirmed
 - id: 2014-04-oak_lawn
   venue: oak_lawn_public_library
   start_date: '2014-04-12'
   end_date: '2014-04-13'
-  status: confirmed
   pictures:
   - url: https://web.archive.org/web/20231204201418/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-oak-lawn-public-library
     title: Archived photo album on Pirzyk.org
@@ -1211,98 +1100,80 @@ events:
   venue: geneva_history_center
   start_date: '2014-03-08'
   end_date: '2014-03-09'
-  status: confirmed
 - id: 2014-02-dupage_history_museum
   venue: dupage_county_historical_museum
   start_date: '2014-02-08'
   end_date: '2014-02-09'
-  status: confirmed
 - id: 2013-12-cantigny
   venue: cantigny
   start_date: '2013-12-14'
   end_date: '2013-12-15'
-  status: confirmed
 - id: 2013-10-addison
   venue: addison_public_library
   start_date: '2013-10-26'
   end_date: '2013-10-27'
-  status: confirmed
 - id: 2013-09-crystal_lake
   venue: crystal_lake_public_library
   start_date: '2013-09-21'
   end_date: '2013-09-22'
-  status: confirmed
 - id: 2013-08-wizard_world
   name: Wizard World Chicago
   venue: donald_e_stephens_convention_center
   start_date: '2013-08-10'
   end_date: '2013-08-11'
-  status: confirmed
 - id: 2013-06-brickworld
   name: Brickworld
   venue: renaissance_schaumburg_convention_center
   start_date: '2013-06-15'
   end_date: '2013-06-16'
-  status: confirmed
 - id: 2013-04-lombard
   venue: helen_plum_library_lombard
   start_date: '2013-04-27'
   end_date: '2013-04-28'
-  status: confirmed
 - id: 2013-03-geneva
   venue: geneva_public_library
   start_date: '2013-03-16'
   end_date: '2013-03-17'
-  status: confirmed
 - id: 2013-02-dupage_history_museum
   venue: dupage_county_historical_museum
   start_date: '2013-02-16'
   end_date: '2013-02-17'
-  status: confirmed
 - id: 2013-02-abbey_resort
   venue: abbey_resort
   start_date: '2013-02-16'
   end_date: '2013-02-17'
-  status: confirmed
 - id: 2012-12-cantigny
   venue: cantigny
   start_date: '2012-12-08'
   end_date: '2012-12-09'
-  status: confirmed
   notes: '[Watch the 2012 builder interview](https://www.youtube.com/watch?v=EHqW6MXctMo)'
 - id: 2012-10-cary
   venue: cary_area_library
   start_date: '2012-10-20'
   end_date: '2012-10-21'
-  status: confirmed
   pictures:
   - url: https://www.flickr.com/photos/pepa_quin/8187475749/
 - id: 2012-09-arlington_heights
   venue: ahml
   start_date: '2012-09-15'
   end_date: '2012-09-16'
-  status: confirmed
 - id: 2012-06-brickworld
   name: Brickworld
   venue: westin_north_shore_hotel
   start_date: '2012-06-16'
   end_date: '2012-06-17'
-  status: confirmed
 - id: 2012-03-geneva_history_center
   venue: geneva_history_center
   start_date: '2012-03-17'
   end_date: '2012-03-18'
-  status: confirmed
 - id: 2012-02-oak_lawn
   venue: oak_lawn_public_library
   start_date: '2012-02-18'
   end_date: '2012-02-19'
-  status: confirmed
 - id: 2011-12-cantigny
   venue: cantigny
   start_date: '2011-12-10'
   end_date: '2011-12-11'
-  status: confirmed
   members_exhibiting: 18
   notes: '[Daily Herald show coverage](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)'
   pictures:
@@ -1311,12 +1182,10 @@ events:
   venue: glen_ellyn_public_library
   start_date: '2011-10-15'
   end_date: '2011-10-16'
-  status: confirmed
 - id: 2011-09-crystal_lake
   venue: crystal_lake_public_library
   start_date: '2011-09-10'
   end_date: '2011-09-11'
-  status: confirmed
   pictures:
   - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=483816
 - id: 2011-06-brickworld
@@ -1324,33 +1193,28 @@ events:
   venue: westin_north_shore_hotel
   start_date: '2011-06-18'
   end_date: '2011-06-19'
-  status: confirmed
   pictures:
   - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164
 - id: 2011-04-geneva_history_center
   venue: geneva_history_center
   start_date: '2011-04-30'
   end_date: '2011-05-01'
-  status: confirmed
   pictures:
   - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573
 - id: 2011-03-geneva
   venue: geneva_public_library
   start_date: '2011-03-12'
   end_date: '2011-03-13'
-  status: confirmed
   pictures:
   - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=467285
 - id: 2011-02-lombard
   venue: helen_plum_library_lombard
   start_date: '2011-02-26'
   end_date: '2011-02-27'
-  status: confirmed
 - id: 2010-12-cantigny
   venue: cantigny
   start_date: '2010-12-11'
   end_date: '2010-12-12'
-  status: confirmed
   layout_style: Dual loops
   notes: '[Daily Herald show coverage](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)'
 - id: 2010-10-lego_kidsfest
@@ -1358,23 +1222,19 @@ events:
   venue: mccormick_place
   start_date: '2010-10-29'
   end_date: '2010-10-31'
-  status: confirmed
 - id: 2010-10-st_charles_scarecrow_fest
   venue: st_charles_scarecrow_fest
   start_date: '2010-10-08'
   end_date: '2010-10-10'
-  status: confirmed
 - id: 2010-09-arlington_heights
   venue: ahml
   start_date: '2010-09-11'
   end_date: '2010-09-12'
-  status: confirmed
 - id: 2010-06-brickworld
   name: Brickworld
   venue: westin_north_shore_hotel
   start_date: '2010-06-19'
   end_date: '2010-06-20'
-  status: confirmed
   pictures:
   - url: https://www.flickr.com/photos/pepa_quin/albums/72157624347519408/
     title: Planet Express album
@@ -1385,55 +1245,47 @@ events:
   venue: barrington_area_library
   start_date: '2008-07-19'
   end_date: '2008-07-20'
-  status: confirmed
   notes: '[Library organizer''s recap](https://nerdgirltalking.wordpress.com/2008/07/20/legos-galore/)'
 - id: 2008-06-brickworld
   name: Brickworld
   venue: westin_north_shore_hotel
   start_date: '2008-06-21'
   end_date: '2008-06-22'
-  status: confirmed
   host_url: https://news.lugnet.com/announce/?n=3752
 - id: 2005-07-national_train_show
   name: NMRA National Train Show
   venue: cinergy_center
   start_date: '2005-07-08'
   end_date: '2005-07-10'
-  status: confirmed
   host_url: https://news.lugnet.com/events/?n=1480
 - id: 2005-02-geneva
   venue: geneva_public_library
   start_date: '2005-02-12'
   end_date: '2005-02-13'
-  status: confirmed
   notes: '[Club announcement](https://news.lugnet.com/trains/?n=24035)'
 - id: 2004-12-midwest_lego_train
   name: 2nd Annual Midwest LEGO Train Show
   venue: cantigny
   start_date: '2004-12-04'
   end_date: '2004-12-05'
-  status: confirmed
   host_url: https://news.lugnet.com/announce/?n=2538
 - id: 2004-03-all_american_railroad
   name: All American Railroad Show
   venue: lyons_township_high_school_fieldhouse
   start_date: '2004-03-13'
   end_date: '2004-03-13'
-  status: confirmed
   notes: '[Club announcement](https://news.lugnet.com/trains/org/niltc/?n=87)'
 - id: 2004-03-high_wheeler
   name: High Wheeler Train Show
   venue: harper_college
   start_date: '2004-03-06'
   end_date: '2004-03-07'
-  status: confirmed
   notes: '[Club announcement](https://news.lugnet.com/trains/org/niltc/?n=86)'
 - id: 2003-12-midwest_lego_train
   name: 1st Midwest LEGO Train Show
   venue: cantigny
   start_date: '2003-12-06'
   end_date: '2003-12-07'
-  status: confirmed
   host_url: https://news.lugnet.com/trains/org/niltc/?n=75
   pictures:
   - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=65252
@@ -1443,35 +1295,30 @@ events:
   date_ranges:
   - ['2003-08-15', '2003-08-17']
   - ['2003-08-23', '2003-08-24']
-  status: confirmed
   notes: '[Club announcement](https://news.lugnet.com/announce/?n=2196)'
 - id: 2003-03-all_american_railroad
   name: All American Railroad Show
   venue: la_grange
   start_date: '2003-03-15'
   end_date: '2003-03-15'
-  status: confirmed
   notes: '[Club report](https://news.lugnet.com/announce/?n=2014)'
 - id: 2003-03-high_wheeler
   name: High Wheeler Train Show
   venue: harper_college
   start_date: '2003-03-08'
   end_date: '2003-03-09'
-  status: confirmed
   notes: '[Club report](https://news.lugnet.com/announce/?n=2014)'
 - id: 2002-12-cantigny
   name: Model Train Show at Cantigny
   venue: cantigny
   start_date: '2002-12-07'
   end_date: '2002-12-08'
-  status: confirmed
   notes: '[Club announcement](https://news.lugnet.com/announce/?n=1877)'
 - id: 2002-06-tca_convention
   name: Train Collectors Association National Convention
   venue: pheasant_run_resort
   start_date: '2002-06-27'
   end_date: '2002-06-29'
-  status: confirmed
   notes: '[Club report](https://news.lugnet.com/announce/?n=1675)'
   pictures:
   - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798
@@ -1480,6 +1327,5 @@ events:
   venue: harper_college
   start_date: '2002-03-02'
   end_date: '2002-03-03'
-  status: confirmed
   members_exhibiting: 5
   notes: The club's first public display measured 17 by 22 feet. [Club history](https://niltc.org/about) and [show announcement](https://news.lugnet.com/trains/org/niltc/?n=20).

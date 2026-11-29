@@ -81,10 +81,12 @@ def gallery_markdown(shows: list[Show], show_media: dict) -> str:
 				continue
 			loading = ' loading="lazy"' if photos else ""
 			attributes = f'width="{image["width"]}" height="{image["height"]}"{loading}'
-			photos.extend((
-				f"## [{title}]({show_path})",
-				f"[![{image['alt']}](../{image['path']}){{ {attributes} }}]({show_path})",
-			))
+			photos.append(
+				'<section markdown="1">\n\n'
+				f"## [{title}]({show_path})\n\n"
+				f"[![{image['alt']}](../{image['path']}){{ {attributes} }}]({show_path})\n\n"
+				"</section>"
+			)
 		for album in show.data.get("pictures", []):
 			if not isinstance(album, dict) or not album.get("gallery"):
 				continue
@@ -96,14 +98,16 @@ def gallery_markdown(shows: list[Show], show_media: dict) -> str:
 				f"- [{show.name}, {show.start.year}]({show_path}) &middot; "
 				f"[{album['title']}]({url}) by {album['credit']}.{description}"
 			)
+	parts = []
+	if photos:
+		parts.extend(('<div class="show-gallery" markdown="1">', *photos, "</div>"))
 	if albums:
-		photos.extend(("## Historic public albums", "\n".join(albums)))
-	markdown = "\n\n".join(photos) + "\n"
-	return markdown
+		parts.extend(("## Historic public albums", "\n".join(albums)))
+	return "\n\n".join(parts) + "\n"
 
 
-def show_photo_regions(show_media: dict) -> dict[str, str]:
-	"""Generate only the photo region so the rest of each show page stays editable."""
+def show_photo_regions(show_media: dict) -> dict[str, dict[str, str]]:
+	"""Generate the lead, gallery, and credit regions for each show with archive photos."""
 	regions = {}
 	for show_id, media in show_media.items():
 		images = media.get("images", [])
@@ -111,18 +115,18 @@ def show_photo_regions(show_media: dict) -> dict[str, str]:
 			continue
 		credits = {image.get("credit") for image in images}
 		common_credit = images[0].get("credit") if len(credits) == 1 else None
-		parts = [_show_photo(images[0], lead=True, common_credit=common_credit)]
+		parts = {"show-photos": _show_photo(images[0], lead=True, common_credit=common_credit)}
 		if len(images) > 1:
 			gallery = "\n".join(_show_photo(image, lead=False, common_credit=common_credit) for image in images[1:])
-			parts.extend(("## Show photos", f'<div class="show-photo-grid">\n{gallery}\n</div>'))
+			parts["show-photo-gallery"] = f'## Show photos\n\n<div class="show-photo-grid">\n{gallery}\n</div>'
 		source = []
 		if media.get("source_url"):
 			source.append(f"[Original club photos]({media['source_url']})")
 		if common_credit:
-			source.append(f"Credit: {common_credit}.")
+			source.append(f"Photos by {common_credit}.")
 		if source:
-			parts.append(" &middot; ".join(source))
-		regions[show_id] = "\n\n".join(parts)
+			parts["show-photo-credit"] = "### Photo credit\n\n" + " &middot; ".join(source)
+		regions[show_id] = parts
 	return regions
 
 

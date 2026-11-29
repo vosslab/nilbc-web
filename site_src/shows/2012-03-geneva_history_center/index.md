@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Geneva History Center
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **March 17 - 18, 2012**
 
 Geneva, IL
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -14,8 +20,8 @@ Geneva, IL
 <section class="show-calendar" aria-labelledby="show-calendar-2012-03-geneva_history_center-2012-03">
 <h2 id="show-calendar-2012-03-geneva_history_center-2012-03">March 2012</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -58,3 +64,6 @@ Geneva, IL
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>

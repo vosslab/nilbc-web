@@ -4,11 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Ela Area Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 22 - 23, 2017**
 
 Lake Zurich
 
-[Ela Area Public Library](https://www.eapl.org/)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -16,8 +20,8 @@ Lake Zurich
 <section class="show-calendar" aria-labelledby="show-calendar-2017-04-lake_zurich-2017-04">
 <h2 id="show-calendar-2017-04-lake_zurich-2017-04">April 2017</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -61,3 +65,10 @@ Lake Zurich
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Ela Area Public Library](https://www.eapl.org/)

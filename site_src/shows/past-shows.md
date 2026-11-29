@@ -1,7 +1,5 @@
 ---
 title: Past shows
-hide:
-  - toc
 ---
 
 # Past shows

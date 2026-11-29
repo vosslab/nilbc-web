@@ -4,13 +4,17 @@ breadcrumb_parent: shows/index.md
 
 # Brick Days Omaha
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 23 - 24, 2022**
 
 Mid-America Center
 
 Council Bluffs, IA
 
-[Brick Days event listing](https://www.lolugclub.org/event/brick-days-omaha-2022/)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -18,8 +22,8 @@ Council Bluffs, IA
 <section class="show-calendar" aria-labelledby="show-calendar-2022-04-brick_days-2022-04">
 <h2 id="show-calendar-2022-04-brick_days-2022-04">April 2022</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -62,3 +66,10 @@ Council Bluffs, IA
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Brick Days event listing](https://www.lolugclub.org/event/brick-days-omaha-2022/)

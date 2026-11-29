@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Wheaton Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 11 - 12, 2026**
 
 225 N. Cross St., Wheaton, IL, 60187
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-photos -->
 
@@ -14,6 +20,23 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_horses_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_horses_2026.webp" alt="Two white horse figures stand on a landscaped riverbank with blue water, gray rocks, green plants, and a forested cliff." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Horses by the river. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
 </figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Display plan
+
+The plan is linear with end loops connected by a long, curved run.
+
+The main routes in the plan add up to about 160 feet of track.
+
+[![A curved run connects the rounded return tracks at opposite ends of the display.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2026-04-wheaton/layout.svg)
+
+<!-- Simplified from Roger Snow's final drawing (revision A). -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
 
@@ -36,18 +59,16 @@ breadcrumb_parent: shows/index.md
 </figure>
 </div>
 
+<!-- END GENERATED: show-photo-gallery -->
+
+## External links
+
+- [Wheaton Public Library](https://www.wheatonlibrary.org/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
 [Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-04-11-wheaton)
 
-<!-- END GENERATED: show-photos -->
-
-[Wheaton Public Library](https://www.wheatonlibrary.org/)
-
-## Display plan
-
-The plan is linear with end loops connected by a long, curved run.
-
-The main routes in the plan add up to about 160 feet of track.
-
-![A curved run connects the rounded return tracks at opposite ends of the display.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="756" loading="lazy" }
-
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg).
+<!-- END GENERATED: show-photo-credit -->

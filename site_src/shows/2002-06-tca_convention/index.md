@@ -4,19 +4,17 @@ breadcrumb_parent: shows/index.md
 
 # Train Collectors Association National Convention
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **June 27 - 29, 2002**
 
 Pheasant Run Resort
 
 St. Charles, IL
 
-[Club report](https://news.lugnet.com/announce/?n=1675)
-
-The club report describes member modules, including a Swiss module with a working cog railway.
-
-## Photos
-
-[Photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -24,8 +22,8 @@ The club report describes member modules, including a Swiss module with a workin
 <section class="show-calendar" aria-labelledby="show-calendar-2002-06-tca_convention-2002-06">
 <h2 id="show-calendar-2002-06-tca_convention-2002-06">June 2002</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -69,3 +67,15 @@ The club report describes member modules, including a Swiss module with a workin
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## Display
+
+The club report describes member modules, including a Swiss module with a working cog railway.
+
+## External links
+
+- [Club report](https://news.lugnet.com/announce/?n=1675)
+- [Show photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798)

@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Blackberry Farm
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 26 - 27, 2014**
 
 Aurora, IL
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -14,8 +20,8 @@ Aurora, IL
 <section class="show-calendar" aria-labelledby="show-calendar-2014-04-blackberry_farm-2014-04">
 <h2 id="show-calendar-2014-04-blackberry_farm-2014-04">April 2014</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -55,3 +61,6 @@ Aurora, IL
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>

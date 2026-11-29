@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Downers Grove Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **September 30, 2023 - October 1, 2023**
 
 Downers Grove
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -14,8 +20,8 @@ Downers Grove
 <section class="show-calendar" aria-labelledby="show-calendar-2023-09-downers_grove-2023-09">
 <h2 id="show-calendar-2023-09-downers_grove-2023-09">September 2023</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -58,8 +64,8 @@ Downers Grove
 <section class="show-calendar" aria-labelledby="show-calendar-2023-09-downers_grove-2023-10">
 <h2 id="show-calendar-2023-09-downers_grove-2023-10">October 2023</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <time class="show-calendar__day show-calendar__day--show" datetime="2023-10-01">1<span class="visually-hidden">: Downers Grove Public Library</span></time>
 <time class="show-calendar__day" datetime="2023-10-02">2</time>
@@ -98,3 +104,6 @@ Downers Grove
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>

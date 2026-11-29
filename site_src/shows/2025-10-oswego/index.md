@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Oswego Public Library - Oswego Campus
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **October 25 - 26, 2025**
 
 Oswego
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-photos -->
 
@@ -14,6 +20,23 @@ Oswego
 <a href="../../assets/images/shows/2025-10-oswego/photos/oswego_spider_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_spider_2025.webp" alt="A large brown brick-built spider carrying tan spiderlings stands over a forest diorama with plants, rocks, water, and a red mushroom." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Woodland spider.</figcaption>
 </figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Display plan
+
+The final drawing shows a double-track rectangular loop around an open center.
+
+The main routes in the plan add up to about 160 feet of track.
+
+[![A broad rectangular railway loops around a hollow central viewing space, with paired curves at each end.](../../assets/images/shows/2025-10-oswego/layout.svg){ width="720" height="489" loading="lazy" }](../../assets/images/shows/2025-10-oswego/layout.svg)
+
+<!-- Simplified from Roger Snow's final drawing (revision D). -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
 
@@ -36,16 +59,14 @@ Oswego
 </figure>
 </div>
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-10-25-oswego) &middot; Credit: NILTC archive; uploaded by Andertoons.
+<!-- END GENERATED: show-photo-gallery -->
 
-<!-- END GENERATED: show-photos -->
+## External links
 
-## Display plan
+<!-- BEGIN GENERATED: show-photo-credit -->
 
-The final drawing shows a double-track rectangular loop around an open center.
+### Photo credit
 
-The main routes in the plan add up to about 160 feet of track.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-10-25-oswego) &middot; Photos by NILTC archive; uploaded by Andertoons.
 
-![A broad rectangular railway loops around a hollow central viewing space, with paired curves at each end.](../../assets/images/shows/2025-10-oswego/layout.svg){ width="720" height="489" loading="lazy" }
-
-Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-10-oswego/layout.svg).
+<!-- END GENERATED: show-photo-credit -->

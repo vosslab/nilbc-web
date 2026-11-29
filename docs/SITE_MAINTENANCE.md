@@ -32,8 +32,8 @@ python3 devel/generate_content.py
 python3 devel/generate_content.py --check
 ```
 
-This updates the generated regions in the show gallery, Press & coverage, glossary, Builder of the
-Month pages, and marked individual show calendars. It also updates the tracked
+This updates generated regions in the show gallery, Press & coverage, glossary, builder profiles,
+and marked individual show photo, calendar, and venue-photo regions. It also updates the tracked
 [mkdocs_social.yml](../mkdocs_social.yml) used for the native Material social footer. Review those
 files together with the YAML changes, then commit and push them. Keep authored introductions and
 closing paragraphs outside the generated regions.
@@ -77,9 +77,9 @@ When linking to a venue from a show page, use the venue's official catalog name 
   venue where a visitor can find them. Include the town and street address when recorded.
   A venue named in the heading needs no second introduction.
 - Use the same dates as the listing. A month-only listing such as **November 2028** stays
-  month-only. Label a planned show clearly and update the wording once it is confirmed.
-  For a member-only show, say whose members can attend.
-- Include the published visitor hours and link to each event listing supplied by the host.
+  month-only. For a members-only show, say whose members can attend.
+- Include the published visitor hours. Put host event pages and other external links in the
+  bottom `External links` section.
   Give each show photo or diagram alt text that describes what it shows.
 
 A sparse archive entry can stop there. When there is more to tell, choose headings that fit the
@@ -94,33 +94,25 @@ python3 -m pytest -q tests/test_show_page_markdown.py
 Each failing case names the event ID and the missing or conflicting detail. Check the club
 record or host listing, then correct the page, the catalog, or both.
 
-For an exact-date show page that has no photo, video, or display plan, place this marker pair
-after the venue details and regenerate the local content.
-
-```markdown
-<!-- BEGIN GENERATED: show-calendar -->
-<!-- END GENERATED: show-calendar -->
-```
-
-```bash
-source source_me.sh
-python3 devel/generate_content.py
-```
-
-The calendar highlights the dates in each recorded range. Pages with `planned_month` show the
-month as text until the club has exact dates.
-
-This example uses the existing Bensenville venue. Use the same fields for a new event and enter the
-dates and public event link from its host.
+This example uses the existing Bensenville venue. Inclusion in `events:` means the show is approved
+for publication. Use `month` when only the month is known; use exact date fields when the host has
+published the days.
 
 ```yaml
 - id: 2027-02-bensenville
   venue: bensenville_community_public_library
   start_date: '2027-02-06'
   end_date: '2027-02-07'
-  status: confirmed
   host_url: https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017
 ```
+
+Every entry in `data/shows.yml` is approved for publication and the catalog has no status field.
+Use `month: '2028-11'` when the days are unknown, or exact dates when the host has published them.
+The public schedule uses one chronology grouped by month, with compact calendars for exact dates
+and a members-only badge where applicable. Home features exact-date public shows; the ZIP finder
+includes located exact-date public shows. A month-only entry has no calendar. The homepage treats
+a show as current through its final day in America/Chicago. For members-only events, set
+`visitor_access: members_only` and use `visitor_access_note` for eligibility and ticket details.
 
 Add `name` only when the event needs a title different from its venue. Use `notes` for a short
 visitor-facing detail and a link to the source for any statistics. Add `members_exhibiting`,
@@ -144,20 +136,6 @@ running track, leave out yards and sidings beyond the main route, and round the 
 Keep the measurement evidence with the private drawings. A reported `track_feet` total takes
 precedence whenever both values exist.
 
-Each catalog entry declares `status: confirmed` or `status: tentative`. Keep the entry and its
-individual show page in step. The homepage treats a show as current through its final day
-in America/Chicago.
-
-Use `status: tentative` for a show the club is planning. It appears under Planned shows and links
-to its Markdown page. Use `planned_month: '2028-11'` in place of `start_date` and `end_date` when you only
-know the month. When the dates and venue are ready for visitors, enter the exact dates, remove
-`planned_month`, and set `status: confirmed`. Confirmed dates feed the homepage and ZIP finder,
-and the show joins the archive after its final day.
-
-When a host limits a confirmed show to its own members, set `visitor_access: members_only`.
-Use `visitor_access_note` for the host's eligibility and ticket details. Visit lists these events
-in their own section, and the homepage, calendar, and ZIP search feature shows open to the public.
-
 The [show gallery](../site_src/shows/gallery.md) uses the show and media catalogs. To feature an
 external album, add `gallery: true`, a `title`, and a `credit` to its `pictures` entry in
 `shows.yml`. Add an optional
@@ -167,11 +145,10 @@ show's Markdown when it belongs there too.
 
 ### Typical show update
 
-When a host confirms new visitor hours, find the event ID in `shows.yml`, update `hours`, and
-update its Markdown page, and check the upcoming list and show page in the preview. For a new
-event, verify the venue entry, add an item under `events:`, and create its Markdown page. Then
-check the upcoming list on Visit. When this is the next confirmed public show, check the summary
-on Home and the highlighted dates on the Visit calendar.
+When a host confirms new visitor hours, find the event ID in `shows.yml`, update `hours` and its
+Markdown page, then check the monthly chronology and show page in preview. For a new event, verify
+the venue entry, add an approved item under `events:`, and create its Markdown page. Check exact
+dates in the calendar, Home, and ZIP finder when applicable.
 
 ## Add photos and diagrams
 
@@ -209,13 +186,58 @@ image and a visible play label. Credit the uploader in the caption and include a
 YouTube link. Use [the Addison page](../site_src/shows/2016-10-addison/index.md)
 as an example.
 
-On the individual show page, put these markers after the show date and location. Run the local
-collection generator to check the photo paths and metadata and fill the photo region. Commit
-the updated Markdown, catalog, and images together. Edit the rest of the show page in Markdown.
+Keep show facts and lead media together in the intro. Put the show photo or video first; if neither
+exists, use the matching venue exterior; if no matching exterior exists, use the exact-date
+calendar when available.
 
 ```markdown
+# Example Public Library
+
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
+**October 10 - 11, 2027**
+
+Exampleville
+
+</div>
+<div class="show-intro__media">
+
 <!-- BEGIN GENERATED: show-photos -->
 <!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+```
+
+The calendar highlights exact dates in each recorded range. Keep editorial story text in Markdown.
+After the intro and authored information, put the generated photo gallery before `## External
+links`; include its region whenever the show has multiple photos. Put applicable photo-credit
+regions under `## External links` at the page bottom. Run the local collection generator to check
+image paths and metadata. Commit the Markdown, catalog, and images together.
+
+For a page with no show photo or video and no matching venue exterior, put the exact-date
+calendar region inside `show-intro__media`:
+
+```markdown
+<!-- BEGIN GENERATED: show-calendar -->
+<!-- END GENERATED: show-calendar -->
+```
+
+Run `source source_me.sh && python3 devel/generate_content.py` to fill generated regions.
+
+Add the gallery region after the intro and authored information when a show has multiple photos.
+The generator creates its content from the remaining images. Under `## External links`, include
+the photo-credit region when the generator provides a credit or source link.
+
+```markdown
+<!-- BEGIN GENERATED: show-photo-gallery -->
+<!-- END GENERATED: show-photo-gallery -->
+
+## External links
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->
 ```
 
 ```yaml
@@ -257,19 +279,26 @@ example_public_library:
   height: 1000
 ```
 
-Use descriptive `alt` text and record the pixel dimensions of the saved WebP. The caption names
-the building, photographer, year, and exact license and notes the crop. The source link in the
-caption opens the original photo page. Keep the source and license URLs with every photo,
-including contributor-submitted photos.
-
-A show photo or event video preview takes the lead slot. When neither is available, use a venue
-photo after the visit details. An SVG display plan can still appear in its own section. Add the
-optional marker pair and run the local generator.
+Use descriptive `alt` text and record the pixel dimensions of the saved WebP. The generated
+caption identifies the building and year. Put the photographer credit, original photo source,
+exact license, and crop or conversion details in the generated attribution under `## External
+links`. Keep source and license URLs with every photo, including contributor-submitted photos.
 
 ```markdown
 <!-- BEGIN GENERATED: venue-photo -->
 <!-- END GENERATED: venue-photo -->
 ```
+
+Place reusable venue-photo attribution in `## External links` at the page bottom:
+
+```markdown
+<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- END GENERATED: venue-photo-credit -->
+```
+
+Keep private layout provenance in an HTML comment in the editable Markdown. Display plans stay
+secondary to visitor information. Let the page reflow at full width without a right-side table of
+contents, and use responsive image sizes that fit the content column.
 
 ### Layout diagrams
 
@@ -280,8 +309,9 @@ Draw the table footprints and main track with a short legend. Simplify each layo
 routes that carry trains around the display or between its sections. Label it **Display
 plan**, describe its shape and main routes in the image alt text, and link the SVG for zooming.
 Use an installed view or show report for any claim about how the show was set up.
-When a plan-based main-track estimate is available, state the rounded feet and Roger Snow drawing
-attribution beside the plan on the individual show page.
+When a plan-based main-track estimate is available, state the rounded feet beside the plan. Keep
+the drawing source and revision in an HTML comment in the editable Markdown; do not show a separate
+Roger Snow attribution in the page text.
 
 ## Update coverage and terms
 

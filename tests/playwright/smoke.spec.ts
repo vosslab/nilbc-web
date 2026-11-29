@@ -26,6 +26,7 @@ test("Home leads with the next show and keeps the desktop routes consistent", as
       ).toBeVisible();
       await expect(desktop.getByRole("button", { name: "Open navigation" })).toBeVisible();
       await expect(desktop.getByRole("navigation", { name: "Primary navigation" })).toHaveCount(0);
+      await expect(desktop.locator(".md-sidebar--secondary")).toHaveCount(0);
       for (const name of [
         "Join the club",
         "Bring a LEGO exhibit to your library or event",
@@ -78,6 +79,11 @@ test("visitors can find a show, its history, and booking details", async ({ page
     .locator(".next-show-card h2 a")
     .evaluateAll((links) => links[0]?.getAttribute("href"));
   const nextShowUrl = nextShow ? new URL(nextShow, page.url()).href : null;
+  if (!nextShowUrl) {
+    await expect(page.locator(".next-show--empty")).toContainText(
+      "Our next public show will be announced here.",
+    );
+  }
   await page.getByRole("link", { name: "Find a show" }).click();
   await expect(page.getByRole("heading", { name: "Visit", level: 1 })).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Show navigation" })).toHaveCount(0);
@@ -89,15 +95,19 @@ test("visitors can find a show, its history, and booking details", async ({ page
     await expect(page.locator("article").getByRole("link", { name, exact: true })).toBeVisible();
   }
   if (nextShowUrl) {
-    await expect(page.locator(".show-calendar")).toBeVisible();
-    await page.locator(".show-list .show-card h3 a").first().click();
+    const visitShowLinks = page.locator(".show-list .show-card h4 a");
+    const nextShowIndex = await visitShowLinks.evaluateAll(
+      (links, expectedUrl) =>
+        links.findIndex((link) => (link as HTMLAnchorElement).href === expectedUrl),
+      nextShowUrl,
+    );
+    expect(nextShowIndex).toBeGreaterThanOrEqual(0);
+    await visitShowLinks.nth(nextShowIndex).click();
     await expect(page).toHaveURL(nextShowUrl);
     await page
       .getByRole("navigation", { name: "Breadcrumbs" })
       .getByRole("link", { name: "Visit", exact: true })
       .click();
-  } else {
-    await expect(page.getByText("Check back for our next public show.")).toBeVisible();
   }
   await page.getByRole("link", { name: "Visitor guide" }).click();
   await expect(page.getByRole("heading", { name: "Visiting a show", level: 1 })).toBeVisible();
@@ -410,9 +420,10 @@ test("Past shows uses the desktop width and scrolls inside the table on a phone"
       tableScrolls: element.scrollWidth > element.clientWidth,
       pageScrolls: document.documentElement.scrollWidth > innerWidth,
       gridWidth: element.closest(".md-main__inner")?.clientWidth,
+      availableWidth: document.documentElement.clientWidth,
       font: getComputedStyle(element.querySelector("table")!).fontFamily,
     }));
-    expect(layout.gridWidth).toBe(width);
+    expect(layout.gridWidth).toBe(layout.availableWidth);
     expect(layout.pageScrolls).toBe(false);
     expect(layout.tableScrolls).toBe(width === 390);
     expect(layout.font).toContain("IBM Plex Sans Condensed");

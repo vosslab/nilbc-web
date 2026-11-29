@@ -4,13 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Brickworld
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **June 18 - 19, 2011**
 
 Westin North Shore Hotel, Wheeling, IL
 
-## Photos
-
-[Photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -18,8 +20,8 @@ Westin North Shore Hotel, Wheeling, IL
 <section class="show-calendar" aria-labelledby="show-calendar-2011-06-brickworld-2011-06">
 <h2 id="show-calendar-2011-06-brickworld-2011-06">June 2011</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -60,3 +62,10 @@ Westin North Shore Hotel, Wheeling, IL
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Show photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164)

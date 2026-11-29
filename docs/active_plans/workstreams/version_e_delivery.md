@@ -9,10 +9,10 @@ because both August 2003 Day Out with Thomas weekends share one page.
 | Milestone | Owner | Status and evidence |
 | --- | --- | --- |
 | M1 Static build | Build and Pages | Local build emits `dist/`. [mkdocs.yml](../../../mkdocs.yml), [build_github_pages.sh](../../../build_github_pages.sh) |
-| M2 Show records | Catalog | The catalog supplies month-based IDs for 135 NILTC-era shows and 18 confirmed or planned NILBC-era shows. [shows.yml](../../../data/shows.yml) |
+| M2 Show records | Catalog | The catalog supplies month-based IDs for 135 NILTC-era shows and 18 NILBC-era shows approved for publication. [shows.yml](../../../data/shows.yml) |
 | M3 Venue facts | Catalog | Reused verified venue details and public schedule links. Unrecorded statistics stay blank. [shows.yml](../../../data/shows.yml) |
 | M4 Homepage | Design, browser checks | Captured the first 1280 x 800 and 1440 x 900 desktop view and the 390 x 844 phone view. [Homepage source](../../../site_src/index.md) |
-| M5 Calendar | Show core | Generates confirmed shows using America/Chicago dates. Tests cover month boundaries and multi-day events. [test_show_hook.py](../../../tests/test_show_hook.py) |
+| M5 Calendar | Show core | Generates the current monthly chronology using America/Chicago dates, with exact-date calendars and members-only badges. Tests cover month boundaries and multi-day events. [test_show_hook.py](../../../tests/test_show_hook.py) |
 | M6 Show details | Show core, content | All 153 catalog events have an editable show page, including both public weekends of Day Out with Thomas on one page. [show_media.yml](../../../data/show_media.yml), [shows.py](../../../site_hooks/shows.py) |
 | M7 Archive | Show core, browser checks | Unified history and progressive table sorting. Browser tests cover keyboard sorting and browsing with JavaScript disabled. [smoke.spec.ts](../../../tests/playwright/smoke.spec.ts) |
 | M8 Visitor content | Content, audience reviewers | Added [member resources](../../../site_src/members/index.md) and verified the five [release audience routes](../../SITE_AUDIENCES.md) on desktop and phone viewports. |
@@ -66,10 +66,10 @@ The November 28, 2026 local preview check started at Home on a 1280 x 800 deskto
 | Current members | Found the club standards, Brick Track Planner, and the published Glenside show details. |
 | Media | Found the club's founding history, the Glenside host's event link, the media contact, and coverage attributed to the Chicago Tribune. |
 
-The first desktop view showed the club identity, all five audience links, the next confirmed
-public show, and a wide photo of the Barrington display. The phone view showed the five audience
-links and the next show's date and venue. Both views had a public calendar on Visit. The Morton
-Arboretum show appeared in the confirmed member-only section with the host's admission rules.
+The first desktop view showed the club identity, all five audience links, the next public show,
+and a wide photo of the Barrington display. The phone view showed the five audience links and the
+next show's date and venue. Both views had a public calendar on Visit. The Morton Arboretum show
+appeared in the month chronology with a members-only badge and the host's admission rules.
 Upcoming Glenside and archived Northbrook shared the same event-page structure. Northbrook's
 photos showed the display.
 
@@ -82,8 +82,9 @@ and opened as a standalone SVG. The current live Pages site serves the month-bas
 
 Use the exact show ID from [shows.yml](../../../data/shows.yml) when matching an album, report,
 or drawing. The opening month and town help locate the event. Confirm the year, dates, and venue
-inside the source before entering it. Follow the [maintenance guide](../../SITE_MAINTENANCE.md)
-for updates to the catalog, photos, and authored show pages.
+inside the source before entering it. Inclusion in `events:` approves publication; use `month`
+when only the month is known. Follow the [maintenance guide](../../SITE_MAINTENANCE.md) for the
+catalog, photos, and authored show pages.
 
 ### Photos and show records
 
@@ -101,8 +102,8 @@ for updates to the catalog, photos, and authored show pages.
   and uploader credit in the matching Discord archive thread or [NILTC Facebook page](https://www.facebook.com/NILTC).
   In the local legacy checkout, `design_d_revised/data/photo_shows.yml` and
   `ARTIFACTS/discord_archive_shows/provenance.json` index the prior import.
-- Prioritize exhibit views that show the room or installed layout, then use closer photos for
-  individual builds. Take the event ID, original filename, public source link when available,
+- Place an exhibit photo or video after the page H1, then use closer photos in the page gallery.
+  Take the event ID, original filename, public source link when available,
   photographer credit, and evidence for reuse as a set. Put confirmed files under
   `site_src/assets/images/shows/<event-id>/photos/` and register them in
   [show_media.yml](../../../data/show_media.yml). Keep an attributed album link when the

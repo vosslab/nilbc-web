@@ -4,17 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Oak Lawn Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **April 9 - 10, 2016**
 
 Oak Lawn
 
-## In the news
-
-The [Chicago Tribune previewed trains and castles](https://www.chicagotribune.com/2016/03/31/lego-trains-castles-to-be-displayed-at-oak-lawn-library/) for the show at Oak Lawn Library.
-
-## Photos
-
-[Photo album](https://www.facebook.com/media/set/?set=a.10153753162323292.1073742013.626358291&type=3)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -22,8 +20,8 @@ The [Chicago Tribune previewed trains and castles](https://www.chicagotribune.co
 <section class="show-calendar" aria-labelledby="show-calendar-2016-04-oak_lawn-2016-04">
 <h2 id="show-calendar-2016-04-oak_lawn-2016-04">April 2016</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -66,3 +64,15 @@ The [Chicago Tribune previewed trains and castles](https://www.chicagotribune.co
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## In the news
+
+The Chicago Tribune previewed trains and castles for the show at Oak Lawn Library.
+
+## External links
+
+- [Chicago Tribune previewed trains and castles](https://www.chicagotribune.com/2016/03/31/lego-trains-castles-to-be-displayed-at-oak-lawn-library/)
+- [Show photo album](https://www.facebook.com/media/set/?set=a.10153753162323292.1073742013.626358291&type=3)

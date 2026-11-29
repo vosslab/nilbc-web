@@ -4,7 +4,13 @@ breadcrumb_parent: shows/index.md
 
 # Southland Model Train Show
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **October 10 - 11, 2015**
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -12,8 +18,8 @@ breadcrumb_parent: shows/index.md
 <section class="show-calendar" aria-labelledby="show-calendar-2015-10-southland_model_train-2015-10">
 <h2 id="show-calendar-2015-10-southland_model_train-2015-10">October 2015</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -56,3 +62,6 @@ breadcrumb_parent: shows/index.md
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>

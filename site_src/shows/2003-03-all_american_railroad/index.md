@@ -4,17 +4,17 @@ breadcrumb_parent: shows/index.md
 
 # All American Railroad Show
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **March 15, 2003**
 
 La Grange
 
 IL
 
-[Club report](https://news.lugnet.com/announce/?n=2014)
-
-## The display
-
-The club brought a reduced layout to the railroad show.
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -22,8 +22,8 @@ The club brought a reduced layout to the railroad show.
 <section class="show-calendar" aria-labelledby="show-calendar-2003-03-all_american_railroad-2003-03">
 <h2 id="show-calendar-2003-03-all_american_railroad-2003-03">March 2003</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -68,3 +68,14 @@ The club brought a reduced layout to the railroad show.
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## The display
+
+The club brought a reduced layout to the railroad show.
+
+## External links
+
+- [Club report](https://news.lugnet.com/announce/?n=2014)

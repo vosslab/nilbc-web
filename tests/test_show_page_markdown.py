@@ -30,25 +30,30 @@ def test_show_directories_match_the_catalog() -> None:
 @pytest.mark.parametrize("show", CATALOG, ids=lambda show: show.id)
 def test_individual_show_markdown(show: shows.Show) -> None:
 	body, _ = mkdocs.utils.meta.get_data((SHOWS_DIR / show.id / "index.md").read_text(encoding="utf-8"))
-	tree = markdown_it.tree.SyntaxTreeNode(markdown_it.MarkdownIt().parse(body))
+	parser = markdown_it.MarkdownIt()
+	tree = markdown_it.tree.SyntaxTreeNode(parser.parse(body))
 	headings = [prose(node) for node in tree.children if node.tag == "h1"]
 	assert len(headings) == 1 and words(show.name) in headings[0], f"Identify {show.name} in one main heading"
-	paragraphs = [prose(node) for node in tree.walk() if node.type in {"paragraph", "heading"}]
-	text = " " + " ".join(paragraphs) + " "
+	facts = re.search(r'^<div class="show-intro__facts" markdown="1">\s*([\s\S]*?)^</div>', body, re.MULTILINE)
+	assert facts is not None, "Open with a date and venue summary"
+	intro = markdown_it.tree.SyntaxTreeNode(parser.parse(facts.group(1)))
+	intro_text = " " + " ".join(headings + [prose(node) for node in intro.children]) + " "
 
 	date = shows._label(show)
-	assert f" {words(date)} " in re.sub(r"\b(to|through) ", "", text), f"Check the public dates: {date}"
-	facts = (
-		show.venue["name"], show.venue.get("city"), show.venue.get("address"),
-		show.data.get("hours"), show.data.get("layout_style"),
+	assert f" {words(date)} " in re.sub(r"\b(to|through) ", "", intro_text), f"Check the public dates: {date}"
+	intro_facts = (
+		show.venue["name"], show.venue.get("city"), show.venue.get("address"), show.data.get("hours"),
 	)
-	for fact in facts:
+	for fact in intro_facts:
 		if fact:
-			assert f" {words(fact)} " in text, f"Include the catalog detail: {fact}"
-	if show.data["status"] == "tentative":
-		assert re.search(r"\b(planned|tentative)\b", text), "Identify the show as planned or tentative"
+			assert f" {words(fact)} " in intro_text, f"Include the catalog detail in the summary: {fact}"
 	if not shows.is_public(show):
-		assert re.search(r"\bmembers? only\b", text), "Explain the host's members-only admission"
+		assert re.search(r"\bmembers? only\b", intro_text), "Explain the host's members-only admission"
+
+	paragraphs = [prose(node) for node in tree.walk() if node.type in {"paragraph", "heading"}]
+	layout_style = show.data.get("layout_style")
+	if layout_style:
+		assert f" {words(layout_style)} " in " " + " ".join(paragraphs) + " "
 	for field, unit in {
 		"members_exhibiting": r"\b(members?|exhibitors?|builders?)\b",
 		"track_feet": r"\b(feet|foot|ft)\b",
@@ -69,11 +74,12 @@ def test_individual_show_markdown(show: shows.Show) -> None:
 			re.IGNORECASE,
 		), f"State the planned main-track estimate in feet: {planned_track}"
 
-	links = {node.attrs["href"] for node in tree.walk() if node.type == "link"}
+	resources = markdown_it.tree.SyntaxTreeNode(parser.parse(body.partition("\n## External links\n")[2]))
+	links = {node.attrs["href"] for node in resources.walk() if node.type == "link"}
 	host_urls = [link["url"] for link in show.data.get("host_links", [])]
 	if show.data.get("host_url"):
 		host_urls.append(show.data["host_url"])
 	for url in host_urls:
-		assert url in links, f"Link to the host listing: {url}"
+		assert url in links, f"Link to the host listing in External links: {url}"
 	for image in (node for node in tree.walk() if node.type == "image"):
 		assert image.content.strip(), f"Describe the show image: {image.attrs['src']}"

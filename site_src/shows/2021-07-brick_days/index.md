@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Nebraska Brick Days
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **July 24 - 25, 2021**
 
 Mid-America Center, Council Bluffs, IA
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -14,8 +20,8 @@ Mid-America Center, Council Bluffs, IA
 <section class="show-calendar" aria-labelledby="show-calendar-2021-07-brick_days-2021-07">
 <h2 id="show-calendar-2021-07-brick_days-2021-07">July 2021</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -58,3 +64,6 @@ Mid-America Center, Council Bluffs, IA
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>

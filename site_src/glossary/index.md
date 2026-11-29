@@ -1,8 +1,6 @@
 ---
 title: AFOL glossary
 description: Plain-language definitions of LEGO fan terms, building techniques, and words you'll hear around a club train display.
-hide:
-  - toc
 ---
 
 # AFOL glossary

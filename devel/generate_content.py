@@ -47,30 +47,33 @@ def generated_outputs(root: pathlib.Path) -> dict[pathlib.Path, str]:
 		markdown = outputs[path] if path in outputs else path.read_text(encoding="utf-8")
 		outputs[path] = replace_region(markdown, name, content)
 	photo_regions = show_photos.show_photo_regions(media)
-	photo_marker = "<!-- BEGIN GENERATED: show-photos -->"
-	calendar_marker = "<!-- BEGIN GENERATED: show-calendar -->"
-	venue_photo_marker = "<!-- BEGIN GENERATED: venue-photo -->"
 	shows_by_id = {show.id: show for show in shows}
 	for path in (root / "site_src" / "shows").glob("*/index.md"):
 		markdown = path.read_text(encoding="utf-8")
 		show_id = path.parent.name
-		has_photo_region = show_id in photo_regions or photo_marker in markdown
-		has_calendar_region = calendar_marker in markdown
-		has_venue_photo_region = venue_photo_marker in markdown
-		if has_photo_region:
-			markdown = replace_region(markdown, "show-photos", photo_regions.get(show_id, ""))
-		if has_calendar_region or has_venue_photo_region:
+		show_regions = photo_regions.get(show_id, {}).copy()
+		for name in ("show-photos", "show-photo-gallery", "show-photo-credit"):
+			if f"<!-- BEGIN GENERATED: {name} -->" in markdown:
+				show_regions.setdefault(name, "")
+		has_calendar = "<!-- BEGIN GENERATED: show-calendar -->" in markdown
+		has_venue_photo = any(
+			f"<!-- BEGIN GENERATED: {name} -->" in markdown for name in ("venue-photo", "venue-photo-credit")
+		)
+		if has_calendar or has_venue_photo:
 			show = shows_by_id.get(show_id)
 			if show is None:
 				raise ValueError(f"generated show region needs catalog show `{show_id}`")
-		if has_calendar_region:
-			markdown = replace_region(markdown, "show-calendar", site_hooks.shows.show_calendar_html(show))
-		if has_venue_photo_region:
+		if has_calendar:
+			show_regions["show-calendar"] = site_hooks.shows.show_calendar_html(show)
+		if has_venue_photo:
 			photo = venue_media.get(show.venue_id)
 			if photo is None:
 				raise ValueError(f"{show_id}: venue-photo region needs data for `{show.venue_id}`")
-			markdown = replace_region(markdown, "venue-photo", venue_photos.venue_photo_markdown(show, photo))
-		if has_photo_region or has_calendar_region or has_venue_photo_region:
+			show_regions["venue-photo"] = venue_photos.venue_photo_markdown(show, photo)
+			show_regions["venue-photo-credit"] = venue_photos.venue_photo_credit(photo)
+		for name, content in show_regions.items():
+			markdown = replace_region(markdown, name, content)
+		if show_regions:
 			outputs[path] = markdown
 	outputs[root / "mkdocs_social.yml"] = site_hooks.news.footer_config()
 	return outputs

@@ -1,6 +1,6 @@
 {% macro crumb(target, label, current=false) %}
   <li class="md-path__item">
-    <a href="{{ target.url | url }}" class="md-path__link"{% if current %} aria-current="page"{% endif %}>{{ label | e }}</a>
+    <a href="{{ target.url | url }}" class="md-path__link"{% if current %} aria-current="page"{% endif %}>{{ label | striptags | e }}</a>
   </li>
 {% endmacro %}
 

@@ -4,15 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # St. Charles Public Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **March 22 - 23, 2025**
 
 St. Charles
 
-[St. Charles Public Library](https://www.scpld.org/)
-
-## In the news
-
-The [Chicago Tribune covered the club's St. Charles show](https://www.chicagotribune.com/2025/03/24/for-lego-fans-show-in-st-charles-hits-the-spot/) for LEGO fans across the area.
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -20,8 +20,8 @@ The [Chicago Tribune covered the club's St. Charles show](https://www.chicagotri
 <section class="show-calendar" aria-labelledby="show-calendar-2025-03-st_charles-2025-03">
 <h2 id="show-calendar-2025-03-st_charles-2025-03">March 2025</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -66,3 +66,11 @@ The [Chicago Tribune covered the club's St. Charles show](https://www.chicagotri
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [St. Charles Public Library](https://www.scpld.org/)
+- [Chicago Tribune covered the club's St. Charles show](https://www.chicagotribune.com/2025/03/24/for-lego-fans-show-in-st-charles-hits-the-spot/)

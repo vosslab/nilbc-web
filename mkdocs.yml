@@ -24,6 +24,8 @@ theme:
     - navigation.path
     - navigation.indexes
     - navigation.top
+    # Omit Material's secondary sidebar. The custom drawer handles site navigation.
+    - toc.integrate
   palette:
     - media: '(prefers-color-scheme)'
     - media: '(prefers-color-scheme: light)'

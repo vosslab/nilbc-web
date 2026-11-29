@@ -4,9 +4,15 @@ breadcrumb_parent: shows/index.md
 
 # Arlington Heights Memorial Library
 
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
 **December 13 - 14, 2025**
 
 500 N. Dunton Ave., Arlington Heights, IL, 60004
+
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-photos -->
 
@@ -14,6 +20,23 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp" alt="Red-and-white striped market stalls, crowds of minifigures, snowy trees, and a red sleigh in a brick-built winter fair." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Winter fair. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
 </figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Display plan
+
+The final drawing shows a double-track rectangular loop around a courtyard.
+
+The main routes in the plan add up to about 150 feet of track.
+
+[![A compact courtyard layout wraps two parallel railway loops around a central visitor space.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2025-12-arlington_heights/layout.svg)
+
+<!-- Simplified from Roger Snow's final drawing (revision B). -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
 
@@ -52,18 +75,16 @@ breadcrumb_parent: shows/index.md
 </figure>
 </div>
 
+<!-- END GENERATED: show-photo-gallery -->
+
+## External links
+
+- [Arlington Heights Memorial Library](https://www.ahml.info/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
 [Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-12-13-arlington-heights)
 
-<!-- END GENERATED: show-photos -->
-
-[Arlington Heights Memorial Library](https://www.ahml.info/)
-
-## Display plan
-
-The final drawing shows a double-track rectangular loop around a courtyard.
-
-The main routes in the plan add up to about 150 feet of track.
-
-![A compact courtyard layout wraps two parallel railway loops around a central visitor space.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="756" loading="lazy" }
-
-Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-12-arlington_heights/layout.svg).
+<!-- END GENERATED: show-photo-credit -->

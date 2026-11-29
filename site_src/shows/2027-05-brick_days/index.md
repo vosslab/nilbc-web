@@ -4,19 +4,20 @@ breadcrumb_parent: shows/index.md
 
 # Brick Days Omaha
 
-**May 1 - 2, 2027**
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
 
-The convention dates are set. Our participation is tentative.
+**May 1 - 2, 2027**
 
 Mid-America Center
 
 Council Bluffs, IA
 
-## Visitor hours
-
+**Visitor hours**<br>
 Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
 
-[Event information from the host](https://www.brickdays.com/brick-days-omaha)
+</div>
+<div class="show-intro__media">
 
 <!-- BEGIN GENERATED: show-calendar -->
 
@@ -24,8 +25,8 @@ Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
 <section class="show-calendar" aria-labelledby="show-calendar-2027-05-brick_days-2027-05">
 <h2 id="show-calendar-2027-05-brick_days-2027-05">May 2027</h2>
 <div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
-<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
 <div class="show-calendar__days">
 <span class="show-calendar__blank" aria-hidden="true"></span>
 <span class="show-calendar__blank" aria-hidden="true"></span>
@@ -65,8 +66,15 @@ Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
 <time class="show-calendar__day" datetime="2027-05-30">30</time>
 <time class="show-calendar__day" datetime="2027-05-31">31</time>
 </div>
-<p class="show-calendar__key">Circled dates are planned show days.</p>
+<p class="show-calendar__key">Circled dates are show days.</p>
 </section>
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Event information from the host](https://www.brickdays.com/brick-days-omaha)
