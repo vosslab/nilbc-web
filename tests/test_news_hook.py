@@ -18,4 +18,14 @@ def test_footer_social_uses_the_public_social_catalog() -> None:
 			"link": "https://www.facebook.com/NILTC",
 			"name": "Facebook",
 		},
+		{
+			"icon": "material/share-variant",
+			"link": "https://www.youtube.com/channel/UCMU0Eiw6H903-Lgzayy_yVQ",
+			"name": "YouTube",
+		},
+		{
+			"icon": "material/share-variant",
+			"link": "https://www.flickr.com/groups/1797131@N23/",
+			"name": "Flickr",
+		},
 	]

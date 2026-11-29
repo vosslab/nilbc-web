@@ -36,6 +36,6 @@ Schaumburg, IL, 60173
 
 ### Photo credit
 
-[Original club photos](https://niltc.org/wp-content/uploads/2017/02/Brickworld_2016_wol.jpg) &middot; Photos by NILTC / niltc.org.
+Photos by Northern Illinois LEGO Train Club.
 
 <!-- END GENERATED: show-photo-credit -->

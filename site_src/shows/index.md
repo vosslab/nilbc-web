@@ -49,6 +49,7 @@ First visit? Read the [visitor guide](visiting.md).
     </div>
     <p class="nearby-shows__status" data-nearby-shows-status role="status"></p>
   </form>
+  <ol class="nearby-shows__results" data-nearby-shows-results aria-label="Nearby shows" hidden></ol>
   </details>
 </search>
 </div>

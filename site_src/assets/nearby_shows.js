@@ -1,7 +1,8 @@
 const nearbySection = document.querySelector("[data-nearby-shows]");
 const showList = document.querySelector(".show-list");
+const results = nearbySection?.querySelector("[data-nearby-shows-results]");
 
-if (nearbySection && showList) {
+if (nearbySection && showList && results) {
   const cards = [...showList.querySelectorAll(".show-card")];
   const eligibleCards = cards.filter((card) => card.hasAttribute("data-zip-eligible"));
 
@@ -37,9 +38,8 @@ if (nearbySection && showList) {
 
     function showAll() {
       updateVisibility(new Set(cards));
-      cards.forEach((card) => {
-        card.querySelector("[data-nearby-shows-distance]")?.remove();
-      });
+      results.hidden = true;
+      results.replaceChildren();
       clearButton.hidden = true;
     }
 
@@ -88,12 +88,28 @@ if (nearbySection && showList) {
       return zipCentroids;
     }
 
-    function showDistance(card, distance) {
-      const distanceLabel = document.createElement("p");
-      distanceLabel.className = "nearby-shows__distance";
-      distanceLabel.dataset.nearbyShowsDistance = "";
-      distanceLabel.textContent = `${distance.toFixed(1)} miles away`;
-      card.append(distanceLabel);
+    function showMatches(matches) {
+      const seen = new Set();
+      for (const { card, distance } of matches.sort(
+        (first, second) => first.distance - second.distance,
+      )) {
+        const id = card.dataset.showId;
+        if (seen.has(id)) continue;
+        seen.add(id);
+
+        const item = document.createElement("li");
+        const link = card.querySelector("h4 a").cloneNode(true);
+        const date = card.querySelector(".show-card__when").cloneNode(true);
+        const location = card.querySelector(".show-card__location")?.textContent;
+        const details = document.createElement("span");
+        details.className = "nearby-shows__result-details";
+        if (location) details.append(`${location} · `);
+        details.append(date, ` · ${distance.toFixed(1)} miles away`);
+        item.append(link, details);
+        results.append(item);
+      }
+      results.hidden = seen.size === 0;
+      return seen.size;
     }
 
     form.addEventListener("submit", async (event) => {
@@ -102,6 +118,7 @@ if (nearbySection && showList) {
       const zip = input.value.trim();
       const currentSearch = ++searchNumber;
       showAll();
+      status.textContent = "";
 
       let centroids;
       try {
@@ -133,12 +150,11 @@ if (nearbySection && showList) {
       const nearbyCards = new Set(nearbyMatches.map((show) => show.card));
 
       updateVisibility(nearbyCards);
-      nearbyMatches.forEach((show) => showDistance(show.card, show.distance));
+      const matchCount = showMatches(nearbyMatches);
       clearButton.hidden = false;
 
       const upcomingShows = new Set(eligibleCards.map((card) => card.dataset.showId));
       const locatedShowIds = new Set(locatedShows.map(({ card }) => card.dataset.showId));
-      const matchCount = new Set(nearbyMatches.map(({ card }) => card.dataset.showId)).size;
       const unmappedCount = upcomingShows.size - locatedShowIds.size;
       const matchText = matchCount
         ? `${matchCount} upcoming ${matchCount === 1 ? "show is" : "shows are"} within 10 miles of ${zip}.`

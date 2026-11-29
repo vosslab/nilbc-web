@@ -399,7 +399,7 @@ def _show_card(show: Show, locations: dict[str, dict]) -> str:
 	date_value = show.start.isoformat() if show.has_exact_dates else show.data["month"]
 	date_note = "" if show.has_exact_dates else " &middot; Dates to be announced"
 	venue = _venue_line(show, include_name=show.name != show.venue.get("name", show.name))
-	location = f"<br>{escape(venue)}" if venue else ""
+	location = f'<br><span class="show-card__location">{escape(venue)}</span>' if venue else ""
 	hours = f"<p>{escape(str(show.data['hours']))}</p>" if show.data.get("hours") else ""
 	note_html = ""
 	zip_attrs = ""
@@ -411,7 +411,8 @@ def _show_card(show: Show, locations: dict[str, dict]) -> str:
 	html = (
 		f'<article class="show-card" data-show-id="{escape(show.id)}"{zip_attrs}>'
 		f"<h4>{_link(show)}</h4>"
-		f'<p><time datetime="{date_value}">{escape(_label(show))}</time>{date_note}{location}</p>'
+		f'<p><time class="show-card__when" datetime="{date_value}">'
+		f'{escape(_label(show))}</time>{date_note}{location}</p>'
 		f"{note_html}{hours}</article>"
 	)
 	return html

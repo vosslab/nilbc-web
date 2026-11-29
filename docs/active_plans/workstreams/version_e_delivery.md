@@ -143,4 +143,4 @@ The [booking page](../../../site_src/book-us.md) gives the documented 2003 setup
 example and asks every host about usable floor space, circulation, truck access, and timing.
 The club's published standards describe a modular layout planned around the venue. Add a
 universal minimum only if a club record actually defines one, with usable dimensions and
-clearance for visitors. [Club layout standards](https://niltc.org/standards)
+clearance for visitors. [Club layout standards](../../../site_src/standards/index.md)

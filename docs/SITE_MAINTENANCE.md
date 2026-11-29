@@ -167,6 +167,7 @@ site_src/assets/
         layout.svg                 final display diagram
     venues/
       <venue-id>.webp              reusable exterior view of that exact venue
+    standards/                     display standards photos and technical diagrams
 ```
 
 Give each photo one canonical location. Add ordered photos to [show_media.yml](../data/show_media.yml),
@@ -345,9 +346,12 @@ navigation, change the Markdown or front matter, and preview it. Write for a vis
 the club. Keep dates, prices, accessibility details, and contact information tied to a verified
 source. Link to the show record or host page when information is specific to one event.
 
-Use the [Board's bylaws (DOCX)](https://niltc.org/wp-content/uploads/2024/10/NILTC-BYLAWS-v2.0.docx)
-for eligibility and the application process. Link directly to Board-published DOCX files on
-NILTC.org. Check the [published membership page](https://niltc.org/membership) when updating dues.
+Keep club content and downloads on this site. Use the Board's published
+[niltc-bylaws-v2.0.docx](../site_src/members/downloads/niltc-bylaws-v2.0.docx) for eligibility and
+the application process. When the Board publishes a revision, keep its DOCX format and update
+the download links from [Join](../site_src/join/index.md) and
+[Member resources](../site_src/members/index.md). Confirm any changes to dues with the Board.
+Edit the public [display standards](../site_src/standards/index.md) as club practices change.
 
 ## Maintain map and ZIP data
 

@@ -77,7 +77,8 @@
 
 .md-typeset .nearby-shows__status { margin-block: .65rem 0; font-weight: 650; }
 .md-typeset .nearby-shows__status:empty { margin: 0; }
-.md-typeset .nearby-shows__distance { color: var(--nilbc-blue-deep); font-weight: 700; }
+.md-typeset .nearby-shows__results { margin-block: .45rem .75rem; }
+.nearby-shows__result-details { display: block; color: var(--nilbc-muted); font-size: .9em; }
 .show-card[hidden], .nearby-shows[hidden], .nearby-shows__clear[hidden] { display: none; }
 
 .md-typeset .library-map {

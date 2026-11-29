@@ -9,9 +9,14 @@ Use these resources when preparing a display for a Northern Illinois Brick Club 
 
 ## Club display standards
 
-The club's [display standards from the NILTC site](https://niltc.org/standards) cover tables,
+The club's [display standards](../standards/index.md) cover tables,
 barriers, display themes, track, and trains. Before building, confirm your assigned dimensions
 and any shared track connections with the show coordinator.
+
+## Club bylaws
+
+[Download the Board's bylaws (DOCX)](downloads/niltc-bylaws-v2.0.docx). The bylaws explain
+eligibility, approvals, and how the club is governed.
 
 ## Plan your track
 

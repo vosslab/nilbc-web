@@ -10,7 +10,7 @@ Find newspaper stories, TV segments, and local guides about the club and its sho
 
 <!-- BEGIN GENERATED: social-links -->
 
-<p>Follow us on <a href="https://www.instagram.com/niltc/">Instagram</a> and <a href="https://www.facebook.com/NILTC">Facebook</a> for club updates and show photos.</p>
+<p>Follow us on <a href="https://www.instagram.com/niltc/">Instagram</a>, <a href="https://www.facebook.com/NILTC">Facebook</a>, <a href="https://www.youtube.com/channel/UCMU0Eiw6H903-Lgzayy_yVQ">YouTube</a>, and <a href="https://www.flickr.com/groups/1797131@N23/">Flickr</a> for club updates and show photos.</p>
 
 <!-- END GENERATED: social-links -->
 
@@ -23,6 +23,7 @@ Read about the [club's history](../about/index.md) or find the [media contact](.
 <ul>
 <li><time datetime="2026-06-25">June 25, 2026</time> &middot; WGN Living &mdash; <a href="https://youtu.be/L1TAKmpSyOE">Around Town visits a brick-built Shedd Aquarium (video)</a></li>
 <li><time datetime="2018-03-11">March 11, 2018</time> &middot; KETV &mdash; <a href="https://www.ketv.com/article/building-creativity-with-legos/19399686">Building creativity with Legos</a></li>
+<li><time datetime="2013-12-15">December 15, 2013</time> &middot; ABC7 Chicago &mdash; <a href="https://abc7chicago.com/archive/9361234/">LEGO Train Show at Cantigny (includes Cantigny&#x27;s December events announcement)</a></li>
 </ul>
 
 ## Articles
@@ -44,11 +45,12 @@ Read about the [club's history](../about/index.md) or find the [media contact](.
 <li><time datetime="2018-11-28">November 28, 2018</time> &middot; Chicago Tribune &mdash; <a href="https://www.chicagotribune.com/2018/11/28/lego-train-show-chugs-into-cantigny/">LEGO train show chugs into Cantigny</a></li>
 <li><time datetime="2018-04-09">April 9, 2018</time> &middot; Chicago Tribune &mdash; <a href="https://www.chicagotribune.com/2018/04/09/creative-freedom-on-display-at-massive-lego-display-in-oak-lawn/">&#x27;Creative freedom&#x27; on display at massive Lego display in Oak Lawn</a></li>
 <li><time datetime="2018-03-24">March 24, 2018</time> &middot; Daily Herald &mdash; <a href="https://www.dailyherald.com/2018/03/24/lego-enthusiasts-thrill-to-see-trains-and-villages-in-palatine/">Lego enthusiasts thrill to see trains and villages in Palatine</a></li>
-<li><time datetime="2018-03-12">March 12, 2018</time> &middot; Omaha World-Herald &mdash; <a href="https://omaha.com/lifestyles/article_1a398985-b41c-5482-89f5-e267110c41c7.html">Nebraska Brick Days draws thousands</a></li>
+<li><time datetime="2018-03-12">March 12, 2018</time> &middot; Omaha World-Herald &mdash; <a href="https://omaha.com/lifestyles/article_1a398985-b41c-5482-89f5-e267110c41c7.html">Expo featuring everything Lego (including battleship with half-million bricks) draws thousands</a></li>
 <li><time datetime="2018-03-11">March 11, 2018</time> &middot; The Daily Nonpareil &mdash; <a href="https://nonpareilonline.com/news/local/article_da67310a-24ba-11e8-85c4-77982128d0b5.html">Brick Days a Lego lover&#x27;s dream at Mid-America Center</a></li>
 <li><time datetime="2017-02-10">February 10, 2017</time> &middot; Daily Herald &mdash; <a href="https://www.dailyherald.com/2017/02/10/lego-train-exhibit-in-arlington-heights-draws-thousands/">Lego train exhibit in Arlington Heights draws thousands</a></li>
 <li><time datetime="2016-12-09">December 9, 2016</time> &middot; Daily Herald &mdash; <a href="https://www.dailyherald.com/2016/12/09/annual-lego-train-club-show-draws-thousands-to-cantigny/">Annual Lego Train Club show draws thousands to Cantigny</a></li>
 <li><time datetime="2016-12-04">December 4, 2016</time> &middot; Daily Herald &mdash; <a href="https://www.dailyherald.com/2016/12/04/cantignys-lego-train-show-a-surefire-holiday-hit/">Cantigny&#x27;s Lego Train Show a surefire holiday hit</a></li>
+<li><time datetime="2016-04-29">April 29, 2016</time> &middot; Chicago Tribune (archived community submission) &mdash; <a href="https://web.archive.org/web/20160503110157/http://www.chicagotribune.com/suburbs/elmhurst/community/chi-ugc-article-northern-illinois-lego-train-club-display-com-2016-05-02-story.html">Northern Illinois LEGO Train Club Display Coming to River Forest</a></li>
 <li><time datetime="2016-03-31">March 31, 2016</time> &middot; Chicago Tribune &mdash; <a href="https://www.chicagotribune.com/2016/03/31/lego-trains-castles-to-be-displayed-at-oak-lawn-library/">Lego trains, castles to be displayed at Oak Lawn Library</a></li>
 <li><time datetime="2016-02-18">February 18, 2016</time> &middot; Daily Herald &mdash; <a href="https://www.dailyherald.com/2016/02/18/lego-train-display-coming-to-dupage-museum/">Lego train display coming to DuPage museum</a></li>
 <li><time datetime="2015-12-12">December 12, 2015</time> &middot; Daily Herald &mdash; <a href="https://www.dailyherald.com/2015/12/12/lego-fans-flock-to-cantignys-annual-show/">Lego fans flock to Cantigny&#x27;s annual show</a></li>
@@ -87,4 +89,6 @@ Read about the [club's history](../about/index.md) or find the [media contact](.
 
 <!-- END GENERATED: press-coverage -->
 
-See also the [original NILTC press archive](https://niltc.org/in-the-news).
+The club's original press list also recorded a November 26, 2013 Chicago Tribune notice,
+"LEGO Fans Invited to Cantigny Park for December Events." ABC7 Chicago's report above includes
+Cantigny's announcement for the [2013 holiday train show](../shows/2013-12-cantigny/index.md).

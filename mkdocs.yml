@@ -46,9 +46,23 @@ nav:
       - AFOL glossary: glossary/index.md
   - Join the club: join/index.md
   - For libraries & venues: book-us.md
-  - Member resources: members/index.md
+  - Member resources:
+      - Member resources: members/index.md
+      - Display standards:
+          - Display standards: standards/index.md
+          - Tables: standards/tables.md
+          - Plexiglas: standards/plexiglas.md
+          - Skirting: standards/skirting.md
+          - Themes: standards/themes.md
+          - Track specifications: standards/track-specifications.md
+          - Train specifications: standards/train-specifications.md
+          - Collaborative castle display: castle.md
+          - Collaborative skyscraper display: standards/skyscrapers.md
+          - Power distribution: standards/power-distribution-through-brick-built-roads.md
   - Press & coverage: news/index.md
-  - About: about/index.md
+  - About:
+      - About: about/index.md
+      - Frequently asked questions: faq.md
 
 extra:
   generator: false

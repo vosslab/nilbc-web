@@ -1,0 +1,53 @@
+---
+title: Frequently asked questions
+description: Find out where the club meets, who can join, and how the trains and displays work.
+---
+
+# Frequently asked questions
+
+## Where is the club based?
+
+Members live across northern Illinois and southern Wisconsin. Our displays are temporary and
+travel to libraries and other venues. We meet quarterly, usually in the Schaumburg area.
+See the [show schedule](shows/index.md) for the next place to see a display.
+
+## How do I join?
+
+Builders age 18 and older can apply. Start by emailing us about what you like to build. We will
+invite you to a club meeting and ask you to bring a build or two. See [Join the club](join/index.md)
+for the application steps and current dues. Families and young builders are welcome at public shows.
+
+## Is everything made from LEGO?
+
+Most of what you see is built from LEGO bricks and parts. Members sometimes add custom decals,
+stickers, or lights. We also use compatible track from other makers.
+
+## Where do the bricks come from?
+
+Members build the displays from their own collections, often built up over many years. The club
+also buys shared equipment for shows.
+
+## Does LEGO sponsor the club?
+
+The LEGO Group does not sponsor the club.
+
+## Are the models original or from sets?
+
+Members design most of what you see, working from photos, other references, or their imagination.
+We call those original models [MOCs](glossary/index.md#moc), short for My Own Creations. You may
+also spot official LEGO sets among the vehicles and trains. Explore [what members build](builds/index.md).
+
+## How are the trains powered?
+
+When the club started, LEGO's 9-volt trains drew power from metal rails. We now run battery-powered
+trains on track that uses the same gauge.
+
+On our standard double-track turns, the outside curve has a radius of 120 studs (R120) and the
+inside curve has a radius of 104 studs (R104). Those third-party curves are wider than LEGO's R40
+curves, giving larger, more detailed trains room to turn. See the
+[L-Gauge track geometry guide](https://l-gauge.org/wiki/index.php/Track_Geometry).
+
+## Where can I buy LEGO trains?
+
+Browse the [official LEGO trains and track catalog](https://www.lego.com/en-us/categories/vehicles/trains)
+or ask at a LEGO Store for train sets, track, and accessories.

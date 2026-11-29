@@ -6,3 +6,9 @@ extra:
   - icon: fontawesome/brands/facebook-f
     link: https://www.facebook.com/NILTC
     name: Facebook
+  - icon: material/share-variant
+    link: https://www.youtube.com/channel/UCMU0Eiw6H903-Lgzayy_yVQ
+    name: YouTube
+  - icon: material/share-variant
+    link: https://www.flickr.com/groups/1797131@N23/
+    name: Flickr

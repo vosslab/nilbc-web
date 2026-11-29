@@ -111,4 +111,4 @@ Geneva, IL
 ## External links
 
 - [Daily Herald previewed the Geneva show](https://www.dailyherald.com/2011/04/26/lego-train-show-comes-to-geneva/)
-- [Brickshelf photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573)
+- [Show photo album on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573)

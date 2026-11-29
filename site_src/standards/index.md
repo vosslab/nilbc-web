@@ -1,0 +1,51 @@
+---
+title: Display standards
+description: Table, barrier, train, track, and collaborative build standards for NILBC shows.
+---
+
+# Display standards
+
+We build a different layout for each show. Members tell the show coordinator what they plan to
+bring and how much table space they need. The coordinator fits those requests around the venue's
+room and the connections between displays. We use common dimensions so the tables, barriers,
+and track line up when the layout comes together.
+
+The three common tabletop sizes are 30 × 40, 40 × 40, and 40 × 60 inches. Check your assigned
+dimensions and connection points with the show coordinator before you build.
+
+## Tables and barriers
+
+- [Tables](tables.md) covers club table sizes, trim, and how to build a 60 × 40-inch table.
+- [Plexiglas](plexiglas.md) gives the dimensions for clear barriers and their fit in the table trim.
+- [Skirting](skirting.md) explains how to remove and pack the cloth skirts at teardown.
+
+## Builds, trains, and roads
+
+- [Themes](themes.md) explains how individual displays fit into the shared layout.
+- [Track specifications](track-specifications.md) covers mainline placement and curves.
+- [Train specifications](train-specifications.md) covers rolling stock and operation on the shared track.
+- [Collaborative castle display](../castle.md) explains how to contribute a compatible medieval module.
+- [Collaborative skyscraper display](skyscrapers.md) covers city blocks and street connections.
+- [Power distribution through brick-built roads](power-distribution-through-brick-built-roads.md)
+  includes Jim Pirzyk's presentation and downloadable model files.
+
+## LEGO train references
+
+- [Brick Model Railroader](https://brickmodelrailroader.com/) has model railway articles and standards.
+- [Eurobricks LEGO Train Tech](https://www.eurobricks.com/forum/forums/forum/122-lego-train-tech/)
+  is a forum for builders.
+- [L-Gauge](https://l-gauge.org/wiki/index.php?title=Welcome_to_L-Gauge) explains LEGO railway
+  dimensions, track geometry, and terminology.
+- [L-Gauge Modular System](https://lgms.org/) publishes a standard for interoperable railway modules.
+- [Brickworld Chicago](https://www.brickworld.com/chicago/) brings together builders and exhibitors.
+
+## Parts and supplies
+
+- Find sets and elements at the [LEGO Shop](https://www.lego.com/en-us), through
+  [LEGO replacement parts](https://www.lego.com/en-us/service/replacement-parts), or on
+  [BrickLink](https://www.bricklink.com/).
+- [BrickTracks](https://bricktracks.com/) makes track for brick-built railways.
+- [LifeLites](https://www.lifelites.com/) and [Brickstuff](https://www.brickstuff.com/) make lighting
+  for models.
+- [Citizen Brick](https://citizenbrick.com/) and [EclipseGrafx](https://www.eclipsegrafx.com/) make
+  custom printed parts and figures.

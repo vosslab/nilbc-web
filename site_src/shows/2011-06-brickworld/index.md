@@ -68,4 +68,4 @@ Westin North Shore Hotel, Wheeling, IL
 
 ## External links
 
-- [Show photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164)
+- [Show photo album on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164)

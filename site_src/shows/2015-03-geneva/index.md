@@ -36,6 +36,7 @@ Hobbes*.
 
 - [Daily Herald show report](https://www.dailyherald.com/20150308/news/lego-fans-piece-together-a-good-time-in-geneva/)
 - [Archived club photo album on Pirzyk.org](https://web.archive.org/web/20240304192421/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-geneva-library-2015)
+- [Show photo album on Facebook](https://www.facebook.com/media/set/?set=a.10152862139643292.1073741964.626358291&type=3)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

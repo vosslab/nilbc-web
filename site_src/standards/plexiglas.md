@@ -1,0 +1,16 @@
+---
+title: Plexiglas
+description: Clear barrier sizes and installation for club layouts.
+---
+
+# Plexiglas
+
+The club supplies enough Plexiglas for the entire layout. Standard panels are 10 5/8 inches high
+and come in widths of 10, 20, 30, and 40 inches. Each panel is at most 1/8 inch thick.
+
+Slide the panel into the routed slot on the back of the front batten of the [club table](tables.md).
+Measure from the tabletop to the top of the installed panel. It may extend at most 9 1/2 inches
+above the table.
+
+Members may use custom panel sizes up to 1/8 inch thick. The member buys and transports any
+custom panels. [Skirting](skirting.md) attaches to the front of the same batten.

@@ -10,6 +10,12 @@
   url: https://www.ketv.com/article/building-creativity-with-legos/19399686
   date: '2018-03-11'
 
+- kind: television
+  outlet: ABC7 Chicago
+  title: LEGO Train Show at Cantigny (includes Cantigny's December events announcement)
+  url: https://abc7chicago.com/archive/9361234/
+  date: '2013-12-15'
+
 - kind: article
   outlet: Chicago Tribune
   title: For LEGO fans, show in St. Charles hits the spot
@@ -66,7 +72,7 @@
 
 - kind: article
   outlet: Omaha World-Herald
-  title: Nebraska Brick Days draws thousands
+  title: Expo featuring everything Lego (including battleship with half-million bricks) draws thousands
   url: https://omaha.com/lifestyles/article_1a398985-b41c-5482-89f5-e267110c41c7.html
   date: '2018-03-12'
 
@@ -93,6 +99,12 @@
   title: Cantigny's Lego Train Show a surefire holiday hit
   url: https://www.dailyherald.com/2016/12/04/cantignys-lego-train-show-a-surefire-holiday-hit/
   date: '2016-12-04'
+
+- kind: article
+  outlet: Chicago Tribune (archived community submission)
+  title: Northern Illinois LEGO Train Club Display Coming to River Forest
+  url: https://web.archive.org/web/20160503110157/http://www.chicagotribune.com/suburbs/elmhurst/community/chi-ugc-article-northern-illinois-lego-train-club-display-com-2016-05-02-story.html
+  date: '2016-04-29'
 
 - kind: article
   outlet: Chicago Tribune

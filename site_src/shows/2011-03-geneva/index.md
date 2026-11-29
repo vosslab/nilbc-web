@@ -28,7 +28,7 @@ Geneva
 
 ## External links
 
-- [Show photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=467285)
+- [Show photo album on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=467285)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

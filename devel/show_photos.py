@@ -23,7 +23,7 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 			if not asset.is_file():
 				continue
 			relative = asset.relative_to(image_root).parts
-			valid_brand = len(relative) == 2 and relative[0] in {"brand", "club"}
+			valid_shared_image = len(relative) == 2 and relative[0] in {"brand", "club", "standards"}
 			valid_layout = (
 				len(relative) == 3
 				and relative[0] == "shows"
@@ -37,7 +37,7 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 				and relative[1].endswith(".webp")
 				and relative[1].removesuffix(".webp") in venue_ids
 			)
-			if not (valid_brand or valid_layout or valid_photo or valid_venue_photo):
+			if not (valid_shared_image or valid_layout or valid_photo or valid_venue_photo):
 				raise ValueError(f"public image has an invalid location: assets/images/{asset.relative_to(image_root)}")
 	for show_id, entry in media.items():
 		if show_id not in valid_ids:

@@ -17,29 +17,49 @@ async function loadNearbyFixture(page: Page): Promise<void> {
         <button type="button" data-nearby-shows-clear hidden>Show all upcoming shows</button>
         <p data-nearby-shows-status role="status"></p>
       </form>
+      <ol data-nearby-shows-results hidden aria-label="Nearby shows"></ol>
     </search>
     <div class="show-list">
       <section class="visit-month">
-        <article class="show-card" data-show-id="near" data-zip-eligible data-show-lat="41.0500"
-          data-show-lon="-88.0000"><h2>Near show</h2></article>
+        <article class="show-card" data-show-id="arlington-heights" data-zip-eligible data-show-lat="41.1000"
+          data-show-lon="-88.0000">
+          <h4><a href="/shows/2027-02-arlington-heights/">Arlington Heights Memorial Library</a></h4>
+          <p><time class="show-card__when" datetime="2027-02-06">February 6-7, 2027</time> *
+            <span class="show-card__location">Arlington Heights, IL</span></p>
+        </article>
+        <article class="show-card" data-show-id="schaumburg" data-zip-eligible data-show-lat="41.0500"
+          data-show-lon="-88.0000">
+          <h4><a href="/shows/2027-01-schaumburg/">Schaumburg Public Library</a></h4>
+          <p><time class="show-card__when" datetime="2027-01-30">January 30-31, 2027</time> *
+            <span class="show-card__location">Schaumburg, IL</span></p>
+        </article>
         <article class="show-card" data-show-id="far" data-zip-eligible data-show-lat="41.2000"
-          data-show-lon="-88.0000"><h2>Far show</h2></article>
-        <article class="show-card" data-show-id="member"><h2>Member show</h2></article>
+          data-show-lon="-88.0000">
+          <h4><a href="/shows/2027-01-far/">Far show</a></h4>
+          <p><time class="show-card__when" datetime="2027-01-30">January 30, 2027</time> *
+            <span class="show-card__location">Faraway, IL</span></p>
+        </article>
+        <article class="show-card" data-show-id="member"><h4><a href="/shows/member-show/">Member show</a></h4></article>
         <time class="show-calendar__day--show" datetime="2027-01-30">30
           <span data-calendar-show="far">Far show</span>
         </time>
         <time class="show-calendar__day--show" datetime="2027-01-31">31
-          <span data-calendar-show="near">Near show</span>
+          <span data-calendar-show="schaumburg">Schaumburg Public Library</span>
+          <span data-calendar-show="arlington-heights">Arlington Heights Memorial Library</span>
           <span data-calendar-show="member">Member show</span>
         </time>
       </section>
       <section class="visit-month">
-        <article class="show-card" data-show-id="near" data-zip-eligible data-show-lat="41.0500"
-          data-show-lon="-88.0000"><h2>Near show continued</h2></article>
+        <article class="show-card" data-show-id="schaumburg" data-zip-eligible data-show-lat="41.0500"
+          data-show-lon="-88.0000">
+          <h4><a href="/shows/2027-01-schaumburg/">Schaumburg Public Library</a></h4>
+          <p><time class="show-card__when" datetime="2027-02-01">February 1, 2027</time> *
+            <span class="show-card__location">Schaumburg, IL</span></p>
+        </article>
       </section>
       <section class="visit-month">
-        <article class="show-card" data-show-id="unmapped" data-zip-eligible><h2>Unmapped show</h2></article>
-        <article class="show-card" data-show-id="month-only"><h2>Month-only show</h2></article>
+        <article class="show-card" data-show-id="unmapped" data-zip-eligible><h4><a href="/shows/unmapped-show/">Unmapped show</a></h4></article>
+        <article class="show-card" data-show-id="month-only"><h4><a href="/shows/month-only-show/">Month-only show</a></h4></article>
       </section>
     </div>
   `;
@@ -47,7 +67,7 @@ async function loadNearbyFixture(page: Page): Promise<void> {
     "**/fixtures/nearby-shows.html",
     (route) =>
       route.fulfill({
-        contentType: "text/html",
+        contentType: "text/html; charset=utf-8",
         body: fixture,
       }),
     { times: 1 },
@@ -68,21 +88,43 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
 
   const cards = page.locator(".show-card");
   const months = page.locator(".visit-month");
-  const firstDay = page.locator('time[datetime="2027-01-30"]');
-  const secondDay = page.locator('time[datetime="2027-01-31"]');
+  const firstDay = page.locator('time[datetime="2027-01-30"]:has([data-calendar-show])');
+  const secondDay = page.locator('time[datetime="2027-01-31"]:has([data-calendar-show])');
   const input = page.getByLabel("U.S. ZIP code");
   const status = page.getByRole("status");
+  const results = page.locator("[data-nearby-shows-results]");
+  await expect(results).toHaveAttribute("aria-label", "Nearby shows");
   await input.fill("11111");
   await page.getByRole("button", { name: "Find nearby shows" }).click();
 
   await expect(status).toHaveText(
-    /1 upcoming show is within 10 miles of 11111\. 1 upcoming show has no mapped location\./,
+    /2 upcoming shows are within 10 miles of 11111\. 1 upcoming show has no mapped location\./,
   );
-  await expect(page.getByRole("heading", { name: "Near show", exact: true })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Near show continued" })).toBeVisible();
-  await expect(page.getByText(/miles away/)).toHaveCount(2);
-  await expect(page.getByRole("heading", { name: "Far show" })).toBeHidden();
-  await expect(page.getByRole("heading", { name: "Member show" })).toBeHidden();
+  await expect(results).toBeVisible();
+  const resultItems = results.getByRole("listitem");
+  await expect(resultItems).toHaveCount(2);
+  await expect(resultItems.nth(0)).toContainText("Schaumburg Public Library");
+  await expect(resultItems.nth(0)).toContainText("Schaumburg, IL");
+  await expect(resultItems.nth(0)).toContainText("January 30-31, 2027");
+  await expect(resultItems.nth(0)).toContainText("3.5 miles away");
+  await expect(resultItems.nth(0).getByRole("link")).toHaveAttribute(
+    "href",
+    "/shows/2027-01-schaumburg/",
+  );
+  await expect(resultItems.nth(1)).toContainText("Arlington Heights Memorial Library");
+  await expect(resultItems.nth(1)).toContainText("Arlington Heights, IL");
+  await expect(resultItems.nth(1)).toContainText("February 6-7, 2027");
+  await expect(resultItems.nth(1)).toContainText("6.9 miles away");
+  await expect(resultItems.nth(1).getByRole("link")).toHaveAttribute(
+    "href",
+    "/shows/2027-02-arlington-heights/",
+  );
+  const schaumburgCards = page.locator('.show-card[data-show-id="schaumburg"]');
+  await expect(schaumburgCards).toHaveCount(2);
+  for (const card of await schaumburgCards.all()) await expect(card).toBeVisible();
+  await expect(page.locator('.show-card[data-show-id="arlington-heights"]')).toBeVisible();
+  await expect(page.locator('.show-card[data-show-id="far"]')).toBeHidden();
+  await expect(page.locator('.show-card[data-show-id="member"]')).toBeHidden();
   await expect(months.last()).toBeHidden();
   await expect(firstDay).not.toHaveClass(/show-calendar__day--show/);
   await expect(secondDay).toHaveClass(/show-calendar__day--show/);
@@ -92,6 +134,8 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
 
   await page.getByRole("button", { name: "Show all upcoming shows" }).click();
   await expect(status).toHaveText("Showing all upcoming shows.");
+  await expect(results).toBeHidden();
+  await expect(results).toBeEmpty();
   await expect(input).toBeFocused();
   await expect(months.last()).toBeVisible();
   await expect(firstDay).toHaveClass(/show-calendar__day--show/);
@@ -100,6 +144,8 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   await input.fill("99999");
   await page.getByRole("button", { name: "Find nearby shows" }).click();
   await expect(status).toHaveText(/ZIP code 99999 is not in the local location data/);
+  await expect(results).toBeHidden();
+  await expect(results).toBeEmpty();
   for (const card of await cards.all()) await expect(card).toBeVisible();
   expect(indexRequests).toBe(1);
 
@@ -111,6 +157,7 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
   await expect(page.getByRole("status")).toHaveText(
     "Nearby search is unavailable right now. Showing all upcoming shows.",
   );
+  await expect(page.locator("[data-nearby-shows-results]")).toBeHidden();
   for (const card of await page.locator(".show-card").all()) await expect(card).toBeVisible();
   expect(new URL(page.url()).search).toBe("");
 });

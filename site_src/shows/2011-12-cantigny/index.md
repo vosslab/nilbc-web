@@ -29,7 +29,8 @@ breadcrumb_parent: shows/index.md
 ## Ten years at Cantigny
 
 Roger Snow built a nine-foot Willis Tower for the tenth annual show. The Daily Herald also
-described the model of Cantigny's visitor center and a bright blue Rickenbacker bass.
+described the model of Cantigny's visitor center and a bright blue Rickenbacker bass. The
+[club history](../../about/index.md#a-shared-history) records more than 10,800 visitors.
 
 ## Display
 
@@ -38,8 +39,9 @@ described the model of Cantigny's visitor center and a bright blue Rickenbacker 
 ## External links
 
 - [Daily Herald show coverage](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)
+- [Club president Jamie LeBlanc's interview on ABC 7 News](https://www.youtube.com/watch?v=ORXohdnQA_g)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
-- [Show photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126)
+- [Show photo album on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

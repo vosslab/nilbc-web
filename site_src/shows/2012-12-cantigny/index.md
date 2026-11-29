@@ -31,6 +31,9 @@ described flickering torches inside the castle and a moving Whomping Willow.
 
 ## External links
 
-- [Watch on YouTube](https://www.youtube.com/watch?v=EHqW6MXctMo)
+- [Builder interviews and display tour](https://www.youtube.com/watch?v=EHqW6MXctMo)
+- [Brickmania's World War II landing ship](https://www.youtube.com/watch?v=_HlR_iq5Y4I)
+- [Indiana Jones display](https://www.youtube.com/watch?v=uuLhlfdnL8Q)
+- [*The Fifth Element* ballroom scene](https://www.youtube.com/watch?v=WoahADDZ_mQ)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Daily Herald show report](https://www.dailyherald.com/20121209/news/lego-fans-flock-to-cantigny-show/)

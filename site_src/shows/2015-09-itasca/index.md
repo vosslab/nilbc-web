@@ -64,3 +64,7 @@ Itasca
 
 </div>
 </div>
+
+## External links
+
+- [Show photo album on Facebook](https://www.facebook.com/media/set/?set=a.10153383332393292.1073741990.626358291&type=3)

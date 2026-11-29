@@ -26,5 +26,6 @@ River Forest, IL
 
 ## External links
 
-- [Watch on YouTube](https://www.youtube.com/watch?v=fecOJ1u_Nfo)
+- [Train run on YouTube](https://www.youtube.com/watch?v=fecOJ1u_Nfo)
+- [The train run from another angle](https://www.youtube.com/watch?v=ifHQSbRlGxY)
 - [Show photo album](https://www.facebook.com/media/set/?set=a.10153831285978292.1073742015.626358291&type=3)

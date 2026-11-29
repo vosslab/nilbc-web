@@ -12,7 +12,7 @@ museums, conventions, and community events across the Chicago area.
 
 We plan each layout around the room, with space for visitors to move around the exhibit.
 For a sense of scale, our 2003 show at the Illinois Railway Museum used a 30-by-30-foot
-exhibit inside a 40-by-40-foot tent. [Club history](https://niltc.org/about)
+exhibit inside a 40-by-40-foot tent. [Club history](about/index.md#a-shared-history)
 
 If your room is small or has an unusual shape, send us the measurements anyway.
 We'll see what kind of show would fit.

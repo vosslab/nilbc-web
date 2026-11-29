@@ -31,9 +31,11 @@ Use your first email to tell us a little about yourself.
 ## What happens next
 
 We'll invite you to a club meeting and ask you to bring a build or two to share. We hold general
-membership meetings quarterly, usually in the Schaumburg area. After you meet the club, fill out a
-membership application. The Board must approve each application under the
-[Club bylaws (DOCX)](https://niltc.org/wp-content/uploads/2024/10/NILTC-BYLAWS-v2.0.docx).
+membership meetings quarterly, usually in the Schaumburg area. Email us for the next meeting's
+details. You can also meet members at a [public show](../shows/index.md).
+
+After you meet the club, fill out a membership application. The Board must approve each
+application under the [club bylaws (DOCX)](../members/downloads/niltc-bylaws-v2.0.docx).
 
 ## Annual dues
 

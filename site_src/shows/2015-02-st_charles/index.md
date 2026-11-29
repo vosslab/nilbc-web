@@ -64,3 +64,4 @@ St. Charles
 ## External links
 
 - [St. Charles Public Library](https://www.scpld.org/)
+- [Show photo album on Facebook](https://www.facebook.com/media/set/?set=a.10152834074208292.1073741962.626358291&type=3)

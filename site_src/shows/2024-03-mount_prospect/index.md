@@ -91,5 +91,5 @@ The main routes in the plan add up to about 190 feet of track.
 
 ## External links
 
-- [Library program guide](https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf)
-- [Library Board report](https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)
+- [Archived library program guide](https://web.archive.org/web/20240219041334/https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf)
+- [Archived library board report](https://web.archive.org/web/20240513211646/https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)

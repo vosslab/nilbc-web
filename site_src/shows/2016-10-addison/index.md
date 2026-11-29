@@ -26,6 +26,10 @@ Addison
 
 ## External links
 
-- [Watch on YouTube](https://www.youtube.com/watch?v=w-GW41H4CZU)
+- [Trackside ride on YouTube](https://www.youtube.com/watch?v=w-GW41H4CZU)
+- [Waiting for the train](https://www.youtube.com/watch?v=bbylrtCZm7w)
+- [Waiting for another train](https://www.youtube.com/watch?v=BxZirBVUs3A)
+- [Brickcoaster test run](https://www.youtube.com/watch?v=Z9yUz27V-1w)
+- [The Brickcoaster display](https://www.youtube.com/watch?v=cXTyYj0V_Sw)
 - [Addison Public Library](https://www.addisonlibrary.org/)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304175115/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-addison-2016)

@@ -30,7 +30,7 @@ He maintains an active presence on [GitHub](https://github.com/vosslab) where he
 
 ### Additional Interests
 
-Outside of academia and software development, Dr. Voss is a Lego artist and an active member of the [Northern Illinois Lego Train Club](https://www.niltc.org). This work reflects a long standing interest in spatial reasoning, mechanical systems, and visual problem solving.
+Outside of academia and software development, Dr. Voss is a Lego artist and an active member of the [Northern Illinois Brick Club](../site_src/about/index.md). This work reflects a long standing interest in spatial reasoning, mechanical systems, and visual problem solving.
 
 ### Online Presence
 

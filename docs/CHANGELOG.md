@@ -2,6 +2,8 @@
 
 ### Additions and New Features
 
+- Migrate the public WordPress content, display standards, club downloads, and archive
+  references to the MkDocs site. Link club pages and files to their local replacements.
 - Add the club's show rules sign to the visitor guide alongside the written rules.
 - Add 23 SVG display plans to their show pages using Roger Snow's final drawing revisions.
 - Add reusable, credited venue exterior photos for matching future and sparse show pages. Crop
@@ -30,6 +32,8 @@
 
 ### Behavior or Interface Changes
 
+- List ZIP search matches below the form, nearest first, with show links, dates, towns,
+  and estimated distances.
 - Simplify public show editing: catalog inclusion approves publication, month-only dates use
   `month`, and the schedule uses one month-grouped chronology with exact-date calendars and
   members-only badges. Refresh the photo, calendar, and attribution guidance for show pages.

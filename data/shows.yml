@@ -722,7 +722,7 @@ events:
   planned_main_track_feet: 190
   hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
   layout_style: Double-track rectangular loop
-  notes: '[Library program guide](https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf) and [library Board report](https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)'
+  notes: '[Archived library program guide](https://web.archive.org/web/20240219041334/https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf) and [archived library board report](https://web.archive.org/web/20240513211646/https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)'
 - id: 2024-02-morton_arboretum
   venue: morton_arboretum
   start_date: '2024-02-24'
@@ -1036,15 +1036,21 @@ events:
   venue: southland_model_train_show
   start_date: '2015-10-10'
   end_date: '2015-10-11'
+  pictures:
+  - url: https://www.facebook.com/media/set/?set=a.10153383363373292.1073741994.626358291&type=3
 - id: 2015-09-itasca
   venue: itasca_community_library
   start_date: '2015-09-12'
   end_date: '2015-09-13'
+  pictures:
+  - url: https://www.facebook.com/media/set/?set=a.10153383332393292.1073741990.626358291&type=3
 - id: 2015-06-brickworld
   name: Brickworld
   venue: renaissance_schaumburg_convention_center
   start_date: '2015-06-20'
   end_date: '2015-06-21'
+  pictures:
+  - url: https://www.facebook.com/media/set/?set=a.10153138787513292.1073741975.626358291&type=3
 - id: 2015-04-lake_zurich
   venue: ela_area_public_library
   start_date: '2015-04-18'
@@ -1052,6 +1058,7 @@ events:
   pictures:
   - url: https://web.archive.org/web/20240418234806/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-lake-zurich-public-library-2015
     title: Archived photo album on Pirzyk.org
+  - url: https://www.facebook.com/media/set/?set=a.10152959068263292.1073741967.626358291&type=3
 - id: 2015-03-geneva
   venue: geneva_public_library
   start_date: '2015-03-07'
@@ -1059,10 +1066,13 @@ events:
   pictures:
   - url: https://web.archive.org/web/20240304192421/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-geneva-library-2015
     title: Archived photo album on Pirzyk.org
+  - url: https://www.facebook.com/media/set/?set=a.10152862139643292.1073741964.626358291&type=3
 - id: 2015-02-st_charles
   venue: st_charles_public_library
   start_date: '2015-02-21'
   end_date: '2015-02-22'
+  pictures:
+  - url: https://www.facebook.com/media/set/?set=a.10152834074208292.1073741962.626358291&type=3
 - id: 2014-12-cantigny
   venue: cantigny
   start_date: '2014-12-13'
@@ -1070,6 +1080,7 @@ events:
   pictures:
   - url: https://web.archive.org/web/20231204193234/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2014
     title: Archived photo album on Pirzyk.org
+  - url: https://www.facebook.com/media/set/?set=a.10152672058728292.1073741932.626358291&type=3
 - id: 2014-10-crystal_lake
   venue: crystal_lake_public_library
   start_date: '2014-10-11'
@@ -1077,6 +1088,7 @@ events:
   pictures:
   - url: https://web.archive.org/web/20231204183529/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-crystal-lake-public-library-2014
     title: Archived photo album on Pirzyk.org
+  - url: https://www.facebook.com/media/set/?set=a.10152527495673292.1073741931.626358291&type=3
 - id: 2014-06-brickworld
   name: Brickworld
   venue: renaissance_schaumburg_convention_center
@@ -1175,9 +1187,12 @@ events:
   start_date: '2011-12-10'
   end_date: '2011-12-11'
   members_exhibiting: 18
-  notes: '[Daily Herald show coverage](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)'
+  notes: The club recorded more than 10,800 visitors. [Daily Herald show coverage](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)
   pictures:
-  - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126
+    title: Cantigny show album
+    credit: ErasureMode
+    gallery: true
 - id: 2011-10-glen_ellyn
   venue: glen_ellyn_public_library
   start_date: '2011-10-15'
@@ -1187,26 +1202,38 @@ events:
   start_date: '2011-09-10'
   end_date: '2011-09-11'
   pictures:
-  - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=483816
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=483816
+    title: Crystal Lake library show album
+    credit: ErasureMode
+    gallery: true
 - id: 2011-06-brickworld
   name: Brickworld
   venue: westin_north_shore_hotel
   start_date: '2011-06-18'
   end_date: '2011-06-19'
   pictures:
-  - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164
+    title: Brickworld show album
+    credit: ErasureMode
+    gallery: true
 - id: 2011-04-geneva_history_center
   venue: geneva_history_center
   start_date: '2011-04-30'
   end_date: '2011-05-01'
   pictures:
-  - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573
+    title: Geneva History Center show album
+    credit: ErasureMode
+    gallery: true
 - id: 2011-03-geneva
   venue: geneva_public_library
   start_date: '2011-03-12'
   end_date: '2011-03-13'
   pictures:
-  - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=467285
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=467285
+    title: Geneva library show album
+    credit: ErasureMode
+    gallery: true
 - id: 2011-02-lombard
   venue: helen_plum_library_lombard
   start_date: '2011-02-26'
@@ -1328,4 +1355,4 @@ events:
   start_date: '2002-03-02'
   end_date: '2002-03-03'
   members_exhibiting: 5
-  notes: The club's first public display measured 17 by 22 feet. [Club history](https://niltc.org/about) and [show announcement](https://news.lugnet.com/trains/org/niltc/?n=20).
+  notes: The club's first public display measured 17 by 22 feet. [Show announcement](https://news.lugnet.com/trains/org/niltc/?n=20).

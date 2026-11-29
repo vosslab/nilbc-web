@@ -26,4 +26,5 @@ Lombard
 
 ## External links
 
-- [Watch on YouTube](https://www.youtube.com/watch?v=m4gw5hsrzes)
+- [Lombard display on YouTube](https://www.youtube.com/watch?v=m4gw5hsrzes)
+- [More of the Lombard display](https://www.youtube.com/watch?v=YV_KSkDLD9w)

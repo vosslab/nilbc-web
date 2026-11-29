@@ -1,0 +1,47 @@
+# Collaborative skyscraper display
+
+Build a tower or a street-level scene that fits alongside other members' contributions in a
+shared LEGO city.
+
+![The club's city display with the black Sears Tower rising above other skyscrapers and trees](../assets/images/standards/skyscrapers_display.webp)
+
+## Height and supports
+
+The display uses [36-inch tables](tables.md), so a 36-inch model reaches 6 feet above the floor.
+Consider internal vertical supports for buildings taller than 36 inches. Roger's Sears Tower is
+96 inches tall, or 108 inches (9 feet) with the antenna. On the display table, the antenna tip
+reaches 144 inches (12 feet) above the floor.
+
+## Base and sidewalks
+
+Build the base from one baseplate plus four plate layers. The first three plate layers (one
+brick high) bring the base level with the studs-not-on-top (SNOT) roads. The fourth layer forms
+the sidewalk.
+
+Roger's street sidewalks use untiled Dark Grey (the older color, distinct from Dark Bluish
+Gray). You can choose another color for your building's sidewalk. Dark Grey is the match at
+the road edge.
+
+## Footprint and projections
+
+- Plan around standard 32&times;32-stud baseplates. A 32&times;32, 32&times;64, or 64&times;64
+  footprint fits the grid. Ask a display coordinator before building to a different size.
+- The coordinator sets the city block size before each show. Blocks are either 64&times;64
+  or 96&times;96 studs.
+- Keep walls, corners, and ledges within your footprint so neighboring buildings can sit
+  alongside yours.
+- Limit awnings, window sills, and similar overhangs to the front face. If you want them on
+  two adjacent sides, arrange placement with the coordinator. Jumper plates can help offset
+  details.
+
+## Lighting and streetscape
+
+- If you add lights, include a hatch for quick battery changes or plan for access to an
+  outlet. See [power through brick-built roads](power-distribution-through-brick-built-roads.md).
+- Consider adding dark backing behind windows, with or without lights. It can change how the
+  windows look, create lighting effects, and strengthen the model.
+- Use any color scheme, including bold combinations.
+- Parks, fountains, parking lots, public art such as a Picasso sculpture, and rundown lots
+  add variety. These are good options if you have fewer bricks to work with.
+
+See the [club display standards](index.md) and [collaborative castle display](../castle.md).

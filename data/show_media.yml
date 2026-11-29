@@ -427,12 +427,11 @@
     full_path: assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp
 2016-06-brickworld:
   title: Brickworld Chicago
-  source_url: https://niltc.org/wp-content/uploads/2017/02/Brickworld_2016_wol.jpg
   images:
   - path: assets/images/shows/2016-06-brickworld/photos/paris_night.webp
     alt: A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night.
     caption: Paris at Brickworld 2016.
-    credit: NILTC / niltc.org
+    credit: Northern Illinois LEGO Train Club
     width: 900
     height: 600
     gallery: true

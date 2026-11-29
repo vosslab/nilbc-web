@@ -30,13 +30,13 @@ Union, IL
 
 ## The display
 
-Members displayed a 30-by-30-foot layout in a 40-by-40-foot tent. The club history records
-48,000 guests over both Day Out with Thomas weekends.
+Members displayed a 30-by-30-foot layout in a 40-by-40-foot tent. The
+[club history](../../about/index.md#a-shared-history) records 48,000 guests over both Day Out
+with Thomas weekends.
 
 ## External links
 
 - [Club announcement](https://news.lugnet.com/announce/?n=2196)
-- [Club history](https://niltc.org/about)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 
