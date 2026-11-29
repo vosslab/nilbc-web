@@ -32,9 +32,13 @@ The final drawing shows a double-track rectangular loop around a courtyard.
 
 The main routes in the plan add up to about 150 feet of track.
 
-[![A compact courtyard layout wraps two parallel railway loops around a central visitor space.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2025-12-arlington_heights/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision B). -->
+[![Two railway routes wrap the compact U-shaped display. A separate column of builder tables stands beside it.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="666" loading="lazy" }](../../assets/images/shows/2025-12-arlington_heights/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-12-arlington_heights/layout.svg). Builder areas: Roger, Eric, Susan, Mark, Steve, Kerry, Derek, Stash.
+
+<!-- END GENERATED: show-layout -->
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

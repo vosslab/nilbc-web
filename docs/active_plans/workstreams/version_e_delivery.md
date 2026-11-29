@@ -127,10 +127,10 @@ catalog, photos, and authored show pages.
 ### Roger's display plans
 
 The retained archive contains 47 PDFs across 23 shows. Compare the selected revision against
-its date and venue in the catalog and redraw the display footprint and rail routes using
-[layout_template.svg](../../../devel/layout_template.svg). Embed `layout.svg` on the matching
-show page and check its render at desktop and phone widths. For older archives, request the
-highest letter for each show and the most recent copy of that revision.
+its date and venue in the catalog and transcribe its public display geometry into
+`data/show_layouts/<event-id>.yml`. Generate `layout.svg` and the matching Markdown region with
+the local content generator, then check its render at desktop and phone widths. For older archives,
+use the highest letter for each show and the most recent copy of that revision.
 
 Where a drawing has a labeled scale, trace each distinct main-route centerline, include track
 over bridges once per route, and leave out secondary yards and sidings. Round the result before

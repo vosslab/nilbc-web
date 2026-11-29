@@ -70,6 +70,10 @@ The final drawing shows a long double-track rectangular loop.
 
 The main routes in the plan add up to about 290 feet of track.
 
-[![Two tracks follow the perimeter of a long, open-center display.](../../assets/images/shows/2024-04-huntley/layout.svg){ width="720" height="315" loading="lazy" }](../../assets/images/shows/2024-04-huntley/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision D). -->
+[![Two track routes surround a long, open-center arrangement of display modules.](../../assets/images/shows/2024-04-huntley/layout.svg){ width="720" height="300" loading="lazy" }](../../assets/images/shows/2024-04-huntley/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2024-04-huntley/layout.svg). Builder areas: Roger, Stash, Kerry, Derek, Neil, Anna, Jason, Mark.
+
+<!-- END GENERATED: show-layout -->

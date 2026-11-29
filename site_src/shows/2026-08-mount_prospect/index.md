@@ -76,6 +76,10 @@ The final drawing shows a double-track rectangular loop around a U-shaped table 
 
 The main routes in the plan add up to about 230 feet of track.
 
-[![A tall hooked U-shaped display uses a rounded lower return to connect its long parallel runs.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision A). -->
+[![Two mainlines circle the tall display and cross short bridges on the right and lower left.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="1768" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-08-mount_prospect/layout.svg). Builder areas: Mark, Mark, Celeste, Steve, Derek, Kerry, Rob, Chris, Roger, Stash, Susan, Neil, Eric.
+
+<!-- END GENERATED: show-layout -->

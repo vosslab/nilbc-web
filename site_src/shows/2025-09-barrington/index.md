@@ -32,9 +32,13 @@ The final drawing shows a double-track rectangular loop with a separate row of t
 
 The main routes in the plan add up to about 220 feet of track.
 
-[![Two tracks loop around the main display, with a separate row of tables alongside.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="370" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision B). -->
+[![Two main tracks loop around a broad open center, with a separate row of display tables to the west.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="325" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-09-barrington/layout.svg). Builder areas: Roger, Eric, Kerry, Jason, Anna, Roger, Mark, Mark, Matt, Neil, Rob, Derek, Adam, Adam.
+
+<!-- END GENERATED: show-layout -->
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

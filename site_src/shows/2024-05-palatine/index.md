@@ -38,9 +38,13 @@ The final drawing shows a double-track rectangular loop around the display table
 
 The main routes in the plan add up to about 230 feet of track.
 
-[![A broad double-track loop follows the outside edges of the display tables.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="421" loading="lazy" }](../../assets/images/shows/2024-05-palatine/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision B). -->
+[![Two tracks follow the outside of a broad, courtyard-like display.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="439" loading="lazy" }](../../assets/images/shows/2024-05-palatine/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-05-palatine/layout.svg). Builder areas: Roger, Steve, DT, Stash, Kerry, Derek, Jason, Neil, Anna, Michael, Mark.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

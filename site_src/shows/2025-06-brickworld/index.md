@@ -32,9 +32,13 @@ The final drawing shows a double-track rectangular loop around a stepped table a
 
 The main routes in the plan add up to about 220 feet of track.
 
-[![Two tracks follow a stepped table arrangement around a large open center, beside a separate bank of tables.](../../assets/images/shows/2025-06-brickworld/layout.svg){ width="720" height="403" loading="lazy" }](../../assets/images/shows/2025-06-brickworld/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision E). -->
+[![Two main tracks follow a stepped table arrangement around a large open center, beside a separate display bank.](../../assets/images/shows/2025-06-brickworld/layout.svg){ width="720" height="335" loading="lazy" }](../../assets/images/shows/2025-06-brickworld/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2025-06-brickworld/layout.svg). Builder areas: Neil, Matt, Roger, Scott, DT, Anna, Celeste, Derek, Mark, Mark, Mark, Susan, Leslie, Kevin, Matt, Roger, Kerry, Derek, Adam, Lisa, Michael, Adam.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

@@ -85,9 +85,13 @@ The final drawing shows a double-track rectangular loop around a wide display.
 
 The main routes in the plan add up to about 190 feet of track.
 
-[![Two tracks loop around the edges of a wide rectangular display.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="381" loading="lazy" }](../../assets/images/shows/2024-03-mount_prospect/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision C). -->
+[![Two tracks loop around an open rectangular display with a stepped lower return.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="397" loading="lazy" }](../../assets/images/shows/2024-03-mount_prospect/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2024-03-mount_prospect/layout.svg). Builder areas: Steve, Kerry, Lisa, Michael, Roger.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

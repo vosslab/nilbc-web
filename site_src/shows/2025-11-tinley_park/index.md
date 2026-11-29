@@ -32,9 +32,13 @@ The final drawing shows a compact double-track rectangular loop.
 
 The main routes in the plan add up to about 140 feet of track.
 
-[![A compact, tall rectangular railway follows the outside of a U-shaped display arrangement.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision C). -->
+[![Two railway routes follow the perimeter of a tall display with narrow spans at the bottom and right.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="1331" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2025-11-tinley_park/layout.svg). Builder areas: Mark, Kerry, Susan, Scott.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

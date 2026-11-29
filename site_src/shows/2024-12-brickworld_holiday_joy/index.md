@@ -34,9 +34,13 @@ The final drawing shows a rounded double-track rectangular loop.
 
 The main routes in the plan add up to about 250 feet of track.
 
-[![Two tracks form a rounded rectangular loop around the open center.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision F). -->
+[![Double-track routes run around the NILTC and Matrix LUG displays. Short spans carry each route across gaps between display panels.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="472" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Lisa, Steve, Jason, Anna, Neil, Eric, Mark, Scott, Kevin, Mike, Matt, Roger.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

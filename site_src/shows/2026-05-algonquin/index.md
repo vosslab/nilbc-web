@@ -36,9 +36,13 @@ The final drawing shows a double-track rectangular loop.
 
 The main routes in the plan add up to about 160 feet of track.
 
-[![A double-track loop runs around the rectangular display and crosses a narrow gap between tables.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2026-05-algonquin/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision A). -->
+[![Two mainlines circle the display tables and share a bridge between Jason and Susan.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="983" loading="lazy" }](../../assets/images/shows/2026-05-algonquin/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-05-algonquin/layout.svg). Builder areas: Jason, Susan, Roger, Tyler, Kerry, Stash, Mark, Mark, Neil.
+
+<!-- END GENERATED: show-layout -->
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

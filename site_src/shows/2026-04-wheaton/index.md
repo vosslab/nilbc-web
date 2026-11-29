@@ -32,9 +32,13 @@ The plan is linear with end loops connected by a long, curved run.
 
 The main routes in the plan add up to about 160 feet of track.
 
-[![A curved run connects the rounded return tracks at opposite ends of the display.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2026-04-wheaton/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision A). -->
+[![A long curved display runs from a compact rounded return at the lower left to a broad return at the upper right.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="859" loading="lazy" }](../../assets/images/shows/2026-04-wheaton/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg). Builder areas: Jason, Neil, Anna, Matt, Mark, Roger.
+
+<!-- END GENERATED: show-layout -->
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

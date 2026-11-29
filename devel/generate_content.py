@@ -19,7 +19,61 @@ def replace_region(markdown: str, name: str, content: str) -> str:
 	return result
 
 
-def generated_outputs(root: pathlib.Path) -> dict[pathlib.Path, str]:
+def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
+	"""Return the public embed for one generated display plan."""
+	labels = getattr(layout, "labels", ())
+	names = ", ".join(getattr(label, "first_name") for label in labels)
+	description = getattr(layout, "description")
+	revision = getattr(layout, "revision")
+	width = getattr(rendered, "width")
+	height = getattr(rendered, "height")
+	path = f"../../assets/images/shows/{show_id}/layout.svg"
+	caption = f"Simplified from Roger Snow's final drawing (revision {revision}). [Open full-size plan]({path})."
+	if names:
+		caption += f" Builder areas: {names}."
+	return f"[![{description}]({path}){{ width=\"{width}\" height=\"{height}\" loading=\"lazy\" }}]({path})\n\n{caption}"
+
+
+def show_layout_outputs(
+	root: pathlib.Path, show_ids: set[str] | None, prior_outputs: dict[pathlib.Path, str] | None = None,
+) -> dict[pathlib.Path, str]:
+	"""Render checked-in layout sources without changing pages that lack one."""
+	data_dir = root / "data" / "show_layouts"
+	assets_path = data_dir / "planner_assets.json"
+	sources = sorted(data_dir.glob("*.yml")) if data_dir.exists() else []
+	if not sources:
+		return {}
+	if not assets_path.exists():
+		raise ValueError("Layout YAML sources require data/show_layouts/planner_assets.json")
+	available_ids = {source.stem for source in sources}
+	if show_ids is not None:
+		unknown_ids = show_ids - available_ids
+		if unknown_ids:
+			unknown = ", ".join(sorted(unknown_ids))
+			raise ValueError(f"No layout YAML for: {unknown}")
+	import show_layouts.model
+	import show_layouts.svg
+	import show_layouts.track
+
+	assets = show_layouts.track.load_planner_assets(assets_path)
+	outputs = {}
+	prior_outputs = prior_outputs or {}
+	for source in sources:
+		show_id = source.stem
+		if show_ids is not None and show_id not in show_ids:
+			continue
+		layout = show_layouts.model.load_layout(source)
+		rendered = show_layouts.svg.render_svg(layout, assets)
+		page = root / "site_src" / "shows" / show_id / "index.md"
+		if not page.exists():
+			raise ValueError(f"{source.relative_to(root)} has no matching show page")
+		markdown = outputs.get(page, prior_outputs.get(page, page.read_text(encoding="utf-8")))
+		outputs[page] = replace_region(markdown, "show-layout", show_layout_markdown(show_id, layout, rendered))
+		outputs[root / "site_src" / "assets" / "images" / "shows" / show_id / "layout.svg"] = rendered.svg
+	return outputs
+
+
+def generated_outputs(root: pathlib.Path, show_ids: set[str] | None = None) -> dict[pathlib.Path, str]:
 	"""Render and validate every output before writing any file."""
 	import site_hooks.builder_profiles
 	import site_hooks.glossary
@@ -75,6 +129,7 @@ def generated_outputs(root: pathlib.Path) -> dict[pathlib.Path, str]:
 			markdown = replace_region(markdown, name, content)
 		if show_regions:
 			outputs[path] = markdown
+	outputs.update(show_layout_outputs(root, show_ids, outputs))
 	outputs[root / "mkdocs_social.yml"] = site_hooks.news.footer_config()
 	return outputs
 
@@ -83,13 +138,21 @@ def main() -> None:
 	"""Update tracked content, or report stale outputs during local review."""
 	parser = argparse.ArgumentParser(description=__doc__)
 	parser.add_argument("--check", action="store_true", help="Report stale files without writing")
+	parser.add_argument(
+		"--show-layout", nargs="*", metavar="SHOW_ID",
+		help="Regenerate one or more display plans, or every checked-in layout source",
+	)
 	args = parser.parse_args()
 	result = subprocess.run(
 		["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True, check=True,
 	)
 	root = pathlib.Path(result.stdout.strip())
 	sys.path.insert(0, str(root))
-	outputs = generated_outputs(root)
+	show_ids = None if not args.show_layout else set(args.show_layout)
+	if args.show_layout is None:
+		outputs = generated_outputs(root)
+	else:
+		outputs = show_layout_outputs(root, show_ids)
 	changed = [
 		path for path, content in outputs.items()
 		if not path.exists() or path.read_text(encoding="utf-8") != content
@@ -98,6 +161,7 @@ def main() -> None:
 		stale = ", ".join(str(path.relative_to(root)) for path in changed)
 		raise ValueError(f"Regenerate local content with devel/generate_content.py: {stale}")
 	for path in changed:
+		path.parent.mkdir(parents=True, exist_ok=True)
 		path.write_text(outputs[path], encoding="utf-8")
 		print(f"Updated {path.relative_to(root)}")
 	if not changed:

@@ -1,0 +1,61 @@
+title: Northbrook Public Library display plan, October 2026
+description: A double-track loop follows the measured display tables. A short bridge connects Roger's and Celeste's tables.
+revision: A
+tables:
+  - [0, 0, 128, 192]
+  - [128, 0, 64, 192]
+  - [192, 0, 192, 128]
+  - [384, 0, 128, 128]
+  - [512, 0, 128, 128]
+  - [640, 0, 192, 128]
+  - [0, 192, 192, 128]
+  - [0, 320, 128, 192]
+  - [0, 512, 128, 128]
+  - [0, 640, 96, 192]
+  - [96, 640, 128, 192]
+  - [224, 640, 128, 192]
+  - [704, 128, 128, 192]
+  - [704, 320, 128, 192]
+  - [704, 512, 128, 192]
+  - [640, 704, 192, 128]
+  - [448, 768, 192, 96]
+routes:
+  - id: outer
+    start: [128, 8, 0]
+    closed: true
+    segments:
+      - {part: lego:rc-s16, count: 36, entry: a}
+      - {part: bricktracks:r120, count: 8, entry: a}
+      - {part: lego:rc-s16, count: 36, entry: a}
+      - {part: bricktracks:r120, count: 8, entry: a}
+      - {part: lego:rc-s16, count: 36, entry: a}
+      - {part: bricktracks:r120, count: 8, entry: a}
+      - {part: lego:rc-s16, count: 36, entry: a}
+      - {part: bricktracks:r120, count: 8, entry: a}
+  - id: inner
+    start: [128, 24, 0]
+    closed: true
+    segments:
+      - {part: lego:rc-s16, count: 36, entry: a}
+      - {part: bricktracks:r104, count: 8, entry: a}
+      - {part: lego:rc-s16, count: 36, entry: a}
+      - {part: bricktracks:r104, count: 8, entry: a}
+      - {part: lego:rc-s16, count: 36, entry: a}
+      - {part: bricktracks:r104, count: 8, entry: a}
+      - {part: lego:rc-s16, count: 36, entry: a}
+      - {part: bricktracks:r104, count: 8, entry: a}
+bridges:
+  - routes: [outer, inner]
+    deck: [348, 800, 104, 32]
+labels:
+  - {first_name: Mark, at: [72, 104]}
+  - {first_name: Mark, at: [288, 72]}
+  - {first_name: Eric, at: [512, 72]}
+  - {first_name: Susan, at: [724, 83]}
+  - {first_name: Steve, at: [88, 264]}
+  - {first_name: Kerry, at: [64, 480]}
+  - {first_name: Roger, at: [176, 736]}
+  - {first_name: Stash, at: [768, 320]}
+  - {first_name: Anna, at: [768, 608]}
+  - {first_name: Neil, at: [736, 768]}
+  - {first_name: Celeste, at: [544, 789]}

@@ -1,0 +1,273 @@
+"""Behavioral contracts for public, planner-derived show layout SVGs."""
+
+import json
+import pathlib
+import re
+import xml.etree.ElementTree as element_tree
+
+import pytest
+
+from show_layouts.model import load_layout
+from show_layouts.svg import render_svg
+from show_layouts.track import Piece, Trace, build_route, load_planner_assets
+
+
+ROOT = pathlib.Path(__file__).parents[1]
+ASSETS = load_planner_assets(ROOT / "data/show_layouts/planner_assets.json")
+
+
+def _layout_file(tmp_path: pathlib.Path, body: str) -> pathlib.Path:
+	path = tmp_path / "layout.yml"
+	path.write_text(body, encoding="utf-8")
+	return path
+
+
+def _yaml(*lines: str) -> str:
+	"""Build a compact YAML fixture without source-indented content."""
+	return "\n".join(lines) + "\n"
+
+
+def test_exported_assets_keep_known_planner_track_primitives() -> None:
+	"""The renderer consumes exported planner geometry, not substitutes."""
+	assert re.fullmatch(r"[0-9a-f]{40}", ASSETS.revision)
+	assert (ASSETS.gauge, ASSETS.sleeper_spacing, ASSETS.sleeper_half_width) == (5.0, 4.0, 3.75)
+	assert ASSETS.plate_size == 32.0
+	assert set(ASSETS.parts) == {"lego:rc-s16", "bricktracks:r104", "bricktracks:r120"}
+	assert {part.symbol_id for part in ASSETS.parts.values()} == {
+		"planner-lego-rc-s16", "planner-bricktracks-r104", "planner-bricktracks-r120",
+	}
+	fragments = ASSETS.baseplate_svg + "".join(part.svg for part in ASSETS.parts.values())
+	ids = re.findall(r'\bid="([^"]+)"', fragments)
+	assert "planner-baseplate" in ids
+	assert len(ids) == len(set(ids))
+	root = element_tree.fromstring(
+		f'<svg xmlns="http://www.w3.org/2000/svg">{fragments}</svg>'  # nosec B314
+	)
+	for node in root.iter():
+		for attribute, value in node.attrib.items():
+			if attribute == "href" and value.startswith("#"):
+				assert value[1:] in ids
+			for reference in re.findall(r"url\(#([^)]*)\)", value):
+				assert reference in ids
+	for part in ASSETS.parts.values():
+		assert set(part.entries) == {"a", "b"}
+		for entry in part.entries.values():
+			assert entry.exit[0] > 0
+	assert ASSETS.parts["lego:rc-s16"].entries["a"].place == (8.0, 0.0, 0.0)
+	assert ASSETS.parts["lego:rc-s16"].entries["b"].place == (8.0, 0.0, 180.0)
+	assert ASSETS.parts["bricktracks:r104"].entries["a"].exit[2] == 11.25
+	assert ASSETS.parts["bricktracks:r104"].entries["b"].exit[2] == 348.75
+	assert ASSETS.parts["bricktracks:r120"].entries["a"].exit[2] == 11.25
+	assert ASSETS.parts["bricktracks:r120"].entries["b"].exit[2] == 348.75
+
+
+@pytest.mark.parametrize(("field", "value", "reason"), [
+	("gauge", -1, "positive"),
+	("sleeper_spacing", 0, "positive"),
+	("sleeper_half_width", -1, "positive"),
+	("plate_size", 0, "positive"),
+	("sleeper_spacing", float("inf"), "finite"),
+])
+def test_planner_assets_require_finite_positive_dimensions(
+	tmp_path: pathlib.Path, field: str, value: float, reason: str,
+) -> None:
+	data = {"revision": "A", "gauge": 5, "sleeper_spacing": 4, "sleeper_half_width": 3.75,
+		"plate_size": 32, "baseplate_svg": "", "parts": {}}
+	data[field] = value
+	path = tmp_path / "assets.json"
+	path.write_text(json.dumps(data), encoding="utf-8")
+	with pytest.raises(ValueError, match=f"{field} must be {reason}"):
+		load_planner_assets(path)
+
+
+def test_catalog_and_trace_segments_join_at_the_current_catalog_exit(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Joined route", "description: Planner piece followed by a hand-traced continuation",
+		"revision: A", "tables: [[0, 0, 128, 64]]",
+		"routes: [{id: joined, start: [0, 0, 0], segments: [{part: lego:rc-s16, count: 2},",
+		"{trace: [[44, 0], [60, 0]]}]}]",
+	)))
+	items = build_route(layout.routes[0], ASSETS)
+	pieces = [item for item in items if isinstance(item, Piece)]
+	traces = [item for item in items if isinstance(item, Trace)]
+	assert [piece.x for piece in pieces] == [8.0, 24.0, 46.0]
+	assert traces[0].points[0] == (32.0, 0.0)
+	assert traces[-1].points[-1] == (60.0, 0.0)
+
+
+def test_explicit_closed_route_rejects_an_unclosed_piece_sequence(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Invalid declared loop", "description: A loop must return to its stated start.",
+		"revision: A", "tables: [[0, 0, 64, 64]]",
+		"routes: [{id: mainline, start: [0, 0, 0], segments: [{part: lego:rc-s16}], closed: true}]",
+	)))
+	with pytest.raises(ValueError, match="closed route"):
+		build_route(layout.routes[0], ASSETS)
+
+
+@pytest.mark.parametrize("route", [
+	"{id: mainline, points: [[24, 24], [24, 24]]}",
+	"{id: mainline, start: [24, 24, 0], segments: [{trace: [[24, 24]]}]}",
+])
+def test_svg_requires_drawable_track(tmp_path: pathlib.Path, route: str) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Empty route", "description: The route never moves.",
+		"revision: A", "tables: [[0, 0, 64, 64]]", f"routes: [{route}]",
+	)))
+	with pytest.raises(ValueError, match="route mainline has no drawable track"):
+		render_svg(layout, ASSETS)
+
+
+def test_svg_covers_every_table_and_places_bridge_after_under_track(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Bridged plan", "description: Two baseplated display tables and a crossing",
+		"revision: A", "tables: [[0, 0, 64, 64], [72, 0, 64, 64]]",
+		"routes: [{id: mainline, start: [56, 24, 0], segments: [{part: bricktracks:r104}]}]",
+		"bridges: [{routes: [mainline], deck: [48, 12, 32, 24]}]",
+	)))
+	rendered = render_svg(layout, ASSETS)
+	root = element_tree.fromstring(rendered.svg)  # nosec B314
+	namespace = {"svg": "http://www.w3.org/2000/svg"}
+	for table_id in ("table-1", "table-2"):
+		table = root.find(f".//svg:g[@id='{table_id}']", namespace)
+		assert table is not None
+		assert table.find("svg:rect", namespace).attrib["fill"] == "url(#planner-baseplate)"
+	assert 'id="under-track"' in rendered.svg
+	assert 'id="bridges"' in rendered.svg
+	assert rendered.svg.index('id="under-track"') < rendered.svg.index('id="bridges"')
+	bridge = root.find(".//svg:g[@id='bridge-mainline']", namespace)
+	assert bridge is not None
+	clip_path = bridge.find("svg:g", namespace).attrib["clip-path"]
+	clip_id = re.fullmatch(r"url\(#([^)]*)\)", clip_path).group(1)
+	assert root.find(f".//svg:clipPath[@id='{clip_id}']", namespace) is not None
+
+
+def test_svg_accepts_track_across_touching_tables(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Joined tables", "description: A route crossing a table seam",
+		"revision: A", "tables: [[0, 0, 64, 64], [64, 0, 64, 64]]",
+		"routes: [{id: mainline, start: [56, 24, 0], segments: [{part: lego:rc-s16}]}]",
+	)))
+	assert '<use href="#planner-lego-rc-s16"' in render_svg(layout, ASSETS).svg
+
+
+def test_svg_accepts_a_bridge_between_arms_of_one_table(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Notch bridge", "description: A deck spanning the arms of a U-shaped table",
+		"revision: A",
+		"tables: [[[0, 0], [24, 0], [24, 40], [40, 40], [40, 0], [64, 0], [64, 64], [0, 64]]]",
+		"routes: [{id: mainline, points: [[8, 24], [56, 24]]}]",
+		"bridges: [{routes: [mainline], deck: [18, 10, 28, 40]}]",
+	)))
+	assert 'id="bridge-mainline"' in render_svg(layout, ASSETS).svg
+
+
+def test_svg_accepts_a_deck_touching_banks_at_its_edges(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Flush bridge", "description: A deck touching both tables without overlap",
+		"revision: A", "tables: [[0, 0, 64, 64], [72, 0, 64, 64]]",
+		"routes: [{id: mainline, points: [[56, 24], [80, 24]]}]",
+		"bridges: [{routes: [mainline], deck: [64, 16, 8, 16]}]",
+	)))
+	assert 'id="bridge-mainline"' in render_svg(layout, ASSETS).svg
+
+
+def test_svg_accepts_bridge_across_sloped_table_edges(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Angled bridge", "description: A deck spanning two sloped banks",
+		"revision: A",
+		"tables: [[[0, 0], [28, 0], [38, 18], [34, 37], [69, 40], [63, 22], [72, 0], [100, 0], [100, 75], [0, 75]]]",
+		"routes: [{id: mainline, points: [[16, 12], [48, 19], [83, 25]]}]",
+		"bridges: [{routes: [mainline], deck: [[22, 4], [83, 11], [91, 31], [21, 30]]}]",
+	)))
+	assert 'id="bridge-mainline"' in render_svg(layout, ASSETS).svg
+
+
+def test_svg_requires_bridge_support_for_each_route(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Parallel crossing", "description: Two routes crossing the same opening",
+		"revision: A", "tables: [[0, 0, 64, 64], [72, 0, 64, 64]]",
+		"routes: [{id: outer, points: [[56, 24], [80, 24]]},",
+		"{id: inner, points: [[56, 36], [80, 36]]}]",
+		"bridges: [{routes: [outer], deck: [48, 12, 40, 36]}]",
+	)))
+	with pytest.raises(ValueError, match=r"route 'inner'.*unsupported"):
+		render_svg(layout, ASSETS)
+
+
+@pytest.mark.parametrize(("tables", "points", "deck"), [
+	pytest.param("[[0, 0, 64, 64], [84, 0, 64, 64]]", "[[56, 24], [72, 24]]", "[60, 12, 20, 24]",
+		id="one-ended-cantilever"),
+	pytest.param("[[0, 0, 32, 21], [0, 27, 32, 21]]", "[[8, 24], [24, 24]]", "[4, 18, 24, 12]",
+		id="side-contact-only"),
+	pytest.param(
+		"[[0, 0, 64, 64]]", "[[56, 16], [76, 16], [84, 24], [84, 40], [76, 48], [56, 48]]",
+		"[48, 8, 48, 48]", id="two-approaches-on-one-bank",
+	),
+])
+def test_svg_requires_supported_bridge_approaches(
+	tmp_path: pathlib.Path, tables: str, points: str, deck: str,
+) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Incomplete bridge", "description: A deck without two track approaches",
+		"revision: A", f"tables: {tables}",
+		f"routes: [{{id: mainline, points: {points}}}]",
+		f"bridges: [{{routes: [mainline], deck: {deck}}}]",
+	)))
+	with pytest.raises(ValueError, match=r"route 'mainline'.*unsupported"):
+		render_svg(layout, ASSETS)
+
+
+@pytest.mark.parametrize(("tables", "route"), [
+	pytest.param(
+		"[[[0, 0], [12.01, 0], [12.01, 12.2], [12.03, 12.2], [12.03, 0], [32, 0], [32, 32], [0, 32]]]",
+		"{id: mainline, points: [[8, 8], [18, 18]]}",
+		id="angled-trace-crosses-narrow-notch",
+	),
+	pytest.param(
+		"[[0, 0, 64, 29.9]]",
+		"{id: mainline, start: [16, 24, 0], segments: [{part: bricktracks:r104}]}",
+		id="curve-extends-over-table-edge",
+	),
+])
+def test_svg_rejects_unsupported_track_footprint(
+	tmp_path: pathlib.Path, tables: str, route: str,
+) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Unsupported track", "description: Track endpoints are above tables",
+		"revision: A", f"tables: {tables}", f"routes: [{route}]",
+	)))
+	with pytest.raises(ValueError, match=r"route 'mainline'.*unsupported"):
+		render_svg(layout, ASSETS)
+
+
+def test_public_input_rejects_private_fields_and_unsafe_builder_names(tmp_path: pathlib.Path) -> None:
+	private_field = _layout_file(tmp_path, _yaml(
+		"title: No private source", "description: Public plan", "revision: A",
+		"source_pdf: Roger-private.pdf", "tables: [[0, 0, 64, 64]]",
+		"routes: [{id: mainline, points: [[0, 0], [20, 0]]}]",
+	))
+	with pytest.raises(ValueError, match="unknown or private"):
+		load_layout(private_field)
+	unsafe_name = _layout_file(tmp_path, _yaml(
+		"title: Public", "description: Public plan", "revision: A", "tables: [[0, 0, 64, 64]]",
+		"routes: [{id: mainline, points: [[0, 0], [20, 0]]}]",
+		"labels: [{first_name: '<script>', at: [1, 1]}]",
+	))
+	with pytest.raises(ValueError, match="public first name"):
+		load_layout(unsafe_name)
+
+
+def test_svg_escapes_public_text_and_is_reproducible(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		'title: "<North & Loop>"', 'description: "<not markup> & still a public description"',
+		"revision: A", "tables: [[0, 0, 64, 64]]",
+		"routes: [{id: mainline, points: [[8, 24], [56, 24]]}]",
+		'labels: [{first_name: "Anne", at: [12, 20]}]',
+	)))
+	first = render_svg(layout, ASSETS)
+	second = render_svg(layout, ASSETS)
+	assert first == second
+	assert "&lt;North &amp; Loop&gt;" in first.svg
+	assert "&lt;not markup&gt; &amp; still a public description" in first.svg
+	element_tree.fromstring(first.svg)  # nosec B314

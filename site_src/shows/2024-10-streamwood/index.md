@@ -78,9 +78,13 @@ The final drawing shows a double-track rectangular loop around the table arrange
 
 The main routes in the plan add up to about 200 feet of track.
 
-[![A narrow U-shaped exhibit carries a double railway around an open middle, with a larger display block closing the top end.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="756" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision B). -->
+[![Two tracks loop around an open center, with short bridges spanning gaps on the north and east sides.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="465" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-10-streamwood/layout.svg). Builder areas: Roger, Derek, Matt, Neil, Stash, Kerry, Michael, Jason, Mark, Joel, Steve, DT, Mark.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

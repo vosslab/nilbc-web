@@ -32,9 +32,13 @@ The final drawing shows dual loops.
 
 The main routes in the plan add up to about 230 feet of track.
 
-[![Two compact table arrangements each carry a rounded track loop.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="352" loading="lazy" }](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision A). -->
+[![Two open display islands each carry a double-track loop.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="328" loading="lazy" }](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg). Builder areas: Neil, Jason, Michael, Joel.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

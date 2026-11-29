@@ -8,6 +8,7 @@
   Refresh the README preview and document how to recapture the collection.
 - Migrate the public WordPress content, display standards, club downloads, and archive
   references to the MkDocs site. Link club pages and files to their local replacements.
+- Add a reproducible Brick Track Planner-backed generator for public show display diagrams.
 - Add the club's show rules sign to the visitor guide alongside the written rules.
 - Add 23 SVG display plans to their show pages using Roger Snow's final drawing revisions.
 - Add reusable, credited venue exterior photos for matching future and sparse show pages. Crop
@@ -57,6 +58,8 @@
 - Use venue names as show-page link text and add compact date calendars to sparse exact-date
   show pages.
 - Simplify display plans to the table footprints and main track.
+- Register the Modules and Tables views for each show plan and verify track support and bridge
+  placement against the drawings before publishing.
 - Use a small, track-focused vocabulary for layout styles, led by `Double-track rectangular loop`.
 - Add rounded main-track estimates from final Roger Snow drawings, including bridge track once,
   while retaining reported installed totals as the archive's preferred figure.

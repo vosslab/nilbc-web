@@ -118,10 +118,11 @@ the inventory and follow-up leads.
 
 Depends on M17 because SVG geometry represents a corroborated final drawing.
 
-Redraw the eligible layout as a concise SVG using the existing template and show image hierarchy.
-Show the table footprints, main track, and a short legend. Keep source PDFs
-private. Render the SVG in the site at desktop and phone widths, and compare it against the
-retained drawing before publishing.
+Transcribe the eligible layout as public-safe YAML and generate its concise SVG with the
+Brick Track Planner-backed renderer and show image hierarchy. Show the table footprints, main
+track, bridge decks when supported, and builder first names when public. Keep source PDFs private.
+Render the SVG in the site at desktop and phone widths, and compare it against the retained drawing
+before publishing.
 
 Where the drawing has a labeled scale, derive a rounded planned main-track length from the same
 main routes shown in the SVG. State the estimate as plan-based beside the display plan and retain

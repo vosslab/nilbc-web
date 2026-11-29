@@ -14,7 +14,7 @@ for the details and photos available for that event.
 | Photos featured in the gallery | [show_media.yml](../data/show_media.yml) | Show gallery and homepage spotlight |
 | A reusable venue exterior photo | [venue_photos.yml](../data/venue_photos.yml) and `site_src/assets/images/venues/` | Matching future or sparse show pages |
 | Public albums featured in the gallery | The event's `pictures` in [shows.yml](../data/shows.yml) | Show gallery |
-| A final display diagram | The show's `layout.svg` file and Markdown | That show's display plan |
+| A final display diagram | `data/show_layouts/<event-id>.yml` | Generated SVG and show-page display plan |
 | Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | Press & coverage page and footer social links |
 | A builder profile | [builder_profiles.yml](../data/builder_profiles.yml) | Builder profiles |
 | An AFOL word or definition | [glossary.yml](../data/glossary.yml) | AFOL glossary |
@@ -301,22 +301,95 @@ Place reusable venue-photo attribution in `## External links` at the page bottom
 <!-- END GENERATED: venue-photo-credit -->
 ```
 
-Keep private layout provenance in an HTML comment in the editable Markdown. Display plans stay
-secondary to visitor information. Let the page reflow at full width without a right-side table of
-contents, and use responsive image sizes that fit the content column.
+Keep private layout provenance in ignored local storage. Display plans stay secondary to visitor
+information. Let the page reflow at full width without a right-side table of contents, and use
+responsive image sizes that fit the content column.
 
 ### Layout diagrams
 
-Use [layout_template.svg](../devel/layout_template.svg) to begin a display plan. For the exact
-event, use Roger's highest revision letter. If he posted that letter more than once, use the
-most recent upload. Keep the source PDFs and revision record in ignored local storage.
-Draw the table footprints and main track with a short legend. Simplify each layout to the
-routes that carry trains around the display or between its sections. Label it **Display
-plan**, describe its shape and main routes in the image alt text, and link the SVG for zooming.
-Use an installed view or show report for any claim about how the show was set up.
-When a plan-based main-track estimate is available, state the rounded feet beside the plan. Keep
-the drawing source and revision in an HTML comment in the editable Markdown; do not show a separate
-Roger Snow attribution in the page text.
+Display plans are generated from public-safe YAML in
+`data/show_layouts/<event-id>.yml`. The checked-in SVG is an output. Its compact schematic track,
+rails, ties, and baseplate pattern come from the local Brick Track Planner export. Refresh that
+bundle only when the planner changes. By default, the command uses the sibling
+`../brick-track-planner` checkout:
+
+```sh
+node devel/export_planner_layout_assets.mjs
+# Use this from an isolated or temporary checkout, or whenever it lives elsewhere.
+node devel/export_planner_layout_assets.mjs --planner /path/to/brick-track-planner
+```
+
+For a new drawing, select Roger's highest revision letter for the exact event. Use the most recent
+upload if he posted the same letter more than once. Keep the PDF filename, upload metadata,
+calibration image, source links, and any uncertain interpretation in ignored local storage.
+
+Register Roger's Modules and Tables views to the same scale, origin, and orientation. Use a full
+baseplate or printed 10-inch grid for scale and match shared corners or dimensions to check the
+alignment. Store coordinates in studs, with 32 studs for each nominal 10-inch baseplate. Use the
+Tables view for the physical tabletop edges and the Modules view for the main routes. Record how
+the views align in the local calibration notes.
+
+Add a bridge only where the evidence shows a real opening in the tabletops and a deck that spans
+it. Trace the supported deck extent and list the routes it carries. The full width of each main
+route, including the ties, must lie on tabletops or on a deck assigned to that route. Use Brick
+Track Planner S16 straights and 11.25-degree R104 or R120 sections where they fit the drawing.
+Trace the centerline where an exact part sequence would distort the source. Resolve any unclear
+table or bridge geometry against the source before publishing the plan.
+
+The two tables in this example leave a 32-stud gap. The bridge overlaps each table by 8 studs
+and carries both routes.
+
+```yaml
+title: Example Library display plan
+description: Two main routes join two display tables across a short bridge.
+revision: A
+tables:
+  - [0, 0, 192, 128]
+  - [224, 0, 192, 128]
+routes:
+  - id: north
+    start: [24, 48, 0]
+    segments:
+      - {part: lego:rc-s16, count: 10, entry: a}
+      - {trace: [[392, 48]]}
+  - id: south
+    points: [[24, 80], [392, 80]]
+bridges:
+  - routes: [north, south]
+    deck: [184, 32, 48, 64]
+labels:
+  - {first_name: Alex, at: [96, 104], leader: [80, 96]}
+```
+
+`tables` accepts either `[x, y, width, height]` rectangles or a polygon of `[x, y]` points.
+Each route has an `id` and uses either a `start` plus `segments`, or a `points` centerline. A
+catalog segment names its `part`, optional repeat `count`, and optional entry port. A `trace`
+lists the centerline points that follow the preceding segment. `labels` accept only public first
+names plus an anchor and optional leader endpoint. A bridge names the route IDs it carries and a
+rectangle or polygon `deck`.
+
+Run the Python 3.12 generator after adding or changing a source:
+
+```sh
+source source_me.sh && python3 devel/generate_content.py --show-layout <event-id>
+source source_me.sh && python3 devel/generate_content.py --check
+```
+
+The first command writes the SVG and the marked `show-layout` region in the matching show page.
+The second reports every stale generated layout and collection file. Add the marker pair to a new
+show page before generation:
+
+```markdown
+<!-- BEGIN GENERATED: show-layout -->
+<!-- END GENERATED: show-layout -->
+```
+
+After the generator passes its track support check, compare the full-size SVG with the aligned
+source views. Confirm that the table edges, continuous routes, and any bridge match the source.
+Open the built page at phone and desktop widths and check that the tables, routes, deck, baseplates,
+and labels remain legible. Omit doubtful builder labels. Use an installed view or report for
+claims about the installed display. When a plan-based main-track estimate is available, state the
+rounded feet beside the plan.
 
 ## Update coverage and terms
 

@@ -69,6 +69,10 @@ The final drawing shows a double-track rectangular loop with separate display ta
 
 The main routes in the plan add up to about 180 feet of track.
 
-[![A double-track loop circles the main table arrangement, with separate display tables alongside.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="585" loading="lazy" }](../../assets/images/shows/2026-11-downers_grove/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision A). -->
+[![Two mainlines circle the main display, a separate loop winds through the upper display, and the east tables stand apart.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="554" loading="lazy" }](../../assets/images/shows/2026-11-downers_grove/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-11-downers_grove/layout.svg). Builder areas: Roger, Kerry, Scott, Matt, DT, Steve, Anna, Jason, Yash, Tyler, Derek, Susan, Chris, Stash, Mark, Matt, Scott.
+
+<!-- END GENERATED: show-layout -->

@@ -32,9 +32,13 @@ The final drawing shows a double-track rectangular loop with a separate display 
 
 The main routes in the plan add up to about 160 feet of track.
 
-[![A rounded double-track loop joins a compact open-center display with a separate straight display bank on the west side.](../../assets/images/shows/2025-01-morton_arboretum/layout.svg){ width="720" height="411" loading="lazy" }](../../assets/images/shows/2025-01-morton_arboretum/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision D). -->
+[![A double-track route rounds the display, crossing a short span on the north side. A separate table bank sits to the west.](../../assets/images/shows/2025-01-morton_arboretum/layout.svg){ width="720" height="379" loading="lazy" }](../../assets/images/shows/2025-01-morton_arboretum/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-01-morton_arboretum/layout.svg). Builder areas: Michael, Roger, Jason, Jim, Neil, Roger, Lisa, Derek, Mark, Mark, Anna, Scott, Matt.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

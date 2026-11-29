@@ -32,9 +32,13 @@ The final drawing shows a double-track rectangular loop around an open center.
 
 The main routes in the plan add up to about 220 feet of track.
 
-[![A broad rectangular track loop passes several banks of display tables around an open center.](../../assets/images/shows/2024-06-brickworld/layout.svg){ width="720" height="383" loading="lazy" }](../../assets/images/shows/2024-06-brickworld/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision D). -->
+[![Two main tracks loop around an open floor area, with two north-side bridges and a six-track yard extending from the east side.](../../assets/images/shows/2024-06-brickworld/layout.svg){ width="720" height="370" loading="lazy" }](../../assets/images/shows/2024-06-brickworld/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2024-06-brickworld/layout.svg). Builder areas: Anna, Mark, Kevin, Michael, Steve, DT, Celeste, Roger, Mike, Stash, Kerry, Neil, Matt, Roger.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

@@ -74,9 +74,13 @@ The final drawing shows a double-track rectangular loop around an open center.
 
 The main routes in the plan add up to about 150 feet of track.
 
-[![Two tracks loop around display tables on four sides of an open center.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="711" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision A). -->
+[![Two tracks loop around an open center, crossing short spans on the west and south sides.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="711" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-05-joliet/layout.svg). Builder areas: Neil, Susan, Roger, Mark, Mark, Jason, Anna, Matt, Derek, Steve.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 

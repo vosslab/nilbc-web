@@ -32,9 +32,13 @@ The final drawing shows a long double-track rectangular loop.
 
 The main routes in the plan add up to about 200 feet of track.
 
-[![Two parallel tracks loop around a long rectangular display with rounded corners.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="388" loading="lazy" }](../../assets/images/shows/2024-02-morton_arboretum/layout.svg)
+<!-- BEGIN GENERATED: show-layout -->
 
-<!-- Simplified from Roger Snow's final drawing (revision E). -->
+[![Two tracks follow the display perimeter around a large open center.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="392" loading="lazy" }](../../assets/images/shows/2024-02-morton_arboretum/layout.svg)
+
+Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2024-02-morton_arboretum/layout.svg). Builder areas: Roger, Andrew, Derek, Neil, Michael.
+
+<!-- END GENERATED: show-layout -->
 
 ## External links
 
