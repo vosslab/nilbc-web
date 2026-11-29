@@ -40,7 +40,7 @@ The main tracks totaled about 300 feet.
 
 Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-03-aurora/layout.svg). Builder areas: Jason, Anna, Tyler, Roger, Mark, Mark, Michael, Neil, Susan, Matt, Derek, Scott H. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-03-aurora/layout.svg). Builder areas: Jason, Anna, Tyler, Roger, Mark, Mark, Michael, Neil, Susan, Matt, Derek, Scott H. -->
 
 <!-- END GENERATED: show-layout -->
 

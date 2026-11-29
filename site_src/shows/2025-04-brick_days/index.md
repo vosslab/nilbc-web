@@ -65,6 +65,23 @@ Mid-America Center, Council Bluffs, IA
 </div>
 </div>
 
+## Show layout
+
+The diagram shows exhibit footprints, with no shared rail route. A separate
+20-by-5-foot Castle Collab island sits beside the other displays.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Four named exhibit footprints sit beside a detached 20-by-5-foot Castle Collab island. The Castle tables remain neutral.](../../assets/images/shows/2025-04-brick_days/layout.svg){ width="720" height="215" loading="lazy" }](../../assets/images/shows/2025-04-brick_days/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Mark, Neil, Roger, Scott.
+
+<!-- Simplified from Roger Snow's drawing (revision unlettered). [Open full-size plan](../../assets/images/shows/2025-04-brick_days/layout.svg). Builder areas: Scott, Roger, Neil, Mark. -->
+
+<!-- END GENERATED: show-layout -->
+
 ## External links
 
 - [Brick Days Omaha 2025 event listing](https://lan.lego.com/events/event/11314-brick-days-omaha-2025/)

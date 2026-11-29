@@ -9,7 +9,7 @@ breadcrumb_parent: shows/index.md
 
 **February 26 - 27, 2011**
 
-Lombard
+110 W Maple St, Lombard, IL
 
 </div>
 <div class="show-intro__media">

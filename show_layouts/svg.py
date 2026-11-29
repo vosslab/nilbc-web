@@ -356,6 +356,8 @@ def render_svg(
 		legend_width = 270 if layout.bridges else 195
 	else:
 		legend_width = 222 if layout.bridges else 150
+	if not layout.routes:
+		legend_width = 75 if display_fills else 60
 	legend_x = (left + right - legend_width * unit) / 2
 	legend_y = bottom - 9 * unit
 	table_label = "Displays" if display_fills else "Tables"
@@ -377,9 +379,12 @@ def render_svg(
 	legend_parts = [
 		legend_key,
 		f'<text x="18">{table_label}</text>',
-		f'<path class="legend-track-key" d="M {track_x} -4 h 20"/>',
-		f'<text x="{track_x + 26}">Main track</text>',
 	]
+	if layout.routes:
+		legend_parts.extend((
+			f'<path class="legend-track-key" d="M {track_x} -4 h 20"/>',
+			f'<text x="{track_x + 26}">Main track</text>',
+		))
 	if layout.bridges:
 		bridge_x = 207 if display_fills else 167
 		legend_parts.extend((
@@ -429,7 +434,7 @@ def render_svg(
 		'role="img" aria-labelledby="layout-title layout-description">'
 		f'<title id="layout-title">{title}</title>'
 		f'<desc id="layout-description">{description}</desc>'
-		f"<metadata>Based on Roger Snow's final drawing (revision {revision}).</metadata>"
+		f"<metadata>Based on Roger Snow's drawing (revision {revision}).</metadata>"
 		f'<style>{style}</style><defs>{definitions}</defs>'
 		f'<rect class="canvas" x="{_number(left)}" y="{_number(top)}" width="{_number(content_width)}" '
 		f'height="{_number(content_height)}" rx="8"/>'

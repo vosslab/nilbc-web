@@ -8,6 +8,9 @@ description: Northern Illinois Brick Club is the new name of Northern Illinois L
 Northern Illinois Brick Club is an independent, self-supporting group of adult brick builders.
 We give members a place to explore the LEGO hobby together and share what they make at public shows.
 
+![Club members behind a brick train display and the original club banner.](../assets/images/club/cantigny_group_2016.webp){ .editorial-photo width="1280" height="658" loading="lazy" }
+*[Cantigny, December 2016](../shows/2016-12-cantigny/index.md).*
+
 ## One club, a new name
 
 The club began in 2001 as Northern Illinois LEGO Train Club (NILTC). Beginning in 2027, the same
@@ -44,9 +47,6 @@ Our displays are temporary and change to fit each venue. Check the [show schedul
 to see where we'll be next, or read the [FAQ](../faq.md) to learn more about the displays.
 
 ### Photos from the club archive
-
-![Club members behind a brick train display and the original club banner.](../assets/images/club/cantigny_group_2016.webp){ .editorial-photo width="1280" height="658" loading="lazy" }
-*[Cantigny, December 2016](../shows/2016-12-cantigny/index.md).*
 
 ![Club members pose in front of a decorated Christmas tree.](../assets/images/club/cantigny_group_2010.webp){ .editorial-photo width="400" height="369" loading="lazy" }
 *[Cantigny, December 2010](../shows/2010-12-cantigny/index.md).*

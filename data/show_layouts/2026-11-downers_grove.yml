@@ -45,7 +45,7 @@ displays:
   - member: scott-h
     areas: [[832, 0, 384, 320]]
   - member: matt
-    areas: [[300, 608, 256, 288], [1604, 472, 96, 128]]
+    areas: [[300, 608, 256, 288], [1604, 536, 96, 128]]
   - member: dt
     areas: [[684, 608, 192, 128]]
   - member: steve
@@ -67,9 +67,9 @@ displays:
   - member: stash
     areas: [[748, 1088, 448, 128]]
   - member: mark
-    areas: [[1604, 344, 96, 128]]
+    areas: [[1604, 344, 96, 192]]
   - member: scott-r
-    areas: [[1604, 600, 96, 256]]
+    areas: [[1604, 664, 96, 192]]
 routes:
   - id: outer
     closed: true

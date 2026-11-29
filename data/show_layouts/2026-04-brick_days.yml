@@ -1,0 +1,32 @@
+title: Brick Days Omaha exhibit layout, April 2026
+description: Two exhibit-table rows face an open center, with an adjoining square display and a detached rectangular display. No shared railway is depicted.
+revision: unlettered
+schematic: true
+tables:
+  - [0, 0, 230.4, 96]
+  - [230.4, 0, 230.4, 96]
+  - [460.8, 0, 307.2, 96]
+  - [0, 460.8, 230.4, 96]
+  - [230.4, 460.8, 230.4, 96]
+  - [460.8, 460.8, 230.4, 96]
+  - [768, 0, 192, 192]
+  - [832, 364.8, 128, 192]
+displays:
+  - {member: derek, areas: [[0, 0, 115.2, 96]]}
+  - {member: steve, areas: [[145.6, 0, 80, 48]]}
+  - {member: dt, areas: [[256, 0, 256, 96]]}
+  - {member: kerry, areas: [[512, 0, 256, 96]]}
+  - {member: susan, areas: [[0, 460.8, 192, 96]]}
+  - {member: roger, areas: [[192, 460.8, 499.2, 96]]}
+  - {member: scott-h, areas: [[768, 0, 192, 192]]}
+  - {member: stash, areas: [[832, 364.8, 128, 192]]}
+routes: []
+labels:
+  - Derek
+  - Steve
+  - DT
+  - Kerry
+  - Susan
+  - Roger
+  - Scott H.
+  - Stash

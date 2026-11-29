@@ -40,7 +40,7 @@ The main tracks totaled about 220 feet.
 
 Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Michael, Neil, Roger, Scott H., Susan.
 
-<!-- Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2025-06-brickworld/layout.svg). Builder areas: Neil, Matt, Roger, Scott H., DT, Anna, Celeste, Derek, Mark, Mark, Mark, Susan, Leslie, Kevin K., Matt, Roger, Kerry, Derek, Adam, Lisa, Michael. -->
+<!-- Simplified from Roger Snow's drawing (revision E). [Open full-size plan](../../assets/images/shows/2025-06-brickworld/layout.svg). Builder areas: Neil, Matt, Roger, Scott H., DT, Anna, Celeste, Derek, Mark, Mark, Mark, Susan, Leslie, Kevin K., Matt, Roger, Kerry, Derek, Adam, Lisa, Michael. -->
 
 <!-- END GENERATED: show-layout -->
 

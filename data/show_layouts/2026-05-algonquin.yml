@@ -29,15 +29,15 @@ displays:
   - member: kerry
     areas: [[512, 512, 128, 128], [512, 640, 128, 128]]
   - member: neil
-    areas: [[512, 768, 128, 128]]
+    areas: [[416, 768, 224, 128]]
   - member: mark
     variant: 1
-    areas: [[128, 768, 192, 128]]
+    areas: [[0, 768, 224, 128]]
   - member: mark
     variant: 2
-    areas: [[320, 768, 192, 128]]
+    areas: [[224, 768, 192, 128]]
   - member: stash
-    areas: [[0, 192, 128, 192], [0, 384, 128, 192], [0, 576, 128, 192], [0, 768, 128, 128]]
+    areas: [[0, 192, 128, 192], [0, 384, 128, 192], [0, 576, 128, 192]]
 routes:
   - id: outer
     closed: true

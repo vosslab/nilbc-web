@@ -16,8 +16,23 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Generate static lists from YAML to Markdown locally, then commit and push the generated files.
 - Keep date-dependent content such as the next show in the GitHub Actions build.
 - Keep individual show pages editable so their content can vary from show to show.
-- Use an LLM to supervise the conversion from Roger's PDF to the site SVG. The tools help the
-  LLM parse and interpret each drawing. The renderer reproduces the reviewed layout.
+- Use an LLM to supervise the conversion from Roger's PDF or image drawing to the site SVG.
+  Tools help the LLM interpret each drawing. The renderer reproduces the reviewed layout.
+- Finish show-content recovery through agent-owned milestones, independent agent assessments,
+  and automated checks, without human review or approval dependencies.
+- Exclude unsupported or unauthorized sources with a recorded reason. Missing evidence, access,
+  or rights is not a request to pause for me, and does not permit fabrication or an authorization bypass.
+- Nebraska Brick Days uses show-provided tables; we bring neither tables nor track.
+  Represent these shows with exhibit footprints, not an invented running route.
+- Use explicit `routes: []` for footprint-only layouts in the existing YAML/SVG/page pipeline.
+  Omit the Main track legend when there are no routes.
+- Name layout documentation files for their subject rather than naming Roger.
+- Keep only the latest layout for each show. Roger's Modules and numbered Tables packing views
+  are complementary parts of one layout; retain both, whether side by side or separate.
+- Space requests are only requests; Roger's diagrams are the final implementation.
+  Castle Collab does not submit space requests. Take its assigned geometry and credits from Roger.
+- Use private space requests as a secondary cross-check. Anonymous sizes and aggregate summaries
+  do not identify builders.
 - A red X means the member is bringing that table, so Roger can skip packing it. Show the
   table like any other on the public plan.
 - Start the public plans with LEGO baseplate colors. Alternate blue, green, and neutral

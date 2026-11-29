@@ -129,7 +129,8 @@ an Aurora-style layout, and `Dual loops` for two distinct circuits. Two parallel
 one route remain a double-track loop. Draw layout names from the exact show's drawing, photos, or
 club recollection. Put scenery, yards, and room details in the individually authored show page.
 
-Use `planned_main_track_feet` only for an estimate from the latest verified Roger Snow drawing.
+Use `planned_main_track_feet` only for an estimate from a selected, source-reviewed Roger drawing
+with a reliable scale. It describes the plan, not a measured installed arrangement.
 Roger adds his route directly to that drawing, so derive the full route there rather than from the
 member request form. Measure each distinct main-route centerline at the drawing's labeled scale.
 Treat a standard quarter-turn as two 40-inch legs, count each continuous bridge span once per
@@ -307,9 +308,10 @@ responsive image sizes that fit the content column.
 
 ### Layout diagrams
 
-Each new or revised Roger Snow PDF needs an LLM to read the drawing and interpret it.
-The LLM records that interpretation in `data/show_layouts/<event-id>.yml`. Rendering that
-reviewed YAML with the same Brick Track Planner asset bundle produces the same site SVG.
+Use an LLM to read and interpret Roger Snow's verified latest layout, supplied as a PDF or image.
+The LLM records that interpretation in `data/show_layouts/<event-id>.yml`. The renderer consumes
+reviewed YAML, not source PDFs or images; no new format parser is needed. Rendering that YAML
+with the same Brick Track Planner asset bundle produces the same site SVG.
 The planner supplies track geometry, rails, ties, and the baseplate pattern. Refresh the
 bundle when the planner changes. The export command uses the sibling `../brick-track-planner`
 checkout by default.
@@ -320,21 +322,48 @@ node devel/export_planner_layout_assets.mjs
 node devel/export_planner_layout_assets.mjs --planner /path/to/brick-track-planner
 ```
 
-For a new drawing, select Roger's highest revision letter for the exact event. Use the most recent
-upload if he posted the same letter more than once. Keep the PDF filename, upload metadata,
-calibration image, source links, and any uncertain interpretation in ignored local storage.
+For a new drawing, establish the latest supported source for the exact event from its actual
+revision and surrounding context. Check explicit acceptance and conditional wording rather than
+choosing by upload order or revision letter alone. A conditional proposal is not an adopted update.
+When the operative choice is unresolved, retain the supported selected drawing with that limitation
+rather than calling it final. Use the most recent
+upload of the same established revision. Resolve unlettered updates from the source context and
+use `revision: unlettered` only for a verified unlettered source. A later detail crop or unrelated
+image does not replace the latest complete layout. Lack of a PDF is not lack of a layout.
+A later regional correction can still change that layout: reconcile it with the whole view before
+tracing, rather than ignoring the correction or treating its crop as the complete show.
 
-Use Poppler to give the LLM two views of the source. `pdftotext -layout "$pdf" -` helps locate
+See [SHOW_LAYOUT_GAPS.md](SHOW_LAYOUT_GAPS.md) for reviewed recovery limits and the evidence needed
+for excluded shows. Photo coverage is tracked separately in
+[VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md); a lead image does not supply a missing diagram.
+
+Keep one latest logical layout per show. Its Modules and numbered Tables packing views can sit
+side by side on one sheet or in separate attachments. Retain both necessary views of that same
+layout; the packing view is not an earlier draft. Keep source filenames, upload metadata,
+calibration images, source links, and uncertain interpretations in ignored local storage.
+Keep raw drawings, Discord context, and member requests private. Publish reviewed geometry and
+approved public names, without table identifiers, trailer inventory, contacts, or private logistics.
+
+For PDFs, use Poppler to inspect text and the rendered drawing. `pdftotext -layout "$pdf" -` locates
 names and dimensions. `pdftoppm -f 1 -l 1 -singlefile -r 200 -png "$pdf" "$work/page-1"`
 renders page one for visual inspection. Set `pdf` to the selected file and `work` to a private
-scratch directory. Inspect every sheet and zoom in on rotated captions, colored marks, and
-detached displays. Keep any retained review images in WebP format.
+scratch directory. Inspect image sources at their original resolution. Inspect every sheet and
+panel, zooming in on rotated captions, colored marks, and detached displays. Keep any retained
+review images in WebP format.
 
-Register Roger's Modules and Tables views to the same scale, origin, and orientation. Use a full
-baseplate or printed 10-inch grid for scale and match shared corners or dimensions to check the
-alignment. Store coordinates in studs, with 32 studs for each nominal 10-inch baseplate. Use the
-Tables view for the physical tabletop edges and the Modules view for the main routes. Record how
-the views align in the local calibration notes.
+Register each Modules and Tables panel separately to the same scale, origin, and orientation.
+Do not trace a side-by-side source sheet as one enormous layout or count its panels as two exhibits.
+Use a full baseplate or printed 10-inch grid for scale and match shared corners or dimensions to
+check the alignment. Store coordinates in studs, with 32 studs for each nominal 10-inch baseplate.
+Use Modules for builder/display boundaries and routes, and Tables for physical tabletop edges.
+Numbered packing labels do not identify exhibitors. Record panel alignment in private
+calibration notes.
+
+A complete dimensioned footprint drawing can establish support and assignments together; it does
+not need a separately titled Tables panel. If only the complete support perimeter is established,
+use a continuous support envelope rather than inventing internal table seams. A YAML `tables`
+entry is then a support footprint, not necessarily one manufactured table. Host-table use does
+not establish the provider or subdivision of every individual support.
 
 A red X on a table tells Roger that the exhibitor will bring it, so he can leave that table off
 his packing list. Draw the entire tabletop with the usual baseplates. Keep its routes and member
@@ -404,9 +433,9 @@ labels:
 
 Use the same member key for both builds and a separate variant for each documented display.
 Keep common infrastructure and areas with unknown ownership neutral. Color fills clip to actual
-table surfaces. Compare any uncolored strip with the PDF's module dimensions. A transposed
-width and depth can leave a strip even when the label sits in the right place. When correcting
-a measured boundary, also update the matching private footage assignment.
+table surfaces. Compare any uncolored strip with the source drawing's module dimensions.
+A transposed width and depth can leave a strip even when the label sits in the right place.
+When correcting a measured boundary, also update the matching private footage assignment.
 
 Use the builder's public name in `labels`. When the final drawing gives a distinguishing
 initial, keep it. For example, `Scott H.` selects the display key `scott-h` and `Scott R.`
@@ -424,6 +453,74 @@ For a confirmed Castle Collab island, trace each member's section all the way ac
 A member can bring several modules. Use their total assigned space for the name and credit
 each builder on that island with `exhibit: Castle Collab`. See the
 [castle module standard](../site_src/castle.md).
+
+#### Cross-check space requests
+
+Space requests are only requests; Roger's selected diagrams govern the interpretation. Neither
+certifies the installed arrangement. Use the private space-request companion as secondary
+interpretation evidence, not as final assignments, physical table boundaries, or installed track
+length.
+
+- [ ] Match the exact event and year to the latest selected Modules and Tables views. A companion
+  link to a draft does not make that draft the source to interpret.
+- [ ] Compare requested widths and depths with printed module dimensions and YAML `displays` areas.
+  Account for units, scale, rotation, flexible sizes, and allowed shrinking. Use audience-facing
+  handedness rather than screenshot directions. Keep display areas separate from physical tables:
+  one display can span several tables, and several displays can share one.
+- [ ] Check required versus optional curves, curve handedness, bridge-side restrictions, front
+  setbacks, and permitted standalone placement. Optional curves do not establish a running route.
+- [ ] Keep rolling-stock-only, yard-space, and track-supply requests separate from display area
+  and exhibitor counts. Roger adds his own section directly to the drawing; its absence from a
+  request summary is not an omitted module. Do not derive track footage from requested areas.
+- [ ] Expect Castle Collab to be absent from requests: it does not submit space requests. This is
+  not a missing-module or request defect. Draw its final assigned geometry and credits from Roger's
+  diagram, not from forms.
+- [ ] Use anonymous summaries only for show-level plausibility checks. Identifying a person's
+  request requires an explicit, authorized underlying record. Do not infer identities from unique
+  dimensions, counts, or entry order.
+- [ ] Record meaningful comparisons privately with the request evidence, latest source panel or
+  YAML field, finding, and action. Classify each as consistent, a documented planning change,
+  an interpretation corrected, or unresolved; do not invent a reason for a difference.
+- [ ] Correct demonstrated drawing-to-YAML errors and regenerate. When the drawing differs from
+  a request, preserve the drawing and note the difference privately. Investigate unclear geometry
+  rather than making the map agree with a form. Missing or inaccessible requests do not block an
+  otherwise well-supported interpretation.
+
+#### Retain latest layout sources
+
+After selection and [independent visual review](#render-and-review-diagrams), complete this
+selected-source cleanup checkpoint:
+
+- [ ] Verify each selected source opens, has its correct source record, and supplies the necessary
+  views. Resolve any newer-source conflict before removing its predecessor.
+- [ ] Make an exact allowlist of superseded working sources under
+  `LOCAL_ONLY/niltc-roger-snow-layouts/`. Remove only confirmed superseded copies. Retain one latest
+  logical layout per show, including both necessary views; do not make another draft backup or
+  retain a draft chronology.
+- [ ] Update the retained source index, review notes, and obsolete companion source links. Preserve
+  useful request summaries, their requested values, and their original precision. Keep private
+  member assignments and rosters linked to their selected PDF sources.
+- [ ] Leave unrelated photo originals and independent external PDF/image archives untouched.
+
+The private member-footage report still accepts PDF assignment sources only. Image-derived public
+layouts can be published without new private assignments and remain `not reviewed` in that report.
+Keep this separate from the PDF-or-image public drawing workflow; do not rename an image to PDF
+or wrap it in a PDF to bypass the report's source requirement.
+
+### Resolve layout source gaps
+
+| Finding | Next action |
+| --- | --- |
+| Physical support or a bridge perimeter is unclear | Establish the affected tabletop, bank, and deck boundaries before publishing. A complete dimensioned footprint can suffice without a Tables heading; module grids and requested footprints are not physical table edges. |
+| A Tables drawing is from another year | Find the current event's view; a recent repost or the same room does not make the older drawing current. |
+| A drawing shows an exhibit-only arrangement, such as Nebraska Brick Days | Use source-backed table/display footprints with explicit `routes: []` in the existing layout YAML. Generate the SVG and page through the same pipeline; omit the Main track legend and any unsupported planned-track estimate. Keep unknown support subdivisions/providers unclaimed. This is agent-owned work, not a missing-rail or human-approval gate. |
+
+Keep unresolved assignments neutral and retain diagram-supported detached exhibits. Record only
+public event IDs, review status, and next steps in the gap list; keep source records private.
+For show-content recovery, independent agent assessment and automated checks decide admission.
+Exclude a source with a concrete reason when evidence, access, or rights is insufficient; finish
+the batch with that exclusion rather than adding a human-interaction dependency. Do not invent
+geometry, presume reuse rights, or bypass authorization to fill a gap.
 
 ### Change the baseplate palette
 
@@ -472,16 +569,25 @@ show page before generation:
 <!-- END GENERATED: show-layout -->
 ```
 
-After the generator passes its track support check, have a second LLM read the original PDF
-independently and compare it with the full-size SVG and the show-page credits. Follow each loop
-through its turns and bridges, and match each named module or exhibit to its credit. A supported
-route can still be the wrong route, and an omitted island can pass every geometry check. Resolve
+After the generator passes its track support check, have a second LLM independently read the
+selected PDF or image source, using both Modules/Tables views when needed or the complete
+dimensioned footprint, and compare it with the full-size SVG and show-page credits. Follow each
+loop through its turns and bridges, check full
+tabletops including red-X tables, and match each named module or detached exhibit to its credit.
+Recheck corrections or unexplained request differences against the latest drawing. Request
+agreement alone does not prove that the drawing was read correctly. A supported route can
+still be the wrong route, and an omitted island can pass every geometry check. Resolve
 discrepancies against the drawing, correct the YAML, regenerate, and compare again. Keep any
 attribution the source leaves unclear in the private review notes.
 Open the built page at phone and desktop widths and check that the tables, routes, deck, baseplates,
-and labels remain legible. Omit doubtful builder labels. Use the final drawing for the display
-arrangement and the main-track estimate. Give the rounded length beside the map, for example,
-"The main tracks totaled about 170 feet." Use show photos or reports for other details.
+and labels remain legible. Omit doubtful builder labels. Use the selected drawing for the planned
+arrangement and main-track estimate. Qualify the rounded length beside the map, for example,
+"The main-track plan totals about 170 feet." Use show photos or reports for installed details.
+
+Keep source acceptance separate from integrated site verification. A source-to-render review
+accepts the supported interpretation; global generation, tests/build, built-page desktop/phone
+checks, and output privacy checks establish the integrated local result. Record each executed
+result and any unpassed scope without treating missing current-source coverage as an approval wait.
 
 ### Measure each member's mainline
 
@@ -602,7 +708,7 @@ The checked-in [zip_centroids.csv](../data/locations/zip_centroids.csv) comes fr
 Gazetteer ZCTAs. To refresh it, export `GEOID`, `INTPTLAT`, and `INTPTLONG` as `zip,lat,lon` while
 preserving five-digit ZIP strings. The [chicagoland_counties.json](../data/locations/chicagoland_counties.json)
 file contains the exterior rings for Cook, DuPage, Kane, Kendall, Lake, McHenry, and Will counties.
-[Census ZIP data](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2026.html) ·
+[Census ZIP data](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2026.html) &middot;
 [Census county outlines](https://www2.census.gov/geo/tiger/GENZ2025/kml/cb_2025_us_county_500k.zip)
 
 The [local map geometry](../data/locations/chicagoland_context.json) supplies
@@ -610,8 +716,8 @@ Lake Michigan, the interstate lines, and the Chicago label position. Boundary ge
 longitude, latitude pairs. Town and branch points use latitude, longitude.
 Keep the simplified geometry in the repository so previews and Pages builds can draw
 the map offline. The lake follows the western and southern shore of Lake Michigan from the
-Natural Earth 1:10 million lakes layer. [Census incorporated places](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4) ·
-[Natural Earth lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/) ·
+Natural Earth 1:10 million lakes layer. [Census incorporated places](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4) &middot;
+[Natural Earth lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/) &middot;
 [Census interstates](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/0)
 
 ## Preview and check changes

@@ -31,7 +31,7 @@ def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
 	height = getattr(rendered, "height")
 	path = f"../../assets/images/shows/{show_id}/layout.svg"
 	image = f"[![{description}]({path}){{ width=\"{width}\" height=\"{height}\" loading=\"lazy\" }}]({path})"
-	note = f"Simplified from Roger Snow's final drawing (revision {revision}). [Open full-size plan]({path})."
+	note = f"Simplified from Roger Snow's drawing (revision {revision}). [Open full-size plan]({path})."
 	if labels:
 		names = ", ".join(label.first_name for label in labels)
 		note += f" Builder areas: {names.removesuffix('.')}."

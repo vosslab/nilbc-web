@@ -70,6 +70,23 @@ St. Charles
 </div>
 </div>
 
+## Show layout {#display-plan}
+
+This simplified drawing shows the planned display footprints and main railway routes, including
+the short bridge. It is not a table inventory or a record of the installed arrangement.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Two main railway routes circle stepped display footprints and cross a short bridge.](../../assets/images/shows/2025-03-st_charles/layout.svg){ width="720" height="344" loading="lazy" }](../../assets/images/shows/2025-03-st_charles/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Derek, Jason, Kevin K., Lisa, Mark, Michael, Neil, Roger, Scott H.
+
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-03-st_charles/layout.svg). Builder areas: Mark, Mark, Michael, Lisa, Derek, Kevin K., Roger, Neil, Scott H., Jason. -->
+
+<!-- END GENERATED: show-layout -->
+
 ## External links
 
 - [St. Charles Public Library](https://www.scpld.org/)

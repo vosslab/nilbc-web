@@ -40,7 +40,7 @@ The main tracks totaled about 160 feet.
 
 Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Jason, Jim, Kerry (Castle Collab), Lisa, Mark, Matt, Michael (Castle Collab), Neil, Roger (Castle Collab), Scott H.
 
-<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-01-morton_arboretum/layout.svg). Builder areas: Michael, Adam, Derek, Kerry, Roger, Jason, Jim, Neil, Roger, Lisa, Derek, Mark, Mark, Anna, Scott H., DT, Matt. -->
+<!-- Simplified from Roger Snow's drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-01-morton_arboretum/layout.svg). Builder areas: Michael, Adam, Derek, Kerry, Roger, Jason, Jim, Neil, Roger, Lisa, Derek, Mark, Mark, Anna, Scott H., DT, Matt. -->
 
 <!-- END GENERATED: show-layout -->
 

@@ -64,3 +64,20 @@ Villa Park
 
 </div>
 </div>
+
+## Show layout {#display-plan}
+
+This simplified plan shows the planned display footprints and two main railway routes.
+Individual table seams and siding details are omitted.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Two main tracks circle a stepped display footprint and cross a narrow bridge, with separate exhibits nearby.](../../assets/images/shows/2025-04-villa_park/layout.svg){ width="720" height="504" loading="lazy" }](../../assets/images/shows/2025-04-villa_park/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Anna, Celeste, Derek, DT, Jason, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Scott R., Stash, Steve, Susan.
+
+<!-- Simplified from Roger Snow's drawing (revision unlettered). [Open full-size plan](../../assets/images/shows/2025-04-villa_park/layout.svg). Builder areas: Stash, Roger, Michael, Scott R., Mark, Matt, Anna, Celeste, Steve, DT, Jason, Neil, Susan, Lisa, Mark, Kerry, Derek. -->
+
+<!-- END GENERATED: show-layout -->

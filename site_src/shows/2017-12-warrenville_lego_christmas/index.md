@@ -9,6 +9,9 @@ breadcrumb_parent: shows/index.md
 
 **December 9 - 10, 2017**
 
+The show took place at the Warrenville Park District Recreation Center,
+3S260 Warren Avenue, Warrenville, IL 60555.
+
 </div>
 <div class="show-intro__media">
 

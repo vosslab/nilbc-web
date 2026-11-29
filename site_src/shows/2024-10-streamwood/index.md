@@ -85,7 +85,7 @@ The main tracks totaled about 200 feet.
 
 Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-10-streamwood/layout.svg). Builder areas: Roger, Derek, Matt, Neil, Stash, Kerry, Michael, Jason, Mark, Joel, Steve, DT, Mark. -->
+<!-- Simplified from Roger Snow's drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-10-streamwood/layout.svg). Builder areas: Roger, Derek, Matt, Neil, Stash, Kerry, Michael, Jason, Mark, Joel, Steve, DT, Mark. -->
 
 <!-- END GENERATED: show-layout -->
 

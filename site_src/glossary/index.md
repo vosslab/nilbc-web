@@ -8,6 +8,17 @@ description: Plain-language definitions of LEGO fan terms, building techniques, 
 A builder says the locomotive is a [MOC](#moc) and the train is heading onto the
 [mainline](#mainline). Here's what those words mean and what to look for on the table.
 
+<figure markdown="1">
+
+[![Locomotives and freight cars occupy parallel yard tracks beside containers, cranes, and curved tracks.](../assets/images/shows/2025-09-barrington/photos/barrington_yard_2025_thumb.webp){ .editorial-photo width="480" height="360" loading="lazy" }](../assets/images/shows/2025-09-barrington/photos/barrington_yard_2025.webp)
+
+<figcaption markdown="1">
+Freight yard at [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md).
+The parallel tracks form the [yard](#yard); the locomotives and cars are
+[rolling stock](#rolling-stock). Photo: NILTC archive; uploaded by Jason C.
+</figcaption>
+</figure>
+
 - [People and projects](#people-and-projects)
 - [Parts and building techniques](#parts-and-building-techniques)
 - [Trains and show displays](#trains-and-show-displays)

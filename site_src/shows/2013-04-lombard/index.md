@@ -9,7 +9,7 @@ breadcrumb_parent: shows/index.md
 
 **April 27 - 28, 2013**
 
-Lombard
+110 W Maple St, Lombard, IL
 
 </div>
 <div class="show-intro__media">

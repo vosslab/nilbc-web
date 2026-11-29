@@ -19,6 +19,14 @@ Use these dimensions to build locomotives and cars that fit the club's
 
 ## Push test for wider trains
 
-Complete a push test around the layout before running a train wider than 8-wide. If it hits
-a building, overhang, terrain, or another fixed feature, the builder of that feature decides
-whether to adjust, rebuild, or remove it. Run the train only once it clears the obstacle.
+<aside class="matchstick-note" markdown="1">
+
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+
+**Matchstick**
+Building wider than 8-wide? Push-test the train around the layout before running it.
+
+</aside>
+
+If the train hits a building, overhang, terrain, or another fixed feature, the builder of that
+feature decides whether to adjust, rebuild, or remove it. Run the train only once it clears the obstacle.

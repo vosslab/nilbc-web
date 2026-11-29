@@ -4,8 +4,16 @@ title: Visit
 
 # Visit
 
-Choose a show below. Before you go, check with the host about show hours, parking, admission, and
-accessibility.
+Choose a show below.
+
+<aside class="matchstick-note" markdown="1">
+
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+
+**Matchstick**
+Before you go, check with the host about show hours, parking, admission, and accessibility.
+
+</aside>
 
 Browse [Past shows](past-shows.md), the [Library map](library-map.md), and [Show gallery](gallery.md).
 First visit? Read the [visitor guide](visiting.md).

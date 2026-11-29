@@ -2,14 +2,14 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Geneva Public Library
+# Geneva Public Library - James Street
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
 **March 11 - 12, 2017**
 
-Geneva
+127 James St, Geneva, IL 60134
 
 </div>
 <div class="show-intro__media">
@@ -18,7 +18,7 @@ Geneva
 
 <figure class="show-photo show-photo--lead show-photo--venue">
 <a href="../../assets/images/venues/geneva_public_library.webp"><img src="../../assets/images/venues/geneva_public_library.webp" alt="The former Geneva Public Library entrance on James Street, under dark wood trim beside ivy-covered stone." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Geneva Public Library, 2018.</figcaption>
+<figcaption><strong>Venue photo.</strong> Geneva Public Library - James Street, 2018.</figcaption>
 </figure>
 
 <!-- END GENERATED: venue-photo -->

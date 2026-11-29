@@ -43,7 +43,7 @@ The main tracks totaled about 160 feet.
 
 Jason, Kerry, Mark, Neil, Roger, Stash, Susan, Tyler.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-05-algonquin/layout.svg). Builder areas: Jason, Susan, Roger, Tyler, Kerry, Stash, Mark, Mark, Neil. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-05-algonquin/layout.svg). Builder areas: Jason, Susan, Roger, Tyler, Kerry, Stash, Mark, Mark, Neil. -->
 
 <!-- END GENERATED: show-layout -->
 

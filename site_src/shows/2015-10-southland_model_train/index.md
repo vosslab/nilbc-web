@@ -9,6 +9,9 @@ breadcrumb_parent: shows/index.md
 
 **October 10 - 11, 2015**
 
+The Southland Model Train Show took place at Harold L. Richards High School,
+10601 S Central Avenue, Oak Lawn, IL 60453.
+
 </div>
 <div class="show-intro__media">
 

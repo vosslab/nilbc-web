@@ -92,7 +92,7 @@ The main tracks totaled about 190 feet.
 
 Andrew, Derek, Eric, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2024-03-mount_prospect/layout.svg). Builder areas: Steve, Kerry, Lisa, Michael, Roger, Neil, Matt, Derek, Andrew, Eric, Mark, Stash, Michael. -->
+<!-- Simplified from Roger Snow's drawing (revision C). [Open full-size plan](../../assets/images/shows/2024-03-mount_prospect/layout.svg). Builder areas: Steve, Kerry, Lisa, Michael, Roger, Roger, Neil, Matt, Derek, Andrew, Eric, Mark, Stash. -->
 
 <!-- END GENERATED: show-layout -->
 

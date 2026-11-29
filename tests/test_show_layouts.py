@@ -168,6 +168,23 @@ def test_svg_covers_every_table_and_places_bridge_after_under_track(tmp_path: pa
 	assert root.find(f".//svg:clipPath[@id='{clip_id}']", namespace) is not None
 
 
+def test_table_only_plan_preserves_surfaces_and_public_credit(tmp_path: pathlib.Path) -> None:
+	"""Exhibit footprints must render without invented tracks or a track legend."""
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Exhibit tables", "description: Two tables separated by an opening.",
+		"revision: unlettered", "tables: [[0, 0, 192, 96], [224, 0, 96, 96]]", "routes: []",
+		"displays: [{member: alex, areas: [[0, 0, 192, 96]]}]", "labels: [Alex]",
+	)))
+	root = element_tree.fromstring(render_svg(layout, ASSETS, TEST_PALETTE).svg)  # nosec B314
+	table_edges = root.findall(".//{*}g[@id='display-tables']//{*}path[@class='table-base']")
+	assert [list(map(float, re.findall(r"-?\d+(?:\.\d+)?", edge.attrib["d"]))) for edge in table_edges] == [
+		[0, 0, 192, 0, 192, 96, 0, 96], [224, 0, 320, 0, 320, 96, 224, 96],
+	]
+	assert [text.text for text in root.findall(".//{*}g[@class='builder-label']/{*}text")] == ["Alex"]
+	assert not root.findall(".//{*}g[@id='under-track']/*")
+	assert [text.text for text in root.findall(".//{*}g[@id='legend']/{*}text")] == ["Displays"]
+
+
 def test_svg_accepts_track_across_touching_tables(tmp_path: pathlib.Path) -> None:
 	layout = load_layout(_layout_file(tmp_path, _yaml(
 		"title: Joined tables", "description: A route crossing a table seam",

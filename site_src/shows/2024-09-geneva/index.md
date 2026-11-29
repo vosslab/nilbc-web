@@ -2,14 +2,14 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Geneva Public Library
+# Geneva Public Library - Seventh Street
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
 **September 21 - 22, 2024**
 
-Geneva
+227 S Seventh St, Geneva, IL 60134
 
 </div>
 <div class="show-intro__media">
@@ -43,8 +43,8 @@ Geneva
 <time class="show-calendar__day" datetime="2024-09-18">18</time>
 <time class="show-calendar__day" datetime="2024-09-19">19</time>
 <time class="show-calendar__day" datetime="2024-09-20">20</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2024-09-21">21<span class="visually-hidden">: Geneva Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2024-09-22">22<span class="visually-hidden">: Geneva Public Library</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2024-09-21">21<span class="visually-hidden">: Geneva Public Library - Seventh Street</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2024-09-22">22<span class="visually-hidden">: Geneva Public Library - Seventh Street</span></time>
 <time class="show-calendar__day" datetime="2024-09-23">23</time>
 <time class="show-calendar__day" datetime="2024-09-24">24</time>
 <time class="show-calendar__day" datetime="2024-09-25">25</time>
@@ -76,6 +76,6 @@ The main tracks totaled about 190 feet.
 
 Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-09-geneva/layout.svg). Builder areas: Roger, Eric, Stash, Kerry, Steve, Mark, Matt, Anna, Lisa, Michael, Joel, Derek, Jason. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-09-geneva/layout.svg). Builder areas: Roger, Eric, Stash, Kerry, Steve, Mark, Matt, Anna, Lisa, Michael, Joel, Derek, Jason. -->
 
 <!-- END GENERATED: show-layout -->

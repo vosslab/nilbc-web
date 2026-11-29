@@ -41,11 +41,11 @@ displays:
   - member: kerry
     areas: [[0, 736, 128, 320]]
   - member: rob
-    areas: [[0, 1056, 128, 96]]
+    areas: [[0, 1056, 128, 160]]
   - member: chris
-    areas: [[0, 1152, 128, 192]]
+    areas: [[0, 1216, 128, 128]]
   - member: roger
-    areas: [[0, 1440, 576, 192]]
+    areas: [[0, 1440, 576, 192], [448, 1248, 128, 192]]
   - member: stash
     areas: [[384, 0, 192, 128], [448, 128, 128, 480]]
   - member: susan
@@ -53,7 +53,7 @@ displays:
   - member: neil
     areas: [[384, 928, 192, 128]]
   - member: eric
-    areas: [[448, 1056, 128, 384]]
+    areas: [[448, 1056, 128, 192]]
 routes:
   - id: outer
     closed: true

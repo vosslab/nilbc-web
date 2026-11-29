@@ -7,8 +7,6 @@ description: Archive of Jim Pirzyk's 2017 Brickworld Chicago road-power presenta
 Jim Pirzyk presented this project at [Brickworld Chicago in 2017](../shows/2017-06-brickworld/index.md).
 His design carries power to streetlights and other accessories in a brick-built city.
 
-Today, we use battery power at club shows. The club has retired its 9-volt track.
-
 ## Downloads
 
 The slides show the assembly in detail, including connector orientation and the wiring jig.
@@ -16,6 +14,16 @@ The slides show the assembly in detail, including connector orientation and the 
 - [Presentation slides](downloads/road_power_presentation.pptx) (PowerPoint)
 - [Straight road model](downloads/road_power_straight_road.lxf) (LXF)
 - [Wiring harness jig model](downloads/road_power_wiring_harness_jig.lxf) (LXF)
+
+<aside class="matchstick-note" markdown="1">
+
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+
+**Matchstick**
+This is Jim Pirzyk's 2017 road-lighting project. Today's club trains use batteries, and the club
+has retired its 9-volt track.
+
+</aside>
 
 ## Tools and supplies
 

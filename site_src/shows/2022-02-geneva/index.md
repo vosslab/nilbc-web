@@ -2,14 +2,14 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Geneva Public Library
+# Geneva Public Library - Seventh Street
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
 **February 19 - 20, 2022**
 
-Geneva
+227 S Seventh St, Geneva, IL 60134
 
 </div>
 <div class="show-intro__media">
@@ -43,8 +43,8 @@ Geneva
 <time class="show-calendar__day" datetime="2022-02-16">16</time>
 <time class="show-calendar__day" datetime="2022-02-17">17</time>
 <time class="show-calendar__day" datetime="2022-02-18">18</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2022-02-19">19<span class="visually-hidden">: Geneva Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2022-02-20">20<span class="visually-hidden">: Geneva Public Library</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2022-02-19">19<span class="visually-hidden">: Geneva Public Library - Seventh Street</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2022-02-20">20<span class="visually-hidden">: Geneva Public Library - Seventh Street</span></time>
 <time class="show-calendar__day" datetime="2022-02-21">21</time>
 <time class="show-calendar__day" datetime="2022-02-22">22</time>
 <time class="show-calendar__day" datetime="2022-02-23">23</time>

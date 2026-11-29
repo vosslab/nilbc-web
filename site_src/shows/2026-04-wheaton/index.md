@@ -40,7 +40,7 @@ The main tracks totaled about 190 feet.
 
 Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg). Builder areas: Kerry, Derek, Jason, Neil, Anna, Matt, Mark, Mark, Roger. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg). Builder areas: Kerry, Derek, Jason, Neil, Anna, Matt, Mark, Mark, Roger. -->
 
 <!-- END GENERATED: show-layout -->
 

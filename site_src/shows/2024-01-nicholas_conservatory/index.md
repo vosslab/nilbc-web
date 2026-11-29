@@ -39,7 +39,7 @@ The main tracks totaled about 230 feet.
 
 Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg). Builder areas: Neil, Jason, Michael, Joel, Derek, Steve, DT, Kerry, Stash, Mark, Anna, Lisa, Roger. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg). Builder areas: Neil, Jason, Michael, Joel, Derek, Steve, DT, Kerry, Stash, Mark, Anna, Lisa, Roger. -->
 
 <!-- END GENERATED: show-layout -->
 

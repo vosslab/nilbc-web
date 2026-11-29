@@ -30,6 +30,22 @@ breadcrumb_parent: shows/index.md
 
 The library advertised about 200 feet of track.
 
+## Show layout {#display-plan}
+
+The plan shows two running tracks crossing two bridges, with a separate display beside the circuit.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Two tracks circle the display tables and cross two bridges, with a separate display nearby.](../../assets/images/shows/2026-02-schaumburg/layout.svg){ width="720" height="401" loading="lazy" }](../../assets/images/shows/2026-02-schaumburg/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler.
+
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-02-schaumburg/layout.svg). Builder areas: Mark, Mark, Matt, Kerry, Roger, Susan, Tyler, Jason, Anna, DT, Neil, Rob, Stash, Derek. -->
+
+<!-- END GENERATED: show-layout -->
+
 ## External links
 
 - [Schaumburg Township District Library](https://www.schaumburglibrary.org/)

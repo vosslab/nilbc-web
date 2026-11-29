@@ -71,6 +71,23 @@ Council Bluffs, IA
 </div>
 </div>
 
+## Show layout
+
+NILTC's displays use host-provided tables beside Windy City LUG's area. The two groups
+leave openings between their tables. This exhibit has no club train track.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![NILTC exhibit tables form one side of a shared arrangement with Windy City LUG. Neutral tables mark the neighboring club's area.](../../assets/images/shows/2024-03-brick_days/layout.svg){ width="720" height="391" loading="lazy" }](../../assets/images/shows/2024-03-brick_days/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Kerry (Hotel and Beach), Mark (Dala), Rob, Roger (Space), Stash (Hotel and Beach).
+
+<!-- Simplified from Roger Snow's drawing (revision unlettered). [Open full-size plan](../../assets/images/shows/2024-03-brick_days/layout.svg). Builder areas: Stash, Kerry, Rob, Roger, Mark. -->
+
+<!-- END GENERATED: show-layout -->
+
 ## External links
 
 - [Brick Days event listing](https://www.lolugclub.org/events/list/?tribe-bar-date=2023-08-11)

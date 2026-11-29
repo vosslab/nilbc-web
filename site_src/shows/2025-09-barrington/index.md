@@ -40,7 +40,7 @@ The main tracks totaled about 220 feet.
 
 Adam, Anna, Derek, Eric, Jason, Kerry, Mark, Matt, Neil, Rob, Roger.
 
-<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-09-barrington/layout.svg). Builder areas: Roger, Eric, Kerry, Jason, Anna, Roger, Mark, Mark, Matt, Neil, Rob, Derek, Adam. -->
+<!-- Simplified from Roger Snow's drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-09-barrington/layout.svg). Builder areas: Roger, Eric, Kerry, Jason, Anna, Roger, Mark, Mark, Matt, Neil, Rob, Derek, Adam. -->
 
 <!-- END GENERATED: show-layout -->
 

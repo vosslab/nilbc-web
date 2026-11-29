@@ -1,7 +1,29 @@
 ## 2026-11-29
 
+### Additions and New Features
+
+- Add dated, already-published archive photographs to FAQ, Glossary, Press & coverage, and
+  Past shows, preserving their existing credits and native full-image links.
+- Add the existing double-straight-track image to Display standards and a limited original
+  tabletop cut-outline/support-centerline SVG to Tables. The latter is not a construction plan.
+- Add the complete [AFTER visual inventory](active_plans/audits/page_visual_survey_after.md),
+  preserving the frozen BEFORE audit: all 179 routes, 19 candidate dispositions, and two photo moves.
+- Add six source-reviewed show diagrams: Brick Days in 2024, 2025, and 2026; St. Charles and
+  Villa Park in 2025; and Schaumburg in 2026. The layout inventory grows from 23 to 29.
+- Recover Brick Days Omaha on April 25-26, 2026, at the Mid-America Center, with a catalog record,
+  individual show page, exact-date calendar, and exhibit-footprint diagram.
+- Add [SHOW_LAYOUT_GAPS.md](SHOW_LAYOUT_GAPS.md) for supported diagrams and specific exclusions.
+  Refresh [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md) to cover all 154 show pages and enumerate
+  the 67 without a lead image, including the newly cataloged Omaha show.
+
 ### Behavior or Interface Changes
 
+- Move the existing About group photo and booking-page harbor photo near their opening text.
+  Promote existing reminders into seven topic-specific Matchstick notes without changing shared CSS.
+- Render explicit `routes: []` through the existing layout pipeline for exhibit-only drawings.
+  Preserve table/display surfaces and credits; omit the Main track legend when no routes exist.
+- Remove unconditional final-drawing wording from generated layout source credits while preserving
+  Roger Snow's drawing credit and revision. A selected drawing does not certify an installed layout.
 - Darken the half-pixel baseplate grid so individual plates are visible on white displays.
 - Link the Castle Collab page to its show layouts at Morton Arboretum and Brickworld Holiday Joy.
 - Show the YouTube and Flickr logos on their club links in the site footer.
@@ -28,13 +50,80 @@
 
 ### Fixes and Maintenance
 
+- Correct the February 2018 choral fundraiser to Grace Lutheran School gymnasium, 7300 Division
+  Street, River Forest, IL 60305, retaining its unique venue key and fundraiser identity.
+- Identify Warrenville's December 2017 venue as the Park District Recreation Center, 3S260 Warren
+  Avenue, IL 60555, not Cantigny or the neighboring Community Building. Preserve video and credits.
+- Complete Southland's catalog fields for Richards High School, 10601 S Central Avenue, Oak Lawn,
+  IL 60453; retain its existing map point. Add supported Grace/Warrenville points and repair only
+  Mid-America Center's dead map-source URL, preserving that venue's address, point, and assignments.
+- Separate Geneva's five pre-2020 James Street shows from its two Seventh Street shows. Restore
+  historic Helen Plum's Maple Street address without guessing a ZIP; retain five building-era
+  inference qualifications. Add S to the shared Oak Lawn address without moving its point or
+  resolving the 2012 booking alias. Repair four supported library location-source links.
+- Keep Joliet's May 2025 show at the Ottawa Street Branch, 150 N. Ottawa St., and assign
+  September 2027 to the Black Road Branch, 3395 Black Road. Add separate verified map points
+  and directions for the two branches.
+- Assign January 2028 in Schaumburg to the Central Library, 130 S. Roselle Road, without
+  renaming earlier Schaumburg shows or changing any show dates or display plans.
+- Replace the Holiday Joy 2024 and Joliet 2025 diagrams with the latest locally established
+  sources. Preserve source-backed support, bridge openings, and exhibits; keep dense yard and
+  turnout details schematic or omitted. Correct Joliet's approximate planned-main-track estimate
+  from 150 to 240 feet, separately from installed track statistics.
+- Correct display boundaries at Oswego, Algonquin, Mount Prospect 2026, and Downers Grove without
+  changing their physical tables, routes, or bridge decks. Preserve the selected-source caveats.
+- Apply the March 2024 Mount Prospect yard-credit correction to Roger and leave the unsupported
+  return attribution neutral, retaining its full physical footprint, tracks, and deck.
+- Apply the confirmed 40-by-40-inch substitution to Neil's smaller Brickworld 2024 table and
+  display boundary without changing the running tracks.
+- Clarify [SITE_MAINTENANCE.md](SITE_MAINTENANCE.md): PDF or image sources, necessary complementary
+  views or a complete dimensioned footprint, requests as secondary evidence, and support envelopes
+  that do not invent table seams or imply a manufactured-table inventory.
+
 - Label Adam once on the June 2025 Brickworld map and give both his areas the same color.
   Move his five-inch strip to the end of the island beyond Lisa and Michael.
 - Count separate public credits when members share a first name in the private footage report.
   Remove an unused SVG symbol lookup and correct the installed Pages workflow's header comment.
 
+### Decisions and Failures
+
+- Exclude the January 2026 Morton diagram because projecting-curve and connection bank/deck
+  perimeters remain unsupported, not because it lacks a Tables heading. Exclude Ela's September
+  2026 diagram for missing current context/support; the available 2017 Tables drawing is not current.
+- Retain four assessed show-photo exclusions: St. Charles, Morton, and Schaumburg lack established
+  website reuse permission and photographer credit; Villa Park's candidate is from a prior show
+  and also lacks those rights/credit. Import no photos and leave both media catalogs unchanged.
+- Keep unresolved source choices and unmapped field changes qualified. The combined local build
+  and browser checks below now verify integration, not complete booking/source coverage.
+  Selected-source cleanup remains outside this follow-on; nothing is deployed.
+- Retain six short Brick Days calendar records without filler photographs/notes or false local maps.
+  Exclude presentation-photo extraction and third-party imports; preserve both media catalogs and
+  every canonical asset. The limited tabletop figure leaves unsupported construction details open.
+- Preserve 32 unresolved library and 13 unresolved nonlibrary occurrences and five qualified
+  historical-building inferences. Town-only future venue cards do not inherit old library branches;
+  all 154 event IDs, date fields, and other event metadata remain unchanged by this integration.
+
 ### Developer Tests and Notes
 
+- Inspect all nine proposed generated-region refreshes before writing; `--check` then passes.
+  Strict MkDocs build passes with identical start/end input hashes and 424 built files.
+- Verify all 154 built venue cards against their source address/directions/pin projection and
+  re-read all 179 AFTER inventory rows. Inspect 47 routes at desktop and phone widths: 94 cases,
+  84 decoded article-image instances, no page exceptions or page-level horizontal overflow.
+  Exercise 24 new native full-image/diagram activations and branch-specific keyboard journeys.
+- `npm run check` and all 16 existing Playwright contracts pass on the current build. The full
+  pytest run reports 2,763 passed and one failure: the Markdown-link parser misreads Tables'
+  linked image alt text as a path. The inherited Tables source is outside this owner's edit scope;
+  real browser clicks, keyboard activation, and exact SVG-byte readback pass. The failure remains
+  reported, not waived. The mandatory checkout disk budget passes.
+- Retain existing warnings: five `html_to_pdf` console warnings, one Playwright sort-comparator
+  warning, missing package-lock, and the Material MkDocs 2 advisory; no Node unit-test files match.
+  Two isolated-preview favicon 404s after direct-image navigation do not affect content assets.
+- Preserve the inherited Git index/staged diff, all 29 layout YAML/SVG pairs, canonical assets,
+  generator/hooks/tests/configuration, and frozen BEFORE audit. No permanent test or dependency
+  is added. Browser evidence is local quality-90 WebP; deployment and external navigation are unrun.
+- Add one stable table-only load/render regression while retaining required routes-list, nonempty
+  table, privacy, railway-support, and bridge validation. Add no permanent per-event inventory tests.
 - Remove tests that repeated current catalog contents or duplicated visitor journeys. Keep
   checks for photo attribution, archive dates, desktop and phone navigation, and the original
   photo links. Check R104 circle footage at report precision and builder labels against rails,

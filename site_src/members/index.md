@@ -10,8 +10,16 @@ Use these resources when preparing a display for a Northern Illinois Brick Club 
 ## Club display standards
 
 The club's [display standards](../standards/index.md) cover tables,
-barriers, display themes, track, and trains. Before building, confirm your assigned dimensions
-and any shared track connections with the show coordinator.
+barriers, display themes, track, and trains.
+
+<aside class="matchstick-note" markdown="1">
+
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+
+**Matchstick**
+Before you build, check your assigned dimensions and shared track connections with the show coordinator.
+
+</aside>
 
 ## Club bylaws
 

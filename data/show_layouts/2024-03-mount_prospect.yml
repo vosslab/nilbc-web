@@ -41,7 +41,7 @@ displays:
   - member: eric
     areas: [[608, 32, 192, 128]]
   - member: roger
-    areas: [[1152, 0, 320, 256]]
+    areas: [[1152, 0, 320, 256], [1024, 512, 320, 96]]
   - member: mark
     areas: [[0, 160, 128, 416]]
   - member: steve
@@ -53,7 +53,7 @@ displays:
   - member: lisa
     areas: [[512, 448, 256, 128]]
   - member: michael
-    areas: [[768, 416, 256, 192], [1024, 512, 320, 96], [1344, 256, 128, 352]]
+    areas: [[768, 416, 256, 192]]
 routes:
   - id: outer-mainline
     closed: true
@@ -91,8 +91,9 @@ labels:
   - Steve
   - Kerry
   - Lisa
-  - {first_name: Michael, areas: [1, 2]}
-  - Roger
+  - {first_name: Michael, areas: [1]}
+  - {first_name: Roger, areas: [2]}
+  - {first_name: Roger, areas: [1]}
   - Neil
   - Matt
   - Derek
@@ -100,4 +101,3 @@ labels:
   - Eric
   - Mark
   - Stash
-  - {first_name: Michael, areas: [3]}

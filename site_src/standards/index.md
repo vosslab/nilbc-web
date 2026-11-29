@@ -27,6 +27,10 @@ dimensions and connection points with the show coordinator before you build.
 - [Collaborative castle display](../castle.md) explains how to contribute a compatible medieval module.
 - [Collaborative skyscraper display](skyscrapers.md) covers city blocks and street connections.
 
+![Top-down view of two parallel straight tracks on a green studded baseplate.](../assets/images/standards/track_double_straight.jpg){ width="400" height="402" }
+
+Double straight track placement from the club's [track specifications](track-specifications.md).
+
 ## From the archive
 
 - [Historic road-power project](power-distribution-through-brick-built-roads.md)

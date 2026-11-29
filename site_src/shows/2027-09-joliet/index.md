@@ -2,14 +2,14 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Joliet Public Library
+# Joliet Public Library - Black Road Branch
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
 **September 11 - 12, 2027**
 
-Joliet
+3395 Black Road, Joliet, IL 60431
 
 </div>
 <div class="show-intro__media">
@@ -36,8 +36,8 @@ Joliet
 <time class="show-calendar__day" datetime="2027-09-08">8</time>
 <time class="show-calendar__day" datetime="2027-09-09">9</time>
 <time class="show-calendar__day" datetime="2027-09-10">10</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2027-09-11">11<span class="visually-hidden">: Joliet Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2027-09-12">12<span class="visually-hidden">: Joliet Public Library</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2027-09-11">11<span class="visually-hidden">: Joliet Public Library - Black Road Branch</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2027-09-12">12<span class="visually-hidden">: Joliet Public Library - Black Road Branch</span></time>
 <time class="show-calendar__day" datetime="2027-09-13">13</time>
 <time class="show-calendar__day" datetime="2027-09-14">14</time>
 <time class="show-calendar__day" datetime="2027-09-15">15</time>
@@ -68,4 +68,4 @@ Joliet
 
 ## External links
 
-- [Joliet Public Library](https://www.jolietlibrary.org/)
+- [Joliet Public Library - Black Road Branch](https://jolietlibrary.org/hours-locations/)

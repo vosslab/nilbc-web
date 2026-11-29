@@ -1,0 +1,26 @@
+title: Brick Days Omaha exhibit layout, April 2025
+description: Four named exhibit footprints sit beside a detached 20-by-5-foot Castle Collab island. The Castle tables remain neutral.
+revision: unlettered
+schematic: true
+tables:
+  - [0, 0, 192, 192]
+  - [224, 76.8, 230.4, 96]
+  - [358.4, 172.8, 96, 307.2]
+  - [51.2, 384, 307.2, 96]
+  - [1152, 172.8, 230.4, 96]
+  - [1382.4, 172.8, 307.2, 96]
+  - [1689.6, 172.8, 230.4, 96]
+  - [1152, 268.8, 230.4, 96]
+  - [1382.4, 268.8, 307.2, 96]
+  - [1689.6, 268.8, 230.4, 96]
+displays:
+  - {member: scott, areas: [[0, 0, 192, 192]]}
+  - {member: roger, areas: [[224, 76.8, 230.4, 96]]}
+  - {member: neil, areas: [[358.4, 172.8, 96, 307.2]]}
+  - {member: mark, areas: [[51.2, 384, 307.2, 96]]}
+routes: []
+labels:
+  - Scott
+  - Roger
+  - Neil
+  - Mark

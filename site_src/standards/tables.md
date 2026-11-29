@@ -62,6 +62,12 @@ of the upper front face to hold the [skirting](skirting.md).
    holes through the top into the frame and fasten all four sides with 1 5/8-inch screws spaced
    every 5 inches to limit warping. Flip the table sanded face down again.
 
+[![Top view of a 60 3/8 by 40 1/4-inch plywood tabletop, with each of two support centerlines marked 20 inches from its nearest short end.](../assets/images/standards/table_top_support_centerlines.svg){ width="960" height="860" loading="lazy" }](../assets/images/standards/table_top_support_centerlines.svg)
+
+*Tabletop cut size and support centerlines for the nominal 60 x 40-inch table.
+This is not a complete construction drawing.*
+[Open the full-size diagram](../assets/images/standards/table_top_support_centerlines.svg).
+
 ## Fit the center supports
 
 1. On each remaining 38 3/4-inch piece, mark 1 1/4 inches in from one long edge at both ends and

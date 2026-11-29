@@ -1,0 +1,34 @@
+title: Brick Days Omaha exhibit layout, March 2024
+description: NILTC exhibit tables form one side of a shared arrangement with Windy City LUG. Neutral tables mark the neighboring club's area.
+revision: unlettered
+schematic: true
+tables:
+  - [0, 0, 307.2, 96]
+  - [307.2, 0, 307.2, 96]
+  - [614.4, 0, 307.2, 96]
+  - [0, 96, 307.2, 96]
+  - [307.2, 96, 307.2, 96]
+  - [614.4, 96, 307.2, 96]
+  - [0, 192, 96, 307.2]
+  - [0, 499.2, 307.2, 96]
+  - [307.2, 499.2, 307.2, 96]
+  - [0, 595.2, 307.2, 96]
+  - [307.2, 595.2, 307.2, 96]
+  - [1075.2, 0, 307.2, 96]
+  - [1075.2, 96, 307.2, 96]
+  - [1286.4, 192, 96, 307.2]
+  - [1075.2, 499.2, 307.2, 96]
+  - [1075.2, 595.2, 307.2, 96]
+  - [768, 595.2, 307.2, 96]
+displays:
+  - {member: kerry, areas: [[1075.2, 0, 307.2, 192]]}
+  - {member: rob, areas: [[1286.4, 192, 96, 307.2]]}
+  - {member: roger, areas: [[1075.2, 499.2, 307.2, 192]]}
+  - {member: mark, areas: [[768, 595.2, 307.2, 96]]}
+routes: []
+labels:
+  - {first_name: Stash, display: kerry, exhibit: Hotel and Beach}
+  - {first_name: Kerry, exhibit: Hotel and Beach}
+  - Rob
+  - {first_name: Roger, exhibit: Space}
+  - {first_name: Mark, exhibit: Dala}

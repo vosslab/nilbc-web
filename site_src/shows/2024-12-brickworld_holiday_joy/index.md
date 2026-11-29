@@ -30,19 +30,20 @@ Schaumburg, IL
 
 ## Show layout {#display-plan}
 
-Trains ran on paired tracks around the club and Matrix LUG displays.
-Six builders shared the [Castle Collab](../../castle.md) island. Jim brought City of Lights.
-The main tracks totaled about 250 feet.
+The plan connects paired tracks around the club and Matrix LUG displays, with two yards and a
+crossover between the loops. Six builders share the [Castle Collab](../../castle.md) island;
+Jim's City of Lights occupies a separate notched display beside the tracks.
+The NILTC main-track plan totals about 250 feet. The diagram simplifies the yard and switchwork.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Pairs of tracks loop around the NILTC and Matrix LUG displays, crossing short bridges between tables. A separate island holds Castle Collab.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="719" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
+[![Schematic paired tracks connect the NILTC and Matrix LUG displays, with yards and a crossover. A detached island holds Castle Collab.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="636" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 
-Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of Lights), Kerry (Castle Collab), Kevin, Lisa, Mark, Matt (Matrix LUG), Michael (Castle Collab), Mike, Neil, Roger (Matrix LUG, Castle Collab), Scott, Steve (Castle Collab).
+Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of Lights), Kerry (Castle Collab), Kevin, Lisa, Mark, Matt (Matrix LUG), Michael (Castle Collab), Mike H., Neil, Reagan (Matrix LUG), Roger (Matrix LUG, Castle Collab), Scott, Steve (Castle Collab).
 
-<!-- Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Lisa, DT, Steve, Jason, Anna, Neil, Eric, Mark, Scott, Kevin, Mike, Matt, Roger, Jim, Adam, Steve, Kerry, Roger, Derek, Michael. -->
+<!-- Simplified from Roger Snow's drawing (revision unlettered). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Kevin, Jason, Scott, Mark, Eric, Mike H., Anna, Neil, Steve, DT, Lisa, Jim, Matt, Roger, Roger, Steve, Michael, Kerry, Derek, Adam. -->
 
 <!-- END GENERATED: show-layout -->
 

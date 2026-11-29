@@ -2,14 +2,14 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Joliet Public Library
+# Joliet Public Library - Ottawa Street Branch
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
 **May 17 - 18, 2025**
 
-Joliet
+150 N. Ottawa St., Joliet, IL 60432
 
 </div>
 <div class="show-intro__media">
@@ -43,8 +43,8 @@ Joliet
 <time class="show-calendar__day" datetime="2025-05-14">14</time>
 <time class="show-calendar__day" datetime="2025-05-15">15</time>
 <time class="show-calendar__day" datetime="2025-05-16">16</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2025-05-17">17<span class="visually-hidden">: Joliet Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2025-05-18">18<span class="visually-hidden">: Joliet Public Library</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2025-05-17">17<span class="visually-hidden">: Joliet Public Library - Ottawa Street Branch</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2025-05-18">18<span class="visually-hidden">: Joliet Public Library - Ottawa Street Branch</span></time>
 <time class="show-calendar__day" datetime="2025-05-19">19</time>
 <time class="show-calendar__day" datetime="2025-05-20">20</time>
 <time class="show-calendar__day" datetime="2025-05-21">21</time>
@@ -70,21 +70,22 @@ Joliet
 
 ## Show layout {#display-plan}
 
-Two tracks circled an open center, crossing short bridges on two sides.
-The main tracks totaled about 150 feet.
+Two main tracks encircled an open center and crossed two short bridges.
+Roger's yard projected into the center, while Scott H. and Eric joined the expanded display.
+The plan includes about 240 feet of main track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks circle an open center and cross short bridges on two sides of the display.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="706" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
+[![Two main tracks circle a stepped display, crossing two short bridges beside a central yard footprint.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="705" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 
-Anna, Derek, DT, Jason, Mark, Matt, Neil, Roger, Steve, Susan.
+Anna, Derek, DT, Eric, Jason, Mark, Matt, Neil, Roger, Scott H., Steve, Susan.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-05-joliet/layout.svg). Builder areas: Neil, Susan, Roger, Mark, Mark, Jason, Anna, Matt, Derek, DT, Steve. -->
+<!-- Simplified from Roger Snow's drawing (revision C). [Open full-size plan](../../assets/images/shows/2025-05-joliet/layout.svg). Builder areas: Anna, Matt, Susan, Mark, Mark, Mark, Eric, Roger, Scott H., Neil, Jason, Derek, DT, Steve. -->
 
 <!-- END GENERATED: show-layout -->
 
 ## External links
 
-- [Joliet Public Library](https://www.jolietlibrary.org/)
+- [Joliet Public Library - Ottawa Street Branch](https://jolietlibrary.org/hours-locations/)

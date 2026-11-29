@@ -39,7 +39,7 @@ The main tracks totaled about 170 feet.
 
 Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-10-northbrook/layout.svg). Builder areas: Mark, Mark, Eric, Susan, Steve, Kerry, Roger, Stash, Anna, Neil, Celeste. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-10-northbrook/layout.svg). Builder areas: Mark, Mark, Eric, Susan, Steve, Kerry, Roger, Stash, Anna, Neil, Celeste. -->
 
 <!-- END GENERATED: show-layout -->
 

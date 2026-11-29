@@ -2,16 +2,14 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Schaumburg show
+# Schaumburg Township District Library - Central Library
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
 **January 15 - 16, 2028**
 
-Schaumburg, IL
-
-Venue to be announced.
+130 S. Roselle Road, Schaumburg, IL 60193
 
 </div>
 <div class="show-intro__media">
@@ -45,8 +43,8 @@ Venue to be announced.
 <time class="show-calendar__day" datetime="2028-01-12">12</time>
 <time class="show-calendar__day" datetime="2028-01-13">13</time>
 <time class="show-calendar__day" datetime="2028-01-14">14</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2028-01-15">15<span class="visually-hidden">: Schaumburg show</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2028-01-16">16<span class="visually-hidden">: Schaumburg show</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2028-01-15">15<span class="visually-hidden">: Schaumburg Township District Library - Central Library</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2028-01-16">16<span class="visually-hidden">: Schaumburg Township District Library - Central Library</span></time>
 <time class="show-calendar__day" datetime="2028-01-17">17</time>
 <time class="show-calendar__day" datetime="2028-01-18">18</time>
 <time class="show-calendar__day" datetime="2028-01-19">19</time>
@@ -71,3 +69,7 @@ Venue to be announced.
 
 </div>
 </div>
+
+## External links
+
+- [Schaumburg Township District Library - Central Library](https://www.schaumburglibrary.org/visit/hours-location)

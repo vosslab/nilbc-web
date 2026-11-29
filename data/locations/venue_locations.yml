@@ -2,7 +2,7 @@
 #
 # Coordinates are [latitude, longitude]. Sources publish the venue address;
 # Census Geocoder Public_AR_Current matched each location on 2026-11-28 unless
-# the source is the venue's own map.
+# noted below or the source is the venue's own map.
 
 abbey_resort:
   address: 269 Fontana Blvd, Fontana, WI 53125
@@ -27,7 +27,7 @@ algonquin_public_library:
 aurora_public_library_santori_branch:
   address: 101 S River St, Aurora, IL 60506
   coordinates: [41.757166, -88.319400]
-  source: https://www.aurorapubliclibrary.org/SantoriLibrary-13452
+  source: https://www.aurorapubliclibrary.org/SantoriLibrary
 
 barrington_area_library:
   address: 505 N Northwest Hwy, Barrington, IL 60010
@@ -99,6 +99,22 @@ gail_borden_public_library_elgin:
   coordinates: [42.041974, -88.286959]
   source: https://www.gailborden.info/
 
+# Former James Street building; 2005/2017 event-era evidence supports this street.
+# The 2011/2013/2015 assignments use the documented pre-July-2020 building era.
+# Census Geocoder Public_AR_Current matched this address on 2026-11-29.
+geneva_public_library:
+  address: 127 James St, Geneva, IL 60134
+  coordinates: [41.886607717189, -88.305750498274]
+  source: https://static.libnet.info/images/pdfs/geneva/Board/BoardPackets2017/Board-Packet-3-23-2017-public.pdf
+
+# Opened July 2020; the 2022 notice and 2024 host event identify Seventh Street.
+# Census returned no match. Place point from the official site's map link, 2026-11-29:
+# https://goo.gl/maps/t8vwHGweoXy2fdSn8 (!3d/!4d place coordinates, not the viewport).
+geneva_public_library_seventh_street:
+  address: 227 S Seventh St, Geneva, IL 60134
+  coordinates: [41.8860665, -88.3130035]
+  source: https://gpld.org/event/11268527
+
 glen_ellyn_public_library:
   address: 400 Duane St, Glen Ellyn, IL 60137
   coordinates: [41.875504, -88.071353]
@@ -124,6 +140,14 @@ harper_college:
   coordinates: [42.081453, -88.072626]
   source: https://events.harpercollege.edu/health-and-wellness-center
 
+# Former Maple Street building; 2011/2013 assignments use building-era inference.
+# Census Geocoder Public_AR_Current matched the street on 2026-11-29.
+# Omit the unverified historical ZIP; the current geocoder ZIP is not event-era evidence.
+helen_plum_library_lombard:
+  address: 110 W Maple St, Lombard, IL
+  coordinates: [41.883983842955, -88.020196606818]
+  source: https://railslibraries.org/libraries/news/101670
+
 huntley_area_public_library:
   address: 11000 Ruth Rd, Huntley, IL 60142
   coordinates: [42.168252, -88.412793]
@@ -139,15 +163,42 @@ illinois_railway_museum:
   coordinates: [42.227140, -88.530604]
   source: https://www.irm.org/contact/
 
+# Census Geocoder Public_AR_Current matched this address on 2026-11-29.
+joliet_public_library:
+  address: 150 N. Ottawa St., Joliet, IL 60432
+  coordinates: [41.527186511368, -88.082968826555]
+  source: https://jolietlibrary.org/hours-locations/
+
+# Place coordinates from the official branch map link, checked 2026-11-29:
+# https://goo.gl/maps/fu2FSHvhQzZGYVdH8
+joliet_public_library_black_road:
+  address: 3395 Black Road, Joliet, IL 60431
+  coordinates: [41.5372841, -88.1663485]
+  source: https://jolietlibrary.org/hours-locations/
+
 lyons_township_high_school_fieldhouse:
   address: North Campus Fieldhouse, 100 S Brainard Ave, La Grange, IL 60525
   coordinates: [41.812136, -87.879550]
   source: https://www.lths.net/student-resources12/assistant-principals-office/must-see-nc
 
+# Official school contact-page map marker, read 2026-11-29; not its map viewport.
+# The February 2018 event notice names the gymnasium; no 2016 assignment is inferred.
+chicago_choral_artists_fundraiser_show_oak_park_il:
+  address: 7300 Division Street, River Forest, IL 60305
+  coordinates: [41.9010814, -87.8077052]
+  source: https://graceschoolrf.org/contact-us/
+
+# Census Public_AR_Current address-range match, 2026-11-29; not a surveyed rooftop.
+# Matched 3S260 WARREN AVE, WARRENVILLE, IL, 60555; TIGER line 112526621.
+16th_annual_lego_christmas_show_warrenville_il:
+  address: 3S260 Warren Avenue, Warrenville, IL 60555
+  coordinates: [41.82310753351, -88.180325278511]
+  source: https://www.warrenvilleparks.org/about-us/
+
 mid_america_center:
   address: 1 Arena Way, Council Bluffs, IA 51501
   coordinates: [41.238519, -95.890479]
-  source: https://www.councilbluffs-ia.gov/106/Arena-Convention-Center-Commission
+  source: https://www.lolugclub.org/event/brick-days-omaha-2026/
 
 morton_arboretum:
   address: 4100 Illinois Route 53, Lisle, IL 60532
@@ -170,9 +221,9 @@ northbrook_public_library:
   source: https://www.northbrook.info/
 
 oak_lawn_public_library:
-  address: 9427 Raymond Ave, Oak Lawn, IL 60453
+  address: 9427 S Raymond Ave, Oak Lawn, IL 60453
   coordinates: [41.721096, -87.752742]
-  source: https://www.oaklawnlibrary.org/
+  source: https://www.olpl.org/
 
 oswego_public_library_oswego_campus:
   address: 32 W Jefferson St, Oswego, IL 60543
@@ -212,12 +263,12 @@ st_charles_public_library:
 tinley_park_public_library:
   address: 7851 Timber Dr, Tinley Park, IL 60477
   coordinates: [41.562747, -87.810470]
-  source: https://tinleyparklibrary.org/
+  source: https://www.tplibrary.org/
 
 villa_park_public_library:
   address: 305 S Ardmore Ave, Villa Park, IL 60181
   coordinates: [41.884488, -87.978912]
-  source: https://www.villapark.lib.il.us/
+  source: https://www.vppl.info/
 
 wheaton_public_library:
   address: 225 N Cross St, Wheaton, IL 60187

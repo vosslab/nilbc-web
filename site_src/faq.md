@@ -37,6 +37,10 @@ Members design most of what you see, working from photos, other references, or t
 We call those original models [MOCs](glossary/index.md#moc), short for My Own Creations. You may
 also spot official LEGO sets among the vehicles and trains. Explore [what members build](builds/index.md).
 
+[![A red brick-built Canadian Pacific locomotive numbered 7309 on display track.](assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026_thumb.webp){ .editorial-photo width="480" height="360" loading="lazy" }](assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp)
+*[Canadian Pacific 7309 at Ela Area Public Library, September 2026](shows/2026-09-lake_zurich/index.md).
+Photo: NILTC archive; uploaded by Kerbear.*
+
 ## How are the trains powered?
 
 When the club started, LEGO's 9-volt trains drew power from metal rails. Today, NILBC runs

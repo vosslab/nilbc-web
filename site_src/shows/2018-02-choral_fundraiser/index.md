@@ -2,12 +2,15 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Chicago Choral Artists Fundraiser Show - Oak Park, IL
+# Chicago Choral Artists Fundraiser Show - River Forest, IL
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
 **February 17 - 18, 2018**
+
+The Chicago Choral Artists fundraiser took place in the Grace Lutheran School gymnasium,
+7300 Division Street, River Forest, IL 60305.
 
 </div>
 <div class="show-intro__media">
@@ -41,8 +44,8 @@ breadcrumb_parent: shows/index.md
 <time class="show-calendar__day" datetime="2018-02-14">14</time>
 <time class="show-calendar__day" datetime="2018-02-15">15</time>
 <time class="show-calendar__day" datetime="2018-02-16">16</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2018-02-17">17<span class="visually-hidden">: Chicago Choral Artists Fundraiser Show - Oak Park, IL</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2018-02-18">18<span class="visually-hidden">: Chicago Choral Artists Fundraiser Show - Oak Park, IL</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2018-02-17">17<span class="visually-hidden">: Chicago Choral Artists Fundraiser Show - River Forest, IL</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2018-02-18">18<span class="visually-hidden">: Chicago Choral Artists Fundraiser Show - River Forest, IL</span></time>
 <time class="show-calendar__day" datetime="2018-02-19">19</time>
 <time class="show-calendar__day" datetime="2018-02-20">20</time>
 <time class="show-calendar__day" datetime="2018-02-21">21</time>

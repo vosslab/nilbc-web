@@ -331,8 +331,8 @@ def load_layout(path: pathlib.Path) -> Layout:
 	if not isinstance(tables_value, list) or not tables_value:
 		raise _error(path, "tables must have at least one table")
 	routes_value = data["routes"]
-	if not isinstance(routes_value, list) or not routes_value:
-		raise _error(path, "routes must have at least one route")
+	if not isinstance(routes_value, list):
+		raise _error(path, "routes must be a list")
 	routes = tuple(_route(path, route, index) for index, route in enumerate(routes_value))
 	if len({route.id for route in routes}) != len(routes):
 		raise _error(path, "route ids must be unique")

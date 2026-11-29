@@ -1,0 +1,73 @@
+title: St. Charles Public Library show layout, March 2025
+description: Two main railway routes circle stepped display footprints and cross a short bridge.
+revision: A
+schematic: true
+# Continuous support footprints, not an inventory of manufactured table units.
+# Preserve the separately outlined rectangle without adding grid-cell seams.
+tables:
+  - [[0, 0], [576, 0], [576, 32], [928, 32], [928, 160], [576, 160],
+     [576, 192], [128, 192], [128, 384], [672, 384], [672, 448],
+     [864, 448], [864, 512], [0, 512]]
+  - [672, 320, 192, 128]
+  - [[928, 0], [1184, 0], [1184, 512], [992, 512], [992, 384],
+     [1056, 384], [1056, 288], [992, 288], [992, 192], [928, 192]]
+displays:
+  - member: mark
+    areas: [[0, 0, 320, 192], [0, 192, 128, 192]]
+  - member: michael
+    areas: [[320, 0, 256, 192]]
+  - member: lisa
+    areas: [[576, 32, 256, 128]]
+  - member: derek
+    areas: [[832, 32, 96, 128]]
+  - member: kevin-k
+    areas: [[[928, 0], [1184, 0], [1184, 288], [992, 288],
+             [992, 192], [928, 192]]]
+  - member: roger
+    areas: [[0, 384, 480, 128]]
+  - member: neil
+    areas: [[480, 384, 192, 128]]
+  - member: scott-h
+    areas: [[672, 320, 192, 192]]
+  - member: jason
+    areas: [[[1056, 288], [1184, 288], [1184, 512], [992, 512],
+             [992, 384], [1056, 384]]]
+routes:
+  - id: outer-mainline
+    closed: true
+    start: [128, 40, 0]
+    segments:
+      - {part: 'lego:rc-s16', count: 58, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 14, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 58, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 14, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+  - id: inner-mainline
+    closed: true
+    start: [128, 56, 0]
+    segments:
+      - {part: 'lego:rc-s16', count: 58, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 14, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 58, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 14, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+bridges:
+  - routes: [outer-mainline, inner-mainline]
+    deck: [864, 480, 128, 32]
+labels:
+  - {first_name: Mark, areas: [1]}
+  - {first_name: Mark, areas: [2]}
+  - Michael
+  - Lisa
+  - Derek
+  - Kevin K.
+  - Roger
+  - Neil
+  - Scott H.
+  - Jason

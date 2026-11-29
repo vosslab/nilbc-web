@@ -83,6 +83,6 @@ The main tracks totaled about 230 feet.
 
 Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-08-mount_prospect/layout.svg). Builder areas: Mark, Mark, Celeste, Steve, Derek, Kerry, Rob, Chris, Roger, Stash, Susan, Neil, Eric. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-08-mount_prospect/layout.svg). Builder areas: Mark, Mark, Celeste, Steve, Derek, Kerry, Rob, Chris, Roger, Stash, Susan, Neil, Eric. -->
 
 <!-- END GENERATED: show-layout -->

@@ -1,0 +1,105 @@
+title: Schaumburg Township District Library show layout, February 2026
+description: Two tracks circle the display tables and cross two bridges, with a separate display nearby.
+revision: A
+tables:
+  - [0, 0, 192, 128]
+  - [192, 0, 192, 128]
+  - [384, 0, 128, 96]
+  - [512, 0, 128, 96]
+  - [640, 0, 128, 128]
+  - [768, 0, 128, 192]
+  - [896, 0, 192, 128]
+  - [1088, 0, 128, 192]
+  - [0, 128, 128, 128]
+  - [0, 384, 128, 128]
+  - [0, 512, 128, 192]
+  - [0, 704, 128, 192]
+  - [128, 704, 64, 192]
+  - [192, 768, 192, 128]
+  - [384, 768, 192, 128]
+  - [576, 768, 128, 128]
+  - [704, 704, 64, 192]
+  - [768, 704, 128, 192]
+  - [896, 768, 128, 128]
+  - [1024, 768, 96, 128]
+  - [1120, 704, 128, 192]
+  - [1120, 512, 128, 192]
+  - [1120, 320, 128, 192]
+  - [464, 375, 192, 128]
+  - [656, 375, 192, 128]
+  - [1613, 351, 128, 192]
+displays:
+  - member: mark
+    areas: [[0, 0, 128, 192]]
+  - member: mark
+    variant: 2
+    areas: [[128, 0, 256, 128]]
+  - member: matt
+    areas: [[384, 0, 128, 96], [512, 0, 128, 96]]
+  - member: kerry
+    areas: [[640, 0, 128, 128], [768, 0, 128, 192]]
+  - member: roger
+    areas: [[896, 0, 320, 192]]
+  - member: susan
+    areas: [[0, 384, 128, 128]]
+  - member: tyler
+    areas: [[0, 512, 128, 192]]
+  - member: jason
+    areas: [[0, 704, 160, 192]]
+  - member: anna
+    areas: [[192, 768, 192, 128]]
+  - member: dt
+    areas: [[384, 768, 192, 128]]
+  - member: neil
+    areas: [[576, 768, 128, 128]]
+  - member: rob
+    areas: [[896, 768, 128, 128]]
+  - member: stash
+    areas: [[1024, 320, 224, 576]]
+  - member: derek
+    areas: [[1613, 351, 128, 192]]
+routes:
+  - id: outer
+    closed: true
+    start: [128, 8, 0]
+    segments:
+      - {part: 'lego:rc-s16', count: 60, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 40, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 60, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 40, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+  - id: inner
+    closed: true
+    start: [128, 24, 0]
+    segments:
+      - {part: 'lego:rc-s16', count: 60, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 40, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 60, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 40, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+bridges:
+  - routes: [outer, inner]
+    deck: [0, 256, 32, 128]
+  - routes: [outer, inner]
+    deck: [1184, 192, 32, 128]
+labels:
+  - Mark
+  - {first_name: Mark, display: mark/2}
+  - Matt
+  - Kerry
+  - Roger
+  - Susan
+  - Tyler
+  - Jason
+  - Anna
+  - DT
+  - Neil
+  - Rob
+  - Stash
+  - Derek

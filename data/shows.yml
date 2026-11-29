@@ -33,14 +33,23 @@ venues:
     type: convention
     region: Northwest Suburbs
   joliet_public_library:
-    name: Joliet Public Library
-    address: ''
+    name: Joliet Public Library - Ottawa Street Branch
+    address: 150 N. Ottawa St.
     city: Joliet
     state: IL
-    postal_code: ''
+    postal_code: '60432'
     type: library
     region: Will County
-    website: https://www.jolietlibrary.org/
+    website: https://jolietlibrary.org/hours-locations/
+  joliet_public_library_black_road:
+    name: Joliet Public Library - Black Road Branch
+    address: 3395 Black Road
+    city: Joliet
+    state: IL
+    postal_code: '60431'
+    type: library
+    region: Will County
+    website: https://jolietlibrary.org/hours-locations/
   villa_park_public_library:
     name: Villa Park Public Library
     address: ''
@@ -76,11 +85,21 @@ venues:
     type: library
     region: Northwest Suburbs
   geneva_public_library:
-    name: Geneva Public Library
-    address: ''
+    # James Street hosted the pre-2020 shows; Seventh Street opened in July 2020.
+    # 2005/2017 have event-era street evidence; 2011/2013/2015 use building-era inference.
+    name: Geneva Public Library - James Street
+    address: 127 James St
     city: Geneva
     state: IL
-    postal_code: ''
+    postal_code: '60134'
+    type: library
+    region: Kane County
+  geneva_public_library_seventh_street:
+    name: Geneva Public Library - Seventh Street
+    address: 227 S Seventh St
+    city: Geneva
+    state: IL
+    postal_code: '60134'
     type: library
     region: Kane County
   palatine_public_library:
@@ -221,18 +240,18 @@ venues:
     type: library
     region: South Suburbs
   chicago_choral_artists_fundraiser_show_oak_park_il:
-    name: Chicago Choral Artists Fundraiser Show - Oak Park, IL
-    address: ''
-    city: Oak Park
+    name: Chicago Choral Artists Fundraiser Show - River Forest, IL
+    address: 7300 Division Street
+    city: River Forest
     state: IL
-    postal_code: ''
+    postal_code: '60305'
     region: Near West Suburbs
   16th_annual_lego_christmas_show_warrenville_il:
     name: 16th Annual LEGO Christmas Show - Warrenville, IL
-    address: ''
+    address: 3S260 Warren Avenue
     city: Warrenville
     state: IL
-    postal_code: ''
+    postal_code: '60555'
     region: DuPage County
   ela_area_public_library:
     name: Ela Area Public Library
@@ -294,10 +313,10 @@ venues:
     region: DuPage County
   southland_model_train_show:
     name: Southland Model Train Show
-    address: ''
-    city: ''
-    state: ''
-    postal_code: ''
+    address: 10601 S Central Avenue
+    city: Oak Lawn
+    state: IL
+    postal_code: '60453'
   itasca_community_library:
     name: Itasca Community Library
     address: ''
@@ -329,8 +348,10 @@ venues:
     type: convention
     region: Northwest Suburbs
   helen_plum_library_lombard:
+    # The 2011/2013 shows use the Maple Street building-era inference, not a street-bearing notice.
+    # The new 411 S Main Street library opened April 22, 2023; historic ZIP remains unverified.
     name: Helen Plum Library - Lombard
-    address: ''
+    address: 110 W Maple St
     city: Lombard
     state: IL
     postal_code: ''
@@ -483,8 +504,8 @@ events:
   start_date: '2028-02-19'
   end_date: '2028-02-20'
 - id: 2028-01-schaumburg
-  name: Schaumburg show
-  venue: schaumburg_location_pending
+  name: Schaumburg Township District Library - Central Library
+  venue: schaumburg_public_library_central
   start_date: '2028-01-15'
   end_date: '2028-01-16'
 - id: 2027-12-arlington_heights
@@ -500,7 +521,7 @@ events:
   start_date: '2027-10-02'
   end_date: '2027-10-03'
 - id: 2027-09-joliet
-  venue: joliet_public_library
+  venue: joliet_public_library_black_road
   start_date: '2027-09-11'
   end_date: '2027-09-12'
 - id: 2027-06-brickworld
@@ -593,6 +614,13 @@ events:
   track_feet: 200
   track_feet_approximate: true
   notes: '[Library event listing](https://aapld.libnet.info/event/15263143)'
+- id: 2026-04-brick_days
+  name: Brick Days Omaha
+  venue: mid_america_center
+  start_date: '2026-04-25'
+  end_date: '2026-04-26'
+  host_url: https://www.lolugclub.org/event/brick-days-omaha-2026/
+  notes: '[LOLUG 2026 event listing](https://www.lolugclub.org/event/brick-days-omaha-2026/)'
 - id: 2026-04-wheaton
   venue: wheaton_public_library
   start_date: '2026-04-11'
@@ -651,7 +679,7 @@ events:
   venue: joliet_public_library
   start_date: '2025-05-17'
   end_date: '2025-05-18'
-  planned_main_track_feet: 150
+  planned_main_track_feet: 240
   layout_style: Double-track rectangular loop
 - id: 2025-04-villa_park
   venue: villa_park_public_library
@@ -689,7 +717,7 @@ events:
   layout_style: Double-track rectangular loop
   notes: '[Library fall newsletter](https://pclib.org/sitemedia/documents/newsletters/Fall_2024.pdf)'
 - id: 2024-09-geneva
-  venue: geneva_public_library
+  venue: geneva_public_library_seventh_street
   start_date: '2024-09-21'
   end_date: '2024-09-22'
   planned_main_track_feet: 190
@@ -813,7 +841,7 @@ events:
   track_feet_approximate: true
   notes: '[Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)'
 - id: 2022-02-geneva
-  venue: geneva_public_library
+  venue: geneva_public_library_seventh_street
   start_date: '2022-02-19'
   end_date: '2022-02-20'
 - id: 2021-12-cantigny

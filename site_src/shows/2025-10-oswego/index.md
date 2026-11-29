@@ -39,7 +39,7 @@ The main tracks totaled about 160 feet.
 
 Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 
-<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-10-oswego/layout.svg). Builder areas: Mark, Celeste, Tyler, Anna, Susan, Stash, Derek, Jason. -->
+<!-- Simplified from Roger Snow's drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-10-oswego/layout.svg). Builder areas: Mark, Celeste, Tyler, Anna, Susan, Stash, Derek, Jason. -->
 
 <!-- END GENERATED: show-layout -->
 

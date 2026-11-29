@@ -28,7 +28,7 @@ displays:
   - member: tyler
     areas: [[576, 0, 96, 128]]
   - member: anna
-    areas: [[672, 0, 320, 224]]
+    areas: [[672, 0, 320, 192]]
   - member: susan
     areas: [[0, 320, 128, 96]]
   - member: stash

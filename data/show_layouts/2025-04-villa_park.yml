@@ -1,0 +1,87 @@
+title: Villa Park Public Library show layout, April 2025
+description: Two main tracks circle a stepped display footprint and cross a narrow bridge, with separate exhibits nearby.
+revision: unlettered
+tables:
+  - [[0, 0], [640, 0], [640, 128], [192, 128], [192, 384], [160, 384],
+     [160, 640], [192, 640], [192, 896], [448, 896], [448, 800], [544, 800],
+     [544, 672], [448, 672], [448, 224], [640, 224], [640, 992], [0, 992],
+     [0, 640], [-32, 640], [-32, 384], [0, 384]]
+  - [-274, -342, 192, 96]
+  - [180, -342, 128, 96]
+  - [308, -342, 128, 96]
+  - [564, -342, 256, 96]
+  - [72, 1234, 192, 96]
+  - [264, 1234, 320, 96]
+  - [702, 1234, 128, 96]
+displays:
+  - {member: stash, areas: [[0, 0, 512, 128]]}
+  - {member: roger, areas: [[512, 0, 128, 128]]}
+  - {member: michael, areas: [[0, 128, 192, 256]]}
+  - {member: scott-r, areas: [[-32, 384, 192, 256]]}
+  - {member: mark, areas: [[0, 672, 192, 320]]}
+  - {member: matt, areas: [[192, 896, 256, 96]]}
+  - {member: anna, areas: [[448, 800, 192, 192]]}
+  - {member: celeste, areas: [[544, 672, 96, 128]]}
+  - {member: steve, areas: [[448, 416, 192, 256]]}
+  - {member: dt, areas: [[448, 224, 192, 192]]}
+  - {member: jason, areas: [[-274, -342, 192, 96]]}
+  - {member: neil, areas: [[180, -342, 128, 96]]}
+  - {member: susan, areas: [[308, -342, 128, 96]]}
+  - {member: lisa, areas: [[564, -342, 256, 96]]}
+  - {member: mark, variant: 2, areas: [[72, 1234, 192, 96]]}
+  - {member: kerry, areas: [[264, 1234, 320, 96]]}
+  - {member: derek, areas: [[702, 1234, 128, 96]]}
+routes:
+  - id: outer
+    closed: true
+    start: [160, 8, 0]
+    segments:
+      - {part: 'lego:rc-s16', count: 23, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 47, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 22, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 46, entry: a}
+      - {part: 'bricktracks:r120', count: 8, entry: a}
+  - id: inner
+    closed: true
+    start: [160, 24, 0]
+    segments:
+      - {part: 'lego:rc-s16', count: 23, entry: a}
+      - trace:
+          - [545.1679, 25.6909]
+          - [561.6761, 30.6986]
+          - [576.8902, 38.8307]
+          - [590.2254, 49.7746]
+          - [601.1693, 63.1098]
+          - [609.3014, 78.3239]
+          - [614.3091, 94.8321]
+          - [616, 112]
+      - trace: [[616, 864]]
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 22, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+      - {part: 'lego:rc-s16', count: 46, entry: a}
+      - {part: 'bricktracks:r104', count: 8, entry: a}
+bridges:
+  - routes: [outer, inner]
+    deck: [608, 112, 32, 128]
+labels:
+  - Stash
+  - Roger
+  - Michael
+  - Scott R.
+  - Mark
+  - Matt
+  - Anna
+  - Celeste
+  - Steve
+  - DT
+  - Jason
+  - Neil
+  - Susan
+  - Lisa
+  - {first_name: Mark, display: mark/2}
+  - Kerry
+  - Derek

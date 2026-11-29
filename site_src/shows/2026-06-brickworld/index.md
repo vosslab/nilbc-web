@@ -39,7 +39,7 @@ The main tracks totaled about 240 feet.
 
 Anna, Celeste, Derek, Jason, Jim, Kerry, Leslie, Matt, Neil, Stash, Steve, Susan.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-06-brickworld/layout.svg). Builder areas: Anna, Jason, Kerry, Kerry, Celeste, Leslie, Derek, Matt, Matt, Stash, Susan, Steve, Jim, Neil. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-06-brickworld/layout.svg). Builder areas: Anna, Jason, Kerry, Kerry, Celeste, Leslie, Derek, Matt, Matt, Stash, Susan, Steve, Jim, Neil. -->
 
 <!-- END GENERATED: show-layout -->
 
