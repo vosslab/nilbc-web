@@ -35,8 +35,12 @@ def test_display_plan_credits_each_name_once_and_hides_drawing_notes() -> None:
 	assert any("Roger Snow" in note and "Builder areas:" in note for note in notes)
 	visible = prose(tree).split()
 	assert "revision" not in visible and "areas" not in visible
-	# Both builders have two assignments in the Downers Grove plan.
-	assert visible.count("matt") == visible.count("scott") == 1
+	# Matt brought two displays. Each Scott brought one.
+	credits = [node.content for node in tree.walk() if node.type == "text" and "Scott" in node.content]
+	assert len(credits) == 1
+	names = credits[0].removesuffix(".").split(", ")
+	assert names.count("Matt") == 1
+	assert [name for name in names if name.startswith("Scott")] == ["Scott H.", "Scott R."]
 
 
 @pytest.mark.parametrize("show", CATALOG, ids=lambda show: show.id)

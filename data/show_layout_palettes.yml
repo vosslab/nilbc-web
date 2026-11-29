@@ -1,10 +1,10 @@
 # Set default to lego, rainbow, or roger, then regenerate the show layouts.
 default: lego
 
-# Brick Track Planner baseplateColors (src/appearance.ts).
+# Rebrickable color guide (https://rebrickable.com/colors/), using the planner's swatch names.
 lego:
-  classic-white: '#f4f4f4'
-  classic-green: '#648754'
+  classic-white: '#ffffff'
+  classic-green: '#237841'
   bright-green: '#4b9f4a'
   classic-blue: '#0055bf'
   dark-blue: '#0a3463'
@@ -34,7 +34,6 @@ rainbow:
 # is uncolored in both Oswego and Algonquin.
 members:
   adam: {lego: classic-green, rainbow: lime-green, roger: '#B88A00'}
-  adam/2: {lego: classic-white, rainbow: red, roger: '#B88A00'}
   andrew: {lego: classic-blue, rainbow: green, roger: '#00BFFF'}
   anna: {lego: classic-white, rainbow: red, roger: '#B85C73'}
   celeste: {lego: classic-green, rainbow: green, roger: '#00B85C'}
@@ -49,7 +48,7 @@ members:
   joellen: {lego: classic-green, rainbow: light-orange, roger: '#3FFF00'}
   kerry: {lego: bright-green, rainbow: lime-green, roger: '#B88A00'}
   kerry/2: {lego: classic-blue, rainbow: teal, roger: '#B88A00'}
-  kevin-2: {lego: classic-white, rainbow: red, roger: '#00DD00'}
+  kevin-k: {lego: classic-white, rainbow: red, roger: '#00DD00'}
   kevin: {lego: bright-green, rainbow: lime-green, roger: '#989898'}
   leslie: {lego: classic-blue, rainbow: sky-blue, roger: '#007FFF'}
   lisa: {lego: dark-blue, rainbow: blue, roger: '#37DD00'}
@@ -63,8 +62,8 @@ members:
   rob: {lego: classic-blue, rainbow: teal, roger: '#00B88A'}
   roger: {lego: classic-white, rainbow: pink, roger: '#00DD00'}
   roger/2: {lego: light-bley, rainbow: purple, roger: '#00DD00'}
-  scott-1: {lego: dark-blue, rainbow: blue, roger: '#FF0000'}
-  scott-2: {lego: classic-white, rainbow: magenta, roger: '#DDA500'}
+  scott-h: {lego: dark-blue, rainbow: blue, roger: '#FF0000'}
+  scott-r: {lego: classic-white, rainbow: magenta, roger: '#DDA500'}
   scott: {lego: classic-white, rainbow: red, roger: '#FFBF00'}
   stash: {lego: classic-blue, rainbow: teal, roger: '#957000'}
   stash/2: {lego: classic-white, rainbow: red, roger: '#957000'}

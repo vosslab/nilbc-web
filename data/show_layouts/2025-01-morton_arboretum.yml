@@ -55,7 +55,7 @@ displays:
     areas: [[1122.5, 40, 250, 95]]
   - member: dt
     areas: [[937.5, 40, 185, 187.5]]
-  - member: scott-1
+  - member: scott-h
     areas: [[750, 40, 187.5, 187.5]]
 routes:
   - id: outer
@@ -140,6 +140,6 @@ labels:
   - {first_name: Mark, areas: [1]}
   - {first_name: Mark, areas: [2]}
   - Anna
-  - {first_name: Scott, display: scott-1}
+  - Scott H.
   - DT
   - Matt

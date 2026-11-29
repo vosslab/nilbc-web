@@ -5,6 +5,11 @@ road and terrain let members add their modules in different combinations from sh
 club shows, Castle Collab occupies its own island of tables. It can travel to Nebraska Brick Days and
 BrickFair Virginia, or appear at a virtual Brickworld show.
 
+## Castle Collab at past shows
+
+- [Morton Arboretum, January 2025](shows/2025-01-morton_arboretum/index.md#display-plan) &mdash; Lisle
+- [Brickworld Holiday Joy, December 2024](shows/2024-12-brickworld_holiday_joy/index.md#display-plan) &mdash; Schaumburg
+
 ## Module size and layout
 
 - Build your module 60 inches deep and 15, 30, 45, or 60 inches wide. Each builder fills the

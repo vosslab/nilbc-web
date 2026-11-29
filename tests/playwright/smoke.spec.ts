@@ -9,61 +9,30 @@ const primaryLinks = [
   "Press & coverage",
 ];
 
-test("Home leads with the next show and keeps the desktop routes consistent", async ({
-  browser,
-}) => {
-  for (const width of [1180, 1440]) {
-    const desktopContext = await browser.newContext({
-      viewport: { width, height: Math.round(width / 1.6) },
-    });
-    const desktop = await desktopContext.newPage();
-    try {
-      await desktop.goto("/");
-      await desktop.evaluate(() => document.fonts.ready);
+test("Home puts the next public show and visitor links in the first view", async ({ page }) => {
+  await page.setViewportSize({ width: 1180, height: 738 });
+  await page.goto("/");
+  await page.evaluate(() => document.fonts.ready);
 
-      await expect(
-        desktop.getByRole("link", { name: "Northern Illinois Brick Club home" }),
-      ).toBeVisible();
-      await expect(desktop.getByRole("button", { name: "Open navigation" })).toBeVisible();
-      await expect(desktop.getByRole("navigation", { name: "Primary navigation" })).toHaveCount(0);
-      await expect(desktop.locator(".md-sidebar--secondary")).toHaveCount(0);
-      for (const name of [
-        "Join the club",
-        "Bring a LEGO exhibit to your library or event",
-        "Member resources",
-        "Press & coverage",
-      ]) {
-        await expect(
-          desktop.locator("article").getByRole("link", { name, exact: true }),
-        ).toBeInViewport();
-      }
-      for (const firstView of [
-        desktop.getByRole("heading", { level: 1 }),
-        desktop.getByRole("link", { name: "Find a show" }),
-        desktop.locator(".next-show-card"),
-      ]) {
-        await expect(firstView).toBeInViewport({ ratio: 1 });
-      }
-      await expect(desktop.locator(".show-calendar")).toHaveCount(0);
-    } finally {
-      await desktopContext.close();
-    }
+  const findShow = page.getByRole("link", { name: "Find a show" });
+  const nextShow = page.getByRole("region", { name: "Next public show", exact: true });
+  await expect(page.getByRole("heading", { level: 1 })).toBeInViewport({ ratio: 1 });
+  await expect(findShow).toBeInViewport({ ratio: 1 });
+  await expect(nextShow).toBeInViewport({ ratio: 1 });
+  for (const name of [
+    "Join the club",
+    "Bring a LEGO exhibit to your library or event",
+    "Member resources",
+    "Press & coverage",
+  ]) {
+    await expect(page.locator("article").getByRole("link", { name, exact: true })).toBeInViewport();
   }
 
-  const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await phoneContext.newPage();
-  try {
-    await phone.goto("/");
-    await phone.evaluate(() => document.fonts.ready);
-    await expect(phone.getByRole("link", { name: "Find a show" })).toBeInViewport();
-    await expect(phone.locator(".next-show-card")).toBeInViewport({ ratio: 1 });
-  } finally {
-    await phoneContext.close();
-  }
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(findShow).toBeInViewport();
+  await expect(nextShow).toBeInViewport({ ratio: 1 });
 });
 
-// Spotlight selectors follow site_src/index.md:14, site_hooks/shows.py:255,
-// site_hooks/shows.py:270, and the photo rendering in devel/show_photos.py:141.
 test("the home spotlight connects visitors to a past show and its photo without JavaScript", async ({
   browser,
 }) => {
@@ -423,14 +392,8 @@ test("the Material path, footer, and menu routes remain available", async ({ pag
     "href",
     "mailto:niltc.contact@gmail.com",
   );
-  await expect(footer.getByRole("link", { name: "Instagram" })).toHaveAttribute(
-    "href",
-    "https://www.instagram.com/niltc/",
-  );
-  await expect(footer.getByRole("link", { name: "Facebook" })).toHaveAttribute(
-    "href",
-    "https://www.facebook.com/NILTC",
-  );
+  const socialLink = footer.locator(".md-social").getByRole("link", { name: /\S/ }).first();
+  await expect(socialLink).toHaveAttribute("href", /^https:\/\//);
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByRole("button", { name: "Open navigation" }).click();

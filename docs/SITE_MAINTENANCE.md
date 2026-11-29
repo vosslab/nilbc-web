@@ -408,8 +408,12 @@ table surfaces. Compare any uncolored strip with the PDF's module dimensions. A 
 width and depth can leave a strip even when the label sits in the right place. When correcting
 a measured boundary, also update the matching private footage assignment.
 
-Use a public first name in `labels` to identify the matching display. Python places the name on
-that member's table space, allowing it to straddle an edge or use a nearby aisle on crowded maps.
+Use the builder's public name in `labels`. When the final drawing gives a distinguishing
+initial, keep it. For example, `Scott H.` selects the display key `scott-h` and `Scott R.`
+selects `scott-r`. A drawing that says only `Scott` can keep that credit. Use `Kevin K.` for
+Roger's `Kevin 2.0` caption and `Kevin` for a caption that gives only his first name.
+Python places the name on that member's table space, allowing it to straddle an edge
+or use a nearby aisle on crowded maps.
 The tables and bridges determine the crop. When a member also has a detached exhibit, select
 the relevant entries in that display's `areas` list, counting from 1. For instance, Arlington's
 main display uses `{first_name: Roger, areas: [1, 2], exhibit: White Castle}` and his island
@@ -426,9 +430,10 @@ each builder on that island with `exhibit: Castle Collab`. See the
 Set `default` in [show_layout_palettes.yml](../data/show_layout_palettes.yml), then run
 `source source_me.sh && python3 devel/generate_content.py --show-layout` to update every show.
 
-- `lego` uses the six Brick Track Planner baseplate swatches. Each show alternates blue, green
-  and neutral across touching displays. The generator tries corner contacts as well as shared
-  edges. If a map needs a fourth color, it can use the second shade of a family.
+- `lego` uses the RGB values for Blue, Dark Blue, Green, Bright Green, White, and Light Bluish
+  Gray from the [Rebrickable color guide](https://rebrickable.com/colors/). Each show alternates
+  blue, green, and neutral across touching displays. The generator tries corner contacts as well
+  as shared edges. If a map needs a fourth color, it can use the second shade of a family.
 - `rainbow` uses the Light column of [COLOR_PALETTE.md](COLOR_PALETTE.md) and separates
   touching displays that prefer the same swatch.
 - `roger` uses the member grid colors from Roger's final drawings. For a drawing-specific
@@ -456,7 +461,7 @@ source source_me.sh && python3 devel/generate_content.py --check
 
 The first command writes the SVG and the marked `show-layout` region in the matching show page.
 The diagram links to a 1,440-pixel-wide SVG for closer inspection. Under "Members with a display,"
-the page credits each first name once, in alphabetical order, including exhibit-only contributors.
+the page lists builders alphabetically and credits each once, including exhibit-only contributors.
 Describe what visitors could see in the "Show layout" section. The Markdown comment preserves the drawing credit,
 revision, and original area labels. The SVG also carries the credit in its metadata.
 The second reports every stale generated layout and collection file. Add the marker pair to a new
@@ -508,9 +513,9 @@ the diagram, list its contributors in the public layout's `exhibitors` section u
 Have the reviewing LLM transcribe the final PDF roster, including freestanding displays and text outside
 the table outlines. Save the selected PDF's relative `source` path and independent `members` list in
 `LOCAL_ONLY/member_track/pdf_rosters.yml`. Record original captions, shared identities, and
-exclusions there when they need explanation. The report compares this list with the assignments,
-then checks the public diagram for each publishable first name. If a name differs, return to the
-final drawing to reconcile it before regenerating.
+exclusions there when they need explanation. The report compares this list with the assignments.
+Set `public_name: Scott H.`, for example, to require that exact public credit. For namesakes,
+match each credit to its own display wherever the final drawing identifies the builder.
 
 Run `source source_me.sh && python3 devel/member_track.py` to regenerate `member_footage.csv`
 and `show_totals.csv` under `LOCAL_ONLY/member_track/`. The report measures each closed running

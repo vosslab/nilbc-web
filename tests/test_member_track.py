@@ -1,5 +1,6 @@
 """Tests for private member-footage measurements."""
 
+import math
 import pathlib
 
 import pytest
@@ -87,7 +88,7 @@ routes:
 
 def test_member_footage_uses_catalog_curve_centerlines(tmp_path: pathlib.Path) -> None:
 	layout = _layout(tmp_path, """title: Catalog curve
-description: A closed R104 quarter-circle.
+description: A complete R104 circle.
 revision: A
 tables: [[-160, -160, 512, 512]]
 routes:
@@ -102,7 +103,8 @@ routes:
 	})
 	assert credits["Curve"] == pytest.approx(total)
 	assert bridge == unassigned == 0
-	assert total > 4 * 104 * 2 * 3.14159 / 32 / 38.4
+	# Compare at the tenth-of-a-foot precision published in the member report.
+	assert round(total, 1) == round(math.tau * 104 / 38.4, 1)
 
 
 def test_member_footage_displays_match_the_same_flattened_areas(tmp_path: pathlib.Path) -> None:

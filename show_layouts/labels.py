@@ -14,10 +14,10 @@ import show_layouts.track
 
 
 # Glyph advances in thousandths of an em, measured from the embedded Atkinson Next at weight 600.
-_ADVANCE = dict(zip(string.ascii_uppercase + string.ascii_lowercase + "-'", (
+_ADVANCE = dict(zip(string.ascii_uppercase + string.ascii_lowercase + "-' .", (
 	663, 634, 655, 683, 589, 562, 711, 700, 415, 546, 654, 549, 848, 710, 737, 618, 747, 639, 605, 592, 688,
 	629, 877, 666, 627, 615, 544, 587, 503, 586, 556, 350, 583, 565, 286, 255, 536, 301, 871, 565, 568, 587,
-	592, 368, 497, 361, 559, 509, 723, 522, 500, 492, 370, 195,
+	592, 368, 497, 361, 559, 509, 723, 522, 500, 492, 370, 195, 303, 253,
 ), strict=True))
 
 

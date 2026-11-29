@@ -75,8 +75,8 @@ The main tracks totaled about 180 feet.
 
 ### Members with a display {#members-on-the-display-plan}
 
-Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott, Stash, Steve, Susan, Tyler, Yash.
+Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott H., Scott R., Stash, Steve, Susan, Tyler, Yash.
 
-<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-11-downers_grove/layout.svg). Builder areas: Roger, Kerry, Scott, Matt, DT, Steve, Anna, Jason, Yash, Tyler, Derek, Susan, Chris, Stash, Mark, Matt, Scott. -->
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-11-downers_grove/layout.svg). Builder areas: Roger, Kerry, Scott H., Matt, DT, Steve, Anna, Jason, Yash, Tyler, Derek, Susan, Chris, Stash, Mark, Matt, Scott R. -->
 
 <!-- END GENERATED: show-layout -->

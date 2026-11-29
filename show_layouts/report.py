@@ -1,5 +1,6 @@
 """Build private, source-verified member footage reports."""
 
+import collections
 import csv
 import dataclasses
 import io
@@ -121,13 +122,17 @@ def _assignment(path: pathlib.Path) -> dict[str, object]:
 
 
 def _missing_public_labels(members: dict[str, object], labels: tuple[object, ...]) -> list[str]:
-	"""List source identities whose public first-name label is absent from the layout."""
-	public_labels = {str(label.first_name).casefold() for label in labels}
-	missing = []
+	"""Require at least one public credit per publishable private identity."""
+	available = collections.Counter(label.first_name.casefold() for label in labels)
+	expected = {}
 	for identity, detail in members.items():
-		public_name = detail.get("public_name", identity.split(maxsplit=1)[0])
-		if public_name is not None and public_name.casefold() not in public_labels:
-			missing.append(f"{identity} (expected public label {public_name})")
+		name = detail.get("public_name", identity.split(maxsplit=1)[0])
+		if name is not None:
+			expected.setdefault(name.casefold(), []).append(identity)
+	missing = []
+	for name, identities in expected.items():
+		if available[name] < len(identities):
+			missing.append(f"{', '.join(identities)} (found {available[name]} of {len(identities)} credits for {name})")
 	return missing
 
 

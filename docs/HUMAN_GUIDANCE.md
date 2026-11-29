@@ -22,5 +22,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   table like any other on the public plan.
 - Start the public plans with LEGO baseplate colors. Alternate blue, green, and neutral
   families wherever displays touch. Keep Roger's colors and the site rainbow available.
+- The club has two Scotts (Scott H. and Scott R.), two Kevins, and two builders named Chris.
+  Roger gives each Scott a distinct CAD color. Credit "Kevin 2.0" as Kevin K. on the public plans.
+- Derek and DT (Derrick) are separate builders. Of the two Marks, only Mark Anderson does
+  shows. His Drive and Horse displays count toward the same member tally.
 - Use the hamburger menu for site navigation and breadcrumbs for orientation. Keep the header
   compact and let each audience choose its path from links on Home.

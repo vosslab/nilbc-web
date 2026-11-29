@@ -13,7 +13,7 @@ import show_layouts.model
 
 SCHEMES = ("lego", "rainbow", "roger")
 PALETTE_PATH = pathlib.Path(__file__).resolve().parents[1] / "data/show_layout_palettes.yml"
-UNCOLORED = "#f4f4f4"  # Planner classic white for shared or uncolored table surfaces.
+UNCOLORED = "#f4f4f4"  # Neutral surface for shared tables and uncolored CAD areas.
 LEGO_FAMILIES = (
 	("classic-blue", "dark-blue"), ("classic-green", "bright-green"), ("classic-white", "light-bley"),
 )

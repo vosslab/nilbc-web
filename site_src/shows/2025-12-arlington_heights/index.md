@@ -38,9 +38,9 @@ The main tracks totaled about 150 feet.
 
 ### Members with a display {#members-on-the-display-plan}
 
-Derek, DT, Eric, Jason, Joellen, Kerry, Mark, Matt, Neil, Roger (White Castle), Scott, Stash, Steve, Susan.
+Derek, DT, Eric, Jason, Joellen, Kerry, Mark, Matt, Neil, Roger (White Castle), Scott R., Stash, Steve, Susan.
 
-<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-12-arlington_heights/layout.svg). Builder areas: Roger, Jason, Matt, Joellen, Scott, Eric, Susan, Mark, Neil, DT, Roger, Steve, Kerry, Derek, Stash. -->
+<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-12-arlington_heights/layout.svg). Builder areas: Roger, Jason, Matt, Joellen, Scott R., Eric, Susan, Mark, Neil, DT, Roger, Steve, Kerry, Derek, Stash. -->
 
 <!-- END GENERATED: show-layout -->
 

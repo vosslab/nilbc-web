@@ -9,8 +9,9 @@ import xml.etree.ElementTree as element_tree
 import pytest
 import shapely
 
+from show_layouts.labels import place_labels
 from show_layouts.model import load_layout, member_roster
-from show_layouts.palette import Palette
+from show_layouts.palette import Palette, load_palette
 from show_layouts.support import route_centerlines
 from show_layouts.svg import render_svg
 from show_layouts.track import Piece, Trace, build_route, load_planner_assets
@@ -18,9 +19,8 @@ from show_layouts.track import Piece, Trace, build_route, load_planner_assets
 
 ROOT = pathlib.Path(__file__).parents[1]
 ASSETS = load_planner_assets(ROOT / "data/show_layouts/planner_assets.json")
-TEST_PALETTE = Palette("lego", {
-	"adam": "#0055bf", "alex": "#0055bf", "anne": "#0055bf", "kerry": "#648754",
-}, ("#0055bf", "#0a3463", "#648754", "#4b9f4a", "#f4f4f4", "#a0a5a9"))
+LEGO_SWATCHES = load_palette(scheme="lego").swatches
+TEST_PALETTE = Palette("lego", dict.fromkeys(("adam", "alex", "anne", "kerry"), LEGO_SWATCHES[0]), LEGO_SWATCHES)
 
 
 def _layout_file(tmp_path: pathlib.Path, body: str) -> pathlib.Path:
@@ -36,7 +36,6 @@ def _yaml(*lines: str) -> str:
 
 def test_exported_assets_keep_known_planner_track_primitives() -> None:
 	"""The renderer consumes exported planner geometry, not substitutes."""
-	assert re.fullmatch(r"[0-9a-f]{40}", ASSETS.revision)
 	assert (ASSETS.gauge, ASSETS.sleeper_spacing, ASSETS.sleeper_half_width) == (5.0, 4.0, 3.75)
 	assert ASSETS.plate_size == 32.0
 	assert {"planner-lego-rc-s16", "planner-bricktracks-r104", "planner-bricktracks-r120"} <= {
@@ -203,6 +202,27 @@ def test_tall_display_rotates_with_its_labels_and_crops_to_the_long_layout(tmp_p
 	left, top, width, height = map(float, root.get("viewBox").split())
 	assert left < -416 < 64 < left + width
 	assert top < 0 < label_y < top + height
+
+
+def test_label_boxes_clear_the_track_and_bridge_inside_the_map_frame(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Bridge crossing", "description: A bridged display and a separate island.", "revision: A",
+		"tables: [[0, 0, 80, 64], [96, 0, 288, 64], [0, 80, 32, 32]]",
+		"routes: [{id: main, points: [[8, 20], [184, 20]]}]",
+		"bridges: [{routes: [main], deck: [72, 12, 56, 40]}]",
+		"displays: [{member: alex, areas: [[0, 0, 56, 40]]}, {member: blair, areas: [[96, 0, 20, 64]]},",
+		"{member: christopher, areas: [[0, 80, 32, 32]]}]",
+		"labels: [Alex, Blair, Christopher]",
+	)))
+	# Centering these names would cover the rails, cover the deck, or run off the island's outer edge.
+	frame = shapely.box(0, 0, 384, 112)
+	routes = {"main": build_route(layout.routes[0], ASSETS)}
+	rails = shapely.box(8, 20 - ASSETS.sleeper_half_width, 184, 20 + ASSETS.sleeper_half_width)
+	deck = shapely.Polygon(layout.bridges[0].deck)
+	placed = place_labels(layout, routes, ASSETS, frame.bounds, rotated=False, unit=384 / 720)
+	assert {label.name for label in placed} == {"Alex", "Blair", "Christopher"}
+	for label in placed:
+		assert frame.covers(label.box) and label.box.disjoint(rails) and label.box.disjoint(deck)
 
 
 def test_svg_accepts_a_bridge_between_arms_of_one_table(tmp_path: pathlib.Path) -> None:

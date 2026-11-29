@@ -63,7 +63,7 @@ displays:
     areas: [[1664, 0, 192, 128]]
   - member: jason
     areas: [[1984, 0, 192, 256]]
-  - member: scott-2
+  - member: scott-r
     areas: [[1984, 256, 192, 384]]
   - member: dt
     areas: [[608, 480, 96, 128]]
@@ -134,4 +134,4 @@ labels:
   - Lisa
   - Michael
   - Joel
-  - {first_name: Scott, display: scott-2}
+  - Scott R.

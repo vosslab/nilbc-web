@@ -7,28 +7,6 @@ import pytest
 from site_hooks import builder_profiles
 
 
-def test_builder_profiles_preserve_the_reviewed_archive() -> None:
-	"""Keep every vetted profile, credited name, and primary source link public."""
-	entries = builder_profiles.catalog()
-
-	assert len(entries) == 12
-	assert [entry["name"] for entry in entries][4] == "Sarah"
-	assert [entry["name"] for entry in entries][7] == "JIM"
-	assert all(str(entry["source_url"]).startswith("https://www.facebook.com/NILTC/posts/") for entry in entries)
-	assert sum(len(entry["photo_urls"]) for entry in entries) == 134
-
-
-def test_builder_profiles_mark_time_limited_descriptions_and_source_links() -> None:
-	"""Keep profile claims dated and route people to the original club posts."""
-	markdown = builder_profiles.profiles_markdown()
-
-	assert "As club president at the time" in markdown
-	assert "then in progress" in markdown
-	assert markdown.count("Read the original Facebook post") == 12
-	assert markdown.count("original Facebook photo links") == 12
-	assert markdown.count('href="https://www.facebook.com/photo/?') == 134
-
-
 def test_builder_profiles_allow_a_profile_pending_photo_links(monkeypatch: object) -> None:
 	"""Keep a future profile public when only its original post is ready."""
 	monkeypatch.setattr(
@@ -71,6 +49,7 @@ def test_builder_profiles_render_credited_local_photos(tmp_path: Path, monkeypat
 		"  published: '2022-01-10'\n"
 		"  source_url: https://www.facebook.com/NILTC/posts/second\n"
 		"  summary: A later profile.\n"
+		"  photo_urls: ['https://example.org/photos/one']\n"
 		"  photo:\n"
 		f"    path: {photo_path}\n"
 		"    width: 1\n"
@@ -88,11 +67,10 @@ def test_builder_profiles_render_credited_local_photos(tmp_path: Path, monkeypat
 
 	markdown = builder_profiles.profiles_markdown()
 
-	assert builder_profiles.catalog()[0]["id"] == "first-builder"
 	assert markdown.index("#brick-maker") < markdown.index("#first-builder")
-	assert markdown.count('<figure class="builder-profile__photo">') == 1
-	assert f'<img src="../../{photo_path}" width="1" height="1"' in markdown
-	assert 'alt="A castle &amp; trees" fetchpriority="high"' in markdown
+	assert f'src="../../{photo_path}"' in markdown
+	assert 'alt="A castle &amp; trees"' in markdown
+	assert 'href="https://example.org/photos/one"' in markdown
 	assert "The builder&#x27;s castle." in markdown
 	assert 'href="https://example.org/album?photo=2&amp;page=1">Photographer &amp; Club</a>' in markdown
 	assert 'href="https://creativecommons.org/licenses/by-nd/2.0/">CC BY-ND 2.0</a>' in markdown

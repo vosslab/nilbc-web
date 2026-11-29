@@ -42,7 +42,7 @@ displays:
     areas: [[0, 48, 416, 256]]
   - member: kerry
     areas: [[512, 160, 320, 128]]
-  - member: scott-1
+  - member: scott-h
     areas: [[832, 0, 384, 320]]
   - member: matt
     areas: [[300, 608, 256, 288], [1604, 472, 96, 128]]
@@ -68,7 +68,7 @@ displays:
     areas: [[748, 1088, 448, 128]]
   - member: mark
     areas: [[1604, 344, 96, 128]]
-  - member: scott-2
+  - member: scott-r
     areas: [[1604, 600, 96, 256]]
 routes:
   - id: outer
@@ -214,7 +214,7 @@ bridges:
 labels:
   - Roger
   - Kerry
-  - {first_name: Scott, display: scott-1}
+  - Scott H.
   - {first_name: Matt, areas: [1]}
   - DT
   - Steve
@@ -228,4 +228,4 @@ labels:
   - Stash
   - Mark
   - {first_name: Matt, areas: [2]}
-  - {first_name: Scott, display: scott-2}
+  - Scott R.

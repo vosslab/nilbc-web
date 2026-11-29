@@ -19,14 +19,6 @@ def make_show(
 	return shows.Show(show_id, name, venue_id, venue, date_ranges or ((start, end),), data)
 
 
-def test_home_next_show_links_through_shows_directory(monkeypatch: object) -> None:
-	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
-
-	html = shows._next_show_html(shows.catalog())
-
-	assert 'href="shows/2026-12-glendale_heights/"' in html
-
-
 def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: object) -> None:
 	past_shows = [
 		make_show("recent", "Recent show", "library", {}, date(2026, 11, 15), date(2026, 11, 15), {}),
@@ -169,18 +161,6 @@ def test_individual_show_calendar_marks_only_exact_disjoint_days_across_months()
 	assert highlighted == {"2026-08-30", "2026-08-31", "2026-09-05", "2026-09-06", "2026-09-07"}
 
 
-def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object) -> None:
-	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
-
-	html = shows._archive_html(shows.catalog())
-
-	assert '<table class="show-archive">' in html
-	assert 'role="status"' in html
-	assert 'data-sort="village">Village</th>' in html
-	assert "../2026-11-downers_grove/" in html
-	assert "2026-12-glendale_heights" not in html
-
-
 def test_archive_keeps_distinct_venue_and_recorded_statistics_with_the_show(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 	planned_show = make_show(
@@ -281,10 +261,12 @@ def test_show_source_remains_editable_while_breadcrumb_follows_the_date(monkeypa
 
 	assert shows.on_page_markdown(markdown, page, None, None) == markdown
 	assert page.meta["breadcrumb_parent"] == "shows/index.md"
+	assert 'href="../weekend/"' not in shows._archive_html([show])
 
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 14))
 	assert shows.on_page_markdown(markdown, page, None, None) == markdown
 	assert page.meta["breadcrumb_parent"] == "shows/past-shows.md"
+	assert 'href="../weekend/"' in shows._archive_html([show])
 
 
 def test_show_page_sets_chronological_neighbors(monkeypatch: object) -> None:

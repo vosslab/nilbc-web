@@ -101,7 +101,7 @@ LABEL_FIELDS = {"first_name", "display", "areas", "exhibit"}
 EXHIBITOR_FIELDS = {"first_name", "exhibit"}
 BRIDGE_FIELDS = {"routes", "deck"}
 DISPLAY_FIELDS = {"member", "areas", "variant", "roger_color"}
-FIRST_NAME = re.compile(r"[A-Za-z]+(?:[-'][A-Za-z]+)*\Z")
+FIRST_NAME = re.compile(r"[A-Za-z]+(?:[-'][A-Za-z]+)*(?: [A-Z]\.)?\Z")
 EXHIBIT = re.compile(r"[A-Za-z0-9][A-Za-z0-9 &'()-]*\Z")
 ROUTE_ID = re.compile(r"[a-z][a-z0-9_-]*\Z")
 MEMBER_KEY = re.compile(r"[a-z][a-z0-9-]*\Z")
@@ -134,10 +134,10 @@ def _text(path: pathlib.Path, value: object, name: str) -> str:
 
 
 def _first_name(path: pathlib.Path, value: object, name: str) -> str:
-	"""Return one public-facing first name."""
+	"""Allow a first name and an optional surname initial."""
 	result = _text(path, value, name)
 	if not FIRST_NAME.fullmatch(result):
-		raise _error(path, f"{name} must be one public first name")
+		raise _error(path, f"{name} must be a public first name with an optional initial")
 	return result
 
 
@@ -292,7 +292,7 @@ def _label(
 	if "first_name" not in data:
 		raise _error(path, f"{name} needs first_name")
 	first_name = _first_name(path, data["first_name"], f"{name}.first_name")
-	reference_value = data.get("display", first_name.casefold())
+	reference_value = data.get("display", first_name.casefold().removesuffix(".").replace(" ", "-"))
 	matches = [display for display in displays if display_key(display.member, display.variant) == reference_value]
 	if not matches:
 		raise _error(path, f"{name}.display {reference_value!r} has no matching display")

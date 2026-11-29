@@ -37,9 +37,9 @@ The main tracks totaled about 200 feet.
 
 ### Members with a display {#members-on-the-display-plan}
 
-Andrew, Derek, Jim, Kevin, Mark, Matt, Michael, Neil, Roger, Scott, Steve.
+Andrew, Derek, Jim, Kevin, Mark, Matt, Michael, Neil, Roger, Scott H., Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2024-02-morton_arboretum/layout.svg). Builder areas: Kevin, Mark, Matt, Jim, Steve, Scott, Roger, Andrew, Derek, Neil, Michael. -->
+<!-- Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2024-02-morton_arboretum/layout.svg). Builder areas: Kevin, Mark, Matt, Jim, Steve, Scott H., Roger, Andrew, Derek, Neil, Michael. -->
 
 <!-- END GENERATED: show-layout -->
 

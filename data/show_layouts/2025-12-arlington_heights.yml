@@ -55,7 +55,7 @@ displays:
     areas: [[32, 288, 96, 256]]
   - member: joellen
     areas: [[32, 544, 224, 320]]
-  - member: scott-2
+  - member: scott-r
     areas: [[0, 864, 192, 384]]
   - member: eric
     areas: [[192, 1120, 288, 128]]
@@ -169,7 +169,7 @@ labels:
   - Jason
   - Matt
   - Joellen
-  - {first_name: Scott, display: scott-2}
+  - Scott R.
   - Eric
   - Susan
   - Mark

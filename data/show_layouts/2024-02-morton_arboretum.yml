@@ -39,7 +39,7 @@ displays:
     areas: [[960, 0, 256, 192]]
   - member: steve
     areas: [[1216, 0, 128, 352]]
-  - member: scott-1
+  - member: scott-h
     areas: [[1152, 352, 224, 192]]
   - member: michael
     areas: [[896, 352, 256, 192]]
@@ -88,7 +88,7 @@ labels:
   - Matt
   - Jim
   - Steve
-  - {first_name: Scott, display: scott-1}
+  - Scott H.
   - Roger
   - Andrew
   - Derek

@@ -17,7 +17,9 @@ DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
 SECTIONS = {"television": "Television", "article": "Articles", "guide": "Local guides"}
 SOCIAL_ICONS = {
 	"facebook": "fontawesome/brands/facebook-f",
+	"flickr": "fontawesome/brands/flickr",
 	"instagram": "fontawesome/brands/instagram",
+	"youtube": "fontawesome/brands/youtube",
 }
 
 

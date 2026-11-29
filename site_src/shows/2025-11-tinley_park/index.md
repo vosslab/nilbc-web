@@ -37,9 +37,9 @@ The main tracks totaled about 140 feet.
 
 ### Members with a display {#members-on-the-display-plan}
 
-Derek, Kerry, Mark, Matt, Roger, Scott, Stash, Susan, Tyler.
+Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 
-<!-- Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2025-11-tinley_park/layout.svg). Builder areas: Mark, Kerry, Stash, Susan, Scott, Roger, Tyler, Derek, Matt. -->
+<!-- Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2025-11-tinley_park/layout.svg). Builder areas: Mark, Kerry, Stash, Susan, Scott R., Roger, Tyler, Derek, Matt. -->
 
 <!-- END GENERATED: show-layout -->
 

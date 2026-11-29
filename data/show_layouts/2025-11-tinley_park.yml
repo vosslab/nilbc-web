@@ -37,7 +37,7 @@ displays:
     areas: [[0, 448, 128, 576]]
   - member: susan
     areas: [[0, 1024, 224, 384]]
-  - member: scott-2
+  - member: scott-r
     areas: [[320, 1216, 384, 192]]
   - member: matt
     areas: [[576, 1088, 128, 128]]
@@ -139,7 +139,7 @@ labels:
   - Kerry
   - Stash
   - Susan
-  - {first_name: Scott, display: scott-2}
+  - Scott R.
   - Roger
   - Tyler
   - Derek

@@ -40,7 +40,7 @@ displays:
     areas: [[0, 0, 192, 256]]
   - member: mark
     areas: [[0, 256, 128, 64]]
-  - member: kevin-2
+  - member: kevin-k
     areas: [[0, 320, 192, 288], [192, 416, 256, 192]]
   - member: michael
     areas: [[448, 416, 256, 192]]
@@ -243,7 +243,7 @@ bridges:
 labels:
   - Anna
   - Mark
-  - {first_name: Kevin, display: kevin-2}
+  - Kevin K.
   - Michael
   - Steve
   - DT

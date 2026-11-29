@@ -75,8 +75,8 @@ The main tracks totaled about 290 feet.
 
 ### Members with a display {#members-on-the-display-plan}
 
-Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Scott, Stash, Steve.
+Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Scott R., Stash, Steve.
 
-<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2024-04-huntley/layout.svg). Builder areas: Roger, Stash, Kerry, Derek, Neil, Anna, Jason, Mark, DT, Steve, Lisa, Michael, Joel, Scott. -->
+<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2024-04-huntley/layout.svg). Builder areas: Roger, Stash, Kerry, Derek, Neil, Anna, Jason, Mark, DT, Steve, Lisa, Michael, Joel, Scott R. -->
 
 <!-- END GENERATED: show-layout -->

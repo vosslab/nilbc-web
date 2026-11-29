@@ -131,22 +131,6 @@ def _asset_parts(assets: object) -> object:
 	return parts
 
 
-def _asset_part(assets: object, symbol_id: str) -> object:
-	"""Resolve a rendered symbol from a built route item."""
-	parts = _asset_parts(assets)
-	if isinstance(parts, dict):
-		if symbol_id in parts:
-			return parts[symbol_id]
-		for part in parts.values():
-			if _value(part, "symbol_id") == symbol_id:
-				return part
-	else:
-		for part in parts:
-			if _value(part, "symbol_id") == symbol_id:
-				return part
-	raise ValueError(f"Unknown planner symbol: {symbol_id}")
-
-
 def _definitions(assets: object, used_symbols: set[str]) -> str:
 	"""Embed the planner symbols used by this show."""
 	parts = _asset_parts(assets)
@@ -410,7 +394,7 @@ def render_svg(
 .table-tint {{ fill: #b8c7ad; opacity: .44; }}
 .colored-layout .table-tint {{ fill: {show_layouts.palette.UNCOLORED}; opacity: 1; }}
 .table-edge {{ fill: none; stroke: #42543e; stroke-width: 1.6; }}
-.plate-seam {{ fill: none; stroke: #dedede; stroke-width: .5px; stroke-opacity: .65;
+.plate-seam {{ fill: none; stroke: #c0c0c0; stroke-width: .5px; stroke-opacity: .9;
 	vector-effect: non-scaling-stroke; }}
 .display-table, .planner-track, .traced-track, .bridge {{ vector-effect: non-scaling-stroke; }}
 .planner-track, .traced-track {{

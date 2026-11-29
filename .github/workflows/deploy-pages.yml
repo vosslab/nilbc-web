@@ -1,5 +1,4 @@
-# Inactive workflow template kept at the repository root for manual Pages setup.
-# Run the local release checks before activating the workflow.
+# Run the local release checks before pushing to main.
 name: Deploy GitHub Pages
 
 on:

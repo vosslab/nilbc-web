@@ -62,7 +62,7 @@ displays:
     areas: [[2688, 256, 256, 96]]
   - member: derek
     areas: [[2944, 224, 128, 128]]
-  - member: scott-1
+  - member: scott-h
     areas: [[3072, 64, 384, 320]]
 routes:
   - id: outer-mainline
@@ -196,7 +196,7 @@ labels:
   - Susan
   - Matt
   - Derek
-  - {first_name: Scott, display: scott-1}
+  - Scott H.
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [374, 346, 148, 38]

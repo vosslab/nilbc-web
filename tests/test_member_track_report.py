@@ -72,7 +72,7 @@ members:
 	assert "reviewed,,,,,,,not reviewed,No final-drawing assignment file." in totals_csv
 
 
-def test_private_report_rejects_missing_trackless_public_label(tmp_path: pathlib.Path) -> None:
+def test_private_report_rejects_a_missing_credit_for_a_trackless_namesake(tmp_path: pathlib.Path) -> None:
 	assignment_directory = tmp_path / "LOCAL_ONLY/member_track/assignments"
 	assignment_directory.mkdir(parents=True)
 	source_directory = tmp_path / "LOCAL_ONLY/niltc-roger-snow-layouts/example"
@@ -92,20 +92,15 @@ labels: [Alex]
 	(assignment_directory / "reviewed.yml").write_text("""revision: A
 source: example/final.pdf
 members:
-  Alex: {areas: [[0, 0, 64, 64]]}
-  Trackless Pat: {areas: []}
+  Alex A: {areas: [[0, 0, 64, 64]]}
+  Alex B: {areas: []}
 """, encoding="utf-8")
 	(assignment_directory.parent / "pdf_rosters.yml").write_text(
-		"reviewed: {source: example/final.pdf, members: [Alex, Trackless Pat]}\n", encoding="utf-8",
+		"reviewed: {source: example/final.pdf, members: [Alex A, Alex B]}\n", encoding="utf-8",
 	)
 
-	def measure(
-		layout: object, assets: object, members: dict[str, object],
-	) -> tuple[dict[str, float], float, float, float]:
-		return {"Alex": 5.0, "Trackless Pat": 0.0}, 0.0, 0.0, 5.0
-
-	with pytest.raises(ValueError, match=r"reviewed: Trackless Pat \(expected public label Trackless\)"):
-		report.build_report(tmp_path, measure)
+	with pytest.raises(ValueError, match=r"reviewed: Alex A, Alex B .*1 of 2 credits for alex"):
+		report.build_report(tmp_path)
 
 
 def test_private_assignment_rejects_duplicate_member_names(tmp_path: pathlib.Path) -> None:

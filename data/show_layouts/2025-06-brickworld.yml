@@ -48,7 +48,7 @@ displays:
     areas: [[128, 0, 384, 96], [-64, 192, 128, 128]]
   - member: roger
     areas: [[576, 0, 96, 320]]
-  - member: scott-1
+  - member: scott-h
     areas: [[800, 0, 192, 192]]
   - member: dt
     areas: [[992, 0, 224, 192]]
@@ -58,7 +58,7 @@ displays:
     areas: [[1408, 192, 128, 96]]
   - member: derek
     areas: [[1408, 288, 128, 128]]
-  - member: kevin-2
+  - member: kevin-k
     areas: [[0, 320, 448, 288]]
   - member: leslie
     areas: [[448, 448, 384, 128]]
@@ -82,15 +82,12 @@ displays:
     variant: 2
     areas: [[1840, 96, 192, 96]]
   - member: adam
-    variant: 1
-    areas: [[1840, 192, 192, 288]]
-  - member: adam
-    variant: 2
-    areas: [[1840, 480, 192, 16]]
+    # His 5-by-60 end strip sits beyond Lisa and Michael on the Modules panel.
+    areas: [[1840, 192, 192, 288], [1840, 624, 192, 16]]
   - member: lisa
-    areas: [[1840, 496, 192, 96]]
+    areas: [[1840, 480, 192, 96]]
   - member: michael
-    areas: [[1840, 592, 192, 48]]
+    areas: [[1840, 576, 192, 48]]
 routes:
   - id: outer
     closed: true
@@ -122,7 +119,7 @@ labels:
   - Neil
   - {first_name: Matt, areas: [1]}
   - Roger
-  - {first_name: Scott, display: scott-1}
+  - Scott H.
   - DT
   - Anna
   - Celeste
@@ -132,7 +129,7 @@ labels:
   - Mark
   - Susan
   - Leslie
-  - {first_name: Kevin, display: kevin-2}
+  - Kevin K.
   - {first_name: Matt, areas: [2]}
   - {first_name: Roger, display: roger/2}
   - Kerry
@@ -140,4 +137,3 @@ labels:
   - Adam
   - Lisa
   - Michael
-  - {first_name: Adam, display: adam/2}

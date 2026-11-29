@@ -33,11 +33,12 @@ def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
 	image = f"[![{description}]({path}){{ width=\"{width}\" height=\"{height}\" loading=\"lazy\" }}]({path})"
 	note = f"Simplified from Roger Snow's final drawing (revision {revision}). [Open full-size plan]({path})."
 	if labels:
-		note += f" Builder areas: {', '.join(label.first_name for label in labels)}."
+		names = ", ".join(label.first_name for label in labels)
+		note += f" Builder areas: {names.removesuffix('.')}."
 	if credits:
 		import show_layouts.model
 		members = show_layouts.model.member_roster(credits)
-		image += f"\n\n### Members with a display {{#members-on-the-display-plan}}\n\n{members}."
+		image += f"\n\n### Members with a display {{#members-on-the-display-plan}}\n\n{members.removesuffix('.')}."
 	return f"{image}\n\n<!-- {note} -->"
 
 

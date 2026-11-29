@@ -2,6 +2,15 @@
 
 ### Behavior or Interface Changes
 
+- Darken the half-pixel baseplate grid so individual plates are visible on white displays.
+- Link the Castle Collab page to its show layouts at Morton Arboretum and Brickworld Holiday Joy.
+- Show the YouTube and Flickr logos on their club links in the site footer.
+- Use Rebrickable's Green (`#237841`) and White (`#FFFFFF`) for member baseplates on the public
+  show diagrams.
+- Credit Kevin K. on the 2024 and 2025 Brickworld Chicago diagrams and member lists where the
+  final drawings say "Kevin 2.0." File those assignments under Kevin Koehler in the private tally.
+- Credit Scott H. and Scott R. separately on show pages and diagrams where Roger's final
+  drawing identifies them. Keep the unqualified Scott credit at Holiday Joy.
 - Place builders' names on their display areas or in a nearby aisle. The maps crop to the
   tables and bridges. Map the detached Castle Collab island at Holiday Joy and credit the five
   full-depth member sections on Morton's January 2025 castle island.
@@ -16,6 +25,20 @@
   Northbrook. Color the named detached displays from the final plans.
 - Restore the full tabletop footprint of Scott's June 2025 Brickworld module. Document how
   to include member-supplied tables when transcribing Roger's drawings.
+
+### Fixes and Maintenance
+
+- Label Adam once on the June 2025 Brickworld map and give both his areas the same color.
+  Move his five-inch strip to the end of the island beyond Lisa and Michael.
+- Count separate public credits when members share a first name in the private footage report.
+  Remove an unused SVG symbol lookup and correct the installed Pages workflow's header comment.
+
+### Developer Tests and Notes
+
+- Remove tests that repeated current catalog contents or duplicated visitor journeys. Keep
+  checks for photo attribution, archive dates, desktop and phone navigation, and the original
+  photo links. Check R104 circle footage at report precision and builder labels against rails,
+  bridge decks, and the map frame.
 
 ## 2026-11-28
 
