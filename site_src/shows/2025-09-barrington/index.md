@@ -58,7 +58,9 @@ Barrington
 
 ## Display plan
 
-The final drawing shows a double-track perimeter loop.
+The final drawing shows a double-track rectangular loop with a separate row of tables.
+
+The main routes in the plan add up to about 220 feet of track.
 
 ![Two tracks loop around the main display, with a separate row of tables alongside.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="370" loading="lazy" }
 

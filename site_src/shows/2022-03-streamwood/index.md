@@ -13,6 +13,7 @@ Streamwood
 ## Display
 
 - Advertised track length: about 200 feet
-- Cityscapes with running trains
+
+Cityscapes and running trains filled the display.
 
 [What to expect at a show](../visiting.md)

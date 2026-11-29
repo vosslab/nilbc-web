@@ -580,13 +580,15 @@ events:
   start_date: '2026-11-14'
   end_date: '2026-11-15'
   status: confirmed
-  layout_style: Split display with a rounded rectangular loop
+  planned_main_track_feet: 180
+  layout_style: Double-track rectangular loop
 - id: 2026-10-northbrook
   venue: northbrook_public_library
   start_date: '2026-10-17'
   end_date: '2026-10-18'
   status: confirmed
-  layout_style: Rounded perimeter loop around an open center
+  planned_main_track_feet: 170
+  layout_style: Double-track rectangular loop
 - id: 2026-09-lake_zurich
   venue: ela_area_public_library
   start_date: '2026-09-12'
@@ -597,19 +599,22 @@ events:
   start_date: '2026-08-15'
   end_date: '2026-08-16'
   status: confirmed
-  layout_style: U-shaped display with a rounded return
+  planned_main_track_feet: 230
+  layout_style: Double-track rectangular loop
 - id: 2026-06-brickworld
   venue: brickworld_chicago
   start_date: '2026-06-20'
   end_date: '2026-06-21'
   status: confirmed
-  layout_style: Wide U-shaped display with a perimeter route
+  planned_main_track_feet: 240
+  layout_style: Double-track rectangular loop
 - id: 2026-05-algonquin
   venue: algonquin_public_library
   start_date: '2026-05-02'
   end_date: '2026-05-03'
   status: confirmed
-  layout_style: Rectangular double-track loop
+  planned_main_track_feet: 160
+  layout_style: Double-track rectangular loop
   track_feet: 200
   track_feet_approximate: true
   notes: '[Library event listing](https://aapld.libnet.info/event/15263143)'
@@ -618,13 +623,15 @@ events:
   start_date: '2026-04-11'
   end_date: '2026-04-12'
   status: confirmed
-  layout_style: Curved run with a compact return
+  planned_main_track_feet: 160
+  layout_style: Linear with end loops
 - id: 2026-03-aurora
   venue: aurora_public_library_santori_branch
   start_date: '2026-03-21'
   end_date: '2026-03-22'
   status: confirmed
-  layout_style: Long straight run with a return at each end
+  planned_main_track_feet: 300
+  layout_style: Loop with a linear extension
 - id: 2026-02-schaumburg
   venue: schaumburg_public_library_central
   start_date: '2026-02-07'
@@ -643,37 +650,43 @@ events:
   start_date: '2025-12-13'
   end_date: '2025-12-14'
   status: confirmed
-  layout_style: Double-track courtyard loop
+  planned_main_track_feet: 150
+  layout_style: Double-track rectangular loop
 - id: 2025-11-tinley_park
   venue: tinley_park_public_library
   start_date: '2025-11-08'
   end_date: '2025-11-09'
   status: confirmed
-  layout_style: Compact rectangular double-track loop
+  planned_main_track_feet: 140
+  layout_style: Double-track rectangular loop
 - id: 2025-10-oswego
   venue: oswego_public_library_oswego_campus
   start_date: '2025-10-25'
   end_date: '2025-10-26'
   status: confirmed
-  layout_style: Double-track loop around an open center
+  planned_main_track_feet: 160
+  layout_style: Double-track rectangular loop
 - id: 2025-09-barrington
   venue: barrington_area_library
   start_date: '2025-09-06'
   end_date: '2025-09-07'
   status: confirmed
-  layout_style: Double-track perimeter loop
+  planned_main_track_feet: 220
+  layout_style: Double-track rectangular loop
 - id: 2025-06-brickworld
   venue: brickworld_chicago
   start_date: '2025-06-14'
   end_date: '2025-06-15'
   status: confirmed
-  layout_style: Stepped open-center double-track loop
+  planned_main_track_feet: 220
+  layout_style: Double-track rectangular loop
 - id: 2025-05-joliet
   venue: joliet_public_library
   start_date: '2025-05-17'
   end_date: '2025-05-18'
   status: confirmed
-  layout_style: Double-track perimeter loop
+  planned_main_track_feet: 150
+  layout_style: Double-track rectangular loop
 - id: 2025-04-villa_park
   venue: villa_park_public_library
   start_date: '2025-04-26'
@@ -695,50 +708,57 @@ events:
   start_date: '2025-01-25'
   end_date: '2025-01-26'
   status: confirmed
-  layout_style: Open-center loop with a separate display
+  planned_main_track_feet: 160
+  layout_style: Double-track rectangular loop
 - id: 2024-12-brickworld_holiday_joy
   name: Brickworld Holiday Joy
   venue: brickworld_chicago
   start_date: '2024-12-07'
   end_date: '2024-12-08'
   status: confirmed
-  layout_style: Rounded rectangular double-track loop
+  planned_main_track_feet: 250
+  layout_style: Double-track rectangular loop
 - id: 2024-10-streamwood
   venue: poplar_creek_public_library
   start_date: '2024-10-05'
   end_date: '2024-10-06'
   status: confirmed
+  planned_main_track_feet: 200
   track_feet: 200
   track_feet_approximate: true
-  layout_style: Cityscapes with running trains
+  layout_style: Double-track rectangular loop
   notes: '[Library fall newsletter](https://pclib.org/sitemedia/documents/newsletters/Fall_2024.pdf)'
 - id: 2024-09-geneva
   venue: geneva_public_library
   start_date: '2024-09-21'
   end_date: '2024-09-22'
   status: confirmed
-  layout_style: Compact rectangular loop
+  planned_main_track_feet: 190
+  layout_style: Double-track rectangular loop
 - id: 2024-06-brickworld
   venue: brickworld_chicago
   start_date: '2024-06-15'
   end_date: '2024-06-16'
   status: confirmed
-  layout_style: Broad open-center track loop
+  planned_main_track_feet: 220
+  layout_style: Double-track rectangular loop
 - id: 2024-05-palatine
   venue: palatine_public_library
   start_date: '2024-05-04'
   end_date: '2024-05-05'
   status: confirmed
+  planned_main_track_feet: 230
   track_feet: 200
   track_feet_approximate: true
-  layout_style: Cityscapes with running trains
+  layout_style: Double-track rectangular loop
   notes: '[Library spring newsletter](https://static1.squarespace.com/static/5163522ce4b09de45a30cc05/t/6a3aff6050386d725fd6ad74/1782251388872/Mar-May%2B2024%2BPLD%2BNewsletter)'
 - id: 2024-04-huntley
   venue: huntley_area_public_library
   start_date: '2024-04-13'
   end_date: '2024-04-14'
   status: confirmed
-  layout_style: Long double-track loop
+  planned_main_track_feet: 290
+  layout_style: Double-track rectangular loop
 - id: 2024-03-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
@@ -750,21 +770,24 @@ events:
   start_date: '2024-03-09'
   end_date: '2024-03-10'
   status: confirmed
+  planned_main_track_feet: 190
   hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
-  layout_style: LEGO city with a running train
+  layout_style: Double-track rectangular loop
   notes: '[Library program guide](https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf) and [library Board report](https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)'
 - id: 2024-02-morton_arboretum
   venue: morton_arboretum
   start_date: '2024-02-24'
   end_date: '2024-02-25'
   status: confirmed
-  layout_style: Long double-track perimeter loop
+  planned_main_track_feet: 200
+  layout_style: Double-track rectangular loop
 - id: 2024-01-nicholas_conservatory
   venue: nicholas_conservatory_gardens
   start_date: '2024-01-27'
   end_date: '2024-01-28'
   status: confirmed
-  layout_style: Two compact track loops
+  planned_main_track_feet: 230
+  layout_style: Dual loops
 - id: 2023-12-brickworld_holiday_joy
   name: Brickworld Holiday Joy
   venue: brickworld_chicago
@@ -818,6 +841,7 @@ events:
   start_date: '2022-12-10'
   end_date: '2022-12-11'
   status: confirmed
+  layout_style: Dual loops
 - id: 2022-10-elk_grove_village
   venue: elk_grove_village_public_library
   start_date: '2022-10-22'
@@ -828,6 +852,7 @@ events:
   start_date: '2022-09-17'
   end_date: '2022-09-18'
   status: confirmed
+  layout_style: Dual loops
 - id: 2022-06-brickworld
   name: Brickworld
   venue: brickworld_chicago
@@ -847,7 +872,6 @@ events:
   status: confirmed
   track_feet: 200
   track_feet_approximate: true
-  layout_style: Cityscapes with running trains
   notes: '[Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)'
 - id: 2022-02-geneva
   venue: geneva_public_library
@@ -882,7 +906,6 @@ events:
   start_date: '2019-12-14'
   end_date: '2019-12-15'
   status: confirmed
-  layout_style: Winter scenes, cityscapes, and a train yard
   notes: '[Brick Model Railroader show report](https://brickmodelrailroader.com/index.php/2019/12/19/return-to-cantigny/)'
   pictures:
   - url: https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/
@@ -928,7 +951,6 @@ events:
   start_date: '2018-12-08'
   end_date: '2018-12-09'
   status: confirmed
-  layout_style: Train layout with yard
   notes: '[Brick Model Railroader show report](https://brickmodelrailroader.com/index.php/2018/12/14/2018-cantigny-park-christmas-train-show/)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2131325796932249&type=1&l=960cd3ab7a
@@ -979,7 +1001,6 @@ events:
   status: confirmed
   track_feet: 200
   track_feet_approximate: true
-  layout_style: Cityscapes with running trains
   notes: '[Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2049201865144643&type=1&l=3091eeebef
@@ -1332,7 +1353,7 @@ events:
   start_date: '2010-12-11'
   end_date: '2010-12-12'
   status: confirmed
-  layout_style: Two loops
+  layout_style: Dual loops
   notes: '[Daily Herald show coverage](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)'
 - id: 2010-10-lego_kidsfest
   venue: lego_kidsfest_chicago
@@ -1452,7 +1473,6 @@ events:
   start_date: '2002-06-27'
   end_date: '2002-06-29'
   status: confirmed
-  layout_style: Modular with a cog railway
   notes: '[Club report](https://news.lugnet.com/announce/?n=1675)'
   pictures:
   - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798

@@ -88,8 +88,11 @@ for updates to the catalog, photos, and authored show pages.
 ### Photos and show records
 
 - The archive has 134 past shows as of November 28, 2026. Eight have local photography.
-  Three have a documented exhibitor count, seven have a documented track length, and 29 have
-  a sourced layout style. Village and region are recorded for 133 shows and venue type for 129.
+  Three have a documented exhibitor count, seven have a reported track length, 23 have a
+  plan-derived main-track estimate, and 26 have a classified track layout. Track layout records
+  the main-route shape, while scenery and other display details stay on the show page. Three
+  estimates overlap a reported figure, so 27 archive rows have a track-length value. Village and region are
+  recorded for 133 shows and venue type for 129.
   The newly corrected Mount Prospect show illustrates how to reconcile a date and a layout
   description against its host records. [March 2024 Mount Prospect](../../../site_src/shows/2024-03-mount_prospect/index.md)
 - The local D&beta; archive already supplies the seven 2025&ndash;2026 photo sets, and the
@@ -110,6 +113,12 @@ for updates to the catalog, photos, and authored show pages.
   membership, exhibit dimensions, and module assignments are separate facts. Prefer an
   final drawing, installed description, or footage for a layout style. Record the basis beside the fact and
   leave unsupported fields empty.
+- Keep reported installed totals in `track_feet`. A separate `planned_main_track_feet` may record
+  a rounded route estimate from a selected drawing. Roger adds his own section directly to that
+  drawing rather than the online request form. Trace the complete main route at the labeled
+  scale, count bridge spans once per running route, leave out yards and sidings, and round to
+  10 feet using two 40-inch legs for a standard quarter-turn. It describes the plan, never the
+  installed display, and the archive gives reported totals priority.
 - Add a credited exhibit image, any recovered facts, and the source links to that show's page.
   Run the local content generator and show-page pytest from the maintenance guide. Check that
   the archive row and generated media links resolve in the built site.
@@ -121,6 +130,11 @@ its date and venue in the catalog and redraw the display footprint and rail rout
 [layout_template.svg](../../../devel/layout_template.svg). Embed `layout.svg` on the matching
 show page and check its render at desktop and phone widths. For older archives, request the
 highest letter for each show and the most recent copy of that revision.
+
+Where a drawing has a labeled scale, trace each distinct main-route centerline, include track
+over bridges once per route, and leave out secondary yards and sidings. Round the result before
+adding `planned_main_track_feet` and state it beside the display plan as an estimate. Keep the
+source PDF and measurement evidence in private storage.
 
 ### Booking minimum
 

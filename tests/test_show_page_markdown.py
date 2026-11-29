@@ -56,6 +56,18 @@ def test_individual_show_markdown(show: shows.Show) -> None:
 		value = show.data.get(field)
 		if value is not None:
 			assert any(str(value) in p.split() and re.search(unit, p) for p in paragraphs), f"Check {field}: {value}"
+	planned_track = show.data.get("planned_main_track_feet")
+	if planned_track is not None:
+		assert planned_track > 0 and planned_track % 10 == 0, (
+			"Round planned main-track estimates to a positive multiple of 10 feet"
+		)
+		display_plan = re.search(r"^## Display plan\s*$([\s\S]*?)(?=^## |\Z)", body, re.MULTILINE)
+		assert display_plan is not None, "Give the plan estimate a Display plan section"
+		assert re.search(
+			rf"\b(?:about|approximately)\s+{planned_track}\b[^\n]*(?:feet|foot|ft)\b",
+			display_plan.group(1),
+			re.IGNORECASE,
+		), f"State the planned main-track estimate in feet: {planned_track}"
 
 	links = {node.attrs["href"] for node in tree.walk() if node.type == "link"}
 	assert any(url.partition("#")[0] == "../visiting.md" for url in links), "Link to the visitor guide"

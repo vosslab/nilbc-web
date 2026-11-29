@@ -12,10 +12,6 @@ St. Charles, IL
 
 [Club report](https://news.lugnet.com/announce/?n=1675)
 
-## Display
-
-- Layout style: Modular with a cog railway
-
 The club report describes member modules, including a Swiss module with a working cog railway.
 
 ## Photos

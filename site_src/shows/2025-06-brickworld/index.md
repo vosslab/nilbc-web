@@ -12,7 +12,9 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 ## Display plan
 
-The final drawing shows a stepped open-center double-track loop.
+The final drawing shows a double-track rectangular loop around a stepped table arrangement.
+
+The main routes in the plan add up to about 220 feet of track.
 
 ![Two tracks follow a stepped table arrangement around a large open center, beside a separate bank of tables.](../../assets/images/shows/2025-06-brickworld/layout.svg){ width="720" height="403" loading="lazy" }
 

@@ -10,7 +10,9 @@ Mount Prospect
 
 ## Display plan
 
-The final drawing shows a u-shaped display with a rounded return.
+The final drawing shows a double-track rectangular loop around a U-shaped table arrangement.
+
+The main routes in the plan add up to about 230 feet of track.
 
 ![A tall hooked U-shaped display uses a rounded lower return to connect its long parallel runs.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="756" loading="lazy" }
 

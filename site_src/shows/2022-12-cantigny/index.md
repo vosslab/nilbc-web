@@ -21,4 +21,6 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 
 The [Chicago Tribune previewed the twentieth annual show](https://www.chicagotribune.com/2022/11/29/lego-train-show-returns-to-cantigny/) at Cantigny.
 
+The track layout used dual loops.
+
 [What to expect at a show](../visiting.md)

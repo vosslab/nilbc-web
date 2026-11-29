@@ -13,9 +13,14 @@ Palatine
 ## Display
 
 - Advertised track length: about 200 feet
-- Cityscapes with running trains
+
+Cityscapes and running trains filled the display.
 
 ## Display plan
+
+The final drawing shows a double-track rectangular loop around the display tables.
+
+The main routes in the plan add up to about 230 feet of track.
 
 ![A broad double-track loop follows the outside edges of the display tables.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="421" loading="lazy" }
 

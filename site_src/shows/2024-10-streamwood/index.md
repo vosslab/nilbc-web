@@ -13,9 +13,14 @@ Streamwood
 ## Display
 
 - Advertised track length: about 200 feet
-- Cityscapes with running trains
+
+Cityscapes and running trains filled the display.
 
 ## Display plan
+
+The final drawing shows a double-track rectangular loop around the table arrangement.
+
+The main routes in the plan add up to about 200 feet of track.
 
 ![A narrow U-shaped exhibit carries a double railway around an open middle, with a larger display block closing the top end.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="756" loading="lazy" }
 

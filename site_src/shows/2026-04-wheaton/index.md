@@ -44,7 +44,9 @@ breadcrumb_parent: shows/index.md
 
 ## Display plan
 
-The final drawing shows a curved run with a compact return.
+The plan is linear with end loops connected by a long, curved run.
+
+The main routes in the plan add up to about 160 feet of track.
 
 ![A curved run connects the rounded return tracks at opposite ends of the display.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="756" loading="lazy" }
 

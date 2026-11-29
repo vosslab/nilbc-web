@@ -66,7 +66,9 @@ breadcrumb_parent: shows/index.md
 
 ## Display plan
 
-The final drawing shows a rectangular double-track loop.
+The final drawing shows a double-track rectangular loop.
+
+The main routes in the plan add up to about 160 feet of track.
 
 ![A double-track loop runs around the rectangular display and crosses a narrow gap between tables.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="756" loading="lazy" }
 

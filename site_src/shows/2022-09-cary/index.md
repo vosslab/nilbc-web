@@ -8,6 +8,8 @@ breadcrumb_parent: shows/index.md
 
 Cary
 
+The track layout used dual loops.
+
 [Venue website](https://www.caryarealibrary.org/)
 
 [What to expect at a show](../visiting.md)

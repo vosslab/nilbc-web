@@ -12,7 +12,9 @@ breadcrumb_parent: shows/index.md
 
 ## Display plan
 
-The final drawing shows a long double-track perimeter loop.
+The final drawing shows a long double-track rectangular loop.
+
+The main routes in the plan add up to about 200 feet of track.
 
 ![Two parallel tracks loop around a long rectangular display with rounded corners.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="388" loading="lazy" }
 

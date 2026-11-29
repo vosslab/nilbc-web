@@ -60,7 +60,9 @@ breadcrumb_parent: shows/index.md
 
 ## Display plan
 
-The final drawing shows a double-track courtyard loop.
+The final drawing shows a double-track rectangular loop around a courtyard.
+
+The main routes in the plan add up to about 150 feet of track.
 
 ![A compact courtyard layout wraps two parallel railway loops around a central visitor space.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="756" loading="lazy" }
 

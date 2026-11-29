@@ -386,7 +386,7 @@ def _archive_html(shows: list[Show]) -> str:
 	headings = (
 		("date", "Date"), ("name", "Show"), ("village", "Village"),
 		("region", "Region"), ("type", "Venue type"),
-		("members", "Members exhibiting"), ("track", "Track length (ft)"), ("layout", "Layout style"),
+		("members", "Members exhibiting"), ("track", "Track length (ft)"), ("layout", "Track layout"),
 	)
 	today = _today()
 	rows = [_archive_row(show) for show in shows if show.end < today and is_confirmed(show)]
@@ -433,9 +433,15 @@ def _archive_row(show: Show) -> str:
 		venue_type.capitalize() if venue_type else None, show.data.get("members_exhibiting"),
 	)
 	track = show.data.get("track_feet")
+	planned_track = show.data.get("planned_main_track_feet")
 	if track is not None and show.data.get("track_feet_approximate"):
 		track_value = escape(str(track))
 		track_cell = f'<td data-sort-value="{track_value}">About {track_value}</td>'
+	elif track is not None:
+		track_cell = _archive_cell(track)
+	elif planned_track is not None:
+		track_value = escape(str(planned_track))
+		track_cell = f'<td data-sort-value="{track_value}">About {track_value} (plan)</td>'
 	else:
 		track_cell = _archive_cell(track)
 	date_key = show.start.strftime("%Y%m%d")

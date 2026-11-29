@@ -12,7 +12,9 @@ breadcrumb_parent: shows/index.md
 
 ## Display plan
 
-The final drawing shows a long straight run with a return at each end.
+The plan shows a loop with a linear extension.
+
+The main routes in the plan add up to about 300 feet of track.
 
 ![A loop on the left connects to a long run along the tables and a return at the far end.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="212" loading="lazy" }
 

@@ -14,7 +14,9 @@ Schaumburg, IL
 
 ## Display plan
 
-The final drawing shows a rounded rectangular double-track loop.
+The final drawing shows a rounded double-track rectangular loop.
+
+The main routes in the plan add up to about 250 feet of track.
 
 ![Two tracks form a rounded rectangular loop around the open center.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="756" loading="lazy" }
 

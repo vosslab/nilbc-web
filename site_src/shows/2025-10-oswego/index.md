@@ -42,7 +42,9 @@ Oswego
 
 ## Display plan
 
-The final drawing shows a double-track loop around an open center.
+The final drawing shows a double-track rectangular loop around an open center.
+
+The main routes in the plan add up to about 160 feet of track.
 
 ![A broad rectangular railway loops around a hollow central viewing space, with paired curves at each end.](../../assets/images/shows/2025-10-oswego/layout.svg){ width="720" height="489" loading="lazy" }
 

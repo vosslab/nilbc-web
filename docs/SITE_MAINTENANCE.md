@@ -111,6 +111,20 @@ estimate from the source. Past shows displays a dash for unrecorded statistics. 
 for one event page, or `host_links` with `label` and `url` for separate
 listings by day. Use `photos_url` and legacy `pictures` to link to public albums.
 
+Use `layout_style` for the track arrangement. The usual layout is `Double-track rectangular loop`.
+Use `Linear with end loops` for a Wheaton-style linear exhibit, `Loop with a linear extension` for
+an Aurora-style layout, and `Dual loops` for two distinct circuits. Two parallel tracks following
+one route remain a double-track loop. Draw layout names from the exact show's drawing, photos, or
+club recollection. Put scenery, yards, and room details in the individually authored show page.
+
+Use `planned_main_track_feet` only for an estimate from the latest verified Roger Snow drawing.
+Roger adds his route directly to that drawing, so derive the full route there rather than from the
+member request form. Measure each distinct main-route centerline at the drawing's labeled scale.
+Treat a standard quarter-turn as two 40-inch legs, count each continuous bridge span once per
+running track, leave out yards and sidings beyond the main route, and round the result to 10 feet.
+Keep the measurement evidence with the private drawings. A reported `track_feet` total takes
+precedence whenever both values exist.
+
 Each catalog entry declares `status: confirmed` or `status: tentative`. Keep the entry and its
 individual show page in step. The homepage treats a show as current through its final day
 in America/Chicago.
@@ -202,6 +216,8 @@ Draw the table footprints and main track with a short legend. Simplify each layo
 routes that carry trains around the display or between its sections. Label it **Display
 plan**, describe its shape and main routes in the image alt text, and link the SVG for zooming.
 Use an installed view or show report for any claim about how the show was set up.
+When a plan-based main-track estimate is available, state the rounded feet and Roger Snow drawing
+attribution beside the plan on the individual show page.
 
 ## Update coverage and terms
 

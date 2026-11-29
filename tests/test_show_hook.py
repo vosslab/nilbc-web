@@ -91,19 +91,31 @@ def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object
 
 def test_archive_keeps_distinct_venue_and_recorded_statistics_with_the_show(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
-	show = make_show(
-		"sample-show", "Sample show", "library", {"name": "Library", "city": "Exampleville"},
+	planned_show = make_show(
+		"planned-show", "Planned show", "library", {"name": "Library", "city": "Exampleville"},
 		date(2018, 11, 30), date(2018, 12, 2),
-		{"status": "confirmed", "track_feet": 180, "track_feet_approximate": True},
+		{"status": "confirmed", "planned_main_track_feet": 170},
+	)
+	reported_show = make_show(
+		"reported-show", "Reported show", "library", {"name": "Library", "city": "Exampleville"},
+		date(2018, 11, 30), date(2018, 12, 2),
+		{
+			"status": "confirmed", "track_feet": 180, "track_feet_approximate": True,
+			"planned_main_track_feet": 170,
+		},
 	)
 
-	archive = shows._archive_html([show])
+	archive = shows._archive_html([planned_show, reported_show])
 
 	assert '<time datetime="2018-11-30">2018, Nov 30\N{EN DASH}Dec 02</time>' in archive
 	assert '<span class="show-archive__venue">Library</span>' in archive
 	assert "<td>Exampleville</td>" in archive
 	assert "Track length (ft)" in archive
+	assert '<td data-sort-value="170">About 170 (plan)</td>' in archive
 	assert '<td data-sort-value="180">About 180</td>' in archive
+	reported_row = archive.partition("Reported show")[2].partition("</tr>")[0]
+	assert "About 180" in reported_row
+	assert "170" not in reported_row
 
 
 def test_tentative_shows_stay_out_of_confirmed_public_views(monkeypatch: object) -> None:

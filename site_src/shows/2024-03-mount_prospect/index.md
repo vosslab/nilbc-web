@@ -23,6 +23,10 @@ more than 1,860 people visited over the weekend.
 
 ## Display plan
 
+The final drawing shows a double-track rectangular loop around a wide display.
+
+The main routes in the plan add up to about 190 feet of track.
+
 ![Two tracks loop around the edges of a wide rectangular display.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="381" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2024-03-mount_prospect/layout.svg).

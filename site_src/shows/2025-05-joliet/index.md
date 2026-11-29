@@ -12,7 +12,9 @@ Joliet
 
 ## Display plan
 
-The final drawing shows a double-track perimeter loop.
+The final drawing shows a double-track rectangular loop around an open center.
+
+The main routes in the plan add up to about 150 feet of track.
 
 ![Two tracks loop around display tables on four sides of an open center.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="711" loading="lazy" }
 

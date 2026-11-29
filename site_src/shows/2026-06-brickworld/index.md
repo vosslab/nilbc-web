@@ -12,7 +12,9 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 ## Display plan
 
-The final drawing shows a wide U-shaped display with a perimeter route.
+The final drawing shows a double-track rectangular loop around a wide U-shaped table arrangement.
+
+The main routes in the plan add up to about 240 feet of track.
 
 ![A broad U-shaped display frames a large open center, with a continuous route around its outer perimeter.](../../assets/images/shows/2026-06-brickworld/layout.svg){ width="720" height="353" loading="lazy" }
 

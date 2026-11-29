@@ -12,7 +12,9 @@ breadcrumb_parent: shows/index.md
 
 ## Display plan
 
-The final drawing shows a two compact track loops.
+The final drawing shows dual loops.
+
+The main routes in the plan add up to about 230 feet of track.
 
 ![Two compact table arrangements each carry a rounded track loop.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="352" loading="lazy" }
 

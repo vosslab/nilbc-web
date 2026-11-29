@@ -90,6 +90,12 @@ region, members exhibiting, track feet, and layout style. Add a value only when 
 supports that exact show. Store its citation with the record or detail page and leave unverified
 fields empty.
 
+Keep a reported installed total in `track_feet`. When a selected drawing has a labeled scale,
+store its rounded main-route estimate separately as `planned_main_track_feet`. It measures each
+distinct centerline, includes bridge track once, and leaves out secondary yards and sidings. The
+archive labels the estimate as plan-based and gives a reported total priority. Keep the drawing
+and measurement evidence private.
+
 Complete this milestone when all facts supported by the available source inventory are applied.
 The sortable archive and its individual show pages must render the same sourced values. The catalog
 checks and archive browser test provide the regression path. Unverified fields remain empty.
@@ -116,6 +122,10 @@ Redraw the eligible layout as a concise SVG using the existing template and show
 Show the table footprints, main track, and a short legend. Keep source PDFs
 private. Render the SVG in the site at desktop and phone widths, and compare it against the
 retained drawing before publishing.
+
+Where the drawing has a labeled scale, derive a rounded planned main-track length from the same
+main routes shown in the SVG. State the estimate as plan-based beside the display plan and retain
+its private measurement record with the selected drawing.
 
 Complete a diagram when it loads on the matching show page and matches the selected drawing.
 Record any geometry the source leaves unclear. The diagrams can ship independently.

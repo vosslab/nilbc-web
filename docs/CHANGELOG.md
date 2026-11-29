@@ -26,6 +26,9 @@
 ### Behavior or Interface Changes
 
 - Simplify display plans to the table footprints and main track.
+- Use a small, track-focused vocabulary for layout styles, led by `Double-track rectangular loop`.
+- Add rounded main-track estimates from final Roger Snow drawings, including bridge track once,
+  while retaining reported installed totals as the archive's preferred figure.
 - Correct the March 2024 Mount Prospect dates and add documented venues and layout styles to
   the past-show archive, including styles from the final display plans.
 - Use shorter month-based IDs for show pages and photos, and list both 2003 Day Out with
