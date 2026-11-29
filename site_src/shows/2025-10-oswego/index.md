@@ -34,9 +34,13 @@ The main routes in the plan add up to about 160 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two main railway routes circle a broad open center framed by stepped display tables.](../../assets/images/shows/2025-10-oswego/layout.svg){ width="720" height="477" loading="lazy" }](../../assets/images/shows/2025-10-oswego/layout.svg)
+[![Two main railway routes circle a broad open center framed by stepped display tables.](../../assets/images/shows/2025-10-oswego/layout.svg){ width="720" height="426" loading="lazy" }](../../assets/images/shows/2025-10-oswego/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-10-oswego/layout.svg). Builder areas: Mark, Celeste, Tyler, Anna, Susan, Stash, Derek, Jason.
+### Members on the display plan
+
+Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
+
+<!-- Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-10-oswego/layout.svg). Builder areas: Mark, Celeste, Tyler, Anna, Susan, Stash, Derek, Jason. -->
 
 <!-- END GENERATED: show-layout -->
 

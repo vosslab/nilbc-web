@@ -15,6 +15,9 @@ import show_layouts.support
 import show_layouts.track
 
 
+LABEL_SIZE_PX = 15
+
+
 @dataclasses.dataclass(frozen=True)
 class RenderedLayout:
 	"""The standalone SVG and its intrinsic display size."""
@@ -260,6 +263,39 @@ def _label_svg(label: object, index: int) -> str:
 	)
 
 
+def _clockwise(point: show_layouts.model.Point) -> show_layouts.model.Point:
+	x, y = point
+	return -y, x
+
+
+def _crop_view(
+	bounds: tuple[float, float, float, float],
+	labels: tuple[show_layouts.model.Label, ...],
+	width: int,
+) -> tuple[float, float, float, float, float]:
+	"""Frame the oriented artwork, upright names, and a single legend row in studs."""
+	left, top, right, bottom = bounds
+	for label in labels:
+		for x, y in (label.at, label.leader or label.at):
+			left, top = min(left, x), min(top, y)
+			right, bottom = max(right, x), max(bottom, y)
+	unit = max(right - left, bottom - top) / width
+	font_size = LABEL_SIZE_PX * unit
+	for label in labels:
+		x, y = label.at
+		# Allow a full em per letter plus the halo around centered, editable text.
+		half_width = font_size * (len(label.first_name) / 2 + 0.125)
+		left, right = min(left, x - half_width), max(right, x + half_width)
+		top, bottom = min(top, y - 1.15 * font_size), max(bottom, y + 0.4 * font_size)
+	# Leave room for table strokes and the two-stud bridge shadow at any scale.
+	padding = 8 * unit + 2
+	left, top = left - padding, top - padding
+	right, bottom = right + padding, bottom + padding + 23 * unit
+	# A near-square layout can gain more height from its legend than from its tables.
+	extra_width = max(0, (bottom - top) + unit - (right - left))
+	return left - extra_width / 2, top, right + extra_width / 2, bottom, unit
+
+
 def render_svg(
 	layout: show_layouts.model.Layout,
 	assets: show_layouts.track.PlannerAssets,
@@ -285,20 +321,20 @@ def render_svg(
 		raise ValueError("\n".join([layout.title, *details]))
 	polygons = [_polygon(_value(table, "points", table)) for table in tables]
 	polygons.extend(list(bridge.deck) for bridge in layout.bridges)
-	for label in _value(layout, "labels", []):
-		polygons.append([_point(_value(label, "at"))])
 	left, top, right, bottom = _bounds(polygons)
-	# Keep editable names clear of the edge at the eventual 720px presentation size.
-	margin = max(96.0, plate_size * 2)
-	footer_band = max(48.0, plate_size * 1.5)
-	left -= margin
-	top -= margin
-	right += margin
-	bottom += margin + footer_band
-	content_width = max(right - left, 1)
-	content_height = max(bottom - top, 1)
+	map_labels = layout.labels
+	transform = ""
+	if bottom - top > right - left:
+		transform = ' transform="rotate(90)"'
+		left, top, right, bottom = -bottom, left, -top, right
+		map_labels = tuple(dataclasses.replace(
+			label, at=_clockwise(label.at), leader=_clockwise(label.leader) if label.leader else None,
+		) for label in map_labels)
 	width = 720
-	height = max(300, round(width * content_height / content_width))
+	left, top, right, bottom, unit = _crop_view((left, top, right, bottom), map_labels, width)
+	content_width = right - left
+	content_height = bottom - top
+	height = max(1, round(width * content_height / content_width))
 	title = html.escape(str(_value(layout, "title")))
 	description = html.escape(str(_value(layout, "description")))
 	revision = html.escape(str(_value(layout, "revision")))
@@ -310,27 +346,22 @@ def render_svg(
 		_bridge_svg(bridge, route_items, assets, index)
 		for index, bridge in enumerate(layout.bridges, start=1)
 	)
-	labels = "".join(_label_svg(label, index) for index, label in enumerate(_value(layout, "labels", []), start=1))
+	labels = "".join(_label_svg(label, index) for index, label in enumerate(map_labels, start=1))
 	definitions = _definitions(assets)
-	label_size = 15 * content_width / width
-	revision_size = 10 * content_width / width
-	legend_size = 13 * content_width / width
-	key_size = 12 * content_width / width
-	footer_y = bottom - footer_band / 2
+	label_size = LABEL_SIZE_PX * unit
+	legend_width = 222 if layout.bridges else 150
+	legend_x = (left + right - legend_width * unit) / 2
+	legend_y = bottom - 9 * unit
 	legend_parts = [
-		f'<rect class="legend-table-key" x="{_number(right - 355 * content_width / width)}" '
-		f'y="{_number(footer_y - key_size)}" width="{_number(key_size)}" height="{_number(key_size)}" rx="2"/>',
-		f'<text x="{_number(right - 337 * content_width / width)}" y="{_number(footer_y)}">Tables</text>',
-		f'<path class="legend-track-key" '
-		f'd="M {_number(right - 255 * content_width / width)} {_number(footer_y - key_size / 2)} '
-		f'H {_number(right - 231 * content_width / width)}"/>',
-		f'<text x="{_number(right - 223 * content_width / width)}" y="{_number(footer_y)}">Mainline</text>',
+		'<rect class="legend-table-key" y="-10" width="12" height="12" rx="2"/>',
+		'<text x="18">Tables</text>',
+		'<path class="legend-track-key" d="M 75 -4 h 20"/>',
+		'<text x="101">Mainline</text>',
 	]
 	if layout.bridges:
 		legend_parts.extend((
-			f'<rect class="legend-bridge-key" x="{_number(right - 125 * content_width / width)}" '
-			f'y="{_number(footer_y - key_size)}" width="{_number(key_size)}" height="{_number(key_size)}" rx="2"/>',
-			f'<text x="{_number(right - 107 * content_width / width)}" y="{_number(footer_y)}">Bridge</text>',
+			'<rect class="legend-bridge-key" x="167" y="-10" width="12" height="12" rx="2"/>',
+			'<text x="185">Bridge</text>',
 		))
 	legend = "".join(legend_parts)
 	style = f"""
@@ -360,14 +391,10 @@ def render_svg(
 	stroke-width: {_number(label_size / 4)}; stroke-linejoin: round;
 }}
 .label-leader {{ fill: none; stroke: #40513b; stroke-width: .65; }}
-.revision {{ fill: #44523f;
-	font: 600 {_number(revision_size)}px 'Atkinson Hyperlegible Next', system-ui, sans-serif;
-	letter-spacing: .08em; text-transform: uppercase;
-}}
-.legend {{ fill: #344433; font: 600 {_number(legend_size)}px 'Atkinson Hyperlegible Next', system-ui, sans-serif; }}
-.legend-table-key {{ fill: #b8c7ad; stroke: #42543e; stroke-width: {_number(key_size / 8)}; }}
-.legend-track-key {{ fill: none; stroke: #1d2825; stroke-width: {_number(key_size / 3)}; stroke-linecap: round; }}
-.legend-bridge-key {{ fill: #754e2d; stroke: #3c2718; stroke-width: {_number(key_size / 8)}; }}
+.legend {{ fill: #344433; font: 600 13px 'Atkinson Hyperlegible Next', system-ui, sans-serif; }}
+.legend-table-key {{ fill: #b8c7ad; stroke: #42543e; stroke-width: 1.5; }}
+.legend-track-key {{ fill: none; stroke: #1d2825; stroke-width: 4; stroke-linecap: round; }}
+.legend-bridge-key {{ fill: #754e2d; stroke: #3c2718; stroke-width: 1.5; }}
 """.strip()
 	svg = (
 		'<?xml version="1.0" encoding="UTF-8"?>'
@@ -376,16 +403,16 @@ def render_svg(
 		'role="img" aria-labelledby="layout-title layout-description">'
 		f'<title id="layout-title">{title}</title>'
 		f'<desc id="layout-description">{description}</desc>'
+		f"<metadata>Based on Roger Snow's final drawing (revision {revision}).</metadata>"
 		f'<style>{style}</style><defs>{definitions}</defs>'
 		f'<rect class="canvas" x="{_number(left)}" y="{_number(top)}" width="{_number(content_width)}" '
 		f'height="{_number(content_height)}" rx="8"/>'
-		f'<g id="display-tables">{table_svg}</g>'
+		f'<g{transform}><g id="display-tables">{table_svg}</g>'
 		f'<g id="under-track" class="planner-track">{all_track}</g>'
-		f'<g id="bridges" class="planner-track">{bridges}</g>'
+		f'<g id="bridges" class="planner-track">{bridges}</g></g>'
 		f'<g id="builder-labels">{labels}</g>'
-		f'<text class="revision" x="{_number(left + 10)}" y="{_number(bottom - 10)}">'
-		f'Display plan - Roger Snow revision {revision}</text>'
-		f'<g id="legend" class="legend" aria-label="Map legend">{legend}</g>'
+		f'<g id="legend" class="legend" aria-label="Map legend" '
+		f'transform="translate({_number(legend_x)} {_number(legend_y)}) scale({_number(unit)})">{legend}</g>'
 		'</svg>'
 	)
 	return RenderedLayout(svg, width, height)

@@ -34,9 +34,13 @@ The main routes in the plan add up to about 140 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two railway routes follow the perimeter of a tall display with narrow spans at the bottom and right.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="1331" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
+[![Two railway routes follow the display perimeter, crossing narrow spans between table sections.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="372" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2025-11-tinley_park/layout.svg). Builder areas: Mark, Kerry, Susan, Scott.
+### Members on the display plan
+
+Kerry, Mark, Scott, Susan.
+
+<!-- Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2025-11-tinley_park/layout.svg). Builder areas: Mark, Kerry, Susan, Scott. -->
 
 <!-- END GENERATED: show-layout -->
 

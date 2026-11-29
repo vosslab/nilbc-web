@@ -34,9 +34,13 @@ The main routes in the plan add up to about 240 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two mainlines circle a wide open center and cross short bridges on the right and lower left.](../../assets/images/shows/2026-06-brickworld/layout.svg){ width="720" height="324" loading="lazy" }](../../assets/images/shows/2026-06-brickworld/layout.svg)
+[![Two mainlines circle a wide open center and cross short bridges on the right and lower left.](../../assets/images/shows/2026-06-brickworld/layout.svg){ width="720" height="298" loading="lazy" }](../../assets/images/shows/2026-06-brickworld/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-06-brickworld/layout.svg). Builder areas: Anna, Jason, Kerry, Kerry, Celeste, Leslie, Derek, Matt, Matt, Stash, Susan, Steve, Jim, Neil.
+### Members on the display plan
+
+Anna, Celeste, Derek, Jason, Jim, Kerry, Leslie, Matt, Neil, Stash, Steve, Susan.
+
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-06-brickworld/layout.svg). Builder areas: Anna, Jason, Kerry, Kerry, Celeste, Leslie, Derek, Matt, Matt, Stash, Susan, Steve, Jim, Neil. -->
 
 <!-- END GENERATED: show-layout -->
 

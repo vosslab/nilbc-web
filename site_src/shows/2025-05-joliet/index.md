@@ -76,9 +76,13 @@ The main routes in the plan add up to about 150 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around an open center, crossing short spans on the west and south sides.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="711" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
+[![Two tracks loop around an open center, crossing short spans on the west and south sides.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="706" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-05-joliet/layout.svg). Builder areas: Neil, Susan, Roger, Mark, Mark, Jason, Anna, Matt, Derek, Steve.
+### Members on the display plan
+
+Anna, Derek, Jason, Mark, Matt, Neil, Roger, Steve, Susan.
+
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-05-joliet/layout.svg). Builder areas: Neil, Susan, Roger, Mark, Mark, Jason, Anna, Matt, Derek, Steve. -->
 
 <!-- END GENERATED: show-layout -->
 

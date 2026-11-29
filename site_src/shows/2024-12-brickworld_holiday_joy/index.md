@@ -36,9 +36,13 @@ The main routes in the plan add up to about 250 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Double-track routes run around the NILTC and Matrix LUG displays. Short spans carry each route across gaps between display panels.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="472" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
+[![Double-track routes run around the NILTC and Matrix LUG displays. Short spans carry each route across gaps between display panels.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="460" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Lisa, Steve, Jason, Anna, Neil, Eric, Mark, Scott, Kevin, Mike, Matt, Roger.
+### Members on the display plan
+
+Anna, Eric, Jason, Kevin, Lisa, Mark, Matt, Mike, Neil, Roger, Scott, Steve.
+
+<!-- Simplified from Roger Snow's final drawing (revision F). [Open full-size plan](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg). Builder areas: Lisa, Steve, Jason, Anna, Neil, Eric, Mark, Scott, Kevin, Mike, Matt, Roger. -->
 
 <!-- END GENERATED: show-layout -->
 

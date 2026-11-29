@@ -34,9 +34,13 @@ The main routes in the plan add up to about 160 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![A long curved display runs from a compact rounded return at the lower left to a broad return at the upper right.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="859" loading="lazy" }](../../assets/images/shows/2026-04-wheaton/layout.svg)
+[![A long curved display connects a compact rounded return with a broad rounded return.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="632" loading="lazy" }](../../assets/images/shows/2026-04-wheaton/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg). Builder areas: Jason, Neil, Anna, Matt, Mark, Roger.
+### Members on the display plan
+
+Anna, Jason, Mark, Matt, Neil, Roger.
+
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg). Builder areas: Jason, Neil, Anna, Matt, Mark, Roger. -->
 
 <!-- END GENERATED: show-layout -->
 

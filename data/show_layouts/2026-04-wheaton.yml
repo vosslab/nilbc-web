@@ -1,5 +1,5 @@
 title: Wheaton Public Library display plan, April 2026
-description: A long curved display runs from a compact rounded return at the lower left to a broad return at the upper right.
+description: A long curved display connects a compact rounded return with a broad rounded return.
 revision: A
 schematic: true
 tables:
@@ -199,8 +199,8 @@ routes:
       - [388.6, 1499.9]
 labels:
   - {first_name: Jason, at: [640, 731]}
-  - {first_name: Neil, at: [773, 470]}
-  - {first_name: Anna, at: [684, 547]}
+  - {first_name: Neil, at: [797, 494], leader: [752, 455]}
+  - {first_name: Anna, at: [708, 577], leader: [667, 550]}
   - {first_name: Matt, at: [970, 344]}
   - {first_name: Mark, at: [1144, 286]}
   - {first_name: Roger, at: [582, 1694]}

@@ -38,6 +38,10 @@
 
 ### Behavior or Interface Changes
 
+- Turn portrait display plans clockwise for landscape viewing. Crop each SVG around the layout,
+  upright builder names, and legend.
+- List members named on each display plan alphabetically, once per first name. Keep the drawing
+  revision and original area list in a page comment and the drawing credit in SVG metadata.
 - Put credited build photos first on Builder profiles and keep the original posts and photo links.
 - Replace the fixed homepage photo with a weekly spotlight from the public show archive.
 - Include the Morton Arboretum in ZIP search and show membership requirements in nearby results.

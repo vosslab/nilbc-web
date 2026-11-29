@@ -34,9 +34,13 @@ The main routes in the plan add up to about 220 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two main tracks loop around a broad open center, with a separate row of display tables to the west.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="325" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
+[![Two main tracks loop around a broad open center, with a separate row of display tables to the west.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="297" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-09-barrington/layout.svg). Builder areas: Roger, Eric, Kerry, Jason, Anna, Roger, Mark, Mark, Matt, Neil, Rob, Derek, Adam, Adam.
+### Members on the display plan
+
+Adam, Anna, Derek, Eric, Jason, Kerry, Mark, Matt, Neil, Rob, Roger.
+
+<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-09-barrington/layout.svg). Builder areas: Roger, Eric, Kerry, Jason, Anna, Roger, Mark, Mark, Matt, Neil, Rob, Derek, Adam, Adam. -->
 
 <!-- END GENERATED: show-layout -->
 

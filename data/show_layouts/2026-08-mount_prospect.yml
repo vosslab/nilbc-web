@@ -1,5 +1,5 @@
 title: Mount Prospect Public Library display plan, August 2026
-description: Two mainlines circle the tall display and cross short bridges on the right and lower left.
+description: Two mainlines circle the display and cross short bridges between table sections.
 revision: A
 tables:
   - [0, 32, 128, 192]
@@ -114,7 +114,7 @@ bridges:
 labels:
   - {first_name: Mark, at: [114, 174]}
   - {first_name: Mark, at: [73, 339]}
-  - {first_name: Celeste, at: [285, -14]}
+  - {first_name: Celeste, at: [285, -55], leader: [285, 3]}
   - {first_name: Steve, at: [103, 493]}
   - {first_name: Derek, at: [76, 650]}
   - {first_name: Kerry, at: [74, 892]}

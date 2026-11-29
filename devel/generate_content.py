@@ -2,6 +2,7 @@
 """Regenerate tracked collection content from the club's YAML catalogs."""
 
 import argparse
+import html
 import pathlib
 import subprocess
 import sys
@@ -22,16 +23,19 @@ def replace_region(markdown: str, name: str, content: str) -> str:
 def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
 	"""Return the public embed for one generated display plan."""
 	labels = getattr(layout, "labels", ())
-	names = ", ".join(getattr(label, "first_name") for label in labels)
+	names = [label.first_name for label in labels]
 	description = getattr(layout, "description")
-	revision = getattr(layout, "revision")
+	revision = html.escape(getattr(layout, "revision"), quote=False)
 	width = getattr(rendered, "width")
 	height = getattr(rendered, "height")
 	path = f"../../assets/images/shows/{show_id}/layout.svg"
-	caption = f"Simplified from Roger Snow's final drawing (revision {revision}). [Open full-size plan]({path})."
+	image = f"[![{description}]({path}){{ width=\"{width}\" height=\"{height}\" loading=\"lazy\" }}]({path})"
+	note = f"Simplified from Roger Snow's final drawing (revision {revision}). [Open full-size plan]({path})."
 	if names:
-		caption += f" Builder areas: {names}."
-	return f"[![{description}]({path}){{ width=\"{width}\" height=\"{height}\" loading=\"lazy\" }}]({path})\n\n{caption}"
+		note += f" Builder areas: {', '.join(names)}."
+		members = ", ".join(sorted(set(names), key=str.casefold))
+		image += f"\n\n### Members on the display plan\n\n{members}."
+	return f"{image}\n\n<!-- {note} -->"
 
 
 def show_layout_outputs(

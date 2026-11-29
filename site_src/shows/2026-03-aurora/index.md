@@ -34,9 +34,13 @@ The main routes in the plan add up to about 300 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two routes circle the left-hand display. The outer route follows a long row of modules to the far return.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="300" loading="lazy" }](../../assets/images/shows/2026-03-aurora/layout.svg)
+[![Two routes circle the left-hand display. The outer route follows a long row of modules to the far return.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="130" loading="lazy" }](../../assets/images/shows/2026-03-aurora/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-03-aurora/layout.svg). Builder areas: Jason, Anna, Tyler, Roger, Michael, Neil, Susan, Matt, Derek, Scott.
+### Members on the display plan
+
+Anna, Derek, Jason, Matt, Michael, Neil, Roger, Scott, Susan, Tyler.
+
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-03-aurora/layout.svg). Builder areas: Jason, Anna, Tyler, Roger, Michael, Neil, Susan, Matt, Derek, Scott. -->
 
 <!-- END GENERATED: show-layout -->
 

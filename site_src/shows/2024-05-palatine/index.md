@@ -40,9 +40,13 @@ The main routes in the plan add up to about 230 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks follow the outside of a broad, courtyard-like display.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="439" loading="lazy" }](../../assets/images/shows/2024-05-palatine/layout.svg)
+[![Two tracks follow the outside of a broad, courtyard-like display.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="416" loading="lazy" }](../../assets/images/shows/2024-05-palatine/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-05-palatine/layout.svg). Builder areas: Roger, Steve, DT, Stash, Kerry, Derek, Jason, Neil, Anna, Michael, Mark.
+### Members on the display plan
+
+Anna, Derek, DT, Jason, Kerry, Mark, Michael, Neil, Roger, Stash, Steve.
+
+<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-05-palatine/layout.svg). Builder areas: Roger, Steve, DT, Stash, Kerry, Derek, Jason, Neil, Anna, Michael, Mark. -->
 
 <!-- END GENERATED: show-layout -->
 

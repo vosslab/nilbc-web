@@ -34,9 +34,13 @@ The main routes in the plan add up to about 200 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks follow the display perimeter around a large open center.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="392" loading="lazy" }](../../assets/images/shows/2024-02-morton_arboretum/layout.svg)
+[![Two tracks follow the display perimeter around a large open center.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="360" loading="lazy" }](../../assets/images/shows/2024-02-morton_arboretum/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2024-02-morton_arboretum/layout.svg). Builder areas: Roger, Andrew, Derek, Neil, Michael.
+### Members on the display plan
+
+Andrew, Derek, Michael, Neil, Roger.
+
+<!-- Simplified from Roger Snow's final drawing (revision E). [Open full-size plan](../../assets/images/shows/2024-02-morton_arboretum/layout.svg). Builder areas: Roger, Andrew, Derek, Neil, Michael. -->
 
 <!-- END GENERATED: show-layout -->
 

@@ -151,6 +151,26 @@ def test_svg_accepts_track_across_touching_tables(tmp_path: pathlib.Path) -> Non
 	assert '<use href="#planner-lego-rc-s16"' in render_svg(layout, ASSETS).svg
 
 
+def test_tall_display_rotates_with_its_labels_and_crops_to_the_long_layout(tmp_path: pathlib.Path) -> None:
+	layout = load_layout(_layout_file(tmp_path, _yaml(
+		"title: Narrow display", "description: Track runs between the two ends of the table.",
+		"revision: A", "tables: [[32, -64, 32, 480]]",
+		"routes: [{id: mainline, points: [[48, -48], [48, 404]]}]",
+		"labels: [{first_name: Alex, at: [80, -64], leader: [64, -48]}]",
+	)))
+	plan = render_svg(layout, ASSETS)
+	root = element_tree.fromstring(plan.svg)  # nosec B314
+	assert plan.height < plan.width / 3
+	footprint = root.find(".//{*}g[@id='display-tables']/..")
+	assert footprint.get("transform") == "rotate(90)"
+	label = root.find(".//{*}g[@class='builder-label']")
+	text = label.find("{*}text")
+	assert (float(text.get("x")), float(text.get("y"))) == (64, 80)
+	left, top, width, height = map(float, root.get("viewBox").split())
+	assert left < -416 < 64 < left + width
+	assert top < 32 < 80 < top + height
+
+
 def test_svg_accepts_a_bridge_between_arms_of_one_table(tmp_path: pathlib.Path) -> None:
 	layout = load_layout(_layout_file(tmp_path, _yaml(
 		"title: Notch bridge", "description: A deck spanning the arms of a U-shaped table",

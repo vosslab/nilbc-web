@@ -34,9 +34,13 @@ The main routes in the plan add up to about 170 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![A double-track loop follows the measured display tables. A short bridge connects Roger's and Celeste's tables.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="776" loading="lazy" }](../../assets/images/shows/2026-10-northbrook/layout.svg)
+[![A double-track loop follows the measured display tables. A short bridge connects Roger's and Celeste's tables.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="716" loading="lazy" }](../../assets/images/shows/2026-10-northbrook/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-10-northbrook/layout.svg). Builder areas: Mark, Mark, Eric, Susan, Steve, Kerry, Roger, Stash, Anna, Neil, Celeste.
+### Members on the display plan
+
+Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
+
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-10-northbrook/layout.svg). Builder areas: Mark, Mark, Eric, Susan, Steve, Kerry, Roger, Stash, Anna, Neil, Celeste. -->
 
 <!-- END GENERATED: show-layout -->
 

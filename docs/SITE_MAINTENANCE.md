@@ -368,6 +368,9 @@ lists the centerline points that follow the preceding segment. `labels` accept o
 names plus an anchor and optional leader endpoint. A bridge names the route IDs it carries and a
 rectangle or polygon `deck`.
 
+The generator rotates a taller plan clockwise so its longest dimension is horizontal. Write the
+public description without screen directions such as left, right, upper, or lower.
+
 Run the Python 3.12 generator after adding or changing a source:
 
 ```sh
@@ -376,6 +379,9 @@ source source_me.sh && python3 devel/generate_content.py --check
 ```
 
 The first command writes the SVG and the marked `show-layout` region in the matching show page.
+The diagram links to the full-size SVG. The page lists the first names on the plan alphabetically,
+once per name. The Markdown comment preserves the drawing credit, revision, and original area
+labels. The SVG also carries the credit in its metadata.
 The second reports every stale generated layout and collection file. Add the marker pair to a new
 show page before generation:
 

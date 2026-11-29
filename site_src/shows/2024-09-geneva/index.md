@@ -71,8 +71,12 @@ The main routes in the plan add up to about 190 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around the display tables, with a short bridge across the northwest gap.](../../assets/images/shows/2024-09-geneva/layout.svg){ width="720" height="435" loading="lazy" }](../../assets/images/shows/2024-09-geneva/layout.svg)
+[![Two tracks loop around the display tables, with a short bridge across the northwest gap.](../../assets/images/shows/2024-09-geneva/layout.svg){ width="720" height="389" loading="lazy" }](../../assets/images/shows/2024-09-geneva/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-09-geneva/layout.svg). Builder areas: Roger, Eric, Stash, Kerry, Steve, Mark, Matt, Anna, Lisa, Michael, Joel, Derek, Jason.
+### Members on the display plan
+
+Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, Steve.
+
+<!-- Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-09-geneva/layout.svg). Builder areas: Roger, Eric, Stash, Kerry, Steve, Mark, Matt, Anna, Lisa, Michael, Joel, Derek, Jason. -->
 
 <!-- END GENERATED: show-layout -->

@@ -80,9 +80,13 @@ The main routes in the plan add up to about 200 feet of track.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around an open center, with short bridges spanning gaps on the north and east sides.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="465" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
+[![Two tracks loop around an open center, with short bridges spanning gaps on the north and east sides.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="418" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
 
-Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-10-streamwood/layout.svg). Builder areas: Roger, Derek, Matt, Neil, Stash, Kerry, Michael, Jason, Mark, Joel, Steve, DT, Mark.
+### Members on the display plan
+
+Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
+
+<!-- Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-10-streamwood/layout.svg). Builder areas: Roger, Derek, Matt, Neil, Stash, Kerry, Michael, Jason, Mark, Joel, Steve, DT, Mark. -->
 
 <!-- END GENERATED: show-layout -->
 
