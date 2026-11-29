@@ -64,7 +64,7 @@ def test_individual_show_markdown(show: shows.Show) -> None:
 
 	paragraphs = [prose(node) for node in tree.walk() if node.type in {"paragraph", "heading"}]
 	layout_style = show.data.get("layout_style")
-	if layout_style:
+	if layout_style and "<!-- BEGIN GENERATED: show-layout -->" not in body:
 		assert f" {words(layout_style)} " in " " + " ".join(paragraphs) + " "
 	for field, unit in {
 		"members_exhibiting": r"\b(members?|exhibitors?|builders?)\b",
@@ -78,11 +78,12 @@ def test_individual_show_markdown(show: shows.Show) -> None:
 		assert planned_track > 0 and planned_track % 10 == 0, (
 			"Round planned main-track estimates to a positive multiple of 10 feet"
 		)
-		display_plan = re.search(r"^## Display plan\s*$([\s\S]*?)(?=^## |\Z)", body, re.MULTILINE)
-		assert display_plan is not None, "Give the plan estimate a Display plan section"
+		layout_section = re.search(r"^## [^\n]+ \{#display-plan\}\n([\s\S]*?)(?=^## |\Z)", body, re.MULTILINE)
+		assert layout_section is not None, "Keep the existing link to the show layout working"
+		assert f"assets/images/shows/{show.id}/layout.svg" in layout_section.group(1)
 		assert re.search(
 			rf"\b(?:about|approximately)\s+{planned_track}\b[^\n]*(?:feet|foot|ft)\b",
-			display_plan.group(1),
+			layout_section.group(1),
 			re.IGNORECASE,
 		), f"State the planned main-track estimate in feet: {planned_track}"
 

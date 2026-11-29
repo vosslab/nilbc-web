@@ -34,7 +34,7 @@ described the model of Cantigny's visitor center and a bright blue Rickenbacker 
 
 ## Display
 
-- Members exhibiting: 18
+A total of 18 club members brought builds to Cantigny.
 
 ## External links
 

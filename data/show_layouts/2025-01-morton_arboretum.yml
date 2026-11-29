@@ -1,5 +1,5 @@
-title: Morton Arboretum display plan, January 2025
-description: A double-track route rounds the display, crossing a short span on the north side. A separate table bank sits to the west.
+title: Morton Arboretum show layout, January 2025
+description: Two tracks circle the main display and cross a short bridge. A separate island of tables includes Castle Collab.
 revision: D
 tables:
   - [0, 0, 187.5, 125]
@@ -28,6 +28,35 @@ tables:
   - [1000, 40, 122.5, 187.5]
   - [1122.5, 40, 125, 95]
   - [1247.5, 40, 125, 95]
+displays:
+  - member: adam
+    areas: [[0, 46.875, 187.5, 281.25]]
+  - member: kerry
+    areas: [[0, 375, 187.5, 93.75]]
+  - member: michael
+    areas: [[0, 0, 187.5, 46.875]]
+  - member: jason
+    areas: [[470, 40, 187.5, 125]]
+  - member: jim
+    areas: [[470, 165, 187.5, 125]]
+  - member: neil
+    areas: [[470, 290, 187.5, 125], [470, 415, 187.5, 152.5]]
+  - member: roger
+    areas: [[657.5, 460, 187.5, 125], [0, 468.75, 187.5, 181.25]]
+  - member: lisa
+    areas: [[845, 442.5, 245, 125]]
+  - member: derek
+    areas: [[1090, 442.5, 95, 125], [0, 328.125, 187.5, 46.875]]
+  - member: mark
+    areas: [[1185, 412.5, 312.5, 187.5], [1372.5, 227.5, 125, 185]]
+  - member: anna
+    areas: [[1372.5, 40, 125, 187.5]]
+  - member: matt
+    areas: [[1122.5, 40, 250, 95]]
+  - member: dt
+    areas: [[937.5, 40, 185, 187.5]]
+  - member: scott-1
+    areas: [[750, 40, 187.5, 187.5]]
 routes:
   - id: outer
     closed: true
@@ -97,38 +126,20 @@ bridges:
   - routes: [outer, inner]
     deck: [642.5, 40, 122.5, 35]
 labels:
-  - first_name: Michael
-    at: [95, 17.5]
-  - first_name: Adam
-    exhibit: Castle Collab
-    at: [95, 187.5]
-  - first_name: Derek
-    at: [95, 351.5]
-  - first_name: Kerry
-    at: [95, 422]
-  - first_name: Roger
-    at: [95, 562.5]
-  - first_name: Jason
-    at: [565, 112.5]
-  - first_name: Jim
-    at: [565, 227.5]
-  - first_name: Neil
-    at: [565, 367.5]
-  - first_name: Roger
-    at: [750, 497.5]
-  - first_name: Lisa
-    at: [962.5, 492.5]
-  - first_name: Derek
-    at: [1135, 487.5]
-  - first_name: Mark
-    at: [1300, 477.5]
-  - first_name: Mark
-    at: [1432.5, 317.5]
-  - first_name: Anna
-    at: [1432.5, 160]
-  - first_name: Scott
-    at: [840, 150]
-  - first_name: DT
-    at: [1030, 150]
-  - first_name: Matt
-    at: [1247.5, 102.5]
+  - {first_name: Michael, display: michael, areas: [1]}
+  - {first_name: Adam, exhibit: Castle Collab, display: adam, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [2]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [2]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Jim, display: jim, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Lisa, display: lisa, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [2]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Scott, display: scott-1, areas: [1]}
+  - {first_name: DT, display: dt, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}

@@ -1,5 +1,5 @@
-title: Northbrook Public Library display plan, October 2026
-description: A double-track loop follows the measured display tables. A short bridge connects Roger's and Celeste's tables.
+title: Northbrook Public Library show layout, October 2026
+description: A double-track loop follows the display tables. A short bridge connects Roger's and Celeste's displays.
 revision: A
 tables:
   - [0, 0, 128, 192]
@@ -19,6 +19,31 @@ tables:
   - [704, 512, 128, 192]
   - [640, 704, 192, 128]
   - [448, 768, 192, 96]
+displays:
+  - member: mark
+    variant: 1
+    areas: [[0, 0, 192, 192]]
+  - member: mark
+    variant: 2
+    areas: [[192, 0, 192, 128]]
+  - member: eric
+    areas: [[384, 0, 256, 128]]
+  - member: susan
+    areas: [[640, 0, 192, 128]]
+  - member: steve
+    areas: [[0, 192, 192, 128]]
+  - member: kerry
+    areas: [[0, 320, 128, 320]]
+  - member: roger
+    areas: [[0, 640, 352, 192]]
+  - member: celeste
+    areas: [[448, 768, 192, 96]]
+  - member: stash
+    areas: [[704, 128, 128, 384]]
+  - member: anna
+    areas: [[704, 512, 128, 192]]
+  - member: neil
+    areas: [[640, 704, 192, 128]]
 routes:
   - id: outer
     start: [128, 8, 0]
@@ -48,14 +73,14 @@ bridges:
   - routes: [outer, inner]
     deck: [348, 800, 104, 32]
 labels:
-  - {first_name: Mark, at: [72, 104]}
-  - {first_name: Mark, at: [288, 72]}
-  - {first_name: Eric, at: [512, 72]}
-  - {first_name: Susan, at: [724, 83]}
-  - {first_name: Steve, at: [88, 264]}
-  - {first_name: Kerry, at: [64, 480]}
-  - {first_name: Roger, at: [176, 736]}
-  - {first_name: Stash, at: [768, 320]}
-  - {first_name: Anna, at: [768, 608]}
-  - {first_name: Neil, at: [736, 768]}
-  - {first_name: Celeste, at: [544, 770]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Mark, display: mark/2, areas: [1]}
+  - {first_name: Eric, display: eric, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Celeste, display: celeste, areas: [1]}

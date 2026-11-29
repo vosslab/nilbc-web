@@ -26,17 +26,17 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The plan shows a loop with a linear extension.
-
-The main routes in the plan add up to about 300 feet of track.
+One track circled a compact display.
+The outer track stretched along a long row of tables before turning back.
+The main tracks totaled about 300 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two routes circle the left-hand display. The outer route follows a long row of modules to the far return.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="130" loading="lazy" }](../../assets/images/shows/2026-03-aurora/layout.svg)
+[![One track circles a group of tables. The outer track continues along a long row of displays before looping back.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="130" loading="lazy" }](../../assets/images/shows/2026-03-aurora/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott, Susan, Tyler.
 

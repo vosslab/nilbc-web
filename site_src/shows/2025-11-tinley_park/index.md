@@ -26,17 +26,16 @@ Tinley Park
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a compact double-track rectangular loop.
-
-The main routes in the plan add up to about 140 feet of track.
+Two tracks crossed short bridges between tables on their way around a compact rectangle.
+The main tracks totaled about 140 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two railway routes follow the display perimeter, crossing narrow spans between table sections.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="397" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
+[![Two tracks run side by side around the display and cross short bridges between tables.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="397" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Derek, Kerry, Mark, Matt, Roger, Scott, Stash, Susan, Tyler.
 

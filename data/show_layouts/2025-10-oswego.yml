@@ -1,4 +1,4 @@
-title: Oswego Public Library display plan, October 2025
+title: Oswego Public Library show layout, October 2025
 description: Two main railway routes circle a broad open center framed by stepped display tables.
 revision: D
 schematic: true
@@ -20,6 +20,23 @@ tables:
   - [192, 416, 192, 128]
   - [0, 416, 192, 128]
   - [0, 320, 128, 96]
+displays:
+  - member: mark
+    areas: [[0, 0, 384, 192]]
+  - member: celeste
+    areas: [[384, 0, 192, 96]]
+  - member: tyler
+    areas: [[576, 0, 96, 128]]
+  - member: anna
+    areas: [[672, 0, 320, 224]]
+  - member: susan
+    areas: [[0, 320, 128, 96]]
+  - member: stash
+    areas: [[0, 416, 480, 128]]
+  - member: derek
+    areas: [[480, 416, 128, 128]]
+  - member: jason
+    areas: [[608, 352, 384, 192]]
 routes:
   - id: outer-mainline
     closed: true
@@ -50,11 +67,11 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [960, 224, 32, 128]
 labels:
-  - {first_name: Mark, at: [220.8, 76.8]}
-  - {first_name: Celeste, at: [480, 70.4]}
-  - {first_name: Tyler, at: [624, 80]}
-  - {first_name: Anna, at: [800, 115.2]}
-  - {first_name: Susan, at: [80, 371.2]}
-  - {first_name: Stash, at: [323.2, 470.4]}
-  - {first_name: Derek, at: [544, 470.4]}
-  - {first_name: Jason, at: [800, 412.8]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Celeste, display: celeste, areas: [1]}
+  - {first_name: Tyler, display: tyler, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Jason, display: jason, areas: [1]}

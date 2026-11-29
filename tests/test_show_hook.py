@@ -203,7 +203,7 @@ def test_archive_keeps_distinct_venue_and_recorded_statistics_with_the_show(monk
 	assert '<span class="show-archive__venue">Library</span>' in archive
 	assert "<td>Exampleville</td>" in archive
 	assert "Track length (ft)" in archive
-	assert '<td data-sort-value="170">About 170 (plan)</td>' in archive
+	assert '<td data-sort-value="170">About 170 (main tracks)</td>' in archive
 	assert '<td data-sort-value="180">About 180</td>' in archive
 	reported_row = archive.partition("Reported show")[2].partition("</tr>")[0]
 	assert "About 180" in reported_row

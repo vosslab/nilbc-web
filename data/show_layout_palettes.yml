@@ -1,0 +1,74 @@
+# Set default to lego, rainbow, or roger, then regenerate the show layouts.
+default: lego
+
+# Brick Track Planner baseplateColors (src/appearance.ts).
+lego:
+  classic-white: '#f4f4f4'
+  classic-green: '#648754'
+  bright-green: '#4b9f4a'
+  classic-blue: '#0055bf'
+  dark-blue: '#0a3463'
+  light-bley: '#a0a5a9'
+
+# Light fills from docs/COLOR_PALETTE.md.
+rainbow:
+  red: '#FF8080'
+  dark-orange: '#FFAE80'
+  light-orange: '#FFD080'
+  dark-yellow: '#FFFF80'
+  lime-green: '#BFFF80'
+  green: '#80FF80'
+  teal: '#80FFE5'
+  cyan: '#80FEFF'
+  sky-blue: '#84CDFA'
+  blue: '#809FFF'
+  navy: '#80C0FF'
+  purple: '#D78DF2'
+  magenta: '#FF80D4'
+  pink: '#FF80BF'
+
+# LEGO swatches are preferences; neighboring displays determine their final color.
+# Roger swatches are module grid colors read from his final drawings.
+# Sources include Huntley, both Morton shows, Holiday Joy, Brickworld Chicago,
+# Barrington, Arlington Heights, Mount Prospect and Downers Grove. Tyler's grid
+# is uncolored in both Oswego and Algonquin.
+members:
+  adam: {lego: classic-green, rainbow: lime-green, roger: '#B88A00'}
+  adam/2: {lego: classic-white, rainbow: red, roger: '#B88A00'}
+  andrew: {lego: classic-blue, rainbow: green, roger: '#00BFFF'}
+  anna: {lego: classic-white, rainbow: red, roger: '#B85C73'}
+  celeste: {lego: classic-green, rainbow: green, roger: '#00B85C'}
+  chris: {lego: classic-white, rainbow: red, roger: '#3FFF00'}
+  derek: {lego: classic-white, rainbow: red, roger: '#DF7FFF'}
+  derek/2: {lego: classic-white, rainbow: red, roger: '#DF7FFF'}
+  dt: {lego: bright-green, rainbow: dark-yellow, roger: '#7F00FF'}
+  eric: {lego: classic-green, rainbow: light-orange, roger: '#DBDBDB'}
+  jason: {lego: classic-green, rainbow: dark-yellow, roger: '#3F00FF'}
+  jim: {lego: classic-white, rainbow: sky-blue, roger: '#FF00BF'}
+  joel: {lego: bright-green, rainbow: lime-green, roger: '#37DD00'}
+  joellen: {lego: classic-green, rainbow: light-orange, roger: '#3FFF00'}
+  kerry: {lego: bright-green, rainbow: lime-green, roger: '#B88A00'}
+  kerry/2: {lego: classic-blue, rainbow: teal, roger: '#B88A00'}
+  kevin-2: {lego: classic-white, rainbow: red, roger: '#00DD00'}
+  kevin: {lego: bright-green, rainbow: lime-green, roger: '#989898'}
+  leslie: {lego: classic-blue, rainbow: sky-blue, roger: '#007FFF'}
+  lisa: {lego: dark-blue, rainbow: blue, roger: '#37DD00'}
+  mark: {lego: dark-blue, rainbow: navy, roger: '#B8B800'}
+  mark/2: {lego: classic-blue, rainbow: teal, roger: '#B8B800'}
+  mark/3: {lego: bright-green, rainbow: dark-orange, roger: '#B8B800'}
+  matt: {lego: classic-blue, rainbow: green, roger: '#00A5DD'}
+  michael: {lego: classic-blue, rainbow: teal, roger: '#FF00FF'}
+  mike: {lego: classic-white, rainbow: red, roger: '#37DD00'}
+  neil: {lego: light-bley, rainbow: purple, roger: '#DD3700'}
+  rob: {lego: classic-blue, rainbow: teal, roger: '#00B88A'}
+  roger: {lego: classic-white, rainbow: pink, roger: '#00DD00'}
+  roger/2: {lego: light-bley, rainbow: purple, roger: '#00DD00'}
+  scott-1: {lego: dark-blue, rainbow: blue, roger: '#FF0000'}
+  scott-2: {lego: classic-white, rainbow: magenta, roger: '#DDA500'}
+  scott: {lego: classic-white, rainbow: red, roger: '#FFBF00'}
+  stash: {lego: classic-blue, rainbow: teal, roger: '#957000'}
+  stash/2: {lego: classic-white, rainbow: red, roger: '#957000'}
+  steve: {lego: light-bley, rainbow: purple, roger: '#FF0000'}
+  susan: {lego: bright-green, rainbow: lime-green, roger: '#B85C8A'}
+  tyler: {lego: light-bley, rainbow: blue, roger: 'uncolored'}
+  yash: {lego: classic-white, rainbow: magenta, roger: '#00B85C'}

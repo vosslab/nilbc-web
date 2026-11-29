@@ -1,5 +1,5 @@
-title: Barrington Area Library display plan, September 2025
-description: Two main tracks loop around a broad open center, with a separate row of display tables to the west.
+title: Barrington Area Library show layout, September 2025
+description: Two main tracks loop around a broad open center, with a separate row of display tables.
 revision: B
 schematic: true
 tables:
@@ -35,6 +35,33 @@ tables:
   - [-496, 368, 192, 96]
   - [-496, 464, 192, 128]
   - [-496, 592, 192, 128]
+displays:
+  - member: roger
+    areas: [[0, 0, 352, 704]]
+  - member: eric
+    areas: [[352, 0, 288, 128]]
+  - member: kerry
+    areas: [[640, 0, 320, 128]]
+  - member: jason
+    areas: [[960, 0, 320, 128]]
+  - member: anna
+    areas: [[1280, 0, 192, 192]]
+  - member: roger
+    variant: 2
+    areas: [[1344, 192, 128, 128]]
+  - member: mark
+    areas: [[1344, 320, 128, 192], [1152, 512, 320, 192]]
+  - member: neil
+    areas: [[512, 544, 384, 128]]
+  - member: matt
+    areas: [[896, 544, 256, 128]]
+  - member: rob
+    areas: [[-496, -16, 192, 192]]
+  - member: derek
+    variant: 2
+    areas: [[-496, 176, 192, 96]]
+  - member: adam
+    areas: [[-496, 272, 192, 288]]
 routes:
   - id: outer-mainline
     closed: true
@@ -63,16 +90,16 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [384, 640, 128, 32]
 labels:
-  - {first_name: Roger, at: [112, 361.6]}
-  - {first_name: Eric, at: [496, 80]}
-  - {first_name: Kerry, at: [796.8, 80]}
-  - {first_name: Jason, at: [1120, 83.2]}
-  - {first_name: Anna, at: [1344, 121.6]}
-  - {first_name: Roger, at: [1388.8, 259.2]}
-  - {first_name: Mark, at: [1385.6, 409.6]}
-  - {first_name: Mark, at: [1283.2, 620.8]}
-  - {first_name: Matt, at: [1024, 608]}
-  - {first_name: Neil, at: [704, 588.8]}
-  - {first_name: Rob, at: [-400, 73.6]}
-  - {first_name: Derek, at: [-400, 224]}
-  - {first_name: Adam, at: [-400, 425.6]}
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Eric, display: eric, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Roger, display: roger/2, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [2]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Rob, display: rob, areas: [1]}
+  - {first_name: Derek, display: derek/2, areas: [1]}
+  - {first_name: Adam, display: adam, areas: [1]}

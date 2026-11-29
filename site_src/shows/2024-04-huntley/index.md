@@ -64,17 +64,16 @@ Huntley
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a long double-track rectangular loop.
-
-The main routes in the plan add up to about 290 feet of track.
+Two tracks ran the length of the display and curved around at both ends.
+The main tracks totaled about 290 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two track routes surround a long, open-center arrangement of display modules.](../../assets/images/shows/2024-04-huntley/layout.svg){ width="720" height="286" loading="lazy" }](../../assets/images/shows/2024-04-huntley/layout.svg)
+[![Two tracks surround a long display with an open center.](../../assets/images/shows/2024-04-huntley/layout.svg){ width="720" height="286" loading="lazy" }](../../assets/images/shows/2024-04-huntley/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Scott, Stash, Steve.
 

@@ -1,5 +1,5 @@
-title: Joliet Public Library display plan, May 2025
-description: Two tracks loop around an open center, crossing short spans on the west and south sides.
+title: Joliet Public Library show layout, May 2025
+description: Two tracks circle an open center and cross short bridges on two sides of the display.
 revision: A
 tables:
   - [0, 0, 135, 132]
@@ -33,6 +33,27 @@ tables:
   - [0, 597, 201, 135]
   - [0, 465, 201, 132]
   - [0, 132, 135, 198]
+displays:
+  - member: neil
+    areas: [[0, 0, 135, 132]]
+  - member: susan
+    areas: [[0, 132, 135, 198]]
+  - member: derek
+    areas: [[135, 0, 132, 132]]
+  - member: dt
+    areas: [[267, 0, 198, 201]]
+  - member: steve
+    areas: [[465, 0, 132, 201]]
+  - member: jason
+    areas: [[597, 0, 264, 132]]
+  - member: anna
+    areas: [[861, 0, 399, 201]]
+  - member: matt
+    areas: [[1161, 201, 99, 264]]
+  - member: mark
+    areas: [[1128, 465, 132, 729], [930, 996, 198, 198]]
+  - member: roger
+    areas: [[0, 465, 201, 696], [132, 1029, 135, 132], [267, 1062, 198, 99], [465, 927, 330, 234], [663, 927, 132, 102]]
 routes:
   - id: outer
     closed: true
@@ -104,25 +125,14 @@ bridges:
   - routes: [outer, inner]
     deck: [780, 1122, 168, 39]
 labels:
-  - first_name: Neil
-    at: [75, 87]
-  - first_name: Susan
-    at: [78, 246]
-  - first_name: Roger
-    at: [561, 969]
-  - first_name: Mark
-    at: [1176, 834]
-  - first_name: Mark
-    at: [1023, 1062]
-  - first_name: Jason
-    at: [897, 84]
-  - first_name: Anna
-    at: [1152, 138]
-  - first_name: Matt
-    at: [1191, 348]
-  - first_name: Derek
-    at: [201, 75]
-  - first_name: DT
-    at: [333, 100]
-  - first_name: Steve
-    at: [594, 108]
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [4]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [2]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: DT, display: dt, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}

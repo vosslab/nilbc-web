@@ -33,8 +33,7 @@ class Route:
 @dataclasses.dataclass(frozen=True)
 class Label:
 	first_name: str
-	at: Point
-	leader: Point | None
+	areas: tuple[tuple[Point, ...], ...]
 	exhibit: str | None = None
 
 
@@ -66,6 +65,15 @@ class Bridge:
 
 
 @dataclasses.dataclass(frozen=True)
+class Display:
+	"""One public builder area used to tint a reviewed display plan."""
+	member: str
+	areas: tuple[tuple[Point, ...], ...]
+	variant: int = 1
+	roger_color: str | None = None
+
+
+@dataclasses.dataclass(frozen=True)
 class Layout:
 	title: str
 	description: str
@@ -76,17 +84,23 @@ class Layout:
 	labels: tuple[Label, ...]
 	bridges: tuple[Bridge, ...]
 	exhibitors: tuple[Exhibitor, ...] = ()
+	displays: tuple[Display, ...] = ()
 
 
-ROOT_FIELDS = {"title", "description", "revision", "schematic", "tables", "routes", "labels", "bridges", "exhibitors"}
+ROOT_FIELDS = {
+	"title", "description", "revision", "schematic", "tables", "routes", "labels", "bridges", "exhibitors", "displays",
+}
 ROUTE_FIELDS = {"id", "points", "start", "segments", "closed"}
 SEGMENT_FIELDS = {"part", "count", "entry", "trace"}
-LABEL_FIELDS = {"first_name", "at", "leader", "exhibit"}
+LABEL_FIELDS = {"first_name", "display", "areas", "exhibit"}
 EXHIBITOR_FIELDS = {"first_name", "exhibit"}
 BRIDGE_FIELDS = {"routes", "deck"}
+DISPLAY_FIELDS = {"member", "areas", "variant", "roger_color"}
 FIRST_NAME = re.compile(r"[A-Za-z]+(?:[-'][A-Za-z]+)*\Z")
 EXHIBIT = re.compile(r"[A-Za-z0-9][A-Za-z0-9 &'()-]*\Z")
 ROUTE_ID = re.compile(r"[a-z][a-z0-9_-]*\Z")
+MEMBER_KEY = re.compile(r"[a-z][a-z0-9-]*\Z")
+COLOR = re.compile(r"#[0-9a-fA-F]{6}\Z")
 
 
 def _error(path: pathlib.Path, detail: str) -> ValueError:
@@ -223,6 +237,96 @@ def _route(path: pathlib.Path, value: object, index: int) -> Route:
 	return Route(route_id, start, tuple(segments), closed)
 
 
+def _displays(path: pathlib.Path, value: object) -> tuple[Display, ...]:
+	"""Load reviewed display footprints before labels select among them."""
+	if not isinstance(value, list):
+		raise _error(path, "displays must be a list")
+	displays: list[Display] = []
+	for index, item in enumerate(value):
+		display = _mapping(path, item, f"displays[{index}]")
+		_fields(path, display, DISPLAY_FIELDS, f"displays[{index}]")
+		if "member" not in display or "areas" not in display:
+			raise _error(path, f"displays[{index}] needs member and areas")
+		member = _text(path, display["member"], f"displays[{index}].member")
+		if not MEMBER_KEY.fullmatch(member):
+			raise _error(path, f"displays[{index}].member must be a lowercase public key")
+		areas_value = display["areas"]
+		if not isinstance(areas_value, list) or not areas_value:
+			raise _error(path, f"displays[{index}].areas needs at least one area")
+		variant = display.get("variant", 1)
+		if isinstance(variant, bool) or not isinstance(variant, int) or variant < 1:
+			raise _error(path, f"displays[{index}].variant must be a positive integer")
+		roger_color = display.get("roger_color")
+		if roger_color is not None:
+			roger_color = _text(path, roger_color, f"displays[{index}].roger_color")
+			if roger_color != "uncolored" and not COLOR.fullmatch(roger_color):
+				raise _error(path, f"displays[{index}].roger_color must be a six-digit hex color or uncolored")
+		displays.append(Display(
+			member,
+			tuple(_polygon(path, area, f"displays[{index}].areas[{area_index}]")
+				for area_index, area in enumerate(areas_value)),
+			variant,
+			roger_color,
+		))
+	return tuple(displays)
+
+
+def _display_reference(path: pathlib.Path, value: object, name: str) -> tuple[str, int]:
+	"""Parse a public display key such as ``mark`` or ``mark/2``."""
+	reference = _text(path, value, name)
+	member, slash, variant_text = reference.partition("/")
+	if not MEMBER_KEY.fullmatch(member):
+		raise _error(path, f"{name} must name a public display")
+	if not slash:
+		return member, 1
+	if not variant_text.isdecimal() or int(variant_text) < 2:
+		raise _error(path, f"{name} must use a positive variant such as mark/2")
+	return member, int(variant_text)
+
+
+def _label(
+	path: pathlib.Path,
+	value: object,
+	index: int,
+	displays: tuple[Display, ...],
+) -> Label:
+	"""Resolve one public name to its owned, reviewed display areas."""
+	name = f"labels[{index}]"
+	if isinstance(value, str):
+		data = {"first_name": value}
+	elif isinstance(value, dict):
+		data = _mapping(path, value, name)
+		_fields(path, data, LABEL_FIELDS, name)
+	else:
+		raise _error(path, f"{name} must be a first name or mapping")
+	if "first_name" not in data:
+		raise _error(path, f"{name} needs first_name")
+	first_name = _first_name(path, data["first_name"], f"{name}.first_name")
+	reference_value = data.get("display", first_name.casefold())
+	member, variant = _display_reference(path, reference_value, f"{name}.display")
+	matches = [display for display in displays if (display.member, display.variant) == (member, variant)]
+	if not matches:
+		raise _error(path, f"{name}.display {reference_value!r} has no matching display")
+	if len(matches) != 1:
+		raise _error(path, f"{name}.display {reference_value!r} is ambiguous; add distinct display variants")
+	display = matches[0]
+	area_indices = data.get("areas")
+	if area_indices is None:
+		areas = display.areas
+	else:
+		if not isinstance(area_indices, list) or not area_indices:
+			raise _error(path, f"{name}.areas must be a non-empty list of area numbers")
+		if any(isinstance(area, bool) or not isinstance(area, int) for area in area_indices):
+			raise _error(path, f"{name}.areas must contain positive area numbers")
+		if any(area < 1 or area > len(display.areas) for area in area_indices):
+			raise _error(path, f"{name}.areas must select areas from {reference_value!r}")
+		if len(set(area_indices)) != len(area_indices):
+			raise _error(path, f"{name}.areas cannot repeat an area")
+		areas = tuple(display.areas[area - 1] for area in area_indices)
+	exhibit = _exhibit(path, data["exhibit"], f"{name}.exhibit") if "exhibit" in data else None
+	return Label(first_name, areas, exhibit)
+
+
 def load_layout(path: pathlib.Path) -> Layout:
 	"""Load one public layout YAML file and reject private source data."""
 	try:
@@ -243,19 +347,11 @@ def load_layout(path: pathlib.Path) -> Layout:
 	routes = tuple(_route(path, route, index) for index, route in enumerate(routes_value))
 	if len({route.id for route in routes}) != len(routes):
 		raise _error(path, "route ids must be unique")
+	displays = _displays(path, data.get("displays", []))
 	labels_value = data.get("labels", [])
 	if not isinstance(labels_value, list):
 		raise _error(path, "labels must be a list")
-	labels: list[Label] = []
-	for index, value in enumerate(labels_value):
-		label = _mapping(path, value, f"labels[{index}]")
-		_fields(path, label, LABEL_FIELDS, f"labels[{index}]")
-		if "first_name" not in label or "at" not in label:
-			raise _error(path, f"labels[{index}] needs first_name and at")
-		name = _first_name(path, label["first_name"], f"labels[{index}].first_name")
-		leader = _point(path, label["leader"], f"labels[{index}].leader") if "leader" in label else None
-		exhibit = _exhibit(path, label["exhibit"], f"labels[{index}].exhibit") if "exhibit" in label else None
-		labels.append(Label(name, _point(path, label["at"], f"labels[{index}].at"), leader, exhibit))
+	labels = tuple(_label(path, value, index, displays) for index, value in enumerate(labels_value))
 	exhibitors_value = data.get("exhibitors", [])
 	if not isinstance(exhibitors_value, list):
 		raise _error(path, "exhibitors must be a list")
@@ -294,7 +390,8 @@ def load_layout(path: pathlib.Path) -> Layout:
 		schematic,
 		tuple(_polygon(path, table, f"tables[{index}]") for index, table in enumerate(tables_value)),
 		routes,
-		tuple(labels),
+		labels,
 		tuple(bridges),
 		tuple(exhibitors),
+		displays,
 	)

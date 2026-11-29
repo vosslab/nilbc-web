@@ -28,19 +28,18 @@ breadcrumb_parent: shows/index.md
 
 ## Display
 
-- Advertised track length: about 200 feet
+The library advertised about 200 feet of track.
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop.
-
-The main routes in the plan add up to about 160 feet of track.
+Both tracks crossed the bridge between Jason's and Susan's displays as they circled the tables.
+The main tracks totaled about 160 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two mainlines circle the display tables and share a bridge between Jason and Susan.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="542" loading="lazy" }](../../assets/images/shows/2026-05-algonquin/layout.svg)
+[![Two tracks circle the display tables and cross a bridge that joins Jason's and Susan's displays.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="542" loading="lazy" }](../../assets/images/shows/2026-05-algonquin/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Jason, Kerry, Mark, Neil, Roger, Stash, Susan, Tyler.
 

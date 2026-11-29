@@ -1,5 +1,5 @@
-title: Brickworld Chicago display plan, June 2024
-description: Two main tracks loop around an open floor area, with two north-side bridges and a six-track yard extending from the east side.
+title: Brickworld Chicago show layout, June 2024
+description: Two main tracks loop around an open floor area, with two bridges and a six-track yard.
 revision: D
 schematic: true
 tables:
@@ -35,6 +35,33 @@ tables:
   - [1152, 416, 128, 192]
   - [1280, 416, 128, 192]
   - [1408, 416, 128, 192]
+displays:
+  - member: anna
+    areas: [[0, 0, 192, 256]]
+  - member: mark
+    areas: [[0, 256, 128, 64]]
+  - member: kevin-2
+    areas: [[0, 320, 192, 288], [192, 416, 256, 192]]
+  - member: michael
+    areas: [[448, 416, 256, 192]]
+  - member: steve
+    areas: [[704, 448, 128, 128]]
+  - member: dt
+    areas: [[832, 448, 224, 128]]
+  - member: celeste
+    areas: [[1056, 480, 96, 128]]
+  - member: roger
+    areas: [[1152, 320, 384, 288], [1312, 0, 224, 128], [1408, 128, 128, 96]]
+  - member: mike
+    areas: [[288, 0, 128, 192]]
+  - member: stash
+    areas: [[416, 0, 128, 192]]
+  - member: kerry
+    areas: [[544, 0, 128, 192]]
+  - member: neil
+    areas: [[672, 0, 128, 192], [800, 0, 128, 96]]
+  - member: matt
+    areas: [[928, 0, 256, 128]]
 routes:
   - id: outer-mainline
     closed: true
@@ -214,33 +241,17 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [1184, 0, 128, 32]
 labels:
-  - first_name: Anna
-    at: [-70, 134]
-    leader: [0, 125]
-  - first_name: Mark
-    at: [-70, 298]
-    leader: [0, 288]
-  - first_name: Kevin
-    at: [195, 656]
-  - first_name: Michael
-    at: [579, 656]
-  - first_name: Steve
-    at: [771, 656]
-  - first_name: DT
-    at: [947, 656]
-  - first_name: Celeste
-    at: [1110, 656]
-  - first_name: Roger
-    at: [1344, 656]
-  - first_name: Mike
-    at: [352, -29]
-  - first_name: Stash
-    at: [480, -29]
-  - first_name: Kerry
-    at: [608, -29]
-  - first_name: Neil
-    at: [800, -29]
-  - first_name: Matt
-    at: [1056, -29]
-  - first_name: Roger
-    at: [1437, -29]
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Kevin, display: kevin-2, areas: [2]}
+  - {first_name: Michael, display: michael, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: DT, display: dt, areas: [1]}
+  - {first_name: Celeste, display: celeste, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Mike, display: mike, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [2]}

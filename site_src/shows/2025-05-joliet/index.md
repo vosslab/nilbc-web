@@ -68,17 +68,16 @@ Joliet
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop around an open center.
-
-The main routes in the plan add up to about 150 feet of track.
+Two tracks circled an open center, crossing short bridges on two sides.
+The main tracks totaled about 150 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around an open center, crossing short spans on the west and south sides.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="706" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
+[![Two tracks circle an open center and cross short bridges on two sides of the display.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="706" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Derek, DT, Jason, Mark, Matt, Neil, Roger, Steve, Susan.
 

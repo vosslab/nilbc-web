@@ -1,5 +1,5 @@
-title: Geneva Public Library display plan, September 2024
-description: Two tracks loop around the display tables, with a short bridge across the northwest gap.
+title: Geneva Public Library show layout, September 2024
+description: Two tracks loop around the display tables, with a short bridge across a gap.
 revision: A
 tables:
   - [0, 0, 192, 128]
@@ -26,6 +26,33 @@ tables:
   - [1024, 576, 96, 128]
   - [1120, 512, 128, 192]
   - [1248, 512, 128, 192]
+displays:
+  - member: roger
+    areas: [[0, 0, 192, 320]]
+  - member: matt
+    areas: [[0, 320, 96, 128], [0, 448, 128, 224]]
+  - member: eric
+    areas: [[288, 192, 192, 128]]
+  - member: stash
+    areas: [[480, 192, 128, 192]]
+  - member: kerry
+    areas: [[608, 192, 128, 192]]
+  - member: steve
+    areas: [[736, 192, 256, 128]]
+  - member: mark
+    areas: [[992, 192, 128, 128], [1120, 192, 128, 128], [1248, 192, 128, 320]]
+  - member: anna
+    areas: [[128, 544, 192, 128]]
+  - member: lisa
+    areas: [[320, 544, 192, 128]]
+  - member: michael
+    areas: [[512, 512, 256, 192]]
+  - member: joel
+    areas: [[768, 576, 256, 128]]
+  - member: derek
+    areas: [[1024, 576, 96, 128]]
+  - member: jason
+    areas: [[1120, 512, 256, 192]]
 routes:
   - id: outer
     closed: true
@@ -129,31 +156,16 @@ bridges:
   - routes: [outer, inner]
     deck: [192, 192, 96, 32]
 labels:
-  - first_name: Roger
-    at: [-74, 154]
-    leader: [0, 144]
-  - first_name: Eric
-    at: [384, 157]
-  - first_name: Stash
-    at: [541, 157]
-  - first_name: Kerry
-    at: [675, 157]
-  - first_name: Steve
-    at: [861, 157]
-  - first_name: Mark
-    at: [1123, 157]
-  - first_name: Matt
-    at: [-67, 454]
-    leader: [0, 442]
-  - first_name: Anna
-    at: [195, 720]
-  - first_name: Lisa
-    at: [387, 720]
-  - first_name: Michael
-    at: [627, 752]
-  - first_name: Joel
-    at: [874, 752]
-  - first_name: Derek
-    at: [1066, 752]
-  - first_name: Jason
-    at: [1238, 752]
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Eric, display: eric, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [2]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Lisa, display: lisa, areas: [1]}
+  - {first_name: Michael, display: michael, areas: [1]}
+  - {first_name: Joel, display: joel, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Jason, display: jason, areas: [1]}

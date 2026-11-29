@@ -68,21 +68,20 @@ Streamwood
 
 ## Display
 
-- Advertised track length: about 200 feet
+The library advertised about 200 feet of track.
 
 Cityscapes and running trains filled the display.
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop around the table arrangement.
-
-The main routes in the plan add up to about 200 feet of track.
+Two tracks circled an open center and crossed bridges on two sides of the display.
+The main tracks totaled about 200 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around an open center, with short bridges spanning gaps on the north and east sides.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="418" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
+[![Two tracks loop around an open center, with short bridges spanning gaps.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="418" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 

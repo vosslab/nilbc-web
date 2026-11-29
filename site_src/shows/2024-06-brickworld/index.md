@@ -26,17 +26,17 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop around an open center.
-
-The main routes in the plan add up to about 220 feet of track.
+Two main tracks crossed a pair of bridges as they circled the display.
+A six-track yard branched off to one side.
+The main tracks totaled about 220 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two main tracks loop around an open floor area, with two north-side bridges and a six-track yard extending from the east side.](../../assets/images/shows/2024-06-brickworld/layout.svg){ width="720" height="347" loading="lazy" }](../../assets/images/shows/2024-06-brickworld/layout.svg)
+[![Two main tracks loop around an open floor area, with two bridges and a six-track yard.](../../assets/images/shows/2024-06-brickworld/layout.svg){ width="720" height="347" loading="lazy" }](../../assets/images/shows/2024-06-brickworld/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Celeste, DT, Kerry, Kevin, Mark, Matt, Michael, Mike, Neil, Roger, Stash, Steve.
 

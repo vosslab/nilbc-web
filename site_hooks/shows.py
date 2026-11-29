@@ -477,7 +477,7 @@ def _archive_html(shows: list[Show]) -> str:
 	headings = (
 		("date", "Date"), ("name", "Show"), ("village", "Village"),
 		("region", "Region"), ("type", "Venue type"),
-		("members", "Members exhibiting"), ("track", "Track length (ft)"), ("layout", "Track layout"),
+		("members", "Members with a display"), ("track", "Track length (ft)"), ("layout", "Track layout"),
 	)
 	today = _today()
 	rows = [_archive_row(show) for show in shows if show.is_past(today)]
@@ -488,7 +488,7 @@ def _archive_html(shows: list[Show]) -> str:
 	html = (
 		'<div class="show-table-wrap" tabindex="0" role="region" aria-labelledby="show-archive-caption">'
 		'<table class="show-archive"><caption class="visually-hidden" id="show-archive-caption">'
-		"Every documented past club show.</caption>"
+		"Past club shows</caption>"
 		f"<thead><tr>{''.join(headers)}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>"
 		'<p class="visually-hidden" role="status" data-sort-status></p>'
 	)
@@ -532,7 +532,7 @@ def _archive_row(show: Show) -> str:
 		track_cell = _archive_cell(track)
 	elif planned_track is not None:
 		track_value = escape(str(planned_track))
-		track_cell = f'<td data-sort-value="{track_value}">About {track_value} (plan)</td>'
+		track_cell = f'<td data-sort-value="{track_value}">About {track_value} (main tracks)</td>'
 	else:
 		track_cell = _archive_cell(track)
 	date_key = show.start.strftime("%Y%m%d")

@@ -70,17 +70,16 @@ Mount Prospect
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop around a U-shaped table arrangement.
-
-The main routes in the plan add up to about 230 feet of track.
+A pair of tracks circled the U-shaped display and crossed short bridges between tables.
+The main tracks totaled about 230 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two mainlines circle the display and cross short bridges between table sections.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="260" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
+[![Two tracks circle the display and cross short bridges between table sections.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="260" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
 

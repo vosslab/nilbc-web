@@ -1,4 +1,4 @@
-title: Morton Arboretum display plan, February 2024
+title: Morton Arboretum show layout, February 2024
 description: Two tracks follow the display perimeter around a large open center.
 revision: E
 schematic: true
@@ -28,6 +28,29 @@ tables:
   - [1024, 352, 128, 192]
   - [1152, 352, 96, 192]
   - [1248, 352, 128, 192]
+displays:
+  - member: kevin
+    areas: [[0, 0, 288, 160]]
+  - member: mark
+    areas: [[384, 0, 320, 128]]
+  - member: matt
+    areas: [[704, 0, 256, 128]]
+  - member: jim
+    areas: [[960, 0, 256, 192]]
+  - member: steve
+    areas: [[1216, 0, 128, 352]]
+  - member: scott-1
+    areas: [[1152, 352, 224, 192]]
+  - member: michael
+    areas: [[896, 352, 256, 192]]
+  - member: neil
+    areas: [[608, 384, 288, 128]]
+  - member: derek
+    areas: [[512, 384, 96, 128]]
+  - member: andrew
+    areas: [[320, 384, 192, 128]]
+  - member: roger
+    areas: [[0, 160, 320, 384]]
 routes:
   - id: outer-mainline
     closed: true
@@ -60,29 +83,14 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [288, 0, 96, 32]
 labels:
-  - first_name: Kevin
-    at: [144, 96]
-  - first_name: Mark
-    at: [544, 80]
-  - first_name: Matt
-    at: [704, 80]
-  - first_name: Jim
-    at: [1088, 80]
-  - first_name: Steve
-    at: [1276, 248]
-  - first_name: Scott
-    at: [1264, 448]
-  - first_name: Roger
-    at: [134.4, 419.2]
-  - first_name: Andrew
-    at: [384, 579.2]
-    leader: [384, 428.8]
-  - first_name: Derek
-    at: [579.2, 579.2]
-    leader: [560, 428.8]
-  - first_name: Neil
-    at: [758.4, 579.2]
-    leader: [758.4, 428.8]
-  - first_name: Michael
-    at: [1030.4, 614.4]
-    leader: [1027.2, 412.8]
+  - Kevin
+  - Mark
+  - Matt
+  - Jim
+  - Steve
+  - {first_name: Scott, display: scott-1}
+  - Roger
+  - Andrew
+  - Derek
+  - Neil
+  - Michael

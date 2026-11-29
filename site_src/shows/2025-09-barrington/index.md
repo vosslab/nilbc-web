@@ -26,17 +26,17 @@ Barrington
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop with a separate row of tables.
-
-The main routes in the plan add up to about 220 feet of track.
+Two tracks circled the main group of tables.
+More builds stood in a separate row alongside the railway.
+The main tracks totaled about 220 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two main tracks loop around a broad open center, with a separate row of display tables to the west.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="297" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
+[![Two main tracks loop around a broad open center, with a separate row of display tables.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="297" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Adam, Anna, Derek, Eric, Jason, Kerry, Mark, Matt, Neil, Rob, Roger.
 

@@ -1,5 +1,5 @@
-title: Wheaton Public Library display plan, April 2026
-description: Two tracks cross the bridge at the compact end, where one forms a small loop and the other continues to the far return.
+title: Wheaton Public Library show layout, April 2026
+description: Both tracks cross the same bridge. One forms a small loop there. The other follows a long curve and loops back at the far end.
 revision: A
 schematic: true
 tables:
@@ -36,6 +36,27 @@ tables:
   - [[1002.5, 144.4], [1051.5, 262.5], [1054.2, 261.8], [1029.3, 136.2]]
   - [[1029.3, 136.2], [1054.2, 261.8], [1242.5, 224.2], [1217.7, 98.8]]
   - [[1217.7, 98.8], [1242.5, 224.2], [1246, 224], [1246, 96]]
+displays:
+  - member: roger
+    areas: [[0, 1486, 128, 128], [0, 1614, 128, 128], [0, 1742, 128, 192], [128, 1870, 192, 64], [320, 1550, 192, 128], [320, 1678, 192, 128], [320, 1806, 192, 128], [256, 1486, 256, 64]]
+  - member: kerry
+    areas: [[384, 1390, 128, 96], [384, 1262, 128, 128]]
+  - member: derek
+    areas: [[320, 942, 192, 128]]
+  - member: jason
+    areas: [[[384, 942], [512, 942], [512.5, 938.7], [386.9, 913.7]], [[386.9, 913.7], [512.5, 938.7], [537.4, 813.1], [411.9, 788.2]], [[411.9, 788.2], [537.4, 813.1], [538.3, 810.4], [420, 761.4]], [[360.8, 736.9], [538.3, 810.4], [575, 721.6], [397.6, 648.2]]]
+  - member: anna
+    areas: [[[397.6, 648.2], [575, 721.6], [611.7, 632.9], [493.4, 583.9], [434.3, 559.5]]]
+  - member: neil
+    areas: [[[493.4, 583.9], [611.7, 632.9], [613.1, 630.4], [506.7, 559.2]], [[506.7, 559.2], [613.1, 630.4], [684.3, 523.9], [577.8, 452.8]], [[577.8, 452.8], [684.3, 523.9], [686.1, 521.6], [595.5, 431.2]]]
+  - member: matt
+    areas: [[[595.5, 431.2], [686.1, 521.6], [821.9, 385.9], [731.4, 295.3]], [[731.4, 295.3], [821.9, 385.9], [824.1, 384.1], [753, 277.6]], [[753, 277.6], [824.1, 384.1], [930.6, 312.9], [859.4, 206.5]], [[859.4, 206.5], [930.6, 312.9], [933.2, 311.6], [884.2, 193.2]]]
+  - member: mark
+    variant: 1
+    areas: [[[884.2, 193.2], [933.2, 311.6], [1051.5, 262.5], [1002.5, 144.4]], [[1002.5, 144.4], [1051.5, 262.5], [1054.2, 261.8], [1029.3, 136.2]], [[1029.3, 136.2], [1054.2, 261.8], [1242.5, 224.2], [1217.7, 98.8]], [[1217.7, 98.8], [1242.5, 224.2], [1246, 224], [1246, 96]]]
+  - member: mark
+    variant: 2
+    areas: [[1246, 96, 192, 128], [1438, 96, 192, 128], [1310, 0, 128, 96], [1438, 0, 192, 96]]
 routes:
   - id: curved-mainline
     closed: true
@@ -223,15 +244,15 @@ routes:
       - [403.8, 1517.3]
       - [388.6, 1515.9]
 labels:
-  - {first_name: Kerry, at: [448, 1326]}
-  - {first_name: Derek, at: [416, 1006]}
-  - {first_name: Jason, at: [640, 731]}
-  - {first_name: Neil, at: [797, 494], leader: [752, 455]}
-  - {first_name: Anna, at: [708, 577], leader: [667, 550]}
-  - {first_name: Matt, at: [970, 344]}
-  - {first_name: Mark, at: [1144, 286]}
-  - {first_name: Mark, at: [1440, 128]}
-  - {first_name: Roger, at: [582, 1694]}
+  - {first_name: Kerry, display: kerry, areas: [2]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Jason, display: jason, areas: [4]}
+  - {first_name: Neil, display: neil, areas: [3]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [4]}
+  - {first_name: Mark, display: mark, areas: [3]}
+  - {first_name: Mark, display: mark/2, areas: [2]}
+  - {first_name: Roger, display: roger, areas: [6]}
 bridges:
   - routes: [curved-mainline, compact-return]
     deck: [123.3, 1486, 137.6, 34.8]

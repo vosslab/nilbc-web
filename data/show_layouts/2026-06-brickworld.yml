@@ -1,5 +1,5 @@
-title: Brickworld Chicago display plan, June 2026
-description: Two mainlines circle a wide open center and cross short bridges on the right and lower left.
+title: Brickworld Chicago show layout, June 2026
+description: Two tracks circle a wide open center and cross short bridges.
 revision: A
 tables:
   - [0, 32, 192, 128]
@@ -28,6 +28,31 @@ tables:
   - [1216, 480, 192, 128]
   - [1408, 480, 128, 128]
   - [1536, 480, 128, 128]
+displays:
+  - member: anna
+    areas: [[0, 32, 192, 128], [0, 160, 192, 128], [0, 288, 192, 128]]
+  - member: jason
+    areas: [[0, 416, 192, 64], [0, 480, 192, 128]]
+  - member: kerry
+    areas: [[192, 32, 128, 128], [320, 32, 192, 128], [512, 32, 96, 128]]
+  - member: celeste
+    areas: [[608, 0, 192, 96]]
+  - member: leslie
+    areas: [[800, 0, 192, 128], [992, 32, 192, 128]]
+  - member: derek
+    areas: [[1184, 32, 192, 128]]
+  - member: matt
+    areas: [[1376, 32, 192, 128], [1568, 32, 96, 128], [1376, 160, 192, 128], [1568, 160, 96, 128], [1600, 384, 128, 96]]
+  - member: stash
+    areas: [[320, 448, 192, 64], [320, 512, 192, 96]]
+  - member: susan
+    areas: [[704, 480, 192, 128]]
+  - member: steve
+    areas: [[896, 416, 128, 192]]
+  - member: jim
+    areas: [[1024, 480, 192, 128], [1216, 480, 192, 128]]
+  - member: neil
+    areas: [[1408, 480, 128, 128], [1536, 480, 128, 128]]
 routes:
   - id: outer
     closed: true
@@ -115,17 +140,17 @@ bridges:
   - routes: [outer, inner]
     deck: [1632, 284, 32, 104]
 labels:
-  - {first_name: Anna, at: [100, 270]}
-  - {first_name: Jason, at: [99, 490]}
-  - {first_name: Kerry, at: [348, 117]}
-  - {first_name: Kerry, at: [561, 117]}
-  - {first_name: Celeste, at: [705, -18]}
-  - {first_name: Leslie, at: [992, 117]}
-  - {first_name: Derek, at: [1272, 117]}
-  - {first_name: Matt, at: [1504, 211]}
-  - {first_name: Matt, at: [1730, 433]}
-  - {first_name: Stash, at: [415, 526]}
-  - {first_name: Susan, at: [798, 542]}
-  - {first_name: Steve, at: [960, 493]}
-  - {first_name: Jim, at: [1199, 542]}
-  - {first_name: Neil, at: [1515, 542]}
+  - {first_name: Anna, display: anna, areas: [2]}
+  - {first_name: Jason, display: jason, areas: [2]}
+  - {first_name: Kerry, display: kerry, areas: [2]}
+  - {first_name: Kerry, display: kerry, areas: [3]}
+  - {first_name: Celeste, display: celeste, areas: [1]}
+  - {first_name: Leslie, display: leslie, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [3]}
+  - {first_name: Matt, display: matt, areas: [5]}
+  - {first_name: Stash, display: stash, areas: [2]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: Jim, display: jim, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}

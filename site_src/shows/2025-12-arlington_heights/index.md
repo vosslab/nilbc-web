@@ -26,17 +26,17 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop around a courtyard.
-
-The main routes in the plan add up to about 150 feet of track.
+Two tracks wrapped around a U-shaped display.
+Another row of tables stood alongside it.
+The main tracks totaled about 150 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two railway routes wrap the compact U-shaped display. A separate column of builder tables stands beside it.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="585" loading="lazy" }](../../assets/images/shows/2025-12-arlington_heights/layout.svg)
+[![Two tracks wrap the compact U-shaped display. A separate column of tables stands beside it.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="642" loading="lazy" }](../../assets/images/shows/2025-12-arlington_heights/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Derek, DT, Eric, Jason, Joellen, Kerry, Mark, Matt, Neil, Roger (White Castle), Scott, Stash, Steve, Susan.
 

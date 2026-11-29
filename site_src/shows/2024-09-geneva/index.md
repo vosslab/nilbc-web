@@ -63,17 +63,16 @@ Geneva
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a compact double-track rectangular loop.
-
-The main routes in the plan add up to about 190 feet of track.
+The two tracks crossed a short bridge as they circled the display tables.
+The main tracks totaled about 190 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around the display tables, with a short bridge across the northwest gap.](../../assets/images/shows/2024-09-geneva/layout.svg){ width="720" height="389" loading="lazy" }](../../assets/images/shows/2024-09-geneva/layout.svg)
+[![Two tracks loop around the display tables, with a short bridge across a gap.](../../assets/images/shows/2024-09-geneva/layout.svg){ width="720" height="389" loading="lazy" }](../../assets/images/shows/2024-09-geneva/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, Steve.
 

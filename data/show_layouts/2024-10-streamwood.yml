@@ -1,5 +1,5 @@
-title: Poplar Creek Public Library display plan, October 2024
-description: Two tracks loop around an open center, with short bridges spanning gaps on the north and east sides.
+title: Poplar Creek Public Library show layout, October 2024
+description: Two tracks loop around an open center, with short bridges spanning gaps.
 revision: B
 tables:
   - [0, 0, 128, 128]
@@ -25,6 +25,31 @@ tables:
   - [640, 656, 192, 128]
   - [832, 656, 192, 128]
   - [1024, 656, 192, 128]
+displays:
+  - member: roger
+    areas: [[0, 0, 224, 128], [0, 128, 192, 640], [192, 704, 128, 64]]
+  - member: derek
+    areas: [[320, 16, 128, 128]]
+  - member: matt
+    areas: [[448, 16, 128, 96]]
+  - member: neil
+    areas: [[576, 16, 128, 192]]
+  - member: stash
+    areas: [[704, 16, 128, 192]]
+  - member: kerry
+    areas: [[832, 16, 128, 192]]
+  - member: michael
+    areas: [[960, 16, 384, 128]]
+  - member: jason
+    areas: [[1216, 144, 128, 128]]
+  - member: mark
+    areas: [[1216, 400, 128, 384], [832, 656, 384, 128]]
+  - member: joel
+    areas: [[320, 656, 128, 128]]
+  - member: steve
+    areas: [[448, 656, 192, 128]]
+  - member: dt
+    areas: [[640, 656, 192, 128]]
 routes:
   - id: outer
     closed: true
@@ -130,32 +155,16 @@ bridges:
   - routes: [outer, inner]
     deck: [1312, 272, 32, 128]
 labels:
-  - first_name: Roger
-    at: [-80, 378]
-    leader: [0, 368]
-  - first_name: Derek
-    at: [378, -22]
-  - first_name: Matt
-    at: [509, -22]
-  - first_name: Neil
-    at: [640, -22]
-  - first_name: Stash
-    at: [768, -22]
-  - first_name: Kerry
-    at: [896, -22]
-  - first_name: Michael
-    at: [1082, -22]
-  - first_name: Jason
-    at: [1421, 157]
-    leader: [1344, 147]
-  - first_name: Mark
-    at: [1421, 512]
-    leader: [1344, 502]
-  - first_name: Joel
-    at: [454, 832]
-  - first_name: Steve
-    at: [698, 832]
-  - first_name: DT
-    at: [934, 832]
-  - first_name: Mark
-    at: [1139, 832]
+  - {first_name: Roger, display: roger, areas: [2]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Michael, display: michael, areas: [1]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Joel, display: joel, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: DT, display: dt, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [2]}

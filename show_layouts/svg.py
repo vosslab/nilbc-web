@@ -10,12 +10,13 @@ import math
 import pathlib
 import re
 
+import show_layouts.labels
 import show_layouts.model
+import show_layouts.palette
 import show_layouts.support
 import show_layouts.track
 
 
-LABEL_SIZE_PX = 15
 STANDALONE_SCALE = 2
 
 
@@ -146,14 +147,14 @@ def _asset_part(assets: object, symbol_id: str) -> object:
 	raise ValueError(f"Unknown planner symbol: {symbol_id}")
 
 
-def _definitions(assets: object) -> str:
-	"""Gather compact definitions once for reusable planner symbols."""
+def _definitions(assets: object, used_symbols: set[str]) -> str:
+	"""Embed the planner symbols used by this show."""
 	parts = _asset_parts(assets)
 	values = parts.values() if isinstance(parts, dict) else parts
 	definitions = []
 	for part in values:
 		fragment = _value(part, "svg", "")
-		if fragment:
+		if fragment and _value(part, "symbol_id") in used_symbols:
 			# The planner fragment already owns its stable group and route IDs.
 			definitions.append(str(fragment))
 	baseplate = _value(assets, "baseplate_svg", "")
@@ -222,7 +223,13 @@ def _bridge_svg(
 	)
 
 
-def _table_svg(table: object, index: int, plate_id: str, plate_size: float) -> str:
+def _table_svg(
+	table: object,
+	index: int,
+	plate_id: str,
+	plate_size: float,
+	has_displays: bool,
+) -> str:
 	"""Render one baseplated table with 32-stud seams clipped to its shape."""
 	polygon = _polygon(_value(table, "points", table))
 	path = _path(polygon, closed=True)
@@ -235,59 +242,58 @@ def _table_svg(table: object, index: int, plate_id: str, plate_size: float) -> s
 		seams.append(f'<path d="M {_number(x)} {_number(top)} V {_number(bottom)}" class="plate-seam"/>')
 	for y in range(math.ceil(first_y), math.ceil(bottom), math.ceil(plate_size)):
 		seams.append(f'<path d="M {_number(left)} {_number(y)} H {_number(right)}" class="plate-seam"/>')
+	colored_areas = (
+		f'<g clip-path="url(#{clip_id})"><use href="#member-display-areas"/></g>' if has_displays else ""
+	)
+	classes = "display-table colored-layout" if has_displays else "display-table"
 	return (
-		f'<g class="display-table" id="table-{index}">'
+		f'<g class="{classes}" id="table-{index}">'
 		f'<clipPath id="{clip_id}"><path d="{path}"/></clipPath>'
 		f'<path d="{path}" class="table-base"/>'
 		f'<rect x="{_number(left)}" y="{_number(top)}" width="{_number(right - left)}" '
 		f'height="{_number(bottom - top)}" fill="url(#{html.escape(plate_id, quote=True)})" '
 		f'clip-path="url(#{clip_id})"/>'
 		f'<path d="{path}" class="table-tint"/>'
+		f'{colored_areas}'
 		f'<g clip-path="url(#{clip_id})">{"".join(seams)}</g>'
 		f'<path d="{path}" class="table-edge"/>'
 		'</g>'
 	)
 
 
-def _label_svg(label: object, index: int) -> str:
-	"""Render one editable first-name label with an optional quiet leader."""
-	name = html.escape(str(_value(label, "first_name")))
-	x, y = _point(_value(label, "at"))
-	leader = _value(label, "leader")
+def _display_definitions(display_fills: tuple[tuple[show_layouts.model.Display, str], ...]) -> str:
+	"""Define member polygons once for reuse under each table's support clip."""
+	paths = []
+	for display_index, (display, color) in enumerate(display_fills, start=1):
+		for area_index, area in enumerate(display.areas, start=1):
+			paths.append(
+				f'<path id="display-{display_index}-{area_index}" '
+				f'd="{_path(list(area), closed=True)}" class="display-tint" '
+				f'fill="{html.escape(color, quote=True)}"/>'
+			)
+	return f'<g id="member-display-areas">{"".join(paths)}</g>' if paths else ""
+
+
+def _label_svg(label: show_layouts.labels.PlacedLabel, index: int) -> str:
+	"""Render an upright name and connect an aisle label to its own display."""
+	name = html.escape(label.name)
+	x, y = label.at
 	leader_svg = ""
-	if leader:
-		lx, ly = _point(leader)
-		leader_svg = f'<path d="M {_number(x)} {_number(y)} L {_number(lx)} {_number(ly)}" class="label-leader"/>'
+	if label.leader is not None:
+		leader_svg = f'<path d="{_path(list(label.leader.coords))}" class="label-leader"/>'
 	return (
 		f'<g class="builder-label" id="builder-{index}">{leader_svg}'
-		f'<text x="{_number(x)}" y="{_number(y)}">{name}</text></g>'
+		f'<text x="{_number(x)}" y="{_number(y)}" font-size="{_number(label.size)}">{name}</text></g>'
 	)
-
-
-def _clockwise(point: show_layouts.model.Point) -> show_layouts.model.Point:
-	x, y = point
-	return -y, x
 
 
 def _crop_view(
 	bounds: tuple[float, float, float, float],
-	labels: tuple[show_layouts.model.Label, ...],
 	width: int,
 ) -> tuple[float, float, float, float, float]:
-	"""Frame the oriented artwork, upright names, and a single legend row in studs."""
+	"""Frame the oriented tables and bridges with a single legend row in studs."""
 	left, top, right, bottom = bounds
-	for label in labels:
-		for x, y in (label.at, label.leader or label.at):
-			left, top = min(left, x), min(top, y)
-			right, bottom = max(right, x), max(bottom, y)
 	unit = max(right - left, bottom - top) / width
-	font_size = LABEL_SIZE_PX * unit
-	for label in labels:
-		x, y = label.at
-		# Allow a full em per letter plus the halo around centered, editable text.
-		half_width = font_size * (len(label.first_name) / 2 + 0.125)
-		left, right = min(left, x - half_width), max(right, x + half_width)
-		top, bottom = min(top, y - 1.15 * font_size), max(bottom, y + 0.4 * font_size)
 	# Leave room for table strokes and the two-stud bridge shadow at any scale.
 	padding = 8 * unit + 2
 	left, top = left - padding, top - padding
@@ -300,11 +306,21 @@ def _crop_view(
 def render_svg(
 	layout: show_layouts.model.Layout,
 	assets: show_layouts.track.PlannerAssets,
+	palette: show_layouts.palette.Palette | None = None,
 ) -> RenderedLayout:
 	"""Render an accessible, self-contained SVG display plan from public layout data."""
 	tables = list(_value(layout, "tables", []))
 	if not tables:
 		raise ValueError("A show layout needs at least one display table")
+	displays = layout.displays
+	if displays and palette is None:
+		palette = show_layouts.palette.load_palette()
+	colors = palette.fills(layout) if displays else ()
+	if len(colors) != len(displays):
+		raise ValueError("Display palette must return one color per display")
+	display_fills = tuple(zip(displays, colors, strict=True))
+	if any(not re.fullmatch(r"#[0-9a-fA-F]{6}", color) for _, color in display_fills):
+		raise ValueError("Display palettes must return six-digit hex colors")
 	plate_size = float(_value(assets, "plate_size", 32))
 	baseplate = str(_value(assets, "baseplate_svg", ""))
 	match = re.search(r'id=["\']([^"\']+)["\']', baseplate)
@@ -323,16 +339,15 @@ def render_svg(
 	polygons = [_polygon(_value(table, "points", table)) for table in tables]
 	polygons.extend(list(bridge.deck) for bridge in layout.bridges)
 	left, top, right, bottom = _bounds(polygons)
-	map_labels = layout.labels
+	rotated = bottom - top > right - left
 	transform = ""
-	if bottom - top > right - left:
+	if rotated:
 		transform = ' transform="rotate(90)"'
 		left, top, right, bottom = -bottom, left, -top, right
-		map_labels = tuple(dataclasses.replace(
-			label, at=_clockwise(label.at), leader=_clockwise(label.leader) if label.leader else None,
-		) for label in map_labels)
+	frame = (left, top, right, bottom)
 	width = 720
-	left, top, right, bottom, unit = _crop_view((left, top, right, bottom), map_labels, width)
+	left, top, right, bottom, unit = _crop_view(frame, width)
+	map_labels = show_layouts.labels.place_labels(layout, route_items, assets, frame, rotated, unit)
 	content_width = right - left
 	content_height = bottom - top
 	height = max(1, round(width * content_height / content_width))
@@ -340,7 +355,8 @@ def render_svg(
 	description = html.escape(str(_value(layout, "description")))
 	revision = html.escape(str(_value(layout, "revision")))
 	table_svg = "".join(
-		_table_svg(table, index, plate_id, plate_size) for index, table in enumerate(tables, start=1)
+		_table_svg(table, index, plate_id, plate_size, bool(display_fills))
+		for index, table in enumerate(tables, start=1)
 	)
 	all_track = "".join(_route_svg(items, assets) for items in route_items.values())
 	bridges = "".join(
@@ -348,21 +364,43 @@ def render_svg(
 		for index, bridge in enumerate(layout.bridges, start=1)
 	)
 	labels = "".join(_label_svg(label, index) for index, label in enumerate(map_labels, start=1))
-	definitions = _definitions(assets)
-	label_size = LABEL_SIZE_PX * unit
-	legend_width = 222 if layout.bridges else 150
+	used_symbols = {
+		item.symbol_id for items in route_items.values() for item in items if isinstance(item, show_layouts.track.Piece)
+	}
+	definitions = _definitions(assets, used_symbols) + _display_definitions(display_fills)
+	if display_fills:
+		legend_width = 270 if layout.bridges else 195
+	else:
+		legend_width = 222 if layout.bridges else 150
 	legend_x = (left + right - legend_width * unit) / 2
 	legend_y = bottom - 9 * unit
+	table_label = "Displays" if display_fills else "Tables"
+	track_x = 108 if display_fills else 75
+	area_colors = tuple(dict.fromkeys(color for _, color in display_fills))[:3]
+	legend_key = '<rect class="legend-table-key" y="-10" width="12" height="12" rx="2"/>'
+	if area_colors:
+		stripe_width = 12 / len(area_colors)
+		stripes = "".join(
+			f'<rect x="{_number(index * stripe_width)}" y="-10" width="{_number(stripe_width)}" height="12" '
+			f'fill="{html.escape(color, quote=True)}"/>'
+			for index, color in enumerate(area_colors)
+		)
+		legend_key = (
+			f'<g clip-path="url(#legend-builder-areas-clip)">{stripes}</g>'
+			'<rect class="legend-table-key" y="-10" width="12" height="12" rx="2"/>'
+		)
+		definitions += '<clipPath id="legend-builder-areas-clip"><rect y="-10" width="12" height="12" rx="2"/></clipPath>'
 	legend_parts = [
-		'<rect class="legend-table-key" y="-10" width="12" height="12" rx="2"/>',
-		'<text x="18">Tables</text>',
-		'<path class="legend-track-key" d="M 75 -4 h 20"/>',
-		'<text x="101">Mainline</text>',
+		legend_key,
+		f'<text x="18">{table_label}</text>',
+		f'<path class="legend-track-key" d="M {track_x} -4 h 20"/>',
+		f'<text x="{track_x + 26}">Main track</text>',
 	]
 	if layout.bridges:
+		bridge_x = 207 if display_fills else 167
 		legend_parts.extend((
-			'<rect class="legend-bridge-key" x="167" y="-10" width="12" height="12" rx="2"/>',
-			'<text x="185">Bridge</text>',
+			f'<rect class="legend-bridge-key" x="{bridge_x}" y="-10" width="12" height="12" rx="2"/>',
+			f'<text x="{bridge_x + 18}">Bridge</text>',
 		))
 	legend = "".join(legend_parts)
 	style = f"""
@@ -370,6 +408,7 @@ def render_svg(
 .canvas {{ fill: #f7f3ea; }}
 .table-base {{ fill: #9daf91; }}
 .table-tint {{ fill: #b8c7ad; opacity: .44; }}
+.colored-layout .table-tint {{ fill: {show_layouts.palette.UNCOLORED}; opacity: 1; }}
 .table-edge {{ fill: none; stroke: #42543e; stroke-width: 1.6; }}
 .plate-seam {{ fill: none; stroke: #dedede; stroke-width: .5px; stroke-opacity: .65;
 	vector-effect: non-scaling-stroke; }}
@@ -388,13 +427,13 @@ def render_svg(
 .bridge-deck {{ fill: #754e2d; stroke: #3c2718; stroke-width: 1.1; }}
 .bridge-edge {{ fill: none; stroke: #d7b17a; stroke-width: .62; stroke-dasharray: 2 2; }}
 .builder-label text {{ fill: #172118;
-	font: 600 {_number(label_size)}px 'Atkinson Hyperlegible Next', system-ui, sans-serif;
+	font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif; font-weight: 600;
 	text-anchor: middle; paint-order: stroke; stroke: #f7f3ea;
-	stroke-width: {_number(label_size / 4)}; stroke-linejoin: round;
+	stroke-width: .21em; stroke-linejoin: round;
 }}
-.label-leader {{ fill: none; stroke: #40513b; stroke-width: .65; }}
+.label-leader {{ fill: none; stroke: #40513b; stroke-width: {_number(1.1 * unit)}; }}
 .legend {{ fill: #344433; font: 600 13px 'Atkinson Hyperlegible Next', system-ui, sans-serif; }}
-.legend-table-key {{ fill: #b8c7ad; stroke: #42543e; stroke-width: 1.5; }}
+.legend-table-key {{ fill: {"none" if display_fills else "#b8c7ad"}; stroke: #42543e; stroke-width: 1.5; }}
 .legend-track-key {{ fill: none; stroke: #1d2825; stroke-width: 4; stroke-linecap: round; }}
 .legend-bridge-key {{ fill: #754e2d; stroke: #3c2718; stroke-width: 1.5; }}
 """.strip()

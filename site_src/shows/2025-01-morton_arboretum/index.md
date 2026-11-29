@@ -26,17 +26,17 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop with a separate display bank.
-
-The main routes in the plan add up to about 160 feet of track.
+A pair of tracks circled the main display and crossed a short bridge.
+A separate group of tables included Castle Collab.
+The main tracks totaled about 160 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![A double-track route rounds the display, crossing a short span on the north side. A separate table bank sits to the west.](../../assets/images/shows/2025-01-morton_arboretum/layout.svg){ width="720" height="349" loading="lazy" }](../../assets/images/shows/2025-01-morton_arboretum/layout.svg)
+[![Two tracks circle the main display and cross a short bridge. A separate island of tables includes Castle Collab.](../../assets/images/shows/2025-01-morton_arboretum/layout.svg){ width="720" height="349" loading="lazy" }](../../assets/images/shows/2025-01-morton_arboretum/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Adam (Castle Collab), Anna, Derek, DT, Jason, Jim, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Scott.
 

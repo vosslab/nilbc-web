@@ -1,5 +1,5 @@
-title: Mount Prospect Public Library display plan, August 2026
-description: Two mainlines circle the display and cross short bridges between table sections.
+title: Mount Prospect Public Library show layout, August 2026
+description: Two tracks circle the display and cross short bridges between table sections.
 revision: A
 tables:
   - [0, 32, 128, 192]
@@ -25,6 +25,35 @@ tables:
   - [256, 1440, 128, 192]
   - [384, 1440, 64, 192]
   - [448, 1440, 128, 192]
+displays:
+  - member: mark
+    variant: 1
+    areas: [[0, 32, 192, 192]]
+  - member: mark
+    variant: 2
+    areas: [[0, 224, 128, 192]]
+  - member: celeste
+    areas: [[192, 0, 192, 96]]
+  - member: steve
+    areas: [[0, 416, 192, 128]]
+  - member: derek
+    areas: [[0, 544, 128, 192]]
+  - member: kerry
+    areas: [[0, 736, 128, 320]]
+  - member: rob
+    areas: [[0, 1056, 128, 96]]
+  - member: chris
+    areas: [[0, 1152, 128, 192]]
+  - member: roger
+    areas: [[0, 1440, 576, 192]]
+  - member: stash
+    areas: [[384, 0, 192, 128], [448, 128, 128, 480]]
+  - member: susan
+    areas: [[448, 736, 128, 192]]
+  - member: neil
+    areas: [[384, 928, 192, 128]]
+  - member: eric
+    areas: [[448, 1056, 128, 384]]
 routes:
   - id: outer
     closed: true
@@ -112,16 +141,16 @@ bridges:
   - routes: [outer, inner]
     deck: [0, 1340, 32, 104]
 labels:
-  - {first_name: Mark, at: [114, 174]}
-  - {first_name: Mark, at: [73, 339]}
-  - {first_name: Celeste, at: [285, -55], leader: [285, 3]}
-  - {first_name: Steve, at: [103, 493]}
-  - {first_name: Derek, at: [76, 650]}
-  - {first_name: Kerry, at: [74, 892]}
-  - {first_name: Rob, at: [75, 1116]}
-  - {first_name: Chris, at: [76, 1256]}
-  - {first_name: Roger, at: [281, 1521]}
-  - {first_name: Stash, at: [502, 374]}
-  - {first_name: Susan, at: [499, 834]}
-  - {first_name: Neil, at: [464, 998]}
-  - {first_name: Eric, at: [500, 1183]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Mark, display: mark/2, areas: [1]}
+  - {first_name: Celeste, display: celeste, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Rob, display: rob, areas: [1]}
+  - {first_name: Chris, display: chris, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [2]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Eric, display: eric, areas: [1]}

@@ -1,5 +1,5 @@
-title: Arlington Heights Memorial Library display plan, December 2025
-description: Two railway routes wrap the compact U-shaped display. A separate column of builder tables stands beside it.
+title: Arlington Heights Memorial Library show layout, December 2025
+description: Two tracks wrap the compact U-shaped display. A separate column of tables stands beside it.
 revision: B
 schematic: true
 tables:
@@ -46,6 +46,35 @@ tables:
   - [1264, 737, 192, 128]
   - [1264, 865, 192, 32]
   - [1264, 897, 192, 128]
+displays:
+  - member: roger
+    areas: [[160, 0, 768, 192], [416, 192, 160, 544], [1264, 97, 192, 256]]
+  - member: jason
+    areas: [[32, 0, 128, 288]]
+  - member: matt
+    areas: [[32, 288, 96, 256]]
+  - member: joellen
+    areas: [[32, 544, 224, 320]]
+  - member: scott-2
+    areas: [[0, 864, 192, 384]]
+  - member: eric
+    areas: [[192, 1120, 288, 128]]
+  - member: susan
+    areas: [[608, 1120, 128, 128]]
+  - member: mark
+    areas: [[736, 1120, 192, 128], [800, 864, 128, 256]]
+  - member: neil
+    areas: [[800, 288, 128, 384]]
+  - member: dt
+    areas: [[736, 672, 192, 192]]
+  - member: steve
+    areas: [[1264, 353, 192, 48]]
+  - member: kerry
+    areas: [[1264, 401, 192, 96]]
+  - member: derek
+    areas: [[1264, 497, 192, 96]]
+  - member: stash
+    areas: [[1264, 593, 192, 288]]
 routes:
   - id: outer-mainline
     closed: true
@@ -136,21 +165,21 @@ routes:
       - [158, 23]
       - [802, 23]
 labels:
-  - {first_name: Roger, at: [450, -46], exhibit: White Castle}
-  - {first_name: Jason, at: [-62, 144], leader: [96, 144]}
-  - {first_name: Matt, at: [-62, 488], leader: [96, 488]}
-  - {first_name: Joellen, at: [-62, 760], leader: [96, 760]}
-  - {first_name: Scott, at: [-62, 1050], leader: [96, 1050]}
-  - {first_name: Eric, at: [350, 1295]}
-  - {first_name: Susan, at: [676, 1295]}
-  - {first_name: Mark, at: [844, 1295]}
-  - {first_name: Neil, at: [666, 385], leader: [832, 385]}
-  - {first_name: DT, at: [666, 760], leader: [832, 760]}
-  - {first_name: Roger, at: [1360, 225]}
-  - {first_name: Steve, at: [1516, 337], leader: [1424, 377]}
-  - {first_name: Kerry, at: [1516, 465], leader: [1424, 449]}
-  - {first_name: Derek, at: [1516, 593], leader: [1424, 545]}
-  - {first_name: Stash, at: [1516, 748], leader: [1424, 737]}
+  - {first_name: Roger, exhibit: White Castle, display: roger, areas: [1]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Joellen, display: joellen, areas: [1]}
+  - {first_name: Scott, display: scott-2, areas: [1]}
+  - {first_name: Eric, display: eric, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: DT, display: dt, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [3]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [1]}
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [470, 1207, 148, 41]

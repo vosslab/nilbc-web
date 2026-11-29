@@ -79,17 +79,16 @@ Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
 Visitors explored a LEGO city with a running train through city scenes. The library reported that
 more than 1,860 people visited over the weekend.
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop around a wide display.
-
-The main routes in the plan add up to about 190 feet of track.
+Two tracks circled the LEGO city, bending around the staggered tables at one end.
+The main tracks totaled about 190 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks loop around an open rectangular display with a stepped lower return.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="364" loading="lazy" }](../../assets/images/shows/2024-03-mount_prospect/layout.svg)
+[![Two tracks loop around an open rectangle, bending around staggered tables at one end.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="364" loading="lazy" }](../../assets/images/shows/2024-03-mount_prospect/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Andrew, Derek, Eric, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 

@@ -26,17 +26,16 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a long double-track rectangular loop.
-
-The main routes in the plan add up to about 200 feet of track.
+Two tracks ran side by side around a long rectangle with an open center.
+The main tracks totaled about 200 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
 [![Two tracks follow the display perimeter around a large open center.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="360" loading="lazy" }](../../assets/images/shows/2024-02-morton_arboretum/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Andrew, Derek, Jim, Kevin, Mark, Matt, Michael, Neil, Roger, Scott, Steve.
 

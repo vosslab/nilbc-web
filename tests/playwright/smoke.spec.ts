@@ -182,7 +182,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
     "aria-current",
     "page",
   );
-  const archive = page.getByRole("table", { name: /Every documented past club show/ });
+  const archive = page.getByRole("table", { name: /Past club shows/ });
   await expect(archive).toBeVisible();
   expect(await archive.locator("tbody tr").count()).toBeGreaterThan(1);
 
@@ -225,10 +225,10 @@ test("the show archive remains useful without its sorting enhancement", async ({
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
   await page.goto("/shows/past-shows/");
-  await expect(page.getByRole("table", { name: /Every documented past club show/ })).toBeVisible();
+  await expect(page.getByRole("table", { name: /Past club shows/ })).toBeVisible();
   await expect(page.getByRole("button", { name: "Village", exact: true })).toHaveCount(0);
   await expect(page.locator("tbody th a").first()).toHaveAttribute("href", /\.\.\/.+\//);
-  await expect(page.getByRole("columnheader", { name: "Members exhibiting" })).toBeVisible();
+  await expect(page.getByRole("columnheader", { name: "Members with a display" })).toBeVisible();
   await context.close();
 });
 
@@ -448,8 +448,8 @@ test("Past shows sorts recorded figures before missing figures in either directi
   page,
 }) => {
   await page.goto("/shows/past-shows/");
-  const table = page.getByRole("table", { name: /Every documented past club show/ });
-  const members = table.getByRole("button", { name: "Members exhibiting" });
+  const table = page.getByRole("table", { name: /Past club shows/ });
+  const members = table.getByRole("button", { name: "Members with a display" });
   await expect(members).toBeVisible();
   const column = await members.evaluate((button) => button.closest("th")!.cellIndex);
 
@@ -475,7 +475,7 @@ test("Past shows uses the desktop width and scrolls inside the table on a phone"
   page,
 }) => {
   await page.goto("/shows/past-shows/");
-  const region = page.getByRole("region", { name: /Every documented past club show/ });
+  const region = page.getByRole("region", { name: /Past club shows/ });
   await page.evaluate(() => document.fonts.ready);
   for (const width of [1280, 1440, 390]) {
     await page.setViewportSize({ width, height: 800 });

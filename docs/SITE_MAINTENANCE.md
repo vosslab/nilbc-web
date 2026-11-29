@@ -336,10 +336,17 @@ alignment. Store coordinates in studs, with 32 studs for each nominal 10-inch ba
 Tables view for the physical tabletop edges and the Modules view for the main routes. Record how
 the views align in the local calibration notes.
 
+A red X on a table tells Roger that the exhibitor will bring it, so he can leave that table off
+his packing list. Draw the entire tabletop with the usual baseplates. Keep its routes and member
+credit, and omit the packing mark from the public SVG and show page.
+
 Add a bridge only where the evidence shows a real opening in the tabletops and a deck that spans
 it. Trace the supported deck extent and list the routes it carries. The full width of each main
 route, including the ties, must lie on tabletops or on a deck assigned to that route. Use Brick
 Track Planner S16 straights and 11.25-degree R104 or R120 sections where they fit the drawing.
+Check the planner templates for known member modules before tracing a return by hand. For
+example, Aurora uses the mirrored `r120-corner-return.ldr` on Scott's tables. Match both track
+connections and keep the table outlines from Roger's drawing.
 Trace the centerline where an exact part sequence would distort the source. Resolve any unclear
 table or bridge geometry against the source before publishing the plan.
 
@@ -353,7 +360,7 @@ The two tables in this example leave a 32-stud gap. The bridge overlaps each tab
 and carries both routes.
 
 ```yaml
-title: Example Library display plan
+title: Example Library show layout
 description: Two main routes join two display tables across a short bridge.
 revision: A
 tables:
@@ -381,6 +388,45 @@ lists the centerline points that follow the preceding segment. `labels` accept o
 names plus an anchor and optional leader endpoint. A bridge names the route IDs it carries and a
 rectangle or polygon `deck`.
 
+Trace each builder's display boundary from the final Modules panel. A module can span several
+tables, end halfway across one, or sit on a detached island. This example shows Mark's two
+Northbrook displays in stud coordinates.
+
+```yaml
+displays:
+  - {member: mark, areas: [[0, 0, 192, 192]]}
+  - {member: mark, variant: 2, areas: [[192, 0, 192, 128]]}
+```
+
+Use the same member key for both builds and a separate variant for each documented display.
+Keep common infrastructure and areas with unknown ownership neutral. Color fills clip to actual
+table surfaces. Compare any uncolored strip with the PDF's module dimensions. A transposed
+width and depth can leave a strip even when the label sits in the right place. When correcting
+a measured boundary, also update the matching private footage assignment.
+
+### Change the baseplate palette
+
+Set `default` in [show_layout_palettes.yml](../data/show_layout_palettes.yml), then run
+`source source_me.sh && python3 devel/generate_content.py --show-layout` to update every show.
+
+- `lego` uses the six Brick Track Planner baseplate swatches. Each show alternates blue, green
+  and neutral across touching displays. The generator tries corner contacts as well as shared
+  edges. If a map needs a fourth color, it can use the second shade of a family.
+- `rainbow` uses the Light column of [COLOR_PALETTE.md](COLOR_PALETTE.md) and separates
+  touching displays that prefer the same swatch.
+- `roger` uses the member grid colors from Roger's final drawings. For a drawing-specific
+  exception, set `roger_color` on the display to a quoted six-digit hex or `uncolored`.
+
+Add new member and variant keys to the palette file. This command writes a standalone SVG
+for each scheme so you can compare them locally.
+
+```sh
+source source_me.sh && python3 devel/generate_content.py --show-layout 2026-10-northbrook \
+  --preview-palettes LOCAL_ONLY/palette_previews
+```
+
+### Render and review diagrams
+
 The generator rotates a taller plan clockwise so its longest dimension is horizontal. Write the
 public description without screen directions such as left, right, upper, or lower.
 
@@ -392,8 +438,9 @@ source source_me.sh && python3 devel/generate_content.py --check
 ```
 
 The first command writes the SVG and the marked `show-layout` region in the matching show page.
-The diagram links to a 1,440-pixel-wide SVG for closer inspection. The page lists the first names
-on the plan alphabetically, once per name. The Markdown comment preserves the drawing credit,
+The diagram links to a 1,440-pixel-wide SVG for closer inspection. Under "Members with a display,"
+the page credits each first name once, in alphabetical order, including exhibit-only contributors.
+Describe what visitors could see in the "Show layout" section. The Markdown comment preserves the drawing credit,
 revision, and original area labels. The SVG also carries the credit in its metadata.
 The second reports every stale generated layout and collection file. Add the marker pair to a new
 show page before generation:
@@ -410,9 +457,9 @@ route can still be the wrong route, and an omitted island can pass every geometr
 discrepancies against the drawing, correct the YAML, regenerate, and compare again. Keep any
 attribution the source leaves unclear in the private review notes.
 Open the built page at phone and desktop widths and check that the tables, routes, deck, baseplates,
-and labels remain legible. Omit doubtful builder labels. Use an installed view or report for
-claims about the installed display. When a plan-based main-track estimate is available, state the
-rounded feet beside the plan.
+and labels remain legible. Omit doubtful builder labels. Use the final drawing for the display
+arrangement and the main-track estimate. Give the rounded length beside the map, for example,
+"The main tracks totaled about 170 feet." Use show photos or reports for other details.
 
 ### Measure each member's mainline
 
@@ -420,8 +467,6 @@ For the club's footage records, use the final drawing as the displayed arrangeme
 **Modules** panel for every assignment, including detached islands and collaborations. A name on
 the **Tables** panel can identify the table's owner. Keep the spelling and initials that distinguish
 members. Record a joint assignment together when the drawing gives no individual split.
-Read any red table marks against the table boundaries, module caption, and drawn track. At
-Brickworld Chicago, a single marked table can sit inside a larger named module carrying mainline.
 
 Keep one private file at `LOCAL_ONLY/member_track/assignments/<event-id>.yml`. Record the
 `revision`, the PDF `source` relative to `LOCAL_ONLY/niltc-roger-snow-layouts/`, and a `members`

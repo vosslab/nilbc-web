@@ -1,5 +1,5 @@
-title: Mount Prospect Public Library display plan, March 2024
-description: Two tracks loop around an open rectangular display with a stepped lower return.
+title: Mount Prospect Public Library show layout, March 2024
+description: Two tracks loop around an open rectangle, bending around staggered tables at one end.
 revision: C
 schematic: true
 tables:
@@ -29,6 +29,31 @@ tables:
   - [1024, 512, 192, 96]
   - [1216, 512, 128, 96]
   - [1344, 512, 128, 96]
+displays:
+  - member: neil
+    areas: [[0, 32, 192, 128]]
+  - member: matt
+    areas: [[192, 32, 192, 128]]
+  - member: derek
+    areas: [[384, 32, 128, 128]]
+  - member: andrew
+    areas: [[512, 32, 96, 128]]
+  - member: eric
+    areas: [[608, 32, 192, 128]]
+  - member: roger
+    areas: [[1152, 0, 320, 256]]
+  - member: mark
+    areas: [[0, 160, 128, 416]]
+  - member: steve
+    areas: [[128, 448, 128, 128]]
+  - member: kerry
+    areas: [[256, 384, 128, 192]]
+  - member: stash
+    areas: [[384, 384, 128, 192]]
+  - member: lisa
+    areas: [[512, 448, 256, 128]]
+  - member: michael
+    areas: [[768, 416, 256, 192], [1024, 512, 320, 96], [1344, 256, 128, 352]]
 routes:
   - id: outer-mainline
     closed: true
@@ -63,41 +88,16 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [1056, 32, 96, 32]
 labels:
-  - first_name: Steve
-    at: [156.8, 646.4]
-    leader: [176, 483.2]
-  - first_name: Kerry
-    at: [313.6, 646.4]
-    leader: [329.6, 428.8]
-  - first_name: Lisa
-    at: [608, 646.4]
-    leader: [614.4, 483.2]
-  - first_name: Michael
-    at: [950.4, 678.4]
-    leader: [940.8, 467.2]
-  - first_name: Roger
-    at: [1270.4, 147.2]
-  - first_name: Neil
-    at: [96, -54.4]
-    leader: [96, 92.8]
-  - first_name: Matt
-    at: [288, -54.4]
-    leader: [288, 92.8]
-  - first_name: Derek
-    at: [448, -54.4]
-    leader: [448, 92.8]
-  - first_name: Andrew
-    at: [560, -54.4]
-    leader: [560, 92.8]
-  - first_name: Eric
-    at: [704, -54.4]
-    leader: [704, 92.8]
-  - first_name: Mark
-    at: [-64, 352]
-    leader: [64, 352]
-  - first_name: Stash
-    at: [448, 646.4]
-    leader: [448, 480]
-  - first_name: Michael
-    at: [1433.6, 352]
-    leader: [1408, 352]
+  - Steve
+  - Kerry
+  - Lisa
+  - {first_name: Michael, areas: [1, 2]}
+  - Roger
+  - Neil
+  - Matt
+  - Derek
+  - Andrew
+  - Eric
+  - Mark
+  - Stash
+  - {first_name: Michael, areas: [3]}

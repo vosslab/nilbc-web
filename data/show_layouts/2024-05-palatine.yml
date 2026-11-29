@@ -1,4 +1,4 @@
-title: Palatine Public Library display plan, May 2024
+title: Palatine Public Library show layout, May 2024
 description: Two tracks follow the outside of a broad, courtyard-like display.
 revision: B
 schematic: true
@@ -28,6 +28,33 @@ tables:
   - [896, 480, 128, 192]
   - [1024, 512, 192, 128]
   - [1216, 512, 192, 128]
+displays:
+  - member: roger
+    areas: [[0, 0, 256, 640]]
+  - member: steve
+    areas: [[352, 0, 128, 128]]
+  - member: dt
+    areas: [[480, 0, 192, 128]]
+  - member: stash
+    areas: [[672, 0, 128, 192]]
+  - member: kerry
+    areas: [[800, 0, 128, 192]]
+  - member: derek
+    areas: [[928, 0, 96, 128]]
+  - member: jason
+    areas: [[1024, 0, 128, 128]]
+  - member: neil
+    areas: [[1152, 0, 128, 192], [1280, 0, 128, 320]]
+  - member: anna
+    areas: [[1280, 320, 128, 192]]
+  - member: matt
+    areas: [[256, 512, 128, 128]]
+  - member: eric
+    areas: [[384, 512, 384, 128]]
+  - member: michael
+    areas: [[768, 480, 256, 192]]
+  - member: mark
+    areas: [[1024, 512, 384, 128]]
 routes:
   - id: outer-mainline
     closed: true
@@ -60,41 +87,16 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [256, 0, 96, 32]
 labels:
-  - first_name: Roger
-    at: [144, 323.2]
-  - first_name: Steve
-    at: [400, -60.8]
-    leader: [416, 96]
-  - first_name: DT
-    at: [553.6, -60.8]
-    leader: [569.6, 96]
-  - first_name: Stash
-    at: [713.6, -60.8]
-    leader: [736, 144]
-  - first_name: Kerry
-    at: [867.2, -60.8]
-    leader: [864, 144]
-  - first_name: Derek
-    at: [1056, -60.8]
-    leader: [976, 96]
-  - first_name: Jason
-    at: [1228.8, -60.8]
-    leader: [1088, 96]
-  - first_name: Neil
-    at: [1529.6, 156.8]
-    leader: [1328, 236.8]
-  - first_name: Anna
-    at: [1526.4, 422.4]
-    leader: [1328, 441.6]
-  - first_name: Matt
-    at: [320, 720]
-    leader: [320, 576]
-  - first_name: Eric
-    at: [576, 720]
-    leader: [576, 576]
-  - first_name: Michael
-    at: [896, 748.8]
-    leader: [896, 547.2]
-  - first_name: Mark
-    at: [1190.4, 720]
-    leader: [1187.2, 569.6]
+  - Roger
+  - Steve
+  - DT
+  - Stash
+  - Kerry
+  - Derek
+  - Jason
+  - Neil
+  - Anna
+  - Matt
+  - Eric
+  - Michael
+  - Mark

@@ -37,12 +37,13 @@ def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
 	if credits:
 		import show_layouts.model
 		members = show_layouts.model.member_roster(credits)
-		image += f"\n\n### Members on the display plan\n\n{members}."
+		image += f"\n\n### Members with a display {{#members-on-the-display-plan}}\n\n{members}."
 	return f"{image}\n\n<!-- {note} -->"
 
 
 def show_layout_outputs(
 	root: pathlib.Path, show_ids: set[str] | None, prior_outputs: dict[pathlib.Path, str] | None = None,
+	preview_dir: pathlib.Path | None = None,
 ) -> dict[pathlib.Path, str]:
 	"""Render checked-in layout sources without changing pages that lack one."""
 	data_dir = root / "data" / "show_layouts"
@@ -59,10 +60,14 @@ def show_layout_outputs(
 			unknown = ", ".join(sorted(unknown_ids))
 			raise ValueError(f"No layout YAML for: {unknown}")
 	import show_layouts.model
+	import show_layouts.palette
 	import show_layouts.svg
 	import show_layouts.track
 
 	assets = show_layouts.track.load_planner_assets(assets_path)
+	palette_path = root / "data/show_layout_palettes.yml"
+	schemes = show_layouts.palette.SCHEMES if preview_dir is not None else (None,)
+	palettes = [show_layouts.palette.load_palette(palette_path, name) for name in schemes]
 	outputs = {}
 	prior_outputs = prior_outputs or {}
 	for source in sources:
@@ -70,7 +75,12 @@ def show_layout_outputs(
 		if show_ids is not None and show_id not in show_ids:
 			continue
 		layout = show_layouts.model.load_layout(source)
-		rendered = show_layouts.svg.render_svg(layout, assets)
+		if preview_dir is not None:
+			for palette in palettes:
+				rendered = show_layouts.svg.render_svg(layout, assets, palette)
+				outputs[preview_dir / f"{show_id}-{palette.name}.svg"] = rendered.svg
+			continue
+		rendered = show_layouts.svg.render_svg(layout, assets, palettes[0])
 		page = root / "site_src" / "shows" / show_id / "index.md"
 		if not page.exists():
 			raise ValueError(f"{source.relative_to(root)} has no matching show page")
@@ -149,6 +159,10 @@ def main() -> None:
 		"--show-layout", nargs="*", metavar="SHOW_ID",
 		help="Regenerate one or more display plans, or every checked-in layout source",
 	)
+	parser.add_argument(
+		"--preview-palettes", type=pathlib.Path, metavar="DIRECTORY",
+		help="Write one standalone SVG per color scheme to this directory",
+	)
 	args = parser.parse_args()
 	result = subprocess.run(
 		["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True, check=True,
@@ -156,7 +170,9 @@ def main() -> None:
 	root = pathlib.Path(result.stdout.strip())
 	sys.path.insert(0, str(root))
 	show_ids = None if not args.show_layout else set(args.show_layout)
-	if args.show_layout is None:
+	if args.preview_palettes is not None:
+		outputs = show_layout_outputs(root, show_ids, preview_dir=args.preview_palettes)
+	elif args.show_layout is None:
 		outputs = generated_outputs(root)
 	else:
 		outputs = show_layout_outputs(root, show_ids)
@@ -165,12 +181,12 @@ def main() -> None:
 		if not path.exists() or path.read_text(encoding="utf-8") != content
 	]
 	if args.check and changed:
-		stale = ", ".join(str(path.relative_to(root)) for path in changed)
+		stale = ", ".join(str(path.relative_to(root) if path.is_relative_to(root) else path) for path in changed)
 		raise ValueError(f"Regenerate local content with devel/generate_content.py: {stale}")
 	for path in changed:
 		path.parent.mkdir(parents=True, exist_ok=True)
 		path.write_text(outputs[path], encoding="utf-8")
-		print(f"Updated {path.relative_to(root)}")
+		print(f"Updated {path.relative_to(root) if path.is_relative_to(root) else path}")
 	if not changed:
 		print("Generated collection content is current.")
 

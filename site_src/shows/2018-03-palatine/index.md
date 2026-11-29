@@ -28,7 +28,7 @@ Palatine
 
 ## Display
 
-- Advertised track length: about 200 feet
+The library advertised about 200 feet of track.
 
 Cityscapes and running trains filled the display.
 

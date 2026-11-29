@@ -17,7 +17,16 @@ const { values } = parseArgs({
 const planner = path.resolve(values.planner ?? path.join(root, "..", "brick-track-planner"));
 const output = path.join(root, "data/show_layouts/planner_assets.json");
 const tsx = path.join(planner, "node_modules/.bin/tsx");
-const ids = ["lego:rc-s16", "bricktracks:r104", "bricktracks:r120"];
+const ids = [
+  "lego:rc-s16",
+  "bricktracks:r104",
+  "bricktracks:r120",
+  "trixbrix:s32",
+  "bricktracks:s08",
+  "bricktracks:s04",
+  "trixbrix:s02",
+  "trixbrix:s01",
+];
 
 const program = `// @ts-nocheck
 import childProcess from "node:child_process";

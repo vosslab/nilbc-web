@@ -26,17 +26,16 @@ Northbrook, IL
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop with a short bridge between tables.
-
-The main routes in the plan add up to about 170 feet of track.
+Two tracks circled the display, crossing a short bridge between Roger's and Celeste's tables.
+The main tracks totaled about 170 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![A double-track loop follows the measured display tables. A short bridge connects Roger's and Celeste's tables.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="716" loading="lazy" }](../../assets/images/shows/2026-10-northbrook/layout.svg)
+[![A double-track loop follows the display tables. A short bridge connects Roger's and Celeste's displays.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="716" loading="lazy" }](../../assets/images/shows/2026-10-northbrook/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 

@@ -1,3 +1,19 @@
+## 2026-11-29
+
+### Behavior or Interface Changes
+
+- Rebuild Scott's Aurora turnaround with the R120 corner return from Brick Track Planner.
+  Connect its two lanes to the long display and include only the track symbols each show uses.
+- Credit builders under "Members with a display" on show pages. Describe the tracks, bridges,
+  and exhibits in visitor language and distinguish main-track estimates from whole-show lengths.
+- Color member display areas on all show diagrams. The public LEGO scheme separates
+  neighboring builds by blue, green, or neutral family. The generator also supports the
+  site rainbow and Roger's CAD colors.
+- Correct the boundaries between Roger and Mark at Barrington and Steve and Kerry at
+  Northbrook. Color the named detached displays from the final plans.
+- Restore the full tabletop footprint of Scott's June 2025 Brickworld module. Document how
+  to include member-supplied tables when transcribing Roger's drawings.
+
 ## 2026-11-28
 
 ### Additions and New Features

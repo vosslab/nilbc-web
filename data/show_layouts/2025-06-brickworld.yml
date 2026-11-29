@@ -1,5 +1,5 @@
-title: Brickworld Chicago display plan, June 2025
-description: Two main tracks follow a stepped table arrangement around a large open center, beside a separate display bank.
+title: Brickworld Chicago show layout, June 2025
+description: Two tracks follow the staggered edges of the tables around a large open center. A separate island of displays sits beside the railway.
 revision: E
 schematic: true
 tables:
@@ -12,6 +12,7 @@ tables:
   - [544, 128, 128, 96]
   - [544, 224, 128, 96]
   - [800, 0, 192, 64]
+  - [800, 64, 192, 128]
   - [992, 0, 128, 192]
   - [1120, 0, 96, 192]
   - [1216, 0, 128, 192]
@@ -40,6 +41,56 @@ tables:
   - [1840, 256, 192, 128]
   - [1840, 384, 192, 128]
   - [1840, 512, 192, 128]
+displays:
+  - member: neil
+    areas: [[0, 0, 128, 192]]
+  - member: matt
+    areas: [[128, 0, 384, 96], [-64, 192, 128, 128]]
+  - member: roger
+    areas: [[576, 0, 96, 320]]
+  - member: scott-1
+    areas: [[800, 0, 192, 192]]
+  - member: dt
+    areas: [[992, 0, 224, 192]]
+  - member: anna
+    areas: [[1216, 0, 320, 192]]
+  - member: celeste
+    areas: [[1408, 192, 128, 96]]
+  - member: derek
+    areas: [[1408, 288, 128, 128]]
+  - member: kevin-2
+    areas: [[0, 320, 448, 288]]
+  - member: leslie
+    areas: [[448, 448, 384, 128]]
+  - member: susan
+    areas: [[832, 448, 96, 128]]
+  - member: mark
+    variant: 1
+    areas: [[928, 480, 64, 128]]
+  - member: mark
+    variant: 2
+    areas: [[992, 480, 192, 128]]
+  - member: mark
+    variant: 3
+    areas: [[1184, 416, 352, 192]]
+  - member: roger
+    variant: 2
+    areas: [[1840, -256, 192, 256]]
+  - member: kerry
+    areas: [[1840, 0, 192, 96]]
+  - member: derek
+    variant: 2
+    areas: [[1840, 96, 192, 96]]
+  - member: adam
+    variant: 1
+    areas: [[1840, 192, 192, 288]]
+  - member: adam
+    variant: 2
+    areas: [[1840, 480, 192, 16]]
+  - member: lisa
+    areas: [[1840, 496, 192, 96]]
+  - member: michael
+    areas: [[1840, 592, 192, 48]]
 routes:
   - id: outer
     closed: true
@@ -68,25 +119,25 @@ bridges:
   - routes: [outer, inner]
     deck: [672, 0, 128, 32]
 labels:
-  - {first_name: Neil, at: [73.6, 153.6]}
-  - {first_name: Matt, at: [320, 70.4]}
-  - {first_name: Roger, at: [604.8, 227.2]}
-  - {first_name: Scott, at: [896, -38.4], leader: [896, 48]}
-  - {first_name: DT, at: [1104, 118.4]}
-  - {first_name: Anna, at: [1360, 118.4]}
-  - {first_name: Celeste, at: [1606.4, 240], leader: [1491.2, 240]}
-  - {first_name: Derek, at: [1606.4, 352], leader: [1491.2, 352]}
-  - {first_name: Mark, at: [1334.4, 470.4]}
-  - {first_name: Mark, at: [1131, 502.4]}
-  - {first_name: Mark, at: [979, 502.4]}
-  - {first_name: Susan, at: [880, 409], leader: [880, 478]}
-  - {first_name: Leslie, at: [640, 505.6]}
-  - {first_name: Kevin, at: [233.6, 502.4]}
-  - {first_name: Matt, at: [-115.2, 262.4], leader: [-22.4, 262.4]}
-  - {first_name: Roger, at: [1936, -131.2]}
-  - {first_name: Kerry, at: [1936, 51.2]}
-  - {first_name: Derek, at: [1936, 147.2]}
-  - {first_name: Adam, at: [1936, 339.2]}
-  - {first_name: Lisa, at: [1936, 528]}
-  - {first_name: Michael, at: [1763.2, 608], leader: [1859.2, 598.4]}
-  - {first_name: Adam, at: [2131.2, 640], leader: [2006.4, 630.4]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Scott, display: scott-1, areas: [1]}
+  - {first_name: DT, display: dt, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Celeste, display: celeste, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Mark, display: mark/3, areas: [1]}
+  - {first_name: Mark, display: mark/2, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Leslie, display: leslie, areas: [1]}
+  - {first_name: Kevin, display: kevin-2, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [2]}
+  - {first_name: Roger, display: roger/2, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Derek, display: derek/2, areas: [1]}
+  - {first_name: Adam, display: adam, areas: [1]}
+  - {first_name: Lisa, display: lisa, areas: [1]}
+  - {first_name: Michael, display: michael, areas: [1]}
+  - {first_name: Adam, display: adam/2, areas: [1]}

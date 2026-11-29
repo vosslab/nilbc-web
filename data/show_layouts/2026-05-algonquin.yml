@@ -1,5 +1,5 @@
-title: Algonquin Public Library display plan, May 2026
-description: Two mainlines circle the display tables and share a bridge between Jason and Susan.
+title: Algonquin Public Library show layout, May 2026
+description: Two tracks circle the display tables and cross a bridge that joins Jason's and Susan's displays.
 revision: A
 tables:
   - [0, 0, 192, 128]
@@ -17,6 +17,27 @@ tables:
   - [0, 768, 128, 128]
   - [128, 768, 192, 128]
   - [320, 768, 192, 128]
+displays:
+  - member: jason
+    areas: [[0, 0, 192, 128], [0, 128, 192, 64]]
+  - member: susan
+    areas: [[320, 0, 192, 128]]
+  - member: roger
+    areas: [[512, 0, 128, 192], [544, 192, 96, 128]]
+  - member: tyler
+    areas: [[512, 320, 128, 192]]
+  - member: kerry
+    areas: [[512, 512, 128, 128], [512, 640, 128, 128]]
+  - member: neil
+    areas: [[512, 768, 128, 128]]
+  - member: mark
+    variant: 1
+    areas: [[128, 768, 192, 128]]
+  - member: mark
+    variant: 2
+    areas: [[320, 768, 192, 128]]
+  - member: stash
+    areas: [[0, 192, 128, 192], [0, 384, 128, 192], [0, 576, 128, 192], [0, 768, 128, 128]]
 routes:
   - id: outer
     closed: true
@@ -102,12 +123,12 @@ bridges:
   - routes: [outer, inner]
     deck: [188, 0, 136, 32]
 labels:
-  - {first_name: Jason, at: [99, 122]}
-  - {first_name: Susan, at: [414, 80]}
-  - {first_name: Roger, at: [583, 228]}
-  - {first_name: Tyler, at: [560, 432]}
-  - {first_name: Kerry, at: [560, 663]}
-  - {first_name: Stash, at: [73, 482]}
-  - {first_name: Mark, at: [111, 842]}
-  - {first_name: Mark, at: [326, 842]}
-  - {first_name: Neil, at: [532, 842]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [2]}
+  - {first_name: Tyler, display: tyler, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [2]}
+  - {first_name: Stash, display: stash, areas: [2]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Mark, display: mark/2, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}

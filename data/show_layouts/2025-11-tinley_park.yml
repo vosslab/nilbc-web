@@ -1,5 +1,5 @@
-title: Tinley Park Public Library display plan, November 2025
-description: Two railway routes follow the display perimeter, crossing narrow spans between table sections.
+title: Tinley Park Public Library show layout, November 2025
+description: Two tracks run side by side around the display and cross short bridges between tables.
 revision: C
 schematic: true
 tables:
@@ -26,6 +26,25 @@ tables:
   - [576, 832, 128, 128]
   - [608, 960, 96, 128]
   - [608, 1088, 96, 128]
+displays:
+  - member: mark
+    areas: [[0, 0, 576, 128]]
+  - member: roger
+    areas: [[576, 0, 128, 832]]
+  - member: kerry
+    areas: [[0, 128, 128, 320]]
+  - member: stash
+    areas: [[0, 448, 128, 576]]
+  - member: susan
+    areas: [[0, 1024, 224, 384]]
+  - member: scott-2
+    areas: [[320, 1216, 384, 192]]
+  - member: matt
+    areas: [[576, 1088, 128, 128]]
+  - member: derek
+    areas: [[576, 960, 128, 128]]
+  - member: tyler
+    areas: [[576, 832, 128, 128]]
 routes:
   - id: outer-mainline
     closed: true
@@ -116,15 +135,15 @@ routes:
       - [127, 22]
       - [577, 22]
 labels:
-  - {first_name: Mark, at: [430, -54]}
-  - {first_name: Kerry, at: [-42, 340], leader: [80, 345]}
-  - {first_name: Stash, at: [-42, 820], leader: [80, 820]}
-  - {first_name: Susan, at: [177, 1455]}
-  - {first_name: Scott, at: [515, 1455]}
-  - {first_name: Roger, at: [758, 360], leader: [660, 360]}
-  - {first_name: Tyler, at: [758, 860], leader: [660, 860]}
-  - {first_name: Derek, at: [758, 1015], leader: [660, 1015]}
-  - {first_name: Matt, at: [758, 1170], leader: [660, 1170]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Scott, display: scott-2, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Tyler, display: tyler, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [215, 1369, 116, 39]

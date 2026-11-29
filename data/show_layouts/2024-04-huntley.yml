@@ -1,5 +1,5 @@
-title: Huntley Area Public Library display plan, April 2024
-description: Two track routes surround a long, open-center arrangement of display modules.
+title: Huntley Area Public Library show layout, April 2024
+description: Two tracks surround a long display with an open center.
 revision: D
 schematic: true
 tables:
@@ -40,6 +40,43 @@ tables:
   - [1984, 256, 192, 128]
   - [1984, 384, 192, 128]
   - [1984, 512, 192, 128]
+displays:
+  - member: roger
+    areas: [[0, 0, 288, 384], [0, 384, 512, 256]]
+  - member: stash
+    variant: 1
+    areas: [[416, 0, 448, 128]]
+  - member: stash
+    variant: 2
+    areas: [[864, 0, 128, 192]]
+  - member: kerry
+    variant: 1
+    areas: [[992, 0, 128, 192]]
+  - member: kerry
+    variant: 2
+    areas: [[1120, 0, 320, 128]]
+  - member: derek
+    areas: [[1440, 0, 96, 128]]
+  - member: neil
+    areas: [[1536, 0, 128, 128]]
+  - member: anna
+    areas: [[1664, 0, 192, 128]]
+  - member: jason
+    areas: [[1984, 0, 192, 256]]
+  - member: scott-2
+    areas: [[1984, 256, 192, 384]]
+  - member: dt
+    areas: [[608, 480, 96, 128]]
+  - member: steve
+    areas: [[704, 480, 128, 128]]
+  - member: lisa
+    areas: [[832, 480, 128, 128]]
+  - member: michael
+    areas: [[960, 480, 128, 128]]
+  - member: joel
+    areas: [[1088, 480, 128, 128]]
+  - member: mark
+    areas: [[1216, 448, 128, 192], [1344, 448, 128, 192], [1472, 512, 128, 128], [1600, 512, 192, 128], [1792, 512, 192, 128]]
 routes:
   - id: outer-mainline
     closed: true
@@ -84,44 +121,17 @@ bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [512, 576, 96, 32]
 labels:
-  - first_name: Roger
-    at: [288, 716.8]
-    leader: [336, 470.4]
-  - first_name: Stash
-    at: [729.6, -54.4]
-    leader: [720, 92.8]
-  - first_name: Kerry
-    at: [1148.8, -54.4]
-    leader: [1184, 92.8]
-  - first_name: Derek
-    at: [1388.8, -54.4]
-    leader: [1491.2, 92.8]
-  - first_name: Neil
-    at: [1564.8, -54.4]
-    leader: [1590.4, 92.8]
-  - first_name: Anna
-    at: [1750.4, -54.4]
-    leader: [1756.8, 92.8]
-  - first_name: Jason
-    at: [2272, 179.2]
-    leader: [2080, 204.8]
-  - first_name: Mark
-    at: [1868.8, 720]
-    leader: [1875.2, 563.2]
-  - first_name: DT
-    at: [656, 672]
-    leader: [656, 544]
-  - first_name: Steve
-    at: [768, 672]
-    leader: [768, 544]
-  - first_name: Lisa
-    at: [896, 672]
-    leader: [896, 544]
-  - first_name: Michael
-    at: [1024, 544]
-  - first_name: Joel
-    at: [1152, 672]
-    leader: [1152, 544]
-  - first_name: Scott
-    at: [2272, 422.4]
-    leader: [2080, 422.4]
+  - Roger
+  - Stash
+  - {first_name: Kerry, display: kerry/2}
+  - Derek
+  - Neil
+  - Anna
+  - Jason
+  - Mark
+  - DT
+  - Steve
+  - Lisa
+  - Michael
+  - Joel
+  - {first_name: Scott, display: scott-2}

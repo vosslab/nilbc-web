@@ -330,6 +330,246 @@
           2.875
         ]
       ]
+    },
+    "trixbrix:s32": {
+      "symbol_id": "planner-trixbrix-s32",
+      "svg": "<path id=\"planner-trixbrix-s32-route\" d=\"M -16.0000 0.0000 L 16.0000 0.0000\" fill=\"none\"></path><g id=\"planner-trixbrix-s32\" fill=\"none\" stroke-linejoin=\"round\"><path d=\"M -16.0000 -4.0000 L 16.0000 -4.0000 L 16.0000 4.0000 L -16.0000 4.0000 Z\" fill=\"transparent\" pointer-events=\"none\"></path><g style=\"\"><use href=\"#planner-trixbrix-s32-route\" style=\"display: var(--track-compact, inline); stroke: var(--track-bed, #93948f)\" stroke-width=\"7.5\"></use><path d=\"M -16.0000 3.7500 L -16.0000 -3.7500 M -12.0000 3.7500 L -12.0000 -3.7500 M -8.0000 3.7500 L -8.0000 -3.7500 M -4.0000 3.7500 L -4.0000 -3.7500 M 0.0000 3.7500 L 0.0000 -3.7500 M 4.0000 3.7500 L 4.0000 -3.7500 M 8.0000 3.7500 L 8.0000 -3.7500 M 12.0000 3.7500 L 12.0000 -3.7500 M 16.0000 3.7500 L 16.0000 -3.7500\" stroke-width=\"1.4\" style=\"display: var(--track-sleepers, none); stroke: var(--track-rail, #2d302e)\"></path><path d=\"M -16.0000 3.7500 L -16.0000 -3.7500 M -12.0000 3.7500 L -12.0000 -3.7500 M -8.0000 3.7500 L -8.0000 -3.7500 M -4.0000 3.7500 L -4.0000 -3.7500 M 0.0000 3.7500 L 0.0000 -3.7500 M 4.0000 3.7500 L 4.0000 -3.7500 M 8.0000 3.7500 L 8.0000 -3.7500 M 12.0000 3.7500 L 12.0000 -3.7500 M 16.0000 3.7500 L 16.0000 -3.7500\" stroke-width=\"0.95\" style=\"display: var(--track-sleepers, none); stroke: var(--track-tie, #858882)\"></path><path d=\"M -16.0000 -2.5000 L 16.0000 -2.5000 M -16.0000 2.5000 L 16.0000 2.5000\" style=\"stroke: var(--track-rail, #22272d)\" stroke-width=\"1.25\" data-rail=\"true\"></path><path d=\"M -16.0000 -2.5000 L 16.0000 -2.5000 M -16.0000 2.5000 L 16.0000 2.5000\" stroke=\"#e3e7eb\" stroke-width=\"0.46\" pointer-events=\"none\"></path></g></g>",
+      "entries": {
+        "a": {
+          "place": [
+            16,
+            0,
+            0
+          ],
+          "exit": [
+            32,
+            0,
+            0
+          ]
+        },
+        "b": {
+          "place": [
+            16,
+            0,
+            180
+          ],
+          "exit": [
+            32,
+            0,
+            0
+          ]
+        }
+      },
+      "footprint": [
+        [
+          -16,
+          -4
+        ],
+        [
+          16,
+          -4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          -16,
+          4
+        ]
+      ]
+    },
+    "bricktracks:s08": {
+      "symbol_id": "planner-bricktracks-s08",
+      "svg": "<path id=\"planner-bricktracks-s08-route\" d=\"M -4.0000 0.0000 L 4.0000 0.0000\" fill=\"none\"></path><g id=\"planner-bricktracks-s08\" fill=\"none\" stroke-linejoin=\"round\"><path d=\"M -4.0000 -4.0000 L 4.0000 -4.0000 L 4.0000 4.0000 L -4.0000 4.0000 Z\" fill=\"transparent\" pointer-events=\"none\"></path><g style=\"\"><use href=\"#planner-bricktracks-s08-route\" style=\"display: var(--track-compact, inline); stroke: var(--track-bed, #93948f)\" stroke-width=\"7.5\"></use><path d=\"M -4.0000 3.7500 L -4.0000 -3.7500 M 0.0000 3.7500 L 0.0000 -3.7500 M 4.0000 3.7500 L 4.0000 -3.7500\" stroke-width=\"1.4\" style=\"display: var(--track-sleepers, none); stroke: var(--track-rail, #2d302e)\"></path><path d=\"M -4.0000 3.7500 L -4.0000 -3.7500 M 0.0000 3.7500 L 0.0000 -3.7500 M 4.0000 3.7500 L 4.0000 -3.7500\" stroke-width=\"0.95\" style=\"display: var(--track-sleepers, none); stroke: var(--track-tie, #858882)\"></path><path d=\"M -4.0000 -2.5000 L 4.0000 -2.5000 M -4.0000 2.5000 L 4.0000 2.5000\" style=\"stroke: var(--track-rail, #22272d)\" stroke-width=\"1.25\" data-rail=\"true\"></path><path d=\"M -4.0000 -2.5000 L 4.0000 -2.5000 M -4.0000 2.5000 L 4.0000 2.5000\" stroke=\"#e3e7eb\" stroke-width=\"0.46\" pointer-events=\"none\"></path></g></g>",
+      "entries": {
+        "a": {
+          "place": [
+            4,
+            0,
+            0
+          ],
+          "exit": [
+            8,
+            0,
+            0
+          ]
+        },
+        "b": {
+          "place": [
+            4,
+            0,
+            180
+          ],
+          "exit": [
+            8,
+            0,
+            0
+          ]
+        }
+      },
+      "footprint": [
+        [
+          -4,
+          -4
+        ],
+        [
+          4,
+          -4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          -4,
+          4
+        ]
+      ]
+    },
+    "bricktracks:s04": {
+      "symbol_id": "planner-bricktracks-s04",
+      "svg": "<path id=\"planner-bricktracks-s04-route\" d=\"M -2.0000 0.0000 L 2.0000 0.0000\" fill=\"none\"></path><g id=\"planner-bricktracks-s04\" fill=\"none\" stroke-linejoin=\"round\"><path d=\"M -2.0000 -4.0000 L 2.0000 -4.0000 L 2.0000 4.0000 L -2.0000 4.0000 Z\" fill=\"transparent\" pointer-events=\"none\"></path><g style=\"\"><use href=\"#planner-bricktracks-s04-route\" style=\"display: var(--track-compact, inline); stroke: var(--track-bed, #93948f)\" stroke-width=\"7.5\"></use><path d=\"M -2.0000 3.7500 L -2.0000 -3.7500 M 2.0000 3.7500 L 2.0000 -3.7500\" stroke-width=\"1.4\" style=\"display: var(--track-sleepers, none); stroke: var(--track-rail, #2d302e)\"></path><path d=\"M -2.0000 3.7500 L -2.0000 -3.7500 M 2.0000 3.7500 L 2.0000 -3.7500\" stroke-width=\"0.95\" style=\"display: var(--track-sleepers, none); stroke: var(--track-tie, #858882)\"></path><path d=\"M -2.0000 -2.5000 L 2.0000 -2.5000 M -2.0000 2.5000 L 2.0000 2.5000\" style=\"stroke: var(--track-rail, #22272d)\" stroke-width=\"1.25\" data-rail=\"true\"></path><path d=\"M -2.0000 -2.5000 L 2.0000 -2.5000 M -2.0000 2.5000 L 2.0000 2.5000\" stroke=\"#e3e7eb\" stroke-width=\"0.46\" pointer-events=\"none\"></path></g></g>",
+      "entries": {
+        "a": {
+          "place": [
+            2,
+            0,
+            0
+          ],
+          "exit": [
+            4,
+            0,
+            0
+          ]
+        },
+        "b": {
+          "place": [
+            2,
+            0,
+            180
+          ],
+          "exit": [
+            4,
+            0,
+            0
+          ]
+        }
+      },
+      "footprint": [
+        [
+          -2,
+          -4
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          -2,
+          4
+        ]
+      ]
+    },
+    "trixbrix:s02": {
+      "symbol_id": "planner-trixbrix-s02",
+      "svg": "<path id=\"planner-trixbrix-s02-route\" d=\"M -1.0000 0.0000 L 1.0000 0.0000\" fill=\"none\"></path><g id=\"planner-trixbrix-s02\" fill=\"none\" stroke-linejoin=\"round\"><path d=\"M -1.0000 -4.0000 L 1.0000 -4.0000 L 1.0000 4.0000 L -1.0000 4.0000 Z\" fill=\"transparent\" pointer-events=\"none\"></path><g style=\"\"><use href=\"#planner-trixbrix-s02-route\" style=\"display: var(--track-compact, inline); stroke: var(--track-bed, #93948f)\" stroke-width=\"7.5\"></use><path d=\"M -1.0000 3.7500 L -1.0000 -3.7500\" stroke-width=\"1.4\" style=\"display: var(--track-sleepers, none); stroke: var(--track-rail, #2d302e)\"></path><path d=\"M -1.0000 3.7500 L -1.0000 -3.7500\" stroke-width=\"0.95\" style=\"display: var(--track-sleepers, none); stroke: var(--track-tie, #858882)\"></path><path d=\"M -1.0000 -2.5000 L 1.0000 -2.5000 M -1.0000 2.5000 L 1.0000 2.5000\" style=\"stroke: var(--track-rail, #22272d)\" stroke-width=\"1.25\" data-rail=\"true\"></path><path d=\"M -1.0000 -2.5000 L 1.0000 -2.5000 M -1.0000 2.5000 L 1.0000 2.5000\" stroke=\"#e3e7eb\" stroke-width=\"0.46\" pointer-events=\"none\"></path></g></g>",
+      "entries": {
+        "a": {
+          "place": [
+            1,
+            0,
+            0
+          ],
+          "exit": [
+            2,
+            0,
+            0
+          ]
+        },
+        "b": {
+          "place": [
+            1,
+            0,
+            180
+          ],
+          "exit": [
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "footprint": [
+        [
+          -1,
+          -4
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          -1,
+          4
+        ]
+      ]
+    },
+    "trixbrix:s01": {
+      "symbol_id": "planner-trixbrix-s01",
+      "svg": "<path id=\"planner-trixbrix-s01-route\" d=\"M -0.5000 0.0000 L 0.5000 0.0000\" fill=\"none\"></path><g id=\"planner-trixbrix-s01\" fill=\"none\" stroke-linejoin=\"round\"><path d=\"M -0.5000 -4.0000 L 0.5000 -4.0000 L 0.5000 4.0000 L -0.5000 4.0000 Z\" fill=\"transparent\" pointer-events=\"none\"></path><g style=\"\"><use href=\"#planner-trixbrix-s01-route\" style=\"display: var(--track-compact, inline); stroke: var(--track-bed, #93948f)\" stroke-width=\"7.5\"></use><path d=\"M -0.5000 3.7500 L -0.5000 -3.7500\" stroke-width=\"1.4\" style=\"display: var(--track-sleepers, none); stroke: var(--track-rail, #2d302e)\"></path><path d=\"M -0.5000 3.7500 L -0.5000 -3.7500\" stroke-width=\"0.95\" style=\"display: var(--track-sleepers, none); stroke: var(--track-tie, #858882)\"></path><path d=\"M -0.5000 -2.5000 L 0.5000 -2.5000 M -0.5000 2.5000 L 0.5000 2.5000\" style=\"stroke: var(--track-rail, #22272d)\" stroke-width=\"1.25\" data-rail=\"true\"></path><path d=\"M -0.5000 -2.5000 L 0.5000 -2.5000 M -0.5000 2.5000 L 0.5000 2.5000\" stroke=\"#e3e7eb\" stroke-width=\"0.46\" pointer-events=\"none\"></path></g></g>",
+      "entries": {
+        "a": {
+          "place": [
+            0.5,
+            0,
+            0
+          ],
+          "exit": [
+            1,
+            0,
+            0
+          ]
+        },
+        "b": {
+          "place": [
+            0.5,
+            0,
+            180
+          ],
+          "exit": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "footprint": [
+        [
+          -0.5,
+          -4
+        ],
+        [
+          0.5,
+          -4
+        ],
+        [
+          0.5,
+          4
+        ],
+        [
+          -0.5,
+          4
+        ]
+      ]
     }
   }
 }

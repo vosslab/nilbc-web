@@ -26,17 +26,16 @@ Oswego
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop around an open center.
-
-The main routes in the plan add up to about 160 feet of track.
+Two tracks wound around the staggered rows of tables, leaving a broad open space in the middle.
+The main tracks totaled about 160 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
 [![Two main railway routes circle a broad open center framed by stepped display tables.](../../assets/images/shows/2025-10-oswego/layout.svg){ width="720" height="426" loading="lazy" }](../../assets/images/shows/2025-10-oswego/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 

@@ -26,17 +26,16 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows dual loops.
-
-The main routes in the plan add up to about 230 feet of track.
+Two separate islands each had a pair of tracks where trains could circle the display.
+The main tracks totaled about 230 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
 [![Two open display islands each carry a double-track loop.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="334" loading="lazy" }](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, Steve.
 

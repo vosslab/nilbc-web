@@ -1,5 +1,5 @@
-title: Aurora Public Library - Santori Branch display plan, March 2026
-description: Two routes circle the left-hand display. The outer route follows a long row of modules to the far return.
+title: Aurora Public Library - Santori Branch show layout, March 2026
+description: One track circles a group of tables. The outer track continues along a long row of displays before looping back.
 revision: A
 schematic: true
 tables:
@@ -37,114 +37,109 @@ tables:
   - [3264, 320, 192, 64]
   - [3168, 64, 192, 96]
   - [3360, 64, 96, 128]
+displays:
+  - member: jason
+    areas: [[0, 0, 192, 192]]
+  - member: anna
+    areas: [[0, 192, 192, 192], [192, 256, 192, 128]]
+  - member: tyler
+    areas: [[512, 256, 192, 128]]
+  - member: roger
+    areas: [[192, 0, 1024, 64], [704, 256, 512, 128], [960, 224, 256, 32], [1216, 0, 384, 384]]
+  - member: mark
+    variant: 2
+    areas: [[1600, 224, 192, 128]]
+  - member: mark
+    variant: 1
+    areas: [[1792, 224, 192, 128]]
+  - member: michael
+    areas: [[1984, 160, 192, 192]]
+  - member: neil
+    areas: [[2176, 224, 192, 128]]
+  - member: susan
+    areas: [[2496, 224, 192, 128]]
+  - member: matt
+    areas: [[2688, 256, 256, 96]]
+  - member: derek
+    areas: [[2944, 224, 128, 128]]
+  - member: scott-1
+    areas: [[3072, 64, 384, 320]]
 routes:
   - id: outer-mainline
     closed: true
-    points:
-      - [1343, 7]
-      - [1364.2, 8.9]
-      - [1384.7, 14.4]
-      - [1404, 23.3]
-      - [1421.4, 35.5]
-      - [1436.5, 50.6]
-      - [1448.7, 68]
-      - [1457.6, 87.3]
-      - [1463.1, 107.8]
-      - [1465, 129]
-      - [1465, 205]
-      - [1466.5, 225.3]
-      - [1470.8, 244.3]
-      - [1477.9, 261.6]
-      - [1487.8, 277.1]
-      - [1500.2, 290.8]
-      - [1515.3, 302.3]
-      - [1532.9, 311.5]
-      - [1552.9, 318.3]
-      - [1575.3, 322.6]
-      - [1600, 324]
-      - [3072, 324]
-      - [3093.4, 321.1]
-      - [3112.1, 312.8]
-      - [3128.5, 299.9]
-      - [3142.9, 283.2]
-      - [3155.8, 263.4]
-      - [3167.3, 241.3]
-      - [3178, 217.6]
-      - [3188.1, 193.2]
-      - [3198, 168.7]
-      - [3208, 145]
-      - [3219.1, 124.6]
-      - [3231.8, 108.8]
-      - [3245.7, 97]
-      - [3260.4, 89]
-      - [3275.4, 84.1]
-      - [3290.4, 82.1]
-      - [3304.9, 82.4]
-      - [3318.7, 84.6]
-      - [3331.1, 88.3]
-      - [3342, 93]
-      - [3367.5, 102]
-      - [3388.4, 112]
-      - [3405.3, 123]
-      - [3418.4, 135]
-      - [3428.4, 147.8]
-      - [3435.5, 161.3]
-      - [3440.3, 175.6]
-      - [3443.2, 190.5]
-      - [3444.6, 206]
-      - [3445, 222]
-      - [3443, 246.9]
-      - [3437.3, 268.8]
-      - [3428.4, 287.8]
-      - [3416.7, 304]
-      - [3402.8, 317.5]
-      - [3386.9, 328.3]
-      - [3369.6, 336.6]
-      - [3351.4, 342.4]
-      - [3332.7, 345.9]
-      - [3314, 347]
-      - [3307.9, 346.7]
-      - [3302.3, 346.1]
-      - [3297, 345.1]
-      - [3291.9, 343.8]
-      - [3287.1, 342.5]
-      - [3282.5, 341.2]
-      - [3277.9, 339.9]
-      - [3273.3, 338.9]
-      - [3268.7, 338.3]
-      - [3264, 338]
-      - [1600, 338]
-      - [1582.5, 339.5]
-      - [1565.9, 342.5]
-      - [1549.8, 346.7]
-      - [1533.8, 351.7]
-      - [1517.5, 357.1]
-      - [1500.6, 362.6]
-      - [1482.8, 367.6]
-      - [1463.7, 372]
-      - [1442.9, 375.2]
-      - [1420, 377]
-      - [129, 377]
-      - [107.8, 375.1]
-      - [87.3, 369.6]
-      - [68, 360.7]
-      - [50.6, 348.5]
-      - [35.5, 333.4]
-      - [23.3, 316]
-      - [14.4, 296.7]
-      - [8.9, 276.2]
-      - [7, 255]
-      - [7, 129]
-      - [8.9, 107.8]
-      - [14.4, 87.3]
-      - [23.3, 68]
-      - [35.5, 50.6]
-      - [50.6, 35.5]
-      - [68, 23.3]
-      - [87.3, 14.4]
-      - [107.8, 8.9]
-      - [129, 7]
-      - [1343, 7]
+    # R120 corner return (templates/r120-corner-return.ldr in Brick Track Planner).
+    # Mirrored to Scott's tables and traversed from the diagonal approach to the straight lane.
+    start: [3072, 328, 0]
+    segments:
+      - {part: trixbrix:s01}
+      - {part: trixbrix:s02}
+      - {part: bricktracks:s04}
+      - {part: bricktracks:s08}
+      - {part: bricktracks:r104, count: 6, entry: b}
+      - {part: bricktracks:s04}
+      - {part: lego:rc-s16}
+      - {part: trixbrix:s32, count: 3}
+      - {part: bricktracks:r104}
+      - {part: bricktracks:r120, count: 2}
+      - {part: bricktracks:r104, count: 11}
+      - {part: trixbrix:s32}
+      - {part: bricktracks:r120, count: 8}
+      - {part: lego:rc-s16}
+      - {part: trixbrix:s32, count: 7}
+      - trace:
+          - [1600, 344]
+          - [1582.5, 345.3]
+          - [1565.9, 347.9]
+          - [1549.8, 351.6]
+          - [1533.8, 355.9]
+          - [1517.5, 360.5]
+          - [1500.6, 365.1]
+          - [1482.8, 369.3]
+          - [1463.7, 372.9]
+          - [1442.9, 375.5]
+          - [1420, 377]
+          - [129, 377]
+          - [107.8, 375.1]
+          - [87.3, 369.6]
+          - [68, 360.7]
+          - [50.6, 348.5]
+          - [35.5, 333.4]
+          - [23.3, 316]
+          - [14.4, 296.7]
+          - [8.9, 276.2]
+          - [7, 255]
+          - [7, 129]
+          - [8.9, 107.8]
+          - [14.4, 87.3]
+          - [23.3, 68]
+          - [35.5, 50.6]
+          - [50.6, 35.5]
+          - [68, 23.3]
+          - [87.3, 14.4]
+          - [107.8, 8.9]
+          - [129, 7]
+          - [1343, 7]
+          - [1364.2, 8.9]
+          - [1384.7, 14.4]
+          - [1404, 23.3]
+          - [1421.4, 35.5]
+          - [1436.5, 50.6]
+          - [1448.7, 68]
+          - [1457.6, 87.3]
+          - [1463.1, 107.8]
+          - [1465, 129]
+          - [1465, 205]
+          - [1466.5, 225.6]
+          - [1470.8, 245.3]
+          - [1477.9, 263.5]
+          - [1487.8, 279.7]
+          - [1500.2, 294]
+          - [1515.3, 305.9]
+          - [1532.9, 315.4]
+          - [1552.9, 322.3]
+          - [1575.3, 326.6]
+          - [1600, 328]
+          - [3072, 328]
   - id: inner-mainline
     closed: true
     points:
@@ -190,18 +185,18 @@ routes:
       - [129, 23]
       - [1343, 23]
 labels:
-  - {first_name: Jason, at: [153, 140]}
-  - {first_name: Anna, at: [278, 429]}
-  - {first_name: Tyler, at: [602, 429]}
-  - {first_name: Roger, at: [1035, 414]}
-  - {first_name: Mark, at: [1696, 413]}
-  - {first_name: Mark, at: [1888, 270]}
-  - {first_name: Michael, at: [2019, 413]}
-  - {first_name: Neil, at: [2279, 413]}
-  - {first_name: Susan, at: [2584, 400]}
-  - {first_name: Matt, at: [2810, 400]}
-  - {first_name: Derek, at: [3040, 400]}
-  - {first_name: Scott, at: [3300, 423]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [2]}
+  - {first_name: Tyler, display: tyler, areas: [1]}
+  - {first_name: Roger, display: roger, areas: [2]}
+  - {first_name: Mark, display: mark/2, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Michael, display: michael, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Scott, display: scott-1, areas: [1]}
 bridges:
   - routes: [outer-mainline, inner-mainline]
     deck: [374, 346, 148, 38]

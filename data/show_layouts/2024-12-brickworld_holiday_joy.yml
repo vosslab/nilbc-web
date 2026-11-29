@@ -1,5 +1,5 @@
-title: Brickworld Holiday Joy display plan, December 2024
-description: Double-track routes run around the NILTC and Matrix LUG displays. Short spans carry each route across gaps between display panels.
+title: Brickworld Holiday Joy show layout, December 2024
+description: Pairs of tracks loop around the NILTC and Matrix LUG displays, crossing short bridges between tables.
 revision: F
 tables:
   - [1146, 0, 130, 130]
@@ -56,6 +56,56 @@ tables:
   - [258, 776, 128, 194]
   - [0, 970, 194, 130]
   - [194, 970, 192, 130]
+  # The detached 60-by-230-inch Castle Collab display below Matrix LUG.
+  - [40, 1670, 192, 736]
+displays:
+  # Matrix LUG remains outside NILTC's footage measurement, but its members' table areas
+  # belong in the public color treatment.
+  - member: matt
+    roger_color: '#007FFF'
+    areas: [[0, 162, 128, 130], [128, 162, 130, 98], [258, 162, 128, 98],
+      [0, 292, 96, 130], [0, 422, 96, 128]]
+  - member: roger
+    roger_color: '#FFBF00'
+    areas: [[258, 582, 130, 194], [388, 582, 128, 194], [516, 582, 130, 194],
+      [646, 582, 128, 194]]
+  - member: jim
+    areas: [[0, 776, 128, 194], [128, 776, 130, 32], [258, 776, 128, 194],
+      [0, 970, 194, 130], [194, 970, 192, 130]]
+  - member: lisa
+    areas: [[1146, 0, 130, 130]]
+  - member: dt
+    areas: [[1276, 0, 226, 194]]
+  - member: steve
+    areas: [[1502, 0, 258, 194], [40, 1862, 192, 48]]
+  - member: jason
+    areas: [[1760, 0, 228, 194]]
+  - member: anna
+    areas: [[2052, 0, 192, 388]]
+  - member: neil
+    areas: [[2116, 388, 128, 194], [2052, 582, 192, 130]]
+  - member: eric
+    areas: [[2116, 712, 128, 258]]
+  - member: mark
+    areas: [[2116, 970, 128, 388], [1858, 1164, 258, 194]]
+  - member: scott
+    areas: [[1600, 1164, 130, 194]]
+  - member: kevin
+    areas: [[1146, 1066, 194, 292], [1340, 1164, 260, 194], [1098, 130, 130, 712]]
+  - member: mike
+    areas: [[1098, 842, 130, 194]]
+  - member: kerry
+    areas: [[40, 1910, 192, 96]]
+  - member: derek
+    areas: [[40, 2006, 192, 48]]
+  - member: michael
+    areas: [[40, 2054, 192, 48]]
+  - member: adam
+    areas: [[40, 2102, 192, 288], [40, 2390, 192, 16]]
+  - member: roger
+    variant: 2
+    roger_color: '#FFBF00'
+    areas: [[40, 1670, 192, 192]]
 routes:
   - id: niltc_outer
     closed: true
@@ -211,39 +261,23 @@ bridges:
   - routes: [matrix_outer, matrix_inner]
     deck: [764, 742, 154, 34]
 labels:
-  - first_name: Lisa
-    at: [1218, 78]
-  - first_name: DT
-    at: [1389, 115]
-  - first_name: Steve
-    at: [1618, 126]
-  - first_name: Jason
-    at: [1860, 120]
-  - first_name: Anna
-    at: [2126, 198]
-  - first_name: Neil
-    at: [2168, 500]
-  - first_name: Eric
-    at: [2168, 826]
-  - first_name: Mark
-    at: [2034, 1238]
-  - first_name: Scott
-    at: [1706, 1238]
-  - first_name: Kevin
-    at: [1266, 1128]
-  - first_name: Mike
-    at: [1206, 996]
-  - first_name: Matt
-    at: [194, 222]
-    exhibit: Matrix LUG
-  - first_name: Roger
-    at: [514, 672]
-    exhibit: Matrix LUG
-exhibitors:
-  - {first_name: Adam, exhibit: Castle Collab}
-  - {first_name: Steve, exhibit: Castle Collab}
-  - {first_name: Kerry, exhibit: Castle Collab}
-  - {first_name: Roger, exhibit: Castle Collab}
-  - {first_name: Derek, exhibit: Castle Collab}
-  - {first_name: Michael, exhibit: Castle Collab}
-  - {first_name: Jim, exhibit: City of Lights}
+  - {first_name: Lisa, display: lisa, areas: [1]}
+  - {first_name: DT, display: dt, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Neil, display: neil, areas: [1]}
+  - {first_name: Eric, display: eric, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [2]}
+  - {first_name: Scott, display: scott, areas: [1]}
+  - {first_name: Kevin, display: kevin, areas: [1]}
+  - {first_name: Mike, display: mike, areas: [1]}
+  - {first_name: Matt, exhibit: Matrix LUG, display: matt, areas: [2]}
+  - {first_name: Roger, exhibit: Matrix LUG, display: roger, areas: [2]}
+  - {first_name: Jim, exhibit: City of Lights, display: jim, areas: [4]}
+  - {first_name: Adam, exhibit: Castle Collab, display: adam}
+  - {first_name: Steve, exhibit: Castle Collab, display: steve, areas: [2]}
+  - {first_name: Kerry, exhibit: Castle Collab, display: kerry}
+  - {first_name: Roger, exhibit: Castle Collab, display: roger/2}
+  - {first_name: Derek, exhibit: Castle Collab, display: derek}
+  - {first_name: Michael, exhibit: Castle Collab, display: michael}

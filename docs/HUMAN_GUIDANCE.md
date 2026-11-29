@@ -18,5 +18,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Keep individual show pages editable so their content can vary from show to show.
 - Use an LLM to supervise the conversion from Roger's PDF to the site SVG. The tools help the
   LLM parse and interpret each drawing. The renderer reproduces the reviewed layout.
+- A red X means the member is bringing that table, so Roger can skip packing it. Show the
+  table like any other on the public plan.
+- Start the public plans with LEGO baseplate colors. Alternate blue, green, and neutral
+  families wherever displays touch. Keep Roger's colors and the site rainbow available.
 - Use the hamburger menu for site navigation and breadcrumbs for orientation. Keep the header
   compact and let each audience choose its path from links on Home.

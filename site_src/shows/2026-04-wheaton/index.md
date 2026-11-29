@@ -26,18 +26,17 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The layout is linear with end loops. Two tracks cross the bridge at the compact end.
-One circles that display. The other follows the long curve to the far return.
-
-The main routes in the plan add up to about 190 feet of track.
+Two tracks crossed the same bridge.
+One made a small loop there, while the other swept around a long curve before turning back at the far end.
+The main tracks totaled about 190 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two tracks cross the bridge at the compact end, where one forms a small loop and the other continues to the far return.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="632" loading="lazy" }](../../assets/images/shows/2026-04-wheaton/layout.svg)
+[![Both tracks cross the same bridge. One forms a small loop there. The other follows a long curve and loops back at the far end.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="632" loading="lazy" }](../../assets/images/shows/2026-04-wheaton/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 

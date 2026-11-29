@@ -28,21 +28,20 @@ Palatine
 
 ## Display
 
-- Advertised track length: about 200 feet
+The library advertised about 200 feet of track.
 
 Cityscapes and running trains filled the display.
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop around the display tables.
-
-The main routes in the plan add up to about 230 feet of track.
+Two tracks circled the cityscapes around a broad, open courtyard.
+The main tracks totaled about 230 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
 [![Two tracks follow the outside of a broad, courtyard-like display.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="416" loading="lazy" }](../../assets/images/shows/2024-05-palatine/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Derek, DT, Eric, Jason, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 

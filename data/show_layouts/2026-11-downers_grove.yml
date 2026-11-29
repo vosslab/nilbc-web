@@ -1,5 +1,5 @@
-title: Downers Grove Public Library display plan, November 2026
-description: Two mainlines circle the main display, a separate loop winds through the upper display, and the east tables stand apart.
+title: Downers Grove Public Library show layout, November 2026
+description: Two tracks circle the main display. A smaller loop winds among another group of tables. More exhibits stand beyond the tracks.
 revision: A
 tables:
   - [0, 48, 192, 128]
@@ -37,6 +37,39 @@ tables:
   - [1604, 472, 96, 128]
   - [1604, 600, 96, 128]
   - [1604, 728, 96, 128]
+displays:
+  - member: roger
+    areas: [[0, 48, 416, 256]]
+  - member: kerry
+    areas: [[512, 160, 320, 128]]
+  - member: scott-1
+    areas: [[832, 0, 384, 320]]
+  - member: matt
+    areas: [[300, 608, 256, 288], [1604, 472, 96, 128]]
+  - member: dt
+    areas: [[684, 608, 192, 128]]
+  - member: steve
+    areas: [[876, 608, 128, 192]]
+  - member: anna
+    areas: [[1004, 608, 192, 128]]
+  - member: jason
+    areas: [[1196, 608, 128, 192]]
+  - member: yash
+    areas: [[1196, 800, 128, 96]]
+  - member: tyler
+    areas: [[1196, 896, 128, 320]]
+  - member: derek
+    areas: [[300, 896, 128, 192]]
+  - member: susan
+    areas: [[300, 1088, 256, 128]]
+  - member: chris
+    areas: [[556, 1088, 192, 128]]
+  - member: stash
+    areas: [[748, 1088, 448, 128]]
+  - member: mark
+    areas: [[1604, 344, 96, 128]]
+  - member: scott-2
+    areas: [[1604, 600, 96, 256]]
 routes:
   - id: outer
     closed: true
@@ -179,20 +212,20 @@ bridges:
   - routes: [upper]
     deck: [412, 256, 104, 32]
 labels:
-  - {first_name: Roger, at: [172, 218]}
-  - {first_name: Kerry, at: [655, 222]}
-  - {first_name: Scott, at: [1082, 163]}
-  - {first_name: Matt, at: [434, 784]}
-  - {first_name: DT, at: [774, 700]}
-  - {first_name: Steve, at: [940, 721]}
-  - {first_name: Anna, at: [1101, 698]}
-  - {first_name: Jason, at: [1227, 766]}
-  - {first_name: Yash, at: [1238, 856]}
-  - {first_name: Tyler, at: [1245, 986]}
-  - {first_name: Derek, at: [393, 1003]}
-  - {first_name: Susan, at: [431, 1139]}
-  - {first_name: Chris, at: [655, 1157]}
-  - {first_name: Stash, at: [955, 1157]}
-  - {first_name: Mark, at: [1652, 435]}
-  - {first_name: Matt, at: [1652, 588]}
-  - {first_name: Scott, at: [1652, 764]}
+  - {first_name: Roger, display: roger, areas: [1]}
+  - {first_name: Kerry, display: kerry, areas: [1]}
+  - {first_name: Scott, display: scott-1, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [1]}
+  - {first_name: DT, display: dt, areas: [1]}
+  - {first_name: Steve, display: steve, areas: [1]}
+  - {first_name: Anna, display: anna, areas: [1]}
+  - {first_name: Jason, display: jason, areas: [1]}
+  - {first_name: Yash, display: yash, areas: [1]}
+  - {first_name: Tyler, display: tyler, areas: [1]}
+  - {first_name: Derek, display: derek, areas: [1]}
+  - {first_name: Susan, display: susan, areas: [1]}
+  - {first_name: Chris, display: chris, areas: [1]}
+  - {first_name: Stash, display: stash, areas: [1]}
+  - {first_name: Mark, display: mark, areas: [1]}
+  - {first_name: Matt, display: matt, areas: [2]}
+  - {first_name: Scott, display: scott-2, areas: [1]}

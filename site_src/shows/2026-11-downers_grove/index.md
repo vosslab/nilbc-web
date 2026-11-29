@@ -63,17 +63,17 @@ Downers Grove
 </div>
 </div>
 
-## Display plan
+## Show layout {#display-plan}
 
-The final drawing shows a double-track rectangular loop with separate display tables alongside.
-
-The main routes in the plan add up to about 180 feet of track.
+Two tracks circled the main display.
+Another loop wound through a smaller group of tables, and more builds stood alongside the railway.
+The main tracks totaled about 180 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two mainlines circle the main display, a separate loop winds through the upper display, and the east tables stand apart.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="529" loading="lazy" }](../../assets/images/shows/2026-11-downers_grove/layout.svg)
+[![Two tracks circle the main display. A smaller loop winds among another group of tables. More exhibits stand beyond the tracks.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="529" loading="lazy" }](../../assets/images/shows/2026-11-downers_grove/layout.svg)
 
-### Members on the display plan
+### Members with a display {#members-on-the-display-plan}
 
 Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott, Stash, Steve, Susan, Tyler, Yash.
 

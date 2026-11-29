@@ -1,4 +1,4 @@
-title: Nicholas Conservatory & Gardens display plan, January 2024
+title: Nicholas Conservatory & Gardens show layout, January 2024
 description: Two open display islands each carry a double-track loop.
 revision: A
 schematic: true
@@ -32,6 +32,33 @@ tables:
   - [1232, 416, 128, 192]
   - [1360, 480, 128, 128]
   - [1488, 416, 128, 192]
+displays:
+  - member: neil
+    areas: [[0, 0, 128, 224], [0, 224, 128, 320], [384, 352, 128, 192]]
+  - member: jason
+    areas: [[128, 0, 384, 192], [512, 416, 192, 128]]
+  - member: kerry
+    areas: [[128, 352, 128, 192]]
+  - member: stash
+    areas: [[256, 352, 128, 192]]
+  - member: derek
+    areas: [[512, 0, 128, 192]]
+  - member: steve
+    areas: [[640, 0, 64, 192]]
+  - member: dt
+    areas: [[704, 0, 96, 192]]
+  - member: mark
+    areas: [[976, 0, 128, 608]]
+  - member: joel
+    areas: [[1104, 416, 256, 192]]
+  - member: michael
+    areas: [[1360, 480, 256, 128]]
+  - member: anna
+    areas: [[1424, 0, 320, 128]]
+  - member: lisa
+    areas: [[1616, 128, 128, 384]]
+  - member: roger
+    areas: [[1616, 512, 128, 96]]
 routes:
   - id: west-outer
     closed: true
@@ -95,42 +122,16 @@ bridges:
   - routes: [east-outer, east-inner]
     deck: [1328, 0, 96, 32]
 labels:
-  - first_name: Neil
-    at: [-70.4, 326.4]
-    leader: [57.6, 326.4]
-  - first_name: Jason
-    at: [601.6, 601.6]
-    leader: [601.6, 483.2]
-  - first_name: Michael
-    at: [1206.4, 675.2]
-    leader: [1206.4, 489.6]
-  - first_name: Joel
-    at: [1526.4, 675.2]
-    leader: [1526.4, 489.6]
-  - first_name: Derek
-    at: [576, -110]
-    leader: [576, 92.8]
-  - first_name: Steve
-    at: [672, -54.4]
-    leader: [672, 92.8]
-  - first_name: DT
-    at: [752, -54.4]
-    leader: [752, 92.8]
-  - first_name: Kerry
-    at: [185.6, 640]
-    leader: [185.6, 448]
-  - first_name: Stash
-    at: [313.6, 640]
-    leader: [313.6, 448]
-  - first_name: Mark
-    at: [928, 294.4]
-    leader: [992, 294.4]
-  - first_name: Anna
-    at: [1520, -54.4]
-    leader: [1520, 60]
-  - first_name: Lisa
-    at: [1747.2, 294.4]
-    leader: [1680, 294.4]
-  - first_name: Roger
-    at: [1747.2, 560]
-    leader: [1680, 560]
+  - Neil
+  - Jason
+  - Michael
+  - Joel
+  - Derek
+  - Steve
+  - DT
+  - Kerry
+  - Stash
+  - Mark
+  - Anna
+  - Lisa
+  - Roger
