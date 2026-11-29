@@ -12,6 +12,15 @@ Cinergy Center
 
 [Event information from the host](https://news.lugnet.com/events/?n=1480)
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/cinergy_center.webp"><img src="../../assets/images/venues/cinergy_center.webp" alt="The Cincinnati convention center at a street corner in its Duke Energy Center era, after the 2006 expansion." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Cinergy Center, 2019. <a href="https://commons.wikimedia.org/wiki/File:Duke_Energy_Convention_Center,_Cincinnati,_OH_(40255501013).jpg">Duke Energy Convention Center, Cincinnati, OH</a> by Warren LeMay. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">

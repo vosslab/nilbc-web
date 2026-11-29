@@ -14,6 +14,15 @@ Cantigny
 
 [Event information from the host](https://news.lugnet.com/announce/?n=2538)
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/cantigny.webp"><img src="../../assets/images/venues/cantigny.webp" alt="Cantigny&#x27;s brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers." width="1120" height="700" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Cantigny, 2023. <a href="https://commons.wikimedia.org/wiki/File:Fountain_garden_WIKI.jpg">Fountain garden WIKI</a> by Gusolie. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">

@@ -13,8 +13,8 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/aurora_public_library_santori_branch.webp"><img src="../../assets/images/venues/aurora_public_library_santori_branch.webp" alt="Aurora Santori Public Library at the corner of River Street and Stolp Avenue in Aurora, Illinois." width="1200" height="578" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Aurora Public Library - Santori Branch, 2018. <a href="https://commons.wikimedia.org/wiki/File:Aurora_Santori_Public_Library.jpg">Aurora Santori Public Library</a> by Stephen Hanafin. <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Resized and converted to WebP. Preview cropped to fit.</figcaption>
+<a href="../../assets/images/venues/aurora_public_library_santori_branch.webp"><img src="../../assets/images/venues/aurora_public_library_santori_branch.webp" alt="Aurora Santori Public Library at the corner of River Street and Stolp Avenue in Aurora, Illinois." width="912" height="570" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Aurora Public Library - Santori Branch, 2018. <a href="https://commons.wikimedia.org/wiki/File:Aurora_Santori_Public_Library.jpg">Aurora Santori Public Library</a> by Stephen Hanafin. <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
 </figure>
 
 <!-- END GENERATED: venue-photo -->

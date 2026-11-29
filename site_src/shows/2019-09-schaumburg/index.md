@@ -12,6 +12,15 @@ breadcrumb_parent: shows/index.md
 
 [Event information from the host](https://www.dailyherald.com/20190910/submitted-content/library-invites-all-ages-to-lego-train-show-exhibit/)
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/schaumburg_public_library_central.webp"><img src="../../assets/images/venues/schaumburg_public_library_central.webp" alt="Schaumburg Central Library beyond the Town Square pond and fountain." width="1056" height="660" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Schaumburg Township District Library, 2012. <a href="https://commons.wikimedia.org/wiki/File:Library_-_panoramio_(8).jpg">Library</a> by bogdanstepniak. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">

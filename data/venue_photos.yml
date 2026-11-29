@@ -1,3 +1,36 @@
+abbey_resort:
+  title: The Abbey Resort & Avani Spa at sunset in Fontana-On-Geneva Lake, Wisconsin
+  alt: The steep, glass-fronted A-frame at The Abbey Resort at sunset in Fontana, Wisconsin.
+  year: 2023
+  credit: Jeffrey Paul
+  source_url: https://wordpress.org/photos/photo/64265b56c0/
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  width: 1072
+  height: 670
+
+addison_public_library:
+  title: Addison Public Library exterior
+  alt: The tan brick and glass Addison Public Library seen from the street.
+  year: 2019
+  credit: nheidenfelder91 on Mapillary
+  source_url: https://www.mapillary.com/app/?pKey=323123819168400
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  width: 1200
+  height: 750
+
+ahml:
+  title: AHML
+  alt: Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens.
+  year: 2020
+  credit: R7mathews
+  source_url: https://commons.wikimedia.org/wiki/File:AHML.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  width: 1200
+  height: 750
+
 aurora_public_library_santori_branch:
   title: Aurora Santori Public Library
   alt: Aurora Santori Public Library at the corner of River Street and Stolp Avenue in Aurora, Illinois.
@@ -6,8 +39,63 @@ aurora_public_library_santori_branch:
   source_url: https://commons.wikimedia.org/wiki/File:Aurora_Santori_Public_Library.jpg
   license: CC BY-SA 2.0
   license_url: https://creativecommons.org/licenses/by-sa/2.0/
+  width: 912
+  height: 570
+
+bartlett_public_library_district:
+  title: Bartlett Public Library
+  alt: Bartlett Public Library District building with a timber canopy over the front entrance.
+  year: 2019
+  credit: Ironclad12
+  source_url: https://commons.wikimedia.org/wiki/File:Bartlett_Public_library_picture.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
   width: 1200
-  height: 578
+  height: 750
+
+cantigny:
+  title: Fountain garden WIKI
+  alt: Cantigny's brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers.
+  year: 2023
+  credit: Gusolie
+  source_url: https://commons.wikimedia.org/wiki/File:Fountain_garden_WIKI.jpg
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  width: 1120
+  height: 700
+
+cinergy_center:
+  title: Duke Energy Convention Center, Cincinnati, OH
+  alt: The Cincinnati convention center at a street corner in its Duke Energy Center era, after the 2006 expansion.
+  year: 2019
+  credit: Warren LeMay
+  source_url: https://commons.wikimedia.org/wiki/File:Duke_Energy_Convention_Center,_Cincinnati,_OH_(40255501013).jpg
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  width: 1200
+  height: 750
+
+donald_e_stephens_convention_center:
+  title: Donald E. Stephens Convention Center
+  alt: The Donald E. Stephens Convention Center's gray facade and Rosemont sign across North River Road.
+  year: 2009
+  credit: Zol87
+  source_url: https://commons.wikimedia.org/wiki/File:Donald_E._Stephens_Convention_Center.jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0/
+  width: 1200
+  height: 750
+
+dupage_county_historical_museum:
+  title: Adams Memorial Library
+  alt: The limestone facade and arched entrance of the DuPage County Historical Museum in Wheaton.
+  year: 2011
+  credit: Teemu08
+  source_url: https://commons.wikimedia.org/wiki/File:AdamsMemorial.JPG
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  width: 1200
+  height: 750
 
 elk_grove_village_public_library:
   title: Elk Grove Village Public Library entrance
@@ -18,7 +106,84 @@ elk_grove_village_public_library:
   license: CC0 1.0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   width: 1200
-  height: 900
+  height: 750
+
+gail_borden_public_library_elgin:
+  title: Gail Borden Public Library, curve, night, Elgin, Illinois, USA
+  alt: The curved entrance of Gail Borden Public Library in Elgin, lit at night.
+  year: 2012
+  credit: Wonderlane
+  source_url: https://www.flickr.com/photos/71401718@N00/39839766665/
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0/
+  width: 832
+  height: 520
+
+geneva_public_library:
+  title: Geneva IL Public Library
+  alt: The former Geneva Public Library entrance on James Street, under dark wood trim beside ivy-covered stone.
+  year: 2018
+  credit: 2cooljohn
+  source_url: https://commons.wikimedia.org/wiki/File:Geneva_IL_Public_Library.jpg
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  width: 1200
+  height: 750
+
+glen_ellyn_public_library:
+  title: Glen Ellyn Public Library in Illinois, U.S. 01
+  alt: A Glen Ellyn Public Library sign stands in front of the brick building and its stone entrance arches.
+  year: 2026
+  credit: SimLibrarian
+  source_url: https://commons.wikimedia.org/wiki/File:Glen_Ellyn_Public_Library_in_Illinois%2C_U.S._01.jpg
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  width: 1200
+  height: 750
+
+helen_plum_library_lombard:
+  title: Helen M. Plum Memorial Library
+  alt: A walkway between brick walls leads to the entrance of the former Helen M. Plum Memorial Library on West Maple Street.
+  year: 2016
+  credit: Paul2520
+  source_url: https://commons.wikimedia.org/wiki/File:Helen_M._Plum_Memorial_Library.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  width: 1200
+  height: 750
+
+illinois_railway_museum:
+  title: Illinois Railway Museum August 2003 01
+  alt: Illinois Railway Museum's entrance marquee advertises Thomas the Tank Engine on August 15, 16, 17, 23 and 24.
+  year: 2003
+  credit: Michael Barera
+  source_url: https://commons.wikimedia.org/wiki/File:Illinois_Railway_Museum_August_2003_01.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  width: 1200
+  height: 750
+
+mccormick_place:
+  title: McCormick Place Entrance Courtyard
+  alt: The glass-fronted McCormick Place convention center across its entrance courtyard.
+  year: 2011
+  credit: artistmac
+  source_url: https://commons.wikimedia.org/wiki/File:McCormick_Place_Entrance_Courtyard_(5461305723).jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0/
+  width: 1200
+  height: 750
+
+morton_arboretum:
+  title: Morton Arboretum Visitor Center in March 2022
+  alt: The stone-and-brick entrance of the Morton Arboretum Visitor Center and its covered breezeway in Lisle, Illinois.
+  year: 2022
+  credit: Sea Cow
+  source_url: https://commons.wikimedia.org/wiki/File:Mortonarbvisitorcenter2022.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  width: 1200
+  height: 750
 
 nicholas_conservatory_gardens:
   title: Nicholas Conservatory
@@ -29,7 +194,18 @@ nicholas_conservatory_gardens:
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0/
   width: 1200
-  height: 900
+  height: 750
+
+palatine_public_library:
+  title: Palatine Public Library exterior in Illinois, US
+  alt: Main entrance and red-brick facade of Palatine Public Library.
+  year: 2025
+  credit: SimLibrarian
+  source_url: https://commons.wikimedia.org/wiki/File:Palatine_Public_Library_exterior_in_Illinois,_US.jpg
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  width: 1200
+  height: 750
 
 renaissance_schaumburg_convention_center:
   title: Schaumburg Renaissance Hotel and Convention Center
@@ -39,5 +215,27 @@ renaissance_schaumburg_convention_center:
   source_url: https://commons.wikimedia.org/wiki/File:Schaumburg_Renaissance_Hotel_and_Convention_Center_(2388813462).jpg
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0/
-  width: 1200
+  width: 1152
   height: 720
+
+schaumburg_public_library_central:
+  title: Library
+  alt: Schaumburg Central Library beyond the Town Square pond and fountain.
+  year: 2012
+  credit: bogdanstepniak
+  source_url: https://commons.wikimedia.org/wiki/File:Library_-_panoramio_(8).jpg
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0/
+  width: 1056
+  height: 660
+
+tinley_park_public_library:
+  title: Tinley Park Public Library Main Entrance
+  alt: Brick-and-glass front entrance of Tinley Park Public Library.
+  year: 2017
+  credit: Drummergirl40
+  source_url: https://commons.wikimedia.org/wiki/File:Tinley_Park_Public_Library_Main_Entrance.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  width: 1200
+  height: 750

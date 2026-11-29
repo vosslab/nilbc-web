@@ -8,6 +8,15 @@ breadcrumb_parent: shows/index.md
 
 Glen Ellyn
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/glen_ellyn_public_library.webp"><img src="../../assets/images/venues/glen_ellyn_public_library.webp" alt="A Glen Ellyn Public Library sign stands in front of the brick building and its stone entrance arches." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Glen Ellyn Public Library, 2026. <a href="https://commons.wikimedia.org/wiki/File:Glen_Ellyn_Public_Library_in_Illinois%2C_U.S._01.jpg">Glen Ellyn Public Library in Illinois, U.S. 01</a> by SimLibrarian. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">

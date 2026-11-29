@@ -37,7 +37,6 @@ nav:
       - Visit: shows/index.md
       - Past shows: shows/past-shows.md
       - Library show map: shows/library-map.md
-      - Visiting a show: shows/visiting.md
       - Show gallery: shows/gallery.md
   - Builds:
       - Worlds we build: builds/index.md

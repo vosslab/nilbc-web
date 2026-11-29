@@ -10,6 +10,15 @@ Palatine
 
 [Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/palatine_public_library.webp"><img src="../../assets/images/venues/palatine_public_library.webp" alt="Main entrance and red-brick facade of Palatine Public Library." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Palatine Public Library, 2025. <a href="https://commons.wikimedia.org/wiki/File:Palatine_Public_Library_exterior_in_Illinois,_US.jpg">Palatine Public Library exterior in Illinois, US</a> by SimLibrarian. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 ## In the library
 
 The [Daily Herald covered the Palatine show](https://www.dailyherald.com/2018/03/24/lego-enthusiasts-thrill-to-see-trains-and-villages-in-palatine/).

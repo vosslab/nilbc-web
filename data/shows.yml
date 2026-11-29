@@ -49,14 +49,6 @@ venues:
     postal_code: ''
     type: library
     region: DuPage County
-  nebraska_brick_days:
-    name: Brick Days Omaha
-    address: ''
-    city: Council Bluffs
-    state: IA
-    postal_code: ''
-    type: convention
-    region: Council Bluffs, IA
   st_charles_public_library:
     name: St. Charles Public Library
     address: ''
@@ -352,9 +344,9 @@ venues:
     postal_code: ''
     type: library
     region: DuPage County
-  lego_kidsfest_chicago:
-    name: LEGO® Kidsfest - Chicago
-    address: McCormick Place, 2301 S. Lake Shore Drive
+  mccormick_place:
+    name: McCormick Place
+    address: 2301 S. Lake Shore Drive
     city: Chicago
     state: IL
     postal_code: '60616'
@@ -698,7 +690,7 @@ events:
   status: confirmed
 - id: 2025-04-brick_days
   name: Brick Days Omaha
-  venue: nebraska_brick_days
+  venue: mid_america_center
   start_date: '2025-04-05'
   end_date: '2025-04-06'
   status: confirmed
@@ -1362,7 +1354,8 @@ events:
   layout_style: Dual loops
   notes: '[Daily Herald show coverage](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)'
 - id: 2010-10-lego_kidsfest
-  venue: lego_kidsfest_chicago
+  name: LEGO® Kidsfest - Chicago
+  venue: mccormick_place
   start_date: '2010-10-29'
   end_date: '2010-10-31'
   status: confirmed

@@ -6,9 +6,9 @@ breadcrumb_parent: shows/index.md
 
 **April 5 - 6, 2025**
 
-Council Bluffs, IA
+Mid-America Center, Council Bluffs, IA
 
-[Brick Days event listing](https://brickmaniatoys.com/events-2025/)
+[Brick Days Omaha 2025 event listing](https://lan.lego.com/events/event/11314-brick-days-omaha-2025/)
 
 <!-- BEGIN GENERATED: show-calendar -->
 

@@ -14,6 +14,15 @@ Arlington Heights Memorial Library
 
 [Arlington Heights Memorial Library](https://www.ahml.info/)
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/ahml.webp"><img src="../../assets/images/venues/ahml.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Arlington Heights Memorial Library, 2020. <a href="https://commons.wikimedia.org/wiki/File:AHML.jpg">AHML</a> by R7mathews. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">

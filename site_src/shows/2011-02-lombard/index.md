@@ -8,6 +8,15 @@ breadcrumb_parent: shows/index.md
 
 Lombard
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/helen_plum_library_lombard.webp"><img src="../../assets/images/venues/helen_plum_library_lombard.webp" alt="A walkway between brick walls leads to the entrance of the former Helen M. Plum Memorial Library on West Maple Street." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Helen Plum Library - Lombard, 2016. <a href="https://commons.wikimedia.org/wiki/File:Helen_M._Plum_Memorial_Library.jpg">Helen M. Plum Memorial Library</a> by Paul2520. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">

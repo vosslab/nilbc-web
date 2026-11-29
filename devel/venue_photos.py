@@ -55,7 +55,7 @@ def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 
 
 def venue_photo_markdown(show: Show, photo: dict) -> str:
-	"""Render an uncropped linked asset and its complete public attribution."""
+	"""Render the cropped venue photo with a link to its source and license."""
 	path = escape(f"../../assets/images/venues/{show.venue_id}.webp")
 	return (
 		'<figure class="show-photo show-photo--lead show-photo--venue">\n'
@@ -66,6 +66,6 @@ def venue_photo_markdown(show: Show, photo: dict) -> str:
 		f'<a href="{escape(photo["source_url"])}">{escape(photo["title"])}</a> '
 		f"by {escape(photo['credit'])}. "
 		f'<a href="{escape(photo["license_url"])}">{escape(photo["license"])}</a>. '
-		"Resized and converted to WebP. Preview cropped to fit.</figcaption>\n"
+		"Cropped to 16:10 and converted to WebP.</figcaption>\n"
 		"</figure>"
 	)

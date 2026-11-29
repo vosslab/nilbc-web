@@ -10,6 +10,15 @@ Palatine
 
 [Library spring newsletter](https://static1.squarespace.com/static/5163522ce4b09de45a30cc05/t/6a3aff6050386d725fd6ad74/1782251388872/Mar-May%2B2024%2BPLD%2BNewsletter)
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/palatine_public_library.webp"><img src="../../assets/images/venues/palatine_public_library.webp" alt="Main entrance and red-brick facade of Palatine Public Library." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Palatine Public Library, 2025. <a href="https://commons.wikimedia.org/wiki/File:Palatine_Public_Library_exterior_in_Illinois,_US.jpg">Palatine Public Library exterior in Illinois, US</a> by SimLibrarian. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 ## Display
 
 - Advertised track length: about 200 feet

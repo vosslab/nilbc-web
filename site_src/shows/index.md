@@ -7,8 +7,8 @@ title: Visit
 Choose a show below. Before you go, check with the host about show hours, parking, admission, and
 accessibility.
 
-Browse [Past shows](past-shows.md), the [Library map](library-map.md), and [Show gallery](gallery.md),
-or read [what to expect at a show](visiting.md).
+Browse [Past shows](past-shows.md), the [Library map](library-map.md), and [Show gallery](gallery.md).
+First visit? Read the [visitor guide](visiting.md).
 
 <div>
 <search class="nearby-shows" data-nearby-shows hidden>

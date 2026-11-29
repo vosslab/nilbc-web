@@ -17,8 +17,8 @@ Elk Grove Village
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/elk_grove_village_public_library.webp"><img src="../../assets/images/venues/elk_grove_village_public_library.webp" alt="The entrance of Elk Grove Village Public Library in Elk Grove Village, Illinois." width="1200" height="900" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Elk Grove Village Public Library, 2026. <a href="https://commons.wikimedia.org/wiki/File:Elk_Grove_Village_Public_Library_entrance_(Illinois,_US).jpg">Elk Grove Village Public Library entrance</a> by CityLimitsJunction. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Resized and converted to WebP. Preview cropped to fit.</figcaption>
+<a href="../../assets/images/venues/elk_grove_village_public_library.webp"><img src="../../assets/images/venues/elk_grove_village_public_library.webp" alt="The entrance of Elk Grove Village Public Library in Elk Grove Village, Illinois." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Elk Grove Village Public Library, 2026. <a href="https://commons.wikimedia.org/wiki/File:Elk_Grove_Village_Public_Library_entrance_(Illinois,_US).jpg">Elk Grove Village Public Library entrance</a> by CityLimitsJunction. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
 </figure>
 
 <!-- END GENERATED: venue-photo -->

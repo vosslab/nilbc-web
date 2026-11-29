@@ -10,6 +10,15 @@ breadcrumb_parent: shows/index.md
 
 [Nicholas Conservatory & Gardens](https://nicholasconservatory.com/admission)
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/nicholas_conservatory_gardens.webp"><img src="../../assets/images/venues/nicholas_conservatory_gardens.webp" alt="Nicholas Conservatory across Sinnissippi Lagoon in Rockford, Illinois." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Nicholas Conservatory &amp; Gardens, 2013. <a href="https://commons.wikimedia.org/wiki/File:Nicholas_Conservatory.jpg">Nicholas Conservatory</a> by Alexbaumgarner. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 ## Display plan
 
 The final drawing shows dual loops.

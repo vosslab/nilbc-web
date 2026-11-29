@@ -10,6 +10,15 @@ Elgin
 
 [Library annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17)
 
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/gail_borden_public_library_elgin.webp"><img src="../../assets/images/venues/gail_borden_public_library_elgin.webp" alt="The curved entrance of Gail Borden Public Library in Elgin, lit at night." width="832" height="520" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Gail Borden Public Library (Elgin), 2012. <a href="https://www.flickr.com/photos/71401718@N00/39839766665/">Gail Borden Public Library, curve, night, Elgin, Illinois, USA</a> by Wonderlane. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cropped to 16:10 and converted to WebP.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
+
 ## Display
 
 - Track length: 180 feet

@@ -12,7 +12,7 @@ for the details and photos available for that event.
 | A show, venue, hours, or show statistics | [shows.yml](../data/shows.yml) and the show's Markdown | Listings and the individual show page |
 | An individual show's story or photos | `site_src/shows/<event-id>/index.md` and its show folder | That show's page |
 | Photos featured in the gallery | [show_media.yml](../data/show_media.yml) | Show gallery |
-| A reusable venue exterior photo | [venue_photos.yml](../data/venue_photos.yml) and its venue folder | Matching future or sparse show pages |
+| A reusable venue exterior photo | [venue_photos.yml](../data/venue_photos.yml) and `site_src/assets/images/venues/` | Matching future or sparse show pages |
 | Public albums featured in the gallery | The event's `pictures` in [shows.yml](../data/shows.yml) | Show gallery |
 | A final display diagram | The show's `layout.svg` file and Markdown | That show's display plan |
 | Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | Press & coverage page and footer social links |
@@ -232,9 +232,17 @@ the updated Markdown, catalog, and images together. Edit the rest of the show pa
 
 ### Venue exterior photos
 
-One exterior photo can give a future or sparse page useful visual context. Store it as
+Use a clear exterior of the building hosting the show. Check branch names, addresses, and
+relocation dates before reusing a photo across years. Source photos can have any aspect ratio.
+Crop the saved WebP to 16:10 while keeping the building visible. Store it as
 `site_src/assets/images/venues/<venue-id>.webp` and add the matching venue ID to
-[venue_photos.yml](../data/venue_photos.yml). Choose a photo of the exact building.
+[venue_photos.yml](../data/venue_photos.yml).
+
+Search [Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:MediaSearch) first, then
+try [Openverse](https://openverse.org/) and [Flickr](https://www.flickr.com/creativecommons/).
+Verify the photographer, date, and exact CC BY, CC BY-SA, or CC0 license on the original photo
+page before downloading. See [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md) for venues still missing
+photos and leads from earlier searches.
 
 ```yaml
 example_public_library:
@@ -249,14 +257,14 @@ example_public_library:
   height: 1000
 ```
 
-Use a descriptive `alt` value and the image's proportional dimensions. The generator presents the
-image in the fixed 16:10 lead-photo frame, using a CSS crop, and links it to the uncropped WebP.
-Its caption names the building, author, source, exact license, year, and the preview crop. Use
-CC BY, CC BY-SA, or CC0 for every venue photo, including contributor-submitted photos. Keep the
-exact source and license URLs with every photo; the page caption is its license record.
+Use descriptive `alt` text and record the pixel dimensions of the saved WebP. The caption names
+the building, photographer, year, and exact license and notes the crop. The source link in the
+caption opens the original photo page. Keep the source and license URLs with every photo,
+including contributor-submitted photos.
 
-On a matching future or sparse show page, place this optional generated region directly after the
-date and venue details, then run the local generator:
+A show photo or event video preview takes the lead slot. When neither is available, use a venue
+photo after the visit details. An SVG display plan can still appear in its own section. Add the
+optional marker pair and run the local generator.
 
 ```markdown
 <!-- BEGIN GENERATED: venue-photo -->

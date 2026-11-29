@@ -2,9 +2,12 @@
 
 ### Additions and New Features
 
+- Add the club's show rules sign to the visitor guide alongside the written rules.
 - Add 23 SVG display plans to their show pages using Roger Snow's final drawing revisions.
 - Add reusable, credited venue exterior photos for matching future and sparse show pages. Crop
   lead photos to a shared 16:10 frame with a link to the uncropped photo.
+- Expand venue photo coverage with openly licensed exteriors. Add venue photos to matching
+  pages that have display plans and need a lead photo.
 - Build the Version E club site with NILBC branding, a next-show calendar, a unified show archive
   and individual show pages, news, member builds, and a host inquiry page.
 - Add the confirmed 2027 Brickworld Chicago weekend and the 2027&ndash;2028 planned shows, with
