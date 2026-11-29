@@ -44,11 +44,6 @@ bloomingdale_public_library:
   coordinates: [41.957546, -88.072885]
   source: https://mybpl.org/
 
-brickworld_chicago:
-  address: Renaissance Schaumburg Convention Center, 1551 N Thoreau Drive, Schaumburg, IL 60173
-  coordinates: [42.062759, -88.042713]
-  source: https://www.marriott.com/en-us/hotels/chirs-renaissance-schaumburg-convention-center-hotel/overview/
-
 cary_area_library:
   address: 1606 Three Oaks Rd, Cary, IL 60013
   coordinates: [42.220995, -88.230796]
@@ -133,6 +128,11 @@ poplar_creek_public_library:
   address: 1405 S Park Ave, Streamwood, IL 60107
   coordinates: [42.008553, -88.175450]
   source: https://poplarcreeklibrary.org/
+
+renaissance_schaumburg_convention_center:
+  address: Renaissance Schaumburg Convention Center, 1551 N Thoreau Drive, Schaumburg, IL 60173
+  coordinates: [42.062759, -88.042713]
+  source: https://www.marriott.com/en-us/hotels/chirs-renaissance-schaumburg-convention-center-hotel/overview/
 
 schaumburg_public_library_central:
   address: 130 S Roselle Rd, Schaumburg, IL 60193

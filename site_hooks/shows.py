@@ -232,6 +232,7 @@ def _next_show_html(shows: list[Show]) -> str:
 
 
 def _calendar_html(shows: list[Show]) -> str:
+	"""Render the month containing the next public show on the Visit page."""
 	today = _today()
 	upcoming = _upcoming(shows, today)
 	if not upcoming:
@@ -239,17 +240,32 @@ def _calendar_html(shows: list[Show]) -> str:
 	show = upcoming[0]
 	next_date = _next_date(show, today)
 	month_start = next_date.replace(day=1)
+	html = _month_calendar_html(month_start, upcoming, "show-calendar-title")
+	return html
+
+
+def _next_month(month_start: date) -> date:
+	"""Return the first day of the month after month_start."""
+	if month_start.month == 12:
+		return month_start.replace(year=month_start.year + 1, month=1)
+	return month_start.replace(month=month_start.month + 1)
+
+
+def _month_calendar_html(
+	month_start: date, selected_shows: list[Show], heading_id: str, planned: bool = False,
+) -> str:
+	"""Render one calendar month with dates from the selected shows highlighted."""
 	weekday = month_start.weekday()
 	first_sunday = (weekday + 1) % 7
-	if month_start.month == 12:
-		next_month = month_start.replace(year=month_start.year + 1, month=1)
-	else:
-		next_month = month_start.replace(month=month_start.month + 1)
+	next_month = _next_month(month_start)
 	days = (next_month - month_start).days
-	cells = ["<span class=\"show-calendar__blank\" aria-hidden=\"true\"></span>" for _ in range(first_sunday)]
+	cells = [
+		'<span class="show-calendar__blank" aria-hidden="true"></span>'
+		for _ in range(first_sunday)
+	]
 	for day in range(1, days + 1):
 		current = month_start.replace(day=day)
-		matching = [entry for entry in upcoming if any(
+		matching = [entry for entry in selected_shows if any(
 			start <= current <= end for start, end in entry.date_ranges
 		)]
 		highlighted = bool(matching)
@@ -257,15 +273,48 @@ def _calendar_html(shows: list[Show]) -> str:
 		label = ", ".join(entry.name for entry in matching)
 		details = f'<span class="visually-hidden">: {escape(label)}</span>' if label else ""
 		cells.append(f'<time class="{classes}" datetime="{current.isoformat()}">{day}{details}</time>')
-	return (
-		"<section class=\"show-calendar\" aria-labelledby=\"show-calendar-title\">"
-		f"<h2 id=\"show-calendar-title\">{escape(month_start.strftime('%B %Y'))}</h2>"
-		"<div class=\"show-calendar__weekdays\" aria-hidden=\"true\">"
-		"<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>"
-		"<span>Thu</span><span>Fri</span><span>Sat</span></div>"
-		f"<div class=\"show-calendar__days\">{''.join(cells)}</div>"
-		"<p class=\"show-calendar__key\">Circled dates are show days.</p></section>"
-	)
+	key = "Circled dates are planned show days." if planned else "Circled dates are show days."
+	lines = [
+		f'<section class="show-calendar" aria-labelledby="{heading_id}">',
+		f'<h2 id="{heading_id}">{escape(month_start.strftime("%B %Y"))}</h2>',
+		'<div class="show-calendar__weekdays" aria-hidden="true">',
+		"<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>",
+		"<span>Thu</span><span>Fri</span><span>Sat</span></div>",
+		'<div class="show-calendar__days">',
+		*cells,
+		"</div>",
+		f'<p class="show-calendar__key">{key}</p>',
+		"</section>",
+	]
+	html = "\n".join(lines)
+	return html
+
+
+def _show_months(show: Show) -> list[date]:
+	"""Return each calendar month containing one or more dated show days."""
+	months = []
+	for start, end in show.date_ranges:
+		month_start = start.replace(day=1)
+		last_month = end.replace(day=1)
+		while month_start <= last_month:
+			if month_start not in months:
+				months.append(month_start)
+			month_start = _next_month(month_start)
+	return months
+
+
+def show_calendar_html(show: Show) -> str:
+	"""Render compact calendar context for one individually authored show page."""
+	if "planned_month" in show.data:
+		return ""
+	planned = show.data["status"] == "tentative"
+	sections = []
+	for month_start in _show_months(show):
+		heading_id = f"show-calendar-{show.id}-{month_start:%Y-%m}"
+		sections.append(_month_calendar_html(month_start, [show], heading_id, planned))
+	lines = ['<div class="show-date-calendars">', *sections, "</div>"]
+	html = "\n".join(lines)
+	return html
 
 
 def venue_locations() -> dict[str, dict]:

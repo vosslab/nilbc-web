@@ -8,7 +8,7 @@ breadcrumb_parent: shows/index.md
 
 Addison
 
-[Venue website](https://www.addisonlibrary.org/)
+[Addison Public Library](https://www.addisonlibrary.org/)
 
 ## A ride around the Addison layout
 
@@ -22,5 +22,3 @@ Addison
 ## Photos
 
 [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304175115/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-addison-2016)
-
-[What to expect at a show](../visiting.md)

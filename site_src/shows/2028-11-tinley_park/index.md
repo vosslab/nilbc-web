@@ -9,5 +9,3 @@ breadcrumb_parent: shows/index.md
 Planned show. Check back for confirmed dates and visitor information.
 
 Tinley Park, IL
-
-[What to expect at a show](../visiting.md)

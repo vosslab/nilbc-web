@@ -69,5 +69,3 @@ The main routes in the plan add up to about 170 feet of track.
 ![A double-track loop surrounds the tables and crosses a short bridge between them.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="756" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-10-northbrook/layout.svg).
-
-[What to expect at a show](../visiting.md)

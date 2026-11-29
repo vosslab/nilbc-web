@@ -8,7 +8,7 @@ breadcrumb_parent: shows/index.md
 
 1S151 Winfield Road, Wheaton, IL, 60189
 
-[Venue website](https://cantigny.org/plan-your-visit/location/)
+[Cantigny](https://cantigny.org/plan-your-visit/location/)
 
 ## Inside the Cantigny display
 
@@ -22,5 +22,3 @@ breadcrumb_parent: shows/index.md
 Trains wound past Dale Klein's medieval village and a model of Hogwarts. The
 [Daily Herald show report](https://www.dailyherald.com/20121209/news/lego-fans-flock-to-cantigny-show/)
 describes flickering torches inside the castle and a moving Whomping Willow.
-
-[What to expect at a show](../visiting.md)

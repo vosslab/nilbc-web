@@ -25,5 +25,3 @@ The main routes in the plan add up to about 200 feet of track.
 ![A narrow U-shaped exhibit carries a double railway around an open middle, with a larger display block closing the top end.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="756" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-10-streamwood/layout.svg).
-
-[What to expect at a show](../visiting.md)

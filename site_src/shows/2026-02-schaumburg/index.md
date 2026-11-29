@@ -10,8 +10,50 @@ breadcrumb_parent: shows/index.md
 
 The library advertised about 200 feet of track.
 
-[Venue website](https://www.schaumburglibrary.org/)
+[Schaumburg Township District Library](https://www.schaumburglibrary.org/)
 
 [Library winter program guide](https://issuu.com/schaumburglibrary/docs/winter_guide_2025)
 
-[What to expect at a show](../visiting.md)
+<!-- BEGIN GENERATED: show-calendar -->
+
+<div class="show-date-calendars">
+<section class="show-calendar" aria-labelledby="show-calendar-2026-02-schaumburg-2026-02">
+<h2 id="show-calendar-2026-02-schaumburg-2026-02">February 2026</h2>
+<div class="show-calendar__weekdays" aria-hidden="true">
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+<span>Thu</span><span>Fri</span><span>Sat</span></div>
+<div class="show-calendar__days">
+<time class="show-calendar__day" datetime="2026-02-01">1</time>
+<time class="show-calendar__day" datetime="2026-02-02">2</time>
+<time class="show-calendar__day" datetime="2026-02-03">3</time>
+<time class="show-calendar__day" datetime="2026-02-04">4</time>
+<time class="show-calendar__day" datetime="2026-02-05">5</time>
+<time class="show-calendar__day" datetime="2026-02-06">6</time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2026-02-07">7<span class="visually-hidden">: Schaumburg Township District Library</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2026-02-08">8<span class="visually-hidden">: Schaumburg Township District Library</span></time>
+<time class="show-calendar__day" datetime="2026-02-09">9</time>
+<time class="show-calendar__day" datetime="2026-02-10">10</time>
+<time class="show-calendar__day" datetime="2026-02-11">11</time>
+<time class="show-calendar__day" datetime="2026-02-12">12</time>
+<time class="show-calendar__day" datetime="2026-02-13">13</time>
+<time class="show-calendar__day" datetime="2026-02-14">14</time>
+<time class="show-calendar__day" datetime="2026-02-15">15</time>
+<time class="show-calendar__day" datetime="2026-02-16">16</time>
+<time class="show-calendar__day" datetime="2026-02-17">17</time>
+<time class="show-calendar__day" datetime="2026-02-18">18</time>
+<time class="show-calendar__day" datetime="2026-02-19">19</time>
+<time class="show-calendar__day" datetime="2026-02-20">20</time>
+<time class="show-calendar__day" datetime="2026-02-21">21</time>
+<time class="show-calendar__day" datetime="2026-02-22">22</time>
+<time class="show-calendar__day" datetime="2026-02-23">23</time>
+<time class="show-calendar__day" datetime="2026-02-24">24</time>
+<time class="show-calendar__day" datetime="2026-02-25">25</time>
+<time class="show-calendar__day" datetime="2026-02-26">26</time>
+<time class="show-calendar__day" datetime="2026-02-27">27</time>
+<time class="show-calendar__day" datetime="2026-02-28">28</time>
+</div>
+<p class="show-calendar__key">Circled dates are show days.</p>
+</section>
+</div>
+
+<!-- END GENERATED: show-calendar -->

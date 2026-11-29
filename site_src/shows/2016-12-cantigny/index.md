@@ -8,7 +8,7 @@ breadcrumb_parent: shows/index.md
 
 1S151 Winfield Road, Wheaton, IL, 60189
 
-[Venue website](https://cantigny.org/plan-your-visit/location/)
+[Cantigny](https://cantigny.org/plan-your-visit/location/)
 
 ## Setting up at Cantigny
 
@@ -28,5 +28,3 @@ picked out those details from the display at Cantigny's Visitors Center.
 ## Photos
 
 [Archived photo album on Pirzyk.org](https://web.archive.org/web/20230324183927/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2016)
-
-[What to expect at a show](../visiting.md)

@@ -56,7 +56,7 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-photos -->
 
-[Venue website](https://www.aapld.org/)
+[Algonquin Public Library](https://www.aapld.org/)
 
 [Library event listing](https://aapld.libnet.info/event/15263143)
 
@@ -73,5 +73,3 @@ The main routes in the plan add up to about 160 feet of track.
 ![A double-track loop runs around the rectangular display and crosses a narrow gap between tables.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="756" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-05-algonquin/layout.svg).
-
-[What to expect at a show](../visiting.md)

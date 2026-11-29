@@ -16,5 +16,3 @@ Lombard
 <span>Watch the Lombard display</span></a>
 <figcaption>See trains running past the buildings in the library display. Video by 187-J4CK4L. <a href="https://www.youtube.com/watch?v=m4gw5hsrzes">Watch on YouTube</a>.</figcaption>
 </figure>
-
-[What to expect at a show](../visiting.md)

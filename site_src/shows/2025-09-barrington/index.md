@@ -65,5 +65,3 @@ The main routes in the plan add up to about 220 feet of track.
 ![Two tracks loop around the main display, with a separate row of tables alongside.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="370" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2025-09-barrington/layout.svg).
-
-[What to expect at a show](../visiting.md)

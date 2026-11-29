@@ -21,7 +21,7 @@ because both August 2003 Day Out with Thomas weekends share one page.
 | M11 Drawing review | Layout review | Selected Roger's highest revision letter for each show, using the latest upload for repeated letters. The 47-PDF source inventory for 23 shows stays in `LOCAL_ONLY/`. |
 | M12 Layout artwork | Layout review, show core | Added 23 editable SVG display plans to their show pages. Each plan includes an accessible description, revision credit, and a full-size link. [Example show page](../../../site_src/shows/2024-03-mount_prospect/index.md) |
 | M13 Release candidate | Manager, reviewers | Built the site locally and documented editing and release checks. See the [release candidate standard](../active/version_e.md#release-candidate-review), the [walkthrough evidence](#release-candidate-walkthrough), and [SITE_MAINTENANCE.md](../../SITE_MAINTENANCE.md). |
-| M14 Pages setup | Build and Pages | The root template and installed workflow use the same minimal Pages build and daily Chicago-time schedule. The month-based show URLs are live. [Template](../../../deploy-pages.yml), [installed workflow](../../../.github/workflows/deploy-pages.yml) |
+| M14 Pages setup | Build and Pages | The installed workflow uses a minimal Pages build and daily Chicago-time schedule. The month-based show URLs are live. [Installed workflow](../../../.github/workflows/deploy-pages.yml) |
 
 ## Decisions and dependencies
 

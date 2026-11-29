@@ -12,6 +12,7 @@ for the details and photos available for that event.
 | A show, venue, hours, or show statistics | [shows.yml](../data/shows.yml) and the show's Markdown | Listings and the individual show page |
 | An individual show's story or photos | `site_src/shows/<event-id>/index.md` and its show folder | That show's page |
 | Photos featured in the gallery | [show_media.yml](../data/show_media.yml) | Show gallery |
+| A reusable venue exterior photo | [venue_photos.yml](../data/venue_photos.yml) and its venue folder | Matching future or sparse show pages |
 | Public albums featured in the gallery | The event's `pictures` in [shows.yml](../data/shows.yml) | Show gallery |
 | A final display diagram | The show's `layout.svg` file and Markdown | That show's display plan |
 | Press coverage or social accounts | [news.yml](../data/news.yml) or [social.yml](../data/social.yml) | Press & coverage page and footer social links |
@@ -31,10 +32,11 @@ python3 devel/generate_content.py
 python3 devel/generate_content.py --check
 ```
 
-This updates the generated regions in the show gallery, Press & coverage, glossary, and Builder of
-the Month pages. It also updates the tracked [mkdocs_social.yml](../mkdocs_social.yml) used for the
-native Material social footer. Review those files together with the YAML changes, then commit and
-push them. Keep authored introductions and closing paragraphs outside the generated regions.
+This updates the generated regions in the show gallery, Press & coverage, glossary, Builder of the
+Month pages, and marked individual show calendars. It also updates the tracked
+[mkdocs_social.yml](../mkdocs_social.yml) used for the native Material social footer. Review those
+files together with the YAML changes, then commit and push them. Keep authored introductions and
+closing paragraphs outside the generated regions.
 
 The next-show summary, Visit listings and calendar, past-show archive, and library map use the
 current Chicago date during the site build. The daily Pages rebuild keeps those views current.
@@ -67,6 +69,8 @@ If the opening month changes, update the ID, page and image folders, media data,
 together. The catalog keeps the official show, venue, and branch names.
 The collection generator preserves individual show pages.
 
+When linking to a venue from a show page, use the venue's official catalog name as the link text.
+
 ### What every show page needs
 
 - Give the page one main heading that identifies the catalog show. Put the public dates and
@@ -76,8 +80,7 @@ The collection generator preserves individual show pages.
   month-only. Label a planned show clearly and update the wording once it is confirmed.
   For a member-only show, say whose members can attend.
 - Include the published visitor hours and link to each event listing supplied by the host.
-  Link to the [visitor guide](../site_src/shows/visiting.md) from the show page. Give each
-  show photo or diagram alt text that describes what it shows.
+  Give each show photo or diagram alt text that describes what it shows.
 
 A sparse archive entry can stop there. When there is more to tell, choose headings that fit the
 show and include its story, credited albums, or sourced display statistics. Check the tracked
@@ -90,6 +93,22 @@ python3 -m pytest -q tests/test_show_page_markdown.py
 
 Each failing case names the event ID and the missing or conflicting detail. Check the club
 record or host listing, then correct the page, the catalog, or both.
+
+For an exact-date show page that has no photo, video, or display plan, place this marker pair
+after the venue details and regenerate the local content.
+
+```markdown
+<!-- BEGIN GENERATED: show-calendar -->
+<!-- END GENERATED: show-calendar -->
+```
+
+```bash
+source source_me.sh
+python3 devel/generate_content.py
+```
+
+The calendar highlights the dates in each recorded range. Pages with `planned_month` show the
+month as text until the club has exact dates.
 
 This example uses the existing Bensenville venue. Use the same fields for a new event and enter the
 dates and public event link from its host.
@@ -169,6 +188,8 @@ site_src/assets/
       <catalog-event-id>/
         photos/                    show photographs and web renditions
         layout.svg                 final display diagram
+    venues/
+      <venue-id>.webp              reusable exterior view of that exact venue
 ```
 
 Give each photo one canonical location. Add ordered photos to [show_media.yml](../data/show_media.yml),
@@ -208,6 +229,41 @@ the updated Markdown, catalog, and images together. Edit the rest of the show pa
       width: 640
       height: 480
 ```
+
+### Venue exterior photos
+
+One exterior photo can give a future or sparse page useful visual context. Store it as
+`site_src/assets/images/venues/<venue-id>.webp` and add the matching venue ID to
+[venue_photos.yml](../data/venue_photos.yml). Choose a photo of the exact building.
+
+```yaml
+example_public_library:
+  title: Example Public Library exterior
+  alt: The brick-and-glass front entrance of Example Public Library in Exampleville, Illinois.
+  year: 2026
+  credit: Example Photographer
+  source_url: https://example.org/photo
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  width: 1600
+  height: 1000
+```
+
+Use a descriptive `alt` value and the image's proportional dimensions. The generator presents the
+image in the fixed 16:10 lead-photo frame, using a CSS crop, and links it to the uncropped WebP.
+Its caption names the building, author, source, exact license, year, and the preview crop. Use
+CC BY, CC BY-SA, or CC0 for every venue photo, including contributor-submitted photos. Keep the
+exact source and license URLs with every photo; the page caption is its license record.
+
+On a matching future or sparse show page, place this optional generated region directly after the
+date and venue details, then run the local generator:
+
+```markdown
+<!-- BEGIN GENERATED: venue-photo -->
+<!-- END GENERATED: venue-photo -->
+```
+
+### Layout diagrams
 
 Use [layout_template.svg](../devel/layout_template.svg) to begin a display plan. For the exact
 event, use Roger's highest revision letter. If he posted that letter more than once, use the
@@ -343,11 +399,10 @@ Review the image and its alt text together. Keep the public site link prominent 
 
 ## Publish to GitHub Pages
 
-The root [deploy-pages.yml](../deploy-pages.yml) is an inactive workflow template kept in the
-repository root for manual setup. To activate deployment, copy it to `.github/workflows/` and
-select GitHub Actions as the repository's Pages source. Once active, a push to `main` builds,
-uploads, and deploys the site. The workflow stays intentionally small because local checks provide
-the detailed quality gate.
+The installed [Pages workflow](../.github/workflows/deploy-pages.yml) builds, uploads, and deploys
+the site on pushes to `main` when GitHub Actions is the repository's Pages source. Run the
+detailed quality checks locally. See [GitHub Pages setup](GITHUB_PAGES_STYLE.md) for the manual
+setup steps.
 
 After deployment, open [the live site](https://vosslab.github.io/nilbc-web/) and confirm the
 changed public page. The workflow also runs on a daily Chicago-time schedule and supports manual

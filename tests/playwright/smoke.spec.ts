@@ -92,11 +92,12 @@ test("visitors can find a show, its history, and booking details", async ({ page
     await expect(page.locator(".show-calendar")).toBeVisible();
     await page.locator(".show-list .show-card h3 a").first().click();
     await expect(page).toHaveURL(nextShowUrl);
-    await page.getByRole("link", { name: "What to expect at a show" }).click();
-    await expect(page.getByRole("heading", { name: "Visiting a show", level: 1 })).toBeVisible();
+    await page.getByRole("navigation", { name: "Breadcrumbs" }).getByRole("link", { name: "Visit" }).click();
   } else {
     await expect(page.getByText("Check back for our next public show.")).toBeVisible();
   }
+  await page.getByRole("link", { name: "Visitor guide" }).click();
+  await expect(page.getByRole("heading", { name: "Visiting a show", level: 1 })).toBeVisible();
 
   await page.goto("/shows/past-shows/");
   const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });

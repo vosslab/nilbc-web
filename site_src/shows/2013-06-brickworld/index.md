@@ -17,5 +17,3 @@ Schaumburg, IL, 60173
 <span>Watch the Brickworld display</span></a>
 <figcaption>Footage from the club's train display at Brickworld Chicago in 2013. Video by 187-J4CK4L. <a href="https://www.youtube.com/watch?v=yynelkYXKfc">Watch on YouTube</a>.</figcaption>
 </figure>
-
-[What to expect at a show](../visiting.md)

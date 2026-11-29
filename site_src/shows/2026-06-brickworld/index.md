@@ -8,7 +8,7 @@ breadcrumb_parent: shows/index.md
 
 Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL, 60173
 
-[Venue website](https://brickworld.com/chicago)
+[Brickworld - Chicago](https://brickworld.com/chicago)
 
 ## Display plan
 
@@ -19,5 +19,3 @@ The main routes in the plan add up to about 240 feet of track.
 ![A broad U-shaped display frames a large open center, with a continuous route around its outer perimeter.](../../assets/images/shows/2026-06-brickworld/layout.svg){ width="720" height="353" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-06-brickworld/layout.svg).
-
-[What to expect at a show](../visiting.md)

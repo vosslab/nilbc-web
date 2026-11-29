@@ -70,7 +70,6 @@ def test_individual_show_markdown(show: shows.Show) -> None:
 		), f"State the planned main-track estimate in feet: {planned_track}"
 
 	links = {node.attrs["href"] for node in tree.walk() if node.type == "link"}
-	assert any(url.partition("#")[0] == "../visiting.md" for url in links), "Link to the visitor guide"
 	host_urls = [link["url"] for link in show.data.get("host_links", [])]
 	if show.data.get("host_url"):
 		host_urls.append(show.data["host_url"])

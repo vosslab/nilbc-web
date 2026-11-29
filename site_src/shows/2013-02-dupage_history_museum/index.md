@@ -20,5 +20,3 @@ Wheaton, IL, 60187
 The cityscape filled the museum's second floor. In the
 [Daily Herald's show report](https://www.dailyherald.com/20130216/news/exhibit-impresses-lego-show-visitors-in-wheaton/),
 Superman circles a 9&frac12;-foot Willis Tower while a police pileup unfolds at street level.
-
-[What to expect at a show](../visiting.md)

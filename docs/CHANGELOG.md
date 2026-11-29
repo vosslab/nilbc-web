@@ -3,6 +3,8 @@
 ### Additions and New Features
 
 - Add 23 SVG display plans to their show pages using Roger Snow's final drawing revisions.
+- Add reusable, credited venue exterior photos for matching future and sparse show pages. Crop
+  lead photos to a shared 16:10 frame with a link to the uncropped photo.
 - Build the Version E club site with NILBC branding, a next-show calendar, a unified show archive
   and individual show pages, news, member builds, and a host inquiry page.
 - Add the confirmed 2027 Brickworld Chicago weekend and the 2027&ndash;2028 planned shows, with
@@ -25,6 +27,11 @@
 
 ### Behavior or Interface Changes
 
+- Keep the visitor guide on Visit and remove its repeated link from individual show pages. State
+  that visitors do not touch models or trains, keep clear of the display barrier, and may take
+  photos.
+- Use venue names as show-page link text and add compact date calendars to sparse exact-date
+  show pages.
 - Simplify display plans to the table footprints and main track.
 - Use a small, track-focused vocabulary for layout styles, led by `Double-track rectangular loop`.
 - Add rounded main-track estimates from final Roger Snow drawings, including bridge track once,
@@ -132,6 +139,7 @@
 
 ### Developer Tests and Notes
 
+- Point delivery and maintenance documentation at the installed Pages workflow.
 - Record the remaining photo and archive facts, the source material to look for, and the
   checks agents can run independently to finish each recovered show.
 - Define the five release audience paths and the desktop and phone review standard for Version E.

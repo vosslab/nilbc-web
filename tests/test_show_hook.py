@@ -1,4 +1,5 @@
 from datetime import date
+import re
 from types import SimpleNamespace
 
 from site_hooks import library_map, shows
@@ -75,6 +76,34 @@ def test_disjoint_show_weekends_keep_one_show_and_mark_only_public_days(monkeypa
 
 	monkeypatch.setattr(shows, "_today", lambda: date(2003, 8, 25))
 	assert "2003, Aug 15-17 and 23-24" in shows._archive_html([show])
+
+
+def test_individual_show_calendar_marks_only_exact_disjoint_days_across_months() -> None:
+	show = make_show(
+		"split-weekends", "Split weekends", "venue", {"name": "Venue"},
+		date(2026, 8, 30), date(2026, 9, 7), {"status": "confirmed"},
+		((date(2026, 8, 30), date(2026, 8, 31)), (date(2026, 9, 5), date(2026, 9, 7))),
+	)
+
+	calendar = shows.show_calendar_html(show)
+	highlighted = set(re.findall(
+		r'<time class="show-calendar__day show-calendar__day--show" datetime="([^"]+)">',
+		calendar,
+	))
+
+	assert "August 2026" in calendar
+	assert "September 2026" in calendar
+	assert highlighted == {"2026-08-30", "2026-08-31", "2026-09-05", "2026-09-06", "2026-09-07"}
+
+
+def test_individual_show_calendar_omits_month_only_plans() -> None:
+	show = make_show(
+		"month-only", "Month-only plan", "venue", {"name": "Venue"},
+		date(2028, 11, 1), date(2028, 11, 30),
+		{"status": "tentative", "planned_month": "2028-11"},
+	)
+
+	assert shows.show_calendar_html(show) == ""
 
 
 def test_archive_uses_semantic_table_and_links_to_past_shows(monkeypatch: object) -> None:

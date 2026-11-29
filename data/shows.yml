@@ -23,13 +23,13 @@ venues:
     postal_code: ''
     type: library
     region: Lake County
-  brickworld_chicago:
-    name: Brickworld - Chicago
-    address: Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive
+  renaissance_schaumburg_convention_center:
+    name: Renaissance Schaumburg Convention Center
+    address: 1551 N. Thoreau Drive
     city: Schaumburg
     state: IL
     postal_code: '60173'
-    website: https://brickworld.com/chicago
+    website: https://www.schaumburgconventioncenter.com/
     type: convention
     region: Northwest Suburbs
   joliet_public_library:
@@ -468,7 +468,8 @@ events:
   end_date: '2028-08-13'
   status: tentative
 - id: 2028-06-brickworld
-  venue: brickworld_chicago
+  name: Brickworld - Chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2028-06-17'
   end_date: '2028-06-18'
   status: tentative
@@ -516,7 +517,8 @@ events:
   end_date: '2027-09-12'
   status: tentative
 - id: 2027-06-brickworld
-  venue: brickworld_chicago
+  name: Brickworld - Chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2027-06-19'
   end_date: '2027-06-20'
   status: confirmed
@@ -602,7 +604,8 @@ events:
   planned_main_track_feet: 230
   layout_style: Double-track rectangular loop
 - id: 2026-06-brickworld
-  venue: brickworld_chicago
+  name: Brickworld - Chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2026-06-20'
   end_date: '2026-06-21'
   status: confirmed
@@ -674,7 +677,8 @@ events:
   planned_main_track_feet: 220
   layout_style: Double-track rectangular loop
 - id: 2025-06-brickworld
-  venue: brickworld_chicago
+  name: Brickworld - Chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2025-06-14'
   end_date: '2025-06-15'
   status: confirmed
@@ -712,7 +716,7 @@ events:
   layout_style: Double-track rectangular loop
 - id: 2024-12-brickworld_holiday_joy
   name: Brickworld Holiday Joy
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2024-12-07'
   end_date: '2024-12-08'
   status: confirmed
@@ -736,7 +740,8 @@ events:
   planned_main_track_feet: 190
   layout_style: Double-track rectangular loop
 - id: 2024-06-brickworld
-  venue: brickworld_chicago
+  name: Brickworld - Chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2024-06-15'
   end_date: '2024-06-16'
   status: confirmed
@@ -790,7 +795,7 @@ events:
   layout_style: Dual loops
 - id: 2023-12-brickworld_holiday_joy
   name: Brickworld Holiday Joy
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2023-12-16'
   end_date: '2023-12-17'
   status: confirmed
@@ -805,7 +810,8 @@ events:
   end_date: '2023-09-10'
   status: confirmed
 - id: 2023-06-brickworld
-  venue: brickworld_chicago
+  name: Brickworld - Chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2023-06-17'
   end_date: '2023-06-18'
   status: confirmed
@@ -855,7 +861,7 @@ events:
   layout_style: Dual loops
 - id: 2022-06-brickworld
   name: Brickworld
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2022-06-18'
   end_date: '2022-06-19'
   status: confirmed
@@ -920,7 +926,7 @@ events:
   host_url: https://www.dailyherald.com/20190910/submitted-content/library-invites-all-ages-to-lego-train-show-exhibit/
 - id: 2019-06-brickworld
   name: Brickworld
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2019-06-15'
   end_date: '2019-06-16'
   status: confirmed
@@ -981,7 +987,7 @@ events:
     title: Archived photo album on Pirzyk.org
 - id: 2018-06-brickworld
   name: Brickworld
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2018-06-16'
   end_date: '2018-06-17'
   status: confirmed
@@ -1033,7 +1039,7 @@ events:
   status: confirmed
 - id: 2017-06-brickworld
   name: Brickworld
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2017-06-17'
   end_date: '2017-06-18'
   status: confirmed
@@ -1081,7 +1087,7 @@ events:
     title: Archived photo album on Pirzyk.org
 - id: 2016-06-brickworld
   name: Brickworld
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2016-06-18'
   end_date: '2016-06-19'
   status: confirmed
@@ -1146,7 +1152,7 @@ events:
   status: confirmed
 - id: 2015-06-brickworld
   name: Brickworld
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2015-06-20'
   end_date: '2015-06-21'
   status: confirmed
@@ -1189,7 +1195,7 @@ events:
     title: Archived photo album on Pirzyk.org
 - id: 2014-06-brickworld
   name: Brickworld
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2014-06-14'
   end_date: '2014-06-15'
   status: confirmed
@@ -1242,7 +1248,7 @@ events:
   status: confirmed
 - id: 2013-06-brickworld
   name: Brickworld
-  venue: brickworld_chicago
+  venue: renaissance_schaumburg_convention_center
   start_date: '2013-06-15'
   end_date: '2013-06-16'
   status: confirmed

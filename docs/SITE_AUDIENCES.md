@@ -9,7 +9,7 @@ Start each task at Home on desktop and phone.
 
 | Audience | Task | Normal route | Observable completion |
 | --- | --- | --- | --- |
-| General public | Plan a visit to the next confirmed show. | Home > Find a show > [Visit](../site_src/shows/index.md) > show page > [What to expect at a show](../site_src/shows/visiting.md). | Find the show dates and venue, where to check hours, parking, and access, and what visitors can expect at the display. |
+| General public | Plan a visit to the next confirmed show. | Home > Find a show > [Visit](../site_src/shows/index.md) > show page. Open [Visiting a show](../site_src/shows/visiting.md) when useful. | Find the show dates and venue, where to check hours, parking, and access, and learn the display rules. |
 | Potential members | See what members build together and find the first step to join. | Home > Explore builds > [Worlds we build](../site_src/builds/index.md) > [Join the club](../site_src/join/index.md). | Find examples of shared builds, confirm the minimum age of 18, and open a `Membership inquiry` email draft. |
 | Potential venues | Decide whether a display could fit an event and start an inquiry. | Home > [Bring a LEGO exhibit to your library or event](../site_src/book-us.md), or menu > For libraries & venues > [Show gallery](../site_src/shows/gallery.md) > return to Ask about booking an exhibit. | See a real display, find the checklist of venue details to include, and open an `Exhibit invitation` email draft. |
 | Current members | Prepare for a show. | Home > [Member resources](../site_src/members/index.md), then Visit > upcoming show page. | Locate the display standards and Brick Track Planner, and find published event dates, venue, and available visitor details. |

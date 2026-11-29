@@ -22,5 +22,3 @@ describes how the prototypes hauled freight and ran as a three-engine consist on
 [Chicago Tribune preview](https://www.chicagotribune.com/2018/11/28/lego-train-show-chugs-into-cantigny/)
 
 [More show photos on the club's Facebook page](https://www.facebook.com/media/set/?set=a.2131325796932249&type=1&l=960cd3ab7a)
-
-[What to expect at a show](../visiting.md)

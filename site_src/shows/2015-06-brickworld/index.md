@@ -17,5 +17,3 @@ Schaumburg, IL, 60173
 <span>Watch the setup time-lapse</span></a>
 <figcaption>A view across the convention hall as builders set up for the public show. Video by 187-J4CK4L. <a href="https://www.youtube.com/watch?v=V9hWqOtZQQg">Watch on YouTube</a>.</figcaption>
 </figure>
-
-[What to expect at a show](../visiting.md)

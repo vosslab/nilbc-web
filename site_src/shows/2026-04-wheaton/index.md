@@ -40,7 +40,7 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-photos -->
 
-[Venue website](https://www.wheatonlibrary.org/)
+[Wheaton Public Library](https://www.wheatonlibrary.org/)
 
 ## Display plan
 
@@ -51,5 +51,3 @@ The main routes in the plan add up to about 160 feet of track.
 ![A curved run connects the rounded return tracks at opposite ends of the display.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="756" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-04-wheaton/layout.svg).
-
-[What to expect at a show](../visiting.md)

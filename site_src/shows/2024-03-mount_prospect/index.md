@@ -30,5 +30,3 @@ The main routes in the plan add up to about 190 feet of track.
 ![Two tracks loop around the edges of a wide rectangular display.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="381" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision C). [Open full-size plan](../../assets/images/shows/2024-03-mount_prospect/layout.svg).
-
-[What to expect at a show](../visiting.md)

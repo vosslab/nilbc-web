@@ -60,6 +60,4 @@ Lake Zurich
 
 <!-- END GENERATED: show-photos -->
 
-[Venue website](https://www.eapl.org/)
-
-[What to expect at a show](../visiting.md)
+[Ela Area Public Library](https://www.eapl.org/)

@@ -49,5 +49,3 @@ The main routes in the plan add up to about 160 feet of track.
 ![A broad rectangular railway loops around a hollow central viewing space, with paired curves at each end.](../../assets/images/shows/2025-10-oswego/layout.svg){ width="720" height="489" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision D). [Open full-size plan](../../assets/images/shows/2025-10-oswego/layout.svg).
-
-[What to expect at a show](../visiting.md)

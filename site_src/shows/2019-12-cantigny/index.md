@@ -20,5 +20,3 @@ Neighborhood. Read [Cale Leiphart's account of the weekend](https://brickmodelra
 in Brick Model Railroader.
 
 [Chicago Tribune preview](https://www.chicagotribune.com/2019/12/13/17-years-on-lego-train-show-still-inspires-and-delights/)
-
-[What to expect at a show](../visiting.md)

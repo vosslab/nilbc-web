@@ -17,6 +17,7 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 		raise ValueError("data/show_media.yml needs a mapping keyed by show id")
 	image_root = root / "site_src" / "assets" / "images"
 	valid_ids = {show.id for show in shows}
+	venue_ids = {show.venue_id for show in shows}
 	if image_root.exists():
 		for asset in image_root.rglob("*"):
 			if not asset.is_file():
@@ -30,7 +31,13 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 				and relative[2] == "layout.svg"
 			)
 			valid_photo = len(relative) == 4 and relative[0] == "shows" and relative[1] in valid_ids and relative[2] == "photos"
-			if not (valid_brand or valid_layout or valid_photo):
+			valid_venue_photo = (
+				len(relative) == 2
+				and relative[0] == "venues"
+				and relative[1].endswith(".webp")
+				and relative[1].removesuffix(".webp") in venue_ids
+			)
+			if not (valid_brand or valid_layout or valid_photo or valid_venue_photo):
 				raise ValueError(f"public image has an invalid location: assets/images/{asset.relative_to(image_root)}")
 	for show_id, entry in media.items():
 		if show_id not in valid_ids:
@@ -127,8 +134,6 @@ def _show_photo(photo: dict, lead: bool, common_credit: str | None) -> str:
 	priority = 'loading="lazy"'
 	if lead:
 		classes += " show-photo--lead"
-		if photo["height"] > photo["width"]:
-			classes += " show-photo--portrait"
 		priority = 'fetchpriority="high"'
 	caption = photo.get("caption", "")
 	if photo.get("credit") and photo["credit"] != common_credit:

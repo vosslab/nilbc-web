@@ -25,5 +25,3 @@ The main routes in the plan add up to about 230 feet of track.
 ![A broad double-track loop follows the outside edges of the display tables.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="421" loading="lazy" }
 
 Simplified from Roger Snow's final drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-05-palatine/layout.svg).
-
-[What to expect at a show](../visiting.md)

@@ -13,6 +13,4 @@ Cary
 <figcaption>The club's railway exhibit at Cary Area Public Library. Photo by Pepa Quin on Flickr.</figcaption>
 </figure>
 
-[Venue website](https://www.caryarealibrary.org/)
-
-[What to expect at a show](../visiting.md)
+[Cary Area Public Library](https://www.caryarealibrary.org/)

@@ -21,5 +21,3 @@ Schaumburg, IL, 60173
 ## Photos
 
 [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304185114/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2014)
-
-[What to expect at a show](../visiting.md)
