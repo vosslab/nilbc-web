@@ -14,24 +14,24 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/cantigny.webp"><img src="../../assets/images/venues/cantigny.webp" alt="Cantigny&#x27;s brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers." width="1120" height="700" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Cantigny, 2023.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp"><img src="../../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp" alt="A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers." width="1200" height="1600" fetchpriority="high"></a>
+<figcaption>Brick-built yellow bird.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
 
 ## External links
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Fountain_garden_WIKI.jpg">Fountain garden WIKI</a> by Gusolie. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.facebook.com/photo.php?fbid=4829698807094921&set=pb.100069493687755.-2207520000) &middot; NILTC club Facebook account.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

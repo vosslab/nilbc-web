@@ -1,3 +1,37 @@
+2026-11-downers_grove:
+  title: Downers Grove Public Library
+  images:
+  - path: assets/images/shows/2026-11-downers_grove/photos/creatures_by_the_railway.webp
+    alt: Orange brick-built creatures stand inside a double-track curve, with dragons and a stone castle behind them.
+    caption: Creatures by the railway.
+    credit: NILTC archive; uploaded by Yash
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2026-11-downers_grove/photos/snowy_watermill.webp
+    alt: Snow-covered evergreens and railway tracks surround a dark stream and a model watermill.
+    caption: Watermill in the snow.
+    credit: NILTC archive; uploaded by Yash
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2026-11-downers_grove/photos/freight_sidings.webp
+    alt: A yellow diesel numbered 4527, a black steam engine, and freight cars stand on parallel model tracks.
+    caption: Freight sidings.
+    credit: NILTC archive; uploaded by Yash
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2026-11-downers_grove/photos/flowering_neighborhood.webp
+    alt: Brick-built houses, pink flowering trees, and a corner store line a lit street beside the tracks.
+    caption: A neighborhood in bloom.
+    credit: NILTC archive; uploaded by Yash
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2026-11-downers_grove/photos/passenger_trains.webp
+    alt: A silver passenger train passes a blue steam locomotive and rows of freight stock on the display tracks.
+    caption: A passenger train passes the yard.
+    credit: NILTC archive; uploaded by Yash
+    width: 1600
+    height: 900
 2026-10-northbrook:
   title: Northbrook Public Library
   source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-10-17-northbrook
@@ -222,6 +256,12 @@
     credit: NILTC archive; uploaded by Andertoons
     width: 540
     height: 720
+  - path: assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp
+    alt: Sonic pushes a green cart full of bananas past other shoppers and a brick-built supermarket window.
+    caption: Grocery run.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 1302
+    height: 1600
 2026-01-morton_arboretum:
   title: Morton Arboretum
   images:
@@ -353,6 +393,12 @@
     alt: A brick-built Santa in a red sleigh pulled by brown reindeer above a black-and-white Carvana tower and blue car-shaped sign.
     caption: Santa takes the high road.
     credit: NILTC archive; uploaded by Andertoons
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-12-arlington_heights/photos/holiday_reindeer.webp
+    alt: A brown brick-built reindeer stands beside a green figure in a red Santa outfit.
+    caption: Holiday characters.
+    credit: NILTC archive; uploaded by Kerbear
     width: 1600
     height: 1200
 2025-10-oswego:
@@ -2183,3 +2229,292 @@
     credit: ErasureMode collection on Brickshelf
     width: 1600
     height: 1066
+2018-02-choral_fundraiser:
+  images:
+  - path: assets/images/shows/2018-02-choral_fundraiser/photos/freight_building.webp
+    alt: Orange locomotives and containers line parallel tracks beside a white brick-built freight building.
+    caption: Trains around the freight building.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2018-02-choral_fundraiser/photos/trackside_industrial_building.webp
+    alt: A gray industrial building with orange window panels stands beside two straight model railway tracks.
+    caption: Trackside industrial building.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2018-02-choral_fundraiser/photos/freight_and_passenger_stock.webp
+    alt: Green and silver model trains share a rail yard with a flatcar carrying gray vehicles.
+    caption: Freight and passenger stock.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2018-03-palatine:
+  images:
+  - path: assets/images/shows/2018-03-palatine/photos/city_layout.webp
+    alt: Parallel tracks curve around a brick-built city with a tan skyscraper and a tall green tower.
+    caption: City layout and railway curve.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2018-03-palatine/photos/passenger_train_on_the_bridge.webp
+    alt: A white passenger train crosses a green-sided bridge in front of a busy model street.
+    caption: Passenger train crossing the bridge.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2018-03-palatine/photos/city_intersection.webp
+    alt: Model skyscrapers, street traffic, and striped storefront awnings meet at a city intersection beside
+      the railway.
+    caption: Downtown intersection.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2018-04-oak_lawn:
+  images:
+  - path: assets/images/shows/2018-04-oak_lawn/photos/skyline_along_the_tracks.webp
+    alt: Red, white, and dark brick-built skyscrapers rise behind a model street and two parallel tracks.
+    caption: Skyline along the tracks.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2018-04-oak_lawn/photos/service_station_on_the_curve.webp
+    alt: A yellow-roofed service station stands beside a row of brick-built shops inside a sweeping railway
+      curve.
+    caption: Service station on the curve.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2018-04-oak_lawn/photos/church_and_woods.webp
+    alt: A white brick-built church stands beside a dense grove of miniature green trees and a road full of
+      cars.
+    caption: Church beside the woods.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2018-06-brickworld:
+  images:
+  - path: assets/images/shows/2018-06-brickworld/photos/convention_city_layout.webp
+    alt: Tall tan and green towers rise above a large brick-built city display in the convention hall.
+    caption: City layout at Brickworld.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2018-06-brickworld/photos/traffic_along_the_railway.webp
+    alt: A line of model vehicles backs up beside a long pair of railway tracks through the display.
+    caption: Traffic along the railway.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2018-06-brickworld/photos/bicycles_at_the_crosswalk.webp
+    alt: Rows of green minifigures on bicycles cross a brick-built street beside a pink and white car.
+    caption: Bicycles at the crosswalk.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2018-10-tinley_park:
+  images:
+  - path: assets/images/shows/2018-10-tinley_park/photos/waterfront_towers.webp
+    alt: Twin green towers stand above a bridge and model harbor, with a club banner behind the display.
+    caption: Towers over the waterfront.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2018-10-tinley_park/photos/boardwalk_and_kayak.webp
+    alt: Brick-built buildings line a waterside boardwalk with palm trees, minifigures, and a red kayak propped
+      at a doorway.
+    caption: Boardwalk and kayak.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2018-10-tinley_park/photos/harbor_bridge.webp
+    alt: A green bridge carries railway tracks over a blue harbor with a white boat and a gray dock.
+    caption: Bridge over the harbor.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2018-11-elgin:
+  images:
+  - path: assets/images/shows/2018-11-elgin/photos/exhibit_overview.webp
+    alt: A wide view of the brick-built city layout shows tall tan and green towers and tracks beside the display
+      edge.
+    caption: The city display in Elgin.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2018-11-elgin/photos/tower_at_the_curve.webp
+    alt: A tall tan tower rises behind a white building and the railway curves around both.
+    caption: Tower at the curve.
+    credit: NILTC club Facebook account
+    width: 1066
+    height: 1600
+  - path: assets/images/shows/2018-11-elgin/photos/trackside_homes.webp
+    alt: Colorful townhouses line the tracks at the base of tall green towers, with minifigures walking past.
+    caption: Homes beneath the towers.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2018-12-cantigny:
+  images:
+  - path: assets/images/shows/2018-12-cantigny/photos/cantigny_layout_overview.webp
+    alt: A wide view of the central brick-built city layout beneath the ceiling beams and holiday fireplace
+      at Cantigny.
+    caption: The Cantigny layout in 2018.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2018-12-cantigny/photos/snowy_slope_and_trains.webp
+    alt: Rows of model trains run alongside a white brick-built slope edged in red and dotted with small figures.
+    caption: Snowy slope and trains.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2018-12-cantigny/photos/guitars_beside_the_tracks.webp
+    alt: Tall brick-built guitars stand in front of a long section of railway and town scenery along the hall
+      windows.
+    caption: Guitars beside the tracks.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2019-02-bloomingdale:
+  images:
+  - path: assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed.webp
+    alt: A red-and-silver locomotive sits beside matching cars in an open-sided brick-built rail shed.
+    caption: A locomotive inside the shed.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2019-02-bloomingdale/photos/house_and_bicycle_shelter.webp
+    alt: A tan brick-built house with layered roofs stands beside a blue-roofed bicycle shelter and the model
+      railway.
+    caption: House and bicycle shelter.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2019-02-bloomingdale/photos/trackside_boardwalk.webp
+    alt: A red kayak stands at a brick-built building on a boardwalk beside the model railway.
+    caption: Boardwalk beside the tracks.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2019-09-schaumburg:
+  source_url: https://www.facebook.com/media/set/?set=a.2604046339660190
+  images:
+  - path: assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve.webp
+    alt: Red and white model buildings, street vehicles, and minifigures sit inside a curve in the railway.
+    caption: Buildings inside the curve.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2019-09-schaumburg/photos/moving_truck_and_cyclist.webp
+    alt: A white brick-built moving truck passes a cyclist by a double yellow line on a gray road.
+    caption: Moving truck and cyclist.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2019-09-schaumburg/photos/townhouses_and_trucks.webp
+    alt: A red brick-built townhouse stands beside a white building and small trucks on the street below.
+    caption: Townhouses and trucks.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2019-12-cantigny:
+  source_url: https://www.facebook.com/media/set/?set=a.2789198494478306
+  images:
+  - path: assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp
+    alt: A winding brick-built town and railway fill an island display in front of a fireplace and club banner.
+    caption: The Cantigny layout in 2019.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+    gallery: true
+  - path: assets/images/shows/2019-12-cantigny/photos/waterfront_and_towers.webp
+    alt: Boats sit below a green bridge and tall green and tan skyscrapers in the Cantigny layout.
+    caption: Waterfront and towers.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2019-12-cantigny/photos/window_side_display.webp
+    alt: A long row of brick-built railway displays extends along the windows and in front of the fireplace.
+    caption: Display along the windows.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1066
+2021-12-cantigny:
+  source_url: https://www.facebook.com/photo.php?fbid=4829698807094921&set=pb.100069493687755.-2207520000
+  images:
+  - path: assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp
+    alt: A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers.
+    caption: Brick-built yellow bird.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+    gallery: true
+2024-03-mount_prospect:
+  images:
+  - path: assets/images/shows/2024-03-mount_prospect/photos/locomotives_on_parallel_tracks.webp
+    alt: Model locomotives and tank cars line parallel tracks, with a blue smiling steam engine at the right.
+    caption: Locomotives in the rail yard.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+    gallery: true
+  - path: assets/images/shows/2024-03-mount_prospect/photos/blue_and_orange_diesel.webp
+    alt: A blue-and-orange model diesel sits on a track in front of tall city buildings.
+    caption: Blue and orange diesel.
+    credit: NILTC club Instagram account
+    width: 1080
+    height: 1351
+2024-06-brickworld:
+  images:
+  - path: assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers.webp
+    alt: Rows of glowing windows show through the green brick-built skyscraper frames against the dark convention
+      hall.
+    caption: Green towers after dark.
+    credit: NILTC club Instagram account
+    width: 672
+    height: 841
+    gallery: true
+2024-09-geneva:
+  images:
+  - path: assets/images/shows/2024-09-geneva/photos/geneva_library_model.webp
+    alt: A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands
+      beside the railway.
+    caption: Geneva Public Library in bricks.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+    gallery: true
+  - path: assets/images/shows/2024-09-geneva/photos/red_mech.webp
+    alt: A red-and-yellow robot model has a clear domed cockpit and gray tools on its arms.
+    caption: Red mech.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-09-geneva/photos/green_roof_market_stall.webp
+    alt: A minifigure stands at a market stall with a roof made of green leaf-shaped pieces.
+    caption: Under a green canopy.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-09-geneva/photos/yellow_model_plane.webp
+    alt: A gray model plane with yellow wings and a blue tail sits on a runway near other brick-built aircraft.
+    caption: Yellow wings on the runway.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-09-geneva/photos/blue_and_white_droid.webp
+    alt: A rounded blue-and-white brick-built droid stands on two wide feet.
+    caption: Blue and white droid.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440

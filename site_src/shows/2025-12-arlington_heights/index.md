@@ -81,6 +81,10 @@ Derek, DT, Eric, Jason, Joellen, Kerry, Mark, Matt, Neil, Roger (White Castle), 
 <a href="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_santa_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/arlington_santa_2025.webp" alt="A brick-built Santa in a red sleigh pulled by brown reindeer above a black-and-white Carvana tower and blue car-shaped sign." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Santa takes the high road. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/holiday_reindeer.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/holiday_reindeer.webp" alt="A brown brick-built reindeer stands beside a green figure in a red Santa outfit." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Holiday characters. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

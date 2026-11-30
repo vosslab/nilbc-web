@@ -23,9 +23,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Roger's PNG and image drawings are also authoritative sources, not only his PDFs.
 - Use the selected whole Morton drawing as the base. Later diagram details supplement it;
   retain whole-drawing geometry outside each detail crop.
-- Club Discord photographs are posted for club use on social media and may also be used on the
-  club website. Keep privacy screening and accurate attribution; this is not a reuse license
-  for third-party web photographs.
+- Use photographs from our Facebook, Instagram, and Discord accounts on the club website.
+  Keep privacy screening and accurate attribution. Verify reuse separately for third-party photos.
 - I do not want AI-authored event prose, show recaps, or awards narratives.
 - I do not want to download any videos, including private archival or verification copies.
   We can link to videos and embed YouTube videos; use metadata and poster stills only, not audio

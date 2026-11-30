@@ -16,9 +16,17 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Downers Grove Public Library, November 2026](2026-11-downers_grove/index.md)
+
+[![Orange brick-built creatures stand inside a double-track curve, with dragons and a stone castle behind them.](../assets/images/shows/2026-11-downers_grove/photos/creatures_by_the_railway.webp){ width="1600" height="1200" }](2026-11-downers_grove/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Northbrook Public Library, October 2026](2026-10-northbrook/index.md)
 
-[![A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp){ width="1600" height="1200" }](2026-10-northbrook/index.md)
+[![A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp){ width="1600" height="1200" loading="lazy" }](2026-10-northbrook/index.md)
 
 </section>
 
@@ -160,9 +168,121 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Geneva Public Library - Seventh Street, September 2024](2024-09-geneva/index.md)
+
+[![A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands beside the railway.](../assets/images/shows/2024-09-geneva/photos/geneva_library_model.webp){ width="1440" height="1440" loading="lazy" }](2024-09-geneva/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brickworld - Chicago, June 2024](2024-06-brickworld/index.md)
+
+[![Rows of glowing windows show through the green brick-built skyscraper frames against the dark convention hall.](../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers.webp){ width="672" height="841" loading="lazy" }](2024-06-brickworld/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Mount Prospect Public Library, March 2024](2024-03-mount_prospect/index.md)
+
+[![Model locomotives and tank cars line parallel tracks, with a blue smiling steam engine at the right.](../assets/images/shows/2024-03-mount_prospect/photos/locomotives_on_parallel_tracks.webp){ width="1440" height="1440" loading="lazy" }](2024-03-mount_prospect/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Morton Arboretum, February 2024](2024-02-morton_arboretum/index.md)
 
 [![A large LEGO city and railway layout with tall buildings and a green arched structure, surrounded by visitors in the exhibition room.](../assets/images/shows/2024-02-morton_arboretum/photos/morton_railway_city_overview_2024.webp){ width="1600" height="1200" loading="lazy" }](2024-02-morton_arboretum/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [19th Annual LEGO Christmas Show - Cantigny, December 2021](2021-12-cantigny/index.md)
+
+[![A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers.](../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp){ width="1200" height="1600" loading="lazy" }](2021-12-cantigny/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [18th Annual LEGO Christmas Show - Cantigny, December 2019](2019-12-cantigny/index.md)
+
+[![A winding brick-built town and railway fill an island display in front of a fireplace and club banner.](../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp){ width="1600" height="1066" loading="lazy" }](2019-12-cantigny/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Schaumburg Township District Library, September 2019](2019-09-schaumburg/index.md)
+
+[![Red and white model buildings, street vehicles, and minifigures sit inside a curve in the railway.](../assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve.webp){ width="1600" height="1066" loading="lazy" }](2019-09-schaumburg/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Bloomingdale Public Library, February 2019](2019-02-bloomingdale/index.md)
+
+[![A red-and-silver locomotive sits beside matching cars in an open-sided brick-built rail shed.](../assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed.webp){ width="1600" height="1066" loading="lazy" }](2019-02-bloomingdale/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [17th Annual LEGO Christmas Show - Cantigny, December 2018](2018-12-cantigny/index.md)
+
+[![A wide view of the central brick-built city layout beneath the ceiling beams and holiday fireplace at Cantigny.](../assets/images/shows/2018-12-cantigny/photos/cantigny_layout_overview.webp){ width="1600" height="1066" loading="lazy" }](2018-12-cantigny/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Gail Borden Public Library (Elgin), November 2018](2018-11-elgin/index.md)
+
+[![A wide view of the brick-built city layout shows tall tan and green towers and tracks beside the display edge.](../assets/images/shows/2018-11-elgin/photos/exhibit_overview.webp){ width="1600" height="1066" loading="lazy" }](2018-11-elgin/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Tinley Park Public Library, October 2018](2018-10-tinley_park/index.md)
+
+[![Twin green towers stand above a bridge and model harbor, with a club banner behind the display.](../assets/images/shows/2018-10-tinley_park/photos/waterfront_towers.webp){ width="1600" height="1066" loading="lazy" }](2018-10-tinley_park/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brickworld, June 2018](2018-06-brickworld/index.md)
+
+[![Tall tan and green towers rise above a large brick-built city display in the convention hall.](../assets/images/shows/2018-06-brickworld/photos/convention_city_layout.webp){ width="1600" height="1066" loading="lazy" }](2018-06-brickworld/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Oak Lawn Public Library, April 2018](2018-04-oak_lawn/index.md)
+
+[![Red, white, and dark brick-built skyscrapers rise behind a model street and two parallel tracks.](../assets/images/shows/2018-04-oak_lawn/photos/skyline_along_the_tracks.webp){ width="1600" height="1066" loading="lazy" }](2018-04-oak_lawn/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Palatine Public Library, March 2018](2018-03-palatine/index.md)
+
+[![Parallel tracks curve around a brick-built city with a tan skyscraper and a tall green tower.](../assets/images/shows/2018-03-palatine/photos/city_layout.webp){ width="1600" height="1066" loading="lazy" }](2018-03-palatine/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Chicago Choral Artists Fundraiser Show - River Forest, IL, February 2018](2018-02-choral_fundraiser/index.md)
+
+[![Orange locomotives and containers line parallel tracks beside a white brick-built freight building.](../assets/images/shows/2018-02-choral_fundraiser/photos/freight_building.webp){ width="1600" height="1066" loading="lazy" }](2018-02-choral_fundraiser/index.md)
 
 </section>
 

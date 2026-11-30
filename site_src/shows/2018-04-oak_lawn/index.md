@@ -14,6 +14,18 @@ Oak Lawn
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/skyline_along_the_tracks.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/skyline_along_the_tracks.webp" alt="Red, white, and dark brick-built skyscrapers rise behind a model street and two parallel tracks." width="1600" height="1066" fetchpriority="high"></a>
+<figcaption>Skyline along the tracks.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -60,10 +72,32 @@ Oak Lawn
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/service_station_on_the_curve.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/service_station_on_the_curve.webp" alt="A yellow-roofed service station stands beside a row of brick-built shops inside a sweeping railway curve." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Service station on the curve.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/church_and_woods.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/church_and_woods.webp" alt="A white brick-built church stands beside a dense grove of miniature green trees and a road full of cars." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Church beside the woods.</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Chicago Tribune covered the show at Oak Lawn Library](https://www.chicagotribune.com/2018/04/09/creative-freedom-on-display-at-massive-lego-display-in-oak-lawn/)
 - [Club Facebook photo album](https://www.facebook.com/media/set/?set=a.2049208635143966&type=1&l=04fd870669)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Facebook account.
+
+<!-- END GENERATED: show-photo-credit -->

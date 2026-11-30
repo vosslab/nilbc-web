@@ -154,6 +154,9 @@ dates in the calendar, Home, and ZIP finder when applicable.
 
 ## Add photos and diagrams
 
+Use [SOCIAL_IMAGE_CATALOG.md](SOCIAL_IMAGE_CATALOG.md) to find archived show photos,
+see coverage gaps, and check which collections need source or reuse review.
+
 Put every public image in its owner-specific folder. This keeps the image collection navigable as
 the show history grows.
 

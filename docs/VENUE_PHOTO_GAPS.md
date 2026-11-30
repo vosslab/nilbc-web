@@ -6,12 +6,12 @@ venue exterior. See [venue_photos.yml](../data/venue_photos.yml) and
 Show photographs and videos take the lead before exteriors. A display plan is separate coverage;
 see [SHOW_LAYOUT_GAPS.md](SHOW_LAYOUT_GAPS.md).
 
-## Current lead coverage
+## Lead coverage baseline
 
-The November 29, 2026 combined local build counts actual intro media on all 154 catalog pages,
-not linked albums or gallery entries. Classify video before exhibit photographs. Once-on-load
-gallery variety preserves every reviewed lead and does not change these counts. The requested
-November 2026 Downers Grove live-source pull remains unpassed, not completed photo recovery.
+The November 29, 2026 combined local build provides the baseline below for intro media on
+154 catalog pages. Classify video before exhibit photographs. Once-on-load gallery variety
+preserves every reviewed lead. See the [social image catalog](SOCIAL_IMAGE_CATALOG.md) for
+show photographs added after this snapshot.
 
 | Current lead | Show pages |
 | --- | ---: |
@@ -22,8 +22,8 @@ November 2026 Downers Grove live-source pull remains unpassed, not completed pho
 | Month-only entry, no image or calendar | 1 |
 | Total | 154 |
 
-The 60 no-image pages below span 31 venue records; 10 records have partial lead coverage.
-These current counts supersede the earlier 67-page gap checkpoint. A photo elsewhere on a page,
+The 60 no-image pages in that build span 31 venue records; 10 records have partial lead coverage.
+These counts supersede the earlier 67-page gap checkpoint. A photo elsewhere on a page,
 an external album, and a diagram do not change its lead classification. All 19 upcoming pages
 retain full recorded addresses. Aurora 2028 uses Santori, Schaumburg 2028 the Central Library,
 and Tinley Park 2028 its public library; Tinley remains November-only with exact days unannounced.
@@ -66,13 +66,11 @@ the established grant and neutral uploader attribution, not by invented photogra
 | [2024-06-brickworld](../site_src/shows/2024-06-brickworld/index.md) | Two assessed convention exhibits lack supported club association; five images do not document exhibits. |
 | [2025-04-villa_park](../site_src/shows/2025-04-villa_park/index.md) | The assessed photograph explicitly depicts a prior occurrence, not April 2025. A date-matched club exhibit image is needed. |
 
-## Downers Grove source gap
+## Downers Grove gallery
 
-The November 14-15, 2026 occurrence still has no admitted show photographs. The bounded local
-sources predate that show; an earlier-occurrence image reference and the pre-show drawing do not
-document it. Authorized current source history is unavailable, so the requested live pull remains
-blocked. This is not evidence that no photographs exist, a new permission hold, or an approval wait.
-The existing calendar, address, and diagram remain intact; no promotional image is substituted.
+The [November 14-15, 2026 show](../site_src/shows/2026-11-downers_grove/index.md) now has a lead
+and gallery of five photographs from the club archive. The September 2023 occurrence still
+needs its own photo.
 
 ## Upcoming venue leads
 
@@ -128,9 +126,9 @@ may have event photographs or videos; all three Cary pages currently lead with c
 
 ## All pages without images
 
-This is the complete current 60-page no-lead inventory. All entries have exact-date
-calendar leads except the explicitly marked November-only Tinley Park record. Venue names
-come from the current joined catalog; full addresses remain on the show pages.
+This is the 60-page no-lead inventory from the November 29 build. In that build, all entries
+have exact-date calendar leads except the explicitly marked November-only Tinley Park record.
+Venue names come from the joined catalog. Full addresses are on the show pages where available.
 
 | Catalog venue | Show pages without a lead image |
 | --- | --- |

@@ -15,6 +15,18 @@ The Chicago Choral Artists fundraiser took place in the Grace Lutheran School gy
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/freight_building.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/freight_building.webp" alt="Orange locomotives and containers line parallel tracks beside a white brick-built freight building." width="1600" height="1066" fetchpriority="high"></a>
+<figcaption>Trains around the freight building.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -63,9 +75,31 @@ The Chicago Choral Artists fundraiser took place in the Grace Lutheran School gy
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/trackside_industrial_building.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/trackside_industrial_building.webp" alt="A gray industrial building with orange window panels stands beside two straight model railway tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Trackside industrial building.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/freight_and_passenger_stock.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/freight_and_passenger_stock.webp" alt="Green and silver model trains share a rail yard with a flatcar carrying gray vehicles." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Freight and passenger stock.</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Show photo album](https://www.facebook.com/media/set/?set=a.1762340673830765&type=1&l=6bd2bb6bd3)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Facebook account.
+
+<!-- END GENERATED: show-photo-credit -->

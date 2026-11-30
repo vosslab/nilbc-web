@@ -14,27 +14,44 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/schaumburg_public_library_central.webp"><img src="../../assets/images/venues/schaumburg_public_library_central.webp" alt="Schaumburg Central Library beyond the Town Square pond and fountain." width="1056" height="660" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Schaumburg Township District Library, 2012.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve.webp"><img src="../../assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve.webp" alt="Red and white model buildings, street vehicles, and minifigures sit inside a curve in the railway." width="1600" height="1066" fetchpriority="high"></a>
+<figcaption>Buildings inside the curve.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-09-schaumburg/photos/moving_truck_and_cyclist.webp"><img src="../../assets/images/shows/2019-09-schaumburg/photos/moving_truck_and_cyclist.webp" alt="A white brick-built moving truck passes a cyclist by a double yellow line on a gray road." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Moving truck and cyclist.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-09-schaumburg/photos/townhouses_and_trucks.webp"><img src="../../assets/images/shows/2019-09-schaumburg/photos/townhouses_and_trucks.webp" alt="A red brick-built townhouse stands beside a white building and small trucks on the street below." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Townhouses and trucks.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Schaumburg Township District Library](https://www.schaumburglibrary.org/)
 - [Event information from the host](https://www.dailyherald.com/20190910/submitted-content/library-invites-all-ages-to-lego-train-show-exhibit/)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Library_-_panoramio_(8).jpg">Library</a> by bogdanstepniak. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.facebook.com/media/set/?set=a.2604046339660190) &middot; NILTC club Facebook account.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

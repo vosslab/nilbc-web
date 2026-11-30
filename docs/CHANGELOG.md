@@ -6,6 +6,15 @@ not current blockers or a deployment claim.
 
 ### Additions and New Features
 
+- Add 31 club Facebook photos to 11 historical show pages and eight club Instagram photos to
+  Mount Prospect, Brickworld Chicago, and Geneva in 2024. Record club-account website reuse in
+  [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
+- Add [SOCIAL_IMAGE_CATALOG.md](SOCIAL_IMAGE_CATALOG.md) to summarize the Facebook, Instagram,
+  and Discord holdings and identify shows with candidate photos and remaining source gaps.
+- Add five club archive photographs to the November 2026 Downers Grove show and one each to
+  Arlington Heights 2025 and Wheaton 2026. Use a single canonical WebP per photo for all views.
+- Catalog local image sources with file and show indexes, duplicate checks, and visual review
+  sheets. Shortlist photographs for the first November 2026 Downers Grove gallery.
 - Add ten supplied Beyond the Brick Brickworld Chicago tours below the existing show media on
   their exact 2013, 2014, 2017-2019 and 2022-2026 pages. Keep the 2023/2025 titles as tours, not
   invented complete tours; deduplicate the repeated 2014 URL. Each addition has one canonical
@@ -33,6 +42,7 @@ not current blockers or a deployment claim.
 
 ### Fixes and Maintenance
 
+- Point the visual survey's Barrington yard link at the canonical WebP.
 - Document the verified Codex workflow for read-only Discord access through Hermes on Aella.
 - Download and verify 32 Downers Grove show photographs from Discord for the private local archive.
 - Save 16 checksum-verified event photographs for four recent shows in private local storage.

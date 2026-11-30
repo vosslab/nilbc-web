@@ -14,6 +14,18 @@ Downers Grove
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/creatures_by_the_railway.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/creatures_by_the_railway.webp" alt="Orange brick-built creatures stand inside a double-track curve, with dragons and a stone castle behind them." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Creatures by the railway.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -60,9 +72,6 @@ Downers Grove
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 ## Show layout {#display-plan}
 
 Two tracks circled the main display.
@@ -80,3 +89,38 @@ Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott H., Scott R., Sta
 <!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-11-downers_grove/layout.svg). Builder areas: Roger, Kerry, Scott H., Matt, DT, Steve, Anna, Jason, Yash, Tyler, Derek, Susan, Chris, Stash, Mark, Matt, Scott R. -->
 
 <!-- END GENERATED: show-layout -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/snowy_watermill.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/snowy_watermill.webp" alt="Snow-covered evergreens and railway tracks surround a dark stream and a model watermill." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Watermill in the snow.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/freight_sidings.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/freight_sidings.webp" alt="A yellow diesel numbered 4527, a black steam engine, and freight cars stand on parallel model tracks." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Freight sidings.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/flowering_neighborhood.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/flowering_neighborhood.webp" alt="Brick-built houses, pink flowering trees, and a corner store line a lit street beside the tracks." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A neighborhood in bloom.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/passenger_trains.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/passenger_trains.webp" alt="A silver passenger train passes a blue steam locomotive and rows of freight stock on the display tracks." width="1600" height="900" loading="lazy"></a>
+<figcaption>A passenger train passes the yard.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+## External links
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC archive; uploaded by Yash.
+
+<!-- END GENERATED: show-photo-credit -->

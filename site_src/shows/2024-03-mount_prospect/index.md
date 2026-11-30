@@ -19,6 +19,18 @@ Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/locomotives_on_parallel_tracks.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/locomotives_on_parallel_tracks.webp" alt="Model locomotives and tank cars line parallel tracks, with a blue smiling steam engine at the right." width="1440" height="1440" fetchpriority="high"></a>
+<figcaption>Locomotives in the rail yard.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -71,9 +83,6 @@ Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 ## The display
 
 Visitors explored a LEGO city with a running train through city scenes. The library reported that
@@ -96,7 +105,28 @@ Andrew, Derek, Eric, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Stash, Steve
 
 <!-- END GENERATED: show-layout -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/blue_and_orange_diesel.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/blue_and_orange_diesel.webp" alt="A blue-and-orange model diesel sits on a track in front of tall city buildings." width="1080" height="1351" loading="lazy"></a>
+<figcaption>Blue and orange diesel.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Archived library program guide](https://web.archive.org/web/20240219041334/https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf)
 - [Archived library board report](https://web.archive.org/web/20240513211646/https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Instagram account.
+
+<!-- END GENERATED: show-photo-credit -->

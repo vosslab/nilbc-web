@@ -14,6 +14,18 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2024-09-geneva/photos/geneva_library_model.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/geneva_library_model.webp" alt="A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands beside the railway." width="1440" height="1440" fetchpriority="high"></a>
+<figcaption>Geneva Public Library in bricks.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -60,9 +72,6 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 ## Show layout {#display-plan}
 
 The two tracks crossed a short bridge as they circled the display tables.
@@ -79,3 +88,38 @@ Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, 
 <!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-09-geneva/layout.svg). Builder areas: Roger, Eric, Stash, Kerry, Steve, Mark, Matt, Anna, Lisa, Michael, Joel, Derek, Jason. -->
 
 <!-- END GENERATED: show-layout -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/red_mech.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/red_mech.webp" alt="A red-and-yellow robot model has a clear domed cockpit and gray tools on its arms." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Red mech.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/green_roof_market_stall.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/green_roof_market_stall.webp" alt="A minifigure stands at a market stall with a roof made of green leaf-shaped pieces." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Under a green canopy.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/yellow_model_plane.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/yellow_model_plane.webp" alt="A gray model plane with yellow wings and a blue tail sits on a runway near other brick-built aircraft." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Yellow wings on the runway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid.webp" alt="A rounded blue-and-white brick-built droid stands on two wide feet." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Blue and white droid.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+## External links
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Instagram account.
+
+<!-- END GENERATED: show-photo-credit -->

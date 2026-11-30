@@ -15,14 +15,14 @@ Schaumburg, IL, 60173
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/convention_city_layout.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/convention_city_layout.webp" alt="Tall tan and green towers rise above a large brick-built city display in the convention hall." width="1600" height="1066" fetchpriority="high"></a>
+<figcaption>City layout at Brickworld.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -38,14 +38,31 @@ Schaumburg, IL, 60173
 
 [Watch 2018 tour on YouTube](https://www.youtube.com/watch?v=nkraeqRpBjA)
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/traffic_along_the_railway.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/traffic_along_the_railway.webp" alt="A line of model vehicles backs up beside a long pair of railway tracks through the display." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Traffic along the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/bicycles_at_the_crosswalk.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/bicycles_at_the_crosswalk.webp" alt="Rows of green minifigures on bicycles cross a brick-built street beside a pink and white car." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Bicycles at the crosswalk.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Show photo album](https://www.facebook.com/media/set/?set=a.2049215021809994&type=1&l=377e952776)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Schaumburg_Renaissance_Hotel_and_Convention_Center_(2388813462).jpg">Schaumburg Renaissance Hotel and Convention Center</a> by Tony Webster. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cropped to 16:10 and converted to WebP.</p>
+NILTC club Facebook account.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

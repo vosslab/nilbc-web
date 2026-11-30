@@ -65,6 +65,10 @@ Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 <a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp" alt="A blue Thomas-style steam engine numbered 1 with a smiling gray face, red buffer beam, and coal tender beside a station canopy." width="540" height="720" loading="lazy"></a>
 <figcaption>Blue engine at the station. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp" alt="Sonic pushes a green cart full of bananas past other shoppers and a brick-built supermarket window." width="1302" height="1600" loading="lazy"></a>
+<figcaption>Grocery run. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
