@@ -30,9 +30,10 @@ breadcrumb_parent: shows/index.md
 
 One track circled a compact display.
 The outer track stretched along a long row of tables before turning back.
-The main tracks totaled about 300 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 290 feet of main track.
 
 [![One track circles a group of tables. The outer track continues along a long row of displays before looping back.](../../assets/images/shows/2026-03-aurora/layout.svg){ width="720" height="117" loading="lazy" }](../../assets/images/shows/2026-03-aurora/layout.svg)
 

@@ -29,9 +29,10 @@ Northbrook, IL
 ## Show layout {#display-plan}
 
 Two tracks circled the display, crossing a short bridge between Roger's and Celeste's tables.
-The main tracks totaled about 170 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 160 feet of main track.
 
 [![A double-track loop follows the display tables. A short bridge connects Roger's and Celeste's displays.](../../assets/images/shows/2026-10-northbrook/layout.svg){ width="720" height="716" loading="lazy" }](../../assets/images/shows/2026-10-northbrook/layout.svg)
 

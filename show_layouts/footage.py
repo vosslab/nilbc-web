@@ -14,6 +14,19 @@ STUDS_PER_FOOT = 38.4
 _BRIDGE = object()
 
 
+def rounded_main_track_feet(
+	layout: show_layouts.model.Layout, assets: show_layouts.track.PlannerAssets,
+) -> int | None:
+	"""Estimate the length of the closed running routes depicted in the SVG."""
+	studs = math.fsum(
+		show_layouts.support.route_centerlines(show_layouts.track.build_route(route, assets)).length
+		for route in layout.routes if route.closed
+	)
+	feet = studs / STUDS_PER_FOOT
+	increment = 10 if feet >= 10 else 1
+	return round(feet / increment) * increment or None
+
+
 def _polygon(value: object, name: str) -> shapely.Polygon:
 	"""Turn a source rectangle or point ring into a finite nonempty polygon."""
 	if isinstance(value, Sequence) and len(value) == 4 and all(

@@ -74,11 +74,13 @@ breadcrumb_parent: shows/index.md
 ## Show layout {#display-plan}
 
 An outer railway circuit circles both exhibit areas, while a shorter inner circuit returns through
-the central connector. The main-track plan totals about 170 feet. This schematic preserves the
+the central connector. This schematic preserves the
 narrow connectors and open interiors as exhibit footprints, not individual table seams; yard
 sidings and table construction are omitted.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 170 feet of main track.
 
 [![An outer railway circuit circles both exhibit areas; a shorter inner circuit returns through the central connector. Exhibit footprints are simplified; yard sidings and table construction are omitted.](../../assets/images/shows/2026-01-morton_arboretum/layout.svg){ width="720" height="303" loading="lazy" }](../../assets/images/shows/2026-01-morton_arboretum/layout.svg)
 

@@ -76,9 +76,10 @@ Downers Grove
 
 Two tracks circled the main display.
 Another loop wound through a smaller group of tables, and more builds stood alongside the railway.
-The main tracks totaled about 180 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 230 feet of main track.
 
 [![Two tracks circle the main display. A smaller loop winds among another group of tables. More exhibits stand beyond the tracks.](../../assets/images/shows/2026-11-downers_grove/layout.svg){ width="720" height="542" loading="lazy" }](../../assets/images/shows/2026-11-downers_grove/layout.svg)
 

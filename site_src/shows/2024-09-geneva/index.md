@@ -75,9 +75,10 @@ breadcrumb_parent: shows/index.md
 ## Show layout {#display-plan}
 
 The two tracks crossed a short bridge as they circled the display tables.
-The main tracks totaled about 190 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 180 feet of main track.
 
 [![Two tracks loop around the display tables, with a short bridge across a gap.](../../assets/images/shows/2024-09-geneva/layout.svg){ width="720" height="399" loading="lazy" }](../../assets/images/shows/2024-09-geneva/layout.svg)
 

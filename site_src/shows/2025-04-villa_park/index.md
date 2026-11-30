@@ -68,9 +68,11 @@ Villa Park
 ## Show layout {#display-plan}
 
 This simplified plan shows the planned display footprints and two main railway routes.
-It includes about 150 feet of main track. Individual table seams and siding details are omitted.
+Individual table seams and siding details are omitted.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 150 feet of main track.
 
 [![Two main tracks circle a stepped display footprint and cross a narrow bridge, with separate exhibits nearby.](../../assets/images/shows/2025-04-villa_park/layout.svg){ width="720" height="504" loading="lazy" }](../../assets/images/shows/2025-04-villa_park/layout.svg)
 

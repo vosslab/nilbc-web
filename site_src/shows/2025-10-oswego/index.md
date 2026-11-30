@@ -29,9 +29,10 @@ Oswego
 ## Show layout {#display-plan}
 
 Two tracks wound around the staggered rows of tables, leaving a broad open space in the middle.
-The main tracks totaled about 160 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 140 feet of main track.
 
 [![Two main railway routes circle a broad open center framed by stepped display tables.](../../assets/images/shows/2025-10-oswego/layout.svg){ width="720" height="426" loading="lazy" }](../../assets/images/shows/2025-10-oswego/layout.svg)
 

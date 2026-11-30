@@ -30,9 +30,10 @@ breadcrumb_parent: shows/index.md
 
 A pair of tracks circled the main display and crossed a short bridge.
 Five builders joined their medieval scenes on a separate island for [Castle Collab](../../castle.md).
-The main tracks totaled about 160 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 140 feet of main track.
 
 [![Two tracks circle the main display and cross a short bridge. Five builders share the Castle Collab island.](../../assets/images/shows/2025-01-morton_arboretum/layout.svg){ width="720" height="345" loading="lazy" }](../../assets/images/shows/2025-01-morton_arboretum/layout.svg)
 

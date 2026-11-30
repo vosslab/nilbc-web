@@ -33,9 +33,11 @@ Schaumburg, IL
 The plan connects paired tracks around the club and Matrix LUG displays, with two yards and a
 crossover between the loops. Six builders share the [Castle Collab](../../castle.md) island;
 Jim's City of Lights occupies a separate notched display beside the tracks.
-The NILTC main-track plan totals about 250 feet. The diagram simplifies the yard and switchwork.
+The track estimate covers both groups' loops. The diagram simplifies the yard and switchwork.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 370 feet of main track.
 
 [![Schematic paired tracks connect the NILTC and Matrix LUG displays, with yards and a crossover. A detached island holds Castle Collab.](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg){ width="720" height="636" loading="lazy" }](../../assets/images/shows/2024-12-brickworld_holiday_joy/layout.svg)
 

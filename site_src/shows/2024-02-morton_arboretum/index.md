@@ -29,9 +29,10 @@ breadcrumb_parent: shows/index.md
 ## Show layout {#display-plan}
 
 Two tracks ran side by side around a long rectangle with an open center.
-The main tracks totaled about 200 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 180 feet of main track.
 
 [![Two tracks follow the display perimeter around a large open center.](../../assets/images/shows/2024-02-morton_arboretum/layout.svg){ width="720" height="318" loading="lazy" }](../../assets/images/shows/2024-02-morton_arboretum/layout.svg)
 

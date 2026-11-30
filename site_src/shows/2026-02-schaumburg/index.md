@@ -26,16 +26,13 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Display
-
-The library advertised about 200 feet of track.
-
 ## Show layout {#display-plan}
 
 The plan shows two running tracks crossing two bridges, with a separate display beside the circuit.
-It includes about 200 feet of main track.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 200 feet of main track.
 
 [![Two tracks circle the display tables and cross two bridges, with a separate display nearby.](../../assets/images/shows/2026-02-schaumburg/layout.svg){ width="720" height="401" loading="lazy" }](../../assets/images/shows/2026-02-schaumburg/layout.svg)
 

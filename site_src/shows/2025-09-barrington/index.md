@@ -30,9 +30,10 @@ Barrington
 
 Two tracks circled the main group of tables.
 More builds stood in a separate row alongside the railway.
-The main tracks totaled about 220 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 210 feet of main track.
 
 [![Two main tracks loop around a broad open center, with a separate row of display tables.](../../assets/images/shows/2025-09-barrington/layout.svg){ width="720" height="302" loading="lazy" }](../../assets/images/shows/2025-09-barrington/layout.svg)
 

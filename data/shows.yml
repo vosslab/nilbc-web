@@ -612,25 +612,21 @@ events:
   venue: downers_grove_public_library
   start_date: '2026-11-14'
   end_date: '2026-11-15'
-  planned_main_track_feet: 180
   layout_style: Double-track rectangular loop
 - id: 2026-10-northbrook
   venue: northbrook_public_library
   start_date: '2026-10-17'
   end_date: '2026-10-18'
-  planned_main_track_feet: 170
   layout_style: Double-track rectangular loop
 - id: 2026-09-lake_zurich
   venue: ela_area_public_library
   start_date: '2026-09-12'
   end_date: '2026-09-13'
-  planned_main_track_feet: 170
   layout_style: Double-track rectangular loop
 - id: 2026-08-mount_prospect
   venue: mount_prospect_public_library
   start_date: '2026-08-15'
   end_date: '2026-08-16'
-  planned_main_track_feet: 230
   layout_style: Double-track rectangular loop
 - id: 2026-06-brickworld
   name: Brickworld - Chicago
@@ -638,16 +634,12 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2026-06-20'
   end_date: '2026-06-21'
-  planned_main_track_feet: 240
   layout_style: Double-track rectangular loop
 - id: 2026-05-algonquin
   venue: algonquin_public_library
   start_date: '2026-05-02'
   end_date: '2026-05-03'
-  planned_main_track_feet: 160
   layout_style: Double-track rectangular loop
-  track_feet: 200
-  track_feet_approximate: true
   notes: '[Library event listing](https://aapld.libnet.info/event/15263143)'
 - id: 2026-04-brick_days
   name: Brick Days Omaha
@@ -660,52 +652,42 @@ events:
   venue: wheaton_public_library
   start_date: '2026-04-11'
   end_date: '2026-04-12'
-  planned_main_track_feet: 190
   layout_style: Linear with end loops
 - id: 2026-03-aurora
   venue: aurora_public_library_santori_branch
   start_date: '2026-03-21'
   end_date: '2026-03-22'
-  planned_main_track_feet: 300
   layout_style: Loop with a linear extension
 - id: 2026-02-schaumburg
   venue: schaumburg_public_library_central
   start_date: '2026-02-07'
   end_date: '2026-02-08'
-  planned_main_track_feet: 200
   layout_style: Double-track rectangular loop
-  track_feet: 200
-  track_feet_approximate: true
   notes: '[Library winter program guide](https://issuu.com/schaumburglibrary/docs/winter_guide_2025)'
 - id: 2026-01-morton_arboretum
   venue: morton_arboretum
   start_date: '2026-01-24'
   end_date: '2026-01-25'
-  planned_main_track_feet: 170
   layout_style: Outer loop with a shorter inner loop
 - id: 2025-12-arlington_heights
   venue: ahml
   start_date: '2025-12-13'
   end_date: '2025-12-14'
-  planned_main_track_feet: 150
   layout_style: Double-track rectangular loop
 - id: 2025-11-tinley_park
   venue: tinley_park_public_library
   start_date: '2025-11-08'
   end_date: '2025-11-09'
-  planned_main_track_feet: 140
   layout_style: Double-track rectangular loop
 - id: 2025-10-oswego
   venue: oswego_public_library_oswego_campus
   start_date: '2025-10-25'
   end_date: '2025-10-26'
-  planned_main_track_feet: 160
   layout_style: Double-track rectangular loop
 - id: 2025-09-barrington
   venue: barrington_area_library
   start_date: '2025-09-06'
   end_date: '2025-09-07'
-  planned_main_track_feet: 220
   layout_style: Double-track rectangular loop
 - id: 2025-06-brickworld
   name: Brickworld - Chicago
@@ -713,19 +695,16 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2025-06-14'
   end_date: '2025-06-15'
-  planned_main_track_feet: 220
   layout_style: Double-track rectangular loop
 - id: 2025-05-joliet
   venue: joliet_public_library
   start_date: '2025-05-17'
   end_date: '2025-05-18'
-  planned_main_track_feet: 240
   layout_style: Double-track rectangular loop
 - id: 2025-04-villa_park
   venue: villa_park_public_library
   start_date: '2025-04-26'
   end_date: '2025-04-27'
-  planned_main_track_feet: 150
   layout_style: Double-track rectangular loop
 - id: 2025-04-brick_days
   name: Brick Days Omaha
@@ -736,35 +715,28 @@ events:
   venue: st_charles_public_library
   start_date: '2025-03-22'
   end_date: '2025-03-23'
-  planned_main_track_feet: 160
   layout_style: Double-track rectangular loop
 - id: 2025-01-morton_arboretum
   venue: morton_arboretum
   start_date: '2025-01-25'
   end_date: '2025-01-26'
-  planned_main_track_feet: 160
   layout_style: Double-track rectangular loop
 - id: 2024-12-brickworld_holiday_joy
   name: Brickworld Holiday Joy
   venue: renaissance_schaumburg_convention_center
   start_date: '2024-12-07'
   end_date: '2024-12-08'
-  planned_main_track_feet: 250
   layout_style: Double-track rectangular loop
 - id: 2024-10-streamwood
   venue: poplar_creek_public_library
   start_date: '2024-10-05'
   end_date: '2024-10-06'
-  planned_main_track_feet: 200
-  track_feet: 200
-  track_feet_approximate: true
   layout_style: Double-track rectangular loop
   notes: '[Library fall newsletter](https://pclib.org/sitemedia/documents/newsletters/Fall_2024.pdf)'
 - id: 2024-09-geneva
   venue: geneva_public_library_seventh_street
   start_date: '2024-09-21'
   end_date: '2024-09-22'
-  planned_main_track_feet: 190
   layout_style: Double-track rectangular loop
 - id: 2024-06-brickworld
   name: Brickworld - Chicago
@@ -772,22 +744,17 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2024-06-15'
   end_date: '2024-06-16'
-  planned_main_track_feet: 220
   layout_style: Double-track rectangular loop
 - id: 2024-05-palatine
   venue: palatine_public_library
   start_date: '2024-05-04'
   end_date: '2024-05-05'
-  planned_main_track_feet: 230
-  track_feet: 200
-  track_feet_approximate: true
   layout_style: Double-track rectangular loop
   notes: '[Library spring newsletter](https://static1.squarespace.com/static/5163522ce4b09de45a30cc05/t/6a3aff6050386d725fd6ad74/1782251388872/Mar-May%2B2024%2BPLD%2BNewsletter)'
 - id: 2024-04-huntley
   venue: huntley_area_public_library
   start_date: '2024-04-13'
   end_date: '2024-04-14'
-  planned_main_track_feet: 290
   layout_style: Double-track rectangular loop
 - id: 2024-03-brick_days
   name: Brick Days Omaha
@@ -798,7 +765,6 @@ events:
   venue: mount_prospect_public_library
   start_date: '2024-03-09'
   end_date: '2024-03-10'
-  planned_main_track_feet: 190
   hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
   layout_style: Double-track rectangular loop
   notes: '[Archived library program guide](https://web.archive.org/web/20240219041334/https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf) and [archived library board report](https://web.archive.org/web/20240513211646/https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)'
@@ -806,13 +772,11 @@ events:
   venue: morton_arboretum
   start_date: '2024-02-24'
   end_date: '2024-02-25'
-  planned_main_track_feet: 200
   layout_style: Double-track rectangular loop
 - id: 2024-01-nicholas_conservatory
   venue: nicholas_conservatory_gardens
   start_date: '2024-01-27'
   end_date: '2024-01-28'
-  planned_main_track_feet: 250
   layout_style: Dual loops
 - id: 2023-12-brickworld_holiday_joy
   name: Brickworld Holiday Joy
@@ -887,7 +851,6 @@ events:
   start_date: '2022-03-05'
   end_date: '2022-03-06'
   track_feet: 200
-  track_feet_approximate: true
   notes: '[Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)'
 - id: 2022-02-geneva
   venue: geneva_public_library_seventh_street
@@ -1005,7 +968,6 @@ events:
   start_date: '2018-03-24'
   end_date: '2018-03-25'
   track_feet: 200
-  track_feet_approximate: true
   notes: '[Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.2049201865144643&type=1&l=3091eeebef

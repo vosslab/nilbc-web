@@ -30,9 +30,10 @@ breadcrumb_parent: shows/index.md
 
 Two tracks wrapped around a U-shaped display.
 Another row of tables stood alongside it.
-The main tracks totaled about 150 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 210 feet of main track.
 
 [![Two tracks wrap the compact U-shaped display. A separate column of tables stands beside it.](../../assets/images/shows/2025-12-arlington_heights/layout.svg){ width="720" height="642" loading="lazy" }](../../assets/images/shows/2025-12-arlington_heights/layout.svg)
 

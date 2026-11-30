@@ -29,9 +29,10 @@ Tinley Park
 ## Show layout {#display-plan}
 
 Two tracks crossed short bridges between tables on their way around a compact rectangle.
-The main tracks totaled about 140 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 200 feet of main track.
 
 [![Two tracks run side by side around the display and cross short bridges between tables.](../../assets/images/shows/2025-11-tinley_park/layout.svg){ width="720" height="395" loading="lazy" }](../../assets/images/shows/2025-11-tinley_park/layout.svg)
 

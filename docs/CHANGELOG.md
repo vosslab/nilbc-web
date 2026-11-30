@@ -52,6 +52,9 @@ GETs remain dated history, not current blockers, retroactive passes or a deploym
 
 ### Behavior or Interface Changes
 
+- Calculate approximate main-track lengths from the routes drawn in each layout SVG and use the
+  same estimate on the show page and in Past shows. Keep library estimates for shows without a
+  layout SVG.
 - Rewrite all 11 Matchstick speech bubbles from the voice guide and tighten the guide's sample lines.
 - Default out-of-state show regions to full state names and keep Council Bluffs under Nebraska.
   Drop the redundant Elgin label from Gail Borden Public Library and use Central Library

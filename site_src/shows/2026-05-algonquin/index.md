@@ -26,16 +26,13 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Display
-
-The library advertised about 200 feet of track.
-
 ## Show layout {#display-plan}
 
 Both tracks crossed the bridge between Jason's and Susan's displays as they circled the tables.
-The main tracks totaled about 160 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 140 feet of main track.
 
 [![Two tracks circle the display tables and cross a bridge that joins Jason's and Susan's displays.](../../assets/images/shows/2026-05-algonquin/layout.svg){ width="720" height="542" loading="lazy" }](../../assets/images/shows/2026-05-algonquin/layout.svg)
 

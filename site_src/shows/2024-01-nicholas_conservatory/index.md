@@ -31,13 +31,15 @@ breadcrumb_parent: shows/index.md
 The conference room (left) and lobby (right) each have an independent double-track loop in this
 plan. Narrow bridges span the openings between display areas; Joel's section shifts the lobby
 mainlines inward before Michael's straight section. The rooms are shown side by side for clarity,
-not as a survey of the building. The schematic main-track plan totals about 250 feet; yard and
-turnout details are omitted.
+not as a survey of the building.
+Yard and turnout details are omitted.
 
 [Open the full-size plan](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
 for a closer look at the names and tracks.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 250 feet of main track.
 
 [![Schematic of two independent double-track loops in separate rooms, with builder areas and bridges.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="468" loading="lazy" }](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
 

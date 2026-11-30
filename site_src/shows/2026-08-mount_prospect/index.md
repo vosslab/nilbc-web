@@ -29,9 +29,10 @@ Mount Prospect
 ## Show layout {#display-plan}
 
 A pair of tracks circled the U-shaped display and crossed short bridges between tables.
-The main tracks totaled about 230 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 210 feet of main track.
 
 [![Two tracks circle the display and cross short bridges between table sections.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="288" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
 

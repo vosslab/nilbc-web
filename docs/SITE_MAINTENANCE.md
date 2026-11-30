@@ -139,10 +139,10 @@ shows share a recurring format. Set `event_type` on an individual event to class
 the venue default. Leave the event type unset when the organizer or program is unclear.
 
 Use `notes` for a short visitor-facing detail and a link to the source for any statistics.
-Add `members_exhibiting`,
-`track_feet` (the total installed track length in feet), and `layout_style` when a club record,
-host report, or first-hand coverage documents them. Add `track_feet_approximate: true` for an
-estimate from the source. Past shows displays a dash for unrecorded statistics. Use `host_url`
+Add `members_exhibiting` and `layout_style` when a club record, host report, or first-hand coverage
+documents them. For a show without a layout SVG, use `track_feet` for a documented estimate and
+attribute it on the show page. Past shows marks every length as approximate and displays a dash for
+unrecorded statistics. Use `host_url`
 for one event page, or `host_links` with `label` and `url` for separate
 listings by day. Use `photos_url` and legacy `pictures` to link to public albums.
 
@@ -156,15 +156,10 @@ an Aurora-style layout, and `Dual loops` for two distinct circuits. Two parallel
 one route remain a double-track loop. Draw layout names from the exact show's drawing, photos, or
 club recollection. Put scenery, yards, and room details in the individually authored show page.
 
-Use `planned_main_track_feet` only for an estimate from a selected, source-reviewed Roger drawing
-with a reliable scale. It describes the plan, not a measured installed arrangement.
-Roger adds his route directly to that drawing, so derive the full route there rather than from the
-member request form. Measure each distinct main-route centerline at the drawing's labeled scale
-or use the running-track centerlines in its reviewed layout YAML. For manual drawing estimates,
-treat a standard quarter-turn as two 40-inch legs. Count each continuous bridge span once per
-running track, leave out yards and sidings beyond the main route, and round the result to 10 feet.
-Keep any private measurement evidence with the drawings. Past shows displays the plan estimate
-when available and uses the reported `track_feet` otherwise.
+The show-page generator and Past shows measure the closed running-track centerlines that draw
+the layout SVG. This includes curves and each track's trip across a bridge. It leaves out open
+yard tracks, sidings, and crossovers. The calculation uses 32 studs per 10-inch baseplate and
+normally rounds to the nearest 10 feet. Keep private measurement evidence with the drawings.
 
 The [show gallery](../site_src/shows/gallery.md) uses the show and media catalogs. To feature an
 external album, add `gallery: true`, a `title`, and a `credit` to its `pictures` entry in
@@ -617,8 +612,8 @@ discrepancies against the drawing, correct the YAML, regenerate, and compare aga
 attribution the source leaves unclear in the private review notes.
 Open the built page at phone and desktop widths and check that the tables, routes, deck, baseplates,
 and labels remain legible. Omit doubtful builder labels. Use the selected drawing for the planned
-arrangement and main-track estimate. Qualify the rounded length beside the map, for example,
-"The main-track plan totals about 170 feet." Use show photos or reports for installed details.
+arrangement. The generator adds its rounded main-track estimate beside the map. Use show photos
+or reports for installed details.
 
 Keep source acceptance separate from integrated site verification. A source-to-render review
 accepts the supported interpretation; global generation, tests/build, built-page desktop/phone

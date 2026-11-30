@@ -30,9 +30,10 @@ St. Charles
 
 This simplified drawing shows the planned display footprints and main railway routes, including
 the short bridge. It is not a table inventory or a record of the installed arrangement.
-The plan includes about 160 feet of main track.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 160 feet of main track.
 
 [![Two main railway routes circle stepped display footprints and cross a short bridge.](../../assets/images/shows/2025-03-st_charles/layout.svg){ width="720" height="344" loading="lazy" }](../../assets/images/shows/2025-03-st_charles/layout.svg)
 

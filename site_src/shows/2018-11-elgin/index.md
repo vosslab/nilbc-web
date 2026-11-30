@@ -28,7 +28,7 @@ Elgin
 
 ## Display
 
-At Elgin, 13 club members brought displays with a total of 180 feet of track.
+The library reported about 180 feet of track and displays from 13 club members.
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

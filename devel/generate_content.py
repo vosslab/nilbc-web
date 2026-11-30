@@ -20,7 +20,7 @@ def replace_region(markdown: str, name: str, content: str) -> str:
 	return result
 
 
-def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
+def show_layout_markdown(show_id: str, layout: object, rendered: object, main_track_feet: int | None) -> str:
 	"""Return the public embed for one generated display plan."""
 	labels = getattr(layout, "labels", ())
 	exhibitors = getattr(layout, "exhibitors", ())
@@ -31,6 +31,8 @@ def show_layout_markdown(show_id: str, layout: object, rendered: object) -> str:
 	height = getattr(rendered, "height")
 	path = f"../../assets/images/shows/{show_id}/layout.svg"
 	image = f"[![{description}]({path}){{ width=\"{width}\" height=\"{height}\" loading=\"lazy\" }}]({path})"
+	if main_track_feet is not None:
+		image = f"The layout plan shows about {main_track_feet} feet of main track.\n\n{image}"
 	note = f"Simplified from Roger Snow's drawing (revision {revision}). [Open full-size plan]({path})."
 	if labels:
 		names = ", ".join(label.first_name for label in labels)
@@ -60,6 +62,7 @@ def show_layout_outputs(
 		if unknown_ids:
 			unknown = ", ".join(sorted(unknown_ids))
 			raise ValueError(f"No layout YAML for: {unknown}")
+	import show_layouts.footage
 	import show_layouts.model
 	import show_layouts.palette
 	import show_layouts.svg
@@ -86,7 +89,9 @@ def show_layout_outputs(
 		if not page.exists():
 			raise ValueError(f"{source.relative_to(root)} has no matching show page")
 		markdown = outputs.get(page, prior_outputs.get(page, page.read_text(encoding="utf-8")))
-		outputs[page] = replace_region(markdown, "show-layout", show_layout_markdown(show_id, layout, rendered))
+		main_track_feet = show_layouts.footage.rounded_main_track_feet(layout, assets)
+		embed = show_layout_markdown(show_id, layout, rendered, main_track_feet)
+		outputs[page] = replace_region(markdown, "show-layout", embed)
 		outputs[root / "site_src" / "assets" / "images" / "shows" / show_id / "layout.svg"] = rendered.svg
 	return outputs
 

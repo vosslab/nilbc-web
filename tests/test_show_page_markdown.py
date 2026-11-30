@@ -124,24 +124,16 @@ def test_individual_show_markdown(show: shows.Show) -> None:
 		assert f" {words(layout_style)} " in " " + " ".join(paragraphs) + " "
 	for field, unit in {
 		"members_exhibiting": r"\b(members?|exhibitors?|builders?)\b",
-		"track_feet": r"\b(feet|foot|ft)\b",
+		"track_feet": r"\babout \d+ feet\b",
 	}.items():
 		value = show.data.get(field)
 		if value is not None:
 			assert any(str(value) in p.split() and re.search(unit, p) for p in paragraphs), f"Check {field}: {value}"
-	planned_track = show.data.get("planned_main_track_feet")
-	if planned_track is not None:
-		assert planned_track > 0 and planned_track % 10 == 0, (
-			"Round planned main-track estimates to a positive multiple of 10 feet"
-		)
-		layout_section = re.search(r"^## [^\n]+ \{#display-plan\}\n([\s\S]*?)(?=^## |\Z)", body, re.MULTILINE)
-		assert layout_section is not None, "Keep the existing link to the show layout working"
-		assert f"assets/images/shows/{show.id}/layout.svg" in layout_section.group(1)
-		assert re.search(
-			rf"\b(?:about|approximately)\s+{planned_track}\b[^\n]*(?:feet|foot|ft)\b",
-			layout_section.group(1),
-			re.IGNORECASE,
-		), f"State the planned main-track estimate in feet: {planned_track}"
+	if "<!-- BEGIN GENERATED: show-layout -->" in body:
+		assert "track_feet" not in show.data, "Use the generated plan instead of a reported length"
+		layout_region = body.partition("<!-- BEGIN GENERATED: show-layout -->")[2]
+		layout_region = layout_region.partition("<!-- END GENERATED: show-layout -->")[0]
+		assert f"assets/images/shows/{show.id}/layout.svg" in layout_region
 
 	resources = markdown_it.tree.SyntaxTreeNode(parser.parse(body.partition("\n## External links\n")[2]))
 	links = {node.attrs["href"] for node in resources.walk() if node.type == "link"}

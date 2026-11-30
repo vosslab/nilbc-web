@@ -29,9 +29,10 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 ## Show layout {#display-plan}
 
 Two tracks looped around a wide U-shaped group of tables, crossing short bridges along the way.
-The main tracks totaled about 240 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 220 feet of main track.
 
 [![Two tracks circle a wide open center and cross short bridges.](../../assets/images/shows/2026-06-brickworld/layout.svg){ width="720" height="287" loading="lazy" }](../../assets/images/shows/2026-06-brickworld/layout.svg)
 

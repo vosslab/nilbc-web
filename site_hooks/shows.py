@@ -20,10 +20,13 @@ ROOT = Path(__file__).resolve().parent.parent
 if __package__ != "site_hooks":
 	# MkDocs temporarily adds only the hook directory during CLI loading.
 	sys.path.insert(0, str(ROOT))
-from show_layouts.model import load_layout
+import show_layouts.footage
+import show_layouts.model
+import show_layouts.track
 
 CATALOG_PATH = ROOT / "data" / "shows.yml"
 LAYOUTS = ROOT / "data" / "show_layouts"
+PLANNER_ASSETS_PATH = LAYOUTS / "planner_assets.json"
 LOCATIONS = ROOT / "data" / "locations"
 VENUE_LOCATIONS_PATH = LOCATIONS / "venue_locations.yml"
 CHICAGO = ZoneInfo("America/Chicago")
@@ -507,7 +510,8 @@ def _archive_html(shows: list[Show]) -> str:
 		("members", "Members with a display"), ("track", "Track length"), ("layout", "Track layout"),
 	)
 	today = _today()
-	rows = [_archive_row(show) for show in shows if show.is_past(today)]
+	assets = show_layouts.track.load_planner_assets(PLANNER_ASSETS_PATH)
+	rows = [_archive_row(show, assets) for show in shows if show.is_past(today)]
 	headers = []
 	for key, label in headings:
 		order = ' aria-sort="descending"' if key == "year" else ""
@@ -535,33 +539,33 @@ def _archive_date_label(show: Show) -> str:
 	return label
 
 
-def _archive_member_count(show: Show) -> int | None:
+def _archive_member_count(show: Show, layout: show_layouts.model.Layout | None) -> int | None:
 	"""Use the recorded headcount or count unique public display credits."""
 	recorded = show.data.get("members_exhibiting")
 	if recorded is not None:
 		return recorded
-	path = LAYOUTS / f"{show.id}.yml"
-	if not path.is_file():
+	if layout is None:
 		return None
-	layout = load_layout(path)
 	return len({credit.first_name for credit in (*layout.labels, *layout.exhibitors)}) or None
 
 
-def _archive_row(show: Show) -> str:
+def _archive_row(show: Show, assets: show_layouts.track.PlannerAssets) -> str:
 	"""Render the archive label and catalog municipality for one show."""
 	archive_name = show.data.get("archive_name")
 	village = show.venue.get("city")
 	state = show.venue.get("state")
 	if village and state and state != "IL":
 		village = f"{village}, {state}"
-	cells = (village, show.venue.get("region"), show.event_type, _archive_member_count(show))
-	planned_track = show.data.get("planned_main_track_feet")
-	track = planned_track if planned_track is not None else show.data.get("track_feet")
+	layout_path = LAYOUTS / f"{show.id}.yml"
+	layout = show_layouts.model.load_layout(layout_path) if layout_path.is_file() else None
+	cells = (village, show.venue.get("region"), show.event_type, _archive_member_count(show, layout))
+	if layout is None:
+		track = show.data.get("track_feet")
+	else:
+		track = show_layouts.footage.rounded_main_track_feet(layout, assets)
 	if track is not None:
 		track_value = escape(str(track))
-		approximate = planned_track is not None or show.data.get("track_feet_approximate")
-		prefix = "&asymp;" if approximate else ""
-		track_cell = f'<td data-sort-value="{track_value}">{prefix}{track_value}&nbsp;ft</td>'
+		track_cell = f'<td data-sort-value="{track_value}">&asymp;{track_value}&nbsp;ft</td>'
 	else:
 		track_cell = _archive_cell(track)
 	year = show.start.year

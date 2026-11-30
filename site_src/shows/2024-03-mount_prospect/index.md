@@ -91,9 +91,10 @@ more than 1,860 people visited over the weekend.
 ## Show layout {#display-plan}
 
 Two tracks circled the LEGO city, bending around the staggered tables at one end.
-The main tracks totaled about 190 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 190 feet of main track.
 
 [![Two tracks loop around an open rectangle, bending around staggered tables at one end.](../../assets/images/shows/2024-03-mount_prospect/layout.svg){ width="720" height="330" loading="lazy" }](../../assets/images/shows/2024-03-mount_prospect/layout.svg)
 

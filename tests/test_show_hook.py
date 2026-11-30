@@ -165,10 +165,10 @@ def test_individual_show_calendar_marks_only_exact_disjoint_days_across_months()
 def test_archive_uses_the_listed_name_and_recorded_statistics(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 	planned_show = make_show(
-		"planned-show", "Planned show", "library",
+		"2026-05-algonquin", "Planned show", "library",
 		{"name": "Library", "city": "Exampleville", "state": "IL", "type": "library"},
 		date(2018, 11, 30), date(2018, 12, 2),
-		{"archive_name": "Annual Show", "planned_main_track_feet": 170, "track_feet": 180},
+		{"archive_name": "Annual Show", "track_feet": 200},
 	)
 	reported_show = make_show(
 		"reported-show", "Library - West Branch", "library",
@@ -184,15 +184,15 @@ def test_archive_uses_the_listed_name_and_recorded_statistics(monkeypatch: objec
 
 	assert '<th scope="col" data-sort="year" aria-sort="descending">Year</th>' in archive
 	assert '<time datetime="2018-11-30">Nov 30\N{EN DASH}Dec 02</time>' in archive
-	assert '<th scope="row"><a href="../planned-show/">Annual Show</a></th>' in archive
+	assert '<th scope="row"><a href="../2026-05-algonquin/">Annual Show</a></th>' in archive
 	assert '<th scope="row"><a href="../reported-show/">Library - West Branch</a></th>' in archive
 	assert "<td>Exampleville</td>" in archive
 	assert "<td>Council Bluffs, IA</td><td>Nebraska</td><td>Community Event</td>" in archive
 	assert "Event type" in archive
 	assert "Track length" in archive
 	planned_row = archive.partition("Annual Show")[2].partition("</tr>")[0]
-	assert '<td data-sort-value="170">&asymp;170&nbsp;ft</td>' in planned_row
-	assert '<td data-sort-value="185">185&nbsp;ft</td>' in archive
+	assert '<td data-sort-value="140">&asymp;140&nbsp;ft</td>' in planned_row
+	assert '<td data-sort-value="185">&asymp;185&nbsp;ft</td>' in archive
 
 
 def test_archive_counts_unique_layout_credits_including_exhibit_only_builders(
@@ -210,7 +210,7 @@ def test_archive_counts_unique_layout_credits_including_exhibit_only_builders(
 	show_day = date(2024, 4, 20)
 	show = make_show("layout-show", "Layout show", "library", {"type": "library"}, show_day, show_day, {})
 
-	assert "<td>Library Show</td><td>2</td>" in shows._archive_row(show)
+	assert "<td>Library Show</td><td>2</td>" in shows._archive_html([show])
 
 
 def test_member_only_show_has_explicit_access_and_stays_out_of_next_public_show(monkeypatch: object) -> None:

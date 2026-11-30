@@ -74,10 +74,12 @@ Lake Zurich
 ## Show layout {#display-plan}
 
 Two main tracks cross three narrow spans around an open center, with a separate display island.
-This schematic shows exhibit envelopes, not individual table seams. The main-track plan totals
-about 170 feet; dense yard and turnout detail is omitted. Uncertain island allocations remain neutral.
+This schematic shows exhibit envelopes, not individual table seams.
+Dense yard and turnout detail is omitted. Uncertain island allocations remain neutral.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 170 feet of main track.
 
 [![Exhibit envelopes surround an open center, with two simplified main tracks, three connecting spans, and a separate display island. Dense yard trackwork is omitted.](../../assets/images/shows/2026-09-lake_zurich/layout.svg){ width="720" height="519" loading="lazy" }](../../assets/images/shows/2026-09-lake_zurich/layout.svg)
 

@@ -28,16 +28,15 @@ Streamwood
 
 ## Display
 
-The library advertised about 200 feet of track.
-
 Cityscapes and running trains filled the display.
 
 ## Show layout {#display-plan}
 
 Two tracks circled an open center and crossed bridges on two sides of the display.
-The main tracks totaled about 200 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 200 feet of main track.
 
 [![Two tracks loop around an open center, with short bridges spanning gaps.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="450" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
 

@@ -28,16 +28,15 @@ Palatine
 
 ## Display
 
-The library advertised about 200 feet of track.
-
 Cityscapes and running trains filled the display.
 
 ## Show layout {#display-plan}
 
 Two tracks circled the cityscapes around a broad, open courtyard.
-The main tracks totaled about 230 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 200 feet of main track.
 
 [![Two tracks follow the outside of a broad, courtyard-like display.](../../assets/images/shows/2024-05-palatine/layout.svg){ width="720" height="375" loading="lazy" }](../../assets/images/shows/2024-05-palatine/layout.svg)
 

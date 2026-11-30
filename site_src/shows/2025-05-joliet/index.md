@@ -72,9 +72,10 @@ breadcrumb_parent: shows/index.md
 
 Two main tracks encircled an open center and crossed two short bridges.
 Roger's yard projected into the center, while Scott H. and Eric joined the expanded display.
-The plan includes about 240 feet of main track.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 230 feet of main track.
 
 [![Two main tracks circle a stepped display, crossing two short bridges beside a central yard footprint.](../../assets/images/shows/2025-05-joliet/layout.svg){ width="720" height="705" loading="lazy" }](../../assets/images/shows/2025-05-joliet/layout.svg)
 

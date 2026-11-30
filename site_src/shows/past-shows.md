@@ -8,8 +8,8 @@ Find a past library show by town on the [library show map](library-map.md).
 Library Shows and Club Shows are organized by NILBC with a host venue. At Conventions and
 Community Events, the club exhibits at an event organized by another group.
 Member counts come from show records or the people credited on the layout plan.
-Layout estimates cover the planned main tracks and bridges and leave out sidings and train yards.
-Other lengths come from show records. The &asymp; symbol marks an estimate.
+All track lengths are approximate. We measure the main tracks on each layout plan, including
+bridges. For shows without a plan, we use estimates from show records when available.
 A dash means the detail is unknown.
 
 <aside class="matchstick-note" markdown="1">

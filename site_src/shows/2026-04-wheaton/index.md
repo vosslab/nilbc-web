@@ -30,9 +30,10 @@ breadcrumb_parent: shows/index.md
 
 Two tracks crossed the same bridge.
 One made a small loop there, while the other swept around a long curve before turning back at the far end.
-The main tracks totaled about 190 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 190 feet of main track.
 
 [![Both tracks cross the same bridge. One forms a small loop there. The other follows a long curve and loops back at the far end.](../../assets/images/shows/2026-04-wheaton/layout.svg){ width="720" height="632" loading="lazy" }](../../assets/images/shows/2026-04-wheaton/layout.svg)
 

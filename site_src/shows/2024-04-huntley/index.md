@@ -67,9 +67,10 @@ Huntley
 ## Show layout {#display-plan}
 
 Two tracks ran the length of the display and curved around at both ends.
-The main tracks totaled about 290 feet.
 
 <!-- BEGIN GENERATED: show-layout -->
+
+The layout plan shows about 280 feet of main track.
 
 [![Two tracks surround a long display with an open center.](../../assets/images/shows/2024-04-huntley/layout.svg){ width="720" height="246" loading="lazy" }](../../assets/images/shows/2024-04-huntley/layout.svg)
 
