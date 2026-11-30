@@ -53,6 +53,17 @@ Anna, Celeste, DT, Kerry, Kevin K., Mark, Matt, Michael, Mike, Neil, Roger, Stas
 <figcaption>LEGO City And Train Layout By Northern Illinois LEGO Train Club - Brickworld Chicago 2024. Video from <a href="https://www.youtube.com/@AdamsBrickJunction">Adam's Brick Junction</a>.</figcaption>
 </figure>
 
+## Convention tour
+
+<figure class="show-photo">
+<a class="show-video" href="https://www.youtube.com/watch?v=f8gJEiB_Z0Q">
+<img src="../../assets/images/shows/2024-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<span>Watch 2024 tour</span></a>
+<figcaption>Complete Tour of Brickworld Chicago 2024! World's Largest LEGO Convention. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
+</figure>
+
+[Watch 2024 tour on YouTube](https://www.youtube.com/watch?v=f8gJEiB_Z0Q)
+
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=UwC5JZBkxX4)

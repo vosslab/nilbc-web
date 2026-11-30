@@ -28,6 +28,8 @@ not current blockers or a deployment claim.
 
 ### Fixes and Maintenance
 
+- Save 16 checksum-verified event photographs for four recent shows in private local storage.
+  Include photos posted on or after each show's Saturday.
 - Cap show-video figures and captions at the existing 23rem lead width, including activated
   players. Preserve intro-video sizing, image-only photos and grids, aspect ratios, and native links.
 - Align [SITE_MAINTENANCE.md](SITE_MAINTENANCE.md) with the single-file photo rule and actual

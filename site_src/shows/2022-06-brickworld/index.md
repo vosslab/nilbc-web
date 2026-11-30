@@ -36,6 +36,17 @@ Schaumburg, IL, 60173
 <figcaption>LEGO City And Train Layout By Northern Illinois Train Club - Brickworld Chicago 2022. Video from <a href="https://www.youtube.com/@AdamsBrickJunction">Adam's Brick Junction</a>.</figcaption>
 </figure>
 
+## Convention tour
+
+<figure class="show-photo">
+<a class="show-video" href="https://www.youtube.com/watch?v=c_muaZ6BDAo">
+<img src="../../assets/images/shows/2022-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<span>Watch 2022 tour</span></a>
+<figcaption>Complete Tour of Brickworld Chicago 2022 LEGO Convention &ndash; Hundreds of Custom Creations! Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
+</figure>
+
+[Watch 2022 tour on YouTube](https://www.youtube.com/watch?v=c_muaZ6BDAo)
+
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=gVlzjeFpC18)

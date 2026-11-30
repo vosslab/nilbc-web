@@ -27,6 +27,17 @@ Schaumburg, IL, 60173
 </div>
 </div>
 
+## Convention tour
+
+<figure class="show-photo">
+<a class="show-video" href="https://www.youtube.com/watch?v=q3cFyeuGDoE">
+<img src="../../assets/images/shows/2017-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<span>Watch 2017 tour</span></a>
+<figcaption>Complete Guided Tour of Brickworld Chicago 2017 LEGO Convention. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
+</figure>
+
+[Watch 2017 tour on YouTube](https://www.youtube.com/watch?v=q3cFyeuGDoE)
+
 ## External links
 
 <!-- BEGIN GENERATED: venue-photo-credit -->

@@ -27,6 +27,17 @@ Schaumburg, IL, 60173
 </div>
 </div>
 
+## Convention tour
+
+<figure class="show-photo">
+<a class="show-video" href="https://www.youtube.com/watch?v=nkraeqRpBjA">
+<img src="../../assets/images/shows/2018-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<span>Watch 2018 tour</span></a>
+<figcaption>Complete Tour of Brickworld Chicago 2018 LEGO Convention. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
+</figure>
+
+[Watch 2018 tour on YouTube](https://www.youtube.com/watch?v=nkraeqRpBjA)
+
 ## External links
 
 - [Show photo album](https://www.facebook.com/media/set/?set=a.2049215021809994&type=1&l=377e952776)

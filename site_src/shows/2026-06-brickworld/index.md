@@ -43,6 +43,17 @@ Anna, Celeste, Derek, Jason, Jim, Kerry, Leslie, Matt, Neil, Stash, Steve, Susan
 
 <!-- END GENERATED: show-layout -->
 
+## Convention tour
+
+<figure class="show-photo">
+<a class="show-video" href="https://www.youtube.com/watch?v=Cbg4Q-YKDY4">
+<img src="../../assets/images/shows/2026-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<span>Watch 2026 tour</span></a>
+<figcaption>Complete Tour of Brickworld Chicago 2026 LEGO Convention! Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
+</figure>
+
+[Watch 2026 tour on YouTube](https://www.youtube.com/watch?v=Cbg4Q-YKDY4)
+
 ## External links
 
 - [Brickworld - Chicago](https://brickworld.com/chicago)
