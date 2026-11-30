@@ -1,11 +1,15 @@
-# Page visual survey: after snapshot
+# Page visual survey: combined checkpoint
 
 ## Current result and scope
 
-This final November 29, 2026 snapshot composes the accepted address, visual, Booking,
-Nicholas/Morton/Ela diagram, show-gallery, and Kevin video follow-ons. It supersedes the earlier
-address/visual-only AFTER checkpoint and its Tables link-parser failure. This is verified local,
-uncommitted work, not a deployment. The root publication output was not rebuilt or changed.
+This November 29, 2026 combined checkpoint composes the accepted address, visual, Booking,
+Nicholas/Morton/Ela diagram, show-gallery, Kevin video, and once-on-load photo-variety follow-ons.
+It supersedes the prior/gallery AFTER snapshot without rewriting its accepted evidence. This
+verifies local composition, not deployment. The requested November 2026 Downers Grove live-source
+photo pull remains blocked by unavailable current access. The final maintained browser run passes
+all 17 contracts; earlier search failures on both this build and the unchanged prior build remain
+recorded as an existing reliability issue, not a repair or a discarded failure.
+The root publication output was not rebuilt or changed.
 
 All 179 Markdown source paths and public routes equal the frozen
 [page_visual_survey.csv](page_visual_survey.csv): 154 show pages and 25 other pages. The current
@@ -56,7 +60,7 @@ library-host map. The survey excludes 537 chrome images and 2,327 chrome SVG ins
 
 ## All baseline candidate dispositions
 
-These are the original 19 candidates, not the separate list of 67 show pages without lead images.
+These are the original 19 candidates, not the earlier 67-page show-lead gap checkpoint.
 All 13 general-page candidates now have an appropriate visual break. Six short show records are
 intentionally retained without filler or a misleading Chicagoland map.
 
@@ -92,7 +96,7 @@ Two additional placements improve pages that already had imagery:
 A separately authorized follow-on moves the exact existing primary booking link immediately after
 the opening paragraph, before that photo. Its target, classes, wording, and all other page bytes are
 unchanged. The final build includes this move; at both widths it is visible in the first viewport
-and is the first Tab stop after Skip to content. Email activation remains intentionally unrun.
+and is the first Tab stop after activating Skip to content. Email activation remains intentionally unrun.
 
 Those fifteen visual-page edits did not change canonical photos, media catalogs, or shared CSS.
 The later gallery/video follow-ons below are integrated separately in this current snapshot.
@@ -118,13 +122,15 @@ slot, bevel, cutoff, hardware, and leg geometry remains unresolved.
   2024 and unsupported convention exhibits/nonexhibit images at Brickworld 2024. The assessed
   Villa Park image remains wrong-year. No extra source sweep or permission inquiry occurred.
 
-## Built and browser verification
+## Reused gallery checkpoint evidence
 
-The strict isolated build contains 485 files. Global generation first inspected all eighteen
+The prior strict isolated build contained 485 files. Its generation inspected all eighteen
 proposed changed outputs: the gallery, eleven new gallery pages, and six neutral credit-label
-refreshes. No layout YAML, SVG, authored fact, date, or unrelated generated region changed.
+refreshes. Those source and evidence bytes are unchanged. The final fresh combined build contains
+486 files, adding the gallery runtime; no layout YAML, SVG, authored fact, date, or generated
+region changes in this closeout. The current CSV points to that new build, not the old checkpoint.
 
-- Fresh browser coverage is the computed union of 60 routes at 1440 x 900 and 390 x 844:
+- Reused prior browser coverage is the computed union of 60 routes at 1440 x 900 and 390 x 844:
   120 unique route/viewport cases, including all eleven new galleries, three changed diagrams,
   all nineteen video pages, three future-address pages, fifteen visual pages, six retained
   calendar records, and Home/gallery/Visit/visitor guide/archive/map routes. Overlaps count once.
@@ -137,8 +143,8 @@ refreshes. No layout YAML, SVG, authored fact, date, or unrelated generated regi
   reach their correct show pages. Final captures are quality-90 WebP, with no retained PNGs.
 - Holiday Joy has no initial iframe; keyboard activation creates one matching, focused player
   against a controlled iframe fixture at each width. Its fallback also works without JavaScript.
-  These tests prove loading/navigation, not real YouTube playback. All sixteen maintained
-  Playwright contracts run from the current working tree against this actual isolated build.
+  These tests prove loading/navigation, not real YouTube playback. That prior checkpoint's
+  sixteen maintained Playwright contracts passed; the current run is reported separately below.
 - Booking remains visible in the first viewport and is the first Tab stop after activating
   Skip to content. Its existing mail target is unchanged; email activation is not exercised.
 
@@ -146,19 +152,52 @@ Wide-plan labels and tabletop fine print remain small on phones; native full-siz
 Dense map markers have a keyboard-reachable text directory. Scrolling on long pages is not
 container clipping. External maps, email, geolocation, and live YouTube playback are not claimed.
 
+## Photo-variety composition verification
+
+- The eight-line native enhancement rotates whole subordinate gallery figures once at deferred
+  script evaluation. Reviewed leads remain fixed; captions, credits, full targets, sizing, and
+  priorities travel with their figures. It adds no timer, control, storage, clone, or photo fetch.
+  Random offsets can repeat, including zero. This satisfies the requested load-only variety
+  without promoting portrait/detail photographs into the lead.
+- All 179 current built DOMs match the accepted prior DOM after removing only the conditional
+  script include. All 20 photo pages and their assets match the photo owner's tested build;
+  the current catalog retains all 94 photo identities and native full targets. Exactly 14 pages
+  contain the gallery and deferred script; six single-photo pages contain neither. One eager,
+  high-priority photograph remains per photo page; gallery images stay lazy with normal priority.
+- Reuse the owner's 40 photo route/viewport cases at 1440 x 900 and 390 x 900, six native
+  activations, and six no-enhancement gating cases. All 14 enhanced galleries per width were
+  stable through a simulated five minutes and anchor change. That check was not exercised on
+  single-photo pages; their false receipt fields do not indicate a failure. Their reload and
+  no-JavaScript fallback checks passed. Video posters are not catalog photographs.
+- The prior 60-route browser union plus the owner's 20 photo routes covers 67 unique routes,
+  not 80 fresh routes. These are reused checkpoints, not a new all-site browser sweep.
+- New combined probes cover Morton 2026, Holiday Joy, single-photo St. Charles, and photo-free
+  Downers Grove at 1440 x 900 and 390 x 844: eight unique cases. Twelve pointer/keyboard native
+  image activations return exact built bytes and support Back; sequential Tab walks follow all
+  24 gallery anchors in rendered DOM order. Canonical no-JavaScript content is unchanged.
+- Six new quality-90 WebPs were inspected. Captions and credits stay readable and bounded,
+  without new enlargement or clipping. Focus outlines are intentional keyboard evidence, and
+  long content continues below the viewport. Holiday Joy's blank poster is an explicitly labeled
+  local offline fixture; it is not a broken published asset or proof of actual YouTube playback.
+
+The independent composition assessment finds no consequential gallery defect. The earlier
+search failure below is a separate, reproduced existing behavior, not an invented acceptance gate.
+
 ## Current verification gates
 
 Executed from the repository root using `source source_me.sh` for Python:
 
 | Command | Actual result |
 | --- | --- |
-| `python3 devel/generate_content.py` then `--check` | Pass; 18 expected outputs, then current |
-| `python3 devel/member_track.py` | Pass; both private CSV reports refreshed |
+| `python3 devel/generate_content.py --check` | Pass; no regeneration needed |
+| Prior `python3 devel/member_track.py` | Reused accepted report evidence; not rerun in this closeout |
 | `node devel/export_planner_layout_assets.mjs --check --planner /home/vosslab/nsh/LEGO/brick-track-planner` | Pass; planner artwork unchanged |
-| `python3 -m mkdocs build --strict --site-dir <new-absolute-scratch-site>` | Pass; 485 files, no MkDocs validation warnings |
-| `python3 -m pytest tests/` | 2,799 passed, including mandatory checkout disk budget |
+| `python3 -m mkdocs build --strict --config-file <explicit-isolated-config>` | Pass; 486 files, no MkDocs validation warnings |
+| `python3 -m pytest tests/` | 2,856 passed after cleanup, including mandatory checkout disk budget |
 | `npm run check` | Pass |
-| `./run_playwright_tests.sh --config <disposable-isolated-config>` | 16 passed across all 4 maintained spec files |
+| `playwright test --config <disposable-isolated-config>` | Final run: 17 passed in 10.3 seconds; earlier run: 16 passed, compact-search contract failed |
+| Maintained compact-search contract, focused current-build repeats | 3 failures in 3 runs; prior unchanged build also fails |
+| One-time combined composition probes | 2 passed; eight route/viewport cases and 12 native activations |
 
 The original config is unchanged. The disposable config inherits maintained settings and tests,
 using only a new loopback server/build path, random port, and isolated result directory. No
@@ -171,6 +210,21 @@ Earlier 2,778-pass/one-failure results remain historical only. Existing nonblock
 five `html_to_pdf` console warnings, a Playwright sort-comparator warning, missing package-lock,
 no matching Node unit-test lane, and Material's MkDocs 2 advisory. Two unchanged helper mypy
 annotation diagnostics remain outside this content integration; they are not passing mypy claims.
+
+The earlier failure is at `tests/playwright/smoke.spec.ts:255`: after keyboard opening and typing,
+the first search-result link stays hidden. A read-only diagnostic records the search toggle
+closing, focus returning to its opener, and an inert results container; refocusing/filling can
+show the results. The homepage, search runtime, CSS, and search-index bytes match the owner's
+prior photo build, which previously passed. The same maintained test also fails on the accepted
+pre-feature build in this run. No runtime or maintained test is edited to conceal or repair it.
+The final full run passes unchanged, but no search fix was made. A scoped follow-up should trace
+the upstream closing transition; its exact cause is not established. This report does not
+classify the observed failure as harmless or claim that a later successful run fixes it.
+
+Downers Grove's November 14-15, 2026 photo pull remains unpassed. Bounded local sources supply
+no supported photographs of that occurrence; an older-occurrence image reference and a pre-show
+drawing are not substitutes. Authorized current history is unavailable. No live completeness,
+absence of Discord photographs, promotional-image reuse, or exact-matching YouTube clip is claimed.
 
 ## Address and preservation boundaries
 
@@ -185,9 +239,14 @@ distinctions and qualified historic-building inferences remain. Earlier unresolv
 counts belong to that dated address audit, not the now-completed upcoming-address follow-on.
 Live source-history/thread completeness and exact installed arrangements remain unpassed.
 
-The adopted HEAD/index and all nineteen pre-staged image blobs are preserved exactly, as are
-the root output manifest, accepted diagrams, frozen BEFORE/baseline, handoffs and source reviews.
+External Git progress superseded the original HEAD/index before this closeout; its actor is unverified.
+This closeout preserves the newer inherited descendant HEAD and exact index, including externally
+staged new gallery runtime/spec files. The template remains unstaged; no older index is restored.
+The prior checkpoint verified the nineteen original image blobs against the descendant. The root output
+manifest, accepted diagrams, frozen BEFORE/baseline, handoffs, and source reviews are unchanged.
 Private source paths, identifiers, original filenames, requests and discussion are absent from
-public content/build in the bounded privacy scan. No staging, commit, push, service operation,
-live Discord mutation, external archive write, or deployment occurred. Exact source, output,
-browser and preservation receipts remain private under the final integration evidence folder.
+public content/build in the bounded privacy scan. This writer ran no staging, commit, push,
+service operation, live Discord mutation, external archive write, or deployment. Exact source,
+output, browser, Git-boundary, and preservation receipts remain private in the integration evidence.
+No event recap, awards narrative, source material beyond accepted inputs, or hosted MP4/MOV
+was added in this merge.

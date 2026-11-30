@@ -26,6 +26,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Club Discord photographs are posted for club use on social media and may also be used on the
   club website. Keep privacy screening and accurate attribution; this is not a reuse license
   for third-party web photographs.
+- I do not want AI-authored event prose, show recaps, or awards narratives.
+- Keep my show videos on YouTube; do not add hosted MP4 or MOV files to this site.
+- I want more photo variety, preferably chosen or rotated once when a page loads, not timed autoplay.
 - Finish show-content recovery through agent-owned milestones, independent agent assessments,
   and automated checks, without human review or approval dependencies.
 - Exclude unsupported or unauthorized sources with a recorded reason. Missing evidence, access,

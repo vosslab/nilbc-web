@@ -8,8 +8,10 @@ see [SHOW_LAYOUT_GAPS.md](SHOW_LAYOUT_GAPS.md).
 
 ## Current lead coverage
 
-The final November 29, 2026 local build counts actual intro media on all 154 catalog pages,
-not linked albums or gallery entries. Classify video before exhibit photographs.
+The November 29, 2026 combined local build counts actual intro media on all 154 catalog pages,
+not linked albums or gallery entries. Classify video before exhibit photographs. Once-on-load
+gallery variety preserves every reviewed lead and does not change these counts. The requested
+November 2026 Downers Grove live-source pull remains unpassed, not completed photo recovery.
 
 | Current lead | Show pages |
 | --- | ---: |
@@ -63,6 +65,14 @@ the established grant and neutral uploader attribution, not by invented photogra
 | [2024-03-brick_days](../site_src/shows/2024-03-brick_days/index.md) | Eleven assessed exhibit photographs lack a supported connection to the club display; the twelfth is a posed portrait. |
 | [2024-06-brickworld](../site_src/shows/2024-06-brickworld/index.md) | Two assessed convention exhibits lack supported club association; five images do not document exhibits. |
 | [2025-04-villa_park](../site_src/shows/2025-04-villa_park/index.md) | The assessed photograph explicitly depicts a prior occurrence, not April 2025. A date-matched club exhibit image is needed. |
+
+## Downers Grove source gap
+
+The November 14-15, 2026 occurrence still has no admitted show photographs. The bounded local
+sources predate that show; an earlier-occurrence image reference and the pre-show drawing do not
+document it. Authorized current source history is unavailable, so the requested live pull remains
+blocked. This is not evidence that no photographs exist, a new permission hold, or an approval wait.
+The existing calendar, address, and diagram remain intact; no promotional image is substituted.
 
 ## Upcoming venue leads
 

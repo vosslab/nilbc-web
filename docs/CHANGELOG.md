@@ -28,6 +28,9 @@
 
 ### Behavior or Interface Changes
 
+- Rotate complete subordinate photo-gallery figures once per page load. Keep each reviewed lead,
+  caption, credit, full-image link, sizing, and loading priority unchanged; retain canonical order
+  without JavaScript. No timers, extra controls, persisted choices, or random lead promotion.
 - Give the admitted exhibit photographs the intro lead slot, retaining four displaced calendars
   intact farther down their pages. Move Holiday Joy's exact existing video figure under Show video
   and retain its direct Watch on YouTube link; remove only replaced venue-photo/credit regions.
@@ -65,8 +68,15 @@
 
 ### Fixes and Maintenance
 
+- Refresh the 179-route AFTER inventory against the final combined isolated build, including the
+  conditional photo script. All article content, 31 diagrams, 154 venue cards, and 19 upcoming
+  addresses/date fields retain the accepted composition. The protected publication output is unchanged.
+- Preserve the user's event-prose, YouTube-only video, and once-on-load photo-variety preferences
+  in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md). This merge adds no event recap, awards narrative,
+  source material beyond the accepted inputs, or hosted MP4/MOV.
 - Remove the misleading Photos by prefix from generated collection/uploader credits without
-  changing their metadata or source links. Preserve per-figure credits for mixed-uploader galleries.
+  changing their metadata or source links, protected by one inline role regression. Preserve
+  per-figure credits for mixed-uploader galleries.
 - Repair Tables' fraction-bearing linked-image Markdown with one native image anchor, retaining
   alt text, 960-by-860 dimensions, lazy loading, caption, and correct built-relative asset URLs.
 - Update the existing Tinley Park browser assertion for its confirmed full address and precise
@@ -116,6 +126,19 @@
 
 ### Decisions and Failures
 
+- The prior/gallery checkpoint below predates photo-variety acceptance. The combined local
+  composition is now verified; the requested November 2026 Downers Grove live-source pull remains
+  unpassed because authorized current history is unavailable. Bounded local sources supplied no
+  supported photographs of that occurrence. A referenced older-occurrence image and a pre-show
+  drawing are not substitutes; no new photo, event prose, or hosted video was added.
+- An earlier current-build compact-search run failed after keyboard typing: the search toggle closes
+  and results remain hidden. The same test fails on the unchanged prior build and in three focused
+  current-build repeats. The final full run passes all 17 contracts without code changes; it does
+  not resolve that observed search issue. Preserve the failures, not a claim of a repaired search.
+  Runtime and maintained tests remain unchanged by this closeout.
+- External Git progress supersedes the original HEAD/index boundary during verification; the
+  actor is unverified. Preserve the explicitly coordinated descendant without staging or restoring
+  old bytes. The original nineteen image blobs remain identical in HEAD and the working tree.
 - Record the historical first-pass Morton/Ela schematic exclusions for uncertain support/context.
   The supported envelope schematics added later supersede them; the 2017 Tables drawing still
   supplies no 2026 Ela geometry.
@@ -142,9 +165,21 @@
 
 ### Developer Tests and Notes
 
-- Final combined local verification: global generation writes exactly eighteen inspected outputs
+- Final combined verification: generator `--check`, planner asset `--check`, strict isolated build
+  (486 files), `npm run check`, and all 2,856 pytest checks pass after temporary-proof cleanup,
+  including the mandatory checkout disk budget. The final maintained Playwright run passes all 17
+  contracts in 10.3 seconds. Retain the preceding 16-pass/one-search-failure run and focused failures
+  as separate evidence; no retry option, test waiver, or source correction was applied.
+- Compare all 179 built page DOMs with the accepted prior build: only the conditional deferred
+  gallery-script include differs. Recheck all 20 photo pages, 94 photo identities/full targets,
+  and 14 script-bearing galleries; six single-photo pages retain no script. Reuse unchanged
+  full-gallery browser evidence explicitly, including its separate no-JavaScript checks.
+- New combined desktop/phone probes pass eight route/viewport cases, 12 native image activations
+  with exact bytes and Back, and Tab-order walks over all 24 rendered gallery anchors. Inspect six
+  quality-90 WebPs. The video poster is an explicitly labeled local fixture, not live playback.
+- Prior/gallery checkpoint verification: global generation writes exactly eighteen inspected outputs
   and then passes `--check`; planner artwork check, member CSV regeneration, strict isolated build
-  (485 files), `npm run check`, all 2,799 pytest checks, and all sixteen maintained Playwright
+  (485 files), `npm run check`, all 2,850 pytest checks, and all sixteen maintained Playwright
   contracts pass. The mandatory checkout disk-budget test passes; no gate is skipped or waived.
 - Re-read the complete current 179-route inventory and all 154 built venue cards; preserve all
   nineteen frozen upcoming full addresses/date fields. Fresh desktop/phone verification covers
@@ -152,9 +187,12 @@
   activations with exact bytes and Back, and 24 correct gallery-to-show clicks, without overflow,
   clipping, page exceptions, or resource errors. Holiday Joy's two iframe cases are controlled
   fixtures, not actual live playback. External maps, email, and geolocation activation remain unrun.
-- Preserve the adopted index, all nineteen pre-staged image blobs, accepted layout YAML/SVGs,
+- Preserve the coordinated descendant index, all nineteen original image blobs, accepted layout YAML/SVGs,
   protected root output, frozen BEFORE/baseline, and historical source/proof records. Final evidence
-  remains private. No staging, commit, push, deployment, service operation, or source-archive write.
+  remains private. This writer ran no staging, commit, push, deployment, service operation, or
+  source-archive write. Archive and remove all nine original one-time verification helpers, then
+  rerun the full suite; temporary Playwright imports outside the browser tier caused the first
+  post-commit rerun to fail, and cleanup resolves it without a policy change or waiver.
 - The following address/visual-only and source-specific test bullets are historical checkpoints,
   superseded for combined currentness by the final verification above.
 - Nicholas-only verification passes 201 existing focused tests and 17 temporary source-registered

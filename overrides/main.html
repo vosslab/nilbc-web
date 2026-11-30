@@ -46,4 +46,7 @@
   {% if page and "show-video" in page.content %}
     <script src="{{ 'assets/show_video.js' | url }}" defer></script>
   {% endif %}
+  {% if page and "show-photo-grid" in page.content %}
+    <script src="{{ 'assets/show_photos.js' | url }}" defer></script>
+  {% endif %}
 {% endblock %}

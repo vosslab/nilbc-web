@@ -8,24 +8,29 @@ privacy, and independent agent review.
 
 ## Coverage checkpoint
 
-The final November 29, 2026 working tree and isolated build contain **31 layout YAML files,
+The November 29, 2026 combined local checkpoint and isolated build contain **31 layout YAML files,
 31 matching SVGs, and 31 show-page layout regions** across 154 catalog shows. The earlier
 29-layout acceptance snapshot is historical: Morton 2026 and Ela 2026 add two schematics;
 the complete Nicholas 2024 two-room rebuild replaces an existing diagram.
 
-Current global generation and `--check`, the planner-asset check, private member-report
-regeneration, all 2,799 pytest checks, the strict isolated build, code checks, and all 16
-maintained Playwright contracts pass. Fresh desktop and phone inspection covers the eleven
-new gallery pages, Nicholas/Morton/Ela, video follow-ons, future addresses, and global pages.
-All 154 built venue cards match their current source projection and all 19 upcoming addresses
-and date fields match the accepted frozen follow-on. See the current
+The final generator `--check`, planner-asset check, strict isolated build, code checks, and
+2,856 pytest checks pass. The final maintained browser run passes all 17 contracts. Earlier
+compact-search failures reproduced on both current and unchanged prior builds remain recorded,
+not fixed by that green run. Accepted diagram/source reviews and earlier broad desktop/phone
+evidence remain unchanged and are reused.
+All 154 current built venue cards match their source projection, and all 19 upcoming addresses
+and date fields match the accepted frozen follow-on. See
 [page_visual_survey_after.md](active_plans/audits/page_visual_survey_after.md) for exact coverage.
 
 Source acceptance, local rendered verification, and deployment are distinct. The accepted
 drawings support planned arrangements, not certified installed furniture or as-built track.
 Current live history/full-thread completeness remains unpassed. The original bounded
 29-layout source/build/browser checkpoint and frozen BEFORE inventory remain historical
-evidence, not current totals. No commit or deployment occurred.
+evidence, not current totals. This writer ran no commit or deployment; external Git progress
+superseded the original boundary, and its explicitly coordinated descendant is preserved.
+Photo variety preserves every diagram and its credits. The requested November 2026 Downers Grove
+live-source photo pull remains blocked by unavailable current source access, separately from its
+existing drawing-backed diagram.
 
 ## Recovery outcomes
 
