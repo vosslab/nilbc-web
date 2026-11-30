@@ -17,8 +17,8 @@ barriers, display themes, track, and trains.
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Little tracks have to meet in just the right spot! Before you build, ask the show coordinator how
-much space you have and where your tracks should join.
+Before you build, ask the show coordinator how much space you have and where your tracks should
+join. Your rails are planning a very small handshake.
 
 </aside>
 

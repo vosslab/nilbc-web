@@ -17,8 +17,8 @@ A dash means the detail is unknown.
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Pick a show name to see what happened and look for photos. Maybe there's a dragon hiding behind
-a tiny tree!
+Pick a show name to see what happened and look for photos. I'm officially on the lookout for a
+tiny dog driving a truck.
 
 </aside>
 

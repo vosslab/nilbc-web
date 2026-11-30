@@ -11,8 +11,8 @@ Choose a show below.
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Time for a little trip! Before you go, ask the host when the show is open, where to park,
-what it costs to get in, and what accessibility options they have.
+Before you go, ask the host about show hours, parking, admission, and accessibility. On my map,
+the parking spots have room for wings.
 
 </aside>
 

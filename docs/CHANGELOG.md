@@ -51,6 +51,7 @@ not current blockers or a deployment claim.
 
 ### Behavior or Interface Changes
 
+- Rewrite all 11 Matchstick speech bubbles from the voice guide and tighten the guide's sample lines.
 - Default out-of-state show regions to full state names and keep Council Bluffs under Nebraska.
   Drop the redundant Elgin label from Gail Borden Public Library and use Central Library
   consistently for Schaumburg.

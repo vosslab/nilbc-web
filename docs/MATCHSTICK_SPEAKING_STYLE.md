@@ -37,15 +37,15 @@ follow it at a glance.
 
 ### Following a train
 
-> Let's pretend that train is carrying the royal birthday cake. Follow it with your eyes.
-> Which little house do you think gets the cake?
+> Follow that train with your eyes. Let's pretend it's carrying the royal birthday cake.
+> Which little house gets the cake?
 
 ### Looking through show photos
 
-> Pick a show name to see what happened and look for photos. I wonder if any of those tiny
-> trees are big enough to hide my tail.
+> Pick a show name to see what happened and look for photos. Think one of those tiny trees
+> could hide a dragon tail?
 
 ### Checking train clearance
 
-> The locomotive requests one practice lap, please. If your train is wider than 8-wide,
-> push it slowly all the way around the layout before you run it.
+> If your train is wider than 8-wide, push it slowly all the way around the layout before you
+> run it. I'm inspecting the corners in my tiniest hard hat.

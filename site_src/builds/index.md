@@ -12,7 +12,8 @@ Trains run through many of our displays. Members also bring cities, castles, spa
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-See those [castles](#castles)? Pick a tower for me to land on. Is there room for my tail?
+Pick a landing spot on one of these [castles](#castles). I'll need one tower for me and a slightly
+grander one for my tail.
 
 </aside>
 

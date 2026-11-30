@@ -24,8 +24,8 @@ We welcome builders with all kinds of brick projects.
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Say hello in your first email and tell us what you're building. Even a half-built moon buggy
-makes me want a ride!
+Say hello in your first email and tell us what you're building. If it's a submarine, I'd like to
+apply for the job of snack captain.
 
 </aside>
 

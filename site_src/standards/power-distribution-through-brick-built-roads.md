@@ -20,8 +20,8 @@ The slides show the assembly in detail, including connector orientation and the 
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Look, tiny streetlights that really glow! That's Jim Pirzyk's road project from 2017.
-These days our trains run on batteries. The club retired its 9-volt track.
+Jim Pirzyk's 2017 road project lit up the tiny streets. Imagine the moths lining up for the
+grand opening! Our trains run on batteries now, and the club has retired its 9-volt track.
 
 </aside>
 
