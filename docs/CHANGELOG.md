@@ -1,8 +1,9 @@
 ## 2026-11-30
 
-The final local checkpoint below supersedes this day's earlier running/pending projections.
-Earlier 202/25/705 counts and paused D10/import/review entries remain dated cutoff history,
-not current blockers or a deployment claim.
+The completed local implementation and archived required-completion plan below
+supersede this day's earlier running/pending, paired-image, partial-Facebook and unfulfilled-Downers
+projections. Earlier 202/25/705 and 396/564/37 counts, paused D10/import/review entries and failed
+GETs remain dated history, not current blockers, retroactive passes or a deployment claim.
 
 ### Additions and New Features
 
@@ -77,6 +78,28 @@ not current blockers or a deployment claim.
   catalog. Index the 35 supplied Brickshelf folders, record the separate KidsFest album lead, and
   correct the local Shedd Aquarium photo context.
 - Point the visual survey's Barrington yard link at the canonical WebP.
+- Complete and archive the same [legacy_show_media_recovery.md](archive/legacy_show_media_recovery.md)
+  with the accepted trusted-source/native nine-GET CLI, independent SPEC/QUALITY, actual installed
+  channel-metadata read and fresh integration ACCEPT. Record the two-page wiki update and complete
+  H1-H4 local outcomes in the live private ledger; preserve decisive receipts outside prunable
+  scratch. Keep the broader closure-fixture failure unpassed and R2's bounded nonblocking decision
+  explicit. No resident activation, restart, deployment, staging or Native/task transition by this writer.
+- Reconcile [legacy_show_media_recovery.md](archive/legacy_show_media_recovery.md)
+  and its live private ledger with 304 canonical photos/27 events, 328 show images including 24
+  posters, 47 players and completed private all-3468 Facebook analysis. Record the existing
+  verified 32-image November Downers archive as a completed private pull, not a fresh GET or
+  public admission. Preserve checkpoint_02/03/04 as history; current D1 follows
+  [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md). Add required H1-H4 trusted-source/native-CLI,
+  real-entrypoint regression, installed-launcher read and final integration tasks to this same
+  implementation plan under manager R1. Hermes implementation/live acceptance remain pending;
+  this documentation-only change runs no source/live read or global gate and closes no task.
+- Complete the accepted local migration of 304 show photos across 27 events to one cleanly named
+  canonical WebP per photo, capped at 1600 pixels on the longest edge without upscaling. Preserve
+  native image links and video fallbacks; after ten tour additions, retain 24 single video posters.
+  Independent SPEC, QUALITY and integration reviews pass for supported local product work.
+- Exclude only the exact private Facebook source-inventory subtree from root TypeScript and
+  both Prettier globs; preserve positive discovery and every check stage. Repair the historical
+  Barrington audit link to the checksum-matched canonical image without restoring a thumbnail.
 - Document the verified Codex workflow for read-only Discord access through Hermes on Aella.
 - Download and verify 32 Downers Grove show photographs from Discord for the private local archive.
 - Save 16 checksum-verified event photographs for four recent shows in private local storage.
@@ -94,7 +117,7 @@ not current blockers or a deployment claim.
   `format:write`, with exact protected-tree TypeScript exclusion retained. Preserve positive
   coverage, stages and diagnostics; no broad LOCAL_ONLY exclusion. Parent accepts guarded
   canonical exit0/PASS, zero protected attempts/operations and zero executed network.
-- Reconcile [legacy_show_media_recovery.md](active_plans/active/legacy_show_media_recovery.md) and
+- Reconcile [legacy_show_media_recovery.md](archive/legacy_show_media_recovery.md) and
   live private ledger to the parent-accepted integration ACCEPT with no blocking/new product
   findings. Preserve original inventory units, checkpoint_02 and interrupted cutoff_03; add a
   distinct final-current projection and released ownership. No new human guidance or task closure.
@@ -108,7 +131,7 @@ not current blockers or a deployment claim.
   accepted scope-only repair. Preserve option bytes, four include patterns, effective package
   exclusions, diagnostics and all 10 authored/193 program/four lint targets, including Geneva configs.
   The TypeScript owner is finished; the separate D10 formatter repair remains running.
-- Reconcile [legacy_show_media_recovery.md](active_plans/active/legacy_show_media_recovery.md)
+- Reconcile [legacy_show_media_recovery.md](archive/legacy_show_media_recovery.md)
   and the private ledger to these parent-verified checkpoints. Retain the implementation-plan
   role, dated history and open milestones. [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) stays unchanged;
   manager D9/D10 decisions are not new human guidance. No task transition or overall closure.
@@ -154,6 +177,15 @@ not current blockers or a deployment claim.
 
 ### Developer Tests and Notes
 
+- Remove the identity-checked obsolete compact-video probe after verifying its exact private archive.
+  Unchanged full pytest passes all 3025 tests, including real checkout disk usage; guarded canonical
+  npm and generator `--check` pass with zero protected attempts/operations and zero executed network.
+  Keep the earlier 3024-pass/one-failure receipt below as pre-cleanup history.
+- Follow-up guarded npm passes with zero protected attempts/operations and zero executed network;
+  two endpoint-free sendto attempts remain denied. Preserve 14 TypeScript roots/197 program files,
+  four lint roots and 15 lint/formatter targets. Exact link test and full 228-test link module pass.
+  Full pytest records 3024 passed/one lane-policy failure from the out-of-scope temporary
+  `tests/_temp/compact_show_videos_probe.mjs`; retain assertions, discovery and real disk-budget check.
 - Accepted current strict build and generator before/final PASS; current isolated site910 = 909
   MkDocs plus empty `.nojekyll`, prior909/rootdist424 preserved. Eight label-route HTMLs and search
   index differ; `.nojekyll` only added. Existing six lint warnings, absent lockfile/Node-test skip
@@ -212,7 +244,7 @@ not current blockers or a deployment claim.
   and 23-photo grid, plus one gallery feature and 48 bounded WebPs. Preserve all 94 inherited
   photos across 20 event stanzas, the calendar, old prose, and native full-image links. Remove
   replaced venue-photo and credit markers. Omit raw-filename-only captions without inventing replacements.
-- Add [legacy_show_media_recovery.md](active_plans/active/legacy_show_media_recovery.md)
+- Add [legacy_show_media_recovery.md](archive/legacy_show_media_recovery.md)
   and private complete source-link inventories for the legacy Past shows and Pictures and Videos
   pages, keeping repeated links, source context, redirects, failures, and literal video IDs.
 - Upgrade ten source-matched link-only legacy clips to click-to-load YouTube players and add four

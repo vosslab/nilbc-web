@@ -22,5 +22,8 @@
 		"lib": ["es2020", "dom", "dom.iterable"]
 	},
 	"include": ["**/*.ts", "**/*.tsx", "**/*.mts", "**/*.cts"],
-	"exclude": ["LOCAL_ONLY/facebook-gallery-dl/**"]
+	"exclude": [
+		"LOCAL_ONLY/facebook-gallery-dl/**",
+		"LOCAL_ONLY/show_content_recovery/facebook_complete_show_matching_01/source_inventory/**"
+	]
 }

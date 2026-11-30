@@ -3,6 +3,11 @@
 ## Goal and evidence
 
 Recover supported exhibit photographs and YouTube footage into their exact existing show pages.
+The authorized local implementation is complete, including the native read-only Discord
+entrypoint, real installed-launcher proof and accepted [H1-H4](#required-hermes-implementation).
+Status: `complete_for_authorized_local_scope`. This is the same completed implementation plan,
+archived after focused documentation checks; parent alone records Native/task transitions.
+That workflow authority is not another implementation, human-approval or restart gate.
 The saved November 29, 2026 captures (November 30 UTC) reconcile 99 active Past shows hrefs,
 including 38 event-media links for 33 occurrences, and 62 Pictures and Videos hrefs plus 16 YouTube
 embeds. Together: 162 full-source hrefs, 161 active hrefs, one commented href, 97 unique active
@@ -24,7 +29,9 @@ or human-approval dependencies.
 - Recover linked NILTC exhibit photographs under the user's source-reuse authorization. Preserve
   collection/uploader credits and original source links; invent neither photographers nor licenses.
 - Save reviewed originals privately and publish WebP renditions in each catalog event's `photos/`
-  folder, with accurate dimensions, alt text, captions, source, and full-image targets.
+  folder under [PHOTO_IMAGE_POLICY.md](../PHOTO_IMAGE_POLICY.md): one ordinary canonical WebP,
+  maximum longest edge 1600, no upscale, quality 90/method 6. Inline and native image targets use
+  that same file, with accurate dimensions, alt text, captions and supported source credits.
 - Preserve reviewed leads, existing event prose, no-JavaScript behavior, and once-per-load
   subordinate-gallery rotation. A new photograph is not permission to rewrite a reviewed lead.
 - Preserve every existing video player and native link; add supported exact-event YouTube players
@@ -35,28 +42,36 @@ or human-approval dependencies.
   processing, writes, and downloads. The unchanged mandatory checkout-budget test's metadata-only
   `du` remains permitted for all owners. D5's completed fixed-list reader lease has ended;
   owners use completed metadata only. Access failures do not prove deletion.
+- Reuse the completed all-3468 Facebook private analysis and Downers archive closeout below.
+  This plan's documentation lane receives no new original-reader lease or publication admission.
 
 ## Non-goals
 
 This implementation makes supported product-media changes through separately assigned writers.
-It includes no staging, commits, deployment, service operations, credential access, social-platform
+It includes no staging, commits, deployment, service operations, credential extraction, social-platform
 mutations, or edits to external archives or protected root `dist`. It adds no ingestion framework,
 schema, player redesign, or AI-authored event narrative. Prior Discord audits remain separately
 attributed inputs, not checked legacy-page links. Collectors remain private-only. The parent has
-accepted the integrated local implementation and independent integration review. Unsupported source
-goals remain qualified below; acceptance is not deployment or overall-plan/native-task closure.
+accepted the integrated local implementation and independent integration review. H1-H4 use existing
+managed secret bootstrap without exposing secrets; the documentation lane uses completed receipts
+and bounded read-only hashes, not production imports, CLI/live reads or credential access.
+Resident gateway deployment/restart, bot changes, a new guild/history
+sweep and public source admission are outside this completion. Source unknowns are final supported
+dispositions, not promises to invent URLs. Parent retains overall-plan/native-task closure.
 
 ## File scope and interfaces
 
 | File or directory | Intended change | Canonical source |
 | --- | --- | --- |
-| [show_media.yml](../../../data/show_media.yml) | Add only admitted photo records | Reviewed source ledger and actual saved WebP dimensions |
+| [show_media.yml](../../data/show_media.yml) | Add only admitted photo records | Reviewed source ledger and actual saved WebP dimensions |
 | `site_src/assets/images/shows/<event-id>/photos/` | Local WebP renditions | Privately retained, source-matched originals |
 | `site_src/shows/<event-id>/index.md` | Photo markers and supported native YouTube figures | Existing catalog occurrence and reviewed source evidence |
-| [CHANGELOG.md](../../CHANGELOG.md) | Record parent-accepted local implementation and qualified checks | Parent-verified changes and completed source receipts |
+| [CHANGELOG.md](../CHANGELOG.md) | Record parent-accepted local implementation and qualified checks | Parent-verified changes and completed source receipts |
+| This plan and private `legacy_media_recovery/ledger.json` | Completed local state and H1-H4 outcomes | Completed receipts and accepted R1/R2 decisions |
+| Separately assigned Hermes source/test/CLI paths | H1-H2 source propagation and native reader | Parent-routed Hermes writer; no edits by this documentation owner |
 
-Use [SITE_MAINTENANCE.md](../../SITE_MAINTENANCE.md) and
-[HUMAN_GUIDANCE.md](../../HUMAN_GUIDANCE.md). No `docs/ASSETS.md` exists. When actual exhibit photos
+Use [SITE_MAINTENANCE.md](../SITE_MAINTENANCE.md) and
+[HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md). No `docs/ASSETS.md` exists. When actual exhibit photos
 replace Geneva 2011's venue exterior, remove both its venue-photo and venue-photo-credit markers.
 
 ## Milestones
@@ -67,8 +82,132 @@ replace Geneva 2011's venue exterior, remove both its venue-photo and venue-phot
 | 2 | Admit bounded media batches | Separate owners collect original photos or audit YouTube metadata; resolve source conflicts with bounded evidence or exclude them | Exact event associations and per-item admission/exclusion records |
 | 3 | Integrate admitted media | Separate writers use the existing catalog, generator, image anchors, and native players | Working local content without changing reviewed prose or unrelated media |
 | 4 | Verify independent reviews | Fresh specification review, different quality review, then fresh integration review; run currentness, applicable tests, unchanged disk budget, strict isolated build, desktop/phone and no-JS checks | Evidence-backed acceptance without touching protected root `dist` |
+| 5 | Finish the native reader | Implement H1-H2, accept source SPEC and different QUALITY, execute H3 through the installed normal launcher, then integrate actual results under H4 | Working read-only CLI and truthful current-plan closure without resident gateway changes |
 
-### Current accepted local checkpoint
+### Current required completion
+
+November 30, 2026: `required_completion_05` in the live private ledger is authoritative for current
+status. It supersedes checkpoint_02, cutoff_03 and accepted_local_checkpoint_04 **only as current
+projections**. Their counts, failed executions, ended leases and sealed artifacts remain history.
+The same implementation plan is complete for authorized local scope, including H1-H4; it is not
+converted to a report or replaced by an optional future plan. Archive location is
+`docs/archive/legacy_show_media_recovery.md` under [REPO_STYLE.md](../REPO_STYLE.md#active-plans-folder-organization).
+The authorized filesystem rename preserves the Git index: no staging, commit or `git mv` is run.
+Private receipt locations in this section are relative to `LOCAL_ONLY/show_content_recovery/`.
+The decisive native/live/review/wiki/limit receipts are copied with exact source/hash mapping to
+`required_completion_final_20261130_01/`; they do not depend solely on prunable scratch paths.
+
+- [x] **Website accepted locally:** 304 ordinary canonical WebP photos across 27 events; maximum
+  longest edge 1600, no upscale, quality 90/method 6, same inline/native file and no paired
+  `full_path`. There are 328 show images: 304 photos plus 24 single video posters.
+- [x] **Video composition accepted:** 47 players = 37 preserved plus ten Beyond the Brick Chicago
+  tours for 2013, 2014, 2017-2019 and 2022-2026. They sit after prior media immediately before
+  External links. Keep 2023/2025 as Tour, not invented Complete Tour. Later video figures/captions,
+  including activated players, cap at 23rem; first-intro geometry remains unchanged. Native
+  fallbacks, existing prose, credits, no-JS behavior and once-per-load photo rotation survive.
+- [x] **Required website reviews accepted:** `acceptance_spec_20261130_01/result.json` reports
+  SPEC_PASS for both scopes; different `acceptance_quality_20261130_01/result.json` reports
+  QUALITY_PASS; `acceptance_integration_20261130_01/result.json` reports ACCEPT, no product fixes.
+  Reuse its actual 17 maintained browser passes and 56 scoped control cases (40 tour, 16 Cantigny;
+  28 enhanced, 28 no-JS). These are controlled provider fixtures, not playback/availability proof.
+- [x] **Cleanup and final website gates accepted:** `site_closeout_20261130_01/HANDOFF.md` and
+  `final_verification_20261130_01/{HANDOFF.md,final.json}` record exact archived cleanup; all
+  `tests/_temp` is absent. Final Python is 3025 actual/declared passed, zero failures/errors/skips;
+  canonical npm and generator exit 0. Real complete-checkout `du` is 17887764 KiB, below unchanged
+  20971520 KiB. This documentation task does not rerun those gates, build, browser or du.
+  Preserve accepted guard/real-root diagnostic confinement, unchanged synthetic-root helpers,
+  six lint warnings, missing-lockfile/normal Node-stage skip and prior Material advisory. Npm's
+  two sends and 22 bypass probes were denied: zero executed network, not zero attempted network.
+- [x] **Facebook private analysis complete:**
+  `facebook_complete_show_matching_01/final_matching_01/{HANDOFF.md,final.json,seal.json}` records
+  all 3468 ordered reviewed rows / 181 sheets. Final outcomes: 107 confirmed (95 direct scenes,
+  12 announcement insets), three probable (one alias scene, two conference slides), 2751 reviewed
+  unresolved, 215 promotion-only and 392 nonshow. All 52 event dispositions include all 37
+  reference events. Unknowns are final evidence limits, not an unreviewed queue or human gate.
+  Parent verified 57 payloads / 26901150 bytes; no public admission. D5 fixed2529 and older cohort
+  totals remain distinct dated history, not the current denominator or new access authority.
+- [x] **Downers private pull complete:** `downers_2026_closeout_01/{HANDOFF.md,final.json}` accepts
+  the existing `LOCAL_ONLY/niltc_archive_shows/2026-11-14-downers-grove/` capture: 32 JPEGs /
+  23612653 bytes, all decoded and visually reviewed. Actual show: November 14-15, 2026; four saved
+  posts are from November 15, with uploader credit, not photographer/camera-time proof. Of 34
+  candidate identities, 32 are retained and two excluded; absent excluded payloads were not
+  reinspected. No redundant download, live sweep, public selection or promotion substitute is
+  required. October's missing-photo snapshot and the local caller's denied GET remain history;
+  that closeout performed zero target GETs. H3 separately proves the repaired native entrypoint.
+- [x] **Bounded source dispositions retained:** M1 covers the saved 136 first-level destinations,
+  not descendants/current live access. Pirzyk's 340 camera-original availabilities remain
+  UNCHECKED because no camera-original URL was established. Cary self-hosting remains excluded;
+  the optional embed was declined. Neither is an invented URL task or new approval gate.
+- [x] **H1/H2 implemented and reviewed:** trusted frozen `policy.source` reaches the actual
+  runner/session binding and source-sensitive schema/dispatch. Genuine `hermes discord read`
+  reuses the existing nine-GET handler, configured allowlist and normal managed bootstrap,
+  without LLM, gateway ensure or session creation. Native pre-import/update/dependency/wrapper
+  recovery fails closed; ordinary recovery remains separate. Corrected 18-entry source map
+  supersedes the old 17-entry map. Final source SPEC_PASS and different QUALITY_PASS are accepted.
+  Retained seven-suite execution is 242 passed / zero failed / 11 skipped, plus 22 pinned checks
+  OK. Nine mocked GET actions and 29 usage refusals (zero native lookup/HTTP for refusals), five
+  owned-copy wrapper fault refusals (zero audited forbidden attempts) and the real policy/runner
+  seam are distinct evidence; do not sum the overlapping older 210/131-pass packets.
+- [x] **H3 actual installed read accepted:** parent ran the normal installed launcher on November
+  30, 2026, 20:37:27.850641-20:37:28.885114 UTC: exit 0, reported elapsed 1.034 seconds. Exact
+  authorized channel ID, expected name and known guild match the saved private metadata.
+  Recorded stdout is 267 bytes, SHA-256
+  `9a9e171a73f3cef11e23efec781bbe7f58244f67f4c044f3ffe02571b8214ac6`;
+  35 stderr bytes were discarded/unattributed. Overall HTTP count was not instrumented.
+  This is fresh authenticated channel metadata, not photos/messages, bot identity, a census,
+  re-download, public admission or resident activation. Both repositories' HEAD/index, config
+  metadata and packaged pointer were equal before/after; no service lifecycle change occurred.
+- [x] **H4 composition and documentation complete locally:** fresh
+  `required_completion_integration_20261130_01/` reports ACCEPT with no changes/blockers. The two
+  existing wiki pages carry the native recipe and nine action/flag rows, with zero scoped
+  findings and unchanged human Codex guide. The earlier 36 checker tests are reused, not rerun or
+  a whole-wiki green claim. Final plan/ledger/changelog, archive/link checks, bounded preservation
+  and durable receipt mapping are recorded in `required_completion_final_20261130_01/`.
+  Source/product/private-analysis/wiki owners released; parent retains only its exact handoff
+  verification and transition authority, not a new implementation milestone.
+
+### Required Hermes implementation
+
+**R1 - Real entrypoint, unchanged resident gateway.** Prior direct-dispatch evidence (131 focused
+passes / six skips, 300 denials before any credential lookup/HTTP, nine mocked GETs) is accepted
+only for that scope. Parent investigation `deleg_88c66f7e` found that
+`gateway.run.GatewayRunner._set_session_env` omits frozen `policy.source`, while
+`set_session_vars(source='')` masks inherited source; native local/empty calls reject. Bind trusted
+launch provenance rather than spoofing a platform/source or relaxing admission. The installed
+source-native CLI avoids restarting/replacing the resident packaged gateway, a distinct release.
+Do not invoke ordinary chat: its gateway ensure can replace the current owner.
+
+| Task | Owner and dependency | Real implementation and acceptance | Completed outcome |
+| --- | --- | --- | --- |
+| H1 | Completed Hermes writer; R1 | Frozen launch source bound at the actual runner/session boundary; real policy/admission -> runner -> schema/dispatch regressions cover CLI/oneshot versus GUI/unknown/native Discord without platform/source spoofing. | COMPLETE: source SPEC_PASS, different QUALITY_PASS and fresh integration ACCEPT; corrected source map and owner diff retained durably. |
+| H2 | Completed Hermes writer; R1 and H1 | Genuine nine-GET native parser/entrypoint, existing handler/config/managed bootstrap; pre-import, update, dependency and wrapper faults refuse before repair. No LLM, session creation, gateway ensure or service lifecycle. | COMPLETE: 242/0/11 seven-suite result, 22 checks OK, nine mocked GETs/29 usage refusals and five wrapper fault refusals; source reviews accepted. R2 remains an explicit separate unpassed limit. |
+| H3 | Parent executor; accepted H1/H2 reviews | Normal installed launcher `hermes discord read channel_info` with the already known literal authorized channel ID; exact ID/name/guild verified in private receipt. | COMPLETE: actual exit 0 at 20:37:27-28 UTC; sanitized tool envelope and projection copied durably, preserved state verified. No new media or resident activation. |
+| H4 | Completed fresh integration reviewer and final documentation writer; H1-H3 | Composition, scope, owned-helper cleanup, unchanged resident, current plan/ledger/changelog, durable evidence and focused documentation checks. | COMPLETE_FOR_AUTHORIZED_LOCAL_SCOPE: integration ACCEPT without changes/blockers; completed documentation packet and same-plan archive. Parent alone performs Native/task transitions after exact readback. |
+
+R1 is decided, applied and accepted. The source owner's interpretation, corrective application,
+independent source reviews, parent's actual installed read and fresh integration close its
+propagation for H1-H4. The private ledger names the exact receipts; historical `native_closed=false`
+review snapshots stay immutable. The packaged resident remains separate and unchanged: no source
+activation, restart/human-approval gate, bot change, public admission or extra review tier follows.
+This documentation owner edits no external source repository or wiki.
+
+**R2 - Broader closure fixture, not a native-reader gate.** Parent decided, and fresh integration
+accepted, that repairing the broader fixture/environment is outside this bounded outcome. The
+actual canonical attempt exited 1 in 57.817 seconds: 14 collected, zero passed, one failed, zero
+skipped, 13 UNRUN after `-x`, not a new timeout or a green run. Its unchanged missing-bootstrap
+fixture resolves the live editable-installed module even under `-I`, escapes the inert copied main
+and attempts fixture-owned PM preparation; fetching `packaging==26.3` fails in the isolated network.
+The saved import-spec diagnosis is not a full HEAD-baseline run or proven regression classification.
+No concrete blocking native-reader or ordinary-recovery regression was established. Relevant
+242-pass/five-fault/live-read evidence satisfies the required outcome without waiving the actual
+failure or certifying whole Hermes. Earlier 150-second timeout and two harness faults remain
+history. Linux-only execution, 11 skips and two older API-server documentation gaps remain limits.
+
+### Historical accepted checkpoint_04
+
+The following checkpoint and verification limits are the earlier accepted local state, not the
+current asset census, image policy, source-analysis denominator or remaining-work list. Current
+status is [required_completion_05](#current-required-completion); all old failures remain intact.
 
 November 30, 2026: the parent independently VERIFIED/ACCEPTED the fresh different integration
 review in `reviews/final_integration_review_01/` and authorizes this local-product record.
@@ -108,7 +247,7 @@ bookkeeping or pass evidence; no missing receipts are supplied or old packet rew
   `169059e3f7cc9c56607e258e6f055f7d970da8d2b83efdb67697a9659d32355d`, ACCEPT with no blocking/new
   product findings. No extra source, review, perfection or reliability gate is added.
 
-### Accepted verification and limits
+### Historical verification and limits
 
 - `final_combined_verification_01/` has 466 payloads / 54,711,198 bytes, manifest SHA-256
   `6b6ae5143d03bdac00a6d32cbd8ce248895d7ff6b367fbaacf08d1a1a22bec31`. Its maintained 16-pass /
@@ -175,7 +314,7 @@ bookkeeping or pass evidence; no missing receipts are supplied or old packet rew
 ### Historical cutoff_03
 
 The following November30 cutoff is history, superseded by the
-[current accepted checkpoint](#current-accepted-local-checkpoint), including every running/pending
+[current required completion](#current-required-completion), including every running/pending
 projection. Its bookkeeping packet is INTERRUPTED/UNSEALED.
 
 November 30, 2026 bookkeeping only. Preserve the implementation milestones above; this is not
@@ -208,11 +347,15 @@ final acceptance or a release plan. Named frozen counts do not adopt concurrent 
 
 ## Boundaries and decisions
 
-- All source, product, generator/global-build, browser and review owners have released ownership.
-  The documentation-only lane has completed scoped checks and releases this plan, live private
-  ledger and [CHANGELOG.md](../../CHANGELOG.md) with its `bookkeeping_final_01/` sealed handoff.
-  Parent retains handoff acceptance and supported task transitions.
-  [HUMAN_GUIDANCE.md](../../HUMAN_GUIDANCE.md) remains unchanged/read-only.
+- Completed website and private-source analysis/pull owners have released ownership.
+  The prior documentation-only lane released this plan, live private ledger and
+  [CHANGELOG.md](../CHANGELOG.md) at the historical
+  `bookkeeping_final_01/` handoff. The initial required-completion projection remains immutable in
+  `required_completion_20261130_01/`. Final documentation/evidence uses only the new
+  `LOCAL_ONLY/show_content_recovery/required_completion_final_20261130_01/` and releases the same
+  three logical paths, including this plan's archive destination, on handoff. H1-H4 implementation,
+  reviews, live read and wiki work are accepted locally; parent retains transitions.
+  [HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md) remains unchanged/read-only.
 
 ### Historical ownership cutoff_03
 
@@ -220,8 +363,8 @@ The following assignments describe only the interrupted cutoff, not active lease
 product/reviewer work. Current released ownership and accepted outcomes above supersede them.
 
 - The new sole shared-document/ledger writer owns only this plan, private `ledger.json`, and
-  [CHANGELOG.md](../../CHANGELOG.md), plus new private `bookkeeping_checkpoint_03/`.
-  [HUMAN_GUIDANCE.md](../../HUMAN_GUIDANCE.md) stays read-only: no new human preference was supplied.
+  [CHANGELOG.md](../CHANGELOG.md), plus new private `bookkeeping_checkpoint_03/`.
+  [HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md) stays read-only: no new human preference was supplied.
   Manager decisions are not human guidance. Completed checkpoint_02 and all source, admission,
   implementation, build, and review packets stay immutable. No product or native-task writes.
 - `sa-0-90ef79ea` / `deleg_ac2d4be2` is **RUNNING**, not accepted: sole next Cantigny/Brickworld
@@ -260,10 +403,12 @@ product/reviewer work. Current released ownership and accepted outcomes above su
 
 ### Manager media decisions
 
-- **D1 - Retention and renditions:** retain all original Brickshelf bytes privately. Public larger
-  WebPs cap the long edge at 2048 pixels; use 640-pixel grids and 1600-pixel leads where useful.
-  Encode quality 90/method 6 without cropping or upscaling. `full_path` means a larger display
-  rendition, not the original camera file; native-camera 4K copies need not be public.
+- **D1 - Current retention and image policy:** retain original Brickshelf bytes privately and use
+  [PHOTO_IMAGE_POLICY.md](../PHOTO_IMAGE_POLICY.md): one ordinary canonical public WebP per
+  photograph, longest edge at most 1600, no upscale, quality 90/method 6. Inline/native views use
+  the same `path`; no paired `full_path` or rendition suffix. Preserve supported framing,
+  provenance and credits. The earlier 2048/640/lead-pair policy survives only in historical
+  checkpoints and frozen admission packets; it is not the current export instruction.
 - **D2 - Gallery selection:** curate coherent overview, distinct scene, and detail coverage.
   Keep repeated-angle/action alternatives privately as `available-unpublished`. There is no
   arbitrary count target or requirement to publish every frame. Keep authored pages below 1000
@@ -286,13 +431,16 @@ product/reviewer work. Current released ownership and accepted outcomes above su
   metadata-only budget test remains the sole generic `du` exception. The complete retrieved-pair
   review is now parent-accepted; its designated original reader finished and the D5 lease ended.
   This grants no continuing or new reader/retrieval authority.
+  These are historical snapshot/lease terms, not the current census: the separately authorized
+  all-3468 private analysis is complete as recorded above, without public admission or a new
+  original-reader lease for this owner.
 - **D6 - No video downloads:** the user's exact constraint is: "I do not want to download any
   videos, we can link to videos and embed youtube videos, but no downloads". Use metadata-only
   `--skip-download`, image-poster processing, native links, and the existing click-to-load YouTube
   player. Do not download video/audio/streams privately, fetch archived video bytes, or attempt
   real media playback for proof. Fixture DOM behavior plus honest metadata/playback limits suffice.
   The earlier checkpoint preserved this instruction, including private archival/verification
-  copies, in [HUMAN_GUIDANCE.md](../../HUMAN_GUIDANCE.md); this checkpoint leaves it unchanged.
+  copies, in [HUMAN_GUIDANCE.md](../HUMAN_GUIDANCE.md); this checkpoint leaves it unchanged.
 - **D8 - Geneva captions:** omit the 24 raw-filename-only captions. Retain pixel-grounded alt,
   collection credit, source links, and native image targets; invent no replacement titles or prose.
 - **D9 - Asset versus inline framing:** clarify existing D1, not a waiver or human choice.
@@ -419,6 +567,10 @@ accepted D10 and current guarded canonical PASS above supersede only their curre
 
 ### Separate source work
 
+The source states below are checkpoint_04 history. The
+[current required completion](#current-required-completion) supersedes Downers-unfulfilled and
+partial-Facebook projections only; it does not turn a historical failed GET into a pass.
+
 - Parent verifies and accepts small-album admission and its separate implementation checkpoint.
   Use the corrected mapping and three narrowed descriptions, not old concatenated proposals.
   Its required YAML-compaction advice is superseded by the actual gate; leave the packet immutable.
@@ -439,6 +591,8 @@ accepted D10 and current guarded canonical PASS above supersede only their curre
   Live Discord reading and the actual Downers Grove pull remain excluded/unfulfilled, not proven absent.
 
 ### Complete Facebook pair review
+
+This is the historical fixed2529 pair-review scope, not the later all-3468 final private analysis.
 
 - Parent accepts `facebook_frame_review_02/`; callback `deleg_194612a9` is finished and the bounded
   D5 original-reader lease ended. Parent rehashed 93 new sealed files / 31,446,294 bytes, preserved
