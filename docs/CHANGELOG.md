@@ -6,6 +6,11 @@ not current blockers or a deployment claim.
 
 ### Additions and New Features
 
+- Add ten supplied Beyond the Brick Brickworld Chicago tours below the existing show media on
+  their exact 2013, 2014, 2017-2019 and 2022-2026 pages. Keep the 2023/2025 titles as tours, not
+  invented complete tours; deduplicate the repeated 2014 URL. Each addition has one canonical
+  poster, the existing click-to-embed behavior, linked creator credit and an independent native
+  YouTube link. Preserve all prior page content and the four existing 2012 Cantigny clips.
 - Add [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md): one cleanly named canonical WebP per
   photograph for grids, leads, and native image views, capped at 1600 pixels on the longest edge
   without upscaling. Require ordinary filenames without display-role or resolution-rendition
@@ -28,6 +33,8 @@ not current blockers or a deployment claim.
 
 ### Fixes and Maintenance
 
+- Document the verified Codex workflow for read-only Discord access through Hermes on Aella.
+- Download and verify 32 Downers Grove show photographs from Discord for the private local archive.
 - Save 16 checksum-verified event photographs for four recent shows in private local storage.
   Include photos posted on or after each show's Saturday.
 - Cap show-video figures and captions at the existing 23rem lead width, including activated
