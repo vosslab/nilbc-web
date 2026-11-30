@@ -6,6 +6,13 @@ not current blockers or a deployment claim.
 
 ### Additions and New Features
 
+- Recover 25 historical shows from the Brickshelf mirror and add credited album links or display
+  details to 20 existing show pages. Record two members at the 2011 Johnsburg library show.
+- Fill in five missing track layout types in Past shows from the published SVG plans.
+- Add five layout-based main-track estimates to Past shows. Use the layout estimate when available
+  and display lengths in feet with a compact approximation symbol.
+- Add 11 dated shows from 2007 through 2009 to the past-show archive. Match ten to Kevin K.'s
+  Brickshelf albums and record the club's August 2, 2001 formation announcement on About.
 - Add 31 club Facebook photos to 11 historical show pages and eight club Instagram photos to
   Mount Prospect, Brickworld Chicago, and Geneva in 2024. Record club-account website reuse in
   [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
@@ -40,8 +47,26 @@ not current blockers or a deployment claim.
   photos and three supported private alternatives; A retains its original-derived 1600-pixel lead.
   The separately owned combined import is running, not parent-accepted as integrated.
 
+### Behavior or Interface Changes
+
+- Replace Venue type with Event type in Past shows and classify displays by who organized the event.
+  Classify the 2016 Abbey Resort weekend as a Community Event. Leave the 2013 and 2017 Abbey
+  Resort entries and the 2014 Blackberry Farm entry open pending event-specific evidence.
+- Split Year and Date in Past shows, with a distinct palette color for each year.
+- Replace the Past shows photo with a Matchstick tip inviting visitors to open a show's page.
+- Fill missing member counts in Past shows from the public layout credits, counting each
+  builder once and including exhibit-only contributors.
+- Use Wisconsin, Ohio, and Nebraska as Past shows region labels, with Council Bluffs grouped
+  under Nebraska. Add state abbreviations to out-of-state entries in the Village column.
+- Give recurring events consistent names in Past shows, including Cantigny Christmas Show.
+  Keep library branch names and use the Village column for municipality details.
+
 ### Fixes and Maintenance
 
+- Widen the Village column in Past shows so Schaumburg fits on one line.
+- Credit Kevin K. as the photographer of the five reviewed ErasureMode show albums in the media
+  catalog. Index the 35 supplied Brickshelf folders, record the separate KidsFest album lead, and
+  correct the local Shedd Aquarium photo context.
 - Point the visual survey's Barrington yard link at the canonical WebP.
 - Document the verified Codex workflow for read-only Discord access through Hermes on Aella.
 - Download and verify 32 Downers Grove show photographs from Discord for the private local archive.

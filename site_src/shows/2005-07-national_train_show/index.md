@@ -30,6 +30,7 @@ Cinergy Center
 
 ## External links
 
+- [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=135779)
 - [Event information from the host](https://news.lugnet.com/events/?n=1480)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->

@@ -68,4 +68,5 @@ Barrington
 
 ## External links
 
+- [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=343109)
 - [Library organizer's recap](https://nerdgirltalking.wordpress.com/2008/07/20/legos-galore/)

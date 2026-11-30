@@ -21,8 +21,8 @@ and per-image review notes there. Use the public catalogs for what visitors can 
 
 ## Show photo coverage
 
-The site catalog lists **350 show photographs across 42 shows**. Of 135 completed public shows,
-**93 have no photograph in the show-media catalog**. Some have a venue image, display diagram,
+The site catalog lists **350 show photographs across 42 shows**. Of 146 completed public shows,
+**104 have no photograph in the show-media catalog**. Some have a venue image, display diagram,
 video, or external album. Downers Grove November 2026 has five Discord archive photographs.
 Arlington Heights December 2025 and Wheaton April 2026 each gained one archive photo also shared
 on the club's Instagram account. [shows.yml](../data/shows.yml),
@@ -80,6 +80,19 @@ models are part of the club's display before using a photograph to represent the
 Prior reviews record specific exclusions for Brick Days 2024 and Villa Park 2025. Seek new
 evidence or a different frame for those shows. Downers Grove September 2023 still needs a photo
 from that occurrence. [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
+
+## Brickshelf show archive
+
+Kevin K.'s ErasureMode collection supplies 172 show photos from five 2011 events. The local
+reviews identify 472 additional views, mainly at Cantigny, Brickworld, and both Geneva shows.
+The 149-page Brickshelf mirror also documents earlier shows in the ErasureMode, PepaQuin, and
+Kenn collections. The show catalog now links to those albums alongside the existing media.
+
+Event descriptions, contemporary announcements, and the dates captured by the camera establish
+the recovered show dates. The 2007 Cantigny and 2008 Geneva and Glen Ellyn albums have dated
+photographs from both show days. The March 2005 La Grange and March 2010 Brickworld Indy folders
+remain leads. La Grange's public dates and the club's display at Brickworld Indy still need
+confirmation. [Show catalog](../data/shows.yml), [Hosted photos](../data/show_media.yml).
 
 ## Add a photo to the site
 

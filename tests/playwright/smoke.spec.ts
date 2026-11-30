@@ -155,6 +155,14 @@ test("visitors can find a show, its history, and booking details", async ({ page
   await expect(archive).toBeVisible();
   expect(await archive.locator("tbody tr").count()).toBeGreaterThan(1);
 
+  const yearHeader = archive.getByRole("columnheader", { name: "Year", exact: true });
+  await expect(yearHeader).toHaveAttribute("aria-sort", "descending");
+  await yearHeader.getByRole("button").click();
+  const years = (await archive.locator("tbody tr > :first-child").allTextContents()).map((year) =>
+    Number(year.slice(0, 4)),
+  );
+  expect(years).toEqual([...years].sort((a, b) => a - b));
+
   const dateButton = archive.getByRole("button", { name: "Date", exact: true });
   await dateButton.click();
   const dates = await archive

@@ -33,6 +33,7 @@ The library advertised about 200 feet of track.
 ## Show layout {#display-plan}
 
 The plan shows two running tracks crossing two bridges, with a separate display beside the circuit.
+It includes about 200 feet of main track.
 
 <!-- BEGIN GENERATED: show-layout -->
 

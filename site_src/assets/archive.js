@@ -31,7 +31,7 @@ if (archive) {
 
   archive.querySelectorAll("th[data-sort]").forEach((header, column) => {
     const button = document.createElement("button");
-    const numeric = ["date", "members", "track"].includes(header.dataset.sort);
+    const numeric = ["year", "date", "members", "track"].includes(header.dataset.sort);
     button.type = "button";
     button.textContent = header.textContent;
     header.replaceChildren(button);

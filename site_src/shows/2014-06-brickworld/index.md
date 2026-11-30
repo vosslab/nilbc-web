@@ -38,5 +38,6 @@ Schaumburg, IL, 60173
 
 ## External links
 
+- [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=545070)
 - [Watch on YouTube](https://www.youtube.com/watch?v=wIYXcj0pR0A)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304185114/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2014)

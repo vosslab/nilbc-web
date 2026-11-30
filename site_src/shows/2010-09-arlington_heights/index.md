@@ -28,6 +28,7 @@ breadcrumb_parent: shows/index.md
 
 ## External links
 
+- [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=445518)
 - [Arlington Heights Memorial Library](https://www.ahml.info/)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->

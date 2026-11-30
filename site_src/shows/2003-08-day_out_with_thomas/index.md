@@ -36,6 +36,7 @@ with Thomas weekends.
 
 ## External links
 
+- [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=53611)
 - [Club announcement](https://news.lugnet.com/announce/?n=2196)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->

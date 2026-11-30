@@ -30,6 +30,7 @@ Cantigny
 
 ## External links
 
+- [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=82977)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Event information from the host](https://news.lugnet.com/announce/?n=2538)
 

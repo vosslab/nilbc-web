@@ -69,4 +69,5 @@ Palatine, IL
 
 ## External links
 
+- [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=74869)
 - [Club announcement](https://news.lugnet.com/trains/org/niltc/?n=86)

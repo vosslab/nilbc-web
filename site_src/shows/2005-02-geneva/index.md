@@ -28,6 +28,7 @@ breadcrumb_parent: shows/index.md
 
 ## External links
 
+- [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=117021)
 - [Club announcement](https://news.lugnet.com/trains/?n=24035)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->

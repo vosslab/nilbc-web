@@ -1,0 +1,73 @@
+---
+breadcrumb_parent: shows/index.md
+---
+
+# Geneva History Center
+
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
+**April 21 - 22, 2007**
+
+Geneva, IL
+
+</div>
+<div class="show-intro__media">
+
+<!-- BEGIN GENERATED: show-calendar -->
+
+<div class="show-date-calendars">
+<section class="show-calendar" aria-labelledby="show-calendar-2007-04-geneva_history_center-2007-04">
+<h2 id="show-calendar-2007-04-geneva_history_center-2007-04">April 2007</h2>
+<div class="show-calendar__weekdays" aria-hidden="true">
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
+<div class="show-calendar__days">
+<time class="show-calendar__day" datetime="2007-04-01">1</time>
+<time class="show-calendar__day" datetime="2007-04-02">2</time>
+<time class="show-calendar__day" datetime="2007-04-03">3</time>
+<time class="show-calendar__day" datetime="2007-04-04">4</time>
+<time class="show-calendar__day" datetime="2007-04-05">5</time>
+<time class="show-calendar__day" datetime="2007-04-06">6</time>
+<time class="show-calendar__day" datetime="2007-04-07">7</time>
+<time class="show-calendar__day" datetime="2007-04-08">8</time>
+<time class="show-calendar__day" datetime="2007-04-09">9</time>
+<time class="show-calendar__day" datetime="2007-04-10">10</time>
+<time class="show-calendar__day" datetime="2007-04-11">11</time>
+<time class="show-calendar__day" datetime="2007-04-12">12</time>
+<time class="show-calendar__day" datetime="2007-04-13">13</time>
+<time class="show-calendar__day" datetime="2007-04-14">14</time>
+<time class="show-calendar__day" datetime="2007-04-15">15</time>
+<time class="show-calendar__day" datetime="2007-04-16">16</time>
+<time class="show-calendar__day" datetime="2007-04-17">17</time>
+<time class="show-calendar__day" datetime="2007-04-18">18</time>
+<time class="show-calendar__day" datetime="2007-04-19">19</time>
+<time class="show-calendar__day" datetime="2007-04-20">20</time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2007-04-21">21<span class="visually-hidden">: Geneva History Center</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2007-04-22">22<span class="visually-hidden">: Geneva History Center</span></time>
+<time class="show-calendar__day" datetime="2007-04-23">23</time>
+<time class="show-calendar__day" datetime="2007-04-24">24</time>
+<time class="show-calendar__day" datetime="2007-04-25">25</time>
+<time class="show-calendar__day" datetime="2007-04-26">26</time>
+<time class="show-calendar__day" datetime="2007-04-27">27</time>
+<time class="show-calendar__day" datetime="2007-04-28">28</time>
+<time class="show-calendar__day" datetime="2007-04-29">29</time>
+<time class="show-calendar__day" datetime="2007-04-30">30</time>
+</div>
+<p class="show-calendar__key">Circled dates are show days.</p>
+</section>
+</div>
+
+<!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+Club members recreated historic Geneva buildings for the show. Matt DeLanoy worked his model of
+the Fabyan Windmill into his Star Wars layout.
+
+## External links
+
+- [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=249047)
+- [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=249356)
+- [Matt DeLanoy's April 25, 2007 show report](https://news.lugnet.com/announce/moc/?n=3907)

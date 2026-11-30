@@ -79,4 +79,5 @@ seeing the exhibit.
 
 ## External links
 
+- [Brickshelf photo album by the club](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13007)
 - [Show announcement](https://news.lugnet.com/trains/org/niltc/?n=20)

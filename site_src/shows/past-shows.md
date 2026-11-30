@@ -5,18 +5,21 @@ title: Past shows
 # Past shows
 
 Find a past library show by town on the [library show map](library-map.md).
-Track lengths marked "main tracks" include bridges and leave out sidings and train yards.
+Library Shows and Club Shows are organized by NILBC with a host venue. At Conventions and
+Community Events, the club exhibits at an event organized by another group.
+Member counts come from show records or the people credited on the layout plan.
+Layout estimates cover the planned main tracks and bridges and leave out sidings and train yards.
+Other lengths come from show records. The &asymp; symbol marks an estimate.
 A dash means the detail is unknown.
 
-<figure markdown="1">
+<aside class="matchstick-note" markdown="1">
 
-[![An illuminated brick-built Eiffel Tower rises above model Paris streets and buildings.](../assets/images/shows/2016-06-brickworld/photos/paris_night.webp){ .editorial-photo width="900" height="600" loading="lazy" }](../assets/images/shows/2016-06-brickworld/photos/paris_night.webp)
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
-<figcaption markdown="1">
-[Paris at Brickworld 2016](2016-06-brickworld/index.md). Photo: Northern Illinois LEGO Train Club.
-</figcaption>
+**Matchstick**
+Ooh, Matchstick loves pictures! Pick a show name to see what happened and look for photos.
 
-</figure>
+</aside>
 
 Scroll the table sideways to see more columns.
 { .show-archive__scroll-hint }

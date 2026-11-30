@@ -25,6 +25,9 @@ Under our original name, we were a Recognized LEGO User Group in the former LEGO
 
 ## A shared history
 
+Tim Courtney announced the club's formation on August 2, 2001.
+[Original LUGNET announcement](https://news.lugnet.com/announce/?n=1200&t=i&v=a).
+
 In late summer 2001, a few builders from Illinois and Wisconsin met to plan a bigger display
 after one of them showed a small train layout locally. Five members brought a 17-by-22-foot
 layout to the [High Wheeler Show](../shows/2002-03-high_wheeler/index.md) at Harper College in

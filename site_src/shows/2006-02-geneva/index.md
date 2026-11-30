@@ -1,0 +1,70 @@
+---
+breadcrumb_parent: shows/index.md
+---
+
+# Geneva Public Library - James Street
+
+<div class="show-intro" markdown="1">
+<div class="show-intro__facts" markdown="1">
+
+**February 4 - 5, 2006**
+
+127 James St, Geneva, IL, 60134
+
+</div>
+<div class="show-intro__media">
+
+<!-- BEGIN GENERATED: show-calendar -->
+
+<div class="show-date-calendars">
+<section class="show-calendar" aria-labelledby="show-calendar-2006-02-geneva-2006-02">
+<h2 id="show-calendar-2006-02-geneva-2006-02">February 2006</h2>
+<div class="show-calendar__weekdays" aria-hidden="true">
+<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+</div>
+<div class="show-calendar__days">
+<span class="show-calendar__blank" aria-hidden="true"></span>
+<span class="show-calendar__blank" aria-hidden="true"></span>
+<span class="show-calendar__blank" aria-hidden="true"></span>
+<time class="show-calendar__day" datetime="2006-02-01">1</time>
+<time class="show-calendar__day" datetime="2006-02-02">2</time>
+<time class="show-calendar__day" datetime="2006-02-03">3</time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2006-02-04">4<span class="visually-hidden">: Geneva Public Library - James Street</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2006-02-05">5<span class="visually-hidden">: Geneva Public Library - James Street</span></time>
+<time class="show-calendar__day" datetime="2006-02-06">6</time>
+<time class="show-calendar__day" datetime="2006-02-07">7</time>
+<time class="show-calendar__day" datetime="2006-02-08">8</time>
+<time class="show-calendar__day" datetime="2006-02-09">9</time>
+<time class="show-calendar__day" datetime="2006-02-10">10</time>
+<time class="show-calendar__day" datetime="2006-02-11">11</time>
+<time class="show-calendar__day" datetime="2006-02-12">12</time>
+<time class="show-calendar__day" datetime="2006-02-13">13</time>
+<time class="show-calendar__day" datetime="2006-02-14">14</time>
+<time class="show-calendar__day" datetime="2006-02-15">15</time>
+<time class="show-calendar__day" datetime="2006-02-16">16</time>
+<time class="show-calendar__day" datetime="2006-02-17">17</time>
+<time class="show-calendar__day" datetime="2006-02-18">18</time>
+<time class="show-calendar__day" datetime="2006-02-19">19</time>
+<time class="show-calendar__day" datetime="2006-02-20">20</time>
+<time class="show-calendar__day" datetime="2006-02-21">21</time>
+<time class="show-calendar__day" datetime="2006-02-22">22</time>
+<time class="show-calendar__day" datetime="2006-02-23">23</time>
+<time class="show-calendar__day" datetime="2006-02-24">24</time>
+<time class="show-calendar__day" datetime="2006-02-25">25</time>
+<time class="show-calendar__day" datetime="2006-02-26">26</time>
+<time class="show-calendar__day" datetime="2006-02-27">27</time>
+<time class="show-calendar__day" datetime="2006-02-28">28</time>
+</div>
+<p class="show-calendar__key">Circled dates are show days.</p>
+</section>
+</div>
+
+<!-- END GENERATED: show-calendar -->
+
+</div>
+</div>
+
+## External links
+
+- [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=166949)
+- [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=166972)

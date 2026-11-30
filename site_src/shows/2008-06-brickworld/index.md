@@ -67,4 +67,7 @@ Wheeling, IL
 
 ## External links
 
+- [Brickshelf photo album, part 1 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=349915)
+- [Brickshelf photo album, part 2 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=349916)
+- [Brickshelf photo album, part 3 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=349917)
 - [Event information from the host](https://news.lugnet.com/announce/?n=3752)

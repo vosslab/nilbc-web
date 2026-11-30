@@ -28,5 +28,6 @@ Chicago, IL
 
 ## External links
 
+- [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=450412)
 - [Watch on YouTube](https://www.youtube.com/watch?v=T1rvCq7bTaU)
 - [LEGO KidsFest tour announcement](https://www.lego.brandls.info/ebooks/brickjournal11online.pdf)

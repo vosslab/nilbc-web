@@ -1,4 +1,5 @@
 from datetime import date
+from pathlib import Path
 import re
 from types import SimpleNamespace
 
@@ -138,7 +139,7 @@ def test_disjoint_show_weekends_keep_one_show_and_mark_only_public_days(monkeypa
 	assert 'show-calendar__day--show" datetime="2003-08-24"' in calendar
 
 	monkeypatch.setattr(shows, "_today", lambda: date(2003, 8, 25))
-	assert "2003, Aug 15-17 and 23-24" in shows._archive_html([show])
+	assert '<time datetime="2003-08-15">Aug 15-17 and 23-24</time>' in shows._archive_html([show])
 
 
 def test_individual_show_calendar_marks_only_exact_disjoint_days_across_months() -> None:
@@ -161,33 +162,55 @@ def test_individual_show_calendar_marks_only_exact_disjoint_days_across_months()
 	assert highlighted == {"2026-08-30", "2026-08-31", "2026-09-05", "2026-09-06", "2026-09-07"}
 
 
-def test_archive_keeps_distinct_venue_and_recorded_statistics_with_the_show(monkeypatch: object) -> None:
+def test_archive_uses_the_listed_name_and_recorded_statistics(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
 	planned_show = make_show(
-		"planned-show", "Planned show", "library", {"name": "Library", "city": "Exampleville"},
+		"planned-show", "Planned show", "library",
+		{"name": "Library", "city": "Exampleville", "state": "IL", "type": "library"},
 		date(2018, 11, 30), date(2018, 12, 2),
-		{"planned_main_track_feet": 170},
+		{"archive_name": "Annual Show", "planned_main_track_feet": 170, "track_feet": 180},
 	)
 	reported_show = make_show(
-		"reported-show", "Reported show", "library", {"name": "Library", "city": "Exampleville"},
-		date(2018, 11, 30), date(2018, 12, 2),
+		"reported-show", "Library - West Branch", "library",
 		{
-			"track_feet": 180, "track_feet_approximate": True,
-			"planned_main_track_feet": 170,
+			"name": "Library - West Branch", "city": "Council Bluffs", "state": "IA", "region": "Nebraska",
+			"type": "library",
 		},
+		date(2018, 11, 30), date(2018, 12, 2),
+		{"track_feet": 185, "event_type": "Community Event"},
 	)
 
 	archive = shows._archive_html([planned_show, reported_show])
 
-	assert '<time datetime="2018-11-30">2018, Nov 30\N{EN DASH}Dec 02</time>' in archive
-	assert '<span class="show-archive__venue">Library</span>' in archive
+	assert '<th scope="col" data-sort="year" aria-sort="descending">Year</th>' in archive
+	assert '<time datetime="2018-11-30">Nov 30\N{EN DASH}Dec 02</time>' in archive
+	assert '<th scope="row"><a href="../planned-show/">Annual Show</a></th>' in archive
+	assert '<th scope="row"><a href="../reported-show/">Library - West Branch</a></th>' in archive
 	assert "<td>Exampleville</td>" in archive
-	assert "Track length (ft)" in archive
-	assert '<td data-sort-value="170">About 170 (main tracks)</td>' in archive
-	assert '<td data-sort-value="180">About 180</td>' in archive
-	reported_row = archive.partition("Reported show")[2].partition("</tr>")[0]
-	assert "About 180" in reported_row
-	assert "170" not in reported_row
+	assert "<td>Council Bluffs, IA</td><td>Nebraska</td><td>Community Event</td>" in archive
+	assert "Event type" in archive
+	assert "Track length" in archive
+	planned_row = archive.partition("Annual Show")[2].partition("</tr>")[0]
+	assert '<td data-sort-value="170">&asymp;170&nbsp;ft</td>' in planned_row
+	assert '<td data-sort-value="185">185&nbsp;ft</td>' in archive
+
+
+def test_archive_counts_unique_layout_credits_including_exhibit_only_builders(
+	tmp_path: Path, monkeypatch: object,
+) -> None:
+	monkeypatch.setattr(shows, "LAYOUTS", tmp_path)
+	(tmp_path / "layout-show.yml").write_text(
+		"title: Layout show\ndescription: A public plan\nrevision: A\n"
+		"tables: [[0, 0, 64, 64]]\nroutes: []\n"
+		"displays: [{member: alex, areas: [[0, 0, 64, 64]]}]\n"
+		"labels: [Alex]\n"
+		"exhibitors: [{first_name: Alex, exhibit: Castle}, {first_name: Sam, exhibit: Space}]\n",
+		encoding="utf-8",
+	)
+	show_day = date(2024, 4, 20)
+	show = make_show("layout-show", "Layout show", "library", {"type": "library"}, show_day, show_day, {})
+
+	assert "<td>Library Show</td><td>2</td>" in shows._archive_row(show)
 
 
 def test_member_only_show_has_explicit_access_and_stays_out_of_next_public_show(monkeypatch: object) -> None:

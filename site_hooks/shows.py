@@ -8,6 +8,7 @@ from datetime import datetime, date, timedelta
 from html import escape
 from pathlib import Path
 import re
+import sys
 from zoneinfo import ZoneInfo
 
 import yaml
@@ -16,10 +17,27 @@ from mkdocs.structure.files import File, Files
 from mkdocs.structure.pages import Page
 
 ROOT = Path(__file__).resolve().parent.parent
+if __package__ != "site_hooks":
+	# MkDocs temporarily adds only the hook directory during CLI loading.
+	sys.path.insert(0, str(ROOT))
+from show_layouts.model import load_layout
+
 CATALOG_PATH = ROOT / "data" / "shows.yml"
+LAYOUTS = ROOT / "data" / "show_layouts"
 LOCATIONS = ROOT / "data" / "locations"
 VENUE_LOCATIONS_PATH = LOCATIONS / "venue_locations.yml"
 CHICAGO = ZoneInfo("America/Chicago")
+EVENT_TYPES = ("Library Show", "Club Show", "Convention", "Community Event")
+ARCHIVE_FIRST_YEAR = 2002
+# Alternate hue families and fill grades from docs/COLOR_PALETTE.md.
+ARCHIVE_YEAR_COLORS = (
+	"#cce6ff", "#ffd080", "#bfe3bf", "#efd1fa", "#80ffe5", "#e3bfbf", "#ccd9ff",
+	"#ffff80", "#bfe3e3", "#ffccee", "#bfff80", "#c0d5e2", "#ffcce6", "#ffae80",
+	"#bfd1e3", "#ffeccc", "#80ff80", "#d8c3e0", "#ccfff5", "#ff8080", "#bfc8e3",
+	"#ffffcc", "#80feff", "#e3bfd7", "#e6ffcc", "#84cdfa", "#e3bfd1", "#ffdfcc",
+	"#80c0ff", "#e3d6bf", "#ccffcc", "#d78df2", "#bfe3dc", "#ffcccc", "#809fff",
+	"#e3e3bf", "#ccffff", "#ff80d4", "#d1e3bf", "#ceebfd", "#ff80bf", "#e3ccbf",
+)
 
 
 @dataclass(frozen=True)
@@ -47,6 +65,14 @@ class Show:
 	def has_exact_dates(self) -> bool:
 		"""Return whether the catalog specifies individual show days."""
 		return "month" not in self.data
+
+	@property
+	def event_type(self) -> str | None:
+		"""Resolve an event's classification using the catalog's venue defaults."""
+		default = self.venue.get("default_event_type")
+		if default is None and self.venue.get("type") == "library":
+			default = "Library Show"
+		return self.data.get("event_type", default)
 
 	def is_past(self, today: date) -> bool:
 		"""Identify dated shows whose last day has passed."""
@@ -85,9 +111,10 @@ def catalog() -> list[Show]:
 		if visitor_access not in {"public", "members_only"}:
 			raise ValueError(f"{show_id}: visitor_access must be `public` or `members_only`")
 		name = event.get("name") or venues[venue_id].get("name", show_id)
-		shows.append(
-			Show(show_id, name, venue_id, venues[venue_id], date_ranges, event)
-		)
+		show = Show(show_id, name, venue_id, venues[venue_id], date_ranges, event)
+		if show.event_type is not None and show.event_type not in EVENT_TYPES:
+			raise ValueError(f"{show_id}: unknown event type {show.event_type!r}")
+		shows.append(show)
 	return sorted(shows, key=lambda show: (show.start, show.id), reverse=True)
 
 
@@ -165,12 +192,12 @@ def _label(show: Show) -> str:
 
 
 def _ranges_label(
-	date_ranges: tuple[tuple[date, date], ...], date_format: str, *, year_first: bool = False,
+	date_ranges: tuple[tuple[date, date], ...], date_format: str, *, include_year: bool = True,
 ) -> str:
 	"""Format one or more public date ranges."""
 	first_year = date_ranges[0][0].year
 	if date_ranges[-1][1].year != first_year:
-		full_date = f"%Y, {date_format}" if year_first else f"{date_format}, %Y"
+		full_date = f"{date_format}, %Y" if include_year else date_format
 		return " and ".join(
 			start.strftime(full_date) if start == end
 			else f"{start.strftime(full_date)}-{end.strftime(full_date)}"
@@ -189,7 +216,7 @@ def _ranges_label(
 			labels.append(f"{start_label}-{end.strftime(date_format)}")
 		previous_start = start
 	label = " and ".join(labels)
-	return f"{first_year}, {label}" if year_first else f"{label}, {first_year}"
+	return f"{label}, {first_year}" if include_year else label
 
 
 def _venue_line(show: Show, include_name: bool = True) -> str:
@@ -201,8 +228,8 @@ def _venue_line(show: Show, include_name: bool = True) -> str:
 	return place or name
 
 
-def _link(show: Show, prefix: str = "") -> str:
-	return f"<a href=\"{escape(prefix + show.id)}/\">{escape(show.name)}</a>"
+def _link(show: Show, prefix: str = "", *, label: str | None = None) -> str:
+	return f"<a href=\"{escape(prefix + show.id)}/\">{escape(label or show.name)}</a>"
 
 
 def is_public(show: Show) -> bool:
@@ -475,15 +502,15 @@ def _show_card(show: Show, locations: dict[str, dict]) -> str:
 def _archive_html(shows: list[Show]) -> str:
 	"""Render the complete past-show table with a keyboard-scrollable container."""
 	headings = (
-		("date", "Date"), ("name", "Show"), ("village", "Village"),
-		("region", "Region"), ("type", "Venue type"),
-		("members", "Members with a display"), ("track", "Track length (ft)"), ("layout", "Track layout"),
+		("year", "Year"), ("date", "Date"), ("name", "Show"), ("village", "Village"),
+		("region", "Region"), ("type", "Event type"),
+		("members", "Members with a display"), ("track", "Track length"), ("layout", "Track layout"),
 	)
 	today = _today()
 	rows = [_archive_row(show) for show in shows if show.is_past(today)]
 	headers = []
 	for key, label in headings:
-		order = ' aria-sort="descending"' if key == "date" else ""
+		order = ' aria-sort="descending"' if key == "year" else ""
 		headers.append(f'<th scope="col" data-sort="{key}"{order}>{label}</th>')
 	html = (
 		'<div class="show-table-wrap" tabindex="0" role="region" aria-labelledby="show-archive-caption">'
@@ -496,50 +523,57 @@ def _archive_html(shows: list[Show]) -> str:
 
 
 def _archive_date_label(show: Show) -> str:
-	"""Use year-first dates and retain the full public date range."""
+	"""Format the months and days for the archive's Date column."""
 	if len(show.date_ranges) > 1:
-		return _ranges_label(show.date_ranges, "%b %-d", year_first=True)
-	label = show.start.strftime("%Y, %b %d")
+		return _ranges_label(show.date_ranges, "%b %-d", include_year=False)
+	label = show.start.strftime("%b %d")
 	if show.start == show.end:
 		return label
-	if show.start.year != show.end.year:
-		end_format = "%Y, %b %d"
-	elif show.start.month != show.end.month:
-		end_format = "%b %d"
-	else:
-		end_format = "%d"
+	same_month = (show.start.year, show.start.month) == (show.end.year, show.end.month)
+	end_format = "%d" if same_month else "%b %d"
 	label += "\N{EN DASH}" + show.end.strftime(end_format)
 	return label
 
 
+def _archive_member_count(show: Show) -> int | None:
+	"""Use the recorded headcount or count unique public display credits."""
+	recorded = show.data.get("members_exhibiting")
+	if recorded is not None:
+		return recorded
+	path = LAYOUTS / f"{show.id}.yml"
+	if not path.is_file():
+		return None
+	layout = load_layout(path)
+	return len({credit.first_name for credit in (*layout.labels, *layout.exhibitors)}) or None
+
+
 def _archive_row(show: Show) -> str:
-	"""List distinct venue names beneath the title and use the catalog municipality."""
-	venue_name = show.venue.get("name", "")
-	venue = ""
-	if venue_name and venue_name.casefold() != show.name.casefold():
-		venue = f'<span class="show-archive__venue">{escape(venue_name)}</span>'
-	venue_type = show.venue.get("type")
-	cells = (
-		show.venue.get("city"), show.venue.get("region"),
-		venue_type.capitalize() if venue_type else None, show.data.get("members_exhibiting"),
-	)
-	track = show.data.get("track_feet")
+	"""Render the archive label and catalog municipality for one show."""
+	archive_name = show.data.get("archive_name")
+	village = show.venue.get("city")
+	state = show.venue.get("state")
+	if village and state and state != "IL":
+		village = f"{village}, {state}"
+	cells = (village, show.venue.get("region"), show.event_type, _archive_member_count(show))
 	planned_track = show.data.get("planned_main_track_feet")
-	if track is not None and show.data.get("track_feet_approximate"):
+	track = planned_track if planned_track is not None else show.data.get("track_feet")
+	if track is not None:
 		track_value = escape(str(track))
-		track_cell = f'<td data-sort-value="{track_value}">About {track_value}</td>'
-	elif track is not None:
-		track_cell = _archive_cell(track)
-	elif planned_track is not None:
-		track_value = escape(str(planned_track))
-		track_cell = f'<td data-sort-value="{track_value}">About {track_value} (main tracks)</td>'
+		approximate = planned_track is not None or show.data.get("track_feet_approximate")
+		prefix = "&asymp;" if approximate else ""
+		track_cell = f'<td data-sort-value="{track_value}">{prefix}{track_value}&nbsp;ft</td>'
 	else:
 		track_cell = _archive_cell(track)
+	year = show.start.year
+	year_label = str(year) if year == show.end.year else f"{year}\N{EN DASH}{show.end.year}"
+	year_color = ARCHIVE_YEAR_COLORS[(year - ARCHIVE_FIRST_YEAR) % len(ARCHIVE_YEAR_COLORS)]
 	date_key = show.start.strftime("%Y%m%d")
 	row = (
-		f'<tr><td data-sort-value="{date_key}"><time datetime="{show.start.isoformat()}">'
+		f'<tr><td class="show-archive__year" data-sort-value="{year}" '
+		f'style="--archive-year-color: {year_color}">{year_label}</td>'
+		f'<td data-sort-value="{date_key}"><time datetime="{show.start.isoformat()}">'
 		f"{escape(_archive_date_label(show))}</time></td>"
-		f'<th scope="row" data-sort-value="{escape(show.name)}">{_link(show, "../")}{venue}</th>'
+		f'<th scope="row">{_link(show, "../", label=archive_name)}</th>'
 		f"{''.join(_archive_cell(value) for value in cells)}{track_cell}"
 		f"{_archive_cell(show.data.get('layout_style'))}</tr>"
 	)

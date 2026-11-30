@@ -74,6 +74,7 @@ Westin North Shore Hotel, Wheeling, IL
 
 ## External links
 
+- [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=435661)
 - [Watch on YouTube](https://www.youtube.com/watch?v=2EGj0zPVENI)
 - [Matt De Lanoy's Planet Express headquarters on Flickr](https://www.flickr.com/photos/pepa_quin/4729801909/)
 - [Planet Express photo album by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/albums/72157624347519408/)

@@ -28,6 +28,8 @@ breadcrumb_parent: shows/index.md
 
 ## External links
 
+- [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=463462)
+
 <!-- BEGIN GENERATED: venue-photo-credit -->
 
 ### Photo credit

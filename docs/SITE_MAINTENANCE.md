@@ -59,8 +59,11 @@ dates for conventions.
 
 Start by finding an event with a similar venue and length. Add or update the venue under
 `venues:` before referring to it from `events:`. A venue normally includes its public name, city,
-state, type, region, and verified public website or address when available. Use the existing
-region labels, such as Northwest Suburbs, North Suburbs, and Lake County.
+state, type, region, and verified public website or address when available. Use City of Chicago
+for Chicago venues. Use Wisconsin, Indiana, Ohio, and Nebraska for shows in those regions.
+Group Council Bluffs with Nebraska and record its state as `IA`. For other Illinois venues,
+use the existing region labels. Past shows adds the state abbreviation to the Village column
+for venues outside Illinois.
 
 Create or edit `site_src/shows/<event-id>/index.md` for that event's public page. Use another show
 page as a starting point and tailor its headings, photos, practical details, and story to the show.
@@ -115,13 +118,32 @@ entry has no calendar. The homepage treats a show as current through its final d
 America/Chicago. For members-only events, set
 `visitor_access: members_only` and use `visitor_access_note` for eligibility and ticket details.
 
-Add `name` only when the event needs a title different from its venue. Use `notes` for a short
-visitor-facing detail and a link to the source for any statistics. Add `members_exhibiting`,
+Add `name` only when the event needs a title different from its venue. Use `archive_name` when
+Past shows needs a shorter name or a shared name for a recurring event. Keep library branch
+qualifiers in the show name. The Village column uses the municipality in the venue record.
+
+Past shows uses these values for Event type:
+
+- **Library Show** for a club display organized with a public library.
+- **Club Show** for a standalone club display organized with another host venue.
+- **Convention** for a LEGO, model railroad, or other hobby show run by another group.
+- **Community Event** for a festival, fundraiser, or other outside event featuring a club display.
+
+Library venues default to `Library Show`. Set `default_event_type` on a venue when its cataloged
+shows share a recurring format. Set `event_type` on an individual event to classify it or override
+the venue default. Leave the event type unset when the organizer or program is unclear.
+
+Use `notes` for a short visitor-facing detail and a link to the source for any statistics.
+Add `members_exhibiting`,
 `track_feet` (the total installed track length in feet), and `layout_style` when a club record,
 host report, or first-hand coverage documents them. Add `track_feet_approximate: true` for an
 estimate from the source. Past shows displays a dash for unrecorded statistics. Use `host_url`
 for one event page, or `host_links` with `label` and `url` for separate
 listings by day. Use `photos_url` and legacy `pictures` to link to public albums.
+
+When `members_exhibiting` is absent, Past shows counts distinct names from the public layout's
+`labels` and `exhibitors`. Add or correct names in the layout so the show page and archive use
+the same credits.
 
 Use `layout_style` for the track arrangement. The usual layout is `Double-track rectangular loop`.
 Use `Linear with end loops` for a Wheaton-style linear exhibit, `Loop with a linear extension` for
@@ -132,11 +154,12 @@ club recollection. Put scenery, yards, and room details in the individually auth
 Use `planned_main_track_feet` only for an estimate from a selected, source-reviewed Roger drawing
 with a reliable scale. It describes the plan, not a measured installed arrangement.
 Roger adds his route directly to that drawing, so derive the full route there rather than from the
-member request form. Measure each distinct main-route centerline at the drawing's labeled scale.
-Treat a standard quarter-turn as two 40-inch legs, count each continuous bridge span once per
+member request form. Measure each distinct main-route centerline at the drawing's labeled scale
+or use the running-track centerlines in its reviewed layout YAML. For manual drawing estimates,
+treat a standard quarter-turn as two 40-inch legs. Count each continuous bridge span once per
 running track, leave out yards and sidings beyond the main route, and round the result to 10 feet.
-Keep the measurement evidence with the private drawings. A reported `track_feet` total takes
-precedence whenever both values exist.
+Keep any private measurement evidence with the drawings. Past shows displays the plan estimate
+when available and uses the reported `track_feet` otherwise.
 
 The [show gallery](../site_src/shows/gallery.md) uses the show and media catalogs. To feature an
 external album, add `gallery: true`, a `title`, and a `credit` to its `pictures` entry in

@@ -32,6 +32,7 @@ venues:
     website: https://www.schaumburgconventioncenter.com/
     type: convention
     region: Northwest Suburbs
+    default_event_type: Convention
   joliet_public_library:
     name: Joliet Public Library - Ottawa Street Branch
     address: 150 N. Ottawa St.
@@ -76,6 +77,7 @@ venues:
     website: https://mortonarb.org/
     type: garden
     region: DuPage County
+    default_event_type: Club Show
   poplar_creek_public_library:
     name: Poplar Creek Public Library
     address: ''
@@ -135,6 +137,7 @@ venues:
     website: https://nicholasconservatory.com/admission
     type: garden
     region: Rockford
+    default_event_type: Club Show
   downers_grove_public_library:
     name: Downers Grove Public Library
     address: ''
@@ -269,7 +272,7 @@ venues:
     state: WI
     postal_code: ''
     type: resort
-    region: Southeast Wisconsin
+    region: Wisconsin
   cantigny:
     name: Cantigny
     address: 1S151 Winfield Road
@@ -279,6 +282,7 @@ venues:
     website: https://cantigny.org/plan-your-visit/location/
     type: park
     region: DuPage County
+    default_event_type: Club Show
   addison_public_library:
     name: Addison Public Library
     address: ''
@@ -303,6 +307,7 @@ venues:
     postal_code: ''
     type: museum
     region: Kane County
+    default_event_type: Club Show
   dupage_county_historical_museum:
     name: DuPage County Historical Museum
     address: ''
@@ -311,12 +316,14 @@ venues:
     postal_code: '60187'
     type: museum
     region: DuPage County
+    default_event_type: Club Show
   southland_model_train_show:
     name: Southland Model Train Show
     address: 10601 S Central Avenue
     city: Oak Lawn
     state: IL
     postal_code: '60453'
+    default_event_type: Convention
   itasca_community_library:
     name: Itasca Community Library
     address: ''
@@ -420,6 +427,7 @@ venues:
     state: IL
     type: college
     region: Northwest Suburbs
+    default_event_type: Convention
   pheasant_run_resort:
     name: Pheasant Run Resort
     city: St. Charles
@@ -443,6 +451,7 @@ venues:
     state: IL
     type: school
     region: Near West Suburbs
+    default_event_type: Convention
   cinergy_center:
     name: Cinergy Center
     address: 525 Elm Street
@@ -450,19 +459,21 @@ venues:
     state: OH
     postal_code: '45202'
     type: convention
-    region: Cincinnati, OH
+    region: Ohio
   westin_north_shore_hotel:
     name: Westin North Shore Hotel
     city: Wheeling
     state: IL
     type: hotel
     region: North Suburbs
+    default_event_type: Convention
   mid_america_center:
     name: Mid-America Center
     city: Council Bluffs
     state: IA
     type: convention
-    region: Council Bluffs, IA
+    region: Nebraska
+    default_event_type: Convention
   schaumburg_location_pending:
     name: Schaumburg, IL
     city: Schaumburg
@@ -475,6 +486,23 @@ venues:
     name: Tinley Park, IL
     city: Tinley Park
     state: IL
+  johnsburg_public_library:
+    name: Johnsburg Public Library
+    city: Johnsburg
+    state: IL
+    type: library
+    region: McHenry County
+    website: https://johnsburglibrary.org/
+  cobo_center:
+    name: Cobo Center
+    city: Detroit
+    state: MI
+    type: convention
+  arlington_heights:
+    name: Arlington Heights
+    city: Arlington Heights
+    state: IL
+    region: Northwest Suburbs
 events:
 - id: 2028-11-tinley_park
   venue: tinley_park_public_library
@@ -485,6 +513,7 @@ events:
   end_date: '2028-08-13'
 - id: 2028-06-brickworld
   name: Brickworld - Chicago
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2028-06-17'
   end_date: '2028-06-18'
@@ -524,6 +553,7 @@ events:
   end_date: '2027-09-12'
 - id: 2027-06-brickworld
   name: Brickworld - Chicago
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2027-06-19'
   end_date: '2027-06-20'
@@ -590,6 +620,8 @@ events:
   venue: ela_area_public_library
   start_date: '2026-09-12'
   end_date: '2026-09-13'
+  planned_main_track_feet: 170
+  layout_style: Double-track rectangular loop
 - id: 2026-08-mount_prospect
   venue: mount_prospect_public_library
   start_date: '2026-08-15'
@@ -598,6 +630,7 @@ events:
   layout_style: Double-track rectangular loop
 - id: 2026-06-brickworld
   name: Brickworld - Chicago
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2026-06-20'
   end_date: '2026-06-21'
@@ -632,9 +665,12 @@ events:
   planned_main_track_feet: 300
   layout_style: Loop with a linear extension
 - id: 2026-02-schaumburg
+  archive_name: Schaumburg Township District Library - Central Library
   venue: schaumburg_public_library_central
   start_date: '2026-02-07'
   end_date: '2026-02-08'
+  planned_main_track_feet: 200
+  layout_style: Double-track rectangular loop
   track_feet: 200
   track_feet_approximate: true
   notes: '[Library winter program guide](https://issuu.com/schaumburglibrary/docs/winter_guide_2025)'
@@ -642,6 +678,8 @@ events:
   venue: morton_arboretum
   start_date: '2026-01-24'
   end_date: '2026-01-25'
+  planned_main_track_feet: 170
+  layout_style: Outer loop with a shorter inner loop
 - id: 2025-12-arlington_heights
   venue: ahml
   start_date: '2025-12-13'
@@ -668,6 +706,7 @@ events:
   layout_style: Double-track rectangular loop
 - id: 2025-06-brickworld
   name: Brickworld - Chicago
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2025-06-14'
   end_date: '2025-06-15'
@@ -683,6 +722,8 @@ events:
   venue: villa_park_public_library
   start_date: '2025-04-26'
   end_date: '2025-04-27'
+  planned_main_track_feet: 150
+  layout_style: Double-track rectangular loop
 - id: 2025-04-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
@@ -692,6 +733,8 @@ events:
   venue: st_charles_public_library
   start_date: '2025-03-22'
   end_date: '2025-03-23'
+  planned_main_track_feet: 160
+  layout_style: Double-track rectangular loop
 - id: 2025-01-morton_arboretum
   venue: morton_arboretum
   start_date: '2025-01-25'
@@ -722,6 +765,7 @@ events:
   layout_style: Double-track rectangular loop
 - id: 2024-06-brickworld
   name: Brickworld - Chicago
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2024-06-15'
   end_date: '2024-06-16'
@@ -782,11 +826,13 @@ events:
   end_date: '2023-09-10'
 - id: 2023-06-brickworld
   name: Brickworld - Chicago
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2023-06-17'
   end_date: '2023-06-18'
 - id: 2023-04-brick_days
   name: Nebraska Brick Days
+  archive_name: Brick Days Omaha
   venue: mid_america_center
   start_date: '2023-04-22'
   end_date: '2023-04-23'
@@ -808,6 +854,7 @@ events:
   end_date: '2023-01-15'
 - id: 2022-12-cantigny
   name: 20th Annual LEGO Christmas Show - Cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2022-12-10'
   end_date: '2022-12-11'
@@ -823,6 +870,7 @@ events:
   layout_style: Dual loops
 - id: 2022-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2022-06-18'
   end_date: '2022-06-19'
@@ -844,6 +892,7 @@ events:
   end_date: '2022-02-20'
 - id: 2021-12-cantigny
   name: 19th Annual LEGO Christmas Show - Cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2021-12-04'
   end_date: '2021-12-05'
@@ -853,6 +902,7 @@ events:
   end_date: '2021-10-10'
 - id: 2021-07-brick_days
   name: Nebraska Brick Days
+  archive_name: Brick Days Omaha
   venue: mid_america_center
   start_date: '2021-07-24'
   end_date: '2021-07-25'
@@ -862,6 +912,7 @@ events:
   end_date: '2020-02-16'
 - id: 2019-12-cantigny
   name: 18th Annual LEGO Christmas Show - Cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2019-12-14'
   end_date: '2019-12-15'
@@ -872,12 +923,14 @@ events:
     credit: Cale Leiphart
     gallery: true
 - id: 2019-09-schaumburg
+  archive_name: Schaumburg Township District Library - Central Library
   venue: schaumburg_public_library_central
   start_date: '2019-09-21'
   end_date: '2019-09-22'
   host_url: https://www.dailyherald.com/20190910/submitted-content/library-invites-all-ages-to-lego-train-show-exhibit/
 - id: 2019-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2019-06-15'
   end_date: '2019-06-16'
@@ -901,6 +954,7 @@ events:
   - url: https://www.facebook.com/media/set/?set=a.2248764421855052&type=1&l=b18c68e7b7
 - id: 2018-12-cantigny
   name: 17th Annual LEGO Christmas Show - Cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2018-12-08'
   end_date: '2018-12-09'
@@ -932,6 +986,7 @@ events:
     title: Archived photo album on Pirzyk.org
 - id: 2018-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2018-06-16'
   end_date: '2018-06-17'
@@ -958,13 +1013,17 @@ events:
   start_date: '2018-03-10'
   end_date: '2018-03-11'
 - id: 2018-02-choral_fundraiser
+  archive_name: Chicago Choral Artists Fundraiser
   venue: chicago_choral_artists_fundraiser_show_oak_park_il
+  event_type: Community Event
   start_date: '2018-02-17'
   end_date: '2018-02-18'
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.1762340673830765&type=1&l=6bd2bb6bd3
 - id: 2017-12-warrenville_lego_christmas
+  archive_name: LEGO Christmas Show
   venue: 16th_annual_lego_christmas_show_warrenville_il
+  event_type: Club Show
   start_date: '2017-12-09'
   end_date: '2017-12-10'
   pictures:
@@ -977,6 +1036,7 @@ events:
   end_date: '2017-10-08'
 - id: 2017-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2017-06-17'
   end_date: '2017-06-18'
@@ -1003,6 +1063,7 @@ events:
   start_date: '2017-02-04'
   end_date: '2017-02-05'
 - id: 2016-12-cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2016-12-10'
   end_date: '2016-12-11'
@@ -1018,6 +1079,7 @@ events:
     title: Archived photo album on Pirzyk.org
 - id: 2016-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2016-06-18'
   end_date: '2016-06-19'
@@ -1026,7 +1088,9 @@ events:
   - url: https://web.archive.org/web/20230324180423/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2016
     title: Archived photo album on Pirzyk.org
 - id: 2016-05-choral_fundraiser
+  archive_name: Chicago Choral Artists Fundraiser
   venue: chicago_choral_artists_fundraiser_river_forest
+  event_type: Community Event
   start_date: '2016-05-14'
   end_date: '2016-05-15'
   pictures:
@@ -1051,12 +1115,14 @@ events:
   - url: https://www.facebook.com/media/set/?set=a.10153619284983292.1073742009.626358291&type=3
 - id: 2016-02-abbey_resort
   venue: abbey_resort
+  event_type: Community Event
   start_date: '2016-02-13'
   end_date: '2016-02-14'
   pictures:
   - url: https://web.archive.org/web/20230324182716/https://www.pirzyk.org/zenphoto/index.php?album=lego/all-star-lego-show-2016
     title: Archived photo album on Pirzyk.org
 - id: 2015-12-cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2015-12-12'
   end_date: '2015-12-13'
@@ -1078,6 +1144,7 @@ events:
   - url: https://www.facebook.com/media/set/?set=a.10153383332393292.1073741990.626358291&type=3
 - id: 2015-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2015-06-20'
   end_date: '2015-06-21'
@@ -1106,6 +1173,7 @@ events:
   pictures:
   - url: https://www.facebook.com/media/set/?set=a.10152834074208292.1073741962.626358291&type=3
 - id: 2014-12-cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2014-12-13'
   end_date: '2014-12-14'
@@ -1123,12 +1191,16 @@ events:
   - url: https://www.facebook.com/media/set/?set=a.10152527495673292.1073741931.626358291&type=3
 - id: 2014-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2014-06-14'
   end_date: '2014-06-15'
   pictures:
   - url: https://web.archive.org/web/20240304185114/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2014
     title: Archived photo album on Pirzyk.org
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=545070
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
 - id: 2014-04-blackberry_farm
   venue: blackberry_farm
   start_date: '2014-04-26'
@@ -1149,6 +1221,7 @@ events:
   start_date: '2014-02-08'
   end_date: '2014-02-09'
 - id: 2013-12-cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2013-12-14'
   end_date: '2013-12-15'
@@ -1163,14 +1236,17 @@ events:
 - id: 2013-08-wizard_world
   name: Wizard World Chicago
   venue: donald_e_stephens_convention_center
+  event_type: Convention
   start_date: '2013-08-10'
   end_date: '2013-08-11'
 - id: 2013-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2013-06-15'
   end_date: '2013-06-16'
 - id: 2013-04-lombard
+  archive_name: Helen Plum Library
   venue: helen_plum_library_lombard
   start_date: '2013-04-27'
   end_date: '2013-04-28'
@@ -1187,6 +1263,7 @@ events:
   start_date: '2013-02-16'
   end_date: '2013-02-17'
 - id: 2012-12-cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2012-12-08'
   end_date: '2012-12-09'
@@ -1203,9 +1280,14 @@ events:
   end_date: '2012-09-16'
 - id: 2012-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: westin_north_shore_hotel
   start_date: '2012-06-16'
   end_date: '2012-06-17'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=530082
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
 - id: 2012-03-geneva_history_center
   venue: geneva_history_center
   start_date: '2012-03-17'
@@ -1215,6 +1297,7 @@ events:
   start_date: '2012-02-18'
   end_date: '2012-02-19'
 - id: 2011-12-cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2011-12-10'
   end_date: '2011-12-11'
@@ -1240,6 +1323,7 @@ events:
     gallery: true
 - id: 2011-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: westin_north_shore_hotel
   start_date: '2011-06-18'
   end_date: '2011-06-19'
@@ -1257,6 +1341,15 @@ events:
     title: Geneva History Center show album
     credit: ErasureMode
     gallery: true
+- id: 2011-04-johnsburg
+  members_exhibiting: 2
+  venue: johnsburg_public_library
+  start_date: '2011-04-16'
+  end_date: '2011-04-17'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=469689
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
 - id: 2011-03-geneva
   venue: geneva_public_library
   start_date: '2011-03-12'
@@ -1267,30 +1360,60 @@ events:
     credit: ErasureMode
     gallery: true
 - id: 2011-02-lombard
+  archive_name: Helen Plum Library
   venue: helen_plum_library_lombard
   start_date: '2011-02-26'
   end_date: '2011-02-27'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=463462
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
 - id: 2010-12-cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2010-12-11'
   end_date: '2010-12-12'
   layout_style: Dual loops
   notes: '[Daily Herald show coverage](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=454678
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
 - id: 2010-10-lego_kidsfest
   name: LEGO® Kidsfest - Chicago
+  archive_name: LEGO® Kidsfest
   venue: mccormick_place
+  event_type: Convention
   start_date: '2010-10-29'
   end_date: '2010-10-31'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=450412
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
 - id: 2010-10-st_charles_scarecrow_fest
   venue: st_charles_scarecrow_fest
+  event_type: Community Event
   start_date: '2010-10-08'
   end_date: '2010-10-10'
 - id: 2010-09-arlington_heights
   venue: ahml
   start_date: '2010-09-11'
   end_date: '2010-09-12'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=445518
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2010-07-barrington
+  venue: barrington_area_library
+  start_date: '2010-07-24'
+  end_date: '2010-07-25'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=440226
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
 - id: 2010-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: westin_north_shore_hotel
   start_date: '2010-06-19'
   end_date: '2010-06-20'
@@ -1300,48 +1423,443 @@ events:
     credit: Matt De Lanoy
     gallery: true
     description: He built this model for the club display.
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=435661
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2010-04-geneva_history_center
+  venue: geneva_history_center
+  start_date: '2010-04-24'
+  end_date: '2010-04-25'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=432738
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2010-03-geneva
+  venue: geneva_public_library
+  start_date: '2010-03-20'
+  end_date: '2010-03-21'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=425390
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2010-02-oak_lawn
+  venue: oak_lawn_public_library
+  start_date: '2010-02-27'
+  end_date: '2010-02-28'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=436480
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2009-12-cantigny
+  archive_name: Cantigny Christmas Show
+  venue: cantigny
+  start_date: '2009-12-05'
+  end_date: '2009-12-06'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=412215
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2009-11-addison
+  venue: addison_public_library
+  start_date: '2009-11-07'
+  end_date: '2009-11-08'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=409094
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2009-10-glen_ellyn
+  venue: glen_ellyn_public_library
+  start_date: '2009-10-17'
+  end_date: '2009-10-18'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=408429
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2009-09-crystal_lake
+  venue: crystal_lake_public_library
+  start_date: '2009-09-26'
+  end_date: '2009-09-27'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=408481
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2009-09-southland_model_train
+  venue: southland_model_train_show
+  start_date: '2009-09-19'
+  end_date: '2009-09-20'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=408688
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2009-06-brickworld
+  archive_name: Brickworld Chicago
+  venue: westin_north_shore_hotel
+  start_date: '2009-06-20'
+  end_date: '2009-06-21'
+  name: Brickworld
+  notes: '[Brickworld organizer announcement](https://news.lugnet.com/events/brickworld/?n=363&t=f&v=a) [Public day schedule](https://www.wired.com/2009/05/only-days-left-to-register-for-brickworld-2009/)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=389162
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2009-04-geneva_history_center
+  venue: geneva_history_center
+  start_date: '2009-04-25'
+  end_date: '2009-04-26'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=408944
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2009-03-geneva
+  venue: geneva_public_library
+  start_date: '2009-03-14'
+  end_date: '2009-03-15'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=373952
+    title: Club photo album, part 1
+    credit: Kevin K. (ErasureMode)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=373953
+    title: Club photo album, part 2
+    credit: Kevin K. (ErasureMode)
+- id: 2009-02-lombard
+  archive_name: Helen Plum Library
+  venue: helen_plum_library_lombard
+  start_date: '2009-02-07'
+  end_date: '2009-02-08'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=367486
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2008-12-cantigny
+  name: Cantigny Christmas Show
+  venue: cantigny
+  start_date: '2008-12-06'
+  end_date: '2008-12-07'
+  notes: '[Club exhibitor''s announcement](https://www.eurobricks.com/forum/forums/topic/19833-brickington-expands/)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=355699
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=356218
+    title: Brickshelf photo album, part 2
+    credit: Kevin K. (ErasureMode)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=356219
+    title: Brickshelf photo album, part 3
+    credit: Kevin K. (ErasureMode)
+- id: 2008-10-glen_ellyn
+  venue: glen_ellyn_public_library
+  start_date: '2008-10-18'
+  end_date: '2008-10-19'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=348363
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
+- id: 2008-09-arlington_heights
+  venue: ahml
+  start_date: '2008-09-13'
+  end_date: '2008-09-14'
+  notes: '[Club exhibitor''s announcement](https://www.eurobricks.com/forum/forums/topic/19833-brickington-expands/)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=342986
+    title: Club photo album
+    credit: Kevin K. (ErasureMode)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=342940
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
 - id: 2008-07-barrington
   venue: barrington_area_library
   start_date: '2008-07-19'
   end_date: '2008-07-20'
   notes: '[Library organizer''s recap](https://nerdgirltalking.wordpress.com/2008/07/20/legos-galore/)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=343109
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
 - id: 2008-06-brickworld
   name: Brickworld
+  archive_name: Brickworld Chicago
   venue: westin_north_shore_hotel
   start_date: '2008-06-21'
   end_date: '2008-06-22'
   host_url: https://news.lugnet.com/announce/?n=3752
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=349915
+    title: Brickshelf photo album, part 1
+    credit: Kevin K. (ErasureMode)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=349916
+    title: Brickshelf photo album, part 2
+    credit: Kevin K. (ErasureMode)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=349917
+    title: Brickshelf photo album, part 3
+    credit: Kevin K. (ErasureMode)
+- id: 2008-04-geneva_history_center
+  venue: geneva_history_center
+  start_date: '2008-04-26'
+  end_date: '2008-04-27'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=315792
+    title: Brickshelf photo album
+    credit: Kevin K. (ErasureMode)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=339135
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2008-03-geneva
+  venue: geneva_public_library
+  start_date: '2008-03-08'
+  end_date: '2008-03-09'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=306958
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2008-01-st_charles
+  venue: st_charles_public_library
+  start_date: '2008-01-05'
+  end_date: '2008-01-06'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=294681
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2007-12-cantigny
+  name: Cantigny Christmas Show
+  venue: cantigny
+  start_date: '2007-12-01'
+  end_date: '2007-12-02'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=288287
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2007-10-glen_ellyn
+  venue: glen_ellyn_public_library
+  start_date: '2007-10-20'
+  end_date: '2007-10-21'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=281049
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=283255
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2007-09-southland_model_train
+  venue: southland_model_train_show
+  start_date: '2007-09-22'
+  end_date: '2007-09-23'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=277049
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=277610
+    title: Brickshelf photo album
+    credit: Kenn
+- id: 2007-07-national_train_show
+  name: NMRA National Train Show
+  venue: cobo_center
+  event_type: Convention
+  start_date: '2007-07-27'
+  end_date: '2007-07-29'
+  notes: '[Train show exhibitor announcement](https://news.lugnet.com/announce/?n=3567)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=269073
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=277897
+    title: Brickshelf photo album
+    credit: Kenn
+- id: 2007-06-brickworld
+  name: Brickworld
+  archive_name: Brickworld Chicago
+  venue: westin_north_shore_hotel
+  start_date: '2007-06-23'
+  end_date: '2007-06-24'
+  notes: '[Brickworld organizer announcement](https://news.lugnet.com/events/brickworld/?n=4&t=i&v=a)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=262758
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=279031
+    title: Brickshelf photo album
+    credit: Kenn
+- id: 2007-04-geneva_history_center
+  venue: geneva_history_center
+  start_date: '2007-04-21'
+  end_date: '2007-04-22'
+  notes: '[Matt DeLanoy''s April 25, 2007 show report](https://news.lugnet.com/announce/moc/?n=3907)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=249047
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=249356
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2007-03-all_american_railroad
+  name: All American Railroad Show
+  venue: lyons_township_high_school_fieldhouse
+  start_date: '2007-03-24'
+  end_date: '2007-03-24'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=242766
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=242569
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2007-03-geneva
+  venue: geneva_public_library
+  start_date: '2007-03-10'
+  end_date: '2007-03-11'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=240053
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=239541
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2007-01-first_lego_league
+  name: Illinois FIRST LEGO League State Tournament
+  venue: arlington_heights
+  event_type: Community Event
+  start_date: '2007-01-13'
+  end_date: '2007-01-13'
+  notes: '[University of Illinois regional tournament report](https://ece.illinois.edu/news/2639)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=227219
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=227106
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2006-12-cantigny
+  name: Cantigny Christmas Show
+  venue: cantigny
+  start_date: '2006-12-02'
+  end_date: '2006-12-03'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=218774
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=219373
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2006-09-southland_model_train
+  venue: southland_model_train_show
+  start_date: '2006-09-30'
+  end_date: '2006-10-01'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=205768
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=208300
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2006-03-all_american_railroad
+  name: All American Railroad Show
+  venue: lyons_township_high_school_fieldhouse
+  start_date: '2006-03-25'
+  end_date: '2006-03-25'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=175333
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=175337
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2006-03-high_wheeler
+  name: High Wheeler Train Show
+  venue: harper_college
+  start_date: '2006-03-04'
+  end_date: '2006-03-05'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=171697
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=171730
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2006-02-geneva
+  venue: geneva_public_library
+  start_date: '2006-02-04'
+  end_date: '2006-02-05'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=166949
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=166972
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+- id: 2005-12-cantigny
+  name: Cantigny Christmas Show
+  venue: cantigny
+  start_date: '2005-12-03'
+  end_date: '2005-12-04'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=156578
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=156542
+    title: Brickshelf photo album
+    credit: Kenn
+- id: 2005-09-southland_model_train
+  hours: 10 a.m. to 5 p.m. both days
+  venue: southland_model_train_show
+  start_date: '2005-09-24'
+  end_date: '2005-09-25'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=146780
+    title: Brickshelf photo album
+    credit: Kenn
 - id: 2005-07-national_train_show
   name: NMRA National Train Show
   venue: cinergy_center
+  event_type: Convention
   start_date: '2005-07-08'
   end_date: '2005-07-10'
   host_url: https://news.lugnet.com/events/?n=1480
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=135779
+    title: Brickshelf photo album
+    credit: Kenn
 - id: 2005-02-geneva
   venue: geneva_public_library
   start_date: '2005-02-12'
   end_date: '2005-02-13'
   notes: '[Club announcement](https://news.lugnet.com/trains/?n=24035)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=117021
+    title: Brickshelf photo album
+    credit: Kenn
 - id: 2004-12-midwest_lego_train
   name: 2nd Annual Midwest LEGO Train Show
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2004-12-04'
   end_date: '2004-12-05'
   host_url: https://news.lugnet.com/announce/?n=2538
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=82977
+    title: Brickshelf photo album
+    credit: Kenn
 - id: 2004-03-all_american_railroad
   name: All American Railroad Show
   venue: lyons_township_high_school_fieldhouse
   start_date: '2004-03-13'
   end_date: '2004-03-13'
   notes: '[Club announcement](https://news.lugnet.com/trains/org/niltc/?n=87)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=75673
+    title: Brickshelf photo album
+    credit: Kenn
 - id: 2004-03-high_wheeler
   name: High Wheeler Train Show
   venue: harper_college
   start_date: '2004-03-06'
   end_date: '2004-03-07'
   notes: '[Club announcement](https://news.lugnet.com/trains/org/niltc/?n=86)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=74869
+    title: Brickshelf photo album
+    credit: Kenn
 - id: 2003-12-midwest_lego_train
   name: 1st Midwest LEGO Train Show
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2003-12-06'
   end_date: '2003-12-07'
@@ -1351,13 +1869,19 @@ events:
 - id: 2003-08-day_out_with_thomas
   name: Day Out with Thomas
   venue: illinois_railway_museum
+  event_type: Community Event
   date_ranges:
   - ['2003-08-15', '2003-08-17']
   - ['2003-08-23', '2003-08-24']
   notes: '[Club announcement](https://news.lugnet.com/announce/?n=2196)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=53611
+    title: Brickshelf photo album
+    credit: Kenn
 - id: 2003-03-all_american_railroad
   name: All American Railroad Show
   venue: la_grange
+  event_type: Convention
   start_date: '2003-03-15'
   end_date: '2003-03-15'
   notes: '[Club report](https://news.lugnet.com/announce/?n=2014)'
@@ -1369,6 +1893,7 @@ events:
   notes: '[Club report](https://news.lugnet.com/announce/?n=2014)'
 - id: 2002-12-cantigny
   name: Model Train Show at Cantigny
+  archive_name: Cantigny Christmas Show
   venue: cantigny
   start_date: '2002-12-07'
   end_date: '2002-12-08'
@@ -1376,6 +1901,7 @@ events:
 - id: 2002-06-tca_convention
   name: Train Collectors Association National Convention
   venue: pheasant_run_resort
+  event_type: Convention
   start_date: '2002-06-27'
   end_date: '2002-06-29'
   notes: '[Club report](https://news.lugnet.com/announce/?n=1675)'
@@ -1388,3 +1914,7 @@ events:
   end_date: '2002-03-03'
   members_exhibiting: 5
   notes: The club's first public display measured 17 by 22 feet. [Show announcement](https://news.lugnet.com/trains/org/niltc/?n=20).
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13007
+    title: Brickshelf photo album
+    credit: Northern Illinois LEGO Train Club

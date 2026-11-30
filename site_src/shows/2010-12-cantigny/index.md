@@ -29,8 +29,11 @@ breadcrumb_parent: shows/index.md
 Trains ran through villages and city blocks on dual loops. The Daily Herald's preview described
 a Willis Tower model more than 12 feet tall and a doughnut-truck crash down on the street.
 
+This was the club's ninth annual holiday show at Cantigny.
+
 ## External links
 
+- [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=454678)
 - [Watch on YouTube](https://www.youtube.com/watch?v=lWzswUi2p50)
 - [Daily Herald show coverage](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
