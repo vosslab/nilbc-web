@@ -8,6 +8,8 @@ description: Invite Northern Illinois Brick Club to bring a brick-built display 
 We bring running LEGO trains, city scenes, castles, spacecraft, and creatures to libraries,
 museums, conventions, and community events across the Chicago area.
 
+[Ask about booking an exhibit](mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation){ .md-button .md-button--primary }
+
 [![A busy brick-built harbor at the September 2025 Barrington Area Library show.](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025_thumb.webp){ .editorial-photo width="640" height="480" }](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp)
 *[Whales in the harbor at Barrington Area Library, September 2025](shows/2025-09-barrington/index.md).
 Photo: NILTC archive; uploaded by Jason C.*
@@ -37,8 +39,6 @@ Along with your room and loading details, include:
 
 We'll confirm the exhibit size, schedule, and fee with you. If a LEGO building class would be
 a better fit for your space, let us know you're interested.
-
-[Ask about booking an exhibit](mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation){ .md-button .md-button--primary }
 
 ## See what a show can be
 

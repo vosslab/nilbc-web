@@ -14,6 +14,35 @@ Mount Prospect
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp" alt="A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature city of red, cream and gray towers and tree-lined streets." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Spacecraft above the model city, Mount Prospect, August 2026. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Show layout {#display-plan}
+
+A pair of tracks circled the U-shaped display and crossed short bridges between tables.
+The main tracks totaled about 230 feet.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Two tracks circle the display and cross short bridges between table sections.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="288" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
+
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-08-mount_prospect/layout.svg). Builder areas: Mark, Mark, Celeste, Steve, Derek, Kerry, Rob, Chris, Roger, Stash, Susan, Neil, Eric. -->
+
+<!-- END GENERATED: show-layout -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,22 +96,21 @@ Mount Prospect
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026_thumb.webp" alt="A gray toy shark through open white doors in a red-and-tan LEGO building, beside a ladder, hat-wearing minifigures, a brown fence and a small cream-colored animal." width="480" height="640" loading="lazy"></a>
+<figcaption>Shark at the doorway, Mount Prospect, August 2026. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026_thumb.webp" alt="A gray toy shark beside three teal LEGO booths and a mechanical-limbed figure, with a purple building, green baseplates and parallel railway tracks behind them." width="640" height="480" loading="lazy"></a>
+<figcaption>Shark and teal booths beside the railway, Mount Prospect, August 2026. Credit: NILTC archive; uploaded by Roger S..</figcaption>
+</figure>
 </div>
-</div>
 
-## Show layout {#display-plan}
+<!-- END GENERATED: show-photo-gallery -->
 
-A pair of tracks circled the U-shaped display and crossed short bridges between tables.
-The main tracks totaled about 230 feet.
-
-<!-- BEGIN GENERATED: show-layout -->
-
-[![Two tracks circle the display and cross short bridges between table sections.](../../assets/images/shows/2026-08-mount_prospect/layout.svg){ width="720" height="288" loading="lazy" }](../../assets/images/shows/2026-08-mount_prospect/layout.svg)
-
-### Members with a display {#members-on-the-display-plan}
-
-Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
-
-<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2026-08-mount_prospect/layout.svg). Builder areas: Mark, Mark, Celeste, Steve, Derek, Kerry, Rob, Chris, Roger, Stash, Susan, Neil, Eric. -->
-
-<!-- END GENERATED: show-layout -->
+## External links

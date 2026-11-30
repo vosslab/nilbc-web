@@ -36,6 +36,6 @@ Schaumburg, IL, 60173
 
 ### Photo credit
 
-Photos by Northern Illinois LEGO Train Club.
+Northern Illinois LEGO Train Club.
 
 <!-- END GENERATED: show-photo-credit -->

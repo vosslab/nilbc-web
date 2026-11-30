@@ -1,29 +1,31 @@
 # Page visual survey: after snapshot
 
-## Result and scope
+## Current result and scope
 
-The rebuilt site has the same 179 unique source paths and routes as the frozen
-[page_visual_survey.csv](page_visual_survey.csv): 154 show pages and 25 other pages.
-[page_visual_survey_after.csv](page_visual_survey_after.csv) is the complete AFTER enumeration,
-including source/built hashes, normalized asset paths, counts, word counts, and dispositions.
-The saved CSV was read back and aggregated in code; no source, route, built counterpart, or local
-image/map-base asset is missing. The BEFORE CSV and [page_visual_survey.md](page_visual_survey.md)
-remain byte-identical to the inherited snapshot.
+This final November 29, 2026 snapshot composes the accepted address, visual, Booking,
+Nicholas/Morton/Ela diagram, show-gallery, and Kevin video follow-ons. It supersedes the earlier
+address/visual-only AFTER checkpoint and its Tables link-parser failure. This is verified local,
+uncommitted work, not a deployment. The root publication output was not rebuilt or changed.
 
-This is a local build and browser inspection, not a deployment or blanket certification of event-era
-venue bookings. Calendars, directions links, and external albums are not embedded photographs.
-Matchstick notes are intentional visual breaks, not documentary imagery. Header/footer assets and
-hidden text remain excluded. Counting rules otherwise match the BEFORE report; the runtime survey's
-illustration allowlist adds only the new limited tabletop SVG.
+All 179 Markdown source paths and public routes equal the frozen
+[page_visual_survey.csv](page_visual_survey.csv): 154 show pages and 25 other pages. The current
+[page_visual_survey_after.csv](page_visual_survey_after.csv) records every actual source and
+isolated built path, hashes, normalized assets, counts, word counts, and dispositions. Its saved
+rows were read back and aggregated in code; no route, built counterpart, or local content-image
+or map-base asset is missing. The BEFORE CSV, BEFORE report, and frozen baseline are unchanged.
+
+Counting follows [page_visual_survey.md](page_visual_survey.md): nested article content is
+retained; chrome and hidden text are excluded; calendars are not images; video posters are not
+playback. Matchstick notes are deliberate visual breaks, not documentary photographs. Existing
+image classifications are retained, including five castle-construction photographs and the
+limited tabletop explanatory SVG. Absolute built paths identify private local evidence only.
 
 ## Saved inventory totals
 
-Categories are mutually exclusive. Pages with photographs may also have maps or calendars.
-
-| Status | BEFORE | AFTER |
+| Status | BEFORE | Current AFTER |
 | --- | ---: | ---: |
-| Non-mascot content imagery | 109 | 115 |
-| Map only | 50 | 50 |
+| Non-mascot content imagery | 109 | 118 |
+| Map only | 50 | 47 |
 | Matchstick note only | 1 | 8 |
 | Calendar only | 7 | 6 |
 | Text only | 12 | 0 |
@@ -31,25 +33,25 @@ Categories are mutually exclusive. Pages with photographs may also have maps or 
 
 | Rendered element | Instances | Pages |
 | --- | ---: | ---: |
-| Article images, including Matchstick | 215 | 123 |
-| Non-mascot images | 204 | 115 |
-| Photographs, all kinds | 156 | 85 |
-| Show, club, and builder photographs | 86 | 19 |
-| Venue photographs | 65 | 65 |
+| Article images, including Matchstick | 261 | 126 |
+| Non-mascot images | 250 | 118 |
+| Photographs, all kinds | 191 | 84 |
+| Show, club, and builder photographs | 134 | 31 |
+| Venue photographs | 52 | 52 |
 | Instructional castle photographs | 5 | 1 |
-| Layout SVG images | 29 | 29 |
-| Linked video thumbnails | 14 | 14 |
+| Layout SVG images | 31 | 31 |
+| Linked video thumbnails | 23 | 23 |
 | Other explanatory graphics | 5 | 4 |
 | Inline maps | 139 | 139 |
 | Matchstick images | 11 | 11 |
 | Matchstick notes | 10 | 10 |
 | Calendar blocks | 86 | 67 |
 | Playable videos or video iframes | 0 | 0 |
-| External photo, album, and credit links | 271 | 102 |
-| External video and channel links | 40 | 16 |
+| External photo, album, and credit links | 258 | 91 |
+| External video and channel links | 77 | 24 |
 
-The source has 214 literal images: 72 Markdown and 142 raw HTML images. The extra rendered image
-is the existing hook-injected home spotlight. The 139 maps comprise 138 show-venue maps and the
+The source contains 260 literal images: 85 Markdown and 175 raw HTML images. The additional
+rendered image is the home spotlight. The 139 maps comprise 138 show-venue maps and one
 library-host map. The survey excludes 537 chrome images and 2,327 chrome SVG instances.
 
 ## All baseline candidate dispositions
@@ -87,86 +89,105 @@ Two additional placements improve pages that already had imagery:
 - [site_src/book-us.md](../../../site_src/book-us.md): move the existing Barrington harbor image before
   room/loading requirements; use its existing full rendition and a dated caption with preserved credit.
 
-No canonical photograph, media-catalog field, attribution, CSS, framework, or dependency changed.
+A separately authorized follow-on moves the exact existing primary booking link immediately after
+the opening paragraph, before that photo. Its target, classes, wording, and all other page bytes are
+unchanged. The final build includes this move; at both widths it is visible in the first viewport
+and is the first Tab stop after Skip to content. Email activation remains intentionally unrun.
+
+Those fifteen visual-page edits did not change canonical photos, media catalogs, or shared CSS.
+The later gallery/video follow-ons below are integrated separately in this current snapshot.
 Same-website reuse does not establish an open license or permission for outside reuse. No presentation
 photograph or third-party image was imported. The table diagram shows only the supported
 60 3/8 by 40 1/4-inch cut outline and two centerlines 20 inches from the nearest short ends; unresolved
 slot, bevel, cutoff, hardware, and leg geometry remains unresolved.
 
+## Integrated content outcomes
+
+- Admit 26 reviewed photos across eleven new show galleries, represented by 41 unique WebPs
+  totaling 10,776,648 bytes. The existing seven optional galleries are not expanded.
+- Integrate the separate ten-photo Morton 2026 gallery and both Morton/Ela envelope schematics;
+  preserve the complete Nicholas 2024 rebuild. Current diagram coverage is 31, not 29.
+- Preserve nine added Kevin video players and ten existing-player credit edits across 19 pages.
+  Holiday Joy leads with its admitted photograph; its exact existing video figure moves under
+  Show video, keeping its direct YouTube fallback and linked Kevin K. (@ErasureMode) credit.
+- Keep all four displaced generated calendars intact below their new photo leads; remove only
+  unused venue-photo/credit regions on replaced pages. Visitor facts and layout regions remain intact.
+- Use neutral collection/uploader credits rather than claiming uploaders took the photographs.
+  The established website-reuse grant supersedes old blanket rights holds; it is not a CC license.
+- Close the two bounded photo exclusions: unsupported club affiliation/portrait at Brick Days
+  2024 and unsupported convention exhibits/nonexhibit images at Brickworld 2024. The assessed
+  Villa Park image remains wrong-year. No extra source sweep or permission inquiry occurred.
+
 ## Built and browser verification
 
-The final strict MkDocs build completed successfully with stable input hashes before and after
-execution. It produced 424 files; the additional built file is the new tabletop SVG. Ordinary
-collection generation refreshed exactly nine expected marked outputs and then passed `--check`.
-No layout region, layout YAML/SVG, authored visual preface, calendar date/highlight, photo, or credit
-was changed by that refresh.
+The strict isolated build contains 485 files. Global generation first inspected all eighteen
+proposed changed outputs: the gallery, eleven new gallery pages, and six neutral credit-label
+refreshes. No layout YAML, SVG, authored fact, date, or unrelated generated region changed.
 
-The prefixed local preview was served under `/nilbc-web/`. Saved browser cases were read back:
+- Fresh browser coverage is the computed union of 60 routes at 1440 x 900 and 390 x 844:
+  120 unique route/viewport cases, including all eleven new galleries, three changed diagrams,
+  all nineteen video pages, three future-address pages, fifteen visual pages, six retained
+  calendar records, and Home/gallery/Visit/visitor guide/archive/map routes. Overlaps count once.
+- All 244 article-image instances decode; no image has a clipping ancestor, no page has
+  horizontal overflow, and no page exception or console/resource error was recorded. The archive
+  intentionally scrolls its wide table horizontally; its far column control remains reachable.
+- 180 native image/diagram activations by pointer and keyboard return the exact built bytes
+  and support Back navigation. These cover every new photo, the ten Morton 2026 photos, changed
+  diagrams, Tables, and the six editorial image placements. All 24 new-gallery navigation clicks
+  reach their correct show pages. Final captures are quality-90 WebP, with no retained PNGs.
+- Holiday Joy has no initial iframe; keyboard activation creates one matching, focused player
+  against a controlled iframe fixture at each width. Its fallback also works without JavaScript.
+  These tests prove loading/navigation, not real YouTube playback. All sixteen maintained
+  Playwright contracts run from the current working tree against this actual isolated build.
+- Booking remains visible in the first viewport and is the first Tab stop after activating
+  Skip to content. Its existing mail target is unchanged; email activation is not exercised.
 
-- 47 routes at both 1440 x 900 and 390 x 844: 94 unique route/viewport cases.
-- All 15 changed visual pages, address-affected pages, the library map, gallery, pending venues,
-  six intentional calendar retentions, and a wide-plan spot check are included.
-- 84 article-image instances decoded successfully, including the actual remote thumbnails in scope.
-  No image had a clipping ancestor; no case had page-level horizontal overflow or a page exception.
-- Final quality-90 WebP captures were inspected as pixels, including focused lower-page views and
-  original-pixel address-card sheets. No retained PNG intermediates were created.
-- All six new native full-image/diagram link placements were exercised by click and keyboard at both
-  widths: 24 activations, correct response bytes/routes, and working Back navigation. The existing
-  wide-layout native link was also keyboard-exercised at both widths.
-- Eight branch-directory keyboard journeys verified focus, grouping, directions targets, and show
-  navigation. Old/new Geneva groups contain five/two events, and historic Helen Plum contains two.
-  Both Joliet show-card directions targets were inspected without opening external navigation.
-- The existing 16 Playwright contracts pass against current `dist`, without `--build`. ZIP behavior
-  includes controlled fixture coverage; this is not a claim that every page control was exercised.
-  External directions/media, booking mail, and geolocation were not activated.
+Wide-plan labels and tabletop fine print remain small on phones; native full-size links work.
+Dense map markers have a keyboard-reachable text directory. Scrolling on long pages is not
+container clipping. External maps, email, geolocation, and live YouTube playback are not claimed.
 
-Visual limits: tabletop fine print and wide-plan member labels are small on phones; full-size native
-links work. The library map's dense small markers/labels are supplemented by the keyboard-reachable
-text directory. Long pages require scrolling; focused screenshots do not imply viewport-edge text
-is clipped by a container. The two console resource errors were isolated-preview `/favicon.ico`
-404s after opening standalone images, not missing content assets. No source/CSS workaround was added.
+## Current verification gates
 
-## Checks and remaining failure
+Executed from the repository root using `source source_me.sh` for Python:
 
-Executed from the repository root:
+| Command | Actual result |
+| --- | --- |
+| `python3 devel/generate_content.py` then `--check` | Pass; 18 expected outputs, then current |
+| `python3 devel/member_track.py` | Pass; both private CSV reports refreshed |
+| `node devel/export_planner_layout_assets.mjs --check --planner /home/vosslab/nsh/LEGO/brick-track-planner` | Pass; planner artwork unchanged |
+| `python3 -m mkdocs build --strict --site-dir <new-absolute-scratch-site>` | Pass; 485 files, no MkDocs validation warnings |
+| `python3 -m pytest tests/` | 2,799 passed, including mandatory checkout disk budget |
+| `npm run check` | Pass |
+| `./run_playwright_tests.sh --config <disposable-isolated-config>` | 16 passed across all 4 maintained spec files |
 
-```bash
-source source_me.sh && python3 devel/generate_content.py
-source source_me.sh && python3 devel/generate_content.py --check
-source source_me.sh && python3 -m mkdocs build --strict
-npm run check
-source source_me.sh && python3 -m pytest tests/
-./run_playwright_tests.sh
-```
+The original config is unchanged. The disposable config inherits maintained settings and tests,
+using only a new loopback server/build path, random port, and isolated result directory. No
+default build wrapper writes to the protected root output. Direct pure working-tree hygiene
+checks supplement index-discovered checks for new assets and owned untracked files.
 
-- Generation/currentness, strict build, code checks, and 16 Playwright contracts pass.
-- Pytest: **2,763 passed, 1 failed**. The mandatory checkout disk-budget test passed.
-- The remaining failure is the existing Markdown-link check on
-  [site_src/standards/tables.md](../../../site_src/standards/tables.md), line 65: its parser treats the
-  linked image's fraction-bearing alt text as path-like link text. The SVG exists and renders; real
-  click/keyboard tests return its exact built bytes. The inherited Tables source is preserved because
-  authoring changes there are outside this integration owner's scope. The failure is not waived.
-- An initial attempt to disable automatic hygiene fixes with `--no-ascii-fix` exited 4 because this
-  checkout does not expose that option. The actual prescribed full suite above was then executed.
-- Code-check warnings: five existing `html_to_pdf` console warnings, one existing Playwright sort
-  comparator warning, and a missing package-lock warning. No matching Node unit-test lane exists.
-  The build also emits the Material project's MkDocs 2 advisory.
-- Direct working-tree checks include untracked AFTER files and the inherited new SVG, rather than
-  relying only on index-discovered files. The Tables link-parser finding remains explicit.
+The prior Tables failure is fixed using a native image anchor with the same alt text, dimensions,
+lazy loading, and correct built-relative URLs; no link-test waiver or scanner change is used.
+Earlier 2,778-pass/one-failure results remain historical only. Existing nonblocking messages are
+five `html_to_pdf` console warnings, a Playwright sort-comparator warning, missing package-lock,
+no matching Node unit-test lane, and Material's MkDocs 2 advisory. Two unchanged helper mypy
+annotation diagnostics remain outside this content integration; they are not passing mypy claims.
 
-## Address evidence boundary
+## Address and preservation boundaries
 
-All 154 built venue cards agree with their actual source projection, including street, directions
-or town-search destination, pin kind, and projected coordinates. That is a rendering check, not
-certification of all historical or future bookings. The joined audit retains 32 unresolved library
-and 13 unresolved nonlibrary occurrences, plus five qualified historic-building inferences.
+All 154 actual built venue cards match their current joined source projection, including
+address, directions, pin kind, and coordinates. All nineteen frozen upcoming full addresses
+and date fields are preserved. Aurora retains April 15-16, 2028; Tinley Park retains November
+2028 and no invented exact days. The current three future venue assignments replace the old
+town-only checkpoint, rather than asserting all historic bookings have been resolved.
 
-The follow-on distinguishes Joliet's Ottawa and Black Road branches, old/new Geneva buildings,
-Helen Plum's historical Maple Street location without a guessed ZIP, and supported River Forest,
-Warrenville, and Southland addresses. The 2016 fundraiser remains unresolved. Future Aurora and
-Tinley Park venue cards retain town-center labels rather than inheriting old branches. Aurora's
-existing April 15-16, 2028 dates are preserved; Tinley Park remains month-only. No show dates change.
+Joliet keeps Ottawa Street in 2025 and Black Road in 2027; historical Geneva and Helen Plum
+distinctions and qualified historic-building inferences remain. Earlier unresolved-booking
+counts belong to that dated address audit, not the now-completed upcoming-address follow-on.
+Live source-history/thread completeness and exact installed arrangements remain unpassed.
 
-No staging, commit, push, deployment, live-site/service operation, private-source publication, or
-external-source mutation was performed. Local evidence and exact source/build preservation receipts
-remain outside public site content.
+The adopted HEAD/index and all nineteen pre-staged image blobs are preserved exactly, as are
+the root output manifest, accepted diagrams, frozen BEFORE/baseline, handoffs and source reviews.
+Private source paths, identifiers, original filenames, requests and discussion are absent from
+public content/build in the bounded privacy scan. No staging, commit, push, service operation,
+live Discord mutation, external archive write, or deployment occurred. Exact source, output,
+browser and preservation receipts remain private under the final integration evidence folder.

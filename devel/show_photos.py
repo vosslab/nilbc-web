@@ -118,7 +118,7 @@ def show_photo_regions(show_media: dict) -> dict[str, dict[str, str]]:
 		if media.get("source_url"):
 			source.append(f"[Original club photos]({media['source_url']})")
 		if common_credit:
-			source.append(f"Photos by {common_credit}.")
+			source.append(f"{common_credit}.")
 		if source:
 			parts["show-photo-credit"] = "### Photo credit\n\n" + " &middot; ".join(source)
 		regions[show_id] = parts

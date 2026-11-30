@@ -252,6 +252,89 @@
     width: 360
     height: 480
     full_path: assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp
+2026-01-morton_arboretum:
+  title: Morton Arboretum
+  images:
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_railway_town_2026.webp
+    alt: Two parallel LEGO railway tracks beside a detailed town street, with a blue Conrail locomotive,
+      colorful buildings, a red delivery truck, crosswalks, and a yellow food cart.
+    caption: Railway and town at Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Artemis3494
+    width: 1600
+    height: 1126
+    gallery: true
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_coastal_tower_2026_thumb.webp
+    alt: A light-gray brick-built coastal tower with circular galleries, a rocky foundation, a brown access
+      walkway, climbing flowers, and dark-blue harbor water.
+    caption: Coastal tower, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_coastal_tower_2026.webp
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_carrot_garden_2026_thumb.webp
+    alt: A giant orange LEGO carrot with tall branching green leaves, surrounded by rabbit figures, smaller
+      carrots, pink blossoms, and curving railway track.
+    caption: A carrot garden beside the railway, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 444
+    height: 640
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_carrot_garden_2026.webp
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_wizard_balcony_2026_thumb.webp
+    alt: A blue-hatted wizard on a gray LEGO castle balcony with an ornate gold grille, winged decoration,
+      turquoise-tipped staff, and orange torch.
+    caption: Wizard's balcony, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_wizard_balcony_2026.webp
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_helicopter_detail_2026_thumb.webp
+    alt: Detail of an orange brick-built heavy-lift helicopter with a glazed cockpit, black-and-white
+      rotor blades, suspended cargo, and model railway tracks alongside.
+    caption: Heavy-lift helicopter detail, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 640
+    height: 361
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_helicopter_detail_2026.webp
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_woodland_waterway_2026_thumb.webp
+    alt: A white sailboat on a turquoise LEGO waterway beside dense green and yellow woodland, a gray
+      rocky crag, parallel railway tracks, and blue viaduct arches.
+    caption: Woodland waterway and viaduct, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_woodland_waterway_2026.webp
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_brick_art_railway_2026_thumb.webp
+    alt: Three framed brick-art panels depicting Batman, a stylized blond portrait, and Snoopy, displayed
+      behind parallel model railway tracks.
+    caption: Brick art beside the tracks, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Artemis3494
+    width: 640
+    height: 408
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_brick_art_railway_2026.webp
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_geometric_sphere_2026_thumb.webp
+    alt: A large multicolored LEGO lattice sphere with smaller geometric and spiky models beside two curving
+      gray railway tracks on blue-and-white baseplates.
+    caption: Geometric models inside the railway curve, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Artemis3494
+    width: 559
+    height: 640
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_geometric_sphere_2026.webp
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_corner_grocery_2026_thumb.webp
+    alt: A red brick-built corner grocery with yellow lattice windows and a red awning, beside turquoise
+      and cream townhouses, a red delivery truck, and a pedestrian crossing.
+    caption: Corner grocery and townhouses, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Artemis3494
+    width: 587
+    height: 640
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_corner_grocery_2026.webp
+  - path: assets/images/shows/2026-01-morton_arboretum/photos/morton_illuminated_knights_2026_thumb.webp
+    alt: LEGO knights on horses with red-and-blue lion-emblem coverings beside a half-timbered building
+      with glowing amber wall lamps.
+    caption: Mounted knights in warm model lighting, Morton Arboretum, January 2026.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2026-01-morton_arboretum/photos/morton_illuminated_knights_2026.webp
 2025-12-arlington_heights:
   title: Arlington Heights Memorial Library
   source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-12-13-arlington-heights
@@ -435,3 +518,254 @@
     width: 900
     height: 600
     gallery: true
+2024-02-morton_arboretum:
+  title: Morton Arboretum
+  images:
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/morton_railway_city_overview_2024.webp
+    alt: A large LEGO city and railway layout with tall buildings and a green arched
+      structure, surrounded by visitors in the exhibition room.
+    caption: City and railway display at Morton Arboretum, February 2024.
+    credit: NILTC archive; uploaded by Neil V.
+    width: 1600
+    height: 1200
+    gallery: true
+
+2024-10-streamwood:
+  title: Poplar Creek Public Library
+  images:
+  - path: assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp
+    alt: A green LEGO monster between brown and yellow high-rises, with miniature street figures, vehicles,
+      and a black-and-red steam locomotive in front.
+    caption: Monster and city detail, Poplar Creek Public Library, October 2024.
+    credit: NILTC archive; uploaded by PepaQuin
+    width: 1230
+    height: 1030
+    gallery: true
+
+2025-01-morton_arboretum:
+  title: Morton Arboretum
+  images:
+  - path: assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp
+    alt: A gray LEGO castle gate above blue model water, with a lowered brown drawbridge, horse and cart,
+      guards, and a boat with a white eagle-emblem sail.
+    caption: Castle gate and drawbridge, Morton Arboretum, January 2025.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 1600
+    height: 1146
+    gallery: true
+
+2025-11-tinley_park:
+  title: Tinley Park Public Library
+  images:
+  - path: assets/images/shows/2025-11-tinley_park/photos/tinley_open_top_brewery_2025.webp
+    alt: An open-top reddish-brown LEGO brewery with gray tanks and pipes, minifigures, a glazed entrance,
+      and surrounding model streets and vehicles.
+    caption: Open-top brewery model, Tinley Park, November 2025.
+    credit: NILTC archive; uploaded by SuzyQLew
+    width: 1200
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025_thumb.webp
+    alt: Black model railway vehicles lying on their sides beside gray track, surrounded by rows of colorful
+      brick-built horses on a white display base.
+    caption: Railway models among brick-built horses, Tinley Park, November 2025.
+    credit: NILTC archive; uploaded by Andertoons
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025.webp
+  - path: assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025_thumb.webp
+    alt: Toy figures around a black H-marked LEGO platform bordered by red, green, yellow and blue transparent
+      pieces, with clear columns and a trophy behind it.
+    caption: Colorful plaza detail, Tinley Park, November 2025.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 640
+    height: 328
+    full_path: assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025.webp
+
+2026-08-mount_prospect:
+  title: Mount Prospect Public Library
+  images:
+  - path: assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp
+    alt: A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature
+      city of red, cream and gray towers and tree-lined streets.
+    caption: Spacecraft above the model city, Mount Prospect, August 2026.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026_thumb.webp
+    alt: A gray toy shark through open white doors in a red-and-tan LEGO building, beside a ladder, hat-wearing
+      minifigures, a brown fence and a small cream-colored animal.
+    caption: Shark at the doorway, Mount Prospect, August 2026.
+    credit: NILTC archive; uploaded by Kerbear
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp
+  - path: assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026_thumb.webp
+    alt: A gray toy shark beside three teal LEGO booths and a mechanical-limbed figure, with a purple
+      building, green baseplates and parallel railway tracks behind them.
+    caption: Shark and teal booths beside the railway, Mount Prospect, August 2026.
+    credit: NILTC archive; uploaded by Roger S.
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp
+
+2024-12-brickworld_holiday_joy:
+  title: Brickworld Holiday Joy
+  images:
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp
+    alt: Illuminated LEGO shops line a street with snow-topped trees and a horse-drawn carriage,
+      above an arched retaining wall and railway switches.
+    caption: Illuminated holiday street at Brickworld Holiday Joy, December 7-8, 2024.
+    credit: NILTC archive; uploaded by Artemis3494
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024_thumb.webp
+    alt: Two LEGO minifigures stand behind a gray-and-gold railing beside railway tracks,
+      with globe lamps and a yellow cycle behind them.
+    caption: Trackside minifigure detail at Brickworld Holiday Joy, December 7-8, 2024.
+    credit: NILTC archive; uploaded by Artemis3494
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024.webp
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024_thumb.webp
+    alt: Parallel LEGO railway tracks curve between a blue waterfront with small boats and
+      a town street, with a passing train and a landscaped fountain square.
+    caption: Waterfront and railway curve at Brickworld Holiday Joy, December 7-8, 2024.
+    credit: NILTC archive; uploaded by Artemis3494
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024.webp
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024_thumb.webp
+    alt: A red-brown LEGO building with a black roof stands on a yellow-edged platform beside
+      curving railway tracks, bicycles, and a decorated holiday town.
+    caption: Trackside building and holiday town at Brickworld Holiday Joy, December 7-8, 2024.
+    credit: NILTC archive; uploaded by Artemis3494
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024.webp
+
+2026-02-schaumburg:
+  title: Schaumburg Township District Library
+  images:
+  - path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp
+    alt: LEGO freight cars on parallel tracks, including a brown coal hopper and a red wagon
+      carrying a yellow backhoe beside a pink-dressed minifigure.
+    caption: Freight railway detail, Schaumburg, February 2026.
+    credit: NILTC member photo archive; uploaded by Kerbear
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026_thumb.webp
+    alt: Brick-built Mater tow truck and red Lightning McQueen on a gray tiled street,
+      with a pink-dressed minifigure between them and buildings behind.
+    caption: Mater and Lightning McQueen, Schaumburg, February 2026.
+    credit: NILTC member photo archive; uploaded by Kerbear
+    width: 640
+    height: 491
+    full_path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026.webp
+  - path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_pixel_flower_2026_thumb.webp
+    alt: A black-outlined LEGO pixel flower with red petals, a yellow center, and green leaves
+      in a reddish-brown pot, with a pink-dressed minifigure and curved railway tracks.
+    caption: Pixel flower beside the railway, Schaumburg, February 2026.
+    credit: NILTC member photo archive; uploaded by Kerbear
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_pixel_flower_2026.webp
+  - path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_medieval_forge_2026_thumb.webp
+    alt: Medieval-style LEGO forge with a tan roof, gray-and-white masonry, a covered hearth,
+      tool-filled crates, and minifigures on green baseplates.
+    caption: Medieval forge detail, Schaumburg, February 2026.
+    credit: NILTC member photo archive; uploaded by Kerbear
+    width: 640
+    height: 480
+    full_path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_medieval_forge_2026.webp
+
+2026-04-brick_days:
+  title: Brick Days Omaha
+  images:
+  - path: assets/images/shows/2026-04-brick_days/photos/brick_days_farm_2026.webp
+    alt: A LEGO farm with a gray-roofed farmhouse, a red barn with exposed tan roof framing, a silo, a
+      blue stream and bridges, and horse-drawn buggies.
+    caption: Farm exhibit at Brick Days Omaha, April 2026.
+    credit: NILTC member photo archive; uploaded by Artemis3494
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026_thumb.webp
+    alt: A gray LEGO industrial cutaway with a glowing green column, yellow-railed platforms, pipes, minifigures,
+      and a raised grated walkway.
+    caption: Illuminated industrial cutaway at Brick Days Omaha, April 2026.
+    credit: NILTC member photo archive
+    width: 640
+    height: 355
+    full_path: assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp
+  - path: assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026_thumb.webp
+    alt: A long gray LEGO spacecraft with four rounded tanks, a yellow truss frame, dense pipework, and
+      smaller models displayed behind it.
+    caption: Space tanker with four rounded tanks at Brick Days Omaha, April 2026.
+    credit: NILTC member photo archive
+    width: 640
+    height: 359
+    full_path: assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp
+  - path: assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026_thumb.webp
+    alt: Spacecraft models on raised stands beside curving model railway track and ribbed hoops, illuminated
+      in blue-violet light with bright green and orange details.
+    caption: Space-themed tabletop display under blue-violet lighting, Brick Days Omaha, April 2026.
+    credit: NILTC member photo archive
+    width: 500
+    height: 640
+    full_path: assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp
+
+2025-03-st_charles:
+  title: St. Charles Public Library
+  images:
+  - path: assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp
+    alt: A brick-built city beside a blue waterfront, with a tan tower, turquoise windows, streets, a
+      fountain plaza, and curving railway tracks.
+    caption: City, waterfront and railway detail at St. Charles Public Library, March 2025.
+    credit: NILTC archive; uploaded by Scooty-Puff Jr.
+    width: 1150
+    height: 820
+    gallery: true
+
+2025-06-brickworld:
+  title: Brickworld - Chicago
+  images:
+  - path: assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp
+    alt: A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths,
+      and medieval minifigures; the display card credits Members of NILTC.
+    caption: Collaborative Castle Display by members of NILTC, Brickworld Chicago, June 2025.
+    credit: NILTC archive; uploaded by PepaQuin
+    width: 1600
+    height: 733
+    gallery: true
+
+2026-03-aurora:
+  title: Aurora Public Library - Santori Branch
+  images:
+  - path: assets/images/shows/2026-03-aurora/photos/aurora_winter_railway_2026.webp
+    alt: A snow-covered brick-built woodland railway with bridges, a dark mill-like building, and connected
+      architectural displays on black-skirted tables beside tall library windows.
+    caption: Winter railway and connected displays at Aurora Public Library, March 2026.
+    credit: NILTC archive; uploaded by Scooty-Puff Jr.
+    width: 1600
+    height: 900
+    gallery: true
+  - path: assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026_thumb.webp
+    alt: Snow-covered brick-built evergreen trees around a dark river, with a pale gray railway bridge
+      on red-brown piers and a smaller brown trestle bridge upstream.
+    caption: Snowy river and railway bridges at Aurora Public Library, March 2026.
+    credit: NILTC archive; uploaded by Devastated
+    width: 480
+    height: 640
+    full_path: assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp
+  - path: assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026_thumb.webp
+    alt: A pale turquoise and white brick-built palace-like building beside a dark clock tower, with curving
+      railway tracks and more displays extending down a sunlit library atrium.
+    caption: Towers beside the railway at Aurora Public Library, March 2026.
+    credit: NILTC archive; uploaded by Scooty-Puff Jr.
+    width: 640
+    height: 360
+    full_path: assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026.webp

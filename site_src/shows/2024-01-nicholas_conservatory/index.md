@@ -28,18 +28,24 @@ breadcrumb_parent: shows/index.md
 
 ## Show layout {#display-plan}
 
-Two separate islands each had a pair of tracks where trains could circle the display.
-The main tracks totaled about 230 feet.
+The conference room (left) and lobby (right) each have an independent double-track loop in this
+plan. Narrow bridges span the openings between display areas; Joel's section shifts the lobby
+mainlines inward before Michael's straight section. The rooms are shown side by side for clarity,
+not as a survey of the building. The schematic main-track plan totals about 250 feet; yard and
+turnout details are omitted.
+
+[Open the full-size plan](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
+for a closer look at the names and tracks.
 
 <!-- BEGIN GENERATED: show-layout -->
 
-[![Two open display islands each carry a double-track loop.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="285" loading="lazy" }](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
+[![Schematic of two independent double-track loops in separate rooms, with builder areas and bridges.](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg){ width="720" height="468" loading="lazy" }](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg)
 
 ### Members with a display {#members-on-the-display-plan}
 
 Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, Steve.
 
-<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg). Builder areas: Neil, Jason, Michael, Joel, Derek, Steve, DT, Kerry, Stash, Mark, Anna, Lisa, Roger. -->
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2024-01-nicholas_conservatory/layout.svg). Builder areas: Roger, Derek, Jason, Stash, Kerry, Neil, Neil, Neil, Mark, Steve, DT, Joel, Michael, Lisa, Anna. -->
 
 <!-- END GENERATED: show-layout -->
 

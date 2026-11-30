@@ -2,16 +2,14 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Aurora show
+# Aurora Public Library - Santori Branch
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
 **April 15 - 16, 2028**
 
-Aurora, IL
-
-Venue to be announced.
+101 S. River Street, Aurora, IL 60506
 
 </div>
 <div class="show-intro__media">
@@ -45,8 +43,8 @@ Venue to be announced.
 <time class="show-calendar__day" datetime="2028-04-12">12</time>
 <time class="show-calendar__day" datetime="2028-04-13">13</time>
 <time class="show-calendar__day" datetime="2028-04-14">14</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2028-04-15">15<span class="visually-hidden">: Aurora show</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2028-04-16">16<span class="visually-hidden">: Aurora show</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2028-04-15">15<span class="visually-hidden">: Aurora Public Library - Santori Branch</span></time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2028-04-16">16<span class="visually-hidden">: Aurora Public Library - Santori Branch</span></time>
 <time class="show-calendar__day" datetime="2028-04-17">17</time>
 <time class="show-calendar__day" datetime="2028-04-18">18</time>
 <time class="show-calendar__day" datetime="2028-04-19">19</time>
@@ -70,3 +68,7 @@ Venue to be announced.
 
 </div>
 </div>
+
+## External links
+
+- [Santori Library location and hours](https://www.aurorapubliclibrary.org/SantoriLibrary)

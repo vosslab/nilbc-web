@@ -1,6 +1,7 @@
 """Keep visitor facts in individually written show pages consistent with the catalog."""
 
 import re
+import runpy
 
 import markdown_it
 import markdown_it.tree
@@ -25,6 +26,26 @@ def prose(node: markdown_it.tree.SyntaxTreeNode) -> str:
 def test_show_directories_match_the_catalog() -> None:
 	pages = {page.parent.name for page in SHOWS_DIR.glob("*/index.md")}
 	assert pages == {show.id for show in CATALOG}, "Keep one individual page per catalog entry"
+
+
+def test_shared_photo_credit_preserves_uploader_without_claiming_photography() -> None:
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	credit = "NILTC archive; uploaded by Artemis3494"
+	source_url = "https://example.org/club-photos"
+	regions = photo_module["show_photo_regions"]({"show": {
+		"source_url": source_url,
+		"images": [
+			{
+				"path": f"photos/{name}.webp", "alt": "LEGO train display",
+				"width": 800, "height": 600, "credit": credit,
+			}
+			for name in ("overview", "detail")
+		],
+	}})
+	credit_region = regions["show"]["show-photo-credit"]
+	assert credit in credit_region
+	assert f"]({source_url})" in credit_region
+	assert not re.search(r"\bphotos? by\b", credit_region, re.IGNORECASE)
 
 
 def test_display_plan_credits_each_name_once_and_hides_drawing_notes() -> None:

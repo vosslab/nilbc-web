@@ -14,14 +14,14 @@ Tinley Park
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/tinley_park_public_library.webp"><img src="../../assets/images/venues/tinley_park_public_library.webp" alt="Brick-and-glass front entrance of Tinley Park Public Library." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Tinley Park Public Library, 2017.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_open_top_brewery_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_open_top_brewery_2025.webp" alt="An open-top reddish-brown LEGO brewery with gray tanks and pipes, minifigures, a glazed entrance, and surrounding model streets and vehicles." width="1200" height="1600" fetchpriority="high"></a>
+<figcaption>Open-top brewery model, Tinley Park, November 2025. Credit: NILTC archive; uploaded by SuzyQLew.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -43,12 +43,21 @@ Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 
 <!-- END GENERATED: show-layout -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025_thumb.webp" alt="Black model railway vehicles lying on their sides beside gray track, surrounded by rows of colorful brick-built horses on a white display base." width="480" height="640" loading="lazy"></a>
+<figcaption>Railway models among brick-built horses, Tinley Park, November 2025. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025_thumb.webp" alt="Toy figures around a black H-marked LEGO platform bordered by red, green, yellow and blue transparent pieces, with clear columns and a trophy behind it." width="640" height="328" loading="lazy"></a>
+<figcaption>Colorful plaza detail, Tinley Park, November 2025. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Tinley_Park_Public_Library_Main_Entrance.jpg">Tinley Park Public Library Main Entrance</a> by Drummergirl40. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

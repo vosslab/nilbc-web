@@ -18,7 +18,7 @@ Tinley Park
 <a class="show-video" href="https://www.youtube.com/watch?v=770-ELqjNSc">
 <img src="https://i.ytimg.com/vi/770-ELqjNSc/hq720.jpg" srcset="https://i.ytimg.com/vi/770-ELqjNSc/mqdefault.jpg 320w, https://i.ytimg.com/vi/770-ELqjNSc/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
 <span>Watch the Tinley Park setup</span></a>
-<figcaption>Builders bring the display into the library on Friday before the show. Video by 187-J4CK4L.</figcaption>
+<figcaption>Builders bring the display into the library on Friday before the show. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>
 
 </div>

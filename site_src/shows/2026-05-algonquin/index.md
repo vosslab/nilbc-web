@@ -97,6 +97,6 @@ Jason, Kerry, Mark, Neil, Roger, Stash, Susan, Tyler.
 
 ### Photo credit
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-05-02-algonquin) &middot; Photos by NILTC archive; uploaded by Kerbear.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-05-02-algonquin) &middot; NILTC archive; uploaded by Kerbear.
 
 <!-- END GENERATED: show-photo-credit -->

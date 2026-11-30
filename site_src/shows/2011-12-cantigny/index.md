@@ -14,14 +14,12 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
-
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/cantigny.webp"><img src="../../assets/images/venues/cantigny.webp" alt="Cantigny&#x27;s brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers." width="1120" height="700" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Cantigny, 2023.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a class="show-video" href="https://www.youtube.com/watch?v=561rFrU10Fo">
+<img src="https://i.ytimg.com/vi/561rFrU10Fo/hq720.jpg" srcset="https://i.ytimg.com/vi/561rFrU10Fo/mqdefault.jpg 320w, https://i.ytimg.com/vi/561rFrU10Fo/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
+<span>Watch the 2011 Cantigny setup</span></a>
+<figcaption>A time-lapse of thirteen hours of setup on December 9 for the club's tenth annual show. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>
-
-<!-- END GENERATED: venue-photo -->
 
 </div>
 </div>
@@ -38,15 +36,8 @@ A total of 18 club members brought builds to Cantigny.
 
 ## External links
 
+- [Watch on YouTube](https://www.youtube.com/watch?v=561rFrU10Fo)
 - [Daily Herald show coverage](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)
 - [Club president Jamie LeBlanc's interview on ABC 7 News](https://www.youtube.com/watch?v=ORXohdnQA_g)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Show photo album on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126)
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Fountain_garden_WIKI.jpg">Fountain garden WIKI</a> by Gusolie. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

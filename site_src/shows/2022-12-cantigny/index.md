@@ -18,7 +18,7 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 <a class="show-video" href="https://www.youtube.com/watch?v=QWoubb71WRw">
 <img src="https://i.ytimg.com/vi/QWoubb71WRw/hq720.jpg" srcset="https://i.ytimg.com/vi/QWoubb71WRw/mqdefault.jpg 320w, https://i.ytimg.com/vi/QWoubb71WRw/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
 <span>Watch the holiday show setup</span></a>
-<figcaption>A time-lapse of the club setting up for the twentieth annual show. Video by 187-J4CK4L.</figcaption>
+<figcaption>A time-lapse of the club setting up for the twentieth annual show. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>
 
 </div>

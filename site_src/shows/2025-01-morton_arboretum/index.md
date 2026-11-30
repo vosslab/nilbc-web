@@ -14,14 +14,14 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/morton_arboretum.webp"><img src="../../assets/images/venues/morton_arboretum.webp" alt="The stone-and-brick entrance of the Morton Arboretum Visitor Center and its covered breezeway in Lisle, Illinois." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Morton Arboretum, 2022.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp"><img src="../../assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp" alt="A gray LEGO castle gate above blue model water, with a lowered brown drawbridge, horse and cart, guards, and a boat with a white eagle-emblem sail." width="1600" height="1146" fetchpriority="high"></a>
+<figcaption>Castle gate and drawbridge, Morton Arboretum, January 2025.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -48,10 +48,10 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Jason, Jim, Kerry (Castle
 
 - [Morton Arboretum](https://mortonarb.org/)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Mortonarbvisitorcenter2022.jpg">Morton Arboretum Visitor Center in March 2022</a> by Sea Cow. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
+NILTC archive; uploaded by Kerbear.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

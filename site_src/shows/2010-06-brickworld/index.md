@@ -14,6 +14,13 @@ Westin North Shore Hotel, Wheeling, IL
 </div>
 <div class="show-intro__media">
 
+<figure class="show-photo show-photo--lead">
+<a class="show-video" href="https://www.youtube.com/watch?v=2EGj0zPVENI">
+<img src="https://i.ytimg.com/vi/2EGj0zPVENI/hq720.jpg" srcset="https://i.ytimg.com/vi/2EGj0zPVENI/mqdefault.jpg 320w, https://i.ytimg.com/vi/2EGj0zPVENI/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
+<span>Watch the 2010 Brickworld setup</span></a>
+<figcaption>Day-one setup in the Westin's main ballroom, with the club's large layout in the center. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
+</figure>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,5 +74,6 @@ Westin North Shore Hotel, Wheeling, IL
 
 ## External links
 
+- [Watch on YouTube](https://www.youtube.com/watch?v=2EGj0zPVENI)
 - [Matt De Lanoy's Planet Express headquarters on Flickr](https://www.flickr.com/photos/pepa_quin/4729801909/)
 - [Planet Express photo album by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/albums/72157624347519408/)

@@ -14,6 +14,35 @@ St. Charles
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp"><img src="../../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp" alt="A brick-built city beside a blue waterfront, with a tan tower, turquoise windows, streets, a fountain plaza, and curving railway tracks." width="1150" height="820" fetchpriority="high"></a>
+<figcaption>City, waterfront and railway detail at St. Charles Public Library, March 2025.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Show layout {#display-plan}
+
+This simplified drawing shows the planned display footprints and main railway routes, including
+the short bridge. It is not a table inventory or a record of the installed arrangement.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Two main railway routes circle stepped display footprints and cross a short bridge.](../../assets/images/shows/2025-03-st_charles/layout.svg){ width="720" height="344" loading="lazy" }](../../assets/images/shows/2025-03-st_charles/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Derek, Jason, Kevin K., Lisa, Mark, Michael, Neil, Roger, Scott H.
+
+<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-03-st_charles/layout.svg). Builder areas: Mark, Mark, Michael, Lisa, Derek, Kevin K., Roger, Neil, Scott H., Jason. -->
+
+<!-- END GENERATED: show-layout -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,27 +96,15 @@ St. Charles
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
-## Show layout {#display-plan}
-
-This simplified drawing shows the planned display footprints and main railway routes, including
-the short bridge. It is not a table inventory or a record of the installed arrangement.
-
-<!-- BEGIN GENERATED: show-layout -->
-
-[![Two main railway routes circle stepped display footprints and cross a short bridge.](../../assets/images/shows/2025-03-st_charles/layout.svg){ width="720" height="344" loading="lazy" }](../../assets/images/shows/2025-03-st_charles/layout.svg)
-
-### Members with a display {#members-on-the-display-plan}
-
-Derek, Jason, Kevin K., Lisa, Mark, Michael, Neil, Roger, Scott H.
-
-<!-- Simplified from Roger Snow's drawing (revision A). [Open full-size plan](../../assets/images/shows/2025-03-st_charles/layout.svg). Builder areas: Mark, Mark, Michael, Lisa, Derek, Kevin K., Roger, Neil, Scott H., Jason. -->
-
-<!-- END GENERATED: show-layout -->
-
 ## External links
 
 - [St. Charles Public Library](https://www.scpld.org/)
 - [Chicago Tribune covered the club's St. Charles show](https://www.chicagotribune.com/2025/03/24/for-lego-fans-show-in-st-charles-hits-the-spot/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC archive; uploaded by Scooty-Puff Jr..
+
+<!-- END GENERATED: show-photo-credit -->

@@ -32,9 +32,25 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Mount Prospect Public Library, August 2026](2026-08-mount_prospect/index.md)
+
+[![A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature city of red, cream and gray towers and tree-lined streets.](../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp){ width="1600" height="1200" loading="lazy" }](2026-08-mount_prospect/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Algonquin Area Public Library, May 2026](2026-05-algonquin/index.md)
 
 [![Colorful brick-built animals on white stepped shelves, including a moose, giraffe, zebra, purple elephant, and red-and-yellow horse.](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp){ width="1600" height="1188" loading="lazy" }](2026-05-algonquin/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brick Days Omaha, April 2026](2026-04-brick_days/index.md)
+
+[![A LEGO farm with a gray-roofed farmhouse, a red barn with exposed tan roof framing, a silo, a blue stream and bridges, and horse-drawn buggies.](../assets/images/shows/2026-04-brick_days/photos/brick_days_farm_2026.webp){ width="1600" height="1200" loading="lazy" }](2026-04-brick_days/index.md)
 
 </section>
 
@@ -48,9 +64,41 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Aurora Public Library - Santori Branch, March 2026](2026-03-aurora/index.md)
+
+[![A snow-covered brick-built woodland railway with bridges, a dark mill-like building, and connected architectural displays on black-skirted tables beside tall library windows.](../assets/images/shows/2026-03-aurora/photos/aurora_winter_railway_2026.webp){ width="1600" height="900" loading="lazy" }](2026-03-aurora/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Schaumburg Township District Library, February 2026](2026-02-schaumburg/index.md)
+
+[![LEGO freight cars on parallel tracks, including a brown coal hopper and a red wagon carrying a yellow backhoe beside a pink-dressed minifigure.](../assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp){ width="1600" height="1200" loading="lazy" }](2026-02-schaumburg/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Morton Arboretum, January 2026](2026-01-morton_arboretum/index.md)
+
+[![Two parallel LEGO railway tracks beside a detailed town street, with a blue Conrail locomotive, colorful buildings, a red delivery truck, crosswalks, and a yellow food cart.](../assets/images/shows/2026-01-morton_arboretum/photos/morton_railway_town_2026.webp){ width="1600" height="1126" loading="lazy" }](2026-01-morton_arboretum/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Arlington Heights Memorial Library, December 2025](2025-12-arlington_heights/index.md)
 
 [![Red-and-white striped market stalls, crowds of minifigures, snowy trees, and a red sleigh in a brick-built winter fair.](../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp){ width="1600" height="1200" loading="lazy" }](2025-12-arlington_heights/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Tinley Park Public Library, November 2025](2025-11-tinley_park/index.md)
+
+[![An open-top reddish-brown LEGO brewery with gray tanks and pipes, minifigures, a glazed entrance, and surrounding model streets and vehicles.](../assets/images/shows/2025-11-tinley_park/photos/tinley_open_top_brewery_2025.webp){ width="1200" height="1600" loading="lazy" }](2025-11-tinley_park/index.md)
 
 </section>
 
@@ -67,6 +115,54 @@ photos from members. Flickr requires sign-in to view the pool.
 ## [Barrington Area Library, September 2025](2025-09-barrington/index.md)
 
 [![A brick-built rocky hill with dense green and yellow foliage, blue water, a small sailboat, railway tracks, and a yellow lattice tower.](../assets/images/shows/2025-09-barrington/photos/barrington_landscape_2025.webp){ width="1600" height="1200" loading="lazy" }](2025-09-barrington/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brickworld - Chicago, June 2025](2025-06-brickworld/index.md)
+
+[![A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC.](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp){ width="1600" height="733" loading="lazy" }](2025-06-brickworld/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [St. Charles Public Library, March 2025](2025-03-st_charles/index.md)
+
+[![A brick-built city beside a blue waterfront, with a tan tower, turquoise windows, streets, a fountain plaza, and curving railway tracks.](../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp){ width="1150" height="820" loading="lazy" }](2025-03-st_charles/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Morton Arboretum, January 2025](2025-01-morton_arboretum/index.md)
+
+[![A gray LEGO castle gate above blue model water, with a lowered brown drawbridge, horse and cart, guards, and a boat with a white eagle-emblem sail.](../assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp){ width="1600" height="1146" loading="lazy" }](2025-01-morton_arboretum/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brickworld Holiday Joy, December 2024](2024-12-brickworld_holiday_joy/index.md)
+
+[![Illuminated LEGO shops line a street with snow-topped trees and a horse-drawn carriage, above an arched retaining wall and railway switches.](../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp){ width="1600" height="1200" loading="lazy" }](2024-12-brickworld_holiday_joy/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Poplar Creek Public Library, October 2024](2024-10-streamwood/index.md)
+
+[![A green LEGO monster between brown and yellow high-rises, with miniature street figures, vehicles, and a black-and-red steam locomotive in front.](../assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp){ width="1230" height="1030" loading="lazy" }](2024-10-streamwood/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Morton Arboretum, February 2024](2024-02-morton_arboretum/index.md)
+
+[![A large LEGO city and railway layout with tall buildings and a green arched structure, surrounded by visitors in the exhibition room.](../assets/images/shows/2024-02-morton_arboretum/photos/morton_railway_city_overview_2024.webp){ width="1600" height="1200" loading="lazy" }](2024-02-morton_arboretum/index.md)
 
 </section>
 

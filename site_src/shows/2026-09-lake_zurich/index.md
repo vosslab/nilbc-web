@@ -71,6 +71,24 @@ Lake Zurich
 
 <!-- END GENERATED: show-photo-gallery -->
 
+## Show layout {#display-plan}
+
+Two main tracks cross three narrow spans around an open center, with a separate display island.
+This schematic shows exhibit envelopes, not individual table seams. The main-track plan totals
+about 170 feet; dense yard and turnout detail is omitted. Uncertain island allocations remain neutral.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Exhibit envelopes surround an open center, with two simplified main tracks, three connecting spans, and a separate display island. Dense yard trackwork is omitted.](../../assets/images/shows/2026-09-lake_zurich/layout.svg){ width="720" height="519" loading="lazy" }](../../assets/images/shows/2026-09-lake_zurich/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Adam, Chris, DT, Kerry, Mark (Horse, Art, Drive), Matt, Neil, Roger (Space), Steve, Susan.
+
+<!-- Simplified from Roger Snow's drawing (revision unlettered). [Open full-size plan](../../assets/images/shows/2026-09-lake_zurich/layout.svg). Builder areas: Chris, DT, Steve, Neil, Matt, Roger, Roger, Roger, Mark, Mark, Mark, Susan, Kerry, Kerry, Adam. -->
+
+<!-- END GENERATED: show-layout -->
+
 ## External links
 
 - [Ela Area Public Library](https://www.eapl.org/)
@@ -79,6 +97,6 @@ Lake Zurich
 
 ### Photo credit
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area) &middot; Photos by NILTC archive; uploaded by Kerbear.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area) &middot; NILTC archive; uploaded by Kerbear.
 
 <!-- END GENERATED: show-photo-credit -->

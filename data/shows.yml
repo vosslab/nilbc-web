@@ -477,8 +477,7 @@ venues:
     state: IL
 events:
 - id: 2028-11-tinley_park
-  name: Tinley Park show
-  venue: tinley_park_location_pending
+  venue: tinley_park_public_library
   month: '2028-11'
 - id: 2028-08-mount_prospect
   venue: mount_prospect_public_library
@@ -490,8 +489,7 @@ events:
   start_date: '2028-06-17'
   end_date: '2028-06-18'
 - id: 2028-04-aurora
-  name: Aurora show
-  venue: aurora_location_pending
+  venue: aurora_public_library_santori_branch
   start_date: '2028-04-15'
   end_date: '2028-04-16'
 - id: 2028-03-morton_arboretum
@@ -767,7 +765,7 @@ events:
   venue: nicholas_conservatory_gardens
   start_date: '2024-01-27'
   end_date: '2024-01-28'
-  planned_main_track_feet: 230
+  planned_main_track_feet: 250
   layout_style: Dual loops
 - id: 2023-12-brickworld_holiday_joy
   name: Brickworld Holiday Joy

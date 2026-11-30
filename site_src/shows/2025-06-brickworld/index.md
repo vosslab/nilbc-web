@@ -14,14 +14,14 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp" alt="A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC." width="1600" height="733" fetchpriority="high"></a>
+<figcaption>Collaborative Castle Display by members of NILTC, Brickworld Chicago, June 2025.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -48,10 +48,10 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 
 - [Brickworld - Chicago](https://brickworld.com/chicago)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Schaumburg_Renaissance_Hotel_and_Convention_Center_(2388813462).jpg">Schaumburg Renaissance Hotel and Convention Center</a> by Tony Webster. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cropped to 16:10 and converted to WebP.</p>
+NILTC archive; uploaded by PepaQuin.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

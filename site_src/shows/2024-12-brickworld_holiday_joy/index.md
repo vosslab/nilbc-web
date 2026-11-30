@@ -16,14 +16,14 @@ Schaumburg, IL
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp" alt="Illuminated LEGO shops line a street with snow-topped trees and a horse-drawn carriage, above an arched retaining wall and railway switches." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Illuminated holiday street at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -47,14 +47,45 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of
 
 <!-- END GENERATED: show-layout -->
 
+## Show video
+
+<figure class="show-photo show-photo--lead">
+<a class="show-video" href="https://www.youtube.com/watch?v=OD3DDRgVrMI">
+<img src="https://i.ytimg.com/vi/OD3DDRgVrMI/hq720.jpg" srcset="https://i.ytimg.com/vi/OD3DDRgVrMI/mqdefault.jpg 320w, https://i.ytimg.com/vi/OD3DDRgVrMI/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
+<span>Watch the 2024 Holiday Joy trains</span></a>
+<figcaption>A trackside clip from the club's display at Brickworld Holiday Joy, December 7-8, 2024. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
+</figure>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024_thumb.webp" alt="Two LEGO minifigures stand behind a gray-and-gold railing beside railway tracks, with globe lamps and a yellow cycle behind them." width="640" height="480" loading="lazy"></a>
+<figcaption>Trackside minifigure detail at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024_thumb.webp" alt="Parallel LEGO railway tracks curve between a blue waterfront with small boats and a town street, with a passing train and a landscaped fountain square." width="640" height="480" loading="lazy"></a>
+<figcaption>Waterfront and railway curve at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024_thumb.webp" alt="A red-brown LEGO building with a black roof stands on a yellow-edged platform beside curving railway tracks, bicycles, and a decorated holiday town." width="480" height="640" loading="lazy"></a>
+<figcaption>Trackside building and holiday town at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
+- [Watch on YouTube](https://www.youtube.com/watch?v=OD3DDRgVrMI)
 - [Village event calendar](https://myemail.constantcontact.com/Schaumburg-Progress-Report-for-Nov--22--2024.html?aid=ZltXMhM9kwk&soid=1102824136931)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Schaumburg_Renaissance_Hotel_and_Convention_Center_(2388813462).jpg">Schaumburg Renaissance Hotel and Convention Center</a> by Tony Webster. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cropped to 16:10 and converted to WebP.</p>
+NILTC archive; uploaded by Artemis3494.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

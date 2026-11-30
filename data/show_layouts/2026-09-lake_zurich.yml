@@ -1,0 +1,144 @@
+title: Ela Area Public Library show layout, September 2026
+description: Exhibit envelopes surround an open center, with two simplified main tracks, three connecting spans, and a separate display island. Dense yard trackwork is omitted.
+revision: unlettered
+schematic: true
+# Coordinates are studs at 3.2 studs per inch. These continuous polygons
+# represent visible exhibit envelopes, not an inventory of furniture joints.
+tables:
+  - [[0, 0], [928, 0], [928, 256], [640, 256], [640, 128], [448, 128], [448, 192], [320, 192], [320, 128], [128, 128], [128, 256], [0, 256]]
+  - [[-8, 384], [248, 384], [248, 768], [640, 768], [640, 896], [0, 896], [0, 768], [-8, 768]]
+  - [[800, 384], [928, 384], [928, 896], [736, 896], [736, 704], [800, 704]]
+  - [224, 1180, 704, 192]
+displays:
+  - member: chris
+    areas: [[0, 128, 128, 128]]
+  - member: dt
+    areas: [[128, 0, 192, 128]]
+  - member: steve
+    areas: [[320, 0, 128, 192]]
+  - member: neil
+    areas: [[448, 0, 192, 128]]
+  - member: matt
+    areas: [[640, 0, 288, 256]]
+  - member: roger
+    areas: [[-8, 384, 144, 384], [0, 768, 128, 128], [224, 1180, 256, 192]]
+  - member: mark
+    areas: [[256, 768, 192, 128]]
+  - member: mark
+    variant: 2
+    areas: [[448, 768, 192, 128]]
+  - member: mark
+    variant: 3
+    areas: [[736, 704, 192, 192]]
+  - member: susan
+    areas: [[800, 384, 128, 224]]
+  - member: kerry
+    areas: [[800, 608, 96, 96], [480, 1180, 96, 192]]
+  - member: adam
+    areas: [[624, 1180, 288, 192]]
+# Unnamed yard and club corner remain neutral. The full island is retained;
+# its two question-marked allocations have no display tint or individual credit.
+routes:
+  - id: outer
+    closed: true
+    points:
+      - [128, 8]
+      - [800, 8]
+      - [823.41, 10.31]
+      - [845.92, 17.13]
+      - [866.67, 28.22]
+      - [884.85, 43.15]
+      - [899.78, 61.33]
+      - [910.87, 82.08]
+      - [917.69, 104.59]
+      - [920, 128]
+      - [920, 768]
+      - [917.69, 791.41]
+      - [910.87, 813.92]
+      - [899.78, 834.67]
+      - [884.85, 852.85]
+      - [866.67, 867.78]
+      - [845.92, 878.87]
+      - [823.41, 885.69]
+      - [800, 888]
+      - [128, 888]
+      - [104.59, 885.69]
+      - [82.08, 878.87]
+      - [61.33, 867.78]
+      - [43.15, 852.85]
+      - [28.22, 834.67]
+      - [17.13, 813.92]
+      - [10.31, 791.41]
+      - [8, 768]
+      - [8, 128]
+      - [10.31, 104.59]
+      - [17.13, 82.08]
+      - [28.22, 61.33]
+      - [43.15, 43.15]
+      - [61.33, 28.22]
+      - [82.08, 17.13]
+      - [104.59, 10.31]
+      - [128, 8]
+  - id: inner
+    closed: true
+    points:
+      - [128, 24]
+      - [800, 24]
+      - [820.29, 26]
+      - [839.8, 31.92]
+      - [857.78, 41.53]
+      - [873.54, 54.46]
+      - [886.47, 70.22]
+      - [896.08, 88.2]
+      - [902, 107.71]
+      - [904, 128]
+      - [904, 768]
+      - [902, 788.29]
+      - [896.08, 807.8]
+      - [886.47, 825.78]
+      - [873.54, 841.54]
+      - [857.78, 854.47]
+      - [839.8, 864.08]
+      - [820.29, 870]
+      - [800, 872]
+      - [128, 872]
+      - [107.71, 870]
+      - [88.2, 864.08]
+      - [70.22, 854.47]
+      - [54.46, 841.54]
+      - [41.53, 825.78]
+      - [31.92, 807.8]
+      - [26, 788.29]
+      - [24, 768]
+      - [24, 128]
+      - [26, 107.71]
+      - [31.92, 88.2]
+      - [41.53, 70.22]
+      - [54.46, 54.46]
+      - [70.22, 41.53]
+      - [88.2, 31.92]
+      - [107.71, 26]
+      - [128, 24]
+bridges:
+  - routes: [outer, inner]
+    deck: [0, 256, 32, 128]
+  - routes: [outer, inner]
+    deck: [896, 256, 32, 128]
+  - routes: [outer, inner]
+    deck: [640, 864, 96, 32]
+labels:
+  - Chris
+  - {first_name: DT, display: dt}
+  - Steve
+  - Neil
+  - Matt
+  - {first_name: Roger, areas: [1], exhibit: Space}
+  - {first_name: Roger, areas: [2]}
+  - {first_name: Roger, areas: [3]}
+  - {first_name: Mark, display: mark, exhibit: Horse}
+  - {first_name: Mark, display: mark/2, exhibit: Art}
+  - {first_name: Mark, display: mark/3, exhibit: Drive}
+  - Susan
+  - {first_name: Kerry, areas: [1]}
+  - {first_name: Kerry, areas: [2]}
+  - Adam

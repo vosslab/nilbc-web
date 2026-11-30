@@ -14,14 +14,14 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/schaumburg_public_library_central.webp"><img src="../../assets/images/venues/schaumburg_public_library_central.webp" alt="Schaumburg Central Library beyond the Town Square pond and fountain." width="1056" height="660" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Schaumburg Township District Library, 2012.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp" alt="LEGO freight cars on parallel tracks, including a brown coal hopper and a red wagon carrying a yellow backhoe beside a pink-dressed minifigure." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Freight railway detail, Schaumburg, February 2026.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -46,15 +46,36 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 
 <!-- END GENERATED: show-layout -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026_thumb.webp" alt="Brick-built Mater tow truck and red Lightning McQueen on a gray tiled street, with a pink-dressed minifigure between them and buildings behind." width="640" height="491" loading="lazy"></a>
+<figcaption>Mater and Lightning McQueen, Schaumburg, February 2026.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_pixel_flower_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_pixel_flower_2026_thumb.webp" alt="A black-outlined LEGO pixel flower with red petals, a yellow center, and green leaves in a reddish-brown pot, with a pink-dressed minifigure and curved railway tracks." width="480" height="640" loading="lazy"></a>
+<figcaption>Pixel flower beside the railway, Schaumburg, February 2026.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_medieval_forge_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_medieval_forge_2026_thumb.webp" alt="Medieval-style LEGO forge with a tan roof, gray-and-white masonry, a covered hearth, tool-filled crates, and minifigures on green baseplates." width="640" height="480" loading="lazy"></a>
+<figcaption>Medieval forge detail, Schaumburg, February 2026.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Schaumburg Township District Library](https://www.schaumburglibrary.org/)
 - [Library winter program guide](https://issuu.com/schaumburglibrary/docs/winter_guide_2025)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Library_-_panoramio_(8).jpg">Library</a> by bogdanstepniak. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Cropped to 16:10 and converted to WebP.</p>
+NILTC member photo archive; uploaded by Kerbear.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

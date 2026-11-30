@@ -2,24 +2,39 @@
 
 ### Additions and New Features
 
+- Integrate 26 independently admitted show photographs on eleven new gallery pages, with 41
+  reviewed WebP renditions and native full-image links. Preserve the separate ten-photo Morton
+  2026 gallery and publish the reviewed full-frame Morton February 2024 overview.
+- Add nine source-matched Kevin video players and update ten existing player credits across
+  nineteen pages. Preserve linked Kevin K. (@ErasureMode) credits and native YouTube fallbacks.
+- Refresh current gap documents and the complete 179-route AFTER inventory for all follow-ons:
+  31 diagrams, 20 exhibit-photo leads, 22 video leads, 52 venue-photo leads, and 60 no-image leads.
 - Add dated, already-published archive photographs to FAQ, Glossary, Press & coverage, and
   Past shows, preserving their existing credits and native full-image links.
 - Add the existing double-straight-track image to Display standards and a limited original
   tabletop cut-outline/support-centerline SVG to Tables. The latter is not a construction plan.
-- Add the complete [AFTER visual inventory](active_plans/audits/page_visual_survey_after.md),
+- Add the complete [page_visual_survey_after.md](active_plans/audits/page_visual_survey_after.md),
   preserving the frozen BEFORE audit: all 179 routes, 19 candidate dispositions, and two photo moves.
 - Add six source-reviewed show diagrams: Brick Days in 2024, 2025, and 2026; St. Charles and
-  Villa Park in 2025; and Schaumburg in 2026. The layout inventory grows from 23 to 29.
+  Villa Park in 2025; and Schaumburg in 2026. This earlier checkpoint grew from 23 to 29;
+  the later Morton/Ela follow-on brings the current inventory to 31.
 - Recover Brick Days Omaha on April 25-26, 2026, at the Mid-America Center, with a catalog record,
   individual show page, exact-date calendar, and exhibit-footprint diagram.
 - Add [SHOW_LAYOUT_GAPS.md](SHOW_LAYOUT_GAPS.md) for supported diagrams and specific exclusions.
-  Refresh [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md) to cover all 154 show pages and enumerate
-  the 67 without a lead image, including the newly cataloged Omaha show.
+  The earlier [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md) checkpoint enumerated 67 pages without
+  a lead image; the final combined inventory above supersedes that historical count.
+- Add January 2026 Morton and September 2026 Ela exhibit-envelope schematics through the existing
+  layout pipeline, plus ten Morton show photos with uploader-only credits and native full-image links.
 
 ### Behavior or Interface Changes
 
+- Give the admitted exhibit photographs the intro lead slot, retaining four displaced calendars
+  intact farther down their pages. Move Holiday Joy's exact existing video figure under Show video
+  and retain its direct Watch on YouTube link; remove only replaced venue-photo/credit regions.
 - Move the existing About group photo and booking-page harbor photo near their opening text.
   Promote existing reminders into seven topic-specific Matchstick notes without changing shared CSS.
+- Move the unchanged primary booking link immediately after the opening paragraph, before the
+  harbor photo. Verify first-viewport visibility and keyboard focus at desktop and phone widths.
 - Render explicit `routes: []` through the existing layout pipeline for exhibit-only drawings.
   Preserve table/display surfaces and credits; omit the Main track legend when no routes exist.
 - Remove unconditional final-drawing wording from generated layout source credits while preserving
@@ -50,6 +65,20 @@
 
 ### Fixes and Maintenance
 
+- Remove the misleading Photos by prefix from generated collection/uploader credits without
+  changing their metadata or source links. Preserve per-figure credits for mixed-uploader galleries.
+- Repair Tables' fraction-bearing linked-image Markdown with one native image anchor, retaining
+  alt text, 960-by-860 dimensions, lazy loading, caption, and correct built-relative asset URLs.
+- Update the existing Tinley Park browser assertion for its confirmed full address and precise
+  venue pin while retaining November-only timing, no date highlights, and native directions.
+- Rebuild January 2024 Nicholas Conservatory from the selected version-A drawing: separate the
+  conference-room and lobby loops, restore all 13 builders and Neil's three labeled areas, and
+  preserve Roger's full irregular allocation, both bridge openings, and Joel's sole mainline offset.
+  Correct the schematic main-track estimate to about 250 feet and add a visible full-size-plan link.
+- Assign April 2028 Aurora to Santori and November 2028 Tinley Park to their returning libraries.
+  Complete the May 2027 Brick Days address; verify full addresses and native directions on all 19
+  upcoming pages in an isolated strict build, with 168 focused tests and desktop/phone checks.
+  Preserve all dates, including Tinley Park's unconfirmed November days.
 - Correct the February 2018 choral fundraiser to Grace Lutheran School gymnasium, 7300 Division
   Street, River Forest, IL 60305, retaining its unique venue key and fundraiser identity.
 - Identify Warrenville's December 2017 venue as the Park District Recreation Center, 3S260 Warren
@@ -87,47 +116,80 @@
 
 ### Decisions and Failures
 
-- Exclude the January 2026 Morton diagram because projecting-curve and connection bank/deck
-  perimeters remain unsupported, not because it lacks a Tables heading. Exclude Ela's September
-  2026 diagram for missing current context/support; the available 2017 Tables drawing is not current.
-- Retain four assessed show-photo exclusions: St. Charles, Morton, and Schaumburg lack established
-  website reuse permission and photographer credit; Villa Park's candidate is from a prior show
-  and also lacks those rights/credit. Import no photos and leave both media catalogs unchanged.
+- Record the historical first-pass Morton/Ela schematic exclusions for uncertain support/context.
+  The supported envelope schematics added later supersede them; the 2017 Tables drawing still
+  supplies no 2026 Ela geometry.
+- Supersede the historical St. Charles, Morton, and Schaumburg blanket photo-rights/photographer
+  holds with the established website-reuse grant and neutral uploader attribution. The assessed
+  Villa Park image remains excluded because it depicts a prior occurrence, not April 2025.
+- Close two bounded gallery exclusions without clearing existing media: eleven unsupported-club
+  exhibit views and one posed portrait at Brick Days 2024; two unsupported convention exhibits and
+  five nonexhibit images at Brickworld 2024. The grant is not a new CC license or photographer claim.
 - Keep unresolved source choices and unmapped field changes qualified. The combined local build
   and browser checks below now verify integration, not complete booking/source coverage.
   Selected-source cleanup remains outside this follow-on; nothing is deployed.
 - Retain six short Brick Days calendar records without filler photographs/notes or false local maps.
-  Exclude presentation-photo extraction and third-party imports; preserve both media catalogs and
-  every canonical asset. The limited tabletop figure leaves unsupported construction details open.
-- Preserve 32 unresolved library and 13 unresolved nonlibrary occurrences and five qualified
-  historical-building inferences. Town-only future venue cards do not inherit old library branches;
-  all 154 event IDs, date fields, and other event metadata remain unchanged by this integration.
+  The earlier visual-only checkpoint imported no photos and preserved its media catalogs; the
+  later admitted galleries are separate changes. The limited tabletop figure leaves unsupported
+  construction details open.
+- Preserve qualified historical-building inferences and unresolved historic bookings. The earlier
+  address audit counted 32 library and 13 nonlibrary unresolved occurrences; that is historical,
+  not the final upcoming-address result. All 19 upcoming pages now have full addresses, with
+  Aurora, Schaumburg, and Tinley Park assigned to their accepted libraries and all dates preserved.
+- Supersede only the Morton/Ela schematic exclusions with supported exhibit envelopes, not physical
+  table inventories or as-built plans. Each plan estimates about 170 feet of main track; neither is
+  installed footage. The selected Morton club photos have reuse permission, without inferred photographers.
 
 ### Developer Tests and Notes
 
+- Final combined local verification: global generation writes exactly eighteen inspected outputs
+  and then passes `--check`; planner artwork check, member CSV regeneration, strict isolated build
+  (485 files), `npm run check`, all 2,799 pytest checks, and all sixteen maintained Playwright
+  contracts pass. The mandatory checkout disk-budget test passes; no gate is skipped or waived.
+- Re-read the complete current 179-route inventory and all 154 built venue cards; preserve all
+  nineteen frozen upcoming full addresses/date fields. Fresh desktop/phone verification covers
+  60 distinct routes, 120 unique cases, 244 decoded image instances, 180 native image/diagram
+  activations with exact bytes and Back, and 24 correct gallery-to-show clicks, without overflow,
+  clipping, page exceptions, or resource errors. Holiday Joy's two iframe cases are controlled
+  fixtures, not actual live playback. External maps, email, and geolocation activation remain unrun.
+- Preserve the adopted index, all nineteen pre-staged image blobs, accepted layout YAML/SVGs,
+  protected root output, frozen BEFORE/baseline, and historical source/proof records. Final evidence
+  remains private. No staging, commit, push, deployment, service operation, or source-archive write.
+- The following address/visual-only and source-specific test bullets are historical checkpoints,
+  superseded for combined currentness by the final verification above.
+- Nicholas-only verification passes 201 existing focused tests and 17 temporary source-registered
+  checks, event-scoped generation/currentness, and an isolated strict MkDocs build with stable input
+  hashes. Desktop and phone checks prove both plan links by pointer and keyboard, exact SVG-byte
+  readback, and Back navigation. Preserve private source/proof records; no permanent tests or deployment.
+- Close the address/visual and Booking work as a verified local checkpoint. Separate later
+  Nicholas Conservatory, Morton, and possible Ela diagram/photo follow-ons are not included in
+  this checkpoint's hashes or test claims; their source owners retain the incoming changes.
 - Inspect all nine proposed generated-region refreshes before writing; `--check` then passes.
   Strict MkDocs build passes with identical start/end input hashes and 424 built files.
 - Verify all 154 built venue cards against their source address/directions/pin projection and
   re-read all 179 AFTER inventory rows. Inspect 47 routes at desktop and phone widths: 94 cases,
   84 decoded article-image instances, no page exceptions or page-level horizontal overflow.
   Exercise 24 new native full-image/diagram activations and branch-specific keyboard journeys.
-- `npm run check` and all 16 existing Playwright contracts pass on the current build. The full
-  pytest run reports 2,763 passed and one failure: the Markdown-link parser misreads Tables'
-  linked image alt text as a path. The inherited Tables source is outside this owner's edit scope;
-  real browser clicks, keyboard activation, and exact SVG-byte readback pass. The failure remains
-  reported, not waived. The mandatory checkout disk budget passes.
+- At the earlier address/visual checkpoint, `npm run check` and sixteen Playwright contracts passed;
+  pytest reported 2,778 passed and one Tables linked-image parser failure. The later native-anchor
+  repair fixes that failure without a waiver. The final full-suite result is recorded above.
 - Retain existing warnings: five `html_to_pdf` console warnings, one Playwright sort-comparator
   warning, missing package-lock, and the Material MkDocs 2 advisory; no Node unit-test files match.
   Two isolated-preview favicon 404s after direct-image navigation do not affect content assets.
-- Preserve the inherited Git index/staged diff, all 29 layout YAML/SVG pairs, canonical assets,
-  generator/hooks/tests/configuration, and frozen BEFORE audit. No permanent test or dependency
-  is added. Browser evidence is local quality-90 WebP; deployment and external navigation are unrun.
+- Preserve all 29 layout YAML/SVG pairs, canonical assets, generator/hooks/tests/configuration,
+  and frozen BEFORE audit. An externally observed commit changed HEAD, the index, and staged state
+  during final readback; the original captures remain available and no reset was attempted.
+  No permanent test or dependency is added. Browser evidence is local quality-90 WebP;
+  deployment and external navigation are unrun.
 - Add one stable table-only load/render regression while retaining required routes-list, nonempty
   table, privacy, railway-support, and bridge validation. Add no permanent per-event inventory tests.
 - Remove tests that repeated current catalog contents or duplicated visitor journeys. Keep
   checks for photo attribution, archive dates, desktop and phone navigation, and the original
   photo links. Check R104 circle footage at report precision and builder labels against rails,
   bridge decks, and the map frame.
+- Morton/Ela source integration passed 210 focused existing tests, event-scoped layout currentness,
+  exact renderer/helper readback, and nineteen Morton WebP decodes. The separate final combined
+  generation, suites, strict build, and desktop/phone acceptance are now complete above.
 
 ## 2026-11-28
 

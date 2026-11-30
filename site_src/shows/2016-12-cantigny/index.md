@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 <a class="show-video" href="https://www.youtube.com/watch?v=y3MhNBn4sgc">
 <img src="https://i.ytimg.com/vi/y3MhNBn4sgc/hq720.jpg" srcset="https://i.ytimg.com/vi/y3MhNBn4sgc/mqdefault.jpg 320w, https://i.ytimg.com/vi/y3MhNBn4sgc/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
 <span>Watch the Cantigny setup</span></a>
-<figcaption>A time-lapse of the Cantigny exhibit taking shape on December 9. Video by 187-J4CK4L.</figcaption>
+<figcaption>A time-lapse of the Cantigny exhibit taking shape on December 9. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>
 
 </div>

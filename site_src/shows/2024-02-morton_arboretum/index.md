@@ -14,14 +14,14 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/morton_arboretum.webp"><img src="../../assets/images/venues/morton_arboretum.webp" alt="The stone-and-brick entrance of the Morton Arboretum Visitor Center and its covered breezeway in Lisle, Illinois." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Morton Arboretum, 2022.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2024-02-morton_arboretum/photos/morton_railway_city_overview_2024.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/morton_railway_city_overview_2024.webp" alt="A large LEGO city and railway layout with tall buildings and a green arched structure, surrounded by visitors in the exhibition room." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>City and railway display at Morton Arboretum, February 2024.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -47,10 +47,10 @@ Andrew, Derek, Jim, Kevin, Mark, Matt, Michael, Neil, Roger, Scott H., Steve.
 
 - [Morton Arboretum](https://mortonarb.org/)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Mortonarbvisitorcenter2022.jpg">Morton Arboretum Visitor Center in March 2022</a> by Sea Cow. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
+NILTC archive; uploaded by Neil V..
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

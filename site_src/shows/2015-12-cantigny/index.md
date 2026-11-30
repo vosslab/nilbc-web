@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 <a class="show-video" href="https://www.youtube.com/watch?v=sub_Cp9ksCs">
 <img src="https://i.ytimg.com/vi/sub_Cp9ksCs/hq720.jpg" srcset="https://i.ytimg.com/vi/sub_Cp9ksCs/mqdefault.jpg 320w, https://i.ytimg.com/vi/sub_Cp9ksCs/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
 <span>Watch the Cantigny setup</span></a>
-<figcaption>Builders prepare the display on the Friday before the holiday show. Video by 187-J4CK4L.</figcaption>
+<figcaption>Builders prepare the display on the Friday before the holiday show. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>
 
 </div>

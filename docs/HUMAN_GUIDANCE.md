@@ -16,8 +16,16 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Generate static lists from YAML to Markdown locally, then commit and push the generated files.
 - Keep date-dependent content such as the next show in the GitHub Actions build.
 - Keep individual show pages editable so their content can vary from show to show.
+- April 2028 in Aurora returns to Santori, and November 2028 in Tinley Park returns to its library.
+  Give every future show its full address; only Tinley Park still needs exact dates.
 - Use an LLM to supervise the conversion from Roger's PDF or image drawing to the site SVG.
   Tools help the LLM interpret each drawing. The renderer reproduces the reviewed layout.
+- Roger's PNG and image drawings are also authoritative sources, not only his PDFs.
+- Use the selected whole Morton drawing as the base. Later diagram details supplement it;
+  retain whole-drawing geometry outside each detail crop.
+- Club Discord photographs are posted for club use on social media and may also be used on the
+  club website. Keep privacy screening and accurate attribution; this is not a reuse license
+  for third-party web photographs.
 - Finish show-content recovery through agent-owned milestones, independent agent assessments,
   and automated checks, without human review or approval dependencies.
 - Exclude unsupported or unauthorized sources with a recorded reason. Missing evidence, access,

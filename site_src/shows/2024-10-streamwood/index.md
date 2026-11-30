@@ -14,6 +14,41 @@ Streamwood
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp" alt="A green LEGO monster between brown and yellow high-rises, with miniature street figures, vehicles, and a black-and-red steam locomotive in front." width="1230" height="1030" fetchpriority="high"></a>
+<figcaption>Monster and city detail, Poplar Creek Public Library, October 2024.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Display
+
+The library advertised about 200 feet of track.
+
+Cityscapes and running trains filled the display.
+
+## Show layout {#display-plan}
+
+Two tracks circled an open center and crossed bridges on two sides of the display.
+The main tracks totaled about 200 feet.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Two tracks loop around an open center, with short bridges spanning gaps.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="450" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
+
+<!-- Simplified from Roger Snow's drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-10-streamwood/layout.svg). Builder areas: Roger, Derek, Matt, Neil, Stash, Kerry, Michael, Jason, Mark, Joel, Steve, DT, Mark. -->
+
+<!-- END GENERATED: show-layout -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -63,32 +98,14 @@ Streamwood
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
-## Display
-
-The library advertised about 200 feet of track.
-
-Cityscapes and running trains filled the display.
-
-## Show layout {#display-plan}
-
-Two tracks circled an open center and crossed bridges on two sides of the display.
-The main tracks totaled about 200 feet.
-
-<!-- BEGIN GENERATED: show-layout -->
-
-[![Two tracks loop around an open center, with short bridges spanning gaps.](../../assets/images/shows/2024-10-streamwood/layout.svg){ width="720" height="450" loading="lazy" }](../../assets/images/shows/2024-10-streamwood/layout.svg)
-
-### Members with a display {#members-on-the-display-plan}
-
-Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
-
-<!-- Simplified from Roger Snow's drawing (revision B). [Open full-size plan](../../assets/images/shows/2024-10-streamwood/layout.svg). Builder areas: Roger, Derek, Matt, Neil, Stash, Kerry, Michael, Jason, Mark, Joel, Steve, DT, Mark. -->
-
-<!-- END GENERATED: show-layout -->
-
 ## External links
 
 - [Library fall newsletter](https://pclib.org/sitemedia/documents/newsletters/Fall_2024.pdf)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC archive; uploaded by PepaQuin.
+
+<!-- END GENERATED: show-photo-credit -->

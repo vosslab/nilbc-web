@@ -91,6 +91,6 @@ Adam, Anna, Derek, Eric, Jason, Kerry, Mark, Matt, Neil, Rob, Roger.
 
 ### Photo credit
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-09-06-barrington) &middot; Photos by NILTC archive; uploaded by Jason C.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-09-06-barrington) &middot; NILTC archive; uploaded by Jason C.
 
 <!-- END GENERATED: show-photo-credit -->

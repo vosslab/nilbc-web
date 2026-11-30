@@ -74,6 +74,6 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 
 ### Photo credit
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-10-25-oswego) &middot; Photos by NILTC archive; uploaded by Andertoons.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-10-25-oswego) &middot; NILTC archive; uploaded by Andertoons.
 
 <!-- END GENERATED: show-photo-credit -->

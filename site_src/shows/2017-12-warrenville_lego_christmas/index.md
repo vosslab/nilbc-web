@@ -19,7 +19,7 @@ The show took place at the Warrenville Park District Recreation Center,
 <a class="show-video" href="https://www.youtube.com/watch?v=inOjqYl-z6w">
 <img src="https://i.ytimg.com/vi/inOjqYl-z6w/hqdefault.jpg" alt="" width="480" height="360" fetchpriority="high" referrerpolicy="no-referrer">
 <span>Watch the Warrenville setup</span></a>
-<figcaption>The club sets up at Warrenville Park District for the December show. Video by 187-J4CK4L.</figcaption>
+<figcaption>The club sets up at Warrenville Park District for the December show. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>
 
 </div>

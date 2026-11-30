@@ -14,6 +14,13 @@ Westin North Shore Hotel, Wheeling, IL
 </div>
 <div class="show-intro__media">
 
+<figure class="show-photo show-photo--lead">
+<a class="show-video" href="https://www.youtube.com/watch?v=kK4vBYX63sQ">
+<img src="https://i.ytimg.com/vi/kK4vBYX63sQ/hq720.jpg" srcset="https://i.ytimg.com/vi/kK4vBYX63sQ/mqdefault.jpg 320w, https://i.ytimg.com/vi/kK4vBYX63sQ/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
+<span>Watch the 2012 Brickworld setup</span></a>
+<figcaption>The main ballroom takes shape during setup on June 13, ahead of the public weekend. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
+</figure>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,3 +74,7 @@ Westin North Shore Hotel, Wheeling, IL
 
 </div>
 </div>
+
+## External links
+
+- [Watch on YouTube](https://www.youtube.com/watch?v=kK4vBYX63sQ)

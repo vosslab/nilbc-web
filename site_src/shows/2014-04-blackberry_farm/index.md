@@ -14,6 +14,13 @@ Aurora, IL
 </div>
 <div class="show-intro__media">
 
+<figure class="show-photo show-photo--lead">
+<a class="show-video" href="https://www.youtube.com/watch?v=KcTVSImKHEw">
+<img src="https://i.ytimg.com/vi/KcTVSImKHEw/hq720.jpg" srcset="https://i.ytimg.com/vi/KcTVSImKHEw/mqdefault.jpg 320w, https://i.ytimg.com/vi/KcTVSImKHEw/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
+<span>Watch Kevin's Blackberry Farm display</span></a>
+<figcaption>Kevin K.'s city and railway display at Blackberry Farm, April 26-27, 2014. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
+</figure>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -64,3 +71,7 @@ Aurora, IL
 
 </div>
 </div>
+
+## External links
+
+- [Watch on YouTube](https://www.youtube.com/watch?v=KcTVSImKHEw)

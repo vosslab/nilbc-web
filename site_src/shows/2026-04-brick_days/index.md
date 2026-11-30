@@ -16,6 +16,36 @@ Mid-America Center, Council Bluffs, IA
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_farm_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_farm_2026.webp" alt="A LEGO farm with a gray-roofed farmhouse, a red barn with exposed tan roof framing, a silo, a blue stream and bridges, and horse-drawn buggies." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Farm exhibit at Brick Days Omaha, April 2026. Credit: NILTC member photo archive; uploaded by Artemis3494.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+## Show layout {#display-plan}
+
+The exhibit plan uses show-provided tables around an open center, with an adjoining
+square display and a detached rectangular display. It records table and display
+footprints rather than a shared club railway.
+
+<!-- BEGIN GENERATED: show-layout -->
+
+[![Two exhibit-table rows face an open center, with an adjoining square display and a detached rectangular display. No shared railway is depicted.](../../assets/images/shows/2026-04-brick_days/layout.svg){ width="720" height="448" loading="lazy" }](../../assets/images/shows/2026-04-brick_days/layout.svg)
+
+### Members with a display {#members-on-the-display-plan}
+
+Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
+
+<!-- Simplified from Roger Snow's drawing (revision unlettered). [Open full-size plan](../../assets/images/shows/2026-04-brick_days/layout.svg). Builder areas: Derek, Steve, DT, Kerry, Susan, Roger, Scott H., Stash. -->
+
+<!-- END GENERATED: show-layout -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -65,26 +95,26 @@ Mid-America Center, Council Bluffs, IA
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026_thumb.webp" alt="A gray LEGO industrial cutaway with a glowing green column, yellow-railed platforms, pipes, minifigures, and a raised grated walkway." width="640" height="355" loading="lazy"></a>
+<figcaption>Illuminated industrial cutaway at Brick Days Omaha, April 2026. Credit: NILTC member photo archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026_thumb.webp" alt="A long gray LEGO spacecraft with four rounded tanks, a yellow truss frame, dense pipework, and smaller models displayed behind it." width="640" height="359" loading="lazy"></a>
+<figcaption>Space tanker with four rounded tanks at Brick Days Omaha, April 2026. Credit: NILTC member photo archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026_thumb.webp" alt="Spacecraft models on raised stands beside curving model railway track and ribbed hoops, illuminated in blue-violet light with bright green and orange details." width="500" height="640" loading="lazy"></a>
+<figcaption>Space-themed tabletop display under blue-violet lighting, Brick Days Omaha, April 2026. Credit: NILTC member photo archive.</figcaption>
+</figure>
 </div>
-</div>
 
-## Show layout {#display-plan}
-
-The exhibit plan uses show-provided tables around an open center, with an adjoining
-square display and a detached rectangular display. It records table and display
-footprints rather than a shared club railway.
-
-<!-- BEGIN GENERATED: show-layout -->
-
-[![Two exhibit-table rows face an open center, with an adjoining square display and a detached rectangular display. No shared railway is depicted.](../../assets/images/shows/2026-04-brick_days/layout.svg){ width="720" height="448" loading="lazy" }](../../assets/images/shows/2026-04-brick_days/layout.svg)
-
-### Members with a display {#members-on-the-display-plan}
-
-Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
-
-<!-- Simplified from Roger Snow's drawing (revision unlettered). [Open full-size plan](../../assets/images/shows/2026-04-brick_days/layout.svg). Builder areas: Derek, Steve, DT, Kerry, Susan, Roger, Scott H., Stash. -->
-
-<!-- END GENERATED: show-layout -->
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 

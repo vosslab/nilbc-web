@@ -19,7 +19,7 @@ Schaumburg, IL, 60173
 <a class="show-video" href="https://www.youtube.com/watch?v=yynelkYXKfc">
 <img src="https://i.ytimg.com/vi/yynelkYXKfc/hq720.jpg" srcset="https://i.ytimg.com/vi/yynelkYXKfc/mqdefault.jpg 320w, https://i.ytimg.com/vi/yynelkYXKfc/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
 <span>Watch the Brickworld display</span></a>
-<figcaption>Footage from the club's train display at Brickworld Chicago in 2013. Video by 187-J4CK4L.</figcaption>
+<figcaption>Footage from the club's train display at Brickworld Chicago in 2013. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>
 
 </div>

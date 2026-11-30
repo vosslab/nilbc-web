@@ -8,25 +8,24 @@ privacy, and independent agent review.
 
 ## Coverage checkpoint
 
-The accepted November 29, 2026 recovery snapshot contained 29 layout YAML files, 29 generated
-SVGs, and 29 matching layout regions across 154 catalog show pages. Six new diagrams raised the
-earlier inventory from 23 to 29; eight existing diagrams had source-backed replacements or corrections.
+The final November 29, 2026 working tree and isolated build contain **31 layout YAML files,
+31 matching SVGs, and 31 show-page layout regions** across 154 catalog shows. The earlier
+29-layout acceptance snapshot is historical: Morton 2026 and Ela 2026 add two schematics;
+the complete Nicholas 2024 two-room rebuild replaces an existing diagram.
 
-All eight new or replacement maps below have independent source-to-render acceptance. The six
-other corrected maps have selected-source correction reviews. The bounded local recovery is now
-accepted: recorded generation/check, full tests, strict site build and browser regression gates
-passed. Independent browser inspection passed all 29 changed routes at desktop and phone sizes,
-58/58 cases and 58 real image clicks opening their matching full-size SVGs. Bounded output privacy
-checks found no private-source leak, and visual inspection found no material composition defect.
-Only the layout-image controls were clicked; directions, navigation and unrelated actions were
-outside that review. No deployment occurred.
+Current global generation and `--check`, the planner-asset check, private member-report
+regeneration, all 2,799 pytest checks, the strict isolated build, code checks, and all 16
+maintained Playwright contracts pass. Fresh desktop and phone inspection covers the eleven
+new gallery pages, Nicholas/Morton/Ela, video follow-ons, future addresses, and global pages.
+All 154 built venue cards match their current source projection and all 19 upcoming addresses
+and date fields match the accepted frozen follow-on. See the current
+[page_visual_survey_after.md](active_plans/audits/page_visual_survey_after.md) for exact coverage.
 
-This accepts the supported drawing interpretations in that snapshot, not an exact installed
-arrangement or exhaustive current-source search. Current live history/full-thread checks remain
-unpassed. The newer visual survey of all 179 Markdown pages and address review of all 154 shows,
-including later source corrections, are separate work in progress and are not passed by this
-snapshot. A no-lead-image inventory is not an all-page visual survey. Concrete source exclusions
-and unresolved choices below remain unchanged.
+Source acceptance, local rendered verification, and deployment are distinct. The accepted
+drawings support planned arrangements, not certified installed furniture or as-built track.
+Current live history/full-thread completeness remains unpassed. The original bounded
+29-layout source/build/browser checkpoint and frozen BEFORE inventory remain historical
+evidence, not current totals. No commit or deployment occurred.
 
 ## Recovery outcomes
 
@@ -35,16 +34,17 @@ excluded rows close this batch with a specific evidence gap, not a human-respons
 
 | Public show ID | Layout coverage | Supported scope or exclusion |
 | --- | --- | --- |
+| [2024-01-nicholas_conservatory](../site_src/shows/2024-01-nicholas_conservatory/index.md) | Accepted complete two-room rebuild | Conference room and lobby, four running routes, 13 builders and 15 area captions. About 250 feet is an approximate planned-main-track estimate, not installed footage. |
 | [2024-03-brick_days](../site_src/shows/2024-03-brick_days/index.md) | Accepted new exhibit diagram | Source-backed table footprints, shared assignment, and openings; no running railway. |
 | [2024-12-brickworld_holiday_joy](../site_src/shows/2024-12-brickworld_holiday_joy/index.md) | Accepted replacement | Updated whole drawing, detached Castle Collab island, and bounded bridge decks. Yards and switchwork are schematic, not exact turnout engineering. |
 | [2025-03-st_charles](../site_src/shows/2025-03-st_charles/index.md) | Accepted new diagram | Complete support envelopes preserve the notches and narrow bridge. Internal table seams are not established. |
 | [2025-04-brick_days](../site_src/shows/2025-04-brick_days/index.md) | Accepted new exhibit diagram | Four named exhibit footprints and a detached Castle Collab island. Support subdivisions and individual Castle credits are not established. |
 | [2025-04-villa_park](../site_src/shows/2025-04-villa_park/index.md) | Accepted new diagram | Main loops, bounded bridge, and detached displays. Individual table seams and siding details are omitted. |
 | [2025-05-joliet](../site_src/shows/2025-05-joliet/index.md) | Accepted replacement, revision C | Continuous support envelopes and two bridges; yard/turnout details are omitted. About 240 feet is an approximate planned-main-track estimate, not installed footage. |
-| [2026-01-morton_arboretum](../site_src/shows/2026-01-morton_arboretum/index.md) | Excluded (source) | The whole view and regional update reconcile, but the projecting-curve support perimeter and central/lower connection bank/deck perimeters remain unestablished. A dimensioned support outline for those regions would permit reassessment; a Tables heading alone is not the issue. |
+| [2026-01-morton_arboretum](../site_src/shows/2026-01-morton_arboretum/index.md) | Accepted new schematic | The selected whole drawing and scoped yard correction support complete exhibit envelopes, two running circuits, narrow connectors, and open interiors. The full Scott H. square and western extent remain; uncertain areas stay neutral. Physical table construction and yard sidings are omitted. About 170 feet is a planned-main-track estimate, not installed footage. |
 | [2026-02-schaumburg](../site_src/shows/2026-02-schaumburg/index.md) | Accepted new diagram | Paired Modules/Tables views support full tabletops, two bridges, and a detached display. Uncertain ownership stays neutral. |
 | [2026-04-brick_days](../site_src/shows/2026-04-brick_days/index.md) | Accepted new event and exhibit diagram | Brick Days Omaha, April 25-26, 2026, at the Mid-America Center. Table/display footprints depict no shared club railway. |
-| [2026-09-lake_zurich](../site_src/shows/2026-09-lake_zurich/index.md) | Excluded (source) | Current 2026 source context, some assignments, and matching physical support remain unestablished. The available 2017 Tables drawing is not a current companion. |
+| [2026-09-lake_zurich](../site_src/shows/2026-09-lake_zurich/index.md) | Accepted new schematic | The selected unlettered 2026 drawing supports continuous exhibit envelopes, two simplified main tracks, three bounded connecting spans, and the complete detached island. Uncertain allocations stay neutral; internal furniture seams and dense yard detail are omitted. About 170 feet is a planned-main-track estimate, not installed footage. The 2017 Tables drawing supplies no 2026 geometry. |
 
 ## Existing diagram corrections
 
