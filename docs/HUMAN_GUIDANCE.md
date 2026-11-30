@@ -27,7 +27,9 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   club website. Keep privacy screening and accurate attribution; this is not a reuse license
   for third-party web photographs.
 - I do not want AI-authored event prose, show recaps, or awards narratives.
-- Keep my show videos on YouTube; do not add hosted MP4 or MOV files to this site.
+- I do not want to download any videos, including private archival or verification copies.
+  We can link to videos and embed YouTube videos; use metadata and poster stills only, not audio
+  or stream downloads. Keep hosted MP4 and MOV files out of this site.
 - I want more photo variety, preferably chosen or rotated once when a page loads, not timed autoplay.
 - Finish show-content recovery through agent-owned milestones, independent agent assessments,
   and automated checks, without human review or approval dependencies.

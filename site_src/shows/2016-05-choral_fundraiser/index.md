@@ -29,7 +29,7 @@ River Forest, IL
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=ifHQSbRlGxY">
 <img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/long_train_other_angle_video_1280.webp" srcset="../../assets/images/shows/2016-05-choral_fundraiser/photos/long_train_other_angle_video_640.webp 640w, ../../assets/images/shows/2016-05-choral_fundraiser/photos/long_train_other_angle_video_1280.webp 1280w" sizes="(width < 50rem) calc(100vw - 3rem), 46rem" alt="A LEGO town street with storefronts, a yellow vehicle, and a railway crossing." width="1280" height="720" loading="lazy">
-<span>Watch the train run from another angle</span></a>
+<span>Watch train angle</span></a>
 <figcaption>Long LEGO Train - NILTC Show 05/15/2016 - Different Angle. Video from <a href="https://www.youtube.com/@DHCP1121">DHCP1121</a>.</figcaption>
 </figure>
 

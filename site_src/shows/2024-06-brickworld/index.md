@@ -49,7 +49,7 @@ Anna, Celeste, DT, Kerry, Kevin K., Mark, Matt, Michael, Mike, Neil, Roger, Stas
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=UwC5JZBkxX4">
 <img src="../../assets/images/shows/2024-06-brickworld/photos/brickworld_video_2024_1280.webp" srcset="../../assets/images/shows/2024-06-brickworld/photos/brickworld_video_2024_640.webp 640w, ../../assets/images/shows/2024-06-brickworld/photos/brickworld_video_2024_1280.webp 1280w" sizes="(width < 50rem) calc(100vw - 3rem), 46rem" alt="A LEGO city with green lattice towers, skyscrapers, streets, and trains along the front." width="1280" height="720" loading="lazy">
-<span>Watch the 2024 display video</span></a>
+<span>Watch 2024 layout</span></a>
 <figcaption>LEGO City And Train Layout By Northern Illinois LEGO Train Club - Brickworld Chicago 2024. Video from <a href="https://www.youtube.com/@AdamsBrickJunction">Adam's Brick Junction</a>.</figcaption>
 </figure>
 

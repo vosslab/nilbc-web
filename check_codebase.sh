@@ -82,7 +82,7 @@ echo "==> lint"
 	--ignore-pattern '**/_temp*' .
 echo "==> format:check"
 	./node_modules/.bin/prettier --check --ignore-path .gitignore --ignore-path .prettierignore \
-	--ignore-path .prettierignore.local '**/*.{ts,tsx,mts,cts,js,mjs,cjs}'
+	--ignore-path .prettierignore.local '**/*.{ts,tsx,mts,cts,js,mjs,cjs}' '!LOCAL_ONLY/facebook-gallery-dl/**'
 if compgen -G 'tests/test_*.mjs' >/dev/null; then
 	echo "==> test:node"
 	node --import tsx --test 'tests/test_*.mjs'

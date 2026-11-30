@@ -7,10 +7,9 @@ test("show video posters keep their fallback link and load YouTube on request", 
   const noJavaScript = await browser.newContext({ javaScriptEnabled: false });
   const fallbackPage = await noJavaScript.newPage();
   await fallbackPage.goto("/shows/2016-10-addison/");
-  await expect(fallbackPage.locator("a.show-video")).toHaveAttribute(
-    "href",
-    /watch\?v=w-GW41H4CZU/,
-  );
+  await expect(
+    fallbackPage.getByRole("link", { name: "Watch the display video", exact: true }),
+  ).toHaveAttribute("href", /watch\?v=w-GW41H4CZU/);
   await noJavaScript.close();
 
   let playerRequests = 0;

@@ -1,7 +1,154 @@
+## 2026-11-30
+
+The final local checkpoint below supersedes this day's earlier running/pending projections.
+Earlier 202/25/705 counts and paused D10/import/review entries remain dated cutoff history,
+not current blockers or a deployment claim.
+
+### Additions and New Features
+
+- Complete the parent-accepted local seven-event recovery: 210 new photographs / 396 WebPs /
+  111,249,826 bytes, bringing the catalog to 304 photos/27 stanzas with 94/20 inherited.
+  Cantigny contributes 68 photos and Brickworld A34/B0; keep setup/ABC before fixed first still
+  5295221 then 67, original-derived Brickworld lead5072718 and qualified 2011 source association.
+  All 564 photo paths include 168 inherited; existing schema/generator/native media remain.
+- Record the parent-accepted local four-album integration: 84 photographs and 144 exact WebPs
+  (32,864,580 bytes) for TCA 2002, Midwest 2003, Geneva History Center 2011 and Crystal Lake 2011.
+  Its frozen checkpoint has 202 photos/25 event stanzas and 705 isolated built files, preserving
+  the 53,317-byte prior catalog prefix, 118 inherited photos/21 stanzas and all 37 video players.
+  These are checkpoint counts, not a concurrent live-product census or deployment.
+- Record accepted private admissions for Cantigny (68 photos/136 WebPs) and Brickworld 2011
+  (34/68), together 102 photos/204 WebPs/62,994,698 bytes. Brickworld B contributes no public
+  photos and three supported private alternatives; A retains its original-derived 1600-pixel lead.
+  The separately owned combined import is running, not parent-accepted as integrated.
+
+### Fixes and Maintenance
+
+- Shorten exactly 13 video action spans on eight pages. Preserve all 37 players, full titles,
+  captions/credits/IDs/URLs/posters, independent native links and loader; runtime button/iframe
+  names use the action spans. Parent closes QUALITY-001 through the different quality rereview;
+  SPEC-001 remains closed through the earlier independent selector rereview.
+- Complete D10's two-file Prettier negative CLI arguments in `check_codebase.sh` and `package.json`
+  `format:write`, with exact protected-tree TypeScript exclusion retained. Preserve positive
+  coverage, stages and diagnostics; no broad LOCAL_ONLY exclusion. Parent accepts guarded
+  canonical exit0/PASS, zero protected attempts/operations and zero executed network.
+- Reconcile [legacy_show_media_recovery.md](active_plans/active/legacy_show_media_recovery.md) and
+  live private ledger to the parent-accepted integration ACCEPT with no blocking/new product
+  findings. Preserve original inventory units, checkpoint_02 and interrupted cutoff_03; add a
+  distinct final-current projection and released ownership. No new human guidance or task closure.
+- Remove only three private Geneva configs' line-2 import `.ts` suffixes to resolve TS5097.
+  The accepted corrective packet archives exact originals and preserves the other 97 historical
+  payloads and seal. This bookkeeping records the repair; it changes no config or old packet.
+- Close SPEC-001 through the accepted exact accessible-name selector correction and independent
+  current five-player render/full maintained-spec re-review. Preserve every other test contract;
+  this is selector acceptance, not playback, search repair or whole-site acceptance.
+- Add only `exclude: ["LOCAL_ONLY/facebook-gallery-dl/**"]` to root TypeScript discovery in the
+  accepted scope-only repair. Preserve option bytes, four include patterns, effective package
+  exclusions, diagnostics and all 10 authored/193 program/four lint targets, including Geneva configs.
+  The TypeScript owner is finished; the separate D10 formatter repair remains running.
+- Reconcile [legacy_show_media_recovery.md](active_plans/active/legacy_show_media_recovery.md)
+  and the private ledger to these parent-verified checkpoints. Retain the implementation-plan
+  role, dated history and open milestones. [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) stays unchanged;
+  manager D9/D10 decisions are not new human guidance. No task transition or overall closure.
+- Complete the fixed Facebook retrieved-pair review: all 234 formerly pending pairs receive
+  decisions (226 different, seven reviewed unresolved, one new confirmation). Across all 246
+  retrieved pairs the result is 235 different/seven unresolved/four confirmed. The original
+  reader is finished and its bounded D5 lease ended; no new retrieval/reader authority follows.
+
+### Decisions and Failures
+
+- Preserve `final_combined_verification_01/` as sealed RED: 16 maintained passes/one timeout and
+  two isolated repeats are not retroactively green. Parent prospectively closes FINAL-MAINTAINED-001
+  using newer `reviews/final_maintained_triage_01/`: remove one PRIVATE shared `--disk-cache-dir`
+  override only (1505ms backend wait versus 0ms, confirmed by first-context-close intervention).
+  No product/test/config/asset/assertion/deadline/load-semantics change or font/search-reliability fix.
+- Keep failed enclosing video/caption-assumption runs distinct from completed validated
+  subprocedures/final caption proof. D9 retains inline cover; Back is route/image-visible context,
+  not automatic focus (zero restores). Root40 inherited shell overflow, PHOTO-N01..03 and contrastA01
+  stay LOW/nonblocking/unrepaired; A01 AA4.5 passes at 4.647475913992478, house5.5 does not.
+  Eight inherited poster appearances stay NOT_EXERCISED/empty204, separate from 15 saved stills.
+  Actual November 14-15 Downers photos stay UNPASSED; no live-reader, rights or absence inference.
+- D9 clarifies existing no-crop/no-upscale requirements for encoded assets/native full targets,
+  retaining inherited 16:10 lead/4:3 grid cover CSS. Measurements show 54 new identities framed
+  inline (108/168 observations, eight lead observations); do not claim no inline cropping.
+  Parent phone/desktop inspection found no demonstrated material subject/caption loss or overflow.
+  Propagate D9 to downstream reviewers; add no icon, CSS, control or redesign gate.
+- The accepted TypeScript repair stops native discovery attempts, but guarded canonical npm
+  still exits 2: Prettier attempts one protected directory scan, denied before syscall with zero
+  actual forbidden operations. D10 separately authorizes only negative Prettier discovery
+  arguments while preserving positive authored coverage and every gate stage. Its owner must
+  prove actual canonical exit 0/PASS and zero attempted forbidden operations; no result accepted yet.
+  Unguarded root checks remain paused. Earlier canonical GREEN is execution, not privacy proof.
+- Preserve the TypeScript investigation's unexpected first npm registry-metadata request as a
+  disclosed non-offline deviation. The final guarded reproduction executes zero network and
+  forbidden operations; no media or dependency install occurred. No retroactive privacy certification.
+- Facebook's unchanged 2529-path scope (2292 frozen + 237 delta) has four frame-confirmed,
+  221 reviewed-negative, seven unresolved and 2297 unretrieved files, not an exhaustive crop search.
+  The new crop is an already represented Arlington Heights 2025 photograph; all four frames are
+  existing website subjects. The disjoint 60 public-context plus four frame associations span
+  11 events across mixed snapshots, not 64 in 2529 or a latest-download census. No automatic
+  publication/rights admission follows. Actual November 14-15 Downers photos remain UNPASSED;
+  eight announcements remain promotion-only, and unavailable live Discord proves no absence.
+
+### Developer Tests and Notes
+
+- Accepted current strict build and generator before/final PASS; current isolated site910 = 909
+  MkDocs plus empty `.nojekyll`, prior909/rootdist424 preserved. Eight label-route HTMLs and search
+  index differ; `.nojekyll` only added. Existing six lint warnings, absent lockfile/Node-test skip
+  and Material advisory remain. Two network sends/22 unsupported probes were denied: zero executed
+  network is not zero attempted network or retroactive assurance for old unguarded/notifier runs.
+- Full pytest actually reports 2887 passed/zero fail/error/skip; initial/corrected testcase multiset exact.
+  Only REAL-checkout report/cleanup destinations privately confined; synthetic roots delegate
+  unchanged helpers. Not ordinary real-root report-cleanup execution; no assertion/collection/
+  fixer/budget-argv change. Initial four synthetic-root failures remain. Mandatory unchanged real
+  `du -sk REPO_ROOT` passes: one verified du/3564 protected metadata operations/zero payload reads;
+  four ordinary-operation and wrong-argv negative canaries denied.
+- Newer unchanged focused run passes one; full has 17 expected, zero unexpected/skipped/flaky/retries.
+  Actual full start `2026-11-30T10:06:17.497Z`, duration10818.375ms, same 17 identities/30000ms/four
+  spec hashes; no CDP/NetLog in full run. Old RED/interrupted diagnostic skip1 stay intact. Triage
+  has 112 payloads/5,415,579 bytes and integration46/1,494,359, parent-verified/accepted; seals in ledger.
+- Reuse executed/current-joined UI: 28 photo contexts/840 joins/56 actual local native response-hash-
+  decode-Back/56 gallery destinations; 148 video inventories/37 IDs/74 enhanced+78 native controlled
+  HTML cases/five focus; 28 enlarged observations/436 nonspace glyphs/zero lost; eight complete
+  Cantigny caption-order views. The exhaustive 252 video cases are separately rejoined, not rerun.
+  All 27 new posters are exact; fixture HTML does not prove provider playback or availability.
+- Documentation-only handoff is private at `bookkeeping_final_01/`. Its scoped Markdown/JSON checks
+  and current-input projection distinguish exactly three intended doc changes from 1070 unchanged
+  old inputs; all 861 public files,910current/909prior/424rootdist and prior sealed proofs preserved.
+  No rebuild/global/browser gate is rerun for these non-MkDocs documents. All owners released;
+  parent retains handoff verification and final supported-outcome transitions, not deployment.
+- Parent verifies 157 small-album private artifacts, 150 public paths, 705 built files and all
+  144 three-way WebP copies/full decodes/metadata; 16 photo cases prove 336 decodes and native
+  response-hash/dimension/Back journeys, plus 16 supplementary Enter journeys and 296 controlled
+  video cases. The frozen final maintained CURRENT built-site suite passes 17/17, no failures,
+  skips, flaky results or retries; 169 focused tests/strict build and historical canonical logs
+  remain separate. Parent freshly reran generator `--check`, exit 0. No global check is rerun here.
+- Preserve Geneva's earlier 15/2 browser result and the later small-album 16/1 harness failure:
+  the proxy wrongly denied exact local API CONNECT. A narrow harness correction precedes the
+  unchanged full 17-pass rerun. Passing later suites does not diagnose/fix search intermittency.
+  Parent literal comparisons preserve four complete calendars and all existing prose/links;
+  moving two closing `div` tags on three routes is authorized structure, not authored prose.
+- Accepted import repair has two historical canonical exit-0 runs with six inherited lint warnings,
+  missing-lockfile warning and normal Node-test skip. Its 17/17/1 config listings are not browser
+  runs. Selector re-review has 29 sealed artifacts, independent 5122-byte current fixture and
+  full maintained spec 1 passed, zero skipped/flaky/retries. Parent independently re-rendered.
+- Parent verifies 77 TypeScript artifacts/8,358,819 bytes plus exact root edit: native baseline
+  one denied attempt, corrected config/typecheck zero attempts. Parent verifies Facebook's 93 new
+  sealed files/31,446,294 bytes, 60 old files/seal, 51 decoded proofs/20,276,760 bytes and 440
+  recorded reader operations. Bookkeeping reads completed metadata/proofs, not human originals.
+- The earlier `bookkeeping_checkpoint_03/` attempt is INTERRUPTED/UNSEALED, not completed proof.
+  Its pending import/D10/component/global/integration projections are historical and superseded by
+  the final accepted local checkpoint above, never by manufactured missing receipts. Preserve
+  adopted HEAD/index and the original UNPASSED_NOT_WAIVED Git assertion/unverified actor.
+  No deployment, live playback, configuration change by this writer or Git write.
+
 ## 2026-11-29
 
 ### Additions and New Features
 
+- Integrate 24 independently admitted March 2011 Geneva photographs as the local display lead
+  and 23-photo grid, plus one gallery feature and 48 bounded WebPs. Preserve all 94 inherited
+  photos across 20 event stanzas, the calendar, old prose, and native full-image links. Remove
+  replaced venue-photo and credit markers. Omit raw-filename-only captions without inventing replacements.
 - Add [legacy_show_media_recovery.md](active_plans/active/legacy_show_media_recovery.md)
   and private complete source-link inventories for the legacy Past shows and Pictures and Videos
   pages, keeping repeated links, source context, redirects, failures, and literal video IDs.
@@ -75,6 +222,10 @@
 
 ### Fixes and Maintenance
 
+- Reconcile the legacy-media plan and private ledger to the verified current checkpoint, not
+  final acceptance. Separate completed acquisition, Geneva implementation, Facebook context joins,
+  and pending admissions/reviews. Extend [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md)'s existing video
+  instruction to exclude private archival/verification, audio, and stream downloads too.
 - Refresh the 179-route AFTER inventory against the final combined isolated build, including the
   conditional photo script. All article content, 31 diagrams, 154 venue cards, and 19 upcoming
   addresses/date fields retain the accepted composition. The protected publication output is unchanged.
@@ -139,7 +290,9 @@
 - Record manager decisions for private-original retention, capped full-frame WebP display
   renditions, curated distinct-scene galleries, bounded Cantigny date investigation, and the
   dedicated read-only Facebook snapshot exception. Other owners retain the Facebook exclusion;
-  human-reported progress is not a verified source count. Photo integration remains separate.
+  human-reported progress is not a verified source count. The user's no-video-download constraint
+  also excludes private video/audio/stream downloads or playback probes; metadata and image
+  posters suffice. Photo integration remains separate.
 - The prior/gallery checkpoint below predates photo-variety acceptance. The combined local
   composition is now verified; the requested November 2026 Downers Grove live-source pull remains
   unpassed because authorized current history is unavailable. Bounded local sources supplied no
@@ -179,13 +332,28 @@
 
 ### Developer Tests and Notes
 
+- Geneva checkpoint: strict isolated build has 561 files; four desktop/phone JS/no-JS cases prove
+  96 image decodes and 96 native click/response-byte/Back journeys. Two gallery cases and 112
+  new-video fixture cases pass; 169 focused tests, generator currentness, local code checks, and
+  the unchanged checkout budget pass. Provider fixtures do not prove playback. The maintained
+  browser gate remains 15 passed / 2 failed: SPEC-001's video selector and existing search
+  intermittency both reproduce pre-Geneva. A later sequential search pass is not a fix or waiver.
+  The separately owned selector correction/re-review, photo specification/quality review, final
+  full pytest, combined browser/build checks, and integration review remain pending; nothing is deployed.
+- Correct the stale private YAML line-budget advisory using the actual gate: `.yml`/`.yaml` are
+  outside `SOURCE_EXTENSIONS`; Geneva/gallery Markdown have 116/201 lines. Readable media YAML
+  needs no compression, split, schema change, or photo-count reduction. This is not a policy waiver.
 - Legacy video integration: 168 focused show-page/hook tests, the existing player browser test,
   and 112 controlled current-source cases at 360/1440 pixels pass. Check no-JS fallbacks, mouse,
   Enter/Space activation, decoded local posters, zero pre-click provider iframes, one correct
   privacy-enhanced iframe after activation, accessible title/focus, and no overflow or errors.
   Generator `--check` reports current; the unchanged checkout disk-budget test passes. All 424
-  protected root-build files and the binary Git index remain unchanged. Controlled provider
-  responses do not prove live playback; no global build, deployment, or photo integration is claimed.
+  protected root-build files remain unchanged. A later external commit advanced HEAD/index and
+  included the 38 owned paths; its actor is unverified and the original unchanged-Git boundary is
+  not passed. This writer performed no Git writes or restoration. Controlled provider responses
+  do not prove live playback; no global build, deployment, or photo integration is claimed.
+- The earlier combined-site verification bullets below predate this legacy video/Geneva checkpoint;
+  they do not pass its still-open combined tests, browser, build, or review gates.
 - Final combined verification: generator `--check`, planner asset `--check`, strict isolated build
   (486 files), `npm run check`, and all 2,856 pytest checks pass after temporary-proof cleanup,
   including the mandatory checkout disk budget. The final maintained Playwright run passes all 17
