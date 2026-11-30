@@ -749,7 +749,8 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   gap: .75rem;
 }
 .md-typeset .show-photo { inline-size: 100%; margin: 0; text-align: start; }
-.md-typeset .show-photo--lead { max-inline-size: min(100%, 23rem); }
+.md-typeset .show-photo--lead,
+.md-typeset .show-photo:has(> .show-video, > .show-video-player) { max-inline-size: min(100%, 23rem); }
 .md-typeset .show-photo > a { display: block; }
 .show-photo img {
   display: block;

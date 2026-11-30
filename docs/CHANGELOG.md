@@ -28,6 +28,8 @@ not current blockers or a deployment claim.
 
 ### Fixes and Maintenance
 
+- Cap show-video figures and captions at the existing 23rem lead width, including activated
+  players. Preserve intro-video sizing, image-only photos and grids, aspect ratios, and native links.
 - Align [SITE_MAINTENANCE.md](SITE_MAINTENANCE.md) with the single-file photo rule and actual
   pixel dimensions. Preserve the maintainer's no-pairs, clean-filename, and larger-cap preferences in
   [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md), without attributing the exact 1600 choice as a quotation.
