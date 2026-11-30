@@ -17,7 +17,7 @@ Geneva, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010375_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010375_lead.webp" alt="A LEGO city and railway section has curved tracks, passenger trains, an elevated line, multistory buildings and street vehicles." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010375.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010375.webp" alt="A LEGO city and railway section has curved tracks, passenger trains, an elevated line, multistory buildings and street vehicles." width="1600" height="1067" fetchpriority="high"></a>
 <figcaption>City and railway section.</figcaption>
 </figure>
 
@@ -123,111 +123,111 @@ Geneva, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010362_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010362_grid.webp" alt="A gray LEGO castle with blue roofs rises above timber-framed houses and dense woodland inside curving railway tracks." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010362.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010362.webp" alt="A gray LEGO castle with blue roofs rises above timber-framed houses and dense woodland inside curving railway tracks." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Castle and woodland section.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010363_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010363_grid.webp" alt="A LEGO timber-framed house with a gray ground floor, black roof and patterned windows stands among paths and dense greenery." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010363.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010363.webp" alt="A LEGO timber-framed house with a gray ground floor, black roof and patterned windows stands among paths and dense greenery." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Timber-framed house.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010364_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010364_grid.webp" alt="A LEGO house sits among conifers, bare branching trees, brown animals and flower-lined paths." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010364.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010364.webp" alt="A LEGO house sits among conifers, bare branching trees, brown animals and flower-lined paths." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Woodland house and paths.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010373_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010373_grid.webp" alt="A red-and-green LEGO corner building has planted roofs, exterior stairs and street vehicles at its base." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010373.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010373.webp" alt="A red-and-green LEGO corner building has planted roofs, exterior stairs and street vehicles at its base." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Corner-building facade.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010382_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010382_grid.webp" alt="A tall brown LEGO building has rows of white arched balconies above railway tracks and planted greenery." width="427" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010382.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010382.webp" alt="A tall brown LEGO building has rows of white arched balconies above railway tracks and planted greenery." width="1066" height="1600" loading="lazy"></a>
 <figcaption>Arched-balcony tower.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010381_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010381_grid.webp" alt="A gray cylindrical LEGO tower rises beside a cream house with a red roof, a town road and railway tracks." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010381.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010381.webp" alt="A gray cylindrical LEGO tower rises beside a cream house with a red roof, a town road and railway tracks." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Cylindrical tower and house.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010378_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010378_grid.webp" alt="A large blue-and-white LEGO building stands beside an elevated railway, a lower restaurant building, red buildings and street vehicles." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010378.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010378.webp" alt="A large blue-and-white LEGO building stands beside an elevated railway, a lower restaurant building, red buildings and street vehicles." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Buildings and elevated railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010376_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010376_grid.webp" alt="Green streamlined LEGO trains curve beside compact town buildings and a planted rooftop garden." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010376.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010376.webp" alt="Green streamlined LEGO trains curve beside compact town buildings and a planted rooftop garden." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Streamlined trains.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010379_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010379_grid.webp" alt="A long LEGO street passes colorful facades, a yellow truck, small vehicles and a blue-and-white building beside railway tracks." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010379.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010379.webp" alt="A long LEGO street passes colorful facades, a yellow truck, small vehicles and a blue-and-white building beside railway tracks." width="1600" height="1066" loading="lazy"></a>
 <figcaption>City street corridor.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010392_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010392_grid.webp" alt="A long gray LEGO railway viaduct on masonry-style arches runs beside dense trees and a lower curving track." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010392.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010392.webp" alt="A long gray LEGO railway viaduct on masonry-style arches runs beside dense trees and a lower curving track." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Railway viaduct.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010393_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010393_grid.webp" alt="A LEGO waterfall descends rocky planted terrain into blue water beneath the gray arches of a railway viaduct." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010393.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010393.webp" alt="A LEGO waterfall descends rocky planted terrain into blue water beneath the gray arches of a railway viaduct." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Waterfall under the viaduct.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010396_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010396_grid.webp" alt="A red-roofed LEGO station with a clock tower faces town streets, a railway crossing, a green-and-white bus and small vehicles." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010396.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010396.webp" alt="A red-roofed LEGO station with a clock tower faces town streets, a railway crossing, a green-and-white bus and small vehicles." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Town and station section.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010405_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010405_grid.webp" alt="An open-front LEGO bedroom has blue star-decorated walls, a brown bed, yellow desk, white dresser, scattered toys and rows of green soldiers." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010405.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010405.webp" alt="An open-front LEGO bedroom has blue star-decorated walls, a brown bed, yellow desk, white dresser, scattered toys and rows of green soldiers." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Bedroom display.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010407_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010407_grid.webp" alt="Rows of green LEGO toy soldiers stand among scattered small toys on a brown tiled bedroom floor." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010407.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010407.webp" alt="Rows of green LEGO toy soldiers stand among scattered small toys on a brown tiled bedroom floor." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Toy soldiers on the floor.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010409_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010409_grid.webp" alt="A LEGO bedroom desk has a yellow top, red drawers, an articulated red lamp, stationery, small figures and a brick-built television." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010409.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010409.webp" alt="A LEGO bedroom desk has a yellow top, red drawers, an articulated red lamp, stationery, small figures and a brick-built television." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Bedroom desk.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010411_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010411_grid.webp" alt="A white LEGO chest of drawers with round knobs and decorative feet supports a small globe on a black stand." width="427" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010411.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010411.webp" alt="A white LEGO chest of drawers with round knobs and decorative feet supports a small globe on a black stand." width="1066" height="1600" loading="lazy"></a>
 <figcaption>Dresser and globe.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010413_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010413_grid.webp" alt="A LEGO bed has a blue space-character mosaic cover reading TO INFINITY and AND BEYOND beneath a white pillow." width="427" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010413.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010413.webp" alt="A LEGO bed has a blue space-character mosaic cover reading TO INFINITY and AND BEYOND beneath a white pillow." width="1066" height="1600" loading="lazy"></a>
 <figcaption>Mosaic bedspread.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010414_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010414_grid.webp" alt="A two-story cream-and-brown LEGO house with gray hipped roofs, porch and planted yard stands beside railway tracks." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010414.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010414.webp" alt="A two-story cream-and-brown LEGO house with gray hipped roofs, porch and planted yard stands beside railway tracks." width="1600" height="1066" loading="lazy"></a>
 <figcaption>House beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010415_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010415_grid.webp" alt="A red, yellow and silver LEGO Santa Fe diesel locomotive numbered 27 stands on parallel tracks with railway equipment behind." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010415.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010415.webp" alt="A red, yellow and silver LEGO Santa Fe diesel locomotive numbered 27 stands on parallel tracks with railway equipment behind." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Santa Fe locomotive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010418_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010418_grid.webp" alt="Blue-roofed LEGO timber-framed buildings surround a minifigure gathering among planted paths inside a curving railway." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010418.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010418.webp" alt="Blue-roofed LEGO timber-framed buildings surround a minifigure gathering among planted paths inside a curving railway." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Medieval village.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010419_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010419_grid.webp" alt="Tan LEGO desert buildings with a central inset screen, palms, camels and minifigures sit inside curving railway tracks carrying a steam train." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010419.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010419.webp" alt="Tan LEGO desert buildings with a central inset screen, palms, camels and minifigures sit inside curving railway tracks carrying a steam train." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Desert railway display.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010420_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010420_grid.webp" alt="A tan LEGO facade with decorated vertical panels frames a dark curved chamber, illuminated central figure and stepped platform." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010420.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010420.webp" alt="A tan LEGO facade with decorated vertical panels frames a dark curved chamber, illuminated central figure and stepped platform." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Illuminated chamber.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010421_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010421_grid.webp" alt="A tan LEGO tracked vehicle with a turret stands beside minifigures and a camel on a sandy-colored display." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010421.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010421.webp" alt="A tan LEGO tracked vehicle with a turret stands beside minifigures and a camel on a sandy-colored display." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Tracked vehicle and camel.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010423_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010423_grid.webp" alt="A large red LEGO creature with yellow eyes, open jaws and white teeth looms above gray model equipment and town buildings." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010423.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010423.webp" alt="A large red LEGO creature with yellow eyes, open jaws and white teeth looms above gray model equipment and town buildings." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Red creature detail.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010425_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010425_grid.webp" alt="A brick-red LEGO ice-cream shop with a striped awning, flower boxes and minifigures stands beside a tan-and-black gabled building." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010425.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010425.webp" alt="A brick-red LEGO ice-cream shop with a striped awning, flower boxes and minifigures stands beside a tan-and-black gabled building." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Ice-cream shop.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010426_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010426_grid.webp" alt="A gray LEGO Quick Stop Groceries facade has a closed shutter, sidewalk minifigures and a sign saying I ASSURE YOU WE&#x27;RE OPEN." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010426.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010426.webp" alt="A gray LEGO Quick Stop Groceries facade has a closed shutter, sidewalk minifigures and a sign saying I ASSURE YOU WE&#x27;RE OPEN." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Grocery storefront.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010427_full.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010427_grid.webp" alt="A small red-and-white LEGO food shop has tiered roofs, a service window, rooftop graphic and minifigures gathered outside." width="640" height="427" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010427.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010427.webp" alt="A small red-and-white LEGO food shop has tiered roofs, a service window, rooftop graphic and minifigures gathered outside." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Food-shop detail.</figcaption>
 </figure>
 </div>

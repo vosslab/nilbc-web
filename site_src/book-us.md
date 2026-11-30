@@ -10,7 +10,7 @@ museums, conventions, and community events across the Chicago area.
 
 [Ask about booking an exhibit](mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation){ .md-button .md-button--primary }
 
-[![A busy brick-built harbor at the September 2025 Barrington Area Library show.](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025_thumb.webp){ .editorial-photo width="640" height="480" }](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp)
+[![A busy brick-built harbor at the September 2025 Barrington Area Library show.](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp){ .editorial-photo width="1600" height="1200" }](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp)
 *[Whales in the harbor at Barrington Area Library, September 2025](shows/2025-09-barrington/index.md).
 Photo: NILTC archive; uploaded by Jason C.*
 

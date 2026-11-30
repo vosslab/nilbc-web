@@ -62,15 +62,15 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024_thumb.webp" alt="Two LEGO minifigures stand behind a gray-and-gold railing beside railway tracks, with globe lamps and a yellow cycle behind them." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024.webp" alt="Two LEGO minifigures stand behind a gray-and-gold railing beside railway tracks, with globe lamps and a yellow cycle behind them." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Trackside minifigure detail at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024_thumb.webp" alt="Parallel LEGO railway tracks curve between a blue waterfront with small boats and a town street, with a passing train and a landscaped fountain square." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024.webp" alt="Parallel LEGO railway tracks curve between a blue waterfront with small boats and a town street, with a passing train and a landscaped fountain square." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Waterfront and railway curve at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024_thumb.webp" alt="A red-brown LEGO building with a black roof stands on a yellow-edged platform beside curving railway tracks, bicycles, and a decorated holiday town." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024.webp" alt="A red-brown LEGO building with a black roof stands on a yellow-edged platform beside curving railway tracks, bicycles, and a decorated holiday town." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Trackside building and holiday town at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
 </figure>
 </div>

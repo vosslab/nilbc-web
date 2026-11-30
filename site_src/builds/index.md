@@ -20,31 +20,31 @@ I go straight to the [castles](#castles). Show me a tower and I'll show you wher
 
 Shared track lets locomotives and [rolling stock](../glossary/index.md#rolling-stock) travel through a changing landscape.
 
-![A red brick-built Canadian Pacific locomotive on display track.](../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026_thumb.webp){ .editorial-photo width="480" height="360" }
+![A red brick-built Canadian Pacific locomotive on display track.](../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp){ .editorial-photo width="1600" height="1200" }
 
 ## Cities and landmarks { #cities }
 
 Builders create city blocks, familiar local places, and street scenes.
 
-![A brick-built Japanese bookshop beside flower stands and an elevated railway.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026_thumb.webp){ .editorial-photo width="720" height="540" loading="lazy" }
+![A brick-built Japanese bookshop beside flower stands and an elevated railway.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
 
 ## Castles { #castles }
 
 Castles, animals, and characters appear alongside the trains.
 
-![A blue-roofed hall beside gray castle battlements and a livestock yard.](../assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026_thumb.webp){ .editorial-photo width="537" height="720" loading="lazy" }
+![A blue-roofed hall beside gray castle battlements and a livestock yard.](../assets/images/shows/2026-09-lake_zurich/photos/ela_castle.webp){ .editorial-photo width="1193" height="1600" loading="lazy" }
 
 ## Creatures and characters { #creatures }
 
 Animals and characters give builders another way to tell a story in a display.
 
-![Colorful brick-built animals in a woodland display.](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026_thumb.webp){ .editorial-photo width="640" height="475" loading="lazy" }
+![Colorful brick-built animals in a woodland display.](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp){ .editorial-photo width="1600" height="1188" loading="lazy" }
 
 ## Screen and story { #screen }
 
 Members also bring starships and models based on favorite stories.
 
-![White, red, and black brick-built spacecraft on display stands.](../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026_thumb.webp){ .editorial-photo width="540" height="720" loading="lazy" }
+![White, red, and black brick-built spacecraft on display stands.](../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp){ .editorial-photo width="1200" height="1600" loading="lazy" }
 
 Browse the [show gallery](../shows/gallery.md) to see these models at past exhibitions.
 

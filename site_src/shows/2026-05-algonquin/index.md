@@ -53,35 +53,35 @@ Jason, Kerry, Mark, Neil, Roger, Stash, Susan, Tyler.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_classic_space_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_classic_space_2026_thumb.webp" alt="A blue-and-gray brick-built spacecraft with swept wings, yellow cockpit canopy, and twin engine cannons beside a sign reading Inspired By Classic Space 1978." width="576" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_classic_space_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_classic_space_2026.webp" alt="A blue-and-gray brick-built spacecraft with swept wings, yellow cockpit canopy, and twin engine cannons beside a sign reading Inspired By Classic Space 1978." width="1440" height="1600" loading="lazy"></a>
 <figcaption>Classic Space, reimagined.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026_thumb.webp" alt="A blue-and-yellow brick-built Blue Angels jet numbered 3, with cockpit canopy and landing gear, on a gray display base." width="640" height="462" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026.webp" alt="A blue-and-yellow brick-built Blue Angels jet numbered 3, with cockpit canopy and landing gear, on a gray display base." width="1600" height="1155" loading="lazy"></a>
 <figcaption>Blue and yellow, from the nose to the tail.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_cars_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_cars_2026_thumb.webp" alt="Yellow, orange, red, and maroon brick-built sports cars on a gray tiled base beside a brick building; the yellow convertible has a minifigure driver." width="640" height="439" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_cars_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_cars_2026.webp" alt="Yellow, orange, red, and maroon brick-built sports cars on a gray tiled base beside a brick building; the yellow convertible has a minifigure driver." width="1600" height="1098" loading="lazy"></a>
 <figcaption>Sports car lineup.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_cyclist_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_cyclist_2026_thumb.webp" alt="A bearded minifigure in a straw hat rides a black bicycle with a gray bird on its rear rack beside a landscaped path and blue water." width="640" height="448" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_cyclist_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_cyclist_2026.webp" alt="A bearded minifigure in a straw hat rides a black bicycle with a gray bird on its rear rack beside a landscaped path and blue water." width="1600" height="1121" loading="lazy"></a>
 <figcaption>A feathered passenger.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_food_stall_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_food_stall_2026_thumb.webp" alt="A brown brick-built food stall with a red-and-white awning, squirrel topper, pretzel, croissant, rabbit, and bearded vendor among evergreen branches." width="640" height="485" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_food_stall_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_food_stall_2026.webp" alt="A brown brick-built food stall with a red-and-white awning, squirrel topper, pretzel, croissant, rabbit, and bearded vendor among evergreen branches." width="1600" height="1213" loading="lazy"></a>
 <figcaption>Woodland snack stop.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_steam_locomotive_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_steam_locomotive_2026_thumb.webp" alt="A black steam locomotive numbered 607 with a United States Army tender and colorful freight cars on parallel tracks." width="480" height="356" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_steam_locomotive_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_steam_locomotive_2026.webp" alt="A black steam locomotive numbered 607 with a United States Army tender and colorful freight cars on parallel tracks." width="1600" height="1185" loading="lazy"></a>
 <figcaption>Steam locomotive 607 and freight cars.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_character_trains_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_character_trains_2026_thumb.webp" alt="A blue character locomotive beside pink and brown character-themed railcars on display track." width="444" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_character_trains_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_character_trains_2026.webp" alt="A blue character locomotive beside pink and brown character-themed railcars on display track." width="1480" height="1600" loading="lazy"></a>
 <figcaption>Character-themed engines and railcars.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_industrial_freight_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_industrial_freight_2026_thumb.webp" alt="Black Ford-branded freight cars in front of a brick industrial building, with a cream-and-brown railcar behind." width="480" height="360" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_industrial_freight_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_industrial_freight_2026.webp" alt="Black Ford-branded freight cars in front of a brick industrial building, with a cream-and-brown railcar behind." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Freight loading.</figcaption>
 </figure>
 </div>

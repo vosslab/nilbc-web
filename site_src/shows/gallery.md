@@ -178,7 +178,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 ## [Cantigny, December 2011](2011-12-cantigny/index.md)
 
-[![A broad brick-built railway and city display on black-skirted tables beneath a wooden ceiling.](../assets/images/shows/2011-12-cantigny/photos/cantigny_491127_img_0043_thumb.webp){ width="640" height="427" loading="lazy" }](2011-12-cantigny/index.md)
+[![A broad brick-built railway and city display on black-skirted tables beneath a wooden ceiling.](../assets/images/shows/2011-12-cantigny/photos/cantigny_491127_img_0043.webp){ width="1600" height="1066" loading="lazy" }](2011-12-cantigny/index.md)
 
 </section>
 
@@ -186,7 +186,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 ## [Crystal Lake Public Library, September 2011](2011-09-crystal_lake/index.md)
 
-[![A LEGO fantasy landscape combines timber-framed houses, a hilltop castle, wooded slopes, waterways and an arched railway viaduct.](../assets/images/shows/2011-09-crystal_lake/photos/brickshelf_483816_5185909_lead.webp){ width="1600" height="1067" loading="lazy" }](2011-09-crystal_lake/index.md)
+[![A LEGO fantasy landscape combines timber-framed houses, a hilltop castle, wooded slopes, waterways and an arched railway viaduct.](../assets/images/shows/2011-09-crystal_lake/photos/brickshelf_483816_5185909.webp){ width="1600" height="1067" loading="lazy" }](2011-09-crystal_lake/index.md)
 
 </section>
 
@@ -194,7 +194,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 ## [Brickworld, June 2011](2011-06-brickworld/index.md)
 
-[![A large brick-built city skyline and waterfront beneath a Northern Illinois LEGO Train Club website banner.](../assets/images/shows/2011-06-brickworld/photos/brickworld_2011_city_waterfront_lead.webp){ width="1600" height="1067" loading="lazy" }](2011-06-brickworld/index.md)
+[![A large brick-built city skyline and waterfront beneath a Northern Illinois LEGO Train Club website banner.](../assets/images/shows/2011-06-brickworld/photos/brickworld_2011_city_waterfront.webp){ width="1600" height="1067" loading="lazy" }](2011-06-brickworld/index.md)
 
 </section>
 
@@ -202,7 +202,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 ## [Geneva History Center, April 2011](2011-04-geneva_history_center/index.md)
 
-[![A LEGO city and railway section has curved tracks, passenger trains, an elevated line, multistory buildings and street vehicles.](../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010375_lead.webp){ width="1600" height="1067" loading="lazy" }](2011-04-geneva_history_center/index.md)
+[![A LEGO city and railway section has curved tracks, passenger trains, an elevated line, multistory buildings and street vehicles.](../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010375.webp){ width="1600" height="1067" loading="lazy" }](2011-04-geneva_history_center/index.md)
 
 </section>
 
@@ -210,7 +210,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 ## [Geneva Public Library - James Street, March 2011](2011-03-geneva/index.md)
 
-[![An elevated railway curves around a LEGO city with red and brown towers, a blue-and-white building, and trees.](../assets/images/shows/2011-03-geneva/photos/geneva_2011_img_0169_lead.webp){ width="1600" height="1067" loading="lazy" }](2011-03-geneva/index.md)
+[![An elevated railway curves around a LEGO city with red and brown towers, a blue-and-white building, and trees.](../assets/images/shows/2011-03-geneva/photos/geneva_2011_img_0169.webp){ width="1600" height="1067" loading="lazy" }](2011-03-geneva/index.md)
 
 </section>
 
@@ -218,7 +218,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 ## [1st Midwest LEGO Train Show, December 2003](2003-12-midwest_lego_train/index.md)
 
-[![Parallel LEGO railway tracks pass a dense town of multistory buildings, a narrow tower, trees and a vertical LEGO sign.](../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593798_full.webp){ width="640" height="480" loading="lazy" }](2003-12-midwest_lego_train/index.md)
+[![Parallel LEGO railway tracks pass a dense town of multistory buildings, a narrow tower, trees and a vertical LEGO sign.](../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593798.webp){ width="640" height="480" loading="lazy" }](2003-12-midwest_lego_train/index.md)
 
 </section>
 
@@ -226,7 +226,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 ## [Train Collectors Association National Convention, June 2002](2002-06-tca_convention/index.md)
 
-[![A red LEGO station and platform border railway tracks, with trees, town streets and a white police building behind.](../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203706_full.webp){ width="800" height="600" loading="lazy" }](2002-06-tca_convention/index.md)
+[![A red LEGO station and platform border railway tracks, with trees, town streets and a white police building behind.](../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203706.webp){ width="800" height="600" loading="lazy" }](2002-06-tca_convention/index.md)
 
 </section>
 

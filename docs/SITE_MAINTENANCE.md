@@ -166,22 +166,25 @@ site_src/assets/
     club/                          club-wide images
     shows/
       <catalog-event-id>/
-        photos/                    show photographs and web renditions
+        photos/                    canonical WebP photographs
         layout.svg                 final display diagram
     venues/
       <venue-id>.webp              reusable exterior view of that exact venue
     standards/                     display standards photos and technical diagrams
 ```
 
-Give each photo one canonical location. Add ordered photos to [show_media.yml](../data/show_media.yml),
-keyed by the catalog event ID. Put a wide photo of the actual display first. Include the `path`
-relative to `site_src/`, concise `alt` text, and the image's actual pixel `width` and `height`.
-Add a `caption`, a documented `credit`, and the original public gallery as `source_url` when
-available. Use thumbnails for the photo grid. When a thumbnail has a larger version, place both
-in the same show folder and set `full_path` to its larger file. Set `gallery: true` on one photo
-per show to feature it in the Show gallery. The homepage spotlight rotates among those photos
-from completed public shows. A new selection takes effect each Monday through the existing GitHub
-Pages builds.
+Follow [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md): keep one canonical WebP per photograph,
+at most 1600 pixels on its longest edge, without upscaling smaller originals. Reuse that file
+for the grid, show-page or lead image, and native direct-image viewing; do not add a paired
+`full_path` rendition. Existing legacy pairs require a separate consolidation, not a documentation edit.
+
+Add ordered photos to [show_media.yml](../data/show_media.yml), keyed by the catalog event ID.
+Put a wide photo of the actual display first. Include one `path` relative to `site_src/`, concise
+`alt` text, and that WebP's actual pixel `width` and `height`. Add a supported `caption`, documented
+`credit`, and the original public gallery as `source_url` when available. Distinguish an uploader
+from the photographer. Set `gallery: true` on one photo per show to feature it in the Show gallery.
+The homepage spotlight rotates among those photos from completed public shows. A new selection
+takes effect each Monday through the existing GitHub Pages builds.
 
 For a photo shared through Flickr's Embed feature, use the provided image and link back to the
 original Flickr photo or album. Give it a caption, photo credit, descriptive alt text, and
@@ -191,6 +194,8 @@ For footage that identifies an exact show, add a `show-video` link around the Yo
 image and a visible play label. Credit the uploader in the caption and include a direct
 YouTube link. Use [the Addison page](../site_src/shows/2016-10-addison/index.md)
 as an example.
+Apply [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md) to locally hosted poster stills where applicable.
+Keep videos linked or YouTube-embedded, never downloaded or hosted, including private copies.
 
 Keep show facts and lead media together in the intro. Put the show photo or video first; if neither
 exists, use the matching venue exterior; if no matching exterior exists, use the exact-date

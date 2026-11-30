@@ -46,20 +46,21 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 		for image in entry.get("images", []):
 			if not isinstance(image, dict):
 				raise ValueError(f"{show_id}: show image needs a mapping")
-			paths = [image.get("path")]
 			if "full_path" in image:
-				paths.append(image["full_path"])
-			for path in paths:
-				if not isinstance(path, str) or pathlib.Path(path).parent.as_posix() != expected:
-					raise ValueError(f"{show_id}: show image must be under `{expected}`")
-				if not (root / "site_src" / path).is_file():
-					raise ValueError(f"{show_id}: missing show image `{path}`")
+				raise ValueError(f"{show_id}: use one WebP `path`, without `full_path`")
+			path = image.get("path")
+			if not isinstance(path, str) or pathlib.Path(path).parent.as_posix() != expected:
+				raise ValueError(f"{show_id}: show image must be under `{expected}`")
+			if not (root / "site_src" / path).is_file():
+				raise ValueError(f"{show_id}: missing show image `{path}`")
 			if not isinstance(image.get("alt"), str) or not image["alt"].strip():
 				raise ValueError(f"{show_id}: describe what {image['path']} shows")
 			for dimension in ("width", "height"):
 				value = image.get(dimension)
 				if not isinstance(value, int) or value <= 0:
 					raise ValueError(f"{show_id}: show image needs a positive `{dimension}`")
+				if value > 1600:
+					raise ValueError(f"{show_id}: show image `{dimension}` exceeds the 1600-pixel cap")
 	return media
 
 
@@ -128,7 +129,6 @@ def show_photo_regions(show_media: dict) -> dict[str, dict[str, str]]:
 def _show_photo(photo: dict, lead: bool, common_credit: str | None) -> str:
 	"""A linked photo with its actual dimensions and available attribution."""
 	path = escape(f"../../{photo['path']}")
-	full_path = escape(f"../../{photo.get('full_path', photo['path'])}")
 	classes = "show-photo"
 	priority = 'loading="lazy"'
 	if lead:
@@ -140,7 +140,7 @@ def _show_photo(photo: dict, lead: bool, common_credit: str | None) -> str:
 		caption = f"{caption} {credit}".strip()
 	caption_html = f"\n<figcaption>{escape(caption)}</figcaption>" if caption else ""
 	figure = (
-		f'<figure class="{classes}">\n<a href="{full_path}">'
+		f'<figure class="{classes}">\n<a href="{path}">'
 		f'<img src="{path}" alt="{escape(photo["alt"])}" width="{photo["width"]}" '
 		f'height="{photo["height"]}" {priority}></a>{caption_html}\n</figure>'
 	)

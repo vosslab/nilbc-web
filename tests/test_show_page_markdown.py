@@ -2,7 +2,9 @@
 
 import re
 import runpy
+import pathlib
 
+import yaml
 import markdown_it
 import markdown_it.tree
 import mkdocs.utils.meta
@@ -46,6 +48,35 @@ def test_shared_photo_credit_preserves_uploader_without_claiming_photography() -
 	assert credit in credit_region
 	assert f"]({source_url})" in credit_region
 	assert not re.search(r"\bphotos? by\b", credit_region, re.IGNORECASE)
+	figures = regions["show"]["show-photos"] + regions["show"]["show-photo-gallery"]
+	linked_images = re.findall(r'<a href="([^"]+)"><img src="([^"]+)"', figures)
+	assert linked_images and all(target == source for target, source in linked_images)
+
+
+@pytest.mark.parametrize("invalid", [
+	{"full_path": "alternate.webp"}, {"width": 1601}, {"height": 1601},
+])
+def test_show_photo_catalog_rejects_extra_renditions_and_oversized_exports(
+	tmp_path: pathlib.Path, invalid: dict,
+) -> None:
+	"""Fix rejected records by exporting one bounded WebP and recording its dimensions."""
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	show = CATALOG[0]
+	folder = f"assets/images/shows/{show.id}/photos"
+	photo = {"path": f"{folder}/display.webp", "alt": "LEGO display", "width": 1600, "height": 1200}
+	photo.update(invalid)
+	if "full_path" in photo:
+		photo["full_path"] = f"{folder}/{photo['full_path']}"
+	for name in ("display.webp", "alternate.webp"):
+		asset = tmp_path / "site_src" / folder / name
+		asset.parent.mkdir(parents=True, exist_ok=True)
+		asset.touch()
+	data = tmp_path / "data/show_media.yml"
+	data.parent.mkdir()
+	data.write_text(yaml.safe_dump({show.id: {"images": [photo]}}), encoding="utf-8")
+
+	with pytest.raises(ValueError, match=r"one|1600"):
+		photo_module["load_media"](tmp_path, [show])
 
 
 def test_display_plan_credits_each_name_once_and_hides_drawing_notes() -> None:

@@ -19,7 +19,7 @@ St. Charles, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203706_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203706_full.webp" alt="A red LEGO station and platform border railway tracks, with trees, town streets and a white police building behind." width="800" height="600" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203706.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203706.webp" alt="A red LEGO station and platform border railway tracks, with trees, town streets and a white police building behind." width="800" height="600" fetchpriority="high"></a>
 <figcaption>Station and town section.</figcaption>
 </figure>
 
@@ -90,59 +90,59 @@ The club report describes member modules, including a Swiss module with a workin
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203688_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203688_grid.webp" alt="A red LEGO engine shed frames tracks and a red-and-yellow locomotive through its open interior." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203688.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203688.webp" alt="A red LEGO engine shed frames tracks and a red-and-yellow locomotive through its open interior." width="800" height="600" loading="lazy"></a>
 <figcaption>Inside the engine shed.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203700_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203700_grid.webp" alt="A red LEGO engine shed with white window grids and stepped black roofs stands beside railway tracks." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203700.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203700.webp" alt="A red LEGO engine shed with white window grids and stepped black roofs stands beside railway tracks." width="800" height="600" loading="lazy"></a>
 <figcaption>Engine-shed exterior.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203693_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203693_grid.webp" alt="Red-and-white LEGO refinery tanks and pipes stand behind tracks, locomotives and small service vehicles." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203693.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203693.webp" alt="Red-and-white LEGO refinery tanks and pipes stand behind tracks, locomotives and small service vehicles." width="800" height="600" loading="lazy"></a>
 <figcaption>Refinery and railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203694_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203694_grid.webp" alt="A LEGO chalet stands beside railway tracks below a gray viaduct, rocky mountainside and blue waterfall." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203694.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203694.webp" alt="A LEGO chalet stands beside railway tracks below a gray viaduct, rocky mountainside and blue waterfall." width="800" height="600" loading="lazy"></a>
 <figcaption>Mountain railway scene.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203690_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203690_grid.webp" alt="A LEGO multistory building with gray arches, yellow wall panels, red-and-white windows and street-level vehicles." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203690.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203690.webp" alt="A LEGO multistory building with gray arches, yellow wall panels, red-and-white windows and street-level vehicles." width="800" height="600" loading="lazy"></a>
 <figcaption>Multistory town building.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203692_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203692_grid.webp" alt="A tall dark LEGO tower with green horizontal floor bands rises above trees, paths and street vehicles." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203692.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203692.webp" alt="A tall dark LEGO tower with green horizontal floor bands rises above trees, paths and street vehicles." width="600" height="800" loading="lazy"></a>
 <figcaption>Town tower.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203697_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203697_grid.webp" alt="Open floors of a black-framed LEGO station reveal white rooms, yellow doors, platforms and trains at its base." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203697.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203697.webp" alt="Open floors of a black-framed LEGO station reveal white rooms, yellow doors, platforms and trains at its base." width="800" height="600" loading="lazy"></a>
 <figcaption>Station interior.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203699_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203699_grid.webp" alt="A tall black LEGO building with a lower colonnade borders blue water with a boat beside an elevated railway and green bridge." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203699.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203699.webp" alt="A tall black LEGO building with a lower colonnade borders blue water with a boat beside an elevated railway and green bridge." width="800" height="600" loading="lazy"></a>
 <figcaption>Riverfront buildings and railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203703_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203703_grid.webp" alt="A tall yellow LEGO gantry crane straddles tracks and freight containers among locomotives and wagons." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203703.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203703.webp" alt="A tall yellow LEGO gantry crane straddles tracks and freight containers among locomotives and wagons." width="800" height="600" loading="lazy"></a>
 <figcaption>Intermodal crane.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203705_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203705_grid.webp" alt="A gray-and-white LEGO crane stands beside a tan town building, minifigures, vehicles and railway tracks." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203705.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203705.webp" alt="A gray-and-white LEGO crane stands beside a tan town building, minifigures, vehicles and railway tracks." width="800" height="600" loading="lazy"></a>
 <figcaption>Crane beside the town street.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203702_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203702_grid.webp" alt="Colorful LEGO locomotives, passenger cars and freight wagons fill parallel railway-yard tracks." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203702.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203702.webp" alt="Colorful LEGO locomotives, passenger cars and freight wagons fill parallel railway-yard tracks." width="800" height="600" loading="lazy"></a>
 <figcaption>Locomotives and rolling stock.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203698_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203698_grid.webp" alt="A pale LEGO balloon with a black cord net and hanging basket stands among trees and minifigures below an elevated train." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203698.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203698.webp" alt="A pale LEGO balloon with a black cord net and hanging basket stands among trees and minifigures below an elevated train." width="800" height="600" loading="lazy"></a>
 <figcaption>Balloon and elevated railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203704_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203704_grid.webp" alt="Curving elevated LEGO railway track on white supports passes a blue building and a dark tower above a town street." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203704.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203704.webp" alt="Curving elevated LEGO railway track on white supports passes a blue building and a dark tower above a town street." width="600" height="800" loading="lazy"></a>
 <figcaption>Elevated track through town.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203691_full.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203691_grid.webp" alt="Red and gray LEGO buildings face a street with white lamps, minifigures and small vehicles." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203691.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203691.webp" alt="Red and gray LEGO buildings face a street with white lamps, minifigures and small vehicles." width="800" height="600" loading="lazy"></a>
 <figcaption>Town street.</figcaption>
 </figure>
 </div>

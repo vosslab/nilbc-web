@@ -31,7 +31,7 @@ Schaumburg, IL, 60173
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=gVlzjeFpC18">
-<img src="../../assets/images/shows/2022-06-brickworld/photos/brickworld_video_2022_1280.webp" srcset="../../assets/images/shows/2022-06-brickworld/photos/brickworld_video_2022_640.webp 640w, ../../assets/images/shows/2022-06-brickworld/photos/brickworld_video_2022_1280.webp 1280w" sizes="(width < 50rem) calc(100vw - 3rem), 46rem" alt="A black LEGO freight car with a gray sliding door and Northern Illinois LEGO Train Club markings." width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2022-06-brickworld/photos/brickworld_video_2022_poster.webp" alt="A black LEGO freight car with a gray sliding door and Northern Illinois LEGO Train Club markings." width="1280" height="720" loading="lazy">
 <span>Watch 2022 layout</span></a>
 <figcaption>LEGO City And Train Layout By Northern Illinois Train Club - Brickworld Chicago 2022. Video from <a href="https://www.youtube.com/@AdamsBrickJunction">Adam's Brick Junction</a>.</figcaption>
 </figure>

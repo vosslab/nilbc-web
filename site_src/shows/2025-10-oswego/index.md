@@ -49,19 +49,19 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_fortress_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_fortress_2025_thumb.webp" alt="A large gray brick-built fantasy castle with towers, a drawbridge, dragon, carts, minifigures, and landscaped ground at a public display." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_fortress_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_fortress_2025.webp" alt="A large gray brick-built fantasy castle with towers, a drawbridge, dragon, carts, minifigures, and landscaped ground at a public display." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Castle and drawbridge.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025_thumb.webp" alt="A tall purple-and-lavender brick-built haunted castle with transparent turret towers, pink foliage, minifigure scenes, and a black stepped base." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025.webp" alt="A tall purple-and-lavender brick-built haunted castle with transparent turret towers, pink foliage, minifigure scenes, and a black stepped base." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Purple towers.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_hippogriff_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_hippogriff_2025_thumb.webp" alt="A bearded minifigure holding a lantern faces a gray hippogriff on green terrain beside a dark brick wall and spider pieces." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_hippogriff_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_hippogriff_2025.webp" alt="A bearded minifigure holding a lantern faces a gray hippogriff on green terrain beside a dark brick wall and spider pieces." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Hippogriff encounter.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025_thumb.webp" alt="An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains." width="640" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp" alt="An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains." width="1600" height="1600" loading="lazy"></a>
 <figcaption>Heavy lift.</figcaption>
 </figure>
 </div>

@@ -50,11 +50,11 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026_thumb.webp" alt="Snow-covered brick-built evergreen trees around a dark river, with a pale gray railway bridge on red-brown piers and a smaller brown trestle bridge upstream." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp" alt="Snow-covered brick-built evergreen trees around a dark river, with a pale gray railway bridge on red-brown piers and a smaller brown trestle bridge upstream." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Snowy river and railway bridges at Aurora Public Library, March 2026. Credit: NILTC archive; uploaded by Devastated.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026_thumb.webp" alt="A pale turquoise and white brick-built palace-like building beside a dark clock tower, with curving railway tracks and more displays extending down a sunlit library atrium." width="640" height="360" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026.webp" alt="A pale turquoise and white brick-built palace-like building beside a dark clock tower, with curving railway tracks and more displays extending down a sunlit library atrium." width="1600" height="900" loading="lazy"></a>
 <figcaption>Towers beside the railway at Aurora Public Library, March 2026. Credit: NILTC archive; uploaded by Scooty-Puff Jr..</figcaption>
 </figure>
 </div>

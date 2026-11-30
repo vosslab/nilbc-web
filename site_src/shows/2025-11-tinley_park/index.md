@@ -49,11 +49,11 @@ Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025_thumb.webp" alt="Black model railway vehicles lying on their sides beside gray track, surrounded by rows of colorful brick-built horses on a white display base." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025.webp" alt="Black model railway vehicles lying on their sides beside gray track, surrounded by rows of colorful brick-built horses on a white display base." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Railway models among brick-built horses, Tinley Park, November 2025. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025_thumb.webp" alt="Toy figures around a black H-marked LEGO platform bordered by red, green, yellow and blue transparent pieces, with clear columns and a trophy behind it." width="640" height="328" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025.webp" alt="Toy figures around a black H-marked LEGO platform bordered by red, green, yellow and blue transparent pieces, with clear columns and a trophy behind it." width="1600" height="820" loading="lazy"></a>
 <figcaption>Colorful plaza detail, Tinley Park, November 2025. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
 </figure>
 </div>

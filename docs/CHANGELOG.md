@@ -6,6 +6,11 @@ not current blockers or a deployment claim.
 
 ### Additions and New Features
 
+- Add [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md): one cleanly named canonical WebP per
+  photograph for grids, leads, and native image views, capped at 1600 pixels on the longest edge
+  without upscaling. Require ordinary filenames without display-role or resolution-rendition
+  suffixes, with no exception for a lone `_grid` file. This defines the required result, not
+  completed asset consolidation.
 - Complete the parent-accepted local seven-event recovery: 210 new photographs / 396 WebPs /
   111,249,826 bytes, bringing the catalog to 304 photos/27 stanzas with 94/20 inherited.
   Cantigny contributes 68 photos and Brickworld A34/B0; keep setup/ABC before fixed first still
@@ -23,6 +28,9 @@ not current blockers or a deployment claim.
 
 ### Fixes and Maintenance
 
+- Align [SITE_MAINTENANCE.md](SITE_MAINTENANCE.md) with the single-file photo rule and actual
+  pixel dimensions. Preserve the maintainer's no-pairs, clean-filename, and larger-cap preferences in
+  [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md), without attributing the exact 1600 choice as a quotation.
 - Shorten exactly 13 video action spans on eight pages. Preserve all 37 players, full titles,
   captions/credits/IDs/URLs/posters, independent native links and loader; runtime button/iframe
   names use the action spans. Parent closes QUALITY-001 through the different quality rereview;

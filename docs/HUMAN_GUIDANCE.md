@@ -31,6 +31,11 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   We can link to videos and embed YouTube videos; use metadata and poster stills only, not audio
   or stream downloads. Keep hosted MP4 and MOV files out of this site.
 - I want more photo variety, preferably chosen or rotated once when a page loads, not timed autoplay.
+- I want one medium-sized WebP per photo, without thumbnail/regular pairs; visitors who want
+  details should come to the shows. A 1024-pixel cap is too small; choose a cap of at least 1280.
+  Keep the export rule in [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md).
+- I want one clean filename per photo, without `_thumb`, `_grid`, `_lead`, `_full`, or
+  resolution-rendition suffixes, even when the suffixed file is the only copy.
 - Finish show-content recovery through agent-owned milestones, independent agent assessments,
   and automated checks, without human review or approval dependencies.
 - Exclude unsupported or unauthorized sources with a recorded reason. Missing evidence, access,

@@ -1,0 +1,107 @@
+# Photo image policy
+
+This is the authoritative export and storage policy for public photographs. Keep one canonical
+WebP per photograph, with **1600 pixels as the maximum longest edge**, and reuse that file wherever
+the photograph appears. The site presents medium-sized photos, not a full-resolution archive.
+
+The 1600-pixel target implements the maintainer's preference for a cap in the 1280-1600-pixel
+range rather than 1024 pixels. It leaves room for clear display photos without publishing an
+original-resolution collection; visitors who want the fine details can come to the shows.
+
+## Scope and boundaries
+
+- Apply this policy to photographs in public source, including show, venue, builder, and club
+  photographs. SVG layouts, technical diagrams, icons, logos, and fonts are outside its scope.
+- Locally hosted video poster stills follow the same single-image and maximum-size principle
+  where applicable. This does not claim that existing posters have been audited or migrated,
+  and it does not change player behavior.
+- A semantic `_poster` suffix is allowed for a video still; keep one file, not `1x`/`2x` duplicates.
+- Keep videos linked or YouTube-embedded. Do not download or host video, audio, or streams,
+  including private archival or verification copies. A poster still is not permission to acquire
+  the underlying video.
+
+## One file per photograph
+
+- Store one canonical public WebP and reference it from the grid, show-page or lead presentation,
+  and any native direct-image link. Reuse the same path when another page needs that photograph.
+- Do not create separate `_thumb`, `_grid`, `_lead`, `_full`, or responsive-resolution copies
+  of the same photograph. Different display sizes or a `srcset` do not justify extra files.
+- Direct-image viewing opens the same bounded WebP, not a larger companion or private original.
+  Fit the existing page design with CSS display sizing rather than additional encoded renditions.
+- Use one ordinary canonical filename, such as `station_scene.webp`, without display-role or
+  known resolution-rendition suffixes such as `_thumb`, `_grid`, `_lead`, or `_full`. A lone
+  `_grid` file is not exempt. Grid is a display layout, not an asset type.
+- Preserve already compliant ordinary filenames. Remove only known rendition suffixes; keep
+  otherwise compliant public source IDs and event-year numbers, not treating a number alone as
+  evidence of a resolution variant.
+
+## Dimensions and encoding
+
+- Measure the final encoded image: `max(width, height)` must be at most 1600 pixels. Resize a
+  larger source proportionally so its longest edge is 1600 pixels.
+- Preserve aspect ratio, correct orientation, and the existing intended crop. Do not stretch,
+  rotate a portrait into landscape, or impose a new crop merely to meet the size limit.
+- Keep smaller originals at their available dimensions. Neither 1280 nor 1600 pixels is a minimum
+  for every photo. Do not upscale, synthesize detail, or use AI enhancement to reach the target.
+- Export from the best available authorized source-quality image rather than repeatedly applying
+  lossy WebP re-encoding. Preserve compliant image bytes when only the filename needs to change.
+- Retain the existing WebP encoding default of **quality 90, method 6**. Inspect the result at its
+  intended display size. This policy adds no arbitrary hard file-byte gate.
+- Apply orientation and handle color correctly before stripping private EXIF, GPS/location, and
+  camera metadata from the public file. Preserve needed color information for accurate display;
+  keep provenance and rights records separately rather than relying on embedded private metadata.
+
+## Catalog and accessible presentation
+
+For show photographs, use one `path` relative to `site_src/` in
+[show_media.yml](../data/show_media.yml), with the actual encoded pixel `width` and `height`.
+Do not add a paired `full_path` asset. Existing legacy `full_path` records are migration inputs,
+not a recommendation to keep two files.
+
+This hypothetical record describes one canonical image exported from a larger source:
+
+```yaml
+- path: assets/images/shows/2027-10-exampleville/photos/station_scene.webp
+  alt: A brick-built station beside a passenger train.
+  width: 1600
+  height: 1200
+```
+
+- Use concise, descriptive alt text and truthful captions. Identify only the scene, event, date,
+  and people supported by the available evidence.
+- Keep documented credits and public source links where appropriate. Distinguish the uploader
+  or collection owner from the photographer; do not turn an uploader credit into "Photos by."
+- Keep the existing once-on-page-load photo-variety preference, not timed autoplay. This policy
+  does not change gallery selection, the weekly homepage spotlight, or the presentation framework.
+- Preserve the prohibition on AI-authored event prose, show recaps, and awards narratives in
+  [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md). Photo preparation does not authorize new event prose.
+
+See [SITE_MAINTENANCE.md](SITE_MAINTENANCE.md#add-photos-and-diagrams) for catalog editing and the
+existing generated photo regions.
+
+## Sources, rights, and privacy
+
+- Complete source-admission, privacy, and reuse-rights checks independently of dimensions.
+  Resizing supplies neither permission nor privacy masking; a smaller image can still expose
+  private information.
+- Preserve available provenance, supported rights, and uploader-versus-photographer distinctions
+  in the catalog or private source records as appropriate. Retain required public attribution.
+  Do not invent a license, photographer, permission, or source association.
+- Publish only appropriate public source links and approved public credits. Keep private source
+  identifiers, discussions, member requests, original private filenames, and local source URLs
+  out of public documentation, metadata, and pages.
+- Keep retained source originals and full-resolution archives private in ignored `LOCAL_ONLY/`
+  storage or existing read-only archives, outside Git and deployment. A public medium-sized WebP
+  does not replace the private source record or grant permission to alter an archive.
+
+## Legacy migration status
+
+This policy defines the required result for new exports and a separately authorized consolidation
+of existing public photographs. Writing it does **not** remove legacy thumbnail/larger pairs,
+update catalog references or generated pages, or establish current collection-wide compliance.
+Existing video-poster inventory is likewise not certified by this document.
+
+During an authorized consolidation, update all public references and actual dimensions to the
+single canonical WebP before retiring redundant public renditions. Keep source admission and
+provenance intact. This policy does not authorize deletion or alteration of originals, private
+source archives, historical proof packets, or existing builds; those remain protected.
