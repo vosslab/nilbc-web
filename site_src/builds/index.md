@@ -12,7 +12,7 @@ Trains run through many of our displays. Members also bring cities, castles, spa
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-I go straight to the [castles](#castles). Show me a tower and I'll show you where a dragon would land.
+See those [castles](#castles)? Pick a tower for me to land on. Is there room for my tail?
 
 </aside>
 

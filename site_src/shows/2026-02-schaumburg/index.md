@@ -2,7 +2,7 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Schaumburg Township District Library
+# Schaumburg Township District Library - Central Library
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
@@ -70,7 +70,7 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 
 ## External links
 
-- [Schaumburg Township District Library](https://www.schaumburglibrary.org/)
+- [Schaumburg Township District Library - Central Library](https://www.schaumburglibrary.org/visit/hours-location)
 - [Library winter program guide](https://issuu.com/schaumburglibrary/docs/winter_guide_2025)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

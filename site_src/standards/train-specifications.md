@@ -24,7 +24,8 @@ Use these dimensions to build locomotives and cars that fit the club's
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Building wider than 8-wide? Push-test the train around the layout before running it.
+Is your train wider than 8-wide? Give it a slow push all the way around the layout before you
+run it. Watch for sneaky corners!
 
 </aside>
 

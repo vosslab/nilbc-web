@@ -49,6 +49,12 @@ not current blockers or a deployment claim.
 
 ### Behavior or Interface Changes
 
+- Default out-of-state show regions to full state names and keep Council Bluffs under Nebraska.
+  Drop the redundant Elgin label from Gail Borden Public Library and use Central Library
+  consistently for Schaumburg.
+- Give all 11 Matchstick notes a playful, curious voice while keeping their practical advice.
+- Apply the hybrid suburb and county regions to the show archive. Use Chicago for city venues,
+  Northern Illinois for Rockford, and Michigan for Detroit.
 - Replace Venue type with Event type in Past shows and classify displays by who organized the event.
   Classify the 2016 Abbey Resort weekend as a Community Event. Leave the 2013 and 2017 Abbey
   Resort entries and the 2014 Blackberry Farm entry open pending event-specific evidence.

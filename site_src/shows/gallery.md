@@ -80,7 +80,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
-## [Schaumburg Township District Library, February 2026](2026-02-schaumburg/index.md)
+## [Schaumburg Township District Library - Central Library, February 2026](2026-02-schaumburg/index.md)
 
 [![LEGO freight cars on parallel tracks, including a brown coal hopper and a red wagon carrying a yellow backhoe beside a pink-dressed minifigure.](../assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp){ width="1600" height="1200" loading="lazy" }](2026-02-schaumburg/index.md)
 
@@ -216,7 +216,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
-## [Schaumburg Township District Library, September 2019](2019-09-schaumburg/index.md)
+## [Schaumburg Township District Library - Central Library, September 2019](2019-09-schaumburg/index.md)
 
 [![Red and white model buildings, street vehicles, and minifigures sit inside a curve in the railway.](../assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve.webp){ width="1600" height="1066" loading="lazy" }](2019-09-schaumburg/index.md)
 
@@ -240,7 +240,7 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
-## [Gail Borden Public Library (Elgin), November 2018](2018-11-elgin/index.md)
+## [Gail Borden Public Library, November 2018](2018-11-elgin/index.md)
 
 [![A wide view of the brick-built city layout shows tall tan and green towers and tracks beside the display edge.](../assets/images/shows/2018-11-elgin/photos/exhibit_overview.webp){ width="1600" height="1066" loading="lazy" }](2018-11-elgin/index.md)
 

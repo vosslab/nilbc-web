@@ -11,7 +11,7 @@ Choose any theme that suits a family audience and avoids overtly offensive mater
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Dragons beside spaceships? Any family-friendly theme can spark a build.
+Can a dragon have a picnic on the moon? I'd build that! Pick a theme the whole family can enjoy.
 
 </aside>
 

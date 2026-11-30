@@ -59,11 +59,13 @@ dates for conventions.
 
 Start by finding an event with a similar venue and length. Add or update the venue under
 `venues:` before referring to it from `events:`. A venue normally includes its public name, city,
-state, type, region, and verified public website or address when available. Use City of Chicago
-for Chicago venues. Use Wisconsin, Indiana, Ohio, and Nebraska for shows in those regions.
-Group Council Bluffs with Nebraska and record its state as `IA`. For other Illinois venues,
-use the existing region labels. Past shows adds the state abbreviation to the Village column
-for venues outside Illinois.
+state, type, region, and verified public website or address when available. Match the region used
+by other venues in the same municipality. These informal labels combine directional suburbs with
+McHenry, Kane, and Kendall counties. Use Chicago for city venues, Northern Illinois for Rockford,
+and Northwest Suburbs for Wheeling. For a venue outside Illinois, set `state` to its postal
+abbreviation and default `region` to its full state name. Keep documented exceptions for border
+towns. Use Nebraska for Council Bluffs and record its state as `IA`. Past shows appends the
+state abbreviation in the Village column.
 
 Create or edit `site_src/shows/<event-id>/index.md` for that event's public page. Use another show
 page as a starting point and tailor its headings, photos, practical details, and story to the show.
@@ -119,8 +121,9 @@ America/Chicago. For members-only events, set
 `visitor_access: members_only` and use `visitor_access_note` for eligibility and ticket details.
 
 Add `name` only when the event needs a title different from its venue. Use `archive_name` when
-Past shows needs a shorter name or a shared name for a recurring event. Keep library branch
-qualifiers in the show name. The Village column uses the municipality in the venue record.
+Past shows needs a shorter name or a shared name for a recurring event. Include library branch,
+campus, or building qualifiers in the show name when they identify the venue. Put a separate
+municipality label in the venue record for the Village column.
 
 Past shows uses these values for Event type:
 

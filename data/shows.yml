@@ -22,7 +22,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: Lake County
+    region: Northwest Suburbs
   renaissance_schaumburg_convention_center:
     name: Renaissance Schaumburg Convention Center
     address: 1551 N. Thoreau Drive
@@ -40,7 +40,7 @@ venues:
     state: IL
     postal_code: '60432'
     type: library
-    region: Will County
+    region: Southwest Suburbs
     website: https://jolietlibrary.org/hours-locations/
   joliet_public_library_black_road:
     name: Joliet Public Library - Black Road Branch
@@ -49,7 +49,7 @@ venues:
     state: IL
     postal_code: '60431'
     type: library
-    region: Will County
+    region: Southwest Suburbs
     website: https://jolietlibrary.org/hours-locations/
   villa_park_public_library:
     name: Villa Park Public Library
@@ -58,7 +58,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: DuPage County
+    region: West Suburbs
   st_charles_public_library:
     name: St. Charles Public Library
     address: ''
@@ -76,7 +76,7 @@ venues:
     postal_code: '60532'
     website: https://mortonarb.org/
     type: garden
-    region: DuPage County
+    region: West Suburbs
     default_event_type: Club Show
   poplar_creek_public_library:
     name: Poplar Creek Public Library
@@ -136,7 +136,7 @@ venues:
     postal_code: '61107'
     website: https://nicholasconservatory.com/admission
     type: garden
-    region: Rockford
+    region: Northern Illinois
     default_event_type: Club Show
   downers_grove_public_library:
     name: Downers Grove Public Library
@@ -145,7 +145,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: DuPage County
+    region: West Suburbs
   ahml:
     name: Arlington Heights Memorial Library
     address: 500 N. Dunton Ave.
@@ -172,7 +172,7 @@ venues:
     postal_code: '60187'
     website: https://www.wheatonlibrary.org/
     type: library
-    region: DuPage County
+    region: West Suburbs
   algonquin_public_library:
     name: Algonquin Public Library
     address: 2600 Harnish Drive
@@ -189,7 +189,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: Northwest Suburbs
+    region: Kane County
   bartlett_public_library_district:
     name: Bartlett Public Library District
     address: ''
@@ -197,7 +197,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: DuPage County
+    region: Northwest Suburbs
     website: https://www.bartlettlibrary.org/
   elk_grove_village_public_library:
     name: Elk Grove Village Public Library
@@ -224,10 +224,10 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: DuPage County
+    region: West Suburbs
     website: https://mybpl.org/
   gail_borden_public_library_elgin:
-    name: Gail Borden Public Library (Elgin)
+    name: Gail Borden Public Library
     address: ''
     city: Elgin
     state: ''
@@ -255,7 +255,7 @@ venues:
     city: Warrenville
     state: IL
     postal_code: '60555'
-    region: DuPage County
+    region: West Suburbs
   ela_area_public_library:
     name: Ela Area Public Library
     address: ''
@@ -263,7 +263,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: Lake County
+    region: Northwest Suburbs
     website: https://www.eapl.org/
   abbey_resort:
     name: Abbey Resort
@@ -281,7 +281,7 @@ venues:
     postal_code: '60189'
     website: https://cantigny.org/plan-your-visit/location/
     type: park
-    region: DuPage County
+    region: West Suburbs
     default_event_type: Club Show
   addison_public_library:
     name: Addison Public Library
@@ -290,7 +290,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: DuPage County
+    region: West Suburbs
     website: https://www.addisonlibrary.org/
   chicago_choral_artists_fundraiser_river_forest:
     name: Chicago Choral Artists Fundraiser - River Forest
@@ -315,7 +315,7 @@ venues:
     state: IL
     postal_code: '60187'
     type: museum
-    region: DuPage County
+    region: West Suburbs
     default_event_type: Club Show
   southland_model_train_show:
     name: Southland Model Train Show
@@ -324,6 +324,7 @@ venues:
     state: IL
     postal_code: '60453'
     default_event_type: Convention
+    region: South Suburbs
   itasca_community_library:
     name: Itasca Community Library
     address: ''
@@ -331,7 +332,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: DuPage County
+    region: Northwest Suburbs
   crystal_lake_public_library:
     name: Crystal Lake Public Library
     address: ''
@@ -363,7 +364,7 @@ venues:
     state: IL
     postal_code: ''
     type: library
-    region: DuPage County
+    region: West Suburbs
   glen_ellyn_public_library:
     name: Glen Ellyn Public Library
     address: ''
@@ -371,7 +372,7 @@ venues:
     state: ''
     postal_code: ''
     type: library
-    region: DuPage County
+    region: West Suburbs
   mccormick_place:
     name: McCormick Place
     address: 2301 S. Lake Shore Drive
@@ -379,7 +380,7 @@ venues:
     state: IL
     postal_code: '60616'
     type: convention
-    region: City of Chicago
+    region: Chicago
   st_charles_scarecrow_fest:
     name: St. Charles Scarecrow Fest
     address: ''
@@ -389,7 +390,7 @@ venues:
     type: festival
     region: Kane County
   schaumburg_public_library_central:
-    name: Schaumburg Township District Library
+    name: Schaumburg Township District Library - Central Library
     address: 130 S. Roselle Road
     city: Schaumburg
     state: IL
@@ -410,7 +411,7 @@ venues:
     type: library
     address: 25 E Fullerton Ave
     postal_code: '60139'
-    region: DuPage County
+    region: West Suburbs
     website: https://glensidepld.org/
   bensenville_community_public_library:
     name: Bensenville Community Public Library
@@ -420,7 +421,7 @@ venues:
     address: 200 S. Church Road
     postal_code: '60106'
     website: https://benlib.org/
-    region: DuPage County
+    region: West Suburbs
   harper_college:
     name: Harper College
     city: Palatine
@@ -465,7 +466,7 @@ venues:
     city: Wheeling
     state: IL
     type: hotel
-    region: North Suburbs
+    region: Northwest Suburbs
     default_event_type: Convention
   mid_america_center:
     name: Mid-America Center
@@ -478,14 +479,17 @@ venues:
     name: Schaumburg, IL
     city: Schaumburg
     state: IL
+    region: Northwest Suburbs
   aurora_location_pending:
     name: Aurora, IL
     city: Aurora
     state: IL
+    region: Kane County
   tinley_park_location_pending:
     name: Tinley Park, IL
     city: Tinley Park
     state: IL
+    region: South Suburbs
   johnsburg_public_library:
     name: Johnsburg Public Library
     city: Johnsburg
@@ -498,6 +502,7 @@ venues:
     city: Detroit
     state: MI
     type: convention
+    region: Michigan
   arlington_heights:
     name: Arlington Heights
     city: Arlington Heights
@@ -531,7 +536,6 @@ events:
   start_date: '2028-02-19'
   end_date: '2028-02-20'
 - id: 2028-01-schaumburg
-  name: Schaumburg Township District Library - Central Library
   venue: schaumburg_public_library_central
   start_date: '2028-01-15'
   end_date: '2028-01-16'
@@ -665,7 +669,6 @@ events:
   planned_main_track_feet: 300
   layout_style: Loop with a linear extension
 - id: 2026-02-schaumburg
-  archive_name: Schaumburg Township District Library - Central Library
   venue: schaumburg_public_library_central
   start_date: '2026-02-07'
   end_date: '2026-02-08'
@@ -923,7 +926,6 @@ events:
     credit: Cale Leiphart
     gallery: true
 - id: 2019-09-schaumburg
-  archive_name: Schaumburg Township District Library - Central Library
   venue: schaumburg_public_library_central
   start_date: '2019-09-21'
   end_date: '2019-09-22'

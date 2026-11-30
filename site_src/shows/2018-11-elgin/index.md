@@ -2,7 +2,7 @@
 breadcrumb_parent: shows/index.md
 ---
 
-# Gail Borden Public Library (Elgin)
+# Gail Borden Public Library
 
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">

@@ -13,7 +13,8 @@ each [club table](tables.md), beneath the [Plexiglas](plexiglas.md) barrier.
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Peel it back along the table, not straight out. Then fold it into its assigned tote.
+Peel the skirt back over itself, nice and slow, right along the table. Then fold it up and tuck
+it into its assigned tote.
 
 </aside>
 

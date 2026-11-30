@@ -11,8 +11,8 @@ description: Plan your visit and enjoy a Northern Illinois Brick Club show.
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Pick a train to follow and see what you spot along the tracks. Find a tiny detail you like?
-Ask a builder how they made it!
+Pick a train and follow it with your eyes. What did you spot along the way?
+Ask a builder how they made your favorite bit!
 
 </aside>
 

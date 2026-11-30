@@ -17,7 +17,8 @@ A dash means the detail is unknown.
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Ooh, Matchstick loves pictures! Pick a show name to see what happened and look for photos.
+Pick a show name to see what happened and look for photos. Maybe there's a dragon hiding behind
+a tiny tree!
 
 </aside>
 

@@ -15,7 +15,8 @@ Slide the panel into the routed slot on the back of the front batten of the [clu
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-With the panel in the slot, measure from the tabletop to its top: no more than 9 1/2 inches.
+I've got the ruler! With the panel in its slot, measure from the tabletop to the top of the panel.
+It can stick up 9 1/2 inches at most.
 
 </aside>
 

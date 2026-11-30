@@ -17,7 +17,8 @@ barriers, display themes, track, and trains.
 ![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **Matchstick**
-Before you build, check your assigned dimensions and shared track connections with the show coordinator.
+Little tracks have to meet in just the right spot! Before you build, ask the show coordinator how
+much space you have and where your tracks should join.
 
 </aside>
 
