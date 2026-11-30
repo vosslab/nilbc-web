@@ -5,6 +5,8 @@ small edit in `data/` followed by local generation and a preview. Collection pag
 regions in tracked Markdown. Individual show pages have their own editable Markdown, with room
 for the details and photos available for that event.
 
+For Matchstick's speech bubbles, see [MATCHSTICK_SPEAKING_STYLE.md](MATCHSTICK_SPEAKING_STYLE.md).
+
 ## Choose the right file
 
 | When you need to change | Edit | What the site updates |

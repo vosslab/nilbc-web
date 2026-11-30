@@ -6,6 +6,8 @@ not current blockers or a deployment claim.
 
 ### Additions and New Features
 
+- Document Matchstick's speaking style and sample lines in
+  [MATCHSTICK_SPEAKING_STYLE.md](MATCHSTICK_SPEAKING_STYLE.md).
 - Recover 25 historical shows from the Brickshelf mirror and add credited album links or display
   details to 20 existing show pages. Record two members at the 2011 Johnsburg library show.
 - Fill in five missing track layout types in Past shows from the published SVG plans.
