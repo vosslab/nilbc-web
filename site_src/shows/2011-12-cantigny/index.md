@@ -34,6 +34,15 @@ described the model of Cantigny's visitor center and a bright blue Rickenbacker 
 
 A total of 18 club members brought builds to Cantigny.
 
+## Show video
+
+<figure class="show-photo">
+<a class="show-video" href="https://www.youtube.com/watch?v=ORXohdnQA_g">
+<img src="../../assets/images/shows/2011-12-cantigny/photos/abc7_interview_video_640.webp" alt="A letterboxed ABC 7 news frame showing LEGO figures and a station ticker." width="640" height="480" loading="lazy">
+<span>Watch the ABC 7 interview</span></a>
+<figcaption>NILTC Club President Jamie LeBlanc Interviewed on ABC 7 News. Uploaded by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
+</figure>
+
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=561rFrU10Fo)

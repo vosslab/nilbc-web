@@ -2,6 +2,13 @@
 
 ### Additions and New Features
 
+- Add [legacy_show_media_recovery.md](active_plans/active/legacy_show_media_recovery.md)
+  and private complete source-link inventories for the legacy Past shows and Pictures and Videos
+  pages, keeping repeated links, source context, redirects, failures, and literal video IDs.
+- Upgrade ten source-matched link-only legacy clips to click-to-load YouTube players and add four
+  separately attributed prior-audit Brickworld clips for 2022-2025. Add 27 actual-thumbnail WebPs
+  across nine show pages; retain all 23 prior players, reviewed leads, existing captions and prose,
+  and native YouTube links. Credit each uploader without inferring a photographer or license.
 - Integrate 26 independently admitted show photographs on eleven new gallery pages, with 41
   reviewed WebP renditions and native full-image links. Preserve the separate ten-photo Morton
   2026 gallery and publish the reviewed full-frame Morton February 2024 overview.
@@ -126,6 +133,13 @@
 
 ### Decisions and Failures
 
+- Correct the legacy audit's link-only interpretation: an existing watch link does not satisfy
+  requested embedding. Preserve the conflicted `m4gw5hsrzes` player unchanged; independently use
+  the original dated club section for `YV_KSkDLD9w`, whose metadata supplies no contradictory date.
+- Record manager decisions for private-original retention, capped full-frame WebP display
+  renditions, curated distinct-scene galleries, bounded Cantigny date investigation, and the
+  dedicated read-only Facebook snapshot exception. Other owners retain the Facebook exclusion;
+  human-reported progress is not a verified source count. Photo integration remains separate.
 - The prior/gallery checkpoint below predates photo-variety acceptance. The combined local
   composition is now verified; the requested November 2026 Downers Grove live-source pull remains
   unpassed because authorized current history is unavailable. Bounded local sources supplied no
@@ -165,6 +179,13 @@
 
 ### Developer Tests and Notes
 
+- Legacy video integration: 168 focused show-page/hook tests, the existing player browser test,
+  and 112 controlled current-source cases at 360/1440 pixels pass. Check no-JS fallbacks, mouse,
+  Enter/Space activation, decoded local posters, zero pre-click provider iframes, one correct
+  privacy-enhanced iframe after activation, accessible title/focus, and no overflow or errors.
+  Generator `--check` reports current; the unchanged checkout disk-budget test passes. All 424
+  protected root-build files and the binary Git index remain unchanged. Controlled provider
+  responses do not prove live playback; no global build, deployment, or photo integration is claimed.
 - Final combined verification: generator `--check`, planner asset `--check`, strict isolated build
   (486 files), `npm run check`, and all 2,856 pytest checks pass after temporary-proof cleanup,
   including the mandatory checkout disk budget. The final maintained Playwright run passes all 17

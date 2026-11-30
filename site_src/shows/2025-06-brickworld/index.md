@@ -44,7 +44,18 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 
 <!-- END GENERATED: show-layout -->
 
+## Show video
+
+<figure class="show-photo">
+<a class="show-video" href="https://www.youtube.com/watch?v=z7pFnNJmp58">
+<img src="../../assets/images/shows/2025-06-brickworld/photos/brickworld_video_2025_1280.webp" srcset="../../assets/images/shows/2025-06-brickworld/photos/brickworld_video_2025_640.webp 640w, ../../assets/images/shows/2025-06-brickworld/photos/brickworld_video_2025_1280.webp 1280w" sizes="(width < 50rem) calc(100vw - 3rem), 46rem" alt="A LEGO coastal village with a gray lighthouse, timber-framed buildings, docks, and sailing ships." width="1280" height="720" loading="lazy">
+<span>Watch the 2025 castle video</span></a>
+<figcaption>LEGO Castle Collaboration - Brickworld Chicago 2025. Video from <a href="https://www.youtube.com/@AdamsBrickJunction">Adam's Brick Junction</a>.</figcaption>
+</figure>
+
 ## External links
+
+- [Watch on YouTube](https://www.youtube.com/watch?v=z7pFnNJmp58)
 
 - [Brickworld - Chicago](https://brickworld.com/chicago)
 

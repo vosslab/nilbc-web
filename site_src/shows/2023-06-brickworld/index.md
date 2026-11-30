@@ -26,7 +26,18 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 </div>
 </div>
 
+## Show video
+
+<figure class="show-photo">
+<a class="show-video" href="https://www.youtube.com/watch?v=xtEIftUlR78">
+<img src="../../assets/images/shows/2023-06-brickworld/photos/brickworld_video_2023_1280.webp" srcset="../../assets/images/shows/2023-06-brickworld/photos/brickworld_video_2023_640.webp 640w, ../../assets/images/shows/2023-06-brickworld/photos/brickworld_video_2023_1280.webp 1280w" sizes="(width < 50rem) calc(100vw - 3rem), 46rem" alt="LEGO storefronts, a delivery truck, a passenger train, and large orange and green trees." width="1280" height="720" loading="lazy">
+<span>Watch the 2023 display video</span></a>
+<figcaption>LEGO City And Train Layout By Northern Illinois LEGO Train Club - Brickworld Chicago 2023. Video from <a href="https://www.youtube.com/@AdamsBrickJunction">Adam's Brick Junction</a>.</figcaption>
+</figure>
+
 ## External links
+
+- [Watch on YouTube](https://www.youtube.com/watch?v=xtEIftUlR78)
 
 - [Brickworld - Chicago](https://brickworld.com/chicago)
 
