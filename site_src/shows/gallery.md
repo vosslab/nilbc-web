@@ -136,6 +136,22 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Joliet Public Library - Ottawa Street Branch, May 2025](2025-05-joliet/index.md)
+
+[![A LEGO railway curves past snow-covered evergreens, a watermill and a brown trestle, with passenger cars in the background.](../assets/images/shows/2025-05-joliet/photos/winter_watermill.webp){ width="1600" height="969" loading="lazy" }](2025-05-joliet/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brick Days Omaha, April 2025](2025-04-brick_days/index.md)
+
+[![A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge.](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle.webp){ width="1600" height="819" loading="lazy" }](2025-04-brick_days/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [St. Charles Public Library, March 2025](2025-03-st_charles/index.md)
 
 [![A brick-built city beside a blue waterfront, with a tan tower, turquoise windows, streets, a fountain plaza, and curving railway tracks.](../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp){ width="1150" height="820" loading="lazy" }](2025-03-st_charles/index.md)
@@ -184,6 +200,30 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Palatine Public Library, May 2024](2024-05-palatine/index.md)
+
+[![A blue LEGO truck carries a load of pigs past a police motorcycle on the model street.](../assets/images/shows/2024-05-palatine/photos/pig_truck.webp){ width="1080" height="1351" loading="lazy" }](2024-05-palatine/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Huntley Area Public Library, April 2024](2024-04-huntley/index.md)
+
+[![Three-story LEGO buildings line a city block with a red car, fire escapes and a pale green mansard roof.](../assets/images/shows/2024-04-huntley/photos/city_street.webp){ width="972" height="554" loading="lazy" }](2024-04-huntley/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brick Days Omaha, March 2024](2024-03-brick_days/index.md)
+
+[![A brick-built wheelchair basketball game takes place on a tan court with white lines and a clear backboard.](../assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball.webp){ width="1080" height="1081" loading="lazy" }](2024-03-brick_days/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Mount Prospect Public Library, March 2024](2024-03-mount_prospect/index.md)
 
 [![Model locomotives and tank cars line parallel tracks, with a blue smiling steam engine at the right.](../assets/images/shows/2024-03-mount_prospect/photos/locomotives_on_parallel_tracks.webp){ width="1440" height="1440" loading="lazy" }](2024-03-mount_prospect/index.md)
@@ -195,6 +235,110 @@ photos from members. Flickr requires sign-in to view the pool.
 ## [Morton Arboretum, February 2024](2024-02-morton_arboretum/index.md)
 
 [![A large LEGO city and railway layout with tall buildings and a green arched structure, surrounded by visitors in the exhibition room.](../assets/images/shows/2024-02-morton_arboretum/photos/morton_railway_city_overview_2024.webp){ width="1600" height="1200" loading="lazy" }](2024-02-morton_arboretum/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Nicholas Conservatory & Gardens, January 2024](2024-01-nicholas_conservatory/index.md)
+
+[![A red corner building with black fire escapes stands beside a model street with parked vehicles.](../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building.webp){ width="1600" height="1044" loading="lazy" }](2024-01-nicholas_conservatory/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brickworld Holiday Joy, December 2023](2023-12-brickworld_holiday_joy/index.md)
+
+[![An illuminated train car carries wrapped gifts and two lit Christmas trees.](../assets/images/shows/2023-12-brickworld_holiday_joy/photos/illuminated_gift_car.webp){ width="1600" height="1200" loading="lazy" }](2023-12-brickworld_holiday_joy/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Fox River Valley Public Library - Dundee, April 2023](2023-04-east_dundee/index.md)
+
+[![An overhead view of a lighted rooftop patio shows striped umbrellas above the city street.](../assets/images/shows/2023-04-east_dundee/photos/rooftop_patio.webp){ width="732" height="960" loading="lazy" }](2023-04-east_dundee/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Villa Park Public Library, March 2023](2023-03-villa_park/index.md)
+
+[![A red station building carries a blue Metra sign for Villa Park.](../assets/images/shows/2023-03-villa_park/photos/villa_park_station.webp){ width="1286" height="1600" loading="lazy" }](2023-03-villa_park/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Bartlett Public Library District, February 2023](2023-02-bartlett/index.md)
+
+[![Parallel railway tracks pass thick stands of orange, yellow, and green trees.](../assets/images/shows/2023-02-bartlett/photos/woodland_tracks.webp){ width="960" height="658" loading="lazy" }](2023-02-bartlett/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Nicholas Conservatory & Gardens, January 2023](2023-01-nicholas_conservatory/index.md)
+
+[![Model streets, rail lines, and town buildings spread out beneath the club banner.](../assets/images/shows/2023-01-nicholas_conservatory/photos/railway_display.webp){ width="1284" height="853" loading="lazy" }](2023-01-nicholas_conservatory/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [20th Annual LEGO Christmas Show - Cantigny, December 2022](2022-12-cantigny/index.md)
+
+[![A Christmas market with red-and-white striped stalls, gifts, and a tall brick-built tree.](../assets/images/shows/2022-12-cantigny/photos/christmas_market.webp){ width="960" height="720" loading="lazy" }](2022-12-cantigny/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Elk Grove Village Public Library, October 2022](2022-10-elk_grove_village/index.md)
+
+[![Several rows of model trains beneath the Northern Illinois LEGO Train Club banner.](../assets/images/shows/2022-10-elk_grove_village/photos/railway_yard.webp){ width="1600" height="1553" loading="lazy" }](2022-10-elk_grove_village/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Cary Area Public Library, September 2022](2022-09-cary/index.md)
+
+[![A row of brick-built skyscrapers and a white church behind parallel railway tracks.](../assets/images/shows/2022-09-cary/photos/skyscrapers_and_church.webp){ width="960" height="656" loading="lazy" }](2022-09-cary/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brickworld, June 2022](2022-06-brickworld/index.md)
+
+[![A wide view of the club layout with a blue-roofed castle, curving tracks, and tall green towers.](../assets/images/shows/2022-06-brickworld/photos/castle_layout.webp){ width="1127" height="692" loading="lazy" }](2022-06-brickworld/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brick Days Omaha, April 2022](2022-04-brick_days/index.md)
+
+[![A brown timber coaling tower above a black locomotive near the club banner.](../assets/images/shows/2022-04-brick_days/photos/coaling_tower.webp){ width="1166" height="1600" loading="lazy" }](2022-04-brick_days/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Poplar Creek Public Library, March 2022](2022-03-streamwood/index.md)
+
+[![A gray castle with blue roofs and a round tower above two curving tracks.](../assets/images/shows/2022-03-streamwood/photos/castle_rail_curve.webp){ width="1387" height="1600" loading="lazy" }](2022-03-streamwood/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Geneva Public Library - Seventh Street, February 2022](2022-02-geneva/index.md)
+
+[![A blue-roofed castle beside a brick-built tree and a blue moat.](../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle.webp){ width="960" height="710" loading="lazy" }](2022-02-geneva/index.md)
 
 </section>
 

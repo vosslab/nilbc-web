@@ -14,53 +14,13 @@ Mid-America Center, Council Bluffs, IA
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2025-04-brick_days-2025-04">
-<h2 id="show-calendar-2025-04-brick_days-2025-04">April 2025</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day" datetime="2025-04-01">1</time>
-<time class="show-calendar__day" datetime="2025-04-02">2</time>
-<time class="show-calendar__day" datetime="2025-04-03">3</time>
-<time class="show-calendar__day" datetime="2025-04-04">4</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2025-04-05">5<span class="visually-hidden">: Brick Days Omaha</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2025-04-06">6<span class="visually-hidden">: Brick Days Omaha</span></time>
-<time class="show-calendar__day" datetime="2025-04-07">7</time>
-<time class="show-calendar__day" datetime="2025-04-08">8</time>
-<time class="show-calendar__day" datetime="2025-04-09">9</time>
-<time class="show-calendar__day" datetime="2025-04-10">10</time>
-<time class="show-calendar__day" datetime="2025-04-11">11</time>
-<time class="show-calendar__day" datetime="2025-04-12">12</time>
-<time class="show-calendar__day" datetime="2025-04-13">13</time>
-<time class="show-calendar__day" datetime="2025-04-14">14</time>
-<time class="show-calendar__day" datetime="2025-04-15">15</time>
-<time class="show-calendar__day" datetime="2025-04-16">16</time>
-<time class="show-calendar__day" datetime="2025-04-17">17</time>
-<time class="show-calendar__day" datetime="2025-04-18">18</time>
-<time class="show-calendar__day" datetime="2025-04-19">19</time>
-<time class="show-calendar__day" datetime="2025-04-20">20</time>
-<time class="show-calendar__day" datetime="2025-04-21">21</time>
-<time class="show-calendar__day" datetime="2025-04-22">22</time>
-<time class="show-calendar__day" datetime="2025-04-23">23</time>
-<time class="show-calendar__day" datetime="2025-04-24">24</time>
-<time class="show-calendar__day" datetime="2025-04-25">25</time>
-<time class="show-calendar__day" datetime="2025-04-26">26</time>
-<time class="show-calendar__day" datetime="2025-04-27">27</time>
-<time class="show-calendar__day" datetime="2025-04-28">28</time>
-<time class="show-calendar__day" datetime="2025-04-29">29</time>
-<time class="show-calendar__day" datetime="2025-04-30">30</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-04-brick_days/photos/ship_at_castle.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/ship_at_castle.webp" alt="A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge." width="1600" height="819" fetchpriority="high"></a>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -82,6 +42,29 @@ Mark, Neil, Roger, Scott.
 
 <!-- END GENERATED: show-layout -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-brick_days/photos/snowy_trestle.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/snowy_trestle.webp" alt="A curved brown LEGO trestle crosses a snowy slope among snow-covered evergreen trees." width="1600" height="914" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-brick_days/photos/green_godzilla.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/green_godzilla.webp" alt="A green brick-built Godzilla has white teeth and a multicolored decoration on its chest." width="803" height="1600" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Brick Days Omaha in Brickmania's 2025 event calendar](https://brickmaniatoys.com/events-2025/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC archive.
+
+<!-- END GENERATED: show-photo-credit -->

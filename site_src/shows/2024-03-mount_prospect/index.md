@@ -115,6 +115,30 @@ Andrew, Derek, Eric, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Stash, Steve
 <a href="../../assets/images/shows/2024-03-mount_prospect/photos/blue_and_orange_diesel.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/blue_and_orange_diesel.webp" alt="A blue-and-orange model diesel sits on a track in front of tall city buildings." width="1080" height="1351" loading="lazy"></a>
 <figcaption>Blue and orange diesel.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/city_rail_curve.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/city_rail_curve.webp" alt="A dark blue steam locomotive with gold trim sits between other model trains in the yard." width="1284" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/blue_steam_locomotive.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/blue_steam_locomotive.webp" alt="A blue Conrail diesel numbered 8744 sits beside blue railcars and model buildings." width="1280" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/conrail_8744.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/conrail_8744.webp" alt="A low view between the rails looks up at the red-and-white striped nose of a blue diesel." width="1284" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/striped_diesel.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/striped_diesel.webp" alt="A small green switch engine with white trim stands on rails beside a gray brick wall." width="1284" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/green_switch_engine.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/green_switch_engine.webp" alt="A black steam locomotive numbered 1225 faces the camera with its cowcatcher in the foreground." width="1284" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/steam_locomotive_1225.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/steam_locomotive_1225.webp" alt="A red-and-gold locomotive shines a round blue headlight above a yellow track stop." width="1284" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/blue_headlight.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/blue_headlight.webp" alt="A silver model sports car rides the curve just ahead of a black steam locomotive." width="1281" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/aircraft_by_railway.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/aircraft_by_railway.webp" alt="Colorful model aircraft on stands line a runway between the train tracks and tall LEGO buildings." width="545" height="341" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

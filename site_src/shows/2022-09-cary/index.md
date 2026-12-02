@@ -16,59 +16,61 @@ The track layout used dual loops.
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2022-09-cary-2022-09">
-<h2 id="show-calendar-2022-09-cary-2022-09">September 2022</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day" datetime="2022-09-01">1</time>
-<time class="show-calendar__day" datetime="2022-09-02">2</time>
-<time class="show-calendar__day" datetime="2022-09-03">3</time>
-<time class="show-calendar__day" datetime="2022-09-04">4</time>
-<time class="show-calendar__day" datetime="2022-09-05">5</time>
-<time class="show-calendar__day" datetime="2022-09-06">6</time>
-<time class="show-calendar__day" datetime="2022-09-07">7</time>
-<time class="show-calendar__day" datetime="2022-09-08">8</time>
-<time class="show-calendar__day" datetime="2022-09-09">9</time>
-<time class="show-calendar__day" datetime="2022-09-10">10</time>
-<time class="show-calendar__day" datetime="2022-09-11">11</time>
-<time class="show-calendar__day" datetime="2022-09-12">12</time>
-<time class="show-calendar__day" datetime="2022-09-13">13</time>
-<time class="show-calendar__day" datetime="2022-09-14">14</time>
-<time class="show-calendar__day" datetime="2022-09-15">15</time>
-<time class="show-calendar__day" datetime="2022-09-16">16</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2022-09-17">17<span class="visually-hidden">: Cary Area Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2022-09-18">18<span class="visually-hidden">: Cary Area Public Library</span></time>
-<time class="show-calendar__day" datetime="2022-09-19">19</time>
-<time class="show-calendar__day" datetime="2022-09-20">20</time>
-<time class="show-calendar__day" datetime="2022-09-21">21</time>
-<time class="show-calendar__day" datetime="2022-09-22">22</time>
-<time class="show-calendar__day" datetime="2022-09-23">23</time>
-<time class="show-calendar__day" datetime="2022-09-24">24</time>
-<time class="show-calendar__day" datetime="2022-09-25">25</time>
-<time class="show-calendar__day" datetime="2022-09-26">26</time>
-<time class="show-calendar__day" datetime="2022-09-27">27</time>
-<time class="show-calendar__day" datetime="2022-09-28">28</time>
-<time class="show-calendar__day" datetime="2022-09-29">29</time>
-<time class="show-calendar__day" datetime="2022-09-30">30</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2022-09-cary/photos/skyscrapers_and_church.webp"><img src="../../assets/images/shows/2022-09-cary/photos/skyscrapers_and_church.webp" alt="A row of brick-built skyscrapers and a white church behind parallel railway tracks." width="960" height="656" fetchpriority="high"></a>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/coaling_tower.webp"><img src="../../assets/images/shows/2022-09-cary/photos/coaling_tower.webp" alt="A timber coaling tower and locomotive under the club banner." width="770" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/excavator_at_city_square.webp"><img src="../../assets/images/shows/2022-09-cary/photos/excavator_at_city_square.webp" alt="An excavator and work crew beside a flower-filled city square with an American flag." width="960" height="720" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/white_arch_bridge.webp"><img src="../../assets/images/shows/2022-09-cary/photos/white_arch_bridge.webp" alt="A white arched bridge over a blue stream between two green banks." width="960" height="910" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/parallel_train_tracks.webp"><img src="../../assets/images/shows/2022-09-cary/photos/parallel_train_tracks.webp" alt="A red steam engine, a black locomotive, and a green Reading passenger car on parallel tracks." width="960" height="758" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/zoo_giraffe.webp"><img src="../../assets/images/shows/2022-09-cary/photos/zoo_giraffe.webp" alt="A brick-built giraffe in a zoo enclosure beside a miniature railway." width="720" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/palace_animals.webp"><img src="../../assets/images/shows/2022-09-cary/photos/palace_animals.webp" alt="An elephant, a tiger, and minifigures outside a white palace." width="720" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/fire_engine_and_theater.webp"><img src="../../assets/images/shows/2022-09-cary/photos/fire_engine_and_theater.webp" alt="A fire engine at a city intersection beside a blue corner building and a theater." width="960" height="682" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/mccormick_museum.webp"><img src="../../assets/images/shows/2022-09-cary/photos/mccormick_museum.webp" alt="A brick-built model of the Robert R. McCormick Museum with a columned entrance." width="960" height="652" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/blue_house_and_chickens.webp"><img src="../../assets/images/shows/2022-09-cary/photos/blue_house_and_chickens.webp" alt="Minifigures in chicken costumes on a curved road beside a blue house." width="960" height="724" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Cary Area Public Library](https://www.caryarealibrary.org/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Facebook account.
+
+<!-- END GENERATED: show-photo-credit -->

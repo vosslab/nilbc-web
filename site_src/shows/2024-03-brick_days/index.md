@@ -16,57 +16,14 @@ Council Bluffs, IA
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2024-03-brick_days-2024-03">
-<h2 id="show-calendar-2024-03-brick_days-2024-03">March 2024</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day" datetime="2024-03-01">1</time>
-<time class="show-calendar__day" datetime="2024-03-02">2</time>
-<time class="show-calendar__day" datetime="2024-03-03">3</time>
-<time class="show-calendar__day" datetime="2024-03-04">4</time>
-<time class="show-calendar__day" datetime="2024-03-05">5</time>
-<time class="show-calendar__day" datetime="2024-03-06">6</time>
-<time class="show-calendar__day" datetime="2024-03-07">7</time>
-<time class="show-calendar__day" datetime="2024-03-08">8</time>
-<time class="show-calendar__day" datetime="2024-03-09">9</time>
-<time class="show-calendar__day" datetime="2024-03-10">10</time>
-<time class="show-calendar__day" datetime="2024-03-11">11</time>
-<time class="show-calendar__day" datetime="2024-03-12">12</time>
-<time class="show-calendar__day" datetime="2024-03-13">13</time>
-<time class="show-calendar__day" datetime="2024-03-14">14</time>
-<time class="show-calendar__day" datetime="2024-03-15">15</time>
-<time class="show-calendar__day" datetime="2024-03-16">16</time>
-<time class="show-calendar__day" datetime="2024-03-17">17</time>
-<time class="show-calendar__day" datetime="2024-03-18">18</time>
-<time class="show-calendar__day" datetime="2024-03-19">19</time>
-<time class="show-calendar__day" datetime="2024-03-20">20</time>
-<time class="show-calendar__day" datetime="2024-03-21">21</time>
-<time class="show-calendar__day" datetime="2024-03-22">22</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2024-03-23">23<span class="visually-hidden">: Brick Days Omaha</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2024-03-24">24<span class="visually-hidden">: Brick Days Omaha</span></time>
-<time class="show-calendar__day" datetime="2024-03-25">25</time>
-<time class="show-calendar__day" datetime="2024-03-26">26</time>
-<time class="show-calendar__day" datetime="2024-03-27">27</time>
-<time class="show-calendar__day" datetime="2024-03-28">28</time>
-<time class="show-calendar__day" datetime="2024-03-29">29</time>
-<time class="show-calendar__day" datetime="2024-03-30">30</time>
-<time class="show-calendar__day" datetime="2024-03-31">31</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball.webp" alt="A brick-built wheelchair basketball game takes place on a tan court with white lines and a clear backboard." width="1080" height="1081" fetchpriority="high"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -88,6 +45,57 @@ Kerry (Hotel and Beach), Mark (Dala), Rob, Roger (Space), Stash (Hotel and Beach
 
 <!-- END GENERATED: show-layout -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/gray_and_red_warship.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/gray_and_red_warship.webp" alt="A long gray-and-red LEGO warship with a tall mast stretches across a black display table." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/crater_rover.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/crater_rover.webp" alt="An orange-and-white rover with pumpkin-shaped wheels sits beside smaller vehicles on a cratered surface." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/game_board.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/game_board.webp" alt="A brick-built four-color game board has a transparent dome over a white die." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/armored_figure_chamber.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/armored_figure_chamber.webp" alt="A gray brick-built chamber has columns, arched alcoves, and a large armored figure on the wall." width="1440" height="996" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/city_tram.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/city_tram.webp" alt="An orange tram and a blue bus pass brick-built storefronts and towers on a city display." width="982" height="681" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/barbecue_restaurant.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/barbecue_restaurant.webp" alt="Minifigures queue outside a brick-built barbecue restaurant with a green awning." width="968" height="669" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/rooftop_garden.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/rooftop_garden.webp" alt="Tall green plants and blue solar panels fill a miniature rooftop garden." width="1440" height="996" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/white_chicken.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/white_chicken.webp" alt="A white brick-built chicken with a red comb stands among smaller models on a green baseplate." width="1256" height="1600" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC member photo archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/farm_and_crops.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/farm_and_crops.webp" alt="A red barn and a farmhouse stand beside fenced rows of white crops on a model farm." width="1282" height="887" loading="lazy"></a>
+<figcaption>Convention floor. Credit: NILTC club Instagram account.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Brick Days event listing](https://www.lolugclub.org/events/list/?tribe-bar-date=2023-08-11)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+
+
+<!-- END GENERATED: show-photo-credit -->

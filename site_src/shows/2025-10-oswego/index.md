@@ -18,7 +18,7 @@ Oswego
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2025-10-oswego/photos/oswego_spider_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_spider_2025.webp" alt="A large brown brick-built spider carrying tan spiderlings stands over a forest diorama with plants, rocks, water, and a red mushroom." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Woodland spider.</figcaption>
+<figcaption>Woodland spider. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -51,19 +51,39 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-10-oswego/photos/oswego_fortress_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_fortress_2025.webp" alt="A large gray brick-built fantasy castle with towers, a drawbridge, dragon, carts, minifigures, and landscaped ground at a public display." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Castle and drawbridge.</figcaption>
+<figcaption>Castle and drawbridge. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025.webp" alt="A tall purple-and-lavender brick-built haunted castle with transparent turret towers, pink foliage, minifigure scenes, and a black stepped base." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Purple towers.</figcaption>
+<figcaption>Purple towers. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-10-oswego/photos/oswego_hippogriff_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_hippogriff_2025.webp" alt="A bearded minifigure holding a lantern faces a gray hippogriff on green terrain beside a dark brick wall and spider pieces." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Hippogriff encounter.</figcaption>
+<figcaption>Hippogriff encounter. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp" alt="An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains." width="1600" height="1600" loading="lazy"></a>
-<figcaption>Heavy lift.</figcaption>
+<figcaption>Heavy lift. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks.webp" alt="Freight cars, a red caboose and blue locomotives line parallel LEGO tracks beside a gray industrial building." width="1600" height="1575" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge.webp" alt="A mounted LEGO knight with a yellow shield crosses a drawbridge above blue water." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-10-oswego/photos/toot_motel.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/toot_motel.webp" alt="A sign reading Toot Motel rises over a blue-and-white LEGO motel beside minifigures and vehicles." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway.webp" alt="A black propeller plane and an orange LEGO biplane appear to fly above a railway curve on clear stands." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards.webp" alt="A hooded minifigure drives a wooden LEGO cargo wagon past two helmeted guards." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 </div>
 
@@ -73,8 +93,6 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC archive; uploaded by Andertoons.
 
 <!-- END GENERATED: show-photo-credit -->

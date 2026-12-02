@@ -87,6 +87,9 @@ existing generated photo regions.
 - Preserve available provenance, supported rights, and uploader-versus-photographer distinctions
   in the catalog or private source records as appropriate. Retain required public attribution.
   Do not invent a license, photographer, permission, or source association.
+- Exclude promotional images from show galleries, including photos cropped out of flyers and
+  social announcements. The club uses earlier show photos in its promotions. Find the original
+  photograph and verify the show where it was taken before adding it to a gallery.
 - Publish only appropriate public source links and approved public credits. Keep private source
   identifiers, discussions, member requests, original private filenames, and local source URLs
   out of public documentation, metadata, and pages.

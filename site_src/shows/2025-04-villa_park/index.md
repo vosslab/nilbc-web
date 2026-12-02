@@ -14,53 +14,14 @@ Villa Park
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2025-04-villa_park-2025-04">
-<h2 id="show-calendar-2025-04-villa_park-2025-04">April 2025</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day" datetime="2025-04-01">1</time>
-<time class="show-calendar__day" datetime="2025-04-02">2</time>
-<time class="show-calendar__day" datetime="2025-04-03">3</time>
-<time class="show-calendar__day" datetime="2025-04-04">4</time>
-<time class="show-calendar__day" datetime="2025-04-05">5</time>
-<time class="show-calendar__day" datetime="2025-04-06">6</time>
-<time class="show-calendar__day" datetime="2025-04-07">7</time>
-<time class="show-calendar__day" datetime="2025-04-08">8</time>
-<time class="show-calendar__day" datetime="2025-04-09">9</time>
-<time class="show-calendar__day" datetime="2025-04-10">10</time>
-<time class="show-calendar__day" datetime="2025-04-11">11</time>
-<time class="show-calendar__day" datetime="2025-04-12">12</time>
-<time class="show-calendar__day" datetime="2025-04-13">13</time>
-<time class="show-calendar__day" datetime="2025-04-14">14</time>
-<time class="show-calendar__day" datetime="2025-04-15">15</time>
-<time class="show-calendar__day" datetime="2025-04-16">16</time>
-<time class="show-calendar__day" datetime="2025-04-17">17</time>
-<time class="show-calendar__day" datetime="2025-04-18">18</time>
-<time class="show-calendar__day" datetime="2025-04-19">19</time>
-<time class="show-calendar__day" datetime="2025-04-20">20</time>
-<time class="show-calendar__day" datetime="2025-04-21">21</time>
-<time class="show-calendar__day" datetime="2025-04-22">22</time>
-<time class="show-calendar__day" datetime="2025-04-23">23</time>
-<time class="show-calendar__day" datetime="2025-04-24">24</time>
-<time class="show-calendar__day" datetime="2025-04-25">25</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2025-04-26">26<span class="visually-hidden">: Villa Park Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2025-04-27">27<span class="visually-hidden">: Villa Park Public Library</span></time>
-<time class="show-calendar__day" datetime="2025-04-28">28</time>
-<time class="show-calendar__day" datetime="2025-04-29">29</time>
-<time class="show-calendar__day" datetime="2025-04-30">30</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-04-villa_park/photos/four_towers_by_tracks.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/four_towers_by_tracks.webp" alt="Four multicolored towers rise above a woodland LEGO scene and three railway tracks." width="1200" height="1600" fetchpriority="high"></a>
+<figcaption>Show preparation.</figcaption>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -83,3 +44,32 @@ Anna, Celeste, Derek, DT, Jason, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, 
 <!-- Simplified from Roger Snow's drawing (revision unlettered). [Open full-size plan](../../assets/images/shows/2025-04-villa_park/layout.svg). Builder areas: Stash, Roger, Michael, Scott R., Mark, Matt, Anna, Celeste, Steve, DT, Jason, Neil, Susan, Lisa, Mark, Kerry, Derek. -->
 
 <!-- END GENERATED: show-layout -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-villa_park/photos/blue_and_white_tower.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/blue_and_white_tower.webp" alt="A blue-and-white LEGO tower has a flag, a checkerboard facade and climbing vines." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Show preparation.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-villa_park/photos/tower_rooms_and_ladder.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/tower_rooms_and_ladder.webp" alt="The open back of a blue-and-white LEGO tower reveals stacked rooms and a tall black ladder." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Show preparation.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-villa_park/photos/parallel_tracks_and_turnout.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/parallel_tracks_and_turnout.webp" alt="Two parallel LEGO tracks and a right-hand turnout sit on green and white baseplates." width="1220" height="1600" loading="lazy"></a>
+<figcaption>Show preparation.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC archive.
+
+<!-- END GENERATED: show-photo-credit -->

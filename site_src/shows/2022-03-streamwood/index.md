@@ -14,54 +14,13 @@ Streamwood
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2022-03-streamwood-2022-03">
-<h2 id="show-calendar-2022-03-streamwood-2022-03">March 2022</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day" datetime="2022-03-01">1</time>
-<time class="show-calendar__day" datetime="2022-03-02">2</time>
-<time class="show-calendar__day" datetime="2022-03-03">3</time>
-<time class="show-calendar__day" datetime="2022-03-04">4</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2022-03-05">5<span class="visually-hidden">: Poplar Creek Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2022-03-06">6<span class="visually-hidden">: Poplar Creek Public Library</span></time>
-<time class="show-calendar__day" datetime="2022-03-07">7</time>
-<time class="show-calendar__day" datetime="2022-03-08">8</time>
-<time class="show-calendar__day" datetime="2022-03-09">9</time>
-<time class="show-calendar__day" datetime="2022-03-10">10</time>
-<time class="show-calendar__day" datetime="2022-03-11">11</time>
-<time class="show-calendar__day" datetime="2022-03-12">12</time>
-<time class="show-calendar__day" datetime="2022-03-13">13</time>
-<time class="show-calendar__day" datetime="2022-03-14">14</time>
-<time class="show-calendar__day" datetime="2022-03-15">15</time>
-<time class="show-calendar__day" datetime="2022-03-16">16</time>
-<time class="show-calendar__day" datetime="2022-03-17">17</time>
-<time class="show-calendar__day" datetime="2022-03-18">18</time>
-<time class="show-calendar__day" datetime="2022-03-19">19</time>
-<time class="show-calendar__day" datetime="2022-03-20">20</time>
-<time class="show-calendar__day" datetime="2022-03-21">21</time>
-<time class="show-calendar__day" datetime="2022-03-22">22</time>
-<time class="show-calendar__day" datetime="2022-03-23">23</time>
-<time class="show-calendar__day" datetime="2022-03-24">24</time>
-<time class="show-calendar__day" datetime="2022-03-25">25</time>
-<time class="show-calendar__day" datetime="2022-03-26">26</time>
-<time class="show-calendar__day" datetime="2022-03-27">27</time>
-<time class="show-calendar__day" datetime="2022-03-28">28</time>
-<time class="show-calendar__day" datetime="2022-03-29">29</time>
-<time class="show-calendar__day" datetime="2022-03-30">30</time>
-<time class="show-calendar__day" datetime="2022-03-31">31</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/castle_rail_curve.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/castle_rail_curve.webp" alt="A gray castle with blue roofs and a round tower above two curving tracks." width="1387" height="1600" fetchpriority="high"></a>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -72,6 +31,50 @@ The library advertised about 200 feet of track.
 
 Cityscapes and running trains filled the display.
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/snoopy_and_woodstock.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/snoopy_and_woodstock.webp" alt="Brick-built Snoopy and Woodstock on red bases in front of the club banner." width="1331" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/arched_city_bridge.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/arched_city_bridge.webp" alt="A gray arched road bridge crossing blue water beside tall city buildings." width="1600" height="1591" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/pizza_hut_dragon.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/pizza_hut_dragon.webp" alt="A green dragon perched on the red roof of a brick-built Pizza Hut." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/fountain_sculptures.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/fountain_sculptures.webp" alt="A round fountain ringed by gray sculptures, pink flowers, and visitors." width="1528" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/sunflower_garden.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/sunflower_garden.webp" alt="Minifigures among sunflowers and garden beds beside a red barn." width="1600" height="1252" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/industrial_freight_yard.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/industrial_freight_yard.webp" alt="Rows of freight cars alongside a gray industrial building in a brick-built city." width="1600" height="1217" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/palace_animals.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/palace_animals.webp" alt="Elephants, tigers, and minifigures in front of a white brick-built palace." width="1567" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/terracotta_station.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/terracotta_station.webp" alt="A rail station with a terracotta-colored roof and passengers on the platform." width="1600" height="1425" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/steam_locomotive_2804.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/steam_locomotive_2804.webp" alt="Black steam locomotive 2804 and its Chicago and North Western tender on model railroad tracks." width="1600" height="833" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Library announcement in the Daily Herald](https://www.dailyherald.com/20220222/submitted-content/lego-train-exhibit-coming-to-poplar-creek-library-march-5-6/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Facebook account.
+
+<!-- END GENERATED: show-photo-credit -->

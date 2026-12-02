@@ -14,57 +14,13 @@ East Dundee
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2023-04-east_dundee-2023-04">
-<h2 id="show-calendar-2023-04-east_dundee-2023-04">April 2023</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day show-calendar__day--show" datetime="2023-04-01">1<span class="visually-hidden">: Fox River Valley Public Library - Dundee</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2023-04-02">2<span class="visually-hidden">: Fox River Valley Public Library - Dundee</span></time>
-<time class="show-calendar__day" datetime="2023-04-03">3</time>
-<time class="show-calendar__day" datetime="2023-04-04">4</time>
-<time class="show-calendar__day" datetime="2023-04-05">5</time>
-<time class="show-calendar__day" datetime="2023-04-06">6</time>
-<time class="show-calendar__day" datetime="2023-04-07">7</time>
-<time class="show-calendar__day" datetime="2023-04-08">8</time>
-<time class="show-calendar__day" datetime="2023-04-09">9</time>
-<time class="show-calendar__day" datetime="2023-04-10">10</time>
-<time class="show-calendar__day" datetime="2023-04-11">11</time>
-<time class="show-calendar__day" datetime="2023-04-12">12</time>
-<time class="show-calendar__day" datetime="2023-04-13">13</time>
-<time class="show-calendar__day" datetime="2023-04-14">14</time>
-<time class="show-calendar__day" datetime="2023-04-15">15</time>
-<time class="show-calendar__day" datetime="2023-04-16">16</time>
-<time class="show-calendar__day" datetime="2023-04-17">17</time>
-<time class="show-calendar__day" datetime="2023-04-18">18</time>
-<time class="show-calendar__day" datetime="2023-04-19">19</time>
-<time class="show-calendar__day" datetime="2023-04-20">20</time>
-<time class="show-calendar__day" datetime="2023-04-21">21</time>
-<time class="show-calendar__day" datetime="2023-04-22">22</time>
-<time class="show-calendar__day" datetime="2023-04-23">23</time>
-<time class="show-calendar__day" datetime="2023-04-24">24</time>
-<time class="show-calendar__day" datetime="2023-04-25">25</time>
-<time class="show-calendar__day" datetime="2023-04-26">26</time>
-<time class="show-calendar__day" datetime="2023-04-27">27</time>
-<time class="show-calendar__day" datetime="2023-04-28">28</time>
-<time class="show-calendar__day" datetime="2023-04-29">29</time>
-<time class="show-calendar__day" datetime="2023-04-30">30</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/rooftop_patio.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/rooftop_patio.webp" alt="An overhead view of a lighted rooftop patio shows striped umbrellas above the city street." width="732" height="960" fetchpriority="high"></a>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -73,6 +29,50 @@ East Dundee
 
 The Chicago Tribune highlighted the detailed scenes that trains traveled through at the library.
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/conjunction_junction.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/conjunction_junction.webp" alt="A small brown depot labeled Conjunction Junction stands beside the rail switch." width="960" height="678" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/green_freight_cars.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/green_freight_cars.webp" alt="Two green freight cars with block lettering round a curve in front of a gray building." width="842" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/custom_cars.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/custom_cars.webp" alt="Rows of custom cars line a brick-built parking lot beside a landscaped slope." width="722" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/superhero_rooms.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/superhero_rooms.webp" alt="A cutaway building shows a miniature garden above a room filled with superhero equipment." width="960" height="666" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/dairy_queen.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/dairy_queen.webp" alt="A red-roofed Dairy Queen with outdoor seating sits beside a busy model street." width="960" height="680" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/hen_and_chicks.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/hen_and_chicks.webp" alt="A brick-built hen and chicks line up between two tracks with rainbow-colored ties." width="738" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/motorcyclist_by_pond.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/motorcyclist_by_pond.webp" alt="A miniature motorcyclist passes a pond with cattails and lily pads." width="960" height="684" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/flowering_terrace.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/flowering_terrace.webp" alt="Blue flowers spill over the terrace of a red-brick corner building." width="960" height="708" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/red_dragons_in_courtyard.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/red_dragons_in_courtyard.webp" alt="Red dragon figures face a line of minifigures in a courtyard beside a blue pond." width="730" height="960" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Chicago Tribune's Dundee coverage](https://www.chicagotribune.com/2023/04/01/lego-displays-creating-elaborate-scenes-traveled-by-model-trains-on-display-at-dundee-library/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Facebook account.
+
+<!-- END GENERATED: show-photo-credit -->

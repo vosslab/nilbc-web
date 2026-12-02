@@ -14,52 +14,13 @@ Huntley
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2024-04-huntley-2024-04">
-<h2 id="show-calendar-2024-04-huntley-2024-04">April 2024</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day" datetime="2024-04-01">1</time>
-<time class="show-calendar__day" datetime="2024-04-02">2</time>
-<time class="show-calendar__day" datetime="2024-04-03">3</time>
-<time class="show-calendar__day" datetime="2024-04-04">4</time>
-<time class="show-calendar__day" datetime="2024-04-05">5</time>
-<time class="show-calendar__day" datetime="2024-04-06">6</time>
-<time class="show-calendar__day" datetime="2024-04-07">7</time>
-<time class="show-calendar__day" datetime="2024-04-08">8</time>
-<time class="show-calendar__day" datetime="2024-04-09">9</time>
-<time class="show-calendar__day" datetime="2024-04-10">10</time>
-<time class="show-calendar__day" datetime="2024-04-11">11</time>
-<time class="show-calendar__day" datetime="2024-04-12">12</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2024-04-13">13<span class="visually-hidden">: Huntley Area Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2024-04-14">14<span class="visually-hidden">: Huntley Area Public Library</span></time>
-<time class="show-calendar__day" datetime="2024-04-15">15</time>
-<time class="show-calendar__day" datetime="2024-04-16">16</time>
-<time class="show-calendar__day" datetime="2024-04-17">17</time>
-<time class="show-calendar__day" datetime="2024-04-18">18</time>
-<time class="show-calendar__day" datetime="2024-04-19">19</time>
-<time class="show-calendar__day" datetime="2024-04-20">20</time>
-<time class="show-calendar__day" datetime="2024-04-21">21</time>
-<time class="show-calendar__day" datetime="2024-04-22">22</time>
-<time class="show-calendar__day" datetime="2024-04-23">23</time>
-<time class="show-calendar__day" datetime="2024-04-24">24</time>
-<time class="show-calendar__day" datetime="2024-04-25">25</time>
-<time class="show-calendar__day" datetime="2024-04-26">26</time>
-<time class="show-calendar__day" datetime="2024-04-27">27</time>
-<time class="show-calendar__day" datetime="2024-04-28">28</time>
-<time class="show-calendar__day" datetime="2024-04-29">29</time>
-<time class="show-calendar__day" datetime="2024-04-30">30</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2024-04-huntley/photos/city_street.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/city_street.webp" alt="Three-story LEGO buildings line a city block with a red car, fire escapes and a pale green mansard roof." width="972" height="554" fetchpriority="high"></a>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -81,3 +42,32 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Scott R.,
 <!-- Simplified from Roger Snow's drawing (revision D). [Open full-size plan](../../assets/images/shows/2024-04-huntley/layout.svg). Builder areas: Roger, Stash, Kerry, Derek, Neil, Anna, Jason, Mark, DT, Steve, Lisa, Michael, Joel, Scott R. -->
 
 <!-- END GENERATED: show-layout -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-04-huntley/photos/tower_by_the_water.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/tower_by_the_water.webp" alt="A gray stone tower and battlements stand above a rocky cliff beside blue model water." width="824" height="486" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-04-huntley/photos/illuminated_cutaway_rooms.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/illuminated_cutaway_rooms.webp" alt="An illuminated cutaway building shows three levels of rooms filled with costumed minifigures." width="670" height="587" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-04-huntley/photos/station_and_crossing.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/station_and_crossing.webp" alt="A brick-built railway station with a dark roof stands beside parallel rails and a street-level crossing." width="1036" height="392" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-04-huntley/photos/tower_with_spire.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/tower_with_spire.webp" alt="A gray LEGO tower topped by a thin spire extends toward the library ceiling." width="334" height="824" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Instagram account.
+
+<!-- END GENERATED: show-photo-credit -->

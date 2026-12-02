@@ -430,6 +430,31 @@
     credit: NILTC archive; uploaded by Andertoons
     width: 1600
     height: 1600
+  - path: assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks.webp
+    alt: Freight cars, a red caboose and blue locomotives line parallel LEGO tracks beside a gray industrial building.
+    credit: NILTC archive
+    width: 1600
+    height: 1575
+  - path: assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge.webp
+    alt: A mounted LEGO knight with a yellow shield crosses a drawbridge above blue water.
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-10-oswego/photos/toot_motel.webp
+    alt: A sign reading Toot Motel rises over a blue-and-white LEGO motel beside minifigures and vehicles.
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-10-oswego/photos/planes_over_the_railway.webp
+    alt: A black propeller plane and an orange LEGO biplane appear to fly above a railway curve on clear stands.
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards.webp
+    alt: A hooded minifigure drives a wooden LEGO cargo wagon past two helmeted guards.
+    credit: NILTC archive
+    width: 1200
+    height: 1600
 2025-09-barrington:
   title: Barrington Area Library
   images:
@@ -488,6 +513,11 @@
     credit: NILTC archive; uploaded by Jason C
     width: 720
     height: 540
+  - path: assets/images/shows/2025-09-barrington/photos/ferris_wheel.webp
+    alt: A LEGO model of the Navy Pier Centennial Wheel rises above a landscaped base beside city buildings and railway tracks.
+    credit: NILTC archive
+    width: 1600
+    height: 1200
 2016-06-brickworld:
   title: Brickworld Chicago
   images:
@@ -509,6 +539,51 @@
     width: 1600
     height: 1200
     gallery: true
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/off_road_buggy.webp
+    alt: A helmeted minifigure drives a gray-and-red off-road buggy past white roadside posts.
+    credit: NILTC club Instagram account
+    width: 1028
+    height: 1286
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/meeting_train_noses.webp
+    alt: The noses of a white streamlined train and a blue engine with a face meet on neighboring model tracks.
+    credit: NILTC club Instagram account
+    width: 824
+    height: 1028
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/red_roofed_hotel.webp
+    alt: A white model hotel with red roofs stands below the club banner.
+    credit: NILTC club Instagram account
+    width: 1028
+    height: 1286
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/autumn_rocks.webp
+    alt: A large green and gray brick-built figure stands amid trees and orange foliage beside the tracks.
+    credit: NILTC club Instagram account
+    width: 1028
+    height: 1286
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/scarecrow_seedlings.webp
+    alt: A minifigure scarecrow in a red shirt stands among rows of green seedlings.
+    credit: NILTC club Instagram account
+    width: 1080
+    height: 1350
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/purple_shop_awnings.webp
+    alt: Minifigures line a sidewalk beneath purple shop awnings on a model city street.
+    credit: NILTC club Instagram account
+    width: 1080
+    height: 1350
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/horned_dinosaur.webp
+    alt: A brown horned dinosaur stands among low plants in front of a model street.
+    credit: NILTC club Instagram account
+    width: 824
+    height: 1028
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/mr_ed.webp
+    alt: A gray LEGO horse stands under a brick-built speech bubble that reads "Hello, I'm Mr. Ed."
+    credit: NILTC club Instagram account
+    width: 1028
+    height: 1286
+  - path: assets/images/shows/2024-02-morton_arboretum/photos/pond_musicians.webp
+    alt: Three minifigure musicians play lutes and a flute beside a model pond.
+    credit: NILTC club Instagram account
+    width: 1028
+    height: 1286
 
 2024-10-streamwood:
   title: Poplar Creek Public Library
@@ -521,6 +596,11 @@
     width: 1230
     height: 1030
     gallery: true
+  - path: assets/images/shows/2024-10-streamwood/photos/monster_and_corn_minifigure.webp
+    alt: A corn-costumed minifigure hangs upside down between sections of a large green LEGO monster.
+    credit: NILTC member photo archive
+    width: 1021
+    height: 1600
 
 2025-01-morton_arboretum:
   title: Morton Arboretum
@@ -533,6 +613,12 @@
     width: 1600
     height: 1146
     gallery: true
+  - path: assets/images/shows/2025-01-morton_arboretum/photos/spacecraft_test_display.webp
+    alt: Three tiers of colorful LEGO spacecraft stand on a test display with model theme labels.
+    caption: Show preparation.
+    credit: NILTC archive
+    width: 1600
+    height: 1200
 
 2025-11-tinley_park:
   title: Tinley Park Public Library
@@ -559,6 +645,31 @@
     credit: NILTC archive; uploaded by Kerry
     width: 1600
     height: 820
+  - path: assets/images/shows/2025-11-tinley_park/photos/white_colonnade.webp
+    alt: White LEGO columns and a balustrade frame a view along a black-tiled model gallery.
+    credit: NILTC archive
+    width: 679
+    height: 1600
+  - path: assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks.webp
+    alt: A tall pink and gray LEGO building and a green brick-built Godzilla stand beside model railway tracks.
+    credit: NILTC archive
+    width: 1600
+    height: 668
+  - path: assets/images/shows/2025-11-tinley_park/photos/technic_figure_and_officer.webp
+    alt: A seated blue Technic figure and a minifigure in a blue cap and police uniform stand out against a tan LEGO plaza.
+    credit: NILTC archive
+    width: 1397
+    height: 1600
+  - path: assets/images/shows/2025-11-tinley_park/photos/brewery_interior.webp
+    alt: An overhead view into a LEGO brewery shows silver tanks, pipes, a bar and minifigure patrons.
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-11-tinley_park/photos/horses_along_the_tracks.webp
+    alt: A black model locomotive lies on its side beside two freight cars and a group of brightly colored brick-built horses.
+    credit: NILTC Facebook archive
+    width: 1080
+    height: 1351
 
 2026-08-mount_prospect:
   title: Mount Prospect Public Library
@@ -617,6 +728,36 @@
     caption: Trackside building and holiday town at Brickworld Holiday Joy, December 7-8, 2024.
     credit: NILTC archive; uploaded by Artemis3494
     width: 1200
+    height: 1600
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/striped_model_helmet.webp
+    alt: A snowy LEGO forest borders a city intersection and parallel tracks.
+    credit: NILTC member photo archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/skyscraper_antennas.webp
+    alt: Green lattice frames and antenna masts top LEGO skyscrapers in front of the club banner.
+    credit: NILTC club Instagram account
+    width: 1283
+    height: 1600
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/passenger_train_curve.webp
+    alt: Rows of colorful propeller planes and jets fill the gray surface of a model airfield.
+    credit: NILTC club Instagram account
+    width: 1283
+    height: 1600
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/model_airfield.webp
+    alt: A gray domed building with tall columns overlooks a street with an ambulance.
+    credit: NILTC club Instagram account
+    width: 1283
+    height: 1600
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/domed_building.webp
+    alt: Red-striped market stalls and minifigures circle a large decorated tree on a snowy square.
+    credit: NILTC club Instagram account
+    width: 1283
+    height: 1600
+  - path: assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_market_square.webp
+    alt: A snowman and a minifigure stand outside a snow-covered house with a blue door beside the railway.
+    credit: NILTC club Instagram account
+    width: 1283
     height: 1600
 
 2026-02-schaumburg:
@@ -707,6 +848,51 @@
     width: 1600
     height: 733
     gallery: true
+  - path: assets/images/shows/2025-06-brickworld/photos/multicolored_animal.webp
+    alt: A large multicolored brick-built animal stands among rows of smaller figures beside curved railway tracks.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 813
+  - path: assets/images/shows/2025-06-brickworld/photos/knights_on_bridge.webp
+    alt: Knights with white eagles on black shields stand on a gray LEGO bridge over blue water.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 1089
+  - path: assets/images/shows/2025-06-brickworld/photos/medieval_cottage.webp
+    alt: A close-up of a medieval LEGO cottage with a reddish-brown tiled roof, timber framing, and gray stonework.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 1089
+  - path: assets/images/shows/2025-06-brickworld/photos/village_market.webp
+    alt: Striped market stalls and minifigure shoppers fill a wooded LEGO village square.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 1089
+  - path: assets/images/shows/2025-06-brickworld/photos/livestock_pen.webp
+    alt: LEGO cattle and a pink pig stand in a fenced pen beneath a yellow tree beside a blue-roofed building.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 1089
+  - path: assets/images/shows/2025-06-brickworld/photos/two_masted_ship.webp
+    alt: A brown two-masted LEGO ship sits in blue water beside a wooded bank.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 1085
+  - path: assets/images/shows/2025-06-brickworld/photos/village_well.webp
+    alt: Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 1089
+  - path: assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall.webp
+    alt: White flowering vines climb a gray LEGO castle wall with battlements and a bridge over its blue moat.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 1085
+  - path: assets/images/shows/2025-06-brickworld/photos/snowy_train_curve.webp
+    alt: Orange locomotives round a snowy LEGO railway curve through evergreen trees, below the club banner.
+    credit: NILTC Facebook archive
+    width: 1440
+    height: 1440
 
 2026-03-aurora:
   title: Aurora Public Library - Santori Branch
@@ -2463,6 +2649,46 @@
     credit: NILTC club Instagram account
     width: 1080
     height: 1351
+  - path: assets/images/shows/2024-03-mount_prospect/photos/city_rail_curve.webp
+    alt: A dark blue steam locomotive with gold trim sits between other model trains in the yard.
+    credit: NILTC club Instagram account
+    width: 1284
+    height: 1600
+  - path: assets/images/shows/2024-03-mount_prospect/photos/blue_steam_locomotive.webp
+    alt: A blue Conrail diesel numbered 8744 sits beside blue railcars and model buildings.
+    credit: NILTC club Instagram account
+    width: 1280
+    height: 1600
+  - path: assets/images/shows/2024-03-mount_prospect/photos/conrail_8744.webp
+    alt: A low view between the rails looks up at the red-and-white striped nose of a blue diesel.
+    credit: NILTC club Instagram account
+    width: 1284
+    height: 1600
+  - path: assets/images/shows/2024-03-mount_prospect/photos/striped_diesel.webp
+    alt: A small green switch engine with white trim stands on rails beside a gray brick wall.
+    credit: NILTC club Instagram account
+    width: 1284
+    height: 1600
+  - path: assets/images/shows/2024-03-mount_prospect/photos/green_switch_engine.webp
+    alt: A black steam locomotive numbered 1225 faces the camera with its cowcatcher in the foreground.
+    credit: NILTC club Instagram account
+    width: 1284
+    height: 1600
+  - path: assets/images/shows/2024-03-mount_prospect/photos/steam_locomotive_1225.webp
+    alt: A red-and-gold locomotive shines a round blue headlight above a yellow track stop.
+    credit: NILTC club Instagram account
+    width: 1284
+    height: 1600
+  - path: assets/images/shows/2024-03-mount_prospect/photos/blue_headlight.webp
+    alt: A silver model sports car rides the curve just ahead of a black steam locomotive.
+    credit: NILTC club Instagram account
+    width: 1281
+    height: 1600
+  - path: assets/images/shows/2024-03-mount_prospect/photos/aircraft_by_railway.webp
+    alt: Colorful model aircraft on stands line a runway between the train tracks and tall LEGO buildings.
+    credit: NILTC club Instagram account
+    width: 545
+    height: 341
 2024-06-brickworld:
   images:
   - path: assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers.webp
@@ -2473,6 +2699,51 @@
     width: 672
     height: 841
     gallery: true
+  - path: assets/images/shows/2024-06-brickworld/photos/cicada_on_roof.webp
+    alt: A large black LEGO cicada with red eyes stands on a blue rooftop beside a Culver's sign.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-06-brickworld/photos/small_orange_winged_cicada.webp
+    alt: A small brick-built cicada with translucent orange wings and red eyes stands on a white baseplate.
+    credit: NILTC club Instagram account
+    width: 622
+    height: 622
+  - path: assets/images/shows/2024-06-brickworld/photos/cicadas_on_model_road.webp
+    alt: A giant cicada and a cluster of smaller orange-winged cicadas take over a road beside the model airfield.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-06-brickworld/photos/iridescent_night_tower.webp
+    alt: A close upward view shows iridescent panels and illuminated windows on a model tower after dark.
+    credit: NILTC club Instagram account
+    width: 672
+    height: 841
+  - path: assets/images/shows/2024-06-brickworld/photos/purple_lit_corner_building.webp
+    alt: White and purple lights shine through the windows of a corner building in a dark LEGO city.
+    credit: NILTC club Instagram account
+    width: 672
+    height: 841
+  - path: assets/images/shows/2024-06-brickworld/photos/glowing_spires.webp
+    alt: Two glowing towers with spires rise above a brick-built building lit in pink, teal and yellow.
+    credit: NILTC club Instagram account
+    width: 672
+    height: 841
+  - path: assets/images/shows/2024-06-brickworld/photos/night_tower_windows.webp
+    alt: A tall, dark LEGO building has a bright vertical band of windows and a glowing entrance.
+    credit: NILTC club Instagram account
+    width: 672
+    height: 841
+  - path: assets/images/shows/2024-06-brickworld/photos/illuminated_campfire.webp
+    alt: Translucent orange flames light a brick-built bonfire with minifigures gathered nearby.
+    credit: NILTC club Instagram account
+    width: 538
+    height: 672
+  - path: assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies.webp
+    alt: A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies.
+    credit: NILTC club Facebook account
+    width: 1440
+    height: 1080
 2024-09-geneva:
   images:
   - path: assets/images/shows/2024-09-geneva/photos/geneva_library_model.webp
@@ -2504,6 +2775,31 @@
   - path: assets/images/shows/2024-09-geneva/photos/blue_and_white_droid.webp
     alt: A rounded blue-and-white brick-built droid stands on two wide feet.
     caption: Blue and white droid.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-09-geneva/photos/sports_car_on_track.webp
+    alt: A smiling white sailor figure holds a bone beside gray brick-built creatures with horns.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-09-geneva/photos/armored_minifigure.webp
+    alt: An overhead view shows a small dog-washing station with hoses and a menu of washes on the wall.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-09-geneva/photos/open_roof_room.webp
+    alt: Small astronaut figures explore a purple LEGO landscape with rocky slopes and scattered crystals.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-09-geneva/photos/purple_crystal_landscape.webp
+    alt: A brown eagle spreads its wings atop an ornate gray LEGO tower.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-09-geneva/photos/eagle_on_tower.webp
+    alt: A clawed minifigure stands amid white LEGO heads in front of a large gray robot head with red stripes.
     credit: NILTC club Instagram account
     width: 1440
     height: 1440
@@ -5281,3 +5577,852 @@
     credit: Brickshelf album by Kevin K. (ErasureMode)
     width: 1600
     height: 1067
+2022-02-geneva:
+  images:
+  - path: assets/images/shows/2022-02-geneva/photos/blue_roofed_castle.webp
+    alt: A blue-roofed castle beside a brick-built tree and a blue moat.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 710
+    gallery: true
+  - path: assets/images/shows/2022-02-geneva/photos/former_geneva_library.webp
+    alt: A brick-built model of the former Geneva Public Library with two minifigures beside the tracks.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2022-02-geneva/photos/trackside_vehicles.webp
+    alt: A lime-green sports car, a yellow off-road truck, and brick-built vans beside a railway.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine.webp
+    alt: A fox minifigure using a coin machine beside a red collection box.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 728
+  - path: assets/images/shows/2022-02-geneva/photos/conrail_caboose.webp
+    alt: A blue Conrail caboose in front of yellow, blue, and red rolling stock.
+    credit: NILTC club Facebook account
+    width: 858
+    height: 960
+  - path: assets/images/shows/2022-02-geneva/photos/dairy_queen.webp
+    alt: A postal truck next to a Dairy Queen and a bed of yellow brick flowers.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2022-02-geneva/photos/serpent_by_railway.webp
+    alt: A long blue-and-yellow brick-built serpent winding between trees beside the railway.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2022-02-geneva/photos/gabled_storefronts.webp
+    alt: Cars and a delivery truck outside a brick-built row of gabled storefronts.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 704
+  - path: assets/images/shows/2022-02-geneva/photos/flamingo_pond.webp
+    alt: A flamingo pond under a flowering tree in a miniature zoo beside the tracks.
+    credit: NILTC club Facebook account
+    width: 720
+    height: 960
+  - path: assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive.webp
+    alt: A red Hogwarts Castle steam locomotive in front of colorful freight cars.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+2022-03-streamwood:
+  images:
+  - path: assets/images/shows/2022-03-streamwood/photos/castle_rail_curve.webp
+    alt: A gray castle with blue roofs and a round tower above two curving tracks.
+    credit: NILTC club Facebook account
+    width: 1387
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2022-03-streamwood/photos/snoopy_and_woodstock.webp
+    alt: Brick-built Snoopy and Woodstock on red bases in front of the club banner.
+    credit: NILTC club Facebook account
+    width: 1331
+    height: 1600
+  - path: assets/images/shows/2022-03-streamwood/photos/arched_city_bridge.webp
+    alt: A gray arched road bridge crossing blue water beside tall city buildings.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1591
+  - path: assets/images/shows/2022-03-streamwood/photos/pizza_hut_dragon.webp
+    alt: A green dragon perched on the red roof of a brick-built Pizza Hut.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2022-03-streamwood/photos/fountain_sculptures.webp
+    alt: A round fountain ringed by gray sculptures, pink flowers, and visitors.
+    credit: NILTC club Facebook account
+    width: 1528
+    height: 1600
+  - path: assets/images/shows/2022-03-streamwood/photos/sunflower_garden.webp
+    alt: Minifigures among sunflowers and garden beds beside a red barn.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1252
+  - path: assets/images/shows/2022-03-streamwood/photos/industrial_freight_yard.webp
+    alt: Rows of freight cars alongside a gray industrial building in a brick-built city.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1217
+  - path: assets/images/shows/2022-03-streamwood/photos/palace_animals.webp
+    alt: Elephants, tigers, and minifigures in front of a white brick-built palace.
+    credit: NILTC club Facebook account
+    width: 1567
+    height: 1600
+  - path: assets/images/shows/2022-03-streamwood/photos/terracotta_station.webp
+    alt: A rail station with a terracotta-colored roof and passengers on the platform.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1425
+  - path: assets/images/shows/2022-03-streamwood/photos/steam_locomotive_2804.webp
+    alt: Black steam locomotive 2804 and its Chicago and North Western tender on model railroad tracks.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 833
+2022-04-brick_days:
+  images:
+  - path: assets/images/shows/2022-04-brick_days/photos/coaling_tower.webp
+    alt: A brown timber coaling tower above a black locomotive near the club banner.
+    credit: NILTC club Facebook account
+    width: 1166
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2022-04-brick_days/photos/diner_and_grocery.webp
+    alt: Minifigures at an outdoor diner beside a grocery storefront, a sports car, and a truck.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1189
+  - path: assets/images/shows/2022-04-brick_days/photos/raised_rail_building.webp
+    alt: Lettered freight cars on parallel tracks below a raised red railroad building.
+    credit: NILTC club Facebook account
+    width: 1402
+    height: 1600
+  - path: assets/images/shows/2022-04-brick_days/photos/snoopy_and_woodstock.webp
+    alt: Brick-built Snoopy and Woodstock on red bases beside curving model railway tracks.
+    credit: NILTC club Facebook account
+    width: 1156
+    height: 1600
+  - path: assets/images/shows/2022-04-brick_days/photos/rail_station.webp
+    alt: A brick-built rail station with a black roof and a yellow platform edge.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1083
+  - path: assets/images/shows/2022-04-brick_days/photos/palace_elephant.webp
+    alt: A black elephant and colorful minifigures in the courtyard of a white palace.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1536
+  - path: assets/images/shows/2022-04-brick_days/photos/rowboat_and_footbridge.webp
+    alt: A minifigure rowing on a blue pond near a willow tree and a footbridge.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1152
+  - path: assets/images/shows/2022-04-brick_days/photos/red_steam_locomotive.webp
+    alt: A red steam locomotive and tender beside a brown timber tower.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1028
+  - path: assets/images/shows/2022-04-brick_days/photos/aquarium.webp
+    alt: A brick-built aquarium with a black octopus, yellow fish, pink coral, and a model train visible through the side.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1202
+  - path: assets/images/shows/2022-04-brick_days/photos/pasture_horse.webp
+    alt: A white horse beside a blue flower bed, with cows in the fenced pasture behind it.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+2022-06-brickworld:
+  images:
+  - path: assets/images/shows/2022-06-brickworld/photos/castle_layout.webp
+    alt: A wide view of the club layout with a blue-roofed castle, curving tracks, and tall green towers.
+    credit: NILTC club Facebook account
+    width: 1127
+    height: 692
+    gallery: true
+  - path: assets/images/shows/2022-06-brickworld/photos/snoopy_freight_yard.webp
+    alt: Parallel railway sidings and several trains beside brick-built Snoopy and Woodstock.
+    credit: NILTC club Facebook account
+    width: 1171
+    height: 651
+  - path: assets/images/shows/2022-06-brickworld/photos/fruit_stand.webp
+    alt: A miniature fruit stand with colorful displays and shoppers on a pink-and-white floor.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2022-06-brickworld/photos/waterfront_sharks.webp
+    alt: Brick-built sharks circling a clear column above a blue waterfront.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2022-06-brickworld/photos/lit_red_station.webp
+    alt: A lit red station with a black roof and minifigures waiting beside the tracks.
+    credit: NILTC club Facebook account
+    width: 1522
+    height: 1600
+  - path: assets/images/shows/2022-06-brickworld/photos/illinois_central_gulf.webp
+    alt: Two Illinois Central Gulf locomotives, one orange and one painted red, white, and blue.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2022-06-brickworld/photos/rainbow_steps.webp
+    alt: A tan brick building with a purple door, green vines, and rainbow-colored steps.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2022-06-brickworld/photos/shipping_containers.webp
+    alt: Multicolored shipping containers on railcars below a red-roofed building.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2022-06-brickworld/photos/palace_courtyard.webp
+    alt: A minifigure riding an elephant through a palace courtyard filled with animals.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2022-06-brickworld/photos/railcar_and_tree.webp
+    alt: A red railcar rounding a curve beside a large brick-built tree and a blue building.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+2022-09-cary:
+  images:
+  - path: assets/images/shows/2022-09-cary/photos/skyscrapers_and_church.webp
+    alt: A row of brick-built skyscrapers and a white church behind parallel railway tracks.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 656
+    gallery: true
+  - path: assets/images/shows/2022-09-cary/photos/coaling_tower.webp
+    alt: A timber coaling tower and locomotive under the club banner.
+    credit: NILTC club Facebook account
+    width: 770
+    height: 960
+  - path: assets/images/shows/2022-09-cary/photos/excavator_at_city_square.webp
+    alt: An excavator and work crew beside a flower-filled city square with an American flag.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2022-09-cary/photos/white_arch_bridge.webp
+    alt: A white arched bridge over a blue stream between two green banks.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 910
+  - path: assets/images/shows/2022-09-cary/photos/parallel_train_tracks.webp
+    alt: A red steam engine, a black locomotive, and a green Reading passenger car on parallel tracks.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 758
+  - path: assets/images/shows/2022-09-cary/photos/zoo_giraffe.webp
+    alt: A brick-built giraffe in a zoo enclosure beside a miniature railway.
+    credit: NILTC club Facebook account
+    width: 720
+    height: 960
+  - path: assets/images/shows/2022-09-cary/photos/palace_animals.webp
+    alt: An elephant, a tiger, and minifigures outside a white palace.
+    credit: NILTC club Facebook account
+    width: 720
+    height: 960
+  - path: assets/images/shows/2022-09-cary/photos/fire_engine_and_theater.webp
+    alt: A fire engine at a city intersection beside a blue corner building and a theater.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 682
+  - path: assets/images/shows/2022-09-cary/photos/mccormick_museum.webp
+    alt: A brick-built model of the Robert R. McCormick Museum with a columned entrance.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 652
+  - path: assets/images/shows/2022-09-cary/photos/blue_house_and_chickens.webp
+    alt: Minifigures in chicken costumes on a curved road beside a blue house.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 724
+2022-10-elk_grove_village:
+  images:
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/railway_yard.webp
+    alt: Several rows of model trains beneath the Northern Illinois LEGO Train Club banner.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1553
+    gallery: true
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/zoo_bears.webp
+    alt: Black big cats and bears occupy two brick-built zoo enclosures, with the cats on the left and the bears on the right.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1119
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/autumn_barn.webp
+    alt: A red barn and orange-leaved trees beside a road with a white scooter.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1322
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/spider_habitat.webp
+    alt: A brick-built spider perched on a clear-sided habitat inside a fenced garden.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/tiger_at_palace.webp
+    alt: A tiger on a terrace outside the gold gates of a white palace.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1473
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/purple_locomotive.webp
+    alt: A purple and pink brick-built locomotive with a transparent cab.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/chicago_and_north_western.webp
+    alt: A yellow-and-green Chicago and North Western locomotive in front of two freight cars.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1059
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/thomas_at_geneva.webp
+    alt: A blue Thomas locomotive rounding a curve beside a station marked Geneva.
+    credit: NILTC club Facebook account
+    width: 720
+    height: 960
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/castle_and_water_curves.webp
+    alt: A blue-roofed castle with orange trees and twin tracks curving over blue water.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1247
+  - path: assets/images/shows/2022-10-elk_grove_village/photos/pumpkin_patch.webp
+    alt: A pumpkin patch and garden beside a red barn and model railway.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+2022-12-cantigny:
+  images:
+  - path: assets/images/shows/2022-12-cantigny/photos/christmas_market.webp
+    alt: A Christmas market with red-and-white striped stalls, gifts, and a tall brick-built tree.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+    gallery: true
+  - path: assets/images/shows/2022-12-cantigny/photos/trains_at_coaling_tower.webp
+    alt: Trains on several parallel tracks beside a tall timber coaling tower.
+    credit: NILTC club Facebook account
+    width: 794
+    height: 960
+  - path: assets/images/shows/2022-12-cantigny/photos/santa_hat_snoopy.webp
+    alt: A brick-built Snoopy wearing a red Santa hat beside a model railway.
+    credit: NILTC club Facebook account
+    width: 520
+    height: 960
+  - path: assets/images/shows/2022-12-cantigny/photos/north_pole_caboose.webp
+    alt: A red North Pole Railroad caboose with a green wreath and a minifigure on the steps.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2022-12-cantigny/photos/north_pole_steam_locomotive.webp
+    alt: A red-and-green North Pole Railroad steam locomotive hauling a green tender.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 594
+  - path: assets/images/shows/2022-12-cantigny/photos/santa_truck.webp
+    alt: Four Santa minifigures riding a red truck past a Christmas tree.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2022-12-cantigny/photos/caramel_tank_car.webp
+    alt: An orange North Pole Railroad tank car labeled Caramel, decorated with greenery.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2022-12-cantigny/photos/red_flower_wall.webp
+    alt: A large red brick flower and a yellow-leaved tree at a vine-covered stone wall.
+    credit: NILTC club Facebook account
+    width: 878
+    height: 960
+  - path: assets/images/shows/2022-12-cantigny/photos/burger_diner.webp
+    alt: Outdoor diners beneath a red-and-white awning and a brick-built burger sign.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 782
+  - path: assets/images/shows/2022-12-cantigny/photos/city_street_ramp.webp
+    alt: Cars on two levels of a city street, including an orange car on a steep ramp.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+2025-04-brick_days:
+  images:
+  - path: assets/images/shows/2025-04-brick_days/photos/ship_at_castle.webp
+    alt: A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge.
+    credit: NILTC archive
+    width: 1600
+    height: 819
+    gallery: true
+  - path: assets/images/shows/2025-04-brick_days/photos/snowy_trestle.webp
+    alt: A curved brown LEGO trestle crosses a snowy slope among snow-covered evergreen trees.
+    credit: NILTC archive
+    width: 1600
+    height: 914
+  - path: assets/images/shows/2025-04-brick_days/photos/green_godzilla.webp
+    alt: A green brick-built Godzilla has white teeth and a multicolored decoration on its chest.
+    credit: NILTC archive
+    width: 803
+    height: 1600
+2025-05-joliet:
+  images:
+  - path: assets/images/shows/2025-05-joliet/photos/winter_watermill.webp
+    alt: A LEGO railway curves past snow-covered evergreens, a watermill and a brown trestle, with passenger cars in the background.
+    credit: NILTC archive
+    width: 1600
+    height: 969
+    gallery: true
+2023-01-nicholas_conservatory:
+  images:
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/railway_display.webp
+    alt: Model streets, rail lines, and town buildings spread out beneath the club banner.
+    credit: NILTC club Facebook account
+    width: 1284
+    height: 853
+    gallery: true
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/colorful_flower_garden.webp
+    alt: A LEGO garden filled with round flowers in several colors.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 644
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/dog_n_suds.webp
+    alt: Minifigures gather outside a Dog n Suds drive-in with a black roof and red and yellow trim.
+    credit: NILTC club Facebook account
+    width: 1284
+    height: 931
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/rowboat.webp
+    alt: A minifigure rows a brown boat across a blue pond edged with leaves.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 694
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/horses_and_flowers.webp
+    alt: A rider stands with black and white horses beside rows of pale blue flowers.
+    credit: NILTC club Facebook account
+    width: 1284
+    height: 934
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/st_louis_refrigerator_car.webp
+    alt: A brown-and-white St. Louis Refrigerator Car Company boxcar stands on a short track.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 614
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/palace_gate.webp
+    alt: A purple figure stands above gold gates in a white palace with blue accents.
+    credit: NILTC club Facebook account
+    width: 1284
+    height: 914
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/crossing_vehicle.webp
+    alt: A red and white off-road vehicle stops beside a two-track railroad crossing.
+    credit: NILTC club Facebook account
+    width: 1043
+    height: 738
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/yellow_propeller_plane.webp
+    alt: A yellow propeller plane sits on a runway beside the model railway.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 756
+  - path: assets/images/shows/2023-01-nicholas_conservatory/photos/boats_and_autumn_trees.webp
+    alt: Three small boats float in a rectangular pond framed by orange trees.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 638
+2023-02-bartlett:
+  images:
+  - path: assets/images/shows/2023-02-bartlett/photos/woodland_tracks.webp
+    alt: Parallel railway tracks pass thick stands of orange, yellow, and green trees.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 658
+    gallery: true
+  - path: assets/images/shows/2023-02-bartlett/photos/club_boxcar.webp
+    alt: A brown boxcar bearing the club logo stands in front of Santa Fe and Wabash freight cars.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-02-bartlett/photos/striped_locomotive.webp
+    alt: A yellow-and-black locomotive with diagonal warning stripes stands on gray track.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+  - path: assets/images/shows/2023-02-bartlett/photos/lakeside_sailboat.webp
+    alt: A sailboat with cream sails crosses blue water beside a landscaped shore.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+  - path: assets/images/shows/2023-02-bartlett/photos/flowering_facade.webp
+    alt: Flowering vines climb a gray stone facade with an arched doorway and balcony.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+  - path: assets/images/shows/2023-02-bartlett/photos/pigs_and_flowers.webp
+    alt: Brick-built pigs graze behind purple flowers and a white fence.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+  - path: assets/images/shows/2023-02-bartlett/photos/orange_tree_park.webp
+    alt: A fenced city park surrounds a broad tree with orange fruit.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 814
+  - path: assets/images/shows/2023-02-bartlett/photos/corner_building_patio.webp
+    alt: A red corner building has a blue-flowered patio and a billboard on the roof.
+    credit: NILTC club Facebook account
+    width: 544
+    height: 960
+  - path: assets/images/shows/2023-02-bartlett/photos/city_skyscrapers.webp
+    alt: Three tall skyscrapers tower over a city block beside the layout edge.
+    credit: NILTC club Facebook account
+    width: 642
+    height: 960
+  - path: assets/images/shows/2023-02-bartlett/photos/bonfire.webp
+    alt: Translucent red and orange flames rise from a brick-built bonfire.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+2023-03-villa_park:
+  images:
+  - path: assets/images/shows/2023-03-villa_park/photos/villa_park_station.webp
+    alt: A red station building carries a blue Metra sign for Villa Park.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2023-03-villa_park/photos/playroom_interior.webp
+    alt: A LEGO playroom has a colorful rug and bright sun and cloud decorations.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1536
+  - path: assets/images/shows/2023-03-villa_park/photos/riverside_castle.webp
+    alt: A blue-roofed castle overlooks brightly colored trees and tracks along a river.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+  - path: assets/images/shows/2023-03-villa_park/photos/bear_rug_and_fireplace.webp
+    alt: Fozzie Bear holds a drumstick beside a bearskin rug and fireplace in a wood-paneled room.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+  - path: assets/images/shows/2023-03-villa_park/photos/cottage_by_railway.webp
+    alt: Minifigures gather beside a tan-and-brown cottage next to the railway.
+    credit: NILTC club Instagram account
+    width: 1286
+    height: 1600
+  - path: assets/images/shows/2023-03-villa_park/photos/chicago_and_eastern_illinois_boxcar.webp
+    alt: An orange Chicago and Eastern Illinois boxcar stands beside brown freight cars.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 672
+  - path: assets/images/shows/2023-03-villa_park/photos/milwaukee_road_locomotive.webp
+    alt: A black-and-orange Milwaukee Road locomotive crosses a street.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 586
+  - path: assets/images/shows/2023-03-villa_park/photos/tennis_court.webp
+    alt: Minifigures play tennis on a green court with spectators on the sidelines.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-03-villa_park/photos/farmers_market.webp
+    alt: Customers browse crates of pumpkins and vegetables at a miniature farmers market.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 720
+  - path: assets/images/shows/2023-03-villa_park/photos/watchtower_table.webp
+    alt: Justice League minifigures gather around a curved table with pizza in the Watchtower.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1245
+2023-04-east_dundee:
+  images:
+  - path: assets/images/shows/2023-04-east_dundee/photos/rooftop_patio.webp
+    alt: An overhead view of a lighted rooftop patio shows striped umbrellas above the city street.
+    credit: NILTC club Facebook account
+    width: 732
+    height: 960
+    gallery: true
+  - path: assets/images/shows/2023-04-east_dundee/photos/conjunction_junction.webp
+    alt: A small brown depot labeled Conjunction Junction stands beside the rail switch.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 678
+  - path: assets/images/shows/2023-04-east_dundee/photos/green_freight_cars.webp
+    alt: Two green freight cars with block lettering round a curve in front of a gray building.
+    credit: NILTC club Facebook account
+    width: 842
+    height: 960
+  - path: assets/images/shows/2023-04-east_dundee/photos/custom_cars.webp
+    alt: Rows of custom cars line a brick-built parking lot beside a landscaped slope.
+    credit: NILTC club Facebook account
+    width: 722
+    height: 960
+  - path: assets/images/shows/2023-04-east_dundee/photos/superhero_rooms.webp
+    alt: A cutaway building shows a miniature garden above a room filled with superhero equipment.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 666
+  - path: assets/images/shows/2023-04-east_dundee/photos/dairy_queen.webp
+    alt: A red-roofed Dairy Queen with outdoor seating sits beside a busy model street.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 680
+  - path: assets/images/shows/2023-04-east_dundee/photos/hen_and_chicks.webp
+    alt: A brick-built hen and chicks line up between two tracks with rainbow-colored ties.
+    credit: NILTC club Facebook account
+    width: 738
+    height: 960
+  - path: assets/images/shows/2023-04-east_dundee/photos/motorcyclist_by_pond.webp
+    alt: A miniature motorcyclist passes a pond with cattails and lily pads.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 684
+  - path: assets/images/shows/2023-04-east_dundee/photos/flowering_terrace.webp
+    alt: Blue flowers spill over the terrace of a red-brick corner building.
+    credit: NILTC club Facebook account
+    width: 960
+    height: 708
+  - path: assets/images/shows/2023-04-east_dundee/photos/red_dragons_in_courtyard.webp
+    alt: Red dragon figures face a line of minifigures in a courtyard beside a blue pond.
+    credit: NILTC club Facebook account
+    width: 730
+    height: 960
+2023-12-brickworld_holiday_joy:
+  images:
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/illuminated_gift_car.webp
+    alt: An illuminated train car carries wrapped gifts and two lit Christmas trees.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_car.webp
+    alt: Santa-hatted minifigures ride a red car through an intersection in the model city.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_and_fireplace.webp
+    alt: A Santa minifigure sits beside a Christmas tree and fireplace as two figures approach.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/skating_rink.webp
+    alt: An overhead view of a brick-built skating rink shows figures on the ice.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/snowy_evergreens.webp
+    alt: Snow-covered evergreen trees stand beside a gray building.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/dinosaur_and_gingerbread.webp
+    alt: A dinosaur looms over a gingerbread house decorated with candy canes.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1541
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh.webp
+    alt: A brown horse pulls a black sleigh with a driver and two passengers across the snow.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_and_gold_sleigh.webp
+    alt: An ornate red-and-gold sleigh carries gifts past a blue pond.
+    credit: NILTC club Instagram account
+    width: 1281
+    height: 1600
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_hat_sphere.webp
+    alt: A red Santa hat sits on a hollow sphere of red, green, and blue LEGO bricks.
+    credit: NILTC club Instagram account
+    width: 1280
+    height: 1600
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/yellow_sports_car.webp
+    alt: A yellow brick-built sports car sits on a model road alongside the railway.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1080
+2024-01-nicholas_conservatory:
+  images:
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building.webp
+    alt: A red corner building with black fire escapes stands beside a model street with parked vehicles.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1044
+    gallery: true
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore.webp
+    alt: A gray tower rises above a rocky green shoreline and blue model water dotted with orange plants.
+    credit: NILTC club Facebook account
+    width: 436
+    height: 960
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane.webp
+    alt: A dark blue propeller plane with bent wings and white star markings sits on a gray model airfield.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/top_hat_snowman.webp
+    alt: A white brick-built snowman with a tall black top hat stands next to a brown broom.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/townhouses_and_umbrella.webp
+    alt: A pair of brick-built townhouses with dark sloped roofs overlooks a gray street and a yellow sidewalk umbrella.
+    credit: NILTC club Facebook account
+    width: 1371
+    height: 1600
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup.webp
+    alt: A pink-and-gray LEGO tower stands by a model pool as the club lays out green baseplates during setup.
+    credit: NILTC club Facebook account
+    width: 829
+    height: 747
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods.webp
+    alt: A brick-built grocery store labeled Hole Foods has a gray roof and red columns framing its entrance.
+    credit: NILTC club Facebook account
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks.webp
+    alt: Doughnuts spill from a model truck onto the road beside police cars and minifigures.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield.webp
+    alt: A red-and-white model aircraft sits on a gray airfield with several military aircraft behind it.
+    credit: NILTC club Facebook account
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup.webp
+    alt: LEGO tracks run between a white house and farm plots as the club sets up the display.
+    credit: NILTC club Facebook account
+    width: 1333
+    height: 1600
+2024-04-huntley:
+  images:
+  - path: assets/images/shows/2024-04-huntley/photos/city_street.webp
+    alt: Three-story LEGO buildings line a city block with a red car, fire escapes and a pale green mansard roof.
+    credit: NILTC club Instagram account
+    width: 972
+    height: 554
+    gallery: true
+  - path: assets/images/shows/2024-04-huntley/photos/tower_by_the_water.webp
+    alt: A gray stone tower and battlements stand above a rocky cliff beside blue model water.
+    credit: NILTC club Instagram account
+    width: 824
+    height: 486
+  - path: assets/images/shows/2024-04-huntley/photos/illuminated_cutaway_rooms.webp
+    alt: An illuminated cutaway building shows three levels of rooms filled with costumed minifigures.
+    credit: NILTC club Instagram account
+    width: 670
+    height: 587
+  - path: assets/images/shows/2024-04-huntley/photos/station_and_crossing.webp
+    alt: A brick-built railway station with a dark roof stands beside parallel rails and a street-level crossing.
+    credit: NILTC club Instagram account
+    width: 1036
+    height: 392
+  - path: assets/images/shows/2024-04-huntley/photos/tower_with_spire.webp
+    alt: A gray LEGO tower topped by a thin spire extends toward the library ceiling.
+    credit: NILTC club Instagram account
+    width: 334
+    height: 824
+2024-05-palatine:
+  images:
+  - path: assets/images/shows/2024-05-palatine/photos/pig_truck.webp
+    alt: A blue LEGO truck carries a load of pigs past a police motorcycle on the model street.
+    credit: NILTC club Facebook account
+    width: 1080
+    height: 1351
+    gallery: true
+  - path: assets/images/shows/2024-05-palatine/photos/colorful_horses.webp
+    alt: Rows of colorful brick-built horses fill a white display base near a model railway.
+    credit: NILTC club Instagram account
+    width: 1310
+    height: 792
+  - path: assets/images/shows/2024-05-palatine/photos/flor_hotel.webp
+    alt: A black sign reading Flor Hotel sits above rows of small windows on a white LEGO facade.
+    credit: NILTC member photo archive
+    width: 1600
+    height: 753
+2024-03-brick_days:
+  images:
+  - path: assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball.webp
+    alt: A brick-built wheelchair basketball game takes place on a tan court with white lines and a clear backboard.
+    credit: NILTC club Instagram account
+    width: 1080
+    height: 1081
+    gallery: true
+  - path: assets/images/shows/2024-03-brick_days/photos/gray_and_red_warship.webp
+    alt: A long gray-and-red LEGO warship with a tall mast stretches across a black display table.
+    caption: Convention floor.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-03-brick_days/photos/crater_rover.webp
+    alt: An orange-and-white rover with pumpkin-shaped wheels sits beside smaller vehicles on a cratered surface.
+    caption: Convention floor.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-03-brick_days/photos/game_board.webp
+    alt: A brick-built four-color game board has a transparent dome over a white die.
+    caption: Convention floor.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2024-03-brick_days/photos/armored_figure_chamber.webp
+    alt: A gray brick-built chamber has columns, arched alcoves, and a large armored figure on the wall.
+    caption: Convention floor.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 996
+  - path: assets/images/shows/2024-03-brick_days/photos/city_tram.webp
+    alt: An orange tram and a blue bus pass brick-built storefronts and towers on a city display.
+    caption: Convention floor.
+    credit: NILTC club Instagram account
+    width: 982
+    height: 681
+  - path: assets/images/shows/2024-03-brick_days/photos/barbecue_restaurant.webp
+    alt: Minifigures queue outside a brick-built barbecue restaurant with a green awning.
+    caption: Convention floor.
+    credit: NILTC club Instagram account
+    width: 968
+    height: 669
+  - path: assets/images/shows/2024-03-brick_days/photos/rooftop_garden.webp
+    alt: Tall green plants and blue solar panels fill a miniature rooftop garden.
+    caption: Convention floor.
+    credit: NILTC club Instagram account
+    width: 1440
+    height: 996
+  - path: assets/images/shows/2024-03-brick_days/photos/white_chicken.webp
+    alt: A white brick-built chicken with a red comb stands among smaller models on a green baseplate.
+    caption: Convention floor.
+    credit: NILTC member photo archive
+    width: 1256
+    height: 1600
+  - path: assets/images/shows/2024-03-brick_days/photos/farm_and_crops.webp
+    alt: A red barn and a farmhouse stand beside fenced rows of white crops on a model farm.
+    caption: Convention floor.
+    credit: NILTC club Instagram account
+    width: 1282
+    height: 887
+2025-04-villa_park:
+  images:
+  - path: assets/images/shows/2025-04-villa_park/photos/four_towers_by_tracks.webp
+    alt: Four multicolored towers rise above a woodland LEGO scene and three railway tracks.
+    caption: Show preparation.
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-04-villa_park/photos/blue_and_white_tower.webp
+    alt: A blue-and-white LEGO tower has a flag, a checkerboard facade and climbing vines.
+    caption: Show preparation.
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-04-villa_park/photos/tower_rooms_and_ladder.webp
+    alt: The open back of a blue-and-white LEGO tower reveals stacked rooms and a tall black ladder.
+    caption: Show preparation.
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-04-villa_park/photos/parallel_tracks_and_turnout.webp
+    alt: Two parallel LEGO tracks and a right-hand turnout sit on green and white baseplates.
+    caption: Show preparation.
+    credit: NILTC archive
+    width: 1220
+    height: 1600

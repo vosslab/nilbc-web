@@ -111,6 +111,21 @@ Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, 
 <a href="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid.webp" alt="A rounded blue-and-white brick-built droid stands on two wide feet." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Blue and white droid.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/sports_car_on_track.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/sports_car_on_track.webp" alt="A smiling white sailor figure holds a bone beside gray brick-built creatures with horns." width="1440" height="1440" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/armored_minifigure.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/armored_minifigure.webp" alt="An overhead view shows a small dog-washing station with hoses and a menu of washes on the wall." width="1440" height="1440" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/open_roof_room.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/open_roof_room.webp" alt="Small astronaut figures explore a purple LEGO landscape with rocky slopes and scattered crystals." width="1440" height="1440" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/purple_crystal_landscape.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/purple_crystal_landscape.webp" alt="A brown eagle spreads its wings atop an ornate gray LEGO tower." width="1440" height="1440" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/eagle_on_tower.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/eagle_on_tower.webp" alt="A clawed minifigure stands amid white LEGO heads in front of a large gray robot head with red stripes." width="1440" height="1440" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -14,51 +14,57 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2022-02-geneva-2022-02">
-<h2 id="show-calendar-2022-02-geneva-2022-02">February 2022</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day" datetime="2022-02-01">1</time>
-<time class="show-calendar__day" datetime="2022-02-02">2</time>
-<time class="show-calendar__day" datetime="2022-02-03">3</time>
-<time class="show-calendar__day" datetime="2022-02-04">4</time>
-<time class="show-calendar__day" datetime="2022-02-05">5</time>
-<time class="show-calendar__day" datetime="2022-02-06">6</time>
-<time class="show-calendar__day" datetime="2022-02-07">7</time>
-<time class="show-calendar__day" datetime="2022-02-08">8</time>
-<time class="show-calendar__day" datetime="2022-02-09">9</time>
-<time class="show-calendar__day" datetime="2022-02-10">10</time>
-<time class="show-calendar__day" datetime="2022-02-11">11</time>
-<time class="show-calendar__day" datetime="2022-02-12">12</time>
-<time class="show-calendar__day" datetime="2022-02-13">13</time>
-<time class="show-calendar__day" datetime="2022-02-14">14</time>
-<time class="show-calendar__day" datetime="2022-02-15">15</time>
-<time class="show-calendar__day" datetime="2022-02-16">16</time>
-<time class="show-calendar__day" datetime="2022-02-17">17</time>
-<time class="show-calendar__day" datetime="2022-02-18">18</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2022-02-19">19<span class="visually-hidden">: Geneva Public Library - Seventh Street</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2022-02-20">20<span class="visually-hidden">: Geneva Public Library - Seventh Street</span></time>
-<time class="show-calendar__day" datetime="2022-02-21">21</time>
-<time class="show-calendar__day" datetime="2022-02-22">22</time>
-<time class="show-calendar__day" datetime="2022-02-23">23</time>
-<time class="show-calendar__day" datetime="2022-02-24">24</time>
-<time class="show-calendar__day" datetime="2022-02-25">25</time>
-<time class="show-calendar__day" datetime="2022-02-26">26</time>
-<time class="show-calendar__day" datetime="2022-02-27">27</time>
-<time class="show-calendar__day" datetime="2022-02-28">28</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle.webp" alt="A blue-roofed castle beside a brick-built tree and a blue moat." width="960" height="710" fetchpriority="high"></a>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/former_geneva_library.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/former_geneva_library.webp" alt="A brick-built model of the former Geneva Public Library with two minifigures beside the tracks." width="960" height="720" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/trackside_vehicles.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/trackside_vehicles.webp" alt="A lime-green sports car, a yellow off-road truck, and brick-built vans beside a railway." width="960" height="720" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine.webp" alt="A fox minifigure using a coin machine beside a red collection box." width="960" height="728" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/conrail_caboose.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/conrail_caboose.webp" alt="A blue Conrail caboose in front of yellow, blue, and red rolling stock." width="858" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/dairy_queen.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/dairy_queen.webp" alt="A postal truck next to a Dairy Queen and a bed of yellow brick flowers." width="960" height="720" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/serpent_by_railway.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/serpent_by_railway.webp" alt="A long blue-and-yellow brick-built serpent winding between trees beside the railway." width="960" height="720" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/gabled_storefronts.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/gabled_storefronts.webp" alt="Cars and a delivery truck outside a brick-built row of gabled storefronts." width="960" height="704" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/flamingo_pond.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/flamingo_pond.webp" alt="A flamingo pond under a flowering tree in a miniature zoo beside the tracks." width="720" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive.webp" alt="A red Hogwarts Castle steam locomotive in front of colorful freight cars." width="960" height="720" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Facebook account.
+
+<!-- END GENERATED: show-photo-credit -->

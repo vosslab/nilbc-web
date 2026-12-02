@@ -24,11 +24,63 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 </div>
 </div>
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/christmas_market.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/christmas_market.webp" alt="A Christmas market with red-and-white striped stalls, gifts, and a tall brick-built tree." width="960" height="720" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 ## Christmas at Cantigny
 
 The track layout used dual loops.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/trains_at_coaling_tower.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/trains_at_coaling_tower.webp" alt="Trains on several parallel tracks beside a tall timber coaling tower." width="794" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/santa_hat_snoopy.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/santa_hat_snoopy.webp" alt="A brick-built Snoopy wearing a red Santa hat beside a model railway." width="520" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/north_pole_caboose.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/north_pole_caboose.webp" alt="A red North Pole Railroad caboose with a green wreath and a minifigure on the steps." width="960" height="720" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/north_pole_steam_locomotive.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/north_pole_steam_locomotive.webp" alt="A red-and-green North Pole Railroad steam locomotive hauling a green tender." width="960" height="594" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/santa_truck.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/santa_truck.webp" alt="Four Santa minifigures riding a red truck past a Christmas tree." width="960" height="720" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/caramel_tank_car.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/caramel_tank_car.webp" alt="An orange North Pole Railroad tank car labeled Caramel, decorated with greenery." width="960" height="720" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/red_flower_wall.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/red_flower_wall.webp" alt="A large red brick flower and a yellow-leaved tree at a vine-covered stone wall." width="878" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/burger_diner.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/burger_diner.webp" alt="Outdoor diners beneath a red-and-white awning and a brick-built burger sign." width="960" height="782" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/city_street_ramp.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/city_street_ramp.webp" alt="Cars on two levels of a city street, including an orange car on a steep ramp." width="960" height="720" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=QWoubb71WRw)
 - [Chicago Tribune previewed the twentieth annual show](https://www.chicagotribune.com/2022/11/29/lego-train-show-returns-to-cantigny/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Facebook account.
+
+<!-- END GENERATED: show-photo-credit -->

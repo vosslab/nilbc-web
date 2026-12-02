@@ -300,6 +300,30 @@ the photo-credit region when the generator provides a credit or source link.
       height: 480
 ```
 
+### Match archived photos to shows
+
+With ExifTool installed, run the date cataloger from the repository root.
+
+```bash
+source source_me.sh
+python3 devel/catalog_image_dates.py
+```
+
+The default scan reads images under `LOCAL_ONLY/` and writes `LOCAL_ONLY/image_dates.csv`.
+Use `--root` and `--output` for a different source or report. The CSV records the capture
+timestamp and its metadata tag when available, with separate creation dates and filename
+hints. Keep the CSV with the private archives.
+
+For social media downloads, use year and month folders with the post date in the filename.
+Treat that date as a posting date when comparing it with the show schedule.
+
+Use those dates to find candidates. A dated show folder or a group of posts between
+well-separated shows can support an assignment when the display fits. Record that reasoning in
+the private source notes. Check captions and nearby events for reused photos, and apply the
+[photo policy on promotions](PHOTO_IMAGE_POLICY.md#sources-rights-and-privacy). Label documented
+preparation and setup views in their captions. Check the source, privacy, and duplicate images
+before exporting files for the public gallery.
+
 ### Venue exterior photos
 
 Use a clear exterior of the building hosting the show. Check branch names, addresses, and

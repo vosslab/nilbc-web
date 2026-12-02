@@ -2,6 +2,10 @@
 
 ### Additions and New Features
 
+- Add 199 verified club archive photos to 28 show galleries from 2022 through 2025.
+  Twenty-two shows in that period now have ten photos, including all seven 2022 shows.
+- Add 11 onsite photos to three 2024 show galleries and five labeled preparation photos
+  to two 2025 pages. Bring the 2024 Brick Days Omaha gallery to ten photos.
 - Add a Midwest venue map to out-of-region show pages, including Brick Days Omaha in
   Council Bluffs and the National Train Shows in Cincinnati and Detroit.
 - Add 407 credited Brickshelf photos across 51 past shows, bringing each to ten photos.
@@ -10,6 +14,8 @@
 
 ### Behavior or Interface Changes
 
+- Exclude promotional artwork and its photo crops from show galleries. Verify the original
+  photo and its show before adding it to a gallery.
 - Show branch and campus qualifiers on a second line in Past shows. Use the same series names
   on individual show pages and keep distinct historical edition names as subtitles there.
 - Pin the May 2016 Chicago Choral Artists fundraiser to Grace Lutheran School as the likely
@@ -41,6 +47,7 @@
 
 ### Developer Tests and Notes
 
+- Add a private image date catalog for matching archived photos to show dates and source records.
 - Add a Python checker for external links in the built site with verified Wayback suggestions.
 - Prune duplicate and fixture-specific tests while keeping coverage for public show data,
   track geometry, photo navigation, and accessible map and site navigation.

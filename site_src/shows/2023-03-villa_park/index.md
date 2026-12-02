@@ -14,55 +14,59 @@ Villa Park
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: show-calendar -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<div class="show-date-calendars">
-<section class="show-calendar" aria-labelledby="show-calendar-2023-03-villa_park-2023-03">
-<h2 id="show-calendar-2023-03-villa_park-2023-03">March 2023</h2>
-<div class="show-calendar__weekdays" aria-hidden="true">
-<span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-</div>
-<div class="show-calendar__days">
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<span class="show-calendar__blank" aria-hidden="true"></span>
-<time class="show-calendar__day" datetime="2023-03-01">1</time>
-<time class="show-calendar__day" datetime="2023-03-02">2</time>
-<time class="show-calendar__day" datetime="2023-03-03">3</time>
-<time class="show-calendar__day" datetime="2023-03-04">4</time>
-<time class="show-calendar__day" datetime="2023-03-05">5</time>
-<time class="show-calendar__day" datetime="2023-03-06">6</time>
-<time class="show-calendar__day" datetime="2023-03-07">7</time>
-<time class="show-calendar__day" datetime="2023-03-08">8</time>
-<time class="show-calendar__day" datetime="2023-03-09">9</time>
-<time class="show-calendar__day" datetime="2023-03-10">10</time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2023-03-11">11<span class="visually-hidden">: Villa Park Public Library</span></time>
-<time class="show-calendar__day show-calendar__day--show" datetime="2023-03-12">12<span class="visually-hidden">: Villa Park Public Library</span></time>
-<time class="show-calendar__day" datetime="2023-03-13">13</time>
-<time class="show-calendar__day" datetime="2023-03-14">14</time>
-<time class="show-calendar__day" datetime="2023-03-15">15</time>
-<time class="show-calendar__day" datetime="2023-03-16">16</time>
-<time class="show-calendar__day" datetime="2023-03-17">17</time>
-<time class="show-calendar__day" datetime="2023-03-18">18</time>
-<time class="show-calendar__day" datetime="2023-03-19">19</time>
-<time class="show-calendar__day" datetime="2023-03-20">20</time>
-<time class="show-calendar__day" datetime="2023-03-21">21</time>
-<time class="show-calendar__day" datetime="2023-03-22">22</time>
-<time class="show-calendar__day" datetime="2023-03-23">23</time>
-<time class="show-calendar__day" datetime="2023-03-24">24</time>
-<time class="show-calendar__day" datetime="2023-03-25">25</time>
-<time class="show-calendar__day" datetime="2023-03-26">26</time>
-<time class="show-calendar__day" datetime="2023-03-27">27</time>
-<time class="show-calendar__day" datetime="2023-03-28">28</time>
-<time class="show-calendar__day" datetime="2023-03-29">29</time>
-<time class="show-calendar__day" datetime="2023-03-30">30</time>
-<time class="show-calendar__day" datetime="2023-03-31">31</time>
-</div>
-<p class="show-calendar__key">Circled dates are show days.</p>
-</section>
-</div>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/villa_park_station.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/villa_park_station.webp" alt="A red station building carries a blue Metra sign for Villa Park." width="1286" height="1600" fetchpriority="high"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
 
-<!-- END GENERATED: show-calendar -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/playroom_interior.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/playroom_interior.webp" alt="A LEGO playroom has a colorful rug and bright sun and cloud decorations." width="1600" height="1536" loading="lazy"></a>
+<figcaption>Credit: NILTC club Facebook account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/riverside_castle.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/riverside_castle.webp" alt="A blue-roofed castle overlooks brightly colored trees and tracks along a river." width="1286" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/bear_rug_and_fireplace.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/bear_rug_and_fireplace.webp" alt="Fozzie Bear holds a drumstick beside a bearskin rug and fireplace in a wood-paneled room." width="1286" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/cottage_by_railway.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/cottage_by_railway.webp" alt="Minifigures gather beside a tan-and-brown cottage next to the railway." width="1286" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/chicago_and_eastern_illinois_boxcar.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/chicago_and_eastern_illinois_boxcar.webp" alt="An orange Chicago and Eastern Illinois boxcar stands beside brown freight cars." width="960" height="672" loading="lazy"></a>
+<figcaption>Credit: NILTC club Facebook account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/milwaukee_road_locomotive.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/milwaukee_road_locomotive.webp" alt="A black-and-orange Milwaukee Road locomotive crosses a street." width="960" height="586" loading="lazy"></a>
+<figcaption>Credit: NILTC club Facebook account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/tennis_court.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/tennis_court.webp" alt="Minifigures play tennis on a green court with spectators on the sidelines." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC club Facebook account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/farmers_market.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/farmers_market.webp" alt="Customers browse crates of pumpkins and vegetables at a miniature farmers market." width="960" height="720" loading="lazy"></a>
+<figcaption>Credit: NILTC club Facebook account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/watchtower_table.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/watchtower_table.webp" alt="Justice League minifigures gather around a curved table with pizza in the Watchtower." width="1600" height="1245" loading="lazy"></a>
+<figcaption>Credit: NILTC club Facebook account.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->

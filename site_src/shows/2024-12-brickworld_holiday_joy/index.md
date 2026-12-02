@@ -20,7 +20,7 @@ Schaumburg, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp" alt="Illuminated LEGO shops line a street with snow-topped trees and a horse-drawn carriage, above an arched retaining wall and railway switches." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Illuminated holiday street at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
+<figcaption>Illuminated holiday street at Brickworld Holiday Joy, December 7-8, 2024. Credit: NILTC archive; uploaded by Artemis3494.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -65,15 +65,39 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024.webp" alt="Two LEGO minifigures stand behind a gray-and-gold railing beside railway tracks, with globe lamps and a yellow cycle behind them." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Trackside minifigure detail at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
+<figcaption>Trackside minifigure detail at Brickworld Holiday Joy, December 7-8, 2024. Credit: NILTC archive; uploaded by Artemis3494.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_waterfront_railway_2024.webp" alt="Parallel LEGO railway tracks curve between a blue waterfront with small boats and a town street, with a passing train and a landscaped fountain square." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Waterfront and railway curve at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
+<figcaption>Waterfront and railway curve at Brickworld Holiday Joy, December 7-8, 2024. Credit: NILTC archive; uploaded by Artemis3494.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_trackside_town_2024.webp" alt="A red-brown LEGO building with a black roof stands on a yellow-edged platform beside curving railway tracks, bicycles, and a decorated holiday town." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Trackside building and holiday town at Brickworld Holiday Joy, December 7-8, 2024.</figcaption>
+<figcaption>Trackside building and holiday town at Brickworld Holiday Joy, December 7-8, 2024. Credit: NILTC archive; uploaded by Artemis3494.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/striped_model_helmet.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/striped_model_helmet.webp" alt="A snowy LEGO forest borders a city intersection and parallel tracks." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC member photo archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/skyscraper_antennas.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/skyscraper_antennas.webp" alt="Green lattice frames and antenna masts top LEGO skyscrapers in front of the club banner." width="1283" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/passenger_train_curve.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/passenger_train_curve.webp" alt="Rows of colorful propeller planes and jets fill the gray surface of a model airfield." width="1283" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/model_airfield.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/model_airfield.webp" alt="A gray domed building with tall columns overlooks a street with an ambulance." width="1283" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/domed_building.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/domed_building.webp" alt="Red-striped market stalls and minifigures circle a large decorated tree on a snowy square." width="1283" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_market_square.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_market_square.webp" alt="A snowman and a minifigure stand outside a snow-covered house with a blue door beside the railway." width="1283" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC club Instagram account.</figcaption>
 </figure>
 </div>
 
@@ -86,8 +110,6 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC archive; uploaded by Artemis3494.
 
 <!-- END GENERATED: show-photo-credit -->

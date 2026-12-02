@@ -14,14 +14,13 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/nicholas_conservatory_gardens.webp"><img src="../../assets/images/venues/nicholas_conservatory_gardens.webp" alt="Nicholas Conservatory across Sinnissippi Lagoon in Rockford, Illinois." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Nicholas Conservatory &amp; Gardens, 2013.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building.webp" alt="A red corner building with black fire escapes stands beside a model street with parked vehicles." width="1600" height="1044" fetchpriority="high"></a>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -51,9 +50,64 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 
 <!-- END GENERATED: show-layout -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore.webp" alt="A gray tower rises above a rocky green shoreline and blue model water dotted with orange plants." width="436" height="960" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane.webp" alt="A dark blue propeller plane with bent wings and white star markings sits on a gray model airfield." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/top_hat_snowman.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/top_hat_snowman.webp" alt="A white brick-built snowman with a tall black top hat stands next to a brown broom." width="1200" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/townhouses_and_umbrella.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/townhouses_and_umbrella.webp" alt="A pair of brick-built townhouses with dark sloped roofs overlooks a gray street and a yellow sidewalk umbrella." width="1371" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup.webp" alt="A pink-and-gray LEGO tower stands by a model pool as the club lays out green baseplates during setup." width="829" height="747" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods.webp" alt="A brick-built grocery store labeled Hole Foods has a gray roof and red columns framing its entrance." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks.webp" alt="Doughnuts spill from a model truck onto the road beside police cars and minifigures." width="1200" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield.webp" alt="A red-and-white model aircraft sits on a gray airfield with several military aircraft behind it." width="1200" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup.webp" alt="LEGO tracks run between a white house and farm plots as the club sets up the display." width="1333" height="1600" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Nicholas Conservatory & Gardens](https://nicholasconservatory.com/admission)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC club Facebook account.
+
+<!-- END GENERATED: show-photo-credit -->
+
+## Venue photo
+
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/nicholas_conservatory_gardens.webp"><img src="../../assets/images/venues/nicholas_conservatory_gardens.webp" alt="Nicholas Conservatory across Sinnissippi Lagoon in Rockford, Illinois." width="1200" height="750" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Nicholas Conservatory &amp; Gardens, 2013.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 
