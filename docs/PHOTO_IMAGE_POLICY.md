@@ -90,6 +90,10 @@ existing generated photo regions.
 - Exclude promotional images from show galleries, including photos cropped out of flyers and
   social announcements. The club uses earlier show photos in its promotions. Find the original
   photograph and verify the show where it was taken before adding it to a gallery.
+- Use show galleries for photos taken at the exact event, including documented on-site setup.
+  Confirm the occurrence through a named on-site post, a dated event album, or a distinctive
+  venue or layout match backed by capture-date evidence. Keep off-site preparation photos in
+  the private archive.
 - Publish only appropriate public source links and approved public credits. Keep private source
   identifiers, discussions, member requests, original private filenames, and local source URLs
   out of public documentation, metadata, and pages.

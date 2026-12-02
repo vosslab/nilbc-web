@@ -69,6 +69,7 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup.webp" alt="A pink-and-gray LEGO tower stands by a model pool as the club lays out green baseplates during setup." width="829" height="747" loading="lazy"></a>
+<figcaption>On-site setup.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods.webp" alt="A brick-built grocery store labeled Hole Foods has a gray roof and red columns framing its entrance." width="1600" height="1200" loading="lazy"></a>
@@ -81,6 +82,7 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup.webp" alt="LEGO tracks run between a white house and farm plots as the club sets up the display." width="1333" height="1600" loading="lazy"></a>
+<figcaption>On-site setup.</figcaption>
 </figure>
 </div>
 

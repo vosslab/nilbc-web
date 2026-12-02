@@ -613,12 +613,6 @@
     width: 1600
     height: 1146
     gallery: true
-  - path: assets/images/shows/2025-01-morton_arboretum/photos/spacecraft_test_display.webp
-    alt: Three tiers of colorful LEGO spacecraft stand on a test display with model theme labels.
-    caption: Show preparation.
-    credit: NILTC archive
-    width: 1600
-    height: 1200
 
 2025-11-tinley_park:
   title: Tinley Park Public Library
@@ -6269,6 +6263,7 @@
     height: 1600
   - path: assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup.webp
     alt: A pink-and-gray LEGO tower stands by a model pool as the club lays out green baseplates during setup.
+    caption: On-site setup.
     credit: NILTC club Facebook account
     width: 829
     height: 747
@@ -6289,6 +6284,7 @@
     height: 1600
   - path: assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup.webp
     alt: LEGO tracks run between a white house and farm plots as the club sets up the display.
+    caption: On-site setup.
     credit: NILTC club Facebook account
     width: 1333
     height: 1600
@@ -6400,29 +6396,3 @@
     credit: NILTC club Instagram account
     width: 1282
     height: 887
-2025-04-villa_park:
-  images:
-  - path: assets/images/shows/2025-04-villa_park/photos/four_towers_by_tracks.webp
-    alt: Four multicolored towers rise above a woodland LEGO scene and three railway tracks.
-    caption: Show preparation.
-    credit: NILTC archive
-    width: 1200
-    height: 1600
-  - path: assets/images/shows/2025-04-villa_park/photos/blue_and_white_tower.webp
-    alt: A blue-and-white LEGO tower has a flag, a checkerboard facade and climbing vines.
-    caption: Show preparation.
-    credit: NILTC archive
-    width: 1200
-    height: 1600
-  - path: assets/images/shows/2025-04-villa_park/photos/tower_rooms_and_ladder.webp
-    alt: The open back of a blue-and-white LEGO tower reveals stacked rooms and a tall black ladder.
-    caption: Show preparation.
-    credit: NILTC archive
-    width: 1200
-    height: 1600
-  - path: assets/images/shows/2025-04-villa_park/photos/parallel_tracks_and_turnout.webp
-    alt: Two parallel LEGO tracks and a right-hand turnout sit on green and white baseplates.
-    caption: Show preparation.
-    credit: NILTC archive
-    width: 1220
-    height: 1600

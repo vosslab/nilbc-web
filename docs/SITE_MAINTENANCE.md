@@ -315,14 +315,12 @@ timestamp and its metadata tag when available, with separate creation dates and 
 hints. Keep the CSV with the private archives.
 
 For social media downloads, use year and month folders with the post date in the filename.
-Treat that date as a posting date when comparing it with the show schedule.
-
-Use those dates to find candidates. A dated show folder or a group of posts between
-well-separated shows can support an assignment when the display fits. Record that reasoning in
-the private source notes. Check captions and nearby events for reused photos, and apply the
-[photo policy on promotions](PHOTO_IMAGE_POLICY.md#sources-rights-and-privacy). Label documented
-preparation and setup views in their captions. Check the source, privacy, and duplicate images
-before exporting files for the public gallery.
+Compare the post date with the show schedule to find candidates, then verify the photo's
+association with the specific event. Look for a named on-site post, dated album membership, or
+a distinctive scene independently matched to the event. Keep the post date, any capture-date
+evidence, and the basis for the match in the private source notes. Label on-site setup in the
+caption when included. Follow the [photo policy](PHOTO_IMAGE_POLICY.md#sources-rights-and-privacy)
+for promotions, then screen for privacy and duplicates before export.
 
 ### Venue exterior photos
 

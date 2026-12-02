@@ -16,10 +16,7 @@ Villa Park
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2025-04-villa_park/photos/four_towers_by_tracks.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/four_towers_by_tracks.webp" alt="Four multicolored towers rise above a woodland LEGO scene and three railway tracks." width="1200" height="1600" fetchpriority="high"></a>
-<figcaption>Show preparation.</figcaption>
-</figure>
+
 
 <!-- END GENERATED: show-photos -->
 
@@ -47,29 +44,12 @@ Anna, Celeste, Derek, DT, Jason, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, 
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
-## Show photos
 
-<div class="show-photo-grid">
-<figure class="show-photo">
-<a href="../../assets/images/shows/2025-04-villa_park/photos/blue_and_white_tower.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/blue_and_white_tower.webp" alt="A blue-and-white LEGO tower has a flag, a checkerboard facade and climbing vines." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Show preparation.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2025-04-villa_park/photos/tower_rooms_and_ladder.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/tower_rooms_and_ladder.webp" alt="The open back of a blue-and-white LEGO tower reveals stacked rooms and a tall black ladder." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Show preparation.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2025-04-villa_park/photos/parallel_tracks_and_turnout.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/parallel_tracks_and_turnout.webp" alt="Two parallel LEGO tracks and a right-hand turnout sit on green and white baseplates." width="1220" height="1600" loading="lazy"></a>
-<figcaption>Show preparation.</figcaption>
-</figure>
-</div>
 
 <!-- END GENERATED: show-photo-gallery -->
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

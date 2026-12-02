@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp"><img src="../../assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp" alt="A gray LEGO castle gate above blue model water, with a lowered brown drawbridge, horse and cart, guards, and a boat with a white eagle-emblem sail." width="1600" height="1146" fetchpriority="high"></a>
-<figcaption>Castle gate and drawbridge, Morton Arboretum, January 2025. Credit: NILTC archive; uploaded by Kerry.</figcaption>
+<figcaption>Castle gate and drawbridge, Morton Arboretum, January 2025.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -47,14 +47,7 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Jason, Jim, Kerry (Castle
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
-## Show photos
 
-<div class="show-photo-grid">
-<figure class="show-photo">
-<a href="../../assets/images/shows/2025-01-morton_arboretum/photos/spacecraft_test_display.webp"><img src="../../assets/images/shows/2025-01-morton_arboretum/photos/spacecraft_test_display.webp" alt="Three tiers of colorful LEGO spacecraft stand on a test display with model theme labels." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Show preparation. Credit: NILTC archive.</figcaption>
-</figure>
-</div>
 
 <!-- END GENERATED: show-photo-gallery -->
 
@@ -64,6 +57,8 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Jason, Jim, Kerry (Castle
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
+### Photo credit
 
+NILTC archive; uploaded by Kerry.
 
 <!-- END GENERATED: show-photo-credit -->
