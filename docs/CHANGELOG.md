@@ -2,6 +2,8 @@
 
 ### Additions and New Features
 
+- Add 24 photos from dated club Facebook posts to five 2026 show galleries. Add the first
+  ten show photos for Brickworld Chicago and bring Aurora and Algonquin to ten each.
 - Add 199 verified club archive photos to 28 show galleries from 2022 through 2025.
   Twenty-two shows in that period now have ten photos, including all seven 2022 shows.
 - Add 11 onsite photos to three 2024 show galleries. Bring the 2024 Brick Days Omaha gallery

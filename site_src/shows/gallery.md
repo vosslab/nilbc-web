@@ -48,6 +48,14 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Brickworld - Chicago, June 2026](2026-06-brickworld/index.md)
+
+[![Wabash, Yuengling, and Miller freight cars stand on parallel LEGO tracks in front of blue locomotives.](../assets/images/shows/2026-06-brickworld/photos/freight_yard.webp){ width="1440" height="820" loading="lazy" }](2026-06-brickworld/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Algonquin Area Public Library, May 2026](2026-05-algonquin/index.md)
 
 [![Colorful brick-built animals on white stepped shelves, including a moose, giraffe, zebra, purple elephant, and red-and-yellow horse.](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp){ width="1600" height="1188" loading="lazy" }](2026-05-algonquin/index.md)

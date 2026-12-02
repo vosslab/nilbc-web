@@ -70,6 +70,10 @@ Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 <a href="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp" alt="Sonic pushes a green cart full of bananas past other shoppers and a brick-built supermarket window." width="1302" height="1600" loading="lazy"></a>
 <figcaption>Grocery run. Credit: NILTC Facebook post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-wheaton/photos/barn_raising.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/barn_raising.webp" alt="Minifigures work around a red LEGO barn with an exposed tan roof frame." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Barn raising. Credit: NILTC Facebook post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -14,14 +14,14 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/freight_yard.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/freight_yard.webp" alt="Wabash, Yuengling, and Miller freight cars stand on parallel LEGO tracks in front of blue locomotives." width="1440" height="820" fetchpriority="high"></a>
+<figcaption>Freight yard.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -55,9 +55,73 @@ Anna, Celeste, Derek, Jason, Jim, Kerry, Leslie, Matt, Neil, Stash, Steve, Susan
 
 [Watch 2026 tour on YouTube](https://www.youtube.com/watch?v=Cbg4Q-YKDY4)
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/white_pavilion.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/white_pavilion.webp" alt="A curved white LEGO pavilion with a blue dome surrounds a courtyard full of minifigures and a round blue pool." width="1440" height="1080" loading="lazy"></a>
+<figcaption>Pavilion and courtyard.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/perch_club.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/perch_club.webp" alt="A white LEGO storefront marked The Perch Club has striped walls and minifigures gathered on the sidewalk." width="1440" height="1080" loading="lazy"></a>
+<figcaption>The Perch Club.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/bridge_and_waterfront.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/bridge_and_waterfront.webp" alt="A pink car travels above the arches of a tan LEGO bridge, with blue water and a dolphin below." width="1080" height="1440" loading="lazy"></a>
+<figcaption>Bridge and waterfront.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/blue_and_white_hotel.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/blue_and_white_hotel.webp" alt="A blue-and-white LEGO hotel with a tall red sign straddles a roadway where cars and minifigures pass." width="1440" height="1080" loading="lazy"></a>
+<figcaption>Blue-and-white hotel.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/winged_gryphon.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/winged_gryphon.webp" alt="A white and gold LEGO gryphon spreads its wings in front of an aqua-colored tower." width="1440" height="1080" loading="lazy"></a>
+<figcaption>Winged gryphon.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/blossoms_beside_the_house.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/blossoms_beside_the_house.webp" alt="A pink flowering tree stands next to a blue timber-framed house with a dark tiled roof and a small garden." width="1440" height="1080" loading="lazy"></a>
+<figcaption>Blossoms beside the house.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/wooden_watchtower.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/wooden_watchtower.webp" alt="Ladders and platforms climb a tall brown LEGO watchtower above a rocky landscape." width="1080" height="1440" loading="lazy"></a>
+<figcaption>Wooden watchtower.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/blue_angels_aircraft.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/blue_angels_aircraft.webp" alt="A blue and yellow LEGO Blue Angels jet sits on a model airfield in front of black and gray aircraft." width="1440" height="952" loading="lazy"></a>
+<figcaption>Blue Angels jet.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/carvana_tower.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/carvana_tower.webp" alt="A tall black LEGO Carvana tower rises above small cars and a red pickup truck." width="720" height="1440" loading="lazy"></a>
+<figcaption>Carvana tower.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Brickworld - Chicago](https://brickworld.com/chicago)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC Facebook post.
+
+<!-- END GENERATED: show-photo-credit -->
+
+## Venue photo
+
+<!-- BEGIN GENERATED: venue-photo -->
+
+<figure class="show-photo show-photo--lead show-photo--venue">
+<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
+<figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
+</figure>
+
+<!-- END GENERATED: venue-photo -->
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

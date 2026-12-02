@@ -20,7 +20,7 @@ Mid-America Center, Council Bluffs, IA
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_farm_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_farm_2026.webp" alt="A LEGO farm with a gray-roofed farmhouse, a red barn with exposed tan roof framing, a silo, a blue stream and bridges, and horse-drawn buggies." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Farm exhibit.</figcaption>
+<figcaption>Farm exhibit. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -102,15 +102,35 @@ Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp" alt="A gray LEGO industrial cutaway with a glowing green column, yellow-railed platforms, pipes, minifigures, and a raised grated walkway." width="1600" height="887" loading="lazy"></a>
-<figcaption>Illuminated industrial cutaway.</figcaption>
+<figcaption>Illuminated industrial cutaway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp" alt="A long gray LEGO spacecraft with four rounded tanks, a yellow truss frame, dense pipework, and smaller models displayed behind it." width="1600" height="897" loading="lazy"></a>
-<figcaption>Space tanker with four rounded tanks.</figcaption>
+<figcaption>Space tanker with four rounded tanks. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp" alt="Spacecraft models on raised stands beside curving model railway track and ribbed hoops, illuminated in blue-violet light with bright green and orange details." width="1251" height="1600" loading="lazy"></a>
-<figcaption>Space-themed tabletop display under blue-violet lighting, Brick Days Omaha, April 2026.</figcaption>
+<figcaption>Space-themed tabletop display under blue-violet lighting, Brick Days Omaha, April 2026. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/rear_window_diorama.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/rear_window_diorama.webp" alt="An open-backed LEGO apartment with a checkerboard floor faces a tan building in a Rear Window diorama." width="1198" height="1320" loading="lazy"></a>
+<figcaption>Rear Window diorama. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/battle_by_the_river.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/battle_by_the_river.webp" alt="Rows of LEGO figures, some on horseback and others in the water, crowd the banks of a blue river." width="900" height="1080" loading="lazy"></a>
+<figcaption>Battle by the river. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/cab_forward_locomotive.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/cab_forward_locomotive.webp" alt="A black LEGO Cab Forward AC-12 locomotive sits on display tracks beside its nomination placard." width="1046" height="1261" loading="lazy"></a>
+<figcaption>Cab Forward AC-12 locomotive. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/science_lab_drop_building.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/science_lab_drop_building.webp" alt="A gray LEGO science module with yellow panels and bins sits above a purple display surface." width="1079" height="1191" loading="lazy"></a>
+<figcaption>Science lab module. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/blacklight_train.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/blacklight_train.webp" alt="A bright green model train blurs past a ribbed tunnel beneath blue and violet lights, with spacecraft overhead." width="1320" height="938" loading="lazy"></a>
+<figcaption>Train under blacklight. Credit: NILTC Facebook post.</figcaption>
 </figure>
 </div>
 
@@ -122,8 +142,6 @@ Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

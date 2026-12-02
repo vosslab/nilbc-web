@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-03-aurora/photos/aurora_winter_railway_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_winter_railway_2026.webp" alt="A snow-covered brick-built woodland railway with bridges, a dark mill-like building, and connected architectural displays on black-skirted tables beside tall library windows." width="1600" height="900" fetchpriority="high"></a>
-<figcaption>Winter railway and connected displays.</figcaption>
+<figcaption>Winter railway and connected displays. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -52,11 +52,39 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp" alt="Snow-covered brick-built evergreen trees around a dark river, with a pale gray railway bridge on red-brown piers and a smaller brown trestle bridge upstream." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Snowy river and railway bridges.</figcaption>
+<figcaption>Snowy river and railway bridges. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026.webp" alt="A pale turquoise and white brick-built palace-like building beside a dark clock tower, with curving railway tracks and more displays extending down a sunlit library atrium." width="1600" height="900" loading="lazy"></a>
-<figcaption>Towers beside the railway.</figcaption>
+<figcaption>Towers beside the railway. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/snowy_watermill.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/snowy_watermill.webp" alt="A gray LEGO watermill with a red wheel sits beside dark water and snow-covered trees." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Snowy watermill. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars.webp" alt="Minifigures with doughnuts and coffee stand behind two white model police cars with red and blue lights." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Doughnuts and police cars. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/candles_and_a_cake.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/candles_and_a_cake.webp" alt="A white-hatted minifigure stands behind rows of candles while an armored figure holds a cake." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Candles and a cake. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements.webp" alt="A red LEGO dragon stands above knights and shields on the walls of a gray castle." width="1385" height="1395" loading="lazy"></a>
+<figcaption>Dragon on the battlements. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/window_side_tower.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/window_side_tower.webp" alt="A tall gray LEGO tower rises over a crowd of minifigures beside the library windows." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Tower beside the windows. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/mario_and_peach.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/mario_and_peach.webp" alt="LEGO Mario and Princess Peach stand on a red carpet in a gray stone room with arched alcoves and a patterned floor." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Mario and Princess Peach. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup.webp" alt="Colorful LEGO sports cars stand in two rows along a gray tiled lane." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Sports car lineup. Credit: NILTC Facebook post.</figcaption>
 </figure>
 </div>
 
@@ -68,8 +96,6 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -221,6 +221,12 @@
     credit: NILTC archive  # Archive uploader: Kerry
     width: 1600
     height: 1200
+  - path: assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge.webp
+    alt: An orange LEGO car tilts above a brown bridge beside a cyclist on a tan path.
+    caption: Orange car by the bridge.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1440
 2026-04-wheaton:
   title: Wheaton Public Library
   images:
@@ -260,6 +266,12 @@
     caption: Grocery run.
     credit: NILTC Facebook post  # Archive uploader: Kerry
     width: 1302
+    height: 1600
+  - path: assets/images/shows/2026-04-wheaton/photos/barn_raising.webp
+    alt: Minifigures work around a red LEGO barn with an exposed tan roof frame.
+    caption: Barn raising.
+    credit: NILTC Facebook post
+    width: 1200
     height: 1600
 2026-01-morton_arboretum:
   title: Morton Arboretum
@@ -821,6 +833,36 @@
     credit: NILTC archive
     width: 1251
     height: 1600
+  - path: assets/images/shows/2026-04-brick_days/photos/rear_window_diorama.webp
+    alt: An open-backed LEGO apartment with a checkerboard floor faces a tan building in a Rear Window diorama.
+    caption: Rear Window diorama.
+    credit: NILTC Facebook post
+    width: 1198
+    height: 1320
+  - path: assets/images/shows/2026-04-brick_days/photos/battle_by_the_river.webp
+    alt: Rows of LEGO figures, some on horseback and others in the water, crowd the banks of a blue river.
+    caption: Battle by the river.
+    credit: NILTC Facebook post
+    width: 900
+    height: 1080
+  - path: assets/images/shows/2026-04-brick_days/photos/cab_forward_locomotive.webp
+    alt: A black LEGO Cab Forward AC-12 locomotive sits on display tracks beside its nomination placard.
+    caption: Cab Forward AC-12 locomotive.
+    credit: NILTC Facebook post
+    width: 1046
+    height: 1261
+  - path: assets/images/shows/2026-04-brick_days/photos/science_lab_drop_building.webp
+    alt: A gray LEGO science module with yellow panels and bins sits above a purple display surface.
+    caption: Science lab module.
+    credit: NILTC Facebook post
+    width: 1079
+    height: 1191
+  - path: assets/images/shows/2026-04-brick_days/photos/blacklight_train.webp
+    alt: A bright green model train blurs past a ribbed tunnel beneath blue and violet lights, with spacecraft overhead.
+    caption: Train under blacklight.
+    credit: NILTC Facebook post
+    width: 1320
+    height: 938
 
 2025-03-st_charles:
   title: St. Charles Public Library
@@ -916,6 +958,48 @@
     credit: NILTC archive  # Archive uploader: Scooty-Puff Jr.
     width: 1600
     height: 900
+  - path: assets/images/shows/2026-03-aurora/photos/snowy_watermill.webp
+    alt: A gray LEGO watermill with a red wheel sits beside dark water and snow-covered trees.
+    caption: Snowy watermill.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars.webp
+    alt: Minifigures with doughnuts and coffee stand behind two white model police cars with red and blue lights.
+    caption: Doughnuts and police cars.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2026-03-aurora/photos/candles_and_a_cake.webp
+    alt: A white-hatted minifigure stands behind rows of candles while an armored figure holds a cake.
+    caption: Candles and a cake.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements.webp
+    alt: A red LEGO dragon stands above knights and shields on the walls of a gray castle.
+    caption: Dragon on the battlements.
+    credit: NILTC Facebook post
+    width: 1385
+    height: 1395
+  - path: assets/images/shows/2026-03-aurora/photos/window_side_tower.webp
+    alt: A tall gray LEGO tower rises over a crowd of minifigures beside the library windows.
+    caption: Tower beside the windows.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2026-03-aurora/photos/mario_and_peach.webp
+    alt: LEGO Mario and Princess Peach stand on a red carpet in a gray stone room with arched alcoves and a patterned floor.
+    caption: Mario and Princess Peach.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1440
+  - path: assets/images/shows/2026-03-aurora/photos/sports_car_lineup.webp
+    alt: Colorful LEGO sports cars stand in two rows along a gray tiled lane.
+    caption: Sports car lineup.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1440
 
 2011-03-geneva:
   title: Geneva Public Library - James Street
@@ -6399,3 +6483,66 @@
     credit: NILTC Instagram post
     width: 1282
     height: 887
+2026-06-brickworld:
+  images:
+  - path: assets/images/shows/2026-06-brickworld/photos/freight_yard.webp
+    alt: Wabash, Yuengling, and Miller freight cars stand on parallel LEGO tracks in front of blue locomotives.
+    caption: Freight yard.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 820
+    gallery: true
+  - path: assets/images/shows/2026-06-brickworld/photos/white_pavilion.webp
+    alt: A curved white LEGO pavilion with a blue dome surrounds a courtyard full of minifigures and a round blue pool.
+    caption: Pavilion and courtyard.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1080
+  - path: assets/images/shows/2026-06-brickworld/photos/perch_club.webp
+    alt: A white LEGO storefront marked The Perch Club has striped walls and minifigures gathered on the sidewalk.
+    caption: The Perch Club.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1080
+  - path: assets/images/shows/2026-06-brickworld/photos/bridge_and_waterfront.webp
+    alt: A pink car travels above the arches of a tan LEGO bridge, with blue water and a dolphin below.
+    caption: Bridge and waterfront.
+    credit: NILTC Facebook post
+    width: 1080
+    height: 1440
+  - path: assets/images/shows/2026-06-brickworld/photos/blue_and_white_hotel.webp
+    alt: A blue-and-white LEGO hotel with a tall red sign straddles a roadway where cars and minifigures pass.
+    caption: Blue-and-white hotel.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1080
+  - path: assets/images/shows/2026-06-brickworld/photos/winged_gryphon.webp
+    alt: A white and gold LEGO gryphon spreads its wings in front of an aqua-colored tower.
+    caption: Winged gryphon.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1080
+  - path: assets/images/shows/2026-06-brickworld/photos/blossoms_beside_the_house.webp
+    alt: A pink flowering tree stands next to a blue timber-framed house with a dark tiled roof and a small garden.
+    caption: Blossoms beside the house.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1080
+  - path: assets/images/shows/2026-06-brickworld/photos/wooden_watchtower.webp
+    alt: Ladders and platforms climb a tall brown LEGO watchtower above a rocky landscape.
+    caption: Wooden watchtower.
+    credit: NILTC Facebook post
+    width: 1080
+    height: 1440
+  - path: assets/images/shows/2026-06-brickworld/photos/blue_angels_aircraft.webp
+    alt: A blue and yellow LEGO Blue Angels jet sits on a model airfield in front of black and gray aircraft.
+    caption: Blue Angels jet.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 952
+  - path: assets/images/shows/2026-06-brickworld/photos/carvana_tower.webp
+    alt: A tall black LEGO Carvana tower rises above small cars and a red pickup truck.
+    caption: Carvana tower.
+    credit: NILTC Facebook post
+    width: 720
+    height: 1440
