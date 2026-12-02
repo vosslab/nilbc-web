@@ -4538,6 +4538,13 @@
     width: 890
     height: 668
 2006-09-southland_model_train:
+  flyer:
+    path: assets/images/shows/2006-09-southland_model_train/photos/southland_show_postcard.webp
+    alt: Southland Model Railroad Show admission postcard with a steam locomotive illustration and a discount offer.
+    width: 1014
+    height: 782
+    caption: Admission postcard for the fourth annual show, presented by the Harold L. Richards High School Music Department.
+    credit: Kenn's Brickshelf archive
   title: Southland Model Train Show
   source_url: https://www.brickshelf.com/cgi-bin/gallery.php?f=208300
   images:
@@ -4868,6 +4875,13 @@
     width: 800
     height: 600
 2007-04-geneva_history_center:
+  flyer:
+    path: assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_flyer.webp
+    alt: Geneva History Center flyer with black-and-white photos of brick-built scenes.
+    width: 621
+    height: 850
+    caption: Flyer for the Geneva History Center fundraiser, April 21-22, 2007.
+    credit: Kenn's Brickshelf archive
   title: Geneva History Center
   source_url: https://www.brickshelf.com/cgi-bin/gallery.php?f=249356
   images:

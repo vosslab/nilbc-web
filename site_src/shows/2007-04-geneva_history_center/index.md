@@ -16,9 +16,9 @@ Geneva, IL
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp" alt="A tall black skyscraper and a red-roofed building stand inside a curve of track." width="720" height="540" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_flyer.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_flyer.webp" alt="Geneva History Center flyer with black-and-white photos of brick-built scenes." width="621" height="850" fetchpriority="high"></a>
+<figcaption>Flyer for the Geneva History Center fundraiser, April 21-22, 2007. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -80,6 +80,10 @@ the Fabyan Windmill into his Star Wars layout.
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp" alt="A tall black skyscraper and a red-roofed building stand inside a curve of track." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance.webp" alt="The brick-built Jurassic Park gate stands amid dense greenery and curving track." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>

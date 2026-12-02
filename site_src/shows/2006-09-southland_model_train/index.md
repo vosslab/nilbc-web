@@ -16,9 +16,9 @@ breadcrumb_parent: shows/index.md
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/city_above_rail_bridge.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/city_above_rail_bridge.webp" alt="A brick-built city stands above a rocky railway bridge and blue water." width="720" height="540" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/southland_show_postcard.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/southland_show_postcard.webp" alt="Southland Model Railroad Show admission postcard with a steam locomotive illustration and a discount offer." width="1014" height="782" fetchpriority="high"></a>
+<figcaption>Admission postcard for the fourth annual show, presented by the Harold L. Richards High School Music Department. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -124,6 +124,10 @@ Matt DeLanoy included his Mos Pepa layout in the club display for the first time
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/city_above_rail_bridge.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/city_above_rail_bridge.webp" alt="A brick-built city stands above a rocky railway bridge and blue water." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-09-southland_model_train/photos/texaco_tank_car.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/texaco_tank_car.webp" alt="A white Texaco tank car sits behind a black railway tanker." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>

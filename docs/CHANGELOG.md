@@ -21,7 +21,7 @@
 
 ### Behavior or Interface Changes
 
-- Feature eight dated Cantigny LEGO Train Show flyers on their original show pages.
+- Feature eight Cantigny flyers and the 2006 Southland and 2007 Geneva History Center flyers.
 - Exclude verified 2025 and later promotional graphics from the private photo collection.
 - Remove venue exterior photos and their credits from the nine show pages that have club photos.
 - Shorten public photo source credits across the site. Remove repeated show names and dates
@@ -59,16 +59,16 @@
 
 ### Developer Tests and Notes
 
-- Compact private checkpoint trees, consolidate duplicate images and frames, and trace converted
-  working previews to their source inputs when receipts are available.
-- Group local archives by source and sort the still images by account, year, and show. Keep
-  unmatched images in monthly review folders and index metadata and exact duplicates.
-- Organize private image inventories, reconnect 243 hosted photos to verified originals, and draft
-  a plan for recovering show photos from a member's personal archive.
+- Verify packed checkpoints and retain provenance, duplicate records, and selected frames.
+  Separate print flyers from social promotions in the mostly-white review, retaining metadata.
+- Sort archive photos by source, account, year, and show, with monthly folders for unmatched
+  photos. Flatten social downloads and file Brickshelf recovery records with the source.
+- Reconnect 243 hosted photos to verified originals. Recover nine complete Cantigny 2015 photos
+  and one usable crop from Jim Pirzyk's archived album. Record leads for the remaining shows.
 - Review Matt De Lanoy's Flickr album and identify candidate photos for eight empty galleries.
 - Add a private Flickr downloader that reads a local album list and sorts photos and JSON metadata
   by album, capture year, and month.
-- Add a private year-by-show photo index and record exact duplicates and recovered source paths.
+- Add a private photo index with one file per show year and record recovered source paths.
 - Document private member-photo leads, including the Flickr group roster and photo pool, and the
   separate reuse rules for press and hobby publications.
 - Record the show photo requirements in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) and the
