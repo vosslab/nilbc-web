@@ -16,6 +16,18 @@ Council Bluffs, IA
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/railway_curve_and_cornfield.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/railway_curve_and_cornfield.webp" alt="Railway tracks curve between a red-roofed building and long rows of yellow crops." width="960" height="772" fetchpriority="high"></a>
+<figcaption>Railway curve and cornfield.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -68,10 +80,48 @@ Council Bluffs, IA
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/red_dragon_in_a_field.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/red_dragon_in_a_field.webp" alt="A red brick-built dragon stands on a green field beside the railway." width="732" height="960" loading="lazy"></a>
+<figcaption>Red brick-built dragon.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/red_locomotive_by_the_campers.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/red_locomotive_by_the_campers.webp" alt="A red and black locomotive passes a row of camper trailers and trees." width="960" height="656" loading="lazy"></a>
+<figcaption>Locomotive by the campers.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/yard_tracks_with_rolling_stock.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/yard_tracks_with_rolling_stock.webp" alt="Red, blue, orange, and white rolling stock fill a fan of parallel yard tracks." width="960" height="588" loading="lazy"></a>
+<figcaption>Rolling stock in the yard.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/trackside_town_and_flowers.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/trackside_town_and_flowers.webp" alt="A red roof, yellow flowers, and model vehicles fill a garden corner beside the track." width="960" height="632" loading="lazy"></a>
+<figcaption>Town and flowers beside the tracks.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/church_and_city_block.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/church_and_city_block.webp" alt="A white church and red civic building stand behind a row of dark rooftops." width="960" height="732" loading="lazy"></a>
+<figcaption>Church and city block.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/dark_skyscraper.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/dark_skyscraper.webp" alt="A tall black brick-built skyscraper rises toward an exhibition hall ceiling." width="900" height="1600" loading="lazy"></a>
+<figcaption>Dark brick-built skyscraper.</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brick Days event listing](https://www.lolugclub.org/events/list/?tribe-bar-date=2018-08-01)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204204224/https://www.pirzyk.org/zenphoto/index.php?album=lego/nebraska-brick-days-2019)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC Facebook post.
+
+<!-- END GENERATED: show-photo-credit -->

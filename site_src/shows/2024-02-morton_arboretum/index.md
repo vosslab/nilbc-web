@@ -85,6 +85,10 @@ Andrew, Derek, Jim, Kevin, Mark, Matt, Michael, Neil, Roger, Scott H., Steve.
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/pond_musicians.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/pond_musicians.webp" alt="Three minifigure musicians play lutes and a flute beside a model pond." width="1028" height="1286" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-02-morton_arboretum/photos/snowy_watermill_and_stream.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/snowy_watermill_and_stream.webp" alt="Snow-covered trees surround a brick-built watermill beside a dark stream and railway." width="864" height="1042" loading="lazy"></a>
+<figcaption>Snowy watermill and stream. Credit: NILTC Instagram post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -107,6 +107,14 @@ Geneva, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494809.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494809.webp" alt="A green and red locomotive passing a crowded city block." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/city_at_rail_curve.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/city_at_rail_curve.webp" alt="A curve in the tracks wraps around colorful model buildings and a busy intersection." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The tracks enter a bend at the city display.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/planted_city_rooftop.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/planted_city_rooftop.webp" alt="Plants and minifigures line the rooftop of a red brick-built city building." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A planted rooftop.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

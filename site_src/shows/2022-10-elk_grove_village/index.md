@@ -57,6 +57,14 @@ Elk Grove Village
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-10-elk_grove_village/photos/pumpkin_patch.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/pumpkin_patch.webp" alt="A pumpkin patch and garden beside a red barn and model railway." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-10-elk_grove_village/photos/brick_house_with_porch.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/brick_house_with_porch.webp" alt="A brown brick-built house has a dark roof, a white porch, and low hedges." width="1600" height="1200" loading="lazy"></a>
+<figcaption>House with a porch.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-10-elk_grove_village/photos/riverlands_brewing_facade.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/riverlands_brewing_facade.webp" alt="A model brick building has a Riverlands Brewing Company sign, tall windows, and a white lamp outside." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Riverlands Brewing Company facade.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
@@ -72,22 +80,3 @@ Elk Grove Village
 NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->
-
-## Venue photo
-
-<!-- BEGIN GENERATED: venue-photo -->
-
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/elk_grove_village_public_library.webp"><img src="../../assets/images/venues/elk_grove_village_public_library.webp" alt="The entrance of Elk Grove Village Public Library in Elk Grove Village, Illinois." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Elk Grove Village Public Library, 2026.</figcaption>
-</figure>
-
-<!-- END GENERATED: venue-photo -->
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Elk_Grove_Village_Public_Library_entrance_(Illinois,_US).jpg">Elk Grove Village Public Library entrance</a> by CityLimitsJunction. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

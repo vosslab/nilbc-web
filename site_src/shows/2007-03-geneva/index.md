@@ -118,6 +118,14 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_239541_2372556.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_239541_2372556.webp" alt="An overhead view of a city intersection with white-armored minifigures." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-geneva/photos/northern_illinois_train_at_station.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/northern_illinois_train_at_station.webp" alt="A dark green railway car passes the covered platform of a brick-built station." width="720" height="540" loading="lazy"></a>
+<figcaption>A train at the station platform. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-geneva/photos/blue_truck_at_loading_dock.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/blue_truck_at_loading_dock.webp" alt="A blue truck and minifigures are parked beside a gray model loading dock." width="800" height="600" loading="lazy"></a>
+<figcaption>A delivery at the loading dock. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

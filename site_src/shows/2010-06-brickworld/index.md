@@ -112,6 +112,14 @@ Westin North Shore Hotel, Wheeling, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_436439_4543060.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_436439_4543060.webp" alt="A view at street level between brick-built storefronts." width="1067" height="1600" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/club_banner_above_city.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/club_banner_above_city.webp" alt="A club banner hangs above a wide view of the brick-built city and railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The city display beneath the club banner.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/city_view_through_portal.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/city_view_through_portal.webp" alt="A dark brick-built arch frames a red building and minifigures on a city street." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A view through an arch into the city.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

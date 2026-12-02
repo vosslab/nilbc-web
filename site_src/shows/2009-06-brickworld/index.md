@@ -104,6 +104,14 @@ Westin North Shore Hotel, Wheeling, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194483.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194483.webp" alt="A city layout with aircraft on the roofs." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/green_train_under_overpass.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/green_train_under_overpass.webp" alt="Green model locomotives sit below an elevated railway and beside a gray road." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Green locomotives below the elevated track.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/blue_canal_through_city.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/blue_canal_through_city.webp" alt="City streets and railway tracks border a blue model canal beside a red-and-gray arch." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A canal through the brick-built city.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

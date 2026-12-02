@@ -119,6 +119,14 @@ La Grange, IL
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694099.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694099.webp" alt="A red passenger trolley on the display railway." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/pizzeria_and_delivery_vans.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/pizzeria_and_delivery_vans.webp" alt="Two model vehicles stand in front of a white pizzeria with a red roof and awning." width="890" height="668" loading="lazy"></a>
+<figcaption>A street scene outside the pizzeria. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/yellow_track_speeder.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/yellow_track_speeder.webp" alt="A small yellow railway speeder stands on track beside minifigures and a brown shed." width="890" height="668" loading="lazy"></a>
+<figcaption>A speeder by the track shed. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

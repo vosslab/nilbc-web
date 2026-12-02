@@ -105,6 +105,14 @@ Harold L. Richards High School, 10601 S Central Avenue, Oak Lawn, IL, 60453
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202804.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202804.webp" alt="A white tractor-trailer outside a brick-built garage." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/blue_roofed_roadside_restaurant.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/blue_roofed_roadside_restaurant.webp" alt="A blue-roofed model restaurant stands beside a street and the railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A roadside restaurant.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/figures_below_elevated_track.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/figures_below_elevated_track.webp" alt="A gray brick-built creature stands among minifigures in a green grove beneath the elevated rail line." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A scene in the woods beneath the railway.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

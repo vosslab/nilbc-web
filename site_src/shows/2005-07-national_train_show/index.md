@@ -60,6 +60,14 @@ Cinergy Center
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292841.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292841.webp" alt="A yellow Union Pacific train on the display tracks." width="974" height="323" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/honeydukes_sweets_shop.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/honeydukes_sweets_shop.webp" alt="Minifigures pass a brick-built sweets shop decorated with red and white spirals." width="890" height="668" loading="lazy"></a>
+<figcaption>Honeydukes sweets shop.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/hogwarts_great_hall.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/hogwarts_great_hall.webp" alt="Rows of minifigures fill a model Hogwarts hall with tall windows and suspended candles." width="890" height="668" loading="lazy"></a>
+<figcaption>Inside the Hogwarts Great Hall.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

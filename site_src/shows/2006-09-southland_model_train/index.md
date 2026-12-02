@@ -160,6 +160,14 @@ Matt DeLanoy included his Mos Pepa layout in the club display for the first time
 <a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053930.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053930.webp" alt="A brick-built pizza shop beside a street crossing and the railway." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/city_billboard.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/city_billboard.webp" alt="A bright billboard stands on a red brick-built city building beside a tower." width="890" height="668" loading="lazy"></a>
+<figcaption>A rooftop billboard. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/cantina_cutaway.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/cantina_cutaway.webp" alt="White-armored figures and other minifigures crowd a tan model cantina." width="890" height="668" loading="lazy"></a>
+<figcaption>Inside the cantina. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

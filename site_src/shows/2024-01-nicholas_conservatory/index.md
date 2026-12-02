@@ -99,22 +99,3 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->
-
-## Venue photo
-
-<!-- BEGIN GENERATED: venue-photo -->
-
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/nicholas_conservatory_gardens.webp"><img src="../../assets/images/venues/nicholas_conservatory_gardens.webp" alt="Nicholas Conservatory across Sinnissippi Lagoon in Rockford, Illinois." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Nicholas Conservatory &amp; Gardens, 2013.</figcaption>
-</figure>
-
-<!-- END GENERATED: venue-photo -->
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Nicholas_Conservatory.jpg">Nicholas Conservatory</a> by Alexbaumgarner. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

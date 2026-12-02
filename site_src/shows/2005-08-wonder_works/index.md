@@ -117,6 +117,14 @@ Wonder Works Children's Museum, 6445 W. North Ave., Oak Park, IL
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/brickshelf_159479_1542523.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/brickshelf_159479_1542523.webp" alt="A tabletop collection of small brick-built characters." width="800" height="600" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_potions_lesson.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_potions_lesson.webp" alt="A teacher minifigure stands by a chalkboard in a room with shelves of colorful bottles." width="890" height="668" loading="lazy"></a>
+<figcaption>A potions lesson at Hogwarts. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_railway_overview.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_railway_overview.webp" alt="Railway tracks curve around green grounds below a brick-built Hogwarts." width="890" height="668" loading="lazy"></a>
+<figcaption>The railway around Hogwarts. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

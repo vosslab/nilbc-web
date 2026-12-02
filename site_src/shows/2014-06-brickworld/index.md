@@ -76,6 +76,14 @@ Schaumburg, IL, 60173
 <figure class="show-photo">
 <a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111355.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111355.webp" alt="A silver and yellow locomotive beside a red building with a green roof." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/passenger_train_by_shops.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/passenger_train_by_shops.webp" alt="A red-and-silver locomotive passes a row of colorful model stores and delivery trucks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A train passes the storefronts.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/row_of_tall_storefronts.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/row_of_tall_storefronts.webp" alt="Model trucks and cars pass tall brick-built storefronts with detailed facades." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Tall storefronts on the city display.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

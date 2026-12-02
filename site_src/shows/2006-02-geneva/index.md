@@ -114,6 +114,14 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2006-02-geneva/photos/brickshelf_166972_1616086.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/brickshelf_166972_1616086.webp" alt="A white building with blue stripes and a yellow vehicle outside." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-02-geneva/photos/red_barn_and_paddock.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/red_barn_and_paddock.webp" alt="A red brick-built barn with a black roof stands beside a white paddock fence." width="890" height="668" loading="lazy"></a>
+<figcaption>A red barn on the display. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-02-geneva/photos/underwater_rock_garden.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/underwater_rock_garden.webp" alt="A gray fish model swims among bright plants on a brick-built seabed." width="1600" height="899" loading="lazy"></a>
+<figcaption>An underwater scene in bricks. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

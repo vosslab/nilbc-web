@@ -86,6 +86,14 @@ Kerry (Hotel and Beach), Mark (Dala), Rob, Roger (Space), Stash (Hotel and Beach
 <a href="../../assets/images/shows/2024-03-brick_days/photos/farm_and_crops.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/farm_and_crops.webp" alt="A red barn and a farmhouse stand beside fenced rows of white crops on a model farm." width="1282" height="887" loading="lazy"></a>
 <figcaption>Convention floor. Credit: NILTC Instagram post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/earth_above_moon.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/earth_above_moon.webp" alt="A blue and white globe rises above a grayscale lunar landscape in a framed brick mosaic." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Earth above the Moon. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/colorful_space_mosaic.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/colorful_space_mosaic.webp" alt="An upright brick mosaic shows planets and bands of color over bright orange terrain." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Colorful space mosaic. Credit: NILTC Facebook post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

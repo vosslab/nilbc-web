@@ -120,6 +120,14 @@ La Grange, IL
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398497.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398497.webp" alt="A row of silver tank cars beside a display of brick-built vehicles." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_on_curves.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_on_curves.webp" alt="Model locomotives and freight cars occupy curved tracks and sidings in a rail yard." width="720" height="540" loading="lazy"></a>
+<figcaption>Curves and sidings at the yard. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard.webp" alt="A green brick-built house stands behind rows of white figures in its yard." width="800" height="600" loading="lazy"></a>
+<figcaption>The haunted house. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

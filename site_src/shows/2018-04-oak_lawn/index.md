@@ -85,6 +85,42 @@ Oak Lawn
 <a href="../../assets/images/shows/2018-04-oak_lawn/photos/church_and_woods.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/church_and_woods.webp" alt="A white brick-built church stands beside a dense grove of miniature green trees and a road full of cars." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Church beside the woods.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/dark_tower_above_the_city.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/dark_tower_above_the_city.webp" alt="A dark skyscraper rises behind a city block with red and yellow buildings." width="1066" height="1600" loading="lazy"></a>
+<figcaption>Dark tower above the city.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/shops_and_parking_lot.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/shops_and_parking_lot.webp" alt="Cars fill a striped parking lot in front of a row of brick-built shops." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Shops and parking lot.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard.webp" alt="A red-roofed courtyard opens onto a sandy street beside railway tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Desert town courtyard.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/freight_yard_and_factory.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/freight_yard_and_factory.webp" alt="Passenger and freight trains line parallel tracks beside a gray and orange factory." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Rail yard and factory.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/concert_crowd.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/concert_crowd.webp" alt="Rows of minifigures fill a brick-built concert hall with a curved stage." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Minifigure concert crowd.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/gray_corner_building.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/gray_corner_building.webp" alt="A white and gray corner building overlooks a busy road crossing beside two tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Corner building at the crossing.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/civic_building_and_tracks.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/civic_building_and_tracks.webp" alt="A red civic building with white columns faces twin railway tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Civic building beside the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/stage_inside_the_rail_curve.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/stage_inside_the_rail_curve.webp" alt="Minifigures gather at an outdoor stage inside a sweeping double-track curve." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Outdoor stage inside the curve.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/city_square.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/city_square.webp" alt="Trucks and minifigures line a central plaza beside multistory city buildings." width="1600" height="1066" loading="lazy"></a>
+<figcaption>City square.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

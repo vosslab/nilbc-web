@@ -78,6 +78,14 @@ Schaumburg, IL, 60173
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-06-brickworld/photos/railcar_and_tree.webp"><img src="../../assets/images/shows/2022-06-brickworld/photos/railcar_and_tree.webp" alt="A red railcar rounding a curve beside a large brick-built tree and a blue building." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-06-brickworld/photos/flower_fountain.webp"><img src="../../assets/images/shows/2022-06-brickworld/photos/flower_fountain.webp" alt="Pink flowers surround a gray fountain where minifigures gather." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Fountain with pink flowers.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-06-brickworld/photos/pirate_diorama.webp"><img src="../../assets/images/shows/2022-06-brickworld/photos/pirate_diorama.webp" alt="A small pirate diorama with a rocky fort sits inside a tan frame labeled Pirate One." width="1391" height="1600" loading="lazy"></a>
+<figcaption>Pirate One diorama.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
@@ -93,22 +101,3 @@ Schaumburg, IL, 60173
 NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->
-
-## Venue photo
-
-<!-- BEGIN GENERATED: venue-photo -->
-
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
-</figure>
-
-<!-- END GENERATED: venue-photo -->
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Schaumburg_Renaissance_Hotel_and_Convention_Center_(2388813462).jpg">Schaumburg Renaissance Hotel and Convention Center</a> by Tony Webster. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

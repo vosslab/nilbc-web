@@ -63,6 +63,14 @@ Cityscapes and running trains filled the display.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-03-streamwood/photos/steam_locomotive_2804.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/steam_locomotive_2804.webp" alt="Black steam locomotive 2804 and its Chicago and North Western tender on model railroad tracks." width="1600" height="833" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/green_and_red_cabooses.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/green_and_red_cabooses.webp" alt="Green and red cabooses sit on parallel tracks with freight cars behind them." width="1600" height="1044" loading="lazy"></a>
+<figcaption>Cabooses in the yard.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-03-streamwood/photos/dairy_queen_characters.webp"><img src="../../assets/images/shows/2022-03-streamwood/photos/dairy_queen_characters.webp" alt="A cluster of red costumed minifigures stands beside a brick-built Dairy Queen sign." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Dairy Queen characters.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

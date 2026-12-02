@@ -68,6 +68,14 @@ The track layout used dual loops.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-12-cantigny/photos/city_street_ramp.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/city_street_ramp.webp" alt="Cars on two levels of a city street, including an orange car on a steep ramp." width="960" height="720" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/airplane_by_hangar.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/airplane_by_hangar.webp" alt="A small white plane with red markings sits by a dark-roofed hangar." width="1600" height="956" loading="lazy"></a>
+<figcaption>Airplane by the hangar.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/illuminated_winter_house.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/illuminated_winter_house.webp" alt="A snow-covered house has glowing windows and a roof lit with warm white lights." width="960" height="720" loading="lazy"></a>
+<figcaption>Illuminated winter house.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

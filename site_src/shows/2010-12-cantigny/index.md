@@ -71,6 +71,14 @@ This was the club's ninth annual holiday show at Cantigny.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792925.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792925.webp" alt="A white brick-built scene within a curve of tracks." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom.webp" alt="A model bedroom with blue walls contains a desk, shelves, and a green brick-built tree." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A cutaway model bedroom.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/rocky_railway_module.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/rocky_railway_module.webp" alt="Track curves beside a rocky gorge and stone-colored buildings." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A rocky gorge inside the railway loop.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

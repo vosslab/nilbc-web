@@ -109,6 +109,14 @@ The dates come from photographs taken at the display on both days.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490455.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490455.webp" alt="Yellow construction equipment in a sandy work site." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/millennium_falcon_detail.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/millennium_falcon_detail.webp" alt="The round gray hull of a brick-built Millennium Falcon fills most of the frame." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The Millennium Falcon.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/oil_pumps_above_retaining_wall.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/oil_pumps_above_retaining_wall.webp" alt="Model oil pumps stand on a raised embankment beside an Octan building and railway tracks." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Oil pumps above the tracks.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

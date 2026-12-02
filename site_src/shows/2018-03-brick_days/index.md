@@ -16,6 +16,18 @@ Council Bluffs, IA
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape.webp" alt="Parallel tracks run past a green field and toward a dark model tower in a hall." width="800" height="600" fetchpriority="high"></a>
+<figcaption>Tracks through the exhibit.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,9 +79,55 @@ Council Bluffs, IA
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/dragons_beside_the_railway.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/dragons_beside_the_railway.webp" alt="Red and gray brick-built dragons stand in a green trackside landscape." width="640" height="480" loading="lazy"></a>
+<figcaption>Dragons beside the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/yard_view_from_the_curve.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/yard_view_from_the_curve.webp" alt="Long rows of freight and passenger cars line a sweeping curve in the rail yard." width="640" height="480" loading="lazy"></a>
+<figcaption>Railway yard from the curve.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/large_gray_tank.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/large_gray_tank.webp" alt="A large gray tank model stands next to parallel railway tracks and smaller military models." width="800" height="600" loading="lazy"></a>
+<figcaption>Gray tank model.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/black_locomotive_on_the_yard_track.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/black_locomotive_on_the_yard_track.webp" alt="A black locomotive and red rail cars sit beside a white freight car on parallel tracks." width="800" height="600" loading="lazy"></a>
+<figcaption>Black locomotive on the yard track.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/silver_passenger_cars.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/silver_passenger_cars.webp" alt="A silver passenger train rests beside a black and red locomotive and several freight cars." width="640" height="480" loading="lazy"></a>
+<figcaption>Silver passenger cars.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/town_square_and_crossing.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/town_square_and_crossing.webp" alt="Vehicles approach a road crossing next to a crowded town square." width="800" height="600" loading="lazy"></a>
+<figcaption>Town square and rail crossing.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/train_passing_the_city_block.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/train_passing_the_city_block.webp" alt="An orange and brown train passes a row of brick-built shops." width="800" height="600" loading="lazy"></a>
+<figcaption>Train passing the city block.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/dark_tower_and_streets.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/dark_tower_and_streets.webp" alt="A dark tower overlooks shops, streets, and parallel railway tracks." width="800" height="600" loading="lazy"></a>
+<figcaption>Dark tower beside the railway.</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brick Days newsletter](https://www.lolugclub.org/wp-content/uploads/2018/01/Nebraska-Brick-Days-Newsletter.pdf)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC Facebook post.
+
+<!-- END GENERATED: show-photo-credit -->

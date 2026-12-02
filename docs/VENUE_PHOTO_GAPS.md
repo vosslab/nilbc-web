@@ -68,9 +68,8 @@ the established grant and neutral uploader attribution, not by invented photogra
 
 ## Downers Grove gallery
 
-The [November 14-15, 2026 show](../site_src/shows/2026-11-downers_grove/index.md) now has a lead
-and gallery of five photographs from the club archive. The September 2023 occurrence still
-needs its own photo.
+The November 2026 show has twelve photographs from the club archive. The September 2023
+occurrence still needs its own photo. [November 14-15, 2026 show](../site_src/shows/2026-11-downers_grove/index.md).
 
 ## Upcoming venue leads
 

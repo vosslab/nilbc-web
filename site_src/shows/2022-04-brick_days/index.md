@@ -59,6 +59,14 @@ Council Bluffs, IA
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-04-brick_days/photos/pasture_horse.webp"><img src="../../assets/images/shows/2022-04-brick_days/photos/pasture_horse.webp" alt="A white horse beside a blue flower bed, with cows in the fenced pasture behind it." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-04-brick_days/photos/yellow_construction_vehicles.webp"><img src="../../assets/images/shows/2022-04-brick_days/photos/yellow_construction_vehicles.webp" alt="Yellow treaded construction vehicles line up on a brown work site." width="1600" height="1102" loading="lazy"></a>
+<figcaption>Construction vehicles.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-04-brick_days/photos/refrigerator_car.webp"><img src="../../assets/images/shows/2022-04-brick_days/photos/refrigerator_car.webp" alt="A tan Pennsylvania Railroad refrigerator car carries a Yuengling advertising design." width="1600" height="866" loading="lazy"></a>
+<figcaption>Pennsylvania Railroad refrigerator car.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

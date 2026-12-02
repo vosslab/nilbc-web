@@ -59,6 +59,14 @@ This was the club's first show at Addison Public Library, according to Kevin K.'
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207108.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207108.webp" alt="Elevated rails stretch above a street lined with buildings." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/glass_roof_greenhouse.webp"><img src="../../assets/images/shows/2009-11-addison/photos/glass_roof_greenhouse.webp" alt="A transparent brick-built greenhouse stands amid flowers beside the tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A greenhouse alongside the tracks.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brick_railway_depot.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brick_railway_depot.webp" alt="A red and tan model depot has a long platform where minifigures wait." width="1600" height="1067" loading="lazy"></a>
+<figcaption>At the railway depot.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

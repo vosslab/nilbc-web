@@ -106,6 +106,14 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 <a href="../../assets/images/shows/2025-06-brickworld/photos/snowy_train_curve.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/snowy_train_curve.webp" alt="Orange locomotives round a snowy LEGO railway curve through evergreen trees, below the club banner." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider.webp" alt="A green-faced minifigure with a sword rides a large black spider in a brick-built forest." width="1440" height="1089" loading="lazy"></a>
+<figcaption>Spider-riding swordsman. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-06-brickworld/photos/fish_at_the_market_stall.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/fish_at_the_market_stall.webp" alt="A large gray model fish sits on a counter beside a minifigure under a red tiled roof." width="1440" height="1085" loading="lazy"></a>
+<figcaption>Fish at a market stall. Credit: NILTC Facebook post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

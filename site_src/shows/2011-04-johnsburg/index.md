@@ -110,6 +110,14 @@ The Brickshelf album credits 2 club members, Chris Rozek and Kevin Koehler, with
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986411.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986411.webp" alt="An open room with minifigures between blue and white walls." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/two_santa_fe_locomotives.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/two_santa_fe_locomotives.webp" alt="Two red-and-silver locomotives lead passenger cars past another train." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Santa Fe locomotives.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard.webp" alt="Trees and pink flower beds run down the middle of a broad brick-built boulevard." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A planted median on the city boulevard.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

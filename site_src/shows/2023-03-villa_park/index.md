@@ -67,6 +67,14 @@ Villa Park
 <a href="../../assets/images/shows/2023-03-villa_park/photos/watchtower_table.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/watchtower_table.webp" alt="Justice League minifigures gather around a curved table with pizza in the Watchtower." width="1600" height="1245" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/food_stalls_with_striped_awnings.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/food_stalls_with_striped_awnings.webp" alt="Four bright striped awnings with food and drink models top a row of booths where minifigures gather." width="1600" height="1281" loading="lazy"></a>
+<figcaption>Food stalls with striped awnings. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/brick_built_hot_tub.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/brick_built_hot_tub.webp" alt="Minifigures gather around a brick-built hot tub with translucent blue water." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Brick-built hot tub. Credit: NILTC Facebook post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

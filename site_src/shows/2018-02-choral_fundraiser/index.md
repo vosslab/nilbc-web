@@ -88,6 +88,42 @@ The Chicago Choral Artists fundraiser took place in the Grace Lutheran School gy
 <a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/freight_and_passenger_stock.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/freight_and_passenger_stock.webp" alt="Green and silver model trains share a rail yard with a flatcar carrying gray vehicles." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Freight and passenger stock.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/downtown_diner.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/downtown_diner.webp" alt="A curved white diner stands on a brick-built downtown corner." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Downtown diner.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/two_houses_on_main_street.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/two_houses_on_main_street.webp" alt="A brown house and a gray house face a street with a white and red van." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Houses along Main Street.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/storefront_at_the_rail_crossing.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/storefront_at_the_rail_crossing.webp" alt="A pale corner building and street traffic sit beside parallel railway tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Storefront at the rail crossing.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/starfighter_on_the_grass.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/starfighter_on_the_grass.webp" alt="A gray starfighter with a lime-green cockpit rests on a green baseplate." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Brick-built starfighter.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/green_tower_pair.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/green_tower_pair.webp" alt="Two detailed green towers rise above a city roadway." width="1066" height="1600" loading="lazy"></a>
+<figcaption>Green tower pair.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/desert_town_railway.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/desert_town_railway.webp" alt="A sandy town and a low-walled courtyard sit inside a curving railway." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Desert town and railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/red_brick_civic_building.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/red_brick_civic_building.webp" alt="A red brick-built civic building has white columns and a pediment." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Red brick civic building.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/main_street_shopfronts.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/main_street_shopfronts.webp" alt="Bright brick-built shopfronts line a street behind parallel railway tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Main Street shopfronts.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/red_kayak.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/red_kayak.webp" alt="A minifigure paddles a red kayak through a brick-built stream." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Red kayak.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

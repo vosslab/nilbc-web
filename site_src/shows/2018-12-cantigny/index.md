@@ -52,6 +52,42 @@ Saturday evening.
 <a href="../../assets/images/shows/2018-12-cantigny/photos/guitars_beside_the_tracks.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/guitars_beside_the_tracks.webp" alt="Tall brick-built guitars stand in front of a long section of railway and town scenery along the hall windows." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Guitars beside the tracks.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/towers_at_the_exhibit_corner.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/towers_at_the_exhibit_corner.webp" alt="Tan and green skyscrapers rise above a corner of the display near tall windows." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Towers at the exhibit corner.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/blue_roof_inside_the_curve.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/blue_roof_inside_the_curve.webp" alt="A low building with a bright blue roof stands inside a double-track curve." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Blue roof inside a railway curve.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/ship_under_the_rail_bridge.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/ship_under_the_rail_bridge.webp" alt="A brown sailing ship rests on a blue base beneath a green bridge." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Ship beneath the rail bridge.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/skyline_by_the_windows.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/skyline_by_the_windows.webp" alt="A model skyline stands against a wall of tall windows beneath timber ceiling beams." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Skyline by the windows.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/angled_station_and_crossing.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/angled_station_and_crossing.webp" alt="A small red brick station sits between a road crossing and curving railway tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Station at the curve.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/white_train_rounds_the_curve.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/white_train_rounds_the_curve.webp" alt="A long white passenger train passes low tan shops and the exhibition room windows." width="1600" height="1066" loading="lazy"></a>
+<figcaption>White train rounding the curve.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/snowy_evergreen_woods.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/snowy_evergreen_woods.webp" alt="Minifigures and tiny evergreens dot a white landscape beside the track." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Snowy evergreen woods.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/glowing_christmas_tree.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/glowing_christmas_tree.webp" alt="A lit brick-built Christmas tree stands among gifts next to a curve in the tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Lighted Christmas tree.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-12-cantigny/photos/courtyard_concert.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/courtyard_concert.webp" alt="Minifigures crowd an open-roofed red building with a balcony." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Courtyard concert.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

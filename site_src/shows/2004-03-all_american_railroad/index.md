@@ -107,6 +107,14 @@ La Grange, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690569.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690569.webp" alt="A street intersection at the foot of brick-built towers." width="640" height="480" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brick_built_fire_escape.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brick_built_fire_escape.webp" alt="A black switchback fire escape climbs the tan wall of a model building." width="640" height="480" loading="lazy"></a>
+<figcaption>A brick-built fire escape.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods.webp" alt="A giant black spider faces minifigures among trees and webs in the railway display." width="640" height="480" loading="lazy"></a>
+<figcaption>A spider encounter in the woods.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

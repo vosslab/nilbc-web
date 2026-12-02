@@ -66,6 +66,14 @@ with Thomas weekends.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/brickshelf_53741_492856.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/brickshelf_53741_492856.webp" alt="Thomas the Tank Engine passing a grassy area at the museum." width="640" height="480" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/red_auto_dealership.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/red_auto_dealership.webp" alt="Minifigures, yellow flags, and a white motorcycle stand outside a red model dealership." width="640" height="480" loading="lazy"></a>
+<figcaption>Outside the auto dealership.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/brick_built_street_corner.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/brick_built_street_corner.webp" alt="Yellow and gray model buildings frame a street corner with a white lamp and parked car." width="640" height="480" loading="lazy"></a>
+<figcaption>A street corner on the railway display.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -59,6 +59,14 @@ This was the club's eighth annual holiday show at Cantigny.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-12-cantigny/photos/brickshelf_412217_4238365.webp"><img src="../../assets/images/shows/2009-12-cantigny/photos/brickshelf_412217_4238365.webp" alt="Minifigures and vehicles beside a large gray spaceship." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-12-cantigny/photos/yellow_crane_by_tracks.webp"><img src="../../assets/images/shows/2009-12-cantigny/photos/yellow_crane_by_tracks.webp" alt="A yellow lattice-boom crane towers over two model trains near a glass-fronted building." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A crane next to the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-12-cantigny/photos/grandstand_and_city_street.webp"><img src="../../assets/images/shows/2009-12-cantigny/photos/grandstand_and_city_street.webp" alt="A grandstand filled with minifigures faces a street lined with model vehicles." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A grandstand beside the model city.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -115,6 +115,14 @@ miniature harbor.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853769.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853769.webp" alt="A gray and white building front beside blue brick-built water." width="864" height="648" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/coastline_and_sharks.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/coastline_and_sharks.webp" alt="Sharks and a small yellow boat circle the cliffs on a sandy model coastline." width="864" height="648" loading="lazy"></a>
+<figcaption>A coastline made of bricks.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/temple_statues.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/temple_statues.webp" alt="Two black-and-gold statues stand on either side of steps inside a model temple." width="864" height="648" loading="lazy"></a>
+<figcaption>Inside the model temple.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

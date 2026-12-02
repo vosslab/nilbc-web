@@ -59,6 +59,14 @@ The track layout used dual loops.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-09-cary/photos/blue_house_and_chickens.webp"><img src="../../assets/images/shows/2022-09-cary/photos/blue_house_and_chickens.webp" alt="Minifigures in chicken costumes on a curved road beside a blue house." width="960" height="724" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/green_passenger_cars.webp"><img src="../../assets/images/shows/2022-09-cary/photos/green_passenger_cars.webp" alt="Dark green passenger coaches stand in front of two lighter trains on parallel tracks." width="960" height="520" loading="lazy"></a>
+<figcaption>Passenger coaches.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-09-cary/photos/shell_service_station.webp"><img src="../../assets/images/shows/2022-09-cary/photos/shell_service_station.webp" alt="A yellow-and-red Shell service station has fuel pumps and a red vehicle under its canopy." width="1600" height="1047" loading="lazy"></a>
+<figcaption>Shell service station.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

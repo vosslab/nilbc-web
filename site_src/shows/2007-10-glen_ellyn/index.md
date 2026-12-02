@@ -118,6 +118,14 @@ his Millennium Falcon build.
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802418.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802418.webp" alt="A gray spacecraft with illuminated blue windows." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene.webp" alt="A white Ghostbusters car and minifigures stand outside a tan brick-built building." width="800" height="600" loading="lazy"></a>
+<figcaption>The Ghostbusters arrive. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/pineapple_underwater_town.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/pineapple_underwater_town.webp" alt="An orange pineapple house and other brick-built buildings stand on a blue underwater display." width="800" height="600" loading="lazy"></a>
+<figcaption>A brick-built Bikini Bottom. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

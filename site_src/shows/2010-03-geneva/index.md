@@ -105,6 +105,14 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4402114.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4402114.webp" alt="A white locomotive framed by a blue and white arch." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-03-geneva/photos/corner_building_and_crosswalks.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/corner_building_and_crosswalks.webp" alt="A corner building with balconies overlooks a model intersection marked with crosswalks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The city at a model intersection.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-03-geneva/photos/yellow_station_building.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/yellow_station_building.webp" alt="A yellow railway station and several minifigures sit on a platform beside model tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A yellow railway station.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

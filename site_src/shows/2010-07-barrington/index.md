@@ -108,6 +108,14 @@ Barrington
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593452.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593452.webp" alt="A view down the track alongside multistory brick buildings." width="1067" height="1600" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/garage_and_flower_beds.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/garage_and_flower_beds.webp" alt="A tan model garage sits behind a small red tractor and beds of flowers." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A tractor beside the flower garden.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/glowing_archway.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/glowing_archway.webp" alt="A small glowing light sits beyond a brick-built arch and checkered floor." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A light at the end of the archway.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

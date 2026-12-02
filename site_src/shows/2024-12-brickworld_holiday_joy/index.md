@@ -99,6 +99,14 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of
 <a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_market_square.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_market_square.webp" alt="A snowman and a minifigure stand outside a snow-covered house with a blue door beside the railway." width="1283" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/pastel_towers.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/pastel_towers.webp" alt="A close-up of an illuminated brick-built palace with teal roofs and purple turrets." width="655" height="706" loading="lazy"></a>
+<figcaption>Teal and purple palace detail. Credit: NILTC Instagram post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/dark_tower_and_winter_town.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/dark_tower_and_winter_town.webp" alt="A Christmas tree stands in a brick-built town beside railway tracks and the blue-lit base of a tower." width="1440" height="871" loading="lazy"></a>
+<figcaption>Winter town at the foot of the tower. Credit: NILTC Instagram post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

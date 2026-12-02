@@ -45,6 +45,42 @@ Cityscapes and running trains filled the display.
 <a href="../../assets/images/shows/2018-03-palatine/photos/city_intersection.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/city_intersection.webp" alt="Model skyscrapers, street traffic, and striped storefront awnings meet at a city intersection beside the railway." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Downtown intersection.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/corner_pizza_shop.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/corner_pizza_shop.webp" alt="A tan and orange corner pizza shop has a broad white roof." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Corner pizza shop.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/cyclists_by_the_towers.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/cyclists_by_the_towers.webp" alt="Minifigure cyclists ride past a raised blue-bordered path near a tall building." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Cyclists near the towers.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/green_towers.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/green_towers.webp" alt="A pair of green towers rises above a street and model railway." width="1066" height="1600" loading="lazy"></a>
+<figcaption>The green towers.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/train_curve_by_the_shops.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/train_curve_by_the_shops.webp" alt="Parallel tracks bend beside low tan shops and a row of high-rises." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Railway around the shops.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/guitars_by_the_railway.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/guitars_by_the_railway.webp" alt="Blue and red brick-built guitars stand at the edge of the railway layout." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Brick-built guitars.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/temple_beside_the_water.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/temple_beside_the_water.webp" alt="A tan temple with a tall gray roof sits amid bright blue tiles." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Temple on a blue-tiled base.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/courtyard_in_the_desert_town.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/courtyard_in_the_desert_town.webp" alt="Minifigures fill a red-roofed courtyard in a sandy town beside the tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Courtyard in the desert town.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/red_mushroom_island.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/red_mushroom_island.webp" alt="Red and white mushrooms dot a stepped gray island surrounded by blue tiles." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Mushroom island.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-palatine/photos/union_pacific_diesel.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/union_pacific_diesel.webp" alt="A yellow and gray locomotive stands outside a trackside industrial building." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Union Pacific diesel.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -61,6 +61,14 @@ The Chicago Tribune highlighted the detailed scenes that trains traveled through
 <figure class="show-photo">
 <a href="../../assets/images/shows/2023-04-east_dundee/photos/red_dragons_in_courtyard.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/red_dragons_in_courtyard.webp" alt="Red dragon figures face a line of minifigures in a courtyard beside a blue pond." width="730" height="960" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/wagon_by_the_railway.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/wagon_by_the_railway.webp" alt="A wagon with a yellow-and-white canopy stands beside a striped curb near purple flowers." width="748" height="960" loading="lazy"></a>
+<figcaption>Wagon by the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-04-east_dundee/photos/round_window_and_dark_seats.webp"><img src="../../assets/images/shows/2023-04-east_dundee/photos/round_window_and_dark_seats.webp" alt="Dark model seats flank a round patterned window in a lit room." width="960" height="676" loading="lazy"></a>
+<figcaption>Room with a round window.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

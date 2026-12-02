@@ -360,6 +360,14 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Nebraska Brick Days, July 2021](2021-07-brick_days/index.md)
+
+[![Tracks curve around a castle with blue roofs and orange trees in a convention hall lit in blue and green.](../assets/images/shows/2021-07-brick_days/photos/railway_display_under_blue_lights.webp){ width="828" height="475" loading="lazy" }](2021-07-brick_days/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [18th Annual LEGO Christmas Show - Cantigny, December 2019](2019-12-cantigny/index.md)
 
 [![A winding brick-built town and railway fill an island display in front of a fireplace and club banner.](../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp){ width="1600" height="1066" loading="lazy" }](2019-12-cantigny/index.md)
@@ -371,6 +379,14 @@ photos from members. Flickr requires sign-in to view the pool.
 ## [Schaumburg Township District Library - Central Library, September 2019](2019-09-schaumburg/index.md)
 
 [![Red and white model buildings, street vehicles, and minifigures sit inside a curve in the railway.](../assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve.webp){ width="1600" height="1066" loading="lazy" }](2019-09-schaumburg/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brick Days Omaha, March 2019](2019-03-brick_days/index.md)
+
+[![Railway tracks curve between a red-roofed building and long rows of yellow crops.](../assets/images/shows/2019-03-brick_days/photos/railway_curve_and_cornfield.webp){ width="960" height="772" loading="lazy" }](2019-03-brick_days/index.md)
 
 </section>
 
@@ -432,6 +448,14 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Brick Days Omaha, March 2018](2018-03-brick_days/index.md)
+
+[![Parallel tracks run past a green field and toward a dark model tower in a hall.](../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape.webp){ width="800" height="600" loading="lazy" }](2018-03-brick_days/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Chicago Choral Artists Fundraiser Show - River Forest, IL, February 2018](2018-02-choral_fundraiser/index.md)
 
 [![Orange locomotives and containers line parallel tracks beside a white brick-built freight building.](../assets/images/shows/2018-02-choral_fundraiser/photos/freight_building.webp){ width="1600" height="1066" loading="lazy" }](2018-02-choral_fundraiser/index.md)
@@ -440,9 +464,49 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [16th Annual LEGO Christmas Show - Warrenville, IL, December 2017](2017-12-warrenville_lego_christmas/index.md)
+
+[![Long display tables in the gym hold a model railway loop, a skyline, a medieval landscape and an airport.](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/warrenville_gym_display.webp){ width="1600" height="1066" loading="lazy" }](2017-12-warrenville_lego_christmas/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Brickworld Chicago, June 2016](2016-06-brickworld/index.md)
 
 [![A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night.](../assets/images/shows/2016-06-brickworld/photos/paris_night.webp){ width="900" height="600" loading="lazy" }](2016-06-brickworld/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Chicago Choral Artists Fundraiser - River Forest, May 2016](2016-05-choral_fundraiser/index.md)
+
+[![Tall green towers, a white train and brick-built city streets fill display tables under a gym's basketball hoops.](../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout.webp){ width="1138" height="720" loading="lazy" }](2016-05-choral_fundraiser/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Oak Lawn Public Library, April 2016](2016-04-oak_lawn/index.md)
+
+[![Model cars and trucks pass a row of storefronts alongside parallel railway tracks, with a white train in the distance.](../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts.webp){ width="1075" height="697" loading="lazy" }](2016-04-oak_lawn/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Geneva History Center, March 2016](2016-03-geneva_history_center/index.md)
+
+[![Parallel tracks pass brick-built storefronts, a red barn and a white wind turbine.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm.webp){ width="980" height="510" loading="lazy" }](2016-03-geneva_history_center/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [DuPage County Historical Museum, February 2016](2016-02-dupage_history_museum/index.md)
+
+[![A blue-lit Eiffel Tower rises over a brick-built town at a railway curve.](../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway.webp){ width="560" height="405" loading="lazy" }](2016-02-dupage_history_museum/index.md)
 
 </section>
 

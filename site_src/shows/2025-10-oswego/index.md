@@ -85,6 +85,14 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 <a href="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards.webp" alt="A hooded minifigure drives a wooden LEGO cargo wagon past two helmeted guards." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-10-oswego/photos/skateboarder_and_delivery_van.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/skateboarder_and_delivery_van.webp" alt="A skateboarder rides in a blue bike lane beside a white delivery van, a black sedan and a red pickup." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Skateboarder on the model street. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles.webp" alt="Brick-built jets and propeller planes stand on a gray airfield beside white and yellow ground vehicles." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Jets and service vehicles on the airfield. Credit: NILTC archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

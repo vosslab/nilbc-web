@@ -108,6 +108,14 @@ This was the club's first show at St. Charles Public Library, according to Matt 
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919871.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919871.webp" alt="A red car stopped next to a large gray obstacle." width="720" height="540" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/rope_bridge_in_canyon.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/rope_bridge_in_canyon.webp" alt="A brown rope ladder leads down to a blue pool at the foot of a model cliff." width="720" height="540" loading="lazy"></a>
+<figcaption>A rope ladder in the canyon.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brick_built_tollbooth.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brick_built_tollbooth.webp" alt="Horseback minifigures gather by a model tollbooth and its sign." width="720" height="540" loading="lazy"></a>
+<figcaption>A gathering at the tollbooth.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

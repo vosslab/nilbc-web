@@ -60,6 +60,14 @@ Cantigny
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019742.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019742.webp" alt="A tower with a large white platform above the model railway." width="501" height="668" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/yellow_union_pacific.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/yellow_union_pacific.webp" alt="A yellow Union Pacific locomotive pulls a gray freight car on the model railway." width="640" height="480" loading="lazy"></a>
+<figcaption>Union Pacific freight.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/covered_newsstand.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/covered_newsstand.webp" alt="A green-roofed newsstand displays miniature papers and magazines." width="890" height="668" loading="lazy"></a>
+<figcaption>A model newsstand.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -14,24 +14,24 @@ Wheaton, IL, 60187
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/dupage_county_historical_museum.webp"><img src="../../assets/images/venues/dupage_county_historical_museum.webp" alt="The limestone facade and arched entrance of the DuPage County Historical Museum in Wheaton." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> DuPage County Historical Museum, 2011.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway.webp"><img src="../../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway.webp" alt="A blue-lit Eiffel Tower rises over a brick-built town at a railway curve." width="560" height="405" fetchpriority="high"></a>
+<figcaption>Illuminated tower by the railway.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
 
 ## Sources
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:AdamsMemorial.JPG">Adams Memorial Library</a> by Teemu08. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Cropped to 16:10 and converted to WebP.</p>
+NILTC Facebook post.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

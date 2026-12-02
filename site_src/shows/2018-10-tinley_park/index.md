@@ -46,6 +46,42 @@ Tinley Park
 <a href="../../assets/images/shows/2018-10-tinley_park/photos/harbor_bridge.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/harbor_bridge.webp" alt="A green bridge carries railway tracks over a blue harbor with a white boat and a gray dock." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Bridge over the harbor.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/homes_along_the_road.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/homes_along_the_road.webp" alt="Two brick-built houses sit beside a road with white lane markings." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Homes along the road.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/country_trackside_corner.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/country_trackside_corner.webp" alt="A railway curves around houses, gardens, and red-leaved trees." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Country scene beside the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge.webp" alt="A brown sailing ship sits beneath a green bridge across blue water." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Sailing ship under the bridge.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/red_and_white_civic_building.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/red_and_white_civic_building.webp" alt="A red brick facade with white columns overlooks a busy model street." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Civic building on a model street.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/long_freight_yard.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/long_freight_yard.webp" alt="Freight cars and white passenger cars occupy several parallel yard tracks." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Parallel tracks in the freight yard.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/plaza_and_townhouses.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/plaza_and_townhouses.webp" alt="Minifigures gather in a broad square surrounded by dark townhouses and shops." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Town square.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/train_rounding_the_cornfield.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/train_rounding_the_cornfield.webp" alt="An orange and dark train rounds a curve beside rows of yellow crops." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Train rounding the cornfield.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/ghostbusters_car.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/ghostbusters_car.webp" alt="A white car with blue and red roof gear passes a dark brick building." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Ghostbusters car.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/gas_station_and_shops.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/gas_station_and_shops.webp" alt="A yellow service station canopy stands by a row of shops and a crossing." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Service station and shops.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

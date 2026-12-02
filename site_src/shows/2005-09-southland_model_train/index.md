@@ -112,6 +112,14 @@ and the public hours.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405152.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405152.webp" alt="A red locomotive seen through a railway tunnel." width="668" height="890" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/stormtrooper_theater_line.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/stormtrooper_theater_line.webp" alt="White-armored minifigures line up under a red theater marquee." width="890" height="668" loading="lazy"></a>
+<figcaption>A theater queue of stormtroopers.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/sea_monster_canals.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/sea_monster_canals.webp" alt="A dark brick-built sea creature rises beside a small boat and a waterfront building." width="890" height="668" loading="lazy"></a>
+<figcaption>A sea creature beside the boat.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

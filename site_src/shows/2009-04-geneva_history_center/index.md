@@ -107,6 +107,14 @@ Geneva, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408947_4206407.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408947_4206407.webp" alt="A red steam train next to a village with blue roofs." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/blue_glass_front_building.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/blue_glass_front_building.webp" alt="A blue and gray model building has wide translucent wall panels." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A brick-built building with a blue facade.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection.webp" alt="A black-and-white truck and a yellow vehicle travel along a model city street." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Traffic on a model street.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

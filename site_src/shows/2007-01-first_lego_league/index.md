@@ -122,6 +122,14 @@ The club brought a small display to the state robotics tournament.
 <a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251567.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251567.webp" alt="An overhead view of the tournament hall and exhibit area." width="974" height="562" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/quidditch_stands.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/quidditch_stands.webp" alt="Colorful model towers surround a brick-built Quidditch field." width="958" height="668" loading="lazy"></a>
+<figcaption>Stands at the Quidditch field. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/spaceship_cockpit.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/spaceship_cockpit.webp" alt="Two minifigures sit in the clear cockpit of a gray model spacecraft." width="890" height="668" loading="lazy"></a>
+<figcaption>A close look at the spacecraft cockpit. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

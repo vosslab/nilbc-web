@@ -120,6 +120,14 @@ first time.
 <a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578189.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578189.webp" alt="Two tall brick-built skyscrapers beneath the exhibition room windows." width="864" height="1152" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station.webp" alt="A red and yellow model building stands on gray supports beside elevated track." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A colorful building by the elevated track. Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street.webp" alt="A white Ghostbusters car loaded with gear stands on a glossy black model road." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The Ghostbusters car. Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

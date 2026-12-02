@@ -325,6 +325,10 @@ for promotions, then screen for privacy and duplicates before export.
 
 ### Venue exterior photos
 
+Use a venue exterior as a fallback on show pages that have no club photograph of the event.
+When adding a club show photo, remove the `venue-photo` and `venue-photo-credit` regions
+from that page.
+
 Use a clear exterior of the building hosting the show. Check branch names, addresses, and
 relocation dates before reusing a photo across years. Source photos can have any aspect ratio.
 Crop the saved WebP to 16:10 while keeping the building visible. Store it as

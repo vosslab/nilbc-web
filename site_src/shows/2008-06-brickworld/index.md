@@ -105,6 +105,14 @@ Wheeling, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3519069.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3519069.webp" alt="Elevated tracks between red and tan skyscrapers." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/arched_city_building.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/arched_city_building.webp" alt="Stepped gray arches frame a brick-built city building beside the tracks." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A city building with stepped arches.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/black_batmobile_model.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/black_batmobile_model.webp" alt="A low, angular black Batmobile sits on a raised gray model roadway." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A Batmobile on the elevated road.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

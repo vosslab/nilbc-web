@@ -2,6 +2,9 @@
 
 ### Additions and New Features
 
+- Add 299 verified photos to 94 Past Shows pages from the club's Facebook, Instagram, Discord,
+  and Brickshelf archives. Eight shows receive their first hosted show photos, and 94 completed
+  shows now have at least twelve photos.
 - Add 24 photos from dated club Facebook posts to five 2026 show galleries. Add the first
   ten show photos for Brickworld Chicago and bring Aurora and Algonquin to ten each.
 - Add 199 verified club archive photos to 28 show galleries from 2022 through 2025.
@@ -16,6 +19,7 @@
 
 ### Behavior or Interface Changes
 
+- Remove venue exterior photos and their credits from the nine show pages that have club photos.
 - Shorten public photo source credits across the site. Remove repeated show names and dates
   from gallery captions and retain archive uploader details in the catalog comments.
 - Require evidence for the exact event before adding a show photo. Exclude promotional images

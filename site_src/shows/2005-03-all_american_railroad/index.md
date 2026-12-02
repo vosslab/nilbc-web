@@ -106,6 +106,14 @@ Lyons Township High School Fieldhouse, La Grange, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142655.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142655.webp" alt="A blue car caught in branches above the layout." width="501" height="668" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/military_vehicles_by_rail.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/military_vehicles_by_rail.webp" alt="Tan brick-built utility vehicles ride on model flatcars." width="1600" height="891" loading="lazy"></a>
+<figcaption>Vehicles on flatcars.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/shay_at_the_yard.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/shay_at_the_yard.webp" alt="A black geared steam locomotive stands in front of yellow and gray diesels." width="974" height="651" loading="lazy"></a>
+<figcaption>A Shay in the yard.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

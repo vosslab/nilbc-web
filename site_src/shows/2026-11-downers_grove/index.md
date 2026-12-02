@@ -112,6 +112,34 @@ Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott H., Scott R., Sta
 <a href="../../assets/images/shows/2026-11-downers_grove/photos/passenger_trains.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/passenger_trains.webp" alt="A silver passenger train passes a blue steam locomotive and rows of freight stock on the display tracks." width="1600" height="900" loading="lazy"></a>
 <figcaption>A passenger train passes the yard.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/airfield_by_the_tracks.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/airfield_by_the_tracks.webp" alt="Jet models stand beside a yellow terminal with multiple railway tracks in the foreground." width="1600" height="889" loading="lazy"></a>
+<figcaption>Airfield by the tracks.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/hitchcock_display.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/hitchcock_display.webp" alt="Black model birds line a silver climbing frame beside gray castle walls and railroad tracks." width="1600" height="1017" loading="lazy"></a>
+<figcaption>Hitchcock film scenes.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/purple_haunted_house.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/purple_haunted_house.webp" alt="A purple haunted house with arched windows, cobwebs, and a yellow door stands beside blue ballasted track." width="1600" height="1033" loading="lazy"></a>
+<figcaption>Trackside haunted house.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/open_model_rooms.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/open_model_rooms.webp" alt="Parallel railway tracks curve past open-backed rooms filled with furniture and minifigures." width="1600" height="811" loading="lazy"></a>
+<figcaption>Rooms beside the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/city_storefronts.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/city_storefronts.webp" alt="Multistory stores front a street with cars, bicycles, and pedestrians beside the railway." width="1600" height="850" loading="lazy"></a>
+<figcaption>Storefronts along the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch.webp" alt="Tall striped towers overlook a playing field at the base of a rocky hillside beside the railway." width="1600" height="822" loading="lazy"></a>
+<figcaption>Quidditch pitch.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/castle_farm.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/castle_farm.webp" alt="A barn, fenced livestock pen, and rows of crops stand in front of gray castle walls along the track." width="1600" height="672" loading="lazy"></a>
+<figcaption>Castle farm.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

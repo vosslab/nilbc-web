@@ -113,6 +113,14 @@ document the display on both days.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046798.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046798.webp" alt="A gray car passing a patch of pink flowers." width="720" height="540" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging.webp" alt="Minifigure sailors stand by ladders and ropes aboard a brick-built ship." width="720" height="540" loading="lazy"></a>
+<figcaption>On deck aboard the model ship.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails.webp" alt="Tree models flank the entrance to a model park beside the tracks." width="720" height="540" loading="lazy"></a>
+<figcaption>The entrance to the park.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

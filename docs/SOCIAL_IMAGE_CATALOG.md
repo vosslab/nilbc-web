@@ -1,10 +1,10 @@
 # Social image catalog
 
 Use this inventory to find Facebook, Instagram, and Discord material for the NILBC website
-and identify shows that still need photographs. Counts describe the November 30, 2026 local
-snapshot. A saved image can be a photograph, announcement, diagram, or screenshot. Some
-photographs appear on several platforms. The club authorizes website reuse of photos from its
-own accounts. [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
+and identify shows that still need photographs. The source inventories below describe the
+November 30, 2026 snapshot. A saved image can be a photograph, announcement, diagram, or
+screenshot. Some photographs appear on several platforms. The club authorizes website reuse
+of photos from its own accounts. [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
 
 ## What we have
 
@@ -21,17 +21,21 @@ and per-image review notes there. Use the public catalogs for what visitors can 
 
 ## Show photo coverage
 
-The site catalog lists **350 show photographs across 42 shows**. Of 146 completed public shows,
-**104 have no photograph in the show-media catalog**. Some have a venue image, display diagram,
-video, or external album. Downers Grove November 2026 has five Discord archive photographs.
-Arlington Heights December 2025 and Wheaton April 2026 each gained one archive photo also shared
-on the club's Instagram account. [shows.yml](../data/shows.yml),
+As of December 2, 2026, the catalog has **1,393 hosted show photographs across 120 of 173
+completed public shows**. **94 shows have at least 12 photographs**, and **53 have no hosted
+show photographs**. Some of those pages have a venue image, display diagram, video, or external
+album. [shows.yml](../data/shows.yml),
 [show_media.yml](../data/show_media.yml), [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
 
-## Facebook show albums
+The December 2 refresh added 299 photos to 94 shows, including eight first galleries. It
+used the new downloads of 3,470 Facebook photos and 820 club Instagram photos, along with
+verified Discord and Brickshelf originals. The private catalog keeps the evidence for each
+selected photo and a coverage count for each show.
 
-These 84 visually screened files have dated album or post evidence for 11 shows. The site uses
-31 of them. Check the exact occurrence when the same builds appear in several albums.
+## Facebook show albums in the November snapshot
+
+These 84 visually screened files have dated album or post evidence for 11 shows. The site used
+31 of them at the time. Check the exact occurrence when the same builds appear in several albums.
 
 | Show | Matched files | On the show page |
 | --- | ---: | ---: |
@@ -47,7 +51,7 @@ These 84 visually screened files have dated album or post evidence for 11 shows.
 | [Cantigny, December 2019](../site_src/shows/2019-12-cantigny/index.md) | 10 | 3 |
 | [Cantigny, December 2021](../site_src/shows/2021-12-cantigny/index.md) | 1 | 1 |
 
-## Instagram show photos
+## Instagram show photos in the November snapshot
 
 | Show | On the show page |
 | --- | ---: |
@@ -59,14 +63,14 @@ The Geneva carousel includes the brick-built library with its exhibit sign. The 
 night photo shows the green towers from the club layout. The club's remaining Instagram files
 include advance announcements and reposts. Use the best archived copy of each selected frame.
 
-## Discord coverage gaps
+## Discord leads in the November snapshot
 
 The show index also has manifest-backed Discord attachments for the events below. The counts
 combine copies with identical bytes per show. Screen the actual frames for finished displays,
 the exact event, and privacy. Start with the library shows. At conventions, check whether the
 models are part of the club's display before using a photograph to represent the club.
 
-| Show with no catalog photo | Archived attachments |
+| Show with no catalog photo at the time | Archived attachments |
 | --- | ---: |
 | [Nicholas Conservatory, January 2024](../site_src/shows/2024-01-nicholas_conservatory/index.md) | 4 |
 | [Brick Days Omaha, March 2024](../site_src/shows/2024-03-brick_days/index.md) | 21 |
@@ -77,9 +81,8 @@ models are part of the club's display before using a photograph to represent the
 | [Joliet, May 2025](../site_src/shows/2025-05-joliet/index.md) | 27 |
 | [Brickworld Chicago, June 2026](../site_src/shows/2026-06-brickworld/index.md) | 39 |
 
-Prior reviews record specific exclusions for Brick Days 2024 and Villa Park 2025. Seek new
-evidence or a different frame for those shows. Downers Grove September 2023 still needs a photo
-from that occurrence. [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
+Prior reviews record specific exclusions for Brick Days 2024 and Villa Park 2025. Exact-event
+photo evidence is needed before using those frames. [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
 
 ## Brickshelf show archive
 

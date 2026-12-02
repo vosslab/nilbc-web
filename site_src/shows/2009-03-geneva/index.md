@@ -57,6 +57,14 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3779981.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3779981.webp" alt="A white stairway leading to a brown brick-built entrance." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/downtown_corner_shop.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/downtown_corner_shop.webp" alt="A tan and red corner shop with a striped awning overlooks a city intersection." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The shop at the corner.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/covered_railside_platform.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/covered_railside_platform.webp" alt="A wide striped canopy stands beside the railway, with white skeleton figures on the neighboring street." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A street scene beside the railway.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

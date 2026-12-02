@@ -122,6 +122,14 @@ ready for this display.
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277049_2738112.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277049_2738112.webp" alt="Three oversized minifigures riding a gray model vehicle." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-09-southland_model_train/photos/brown_delivery_van.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brown_delivery_van.webp" alt="A brown model delivery van pulls alongside a handcart on a brick-built street." width="800" height="600" loading="lazy"></a>
+<figcaption>A delivery along the model street. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-09-southland_model_train/photos/cutaway_potions_room.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/cutaway_potions_room.webp" alt="Minifigures and rows of colored bottles fill a brick-built potions classroom." width="800" height="600" loading="lazy"></a>
+<figcaption>Inside the potions classroom. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

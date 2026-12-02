@@ -57,6 +57,14 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive.webp" alt="A red Hogwarts Castle steam locomotive in front of colorful freight cars." width="960" height="720" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/blue_volkswagen.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/blue_volkswagen.webp" alt="A blue brick-built Volkswagen Beetle sits among models of other cars." width="960" height="558" loading="lazy"></a>
+<figcaption>Blue Volkswagen Beetle.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-02-geneva/photos/lumber_loading.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/lumber_loading.webp" alt="A red truck and a minifigure stand near a stack of tan lumber at a loading bay." width="960" height="720" loading="lazy"></a>
+<figcaption>Loading lumber.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -118,6 +118,14 @@ The club contributed to the joint LEGO display at the National Train Show.
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747242.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747242.webp" alt="A minifigure pushing a walker across a model street." width="800" height="600" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-07-national_train_show/photos/pied_piper_and_mice.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/pied_piper_and_mice.webp" alt="A green-clad minifigure leads a group of white mice across a model street." width="800" height="600" loading="lazy"></a>
+<figcaption>The Pied Piper on the city layout. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-07-national_train_show/photos/minifigures_at_desert_market.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/minifigures_at_desert_market.webp" alt="Minifigures with bright helmets and robes gather on tan paving outside a model building." width="864" height="648" loading="lazy"></a>
+<figcaption>A gathering in the desert town. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

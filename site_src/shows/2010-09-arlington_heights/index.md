@@ -57,6 +57,14 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664300.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664300.webp" alt="An overhead view of model traffic at a city intersection." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/greenhouse_and_sunflowers.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/greenhouse_and_sunflowers.webp" alt="A black-framed greenhouse and sunflower garden sit beside a small brick-built shed." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A greenhouse and flower beds.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/wide_view_of_club_layout.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/wide_view_of_club_layout.webp" alt="A rectangular black-skirted display of model buildings and trains fills the viewing room." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The full display in the viewing room.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

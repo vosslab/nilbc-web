@@ -119,6 +119,14 @@ display on both days.
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380711.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380711.webp" alt="A clock tower and orange building beside the railway." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience.webp" alt="Minifigures watch a brick-built band on a blue stage." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A performance at the blue bandshell. Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/rope_ladder_to_a_pool.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/rope_ladder_to_a_pool.webp" alt="Minifigures fish from a dock below a wooden stairway on a gray model cliff." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Fishing at the foot of the cliff. Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

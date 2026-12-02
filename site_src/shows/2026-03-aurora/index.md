@@ -86,6 +86,14 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 <a href="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup.webp" alt="Colorful LEGO sports cars stand in two rows along a gray tiled lane." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Sports car lineup. Credit: NILTC Facebook post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/white_model_aircraft.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/white_model_aircraft.webp" alt="Two white and blue futuristic aircraft rest on gray baseplates." width="1440" height="1440" loading="lazy"></a>
+<figcaption>White and blue model aircraft. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-03-aurora/photos/figures_on_checkerboard_floor.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/figures_on_checkerboard_floor.webp" alt="Brick-built figures and furniture stand on a black-and-white tiled floor." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Checkerboard floor scene. Credit: NILTC Facebook post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

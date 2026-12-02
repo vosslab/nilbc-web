@@ -96,6 +96,14 @@ Anna, Celeste, Derek, Jason, Jim, Kerry, Leslie, Matt, Neil, Stash, Steve, Susan
 <a href="../../assets/images/shows/2026-06-brickworld/photos/carvana_tower.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/carvana_tower.webp" alt="A tall black LEGO Carvana tower rises above small cars and a red pickup truck." width="720" height="1440" loading="lazy"></a>
 <figcaption>Carvana tower.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/blue_roofed_coffee_shop.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/blue_roofed_coffee_shop.webp" alt="A blue-roofed Seven Brew coffee shop stands beside a drive-through lane, yellow flowers, and railway tracks." width="1440" height="1034" loading="lazy"></a>
+<figcaption>Coffee shop beside the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-06-brickworld/photos/rainbow_forest_scene.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/rainbow_forest_scene.webp" alt="A rainbow of bricks descends into a densely planted forest where small yellow figures gather." width="1440" height="1080" loading="lazy"></a>
+<figcaption>Rainbow in the forest.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
@@ -111,22 +119,3 @@ Anna, Celeste, Derek, Jason, Jim, Kerry, Leslie, Matt, Neil, Stash, Steve, Susan
 NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->
-
-## Venue photo
-
-<!-- BEGIN GENERATED: venue-photo -->
-
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
-</figure>
-
-<!-- END GENERATED: venue-photo -->
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Schaumburg_Renaissance_Hotel_and_Convention_Center_(2388813462).jpg">Schaumburg Renaissance Hotel and Convention Center</a> by Tony Webster. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

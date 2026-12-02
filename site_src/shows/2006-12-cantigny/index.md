@@ -121,6 +121,14 @@ Cantigny
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170251.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170251.webp" alt="A view from above of a city block and model roads." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane.webp" alt="A blue gantry crane spans the loading lanes beside a row of model containers." width="955" height="668" loading="lazy"></a>
+<figcaption>A cargo crane spans the loading area. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-12-cantigny/photos/white_easter_train.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/white_easter_train.webp" alt="A white model steam locomotive pulls an open wagon of brightly colored pieces." width="974" height="603" loading="lazy"></a>
+<figcaption>A white locomotive and a colorful load. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

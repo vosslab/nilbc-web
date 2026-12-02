@@ -57,6 +57,14 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703597.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703597.webp" alt="Figures gathered in front of a dark-roofed station." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/striped_market_stalls.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/striped_market_stalls.webp" alt="Minifigures walk between market stalls with bright striped canopies." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A model street market.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/waterfront_row_houses.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/waterfront_row_houses.webp" alt="Red, gray, and brown brick-built shops face a promenade by blue water." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Brick-built shops along the waterfront.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

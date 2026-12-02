@@ -29,6 +29,17 @@ confirmed 2018 fundraiser. The club's 2016 listing records the dates and River F
 </div>
 </div>
 
+## Show photos
+
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout.webp"><img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout.webp" alt="Tall green towers, a white train and brick-built city streets fill display tables under a gym&#x27;s basketball hoops." width="1138" height="720" fetchpriority="high"></a>
+<figcaption>City layout ready before the show opened.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 ## Show video
 
 <figure class="show-photo">
@@ -42,3 +53,11 @@ confirmed 2018 fundraiser. The club's 2016 listing records the dates and River F
 
 - [Train run on YouTube](https://www.youtube.com/watch?v=fecOJ1u_Nfo)
 - [The train run from another angle](https://www.youtube.com/watch?v=ifHQSbRlGxY)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC Facebook post.
+
+<!-- END GENERATED: show-photo-credit -->

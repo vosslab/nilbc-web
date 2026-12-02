@@ -122,6 +122,14 @@ The club exhibited at the first Brickworld convention in Wheeling.
 <a href="../../assets/images/shows/2007-06-brickworld/photos/brickshelf_262758_2595441.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/brickshelf_262758_2595441.webp" alt="The Northern Illinois LEGO Train Club banner above the display." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-06-brickworld/photos/downtown_railway_corner.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/downtown_railway_corner.webp" alt="The tracks curve below a gray corner building and a row of brick-built skyscrapers." width="864" height="648" loading="lazy"></a>
+<figcaption>The railway rounds a downtown corner. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-06-brickworld/photos/flowers_by_the_tracks.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/flowers_by_the_tracks.webp" alt="Beds of pink flowers and a white building sit beside several tracks." width="864" height="648" loading="lazy"></a>
+<figcaption>Flower beds beside the railway. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

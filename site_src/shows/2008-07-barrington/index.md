@@ -106,6 +106,14 @@ Barrington
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429605.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429605.webp" alt="Parallel tracks passing through a long green landscape." width="1200" height="1600" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/two_level_rail_yard.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/two_level_rail_yard.webp" alt="Model trains occupy tracks at ground level and along an elevated route." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Trains at two levels.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/striped_storefront.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/striped_storefront.webp" alt="A blue model storefront has a striped awning and minifigures outside." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A blue shop with a striped awning.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

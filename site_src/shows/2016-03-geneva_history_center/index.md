@@ -14,6 +14,18 @@ Geneva, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm.webp"><img src="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm.webp" alt="Parallel tracks pass brick-built storefronts, a red barn and a white wind turbine." width="980" height="510" fetchpriority="high"></a>
+<figcaption>Railway beside town and farm displays.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -63,5 +75,12 @@ Geneva, IL
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
+## Sources
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC Facebook post.
+
+<!-- END GENERATED: show-photo-credit -->

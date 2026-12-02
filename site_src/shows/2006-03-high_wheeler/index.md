@@ -119,6 +119,14 @@ Palatine, IL
 <a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1662496.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1662496.webp" alt="A red locomotive and a club sign beside the rails." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/cathedral_and_city_towers.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/cathedral_and_city_towers.webp" alt="A white cathedral and city towers rise beside a double-track model railway." width="890" height="668" loading="lazy"></a>
+<figcaption>City landmarks along the tracks. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/large_steam_engine.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/large_steam_engine.webp" alt="A long black model locomotive passes a set of track switches." width="890" height="668" loading="lazy"></a>
+<figcaption>A locomotive at the switches. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -116,6 +116,14 @@ the Fabyan Windmill into his Star Wars layout.
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464869.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464869.webp" alt="A cutaway street scene with stacked rooms and display windows." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/rail_stock_along_wall.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/rail_stock_along_wall.webp" alt="A line of locomotives and goods wagons stands alongside silver passenger cars." width="720" height="540" loading="lazy"></a>
+<figcaption>Model trains lined up for the show. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through.webp" alt="A red-roofed model restaurant stands beside a narrow street and miniature signs." width="720" height="540" loading="lazy"></a>
+<figcaption>A restaurant along the model street. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

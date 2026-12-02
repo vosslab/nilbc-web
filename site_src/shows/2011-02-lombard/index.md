@@ -57,6 +57,14 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-02-lombard/photos/brickshelf_463462_4905007.webp"><img src="../../assets/images/shows/2011-02-lombard/photos/brickshelf_463462_4905007.webp" alt="A crowded brick-built station platform beside parallel green tracks." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-02-lombard/photos/red_roadster_at_garage.webp"><img src="../../assets/images/shows/2011-02-lombard/photos/red_roadster_at_garage.webp" alt="A red model car passes a house with an open garage and planted garden." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A roadster in front of the garage.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-02-lombard/photos/tree_grove_at_the_corner.webp"><img src="../../assets/images/shows/2011-02-lombard/photos/tree_grove_at_the_corner.webp" alt="A cluster of tall brick-built evergreens stands beside a busy model street." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A grove of evergreens by the street.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

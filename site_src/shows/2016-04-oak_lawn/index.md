@@ -14,6 +14,18 @@ Oak Lawn
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts.webp"><img src="../../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts.webp" alt="Model cars and trucks pass a row of storefronts alongside parallel railway tracks, with a white train in the distance." width="1075" height="697" fetchpriority="high"></a>
+<figcaption>Storefronts beside the railway.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -65,9 +77,6 @@ Oak Lawn
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 ## In the news
 
 The Chicago Tribune previewed trains and castles for the show at Oak Lawn Library.
@@ -75,3 +84,11 @@ The Chicago Tribune previewed trains and castles for the show at Oak Lawn Librar
 ## External links
 
 - [Chicago Tribune previewed trains and castles](https://www.chicagotribune.com/2016/03/31/lego-trains-castles-to-be-displayed-at-oak-lawn-library/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC Facebook post.
+
+<!-- END GENERATED: show-photo-credit -->

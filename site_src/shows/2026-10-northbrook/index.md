@@ -85,6 +85,14 @@ Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 <a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_1999_railcar_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_1999_railcar_2026.webp" alt="A white railcar with large colorful 1999 numerals and party decorations, displayed on track." width="1600" height="1190" loading="lazy"></a>
 <figcaption>1999 celebration railcar.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/haunted_facade.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/haunted_facade.webp" alt="Costumed minifigures and a white cobweb decorate three balconies on a purple haunted house." width="1416" height="1600" loading="lazy"></a>
+<figcaption>Halloween on the balconies.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-10-northbrook/photos/brick_horses.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/brick_horses.webp" alt="Brick-built black and gray horses stand side by side on a white floor." width="1600" height="1148" loading="lazy"></a>
+<figcaption>Brick-built horses.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

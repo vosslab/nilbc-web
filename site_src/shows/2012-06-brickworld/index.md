@@ -115,6 +115,14 @@ Westin North Shore Hotel, Wheeling, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879107.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879107.webp" alt="A brown-roofed building beside the railway and wooded hillside." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/minifigures_below_blue_roof.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/minifigures_below_blue_roof.webp" alt="Minifigures cluster by a blue-roofed building and tall brown tower beside the railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>At the trackside gathering.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/model_road_between_trees.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/model_road_between_trees.webp" alt="A line of model cars and trucks runs along a road between rows of trees." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Traffic on a tree-lined road.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

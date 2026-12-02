@@ -120,6 +120,14 @@ Cantigny
 <a href="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156578_1514719.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156578_1514719.webp" alt="Miniature vehicles and stormtroopers at a city intersection." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/wreaths_above_layout.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/wreaths_above_layout.webp" alt="A wide view of the train display below tall windows and a holiday wreath." width="720" height="540" loading="lazy"></a>
+<figcaption>The layout beneath Cantigny&#x27;s holiday decorations. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/bandshell_performance.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/bandshell_performance.webp" alt="Minifigures gather in front of musicians on a blue-roofed model stage." width="929" height="668" loading="lazy"></a>
+<figcaption>A concert at the bandshell. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -57,6 +57,14 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1103875.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1103875.webp" alt="A yellow box truck passing a brick-built landscape." width="890" height="668" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/train_inside_subway.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/train_inside_subway.webp" alt="A white and green train emerges from a red and black model station." width="890" height="668" loading="lazy"></a>
+<figcaption>A train comes through the subway station.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/potions_classroom.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/potions_classroom.webp" alt="Two minifigures stand beside a flask and shelves of colored bottles in a brick-built classroom." width="890" height="668" loading="lazy"></a>
+<figcaption>The potions classroom.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

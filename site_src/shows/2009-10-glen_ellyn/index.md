@@ -57,6 +57,14 @@ Glen Ellyn
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-10-glen_ellyn/photos/brickshelf_408429_4197641.webp"><img src="../../assets/images/shows/2009-10-glen_ellyn/photos/brickshelf_408429_4197641.webp" alt="A wide corner view of the club&#x27;s landscape and railway." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-10-glen_ellyn/photos/gray_roofed_house.webp"><img src="../../assets/images/shows/2009-10-glen_ellyn/photos/gray_roofed_house.webp" alt="A tan model house with a gray roof and attached garage sits beside parallel tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A house beside the tracks.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-10-glen_ellyn/photos/rounded_blue_storefront.webp"><img src="../../assets/images/shows/2009-10-glen_ellyn/photos/rounded_blue_storefront.webp" alt="A curved blue building stands beside brown and green brick-built storefronts." width="1600" height="1067" loading="lazy"></a>
+<figcaption>City storefronts beside a blue corner building.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

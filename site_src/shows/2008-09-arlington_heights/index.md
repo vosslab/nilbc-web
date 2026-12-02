@@ -70,6 +70,14 @@ in her armor and Zero Suit.
 <a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342940_3425977.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342940_3425977.webp" alt="Several freight trains lined up on parallel tracks." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/elevated_track_and_garden.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/elevated_track_and_garden.webp" alt="A gray track curves overhead by a landscaped model garden." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A landscaped garden below the elevated track. Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/red_roof_railside_building.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/red_roof_railside_building.webp" alt="The red roof of a low model building overlooks a busy forecourt and railway tracks." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A red-roofed building next to the tracks. Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

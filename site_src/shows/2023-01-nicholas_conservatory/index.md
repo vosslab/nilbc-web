@@ -57,6 +57,14 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2023-01-nicholas_conservatory/photos/boats_and_autumn_trees.webp"><img src="../../assets/images/shows/2023-01-nicholas_conservatory/photos/boats_and_autumn_trees.webp" alt="Three small boats float in a rectangular pond framed by orange trees." width="960" height="638" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-01-nicholas_conservatory/photos/wooden_garden_footbridge.webp"><img src="../../assets/images/shows/2023-01-nicholas_conservatory/photos/wooden_garden_footbridge.webp" alt="A brown arched footbridge spans a shallow blue stream in a green brick garden." width="1253" height="775" loading="lazy"></a>
+<figcaption>Garden footbridge.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-01-nicholas_conservatory/photos/oxen_on_woodland_path.webp"><img src="../../assets/images/shows/2023-01-nicholas_conservatory/photos/oxen_on_woodland_path.webp" alt="A row of brick-built oxen follows a winding tan path through dense foliage." width="1284" height="1379" loading="lazy"></a>
+<figcaption>Oxen on a woodland path.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
@@ -72,22 +80,3 @@ breadcrumb_parent: shows/index.md
 NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->
-
-## Venue photo
-
-<!-- BEGIN GENERATED: venue-photo -->
-
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/nicholas_conservatory_gardens.webp"><img src="../../assets/images/venues/nicholas_conservatory_gardens.webp" alt="Nicholas Conservatory across Sinnissippi Lagoon in Rockford, Illinois." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Nicholas Conservatory &amp; Gardens, 2013.</figcaption>
-</figure>
-
-<!-- END GENERATED: venue-photo -->
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Nicholas_Conservatory.jpg">Nicholas Conservatory</a> by Alexbaumgarner. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

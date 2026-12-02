@@ -105,6 +105,14 @@ Crystal Lake
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4198620.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4198620.webp" alt="A red passenger car on a railway curve." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/flower_garden_between_buildings.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/flower_garden_between_buildings.webp" alt="Beds of pink and yellow flowers fill the green space between brick-built city buildings." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A city garden.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/red_and_tan_rail_depot.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/red_and_tan_rail_depot.webp" alt="A red and tan model depot has a long platform with waiting minifigures." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A depot on the model railway.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

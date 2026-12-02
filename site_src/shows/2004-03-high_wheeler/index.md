@@ -107,6 +107,14 @@ Palatine, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_683595.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_683595.webp" alt="A blue and white boat alongside a gray dock." width="640" height="480" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/cathedral_windows.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/cathedral_windows.webp" alt="The white model cathedral has colored windows and smaller buildings around it." width="640" height="480" loading="lazy"></a>
+<figcaption>The cathedral and its neighbors.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/railside_excavators.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/railside_excavators.webp" alt="Yellow construction vehicles work on a model site beside railway tracks." width="640" height="480" loading="lazy"></a>
+<figcaption>Construction beside the tracks.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

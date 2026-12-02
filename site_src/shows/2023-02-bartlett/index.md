@@ -67,6 +67,14 @@ Bartlett
 <a href="../../assets/images/shows/2023-02-bartlett/photos/bonfire.webp"><img src="../../assets/images/shows/2023-02-bartlett/photos/bonfire.webp" alt="Translucent red and orange flames rise from a brick-built bonfire." width="1286" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-02-bartlett/photos/purple_knight_bus.webp"><img src="../../assets/images/shows/2023-02-bartlett/photos/purple_knight_bus.webp" alt="A purple three-level bus has minifigure passengers in its windows." width="960" height="864" loading="lazy"></a>
+<figcaption>Purple Knight Bus. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-02-bartlett/photos/dragons_on_the_green.webp"><img src="../../assets/images/shows/2023-02-bartlett/photos/dragons_on_the_green.webp" alt="A long turquoise dragon with golden wings faces a green and black creature near the railway." width="960" height="514" loading="lazy"></a>
+<figcaption>Dragons beside the tracks. Credit: NILTC Facebook post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
@@ -74,22 +82,3 @@ Bartlett
 ## External links
 
 - [Bartlett Public Library District](https://www.bartlettlibrary.org/)
-
-## Venue photo
-
-<!-- BEGIN GENERATED: venue-photo -->
-
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/bartlett_public_library_district.webp"><img src="../../assets/images/venues/bartlett_public_library_district.webp" alt="Bartlett Public Library District building with a timber canopy over the front entrance." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Bartlett Public Library District, 2019.</figcaption>
-</figure>
-
-<!-- END GENERATED: venue-photo -->
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Bartlett_Public_library_picture.jpg">Bartlett Public Library</a> by Ironclad12. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

@@ -67,6 +67,14 @@ Lake Zurich
 <a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp" alt="A white brick-built spacecraft with a transparent blue cockpit, with black-and-green and red spacecraft behind it." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Space fleet.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_beluga_pool.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_beluga_pool.webp" alt="White beluga models swim and surface in a blue pool watched by minifigures." width="1375" height="1600" loading="lazy"></a>
+<figcaption>Belugas at the aquarium.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_yellow_car.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_yellow_car.webp" alt="A minifigure stands by a yellow car and a row of parked vehicles." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Cars at the curb.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

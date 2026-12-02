@@ -51,6 +51,42 @@ Schaumburg, IL, 60173
 <a href="../../assets/images/shows/2018-06-brickworld/photos/bicycles_at_the_crosswalk.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/bicycles_at_the_crosswalk.webp" alt="Rows of green minifigures on bicycles cross a brick-built street beside a pink and white car." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Bicycles at the crosswalk.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/cove_and_waterfront.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/cove_and_waterfront.webp" alt="A lighthouse and boats sit in a wide blue harbor ringed by brick-built buildings." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Model harbor.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/pizza_shop_below_elevated_track.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/pizza_shop_below_elevated_track.webp" alt="An elevated track curves above a pizza shop with an open roof." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Pizza shop below elevated track.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/swimming_by_the_waterfront.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/swimming_by_the_waterfront.webp" alt="Minifigures gather beside a tall blue building at the edge of the water." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Waterfront swim spot.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/long_railway_station.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/long_railway_station.webp" alt="A long dark-roofed station stands beside parallel tracks in a model town." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Long railway station.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/desert_town_and_railway.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/desert_town_and_railway.webp" alt="A sandy town with low buildings stands behind a curving railway." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Desert town and railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/red_roofed_rail_industry.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/red_roofed_rail_industry.webp" alt="A red brick industrial building has a curved gray roof and a silver cylindrical tank." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Red brick railway industry.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/black_car_and_wooden_trailer.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/black_car_and_wooden_trailer.webp" alt="A black car pulls a tan trailer past a row of minifigures on a city street." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Car and trailer.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/hall_with_fountains.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/hall_with_fountains.webp" alt="Minifigures gather near blue fountains and red carpets inside an open-roofed hall." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Inside the hall with fountains.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-06-brickworld/photos/wooded_creek.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/wooded_creek.webp" alt="Brick-built trees crowd the banks of a blue creek beside the railway." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Wooded creek.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
