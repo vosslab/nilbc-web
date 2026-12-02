@@ -36,6 +36,30 @@ Cinergy Center
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-07-national_train_show/photos/national_train_show_banner.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/national_train_show_banner.webp" alt="A National Train Show banner hangs above the entrance to the Cincinnati convention center." width="890" height="668" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292857.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292857.webp" alt="Club display tables with skyscrapers and a train loop." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292852.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292852.webp" alt="A brick-built spider among trees next to the railway." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292853.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292853.webp" alt="A light blue car on a bridge over blue water." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1297538.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1297538.webp" alt="Books and minifigures in a brick-built library." width="974" height="508" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292836.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292836.webp" alt="An open classroom with shelves of colorful potion bottles." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292837.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292837.webp" alt="A Quidditch pitch with multicolored towers." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292838.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292838.webp" alt="A small black steam engine in front of other locomotives." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292841.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/brickshelf_135781_1292841.webp" alt="A yellow Union Pacific train on the display tracks." width="974" height="323" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

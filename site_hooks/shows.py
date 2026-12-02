@@ -45,7 +45,7 @@ ARCHIVE_YEAR_COLORS = (
 
 @dataclass(frozen=True)
 class Show:
-	"""A club exhibition, its scheduled dates, and its venue."""
+	"""A club event, its scheduled dates, and its venue."""
 
 	id: str
 	name: str
@@ -82,8 +82,8 @@ class Show:
 		return self.has_exact_dates and self.end < today
 
 
-def catalog() -> list[Show]:
-	"""Load and validate the checked-in show catalog."""
+def catalog(*, include_unlisted: bool = False) -> list[Show]:
+	"""Load the show listings, including standalone event pages when requested."""
 	with CATALOG_PATH.open() as handle:
 		raw = yaml.safe_load(handle) or {}
 	venues = raw.get("venues", {})
@@ -113,11 +113,15 @@ def catalog() -> list[Show]:
 		visitor_access = event.get("visitor_access", "public")
 		if visitor_access not in {"public", "members_only"}:
 			raise ValueError(f"{show_id}: visitor_access must be `public` or `members_only`")
+		listed_as_show = event.get("listed_as_show", True)
+		if not isinstance(listed_as_show, bool):
+			raise ValueError(f"{show_id}: listed_as_show must be a boolean")
 		name = event.get("name") or venues[venue_id].get("name", show_id)
 		show = Show(show_id, name, venue_id, venues[venue_id], date_ranges, event)
 		if show.event_type is not None and show.event_type not in EVENT_TYPES:
 			raise ValueError(f"{show_id}: unknown event type {show.event_type!r}")
-		shows.append(show)
+		if listed_as_show or include_unlisted:
+			shows.append(show)
 	return sorted(shows, key=lambda show: (show.start, show.id), reverse=True)
 
 

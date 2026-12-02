@@ -88,6 +88,38 @@ La Grange, IL
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models.webp" alt="Dark locomotives and small spacecraft stand beside a curve in the exhibit." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242766_2401094.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242766_2401094.webp" alt="A tall black model of the Sears Tower in the exhibit hall." width="600" height="800" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242766_2401096.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242766_2401096.webp" alt="A Spider-Man figure on the side of a tan skyscraper." width="600" height="800" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398453.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398453.webp" alt="Parallel tracks turn around a wooded corner of the display." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398461.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398461.webp" alt="City buildings and skyscrapers rise along the edge of the layout." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398464.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398464.webp" alt="A red and white starfighter on display above the layout." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398477.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398477.webp" alt="A group of minifigures gathered in a tan model scene." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398491.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398491.webp" alt="A red roadster on a street lined with shops." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398497.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398497.webp" alt="A row of silver tank cars beside a display of brick-built vehicles." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

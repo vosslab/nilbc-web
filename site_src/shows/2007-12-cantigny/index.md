@@ -91,6 +91,30 @@ miniature harbor.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/millennium_falcon_display.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/millennium_falcon_display.webp" alt="The Millennium Falcon and smaller brick-built spacecraft fill a display table." width="864" height="648" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853675.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853675.webp" alt="A wide view of the club exhibition with model skyscrapers." width="864" height="648" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853706.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853706.webp" alt="A long section of the wooded railway landscape." width="864" height="648" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853714.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853714.webp" alt="Red and tan models along tracks on a green railway table." width="864" height="648" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853727.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853727.webp" alt="A sand-colored fortress beside blue brick-built water." width="864" height="648" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853735.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853735.webp" alt="An oversized minifigure surrounded by model skyscrapers." width="864" height="648" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853740.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853740.webp" alt="Parallel tracks and trains along the side of the layout." width="864" height="648" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853752.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853752.webp" alt="A gray spacecraft beside a straight stretch of railway." width="864" height="648" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853769.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/brickshelf_288287_2853769.webp" alt="A gray and white building front beside blue brick-built water." width="864" height="648" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

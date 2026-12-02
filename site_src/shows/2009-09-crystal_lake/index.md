@@ -81,6 +81,30 @@ Crystal Lake
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/yellow_school_bus.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/yellow_school_bus.webp" alt="A yellow school bus passes gardens and a red-roofed house." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197819.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197819.webp" alt="A brick-built garden with flowering trees." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197834.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197834.webp" alt="A busy brick-built city intersection viewed from above." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197839.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197839.webp" alt="A row of gray and white homes with steep rooflines." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197902.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197902.webp" alt="A model billboard surrounded by trees and flowers." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197929.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4197929.webp" alt="Parallel tracks along a wooded stretch of the layout." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4198566.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4198566.webp" alt="Furnished rooms in an open-backed brick building." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4198612.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4198612.webp" alt="A glowing stained-glass window in a brick-built library." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4198620.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brickshelf_408481_4198620.webp" alt="A red passenger car on a railway curve." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

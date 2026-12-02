@@ -60,7 +60,7 @@ def on_files(files: Files, config: MkDocsConfig) -> Files:
 	locations = venue_locations()
 	municipalities = _load_municipalities()
 	SHOW_VENUE_CARDS = {
-		show.id: _show_venue_html(show, locations, municipalities) for show in catalog()
+		show.id: _show_venue_html(show, locations, municipalities) for show in catalog(include_unlisted=True)
 	}
 	files.append(File.generated(config, VENUE_MAP_ASSET, content=_venue_map_base_svg()))
 	return files

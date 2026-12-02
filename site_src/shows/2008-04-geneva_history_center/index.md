@@ -91,6 +91,34 @@ display on both days.
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market.webp" alt="A tan building with open arches is crowded with minifigures in a desert market scene." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3136654.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3136654.webp" alt="A large brown brick-built ship next to the railway." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3137165.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3137165.webp" alt="A red diesel locomotive beside a black display base." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3137186.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3137186.webp" alt="A wide brown-roofed brick building on a green base." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3139272.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3139272.webp" alt="Brick buildings and minifigures rise behind a densely wooded section of the layout." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3140784.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3140784.webp" alt="An open storefront with a yellow and red awning." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380699.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380699.webp" alt="A wide view of trains curving through the town layout." width="864" height="648" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380711.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380711.webp" alt="A clock tower and orange building beside the railway." width="864" height="648" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -17,8 +17,7 @@ Geneva, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner.webp" alt="A Northern Illinois LEGO Train Club show banner over the Geneva History Center entrance lists April 25 and 26." width="1600" height="1067" fetchpriority="high"></a>
-<figcaption>The show banner outside the Geneva History Center.</figcaption>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4205112.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4205112.webp" alt="Trains curve around a white brick-built scene at the history center." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -74,6 +73,43 @@ Geneva, IL
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner.webp" alt="A Northern Illinois LEGO Train Club show banner over the Geneva History Center entrance lists April 25 and 26." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The show banner outside the Geneva History Center.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4203955.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4203955.webp" alt="An open-backed building with furniture and minifigures." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204020.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204020.webp" alt="Red and orange vehicles in a model garage scene." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204132.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204132.webp" alt="A model of the Venice Public Library with white columns." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204945.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204945.webp" alt="A black steam locomotive seen from the front." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205129.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205129.webp" alt="A brown tracked vehicle on a tan base." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205215.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205215.webp" alt="A black and white truck works alongside other vehicles." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205985.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205985.webp" alt="Passenger trains standing on parallel curves." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408947_4206407.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408947_4206407.webp" alt="A red steam train next to a village with blue roofs." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 

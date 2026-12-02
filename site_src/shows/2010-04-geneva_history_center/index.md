@@ -83,6 +83,30 @@ Geneva, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/history_center_show_banner.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/history_center_show_banner.webp" alt="A Northern Illinois LEGO Train Club banner over the museum windows lists the April 24 and 25 show dates." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494680.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494680.webp" alt="A wide view of the club layout and exhibition room." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494707.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494707.webp" alt="Passenger trains in front of a hillside and a windmill." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494771.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494771.webp" alt="A brown brick-built windmill against the room&#x27;s windows." width="1067" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494778.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494778.webp" alt="The club&#x27;s model city with storefronts and a rooftop billboard." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494786.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494786.webp" alt="A red building and a half-timbered building beside a busy street." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494791.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494791.webp" alt="A row of narrow brick-built city buildings beside the railway." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494797.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494797.webp" alt="A blue building and a yellow van beside the track." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494809.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/brickshelf_432738_4494809.webp" alt="A green and red locomotive passing a crowded city block." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

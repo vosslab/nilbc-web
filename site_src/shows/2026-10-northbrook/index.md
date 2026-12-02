@@ -95,6 +95,6 @@ Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 
 ### Photo credit
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-10-17-northbrook) &middot; NILTC archive; uploaded by Kerbear.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-10-17-northbrook) &middot; NILTC archive; uploaded by Kerry.
 
 <!-- END GENERATED: show-photo-credit -->

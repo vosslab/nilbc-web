@@ -105,11 +105,12 @@ def generated_outputs(root: pathlib.Path, show_ids: set[str] | None = None) -> d
 	import show_photos
 	import venue_photos
 
-	shows = site_hooks.shows.catalog()
+	shows = site_hooks.shows.catalog(include_unlisted=True)
 	media = show_photos.load_media(root, shows)
 	venue_media = venue_photos.load_venue_photos(root, shows)
+	listed_shows = site_hooks.shows.catalog()
 	regions = (
-		("site_src/shows/gallery.md", "show-gallery", show_photos.gallery_markdown(shows, media)),
+		("site_src/shows/gallery.md", "show-gallery", show_photos.gallery_markdown(listed_shows, media)),
 		("site_src/news/index.md", "press-coverage", site_hooks.news.press_markdown()),
 		("site_src/news/index.md", "social-links", site_hooks.news.social_markdown()),
 		("site_src/glossary/index.md", "glossary", site_hooks.glossary.glossary_markdown()),

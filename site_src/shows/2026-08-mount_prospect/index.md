@@ -18,7 +18,7 @@ Mount Prospect
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp" alt="A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature city of red, cream and gray towers and tree-lined streets." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Spacecraft above the model city, Mount Prospect, August 2026. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+<figcaption>Spacecraft above the model city, Mount Prospect, August 2026. Credit: NILTC archive; uploaded by Kerry.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -104,7 +104,7 @@ Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp" alt="A gray toy shark through open white doors in a red-and-tan LEGO building, beside a ladder, hat-wearing minifigures, a brown fence and a small cream-colored animal." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Shark at the doorway, Mount Prospect, August 2026. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+<figcaption>Shark at the doorway, Mount Prospect, August 2026. Credit: NILTC archive; uploaded by Kerry.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp" alt="A gray toy shark beside three teal LEGO booths and a mechanical-limbed figure, with a purple building, green baseplates and parallel railway tracks behind them." width="1600" height="1200" loading="lazy"></a>

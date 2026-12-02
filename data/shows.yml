@@ -1879,7 +1879,7 @@ events:
 - id: 2003-11-what_will_you_make
   name: What Will You Make?
   venue: lego_store_north_bridge
-  event_type: Community Event
+  listed_as_show: false
   start_date: '2003-11-15'
   end_date: '2003-11-15'
   pictures:

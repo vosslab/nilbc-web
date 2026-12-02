@@ -88,6 +88,30 @@ and the public hours.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/cinema_and_park.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/cinema_and_park.webp" alt="A red cinema sign faces a green park filled with minifigures." width="890" height="668" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1403239.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1403239.webp" alt="A gray cathedral beside the railway." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405135.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405135.webp" alt="A colorful group of minifigures in the stands." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405140.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405140.webp" alt="A black steam locomotive with red driving rods." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405144.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405144.webp" alt="White-armored figures marching around a green hillside." width="668" height="890" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1403266.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1403266.webp" alt="A white ship with cranes in blue brick-built water." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405149.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405149.webp" alt="A tall brick-built house with a red roof." width="668" height="890" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405150.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405150.webp" alt="Minifigures outside a red storefront and garden." width="668" height="890" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405152.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/brickshelf_146780_1405152.webp" alt="A red locomotive seen through a railway tunnel." width="668" height="890" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

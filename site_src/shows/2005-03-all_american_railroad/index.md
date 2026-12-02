@@ -85,6 +85,27 @@ Lyons Township High School Fieldhouse, La Grange, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-03-all_american_railroad/photos/great_hall.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/great_hall.webp" alt="Minifigures gather at long tables beneath an arched window in the Great Hall." width="877" height="668" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142708.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142708.webp" alt="The face of a tall black pyramid built from bricks." width="501" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142704.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142704.webp" alt="A brick-built sitting room and a large fireplace." width="877" height="605" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142698.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142698.webp" alt="Minifigures seated along a balcony in a Hogwarts classroom." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142682.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142682.webp" alt="A gray passenger car marked with colorful graffiti." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142665.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142665.webp" alt="A green pumpkin patch studded with orange pumpkins." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142658.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142658.webp" alt="A blue brick-built Thomas the Tank Engine on the show tracks." width="747" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142655.webp"><img src="../../assets/images/shows/2005-03-all_american_railroad/photos/brickshelf_121055_1142655.webp" alt="A blue car caught in branches above the layout." width="501" height="668" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

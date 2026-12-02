@@ -39,7 +39,7 @@ also spot official LEGO sets among the vehicles and trains. Explore [what member
 
 [![A red brick-built Canadian Pacific locomotive numbered 7309 on display track.](assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp)
 *[Canadian Pacific 7309 at Ela Area Public Library, September 2026](shows/2026-09-lake_zurich/index.md).
-Photo: NILTC archive; uploaded by Kerbear.*
+Photo: NILTC archive; uploaded by Kerry.*
 
 ## How are the trains powered?
 

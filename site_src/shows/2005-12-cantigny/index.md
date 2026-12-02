@@ -92,6 +92,34 @@ Cantigny
 <a href="../../assets/images/shows/2005-12-cantigny/photos/open_backed_building.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/open_backed_building.webp" alt="An open-backed building reveals several furnished rooms and their minifigures." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156542_1512303.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156542_1512303.webp" alt="A brick-built shop brimming with minifigures and plants." width="847" height="668" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156542_1512254.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156542_1512254.webp" alt="A view into the cockpit of a gray spacecraft." width="890" height="668" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156542_1512239.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156542_1512239.webp" alt="A busy street corner with red buildings and minifigures." width="890" height="668" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156542_1512192.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156542_1512192.webp" alt="A tan restaurant with blue and white awnings." width="974" height="627" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156578_1512546.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156578_1512546.webp" alt="A view across colorful downtown buildings and streets." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156578_1512552.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156578_1512552.webp" alt="A large gray Millennium Falcon on the exhibition table." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156578_1514719.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/brickshelf_156578_1514719.webp" alt="Miniature vehicles and stormtroopers at a city intersection." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -81,6 +81,30 @@ Harold L. Richards High School, 10601 S Central Avenue, Oak Lawn, IL, 60453
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-southland_model_train/photos/packed_stadium.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/packed_stadium.webp" alt="A green playing field is surrounded by stands full of minifigures." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200108.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200108.webp" alt="A blue and white building near an elevated railway and a red tower." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200142.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200142.webp" alt="A wide view of the blue harbor and adjoining town layout." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200154.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200154.webp" alt="Parallel tracks pass a wooded section of the layout." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200195.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200195.webp" alt="Cars and minifigures on a city street." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200303.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200303.webp" alt="A gray bridge structure rising between city buildings." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200308.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200308.webp" alt="Small brick-built cars on a white display surface." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202709.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202709.webp" alt="A brown windmill above the town display." width="1067" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202804.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202804.webp" alt="A white tractor-trailer outside a brick-built garage." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

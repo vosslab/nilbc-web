@@ -18,6 +18,7 @@ Geneva, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp" alt="A tall black skyscraper and a red-roofed building stand inside a curve of track." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -81,6 +82,39 @@ the Fabyan Windmill into his Star Wars layout.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance.webp" alt="The brick-built Jurassic Park gate stands amid dense greenery and curving track." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461271.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461271.webp" alt="A black tractor-trailer on the model road." width="800" height="600" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461356.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461356.webp" alt="A yellow LEGO delivery truck between city buildings." width="800" height="600" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461486.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461486.webp" alt="A white camper van alongside a miniature campsite." width="800" height="600" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464809.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464809.webp" alt="A brick-built model of the Fabyan Windmill." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464823.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464823.webp" alt="A view over several brick-built towers across the display." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464834.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464834.webp" alt="A tall red and black brick-built tower." width="720" height="960" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464847.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464847.webp" alt="A city block with a domed gray museum and blue skyscraper." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464869.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464869.webp" alt="A cutaway street scene with stacked rooms and display windows." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
 </figure>
 </div>
 
@@ -96,6 +130,6 @@ the Fabyan Windmill into his Star Wars layout.
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=249356) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=249356)
 
 <!-- END GENERATED: show-photo-credit -->

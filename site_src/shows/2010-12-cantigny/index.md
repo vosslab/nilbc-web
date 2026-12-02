@@ -21,6 +21,14 @@ breadcrumb_parent: shows/index.md
 <figcaption>A time-lapse of the club setting up its ninth annual holiday show at Cantigny. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792851.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792851.webp" alt="A wide view along the club&#x27;s railway and model city." width="1600" height="1067" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 </div>
 </div>
 
@@ -31,9 +39,53 @@ a Willis Tower model more than 12 feet tall and a doughnut-truck crash down on t
 
 This was the club's ninth annual holiday show at Cantigny.
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792589.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792589.webp" alt="A red brick-built tower overlooking a city block." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792606.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792606.webp" alt="Elevated railway tracks pass over a model road and buildings." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792646.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792646.webp" alt="A view over a snow-covered brick-built village." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792681.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792681.webp" alt="An open-backed brick building with several furnished floors." width="1067" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792825.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792825.webp" alt="A StarCraft scene surrounded by tracks on the display." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792830.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792830.webp" alt="A row of tall black skyscrapers at the window." width="1067" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792848.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792848.webp" alt="A wide view of the model city and trains in the exhibition room." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792911.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792911.webp" alt="Model spacecraft above blue water beside the tracks." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792925.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792925.webp" alt="A white brick-built scene within a curve of tracks." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=454678)
 - [Watch on YouTube](https://www.youtube.com/watch?v=lWzswUi2p50)
 - [Daily Herald show coverage](https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=454678) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

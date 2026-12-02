@@ -53,6 +53,6 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Jason, Jim, Kerry (Castle
 
 ### Photo credit
 
-NILTC archive; uploaded by Kerbear.
+NILTC archive; uploaded by Kerry.
 
 <!-- END GENERATED: show-photo-credit -->

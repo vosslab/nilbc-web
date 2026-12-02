@@ -89,6 +89,27 @@ The Brickshelf album credits 2 club members, Chris Rozek and Kevin Koehler, with
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-johnsburg/photos/library_display_overview.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/library_display_overview.webp" alt="The complete tabletop train display stands in front of three arched library windows." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986367.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986367.webp" alt="An overhead view of the model city and surrounding railway." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986373.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986373.webp" alt="Houses and storefronts on streets with small cars." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986376.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986376.webp" alt="A crowd waiting on a black-roofed railway platform." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986383.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986383.webp" alt="Red and green houses along a model street." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986391.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986391.webp" alt="A minifigure inside a rooftop skylight." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986404.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986404.webp" alt="A corner view of the complete tabletop railway and city." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986411.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986411.webp" alt="An open room with minifigures between blue and white walls." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

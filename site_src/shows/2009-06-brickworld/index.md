@@ -80,6 +80,30 @@ Westin North Shore Hotel, Wheeling, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building.webp" alt="A blue modern building has a glowing purple wall beside its railway siding." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185708.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185708.webp" alt="Brick-built city buildings between a road and an elevated railway." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185928.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185928.webp" alt="A close view of people and equipment inside an open-backed brick model." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185932.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185932.webp" alt="A small red warehouse beside the railway." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186248.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186248.webp" alt="A storefront with a dark awning near the railway layout." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186318.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186318.webp" alt="Ships and figures in a blue model harbor." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186352.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186352.webp" alt="A green railway station with a pale roof." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194448.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194448.webp" alt="The club&#x27;s city and railway viewed across the convention ballroom." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194483.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194483.webp" alt="A city layout with aircraft on the roofs." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

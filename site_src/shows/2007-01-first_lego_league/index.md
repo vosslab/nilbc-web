@@ -87,6 +87,38 @@ The club brought a small display to the state robotics tournament.
 <a href="../../assets/images/shows/2007-01-first_lego_league/photos/club_display_sign.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/club_display_sign.webp" alt="A Northern Illinois LEGO Train Club sign on the display table beside brick-built models." width="668" height="890" loading="lazy"></a>
 <figcaption>Credit: Brickshelf album by Kenn.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251584.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251584.webp" alt="Brick-built passenger cars lined up along the display track." width="577" height="974" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251589.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251589.webp" alt="A large blue and white R2-D2 model on the exhibit table." width="668" height="890" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227226_2251404.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227226_2251404.webp" alt="A black and red tower on a tournament challenge table." width="507" height="974" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249344.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249344.webp" alt="A row of yellow brick-built trophies on a dark table." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249352.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249352.webp" alt="A red creature beside a brick-built spaceship." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249365.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249365.webp" alt="A tabletop display of gray spacecraft on a blue cloth." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249372.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249372.webp" alt="Three uniformed minifigures stand side by side." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251567.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251567.webp" alt="An overhead view of the tournament hall and exhibit area." width="974" height="562" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

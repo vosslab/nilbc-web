@@ -33,6 +33,30 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-02-lombard/photos/open_backed_buildings.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/open_backed_buildings.webp" alt="Two open-backed buildings reveal minifigures and detailed interior rooms." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3701601.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3701601.webp" alt="An overhead view into a narrow brick-built interior." width="1200" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3701615.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3701615.webp" alt="A dark blue vintage car parked below the club&#x27;s sign." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3701875.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3701875.webp" alt="Neon green spacecraft beside a model road crossing." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3701981.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3701981.webp" alt="Dark cars and minifigures in a walled courtyard." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703194.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703194.webp" alt="A long gray train passing brick-built towers." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703204.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703204.webp" alt="A long brick building with repeated arched windows." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703262.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703262.webp" alt="Minifigures and small craft beneath a large gray spacecraft." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703597.webp"><img src="../../assets/images/shows/2009-02-lombard/photos/brickshelf_367486_3703597.webp" alt="Figures gathered in front of a dark-roofed station." width="1600" height="1200" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

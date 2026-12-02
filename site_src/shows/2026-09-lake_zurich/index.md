@@ -99,6 +99,6 @@ Adam, Chris, DT, Kerry, Mark (Horse, Art, Drive), Matt, Neil, Roger (Space), Ste
 
 ### Photo credit
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area) &middot; NILTC archive; uploaded by Kerbear.
+[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area) &middot; NILTC archive; uploaded by Kerry.
 
 <!-- END GENERATED: show-photo-credit -->

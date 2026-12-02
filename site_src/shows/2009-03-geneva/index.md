@@ -33,6 +33,30 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-03-geneva/photos/club_railway_sign.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/club_railway_sign.webp" alt="A Northern Illinois LEGO Train Club sign stands above the railway display." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773678.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773678.webp" alt="A landscape of gray towers, rockwork, and miniature railway tracks." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773805.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773805.webp" alt="An ornate cutaway building next to a dark green locomotive." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773812.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773812.webp" alt="Minifigures below a glowing window inside a brick-built library." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776517.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776517.webp" alt="A long brown building with a gray pitched roof beside the track." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776524.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776524.webp" alt="Vehicles and minifigures fill a city intersection." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776841.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776841.webp" alt="An overhead view into a building with brightly colored rooms." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3778503.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3778503.webp" alt="Railway tracks and roadways surrounded by colorful townhouses." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3779981.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3779981.webp" alt="A white stairway leading to a brown brick-built entrance." width="1600" height="1200" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

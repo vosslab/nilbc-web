@@ -83,6 +83,30 @@ Palatine, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe.webp" alt="Two minifigures sit at a blue cafe table beside a window." width="640" height="480" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_684884.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_684884.webp" alt="A black steam train crossing a bridge over blue water." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_688830.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_688830.webp" alt="A city storefront and a yellow taxi at the corner." width="640" height="346" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_683565.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_683565.webp" alt="A brick-built classroom viewed through its open wall." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_684893.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_684893.webp" alt="A yellow and green locomotive seen from above." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_688820.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_688820.webp" alt="A black Frisco steam locomotive on the exhibit track." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_684934.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_684934.webp" alt="Model streets and rail lines running through the display." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_684945.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_684945.webp" alt="Silver passenger cars on the display railway." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_683595.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/brickshelf_74869_683595.webp" alt="A blue and white boat alongside a gray dock." width="640" height="480" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

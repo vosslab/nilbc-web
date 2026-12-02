@@ -5,8 +5,8 @@ title: Past shows
 # Past shows
 
 Find a past library show by town on the [library show map](library-map.md).
-Library Shows and Club Shows are organized by NILBC with a host venue. At Conventions and
-Community Events, the club exhibits at an event organized by another group.
+Every show listed here includes a club display. We organize Library Shows and Club Shows with a
+host venue. At Conventions and Community Events, we set up our displays at another group's event.
 Member counts come from show records or the people credited on the layout plan.
 All track lengths are approximate. We measure the main tracks on each layout plan, including
 bridges. For shows without a plan, we use estimates from show records when available.

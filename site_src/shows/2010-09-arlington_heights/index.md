@@ -33,6 +33,30 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-09-arlington_heights/photos/roadside_billboard.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/roadside_billboard.webp" alt="A brick-built billboard and pink flowers stand above the road beside a railway." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4663913.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4663913.webp" alt="A view over the city layout and its parallel railway lines." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4663929.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4663929.webp" alt="Two purple-lit windows on a building next to the tracks." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664023.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664023.webp" alt="A black vintage car at a model street crossing." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664043.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664043.webp" alt="A dark tower with a green-faced clock above the city scene." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664149.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664149.webp" alt="A tall black brick-built skyscraper next to the railway." width="1067" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664162.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664162.webp" alt="An open train carrying rows of minifigures." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664280.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664280.webp" alt="Boats in a long blue canal beside elevated tracks." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664300.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664300.webp" alt="An overhead view of model traffic at a city intersection." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -38,6 +38,38 @@ in her armor and Zero Suit.
 <a href="../../assets/images/shows/2008-09-arlington_heights/photos/village_railway.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/village_railway.webp" alt="A railway bends through a green village with small houses and gardens." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427091.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427091.webp" alt="A row of colorful buildings at the water&#x27;s edge." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427097.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427097.webp" alt="A red building and canal next to a green hillside." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427722.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427722.webp" alt="A green and gray landscape beneath elevated tracks and bridges." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427789.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427789.webp" alt="An orange vehicle on a street with red buildings." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427943.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427943.webp" alt="Colorful brick-built figures on display alongside the railway." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427965.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342986_3427965.webp" alt="A dark green and black scene beside the tracks." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342940_3425957.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342940_3425957.webp" alt="A wide view of boats and buildings in the blue model harbor." width="864" height="648" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342940_3425977.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/brickshelf_342940_3425977.webp" alt="Several freight trains lined up on parallel tracks." width="864" height="648" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

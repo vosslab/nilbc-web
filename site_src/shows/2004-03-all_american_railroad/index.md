@@ -83,6 +83,30 @@ La Grange, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-all_american_railroad/photos/railside_workers.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/railside_workers.webp" alt="Minifigure workers in hard hats stand between a railway and a wooden shed." width="640" height="480" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690507.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690507.webp" alt="A brick-built crest beneath the Lyons Township lion." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690515.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690515.webp" alt="A minifigure cyclist beside a passing train." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690518.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690518.webp" alt="A brick-built city building with a gray roof and arched windows." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690527.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690527.webp" alt="A minifigure climbing toward a gray building on a red line." width="556" height="373" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690556.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690556.webp" alt="A long white limousine on a model road." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690558.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690558.webp" alt="A model Metra locomotive viewed from rail level." width="480" height="640" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690563.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690563.webp" alt="A red pickup towing a small blue race car." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690569.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690569.webp" alt="A street intersection at the foot of brick-built towers." width="640" height="480" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

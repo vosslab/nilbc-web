@@ -91,6 +91,30 @@ Westin North Shore Hotel, Wheeling, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout.webp" alt="Several railway lines run between brick-built trees and across an elevated track." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879080.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879080.webp" alt="A wide view of the club&#x27;s railway layout with trees and town buildings." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877024.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877024.webp" alt="A fenced rectangular court in a wooded section." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877026.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877026.webp" alt="Minifigures on a street lined with brick-built storefronts." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877036.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877036.webp" alt="A small blue swimming pool surrounded by model buildings." width="1067" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877042.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877042.webp" alt="A long model street bordered by parallel tracks." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879085.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879085.webp" alt="Trains and bridges on a raised section of the railway." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879099.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879099.webp" alt="A model park lodge labeled Brickwater Canyon State Park." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879107.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879107.webp" alt="A brown-roofed building beside the railway and wooded hillside." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

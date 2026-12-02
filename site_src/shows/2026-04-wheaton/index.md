@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_horses_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_horses_2026.webp" alt="Two white horse figures stand on a landscaped riverbank with blue water, gray rocks, green plants, and a forested cliff." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Horses by the river. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+<figcaption>Horses by the river. Credit: NILTC archive; uploaded by Kerry.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -52,11 +52,11 @@ Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_eloise_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_eloise_2026.webp" alt="A tan-and-brown brick-built sailboat named Eloise with white sails, black rigging, and two minifigures on blue brick water." width="1520" height="1600" loading="lazy"></a>
-<figcaption>Eloise under sail. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+<figcaption>Eloise under sail. Credit: NILTC archive; uploaded by Kerry.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_barn_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_barn_2026.webp" alt="A red brick-built barn with white doors and exposed tan roof framing, worker minifigures, a gray silo, trees, and landscaped paths." width="1306" height="1600" loading="lazy"></a>
-<figcaption>Barn raising. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+<figcaption>Barn raising. Credit: NILTC archive; uploaded by Kerry.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_carrots_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_carrots_2026.webp" alt="A brown brick-built market stall with an orange-and-white canopy, carrot-filled crates, a green-hatted vendor, and a white rabbit." width="1200" height="1600" loading="lazy"></a>
@@ -68,7 +68,7 @@ Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp" alt="Sonic pushes a green cart full of bananas past other shoppers and a brick-built supermarket window." width="1302" height="1600" loading="lazy"></a>
-<figcaption>Grocery run. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+<figcaption>Grocery run. Credit: NILTC archive; uploaded by Kerry.</figcaption>
 </figure>
 </div>
 

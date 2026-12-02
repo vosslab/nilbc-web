@@ -35,6 +35,30 @@ This was the club's first show at Addison Public Library, according to Kevin K.'
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-11-addison/photos/open_backed_town_buildings.webp"><img src="../../assets/images/shows/2009-11-addison/photos/open_backed_town_buildings.webp" alt="Two open-backed buildings with tall roofs show their furnished rooms." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4206627.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4206627.webp" alt="An overview of the club&#x27;s railway and city layout." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4206769.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4206769.webp" alt="A close view down a city street toward a blue storefront." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4206905.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4206905.webp" alt="Narrow city buildings beside a blue canal with small boats." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207043.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207043.webp" alt="A lineup of passenger trains on parallel tracks." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207070.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207070.webp" alt="A round brick-built structure beside the track." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207085.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207085.webp" alt="A green storefront among the buildings on a model street." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207090.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207090.webp" alt="Tracks bend around a blue building and a city construction scene." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207108.webp"><img src="../../assets/images/shows/2009-11-addison/photos/brickshelf_409094_4207108.webp" alt="Elevated rails stretch above a street lined with buildings." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

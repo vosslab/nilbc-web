@@ -89,6 +89,30 @@ document the display on both days.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof.webp" alt="A railway curve passes a large building with a brown roof and flowering gardens." width="720" height="540" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046722.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046722.webp" alt="A colorful brick-built hangar and tower beside the track." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046733.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046733.webp" alt="An illuminated underwater scene below the exhibit table." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046742.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046742.webp" alt="Tan and red buildings in a brick-built desert settlement." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046751.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046751.webp" alt="A large black-caped figure behind a small orange craft." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046757.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046757.webp" alt="A silver train passing rows of narrow city homes." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046779.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046779.webp" alt="A yellow vehicle at the edge of a wooded hillside." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046784.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046784.webp" alt="Boats and structures fill a crowded blue harbor." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046798.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046798.webp" alt="A gray car passing a patch of pink flowers." width="720" height="540" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

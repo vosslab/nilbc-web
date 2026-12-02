@@ -52,6 +52,30 @@ Schaumburg, IL, 60173
 <figure class="show-photo">
 <a href="../../assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct.webp" alt="A blue passenger train crosses a stone viaduct above steam locomotives and flower beds." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110865.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110865.webp" alt="Trains pass wooded hills on a long stretch of track." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110870.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110870.webp" alt="A large black steam locomotive beside green trees." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110876.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110876.webp" alt="A purple train crossing a red truss bridge." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111184.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111184.webp" alt="A black vintage car carrying red equipment on its roof." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111203.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111203.webp" alt="A tall red apartment building surrounded by model streets." width="1067" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111212.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111212.webp" alt="A footbridge and paths through a pink-flowered garden." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111328.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111328.webp" alt="A group of minifigures in a green town square." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111355.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111355.webp" alt="A silver and yellow locomotive beside a red building with a green roof." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

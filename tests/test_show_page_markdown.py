@@ -14,7 +14,7 @@ import site_hooks.shows as shows
 
 
 SHOWS_DIR = shows.ROOT / "site_src" / "shows"
-CATALOG = shows.catalog()
+CATALOG = shows.catalog(include_unlisted=True)
 
 
 def words(text: str) -> str:

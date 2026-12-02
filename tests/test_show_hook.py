@@ -20,6 +20,23 @@ def make_show(
 	return shows.Show(show_id, name, venue_id, venue, date_ranges or ((start, end),), data)
 
 
+def test_standalone_event_page_stays_out_of_show_listings(monkeypatch: object, tmp_path: Path) -> None:
+	catalog_path = tmp_path / "shows.yml"
+	catalog_path.write_text(
+		"venues: {venue: {name: Venue}}\n"
+		"events:\n"
+		"- {id: 2025-06-display, venue: venue, date_ranges: [[2025-06-14, 2025-06-14]]}\n"
+		"- {id: 2025-06-event, venue: venue, date_ranges: [[2025-06-15, 2025-06-15]], listed_as_show: false}\n",
+	)
+	monkeypatch.setattr(shows, "CATALOG_PATH", catalog_path)
+	monkeypatch.setattr(shows, "_today", lambda: date(2025, 6, 16))
+	listed = shows.catalog()
+	assert [entry.id for entry in listed] == ["2025-06-display"]
+	assert [entry.id for entry in shows.catalog(include_unlisted=True)] == ["2025-06-event", "2025-06-display"]
+	assert 'href="../2025-06-display/"' in shows._archive_html(listed)
+	assert 'href="../2025-06-event/"' not in shows._archive_html(listed)
+
+
 def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: object) -> None:
 	past_shows = [
 		make_show("recent", "Recent show", "library", {}, date(2026, 11, 15), date(2026, 11, 15), {}),

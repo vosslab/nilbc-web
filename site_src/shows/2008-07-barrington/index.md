@@ -82,6 +82,30 @@ Barrington
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/sports_field_by_the_railway.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/sports_field_by_the_railway.webp" alt="Minifigures play on a green sports field beside a track and packed stands." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3428074.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3428074.webp" alt="A row of brick-built skyscrapers alongside an elevated railway." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3428221.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3428221.webp" alt="A tall round tower above a model street." width="1200" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3428237.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3428237.webp" alt="A red and white building beside the railway." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429484.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429484.webp" alt="A brick-built windmill with brown sails." width="1200" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429500.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429500.webp" alt="A red brick-built dragon on a stretch of blue shoreline." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429531.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429531.webp" alt="Trains running between dense rows of city towers." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429596.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429596.webp" alt="A close view of shops and traffic at a model intersection." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429605.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brickshelf_343109_3429605.webp" alt="Parallel tracks passing through a long green landscape." width="1200" height="1600" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

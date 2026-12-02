@@ -84,6 +84,30 @@ This was the club's first show at St. Charles Public Library, according to Matt 
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins.webp" alt="An orange-and-white truck stands beside minifigures and pumpkins on the layout." width="720" height="540" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919786.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919786.webp" alt="Long rows of locomotives and cars on parallel tracks." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919791.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919791.webp" alt="A red and white model craft beside gold minifigures." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919808.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919808.webp" alt="Brick-built animals beside a railway curve." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919812.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919812.webp" alt="A black vintage car on a tan brick-built street." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919822.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919822.webp" alt="A blue storefront below a Northern Illinois LEGO Train Club sign." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919838.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919838.webp" alt="A cutaway of a brick-built room with minifigures at a desk." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919867.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919867.webp" alt="A row of arched windows along a black and white facade." width="720" height="540" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919871.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brickshelf_294681_2919871.webp" alt="A red car stopped next to a large gray obstacle." width="720" height="540" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

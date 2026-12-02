@@ -81,6 +81,30 @@ Wheeling, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-06-brickworld/photos/railway_curve_and_stores.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/railway_curve_and_stores.webp" alt="Curving tracks wrap around a tan building and a red-roofed store." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513867.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513867.webp" alt="A wide view of the layout beneath the Northern Illinois LEGO Train Club banner." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513297.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513297.webp" alt="A city street corner with minifigures and a yellow truck." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513357.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513357.webp" alt="A black steam locomotive with red wheels on a curve." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513858.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513858.webp" alt="A blue and black building with machinery on its roof." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513887.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513887.webp" alt="A long gray train beside blue water and sailing ships." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349916_3515678.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349916_3515678.webp" alt="A yellow vehicle next to a black street intersection." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3518999.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3518999.webp" alt="Trains on an elevated curve beside model buildings." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3519069.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3519069.webp" alt="Elevated tracks between red and tan skyscrapers." width="1600" height="1200" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

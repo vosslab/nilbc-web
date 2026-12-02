@@ -1,3 +1,17 @@
+## 2026-12-02
+
+### Additions and New Features
+
+- Add 407 credited Brickshelf photos across 51 past shows, bringing each to ten photos.
+  Add the first stills to Cantigny's December 2010 page and recover club display photos for
+  Day Out with Thomas, the 2004 Midwest LEGO Train Show, and the 2009 Geneva History Center show.
+
+### Behavior or Interface Changes
+
+- Credit Kerry by first name in public photo credits.
+- Keep the 2003 What Will You Make? event page and photos at their existing address. Remove the
+  event from Past shows and show navigation. Clarify that a show requires a club display.
+
 ## 2026-12-01
 
 ### Additions and New Features

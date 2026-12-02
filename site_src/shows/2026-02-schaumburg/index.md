@@ -74,6 +74,6 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 
 ### Photo credit
 
-NILTC member photo archive; uploaded by Kerbear.
+NILTC member photo archive; uploaded by Kerry.
 
 <!-- END GENERATED: show-photo-credit -->

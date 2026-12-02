@@ -175,6 +175,10 @@ Markdown page, then check the monthly chronology and show page in preview. For a
 the venue entry, add an approved item under `events:`, and create its Markdown page. Check exact
 dates in the calendar, Home, and ZIP finder when applicable.
 
+Include events with a club display in the show listings. Set `listed_as_show: false` to keep a
+standalone event page and its photos at the same address while omitting it from show listings and
+show-to-show navigation.
+
 ## Add photos and diagrams
 
 Use [SOCIAL_IMAGE_CATALOG.md](SOCIAL_IMAGE_CATALOG.md) to find archived show photos,

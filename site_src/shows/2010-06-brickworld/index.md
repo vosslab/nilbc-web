@@ -88,6 +88,30 @@ Westin North Shore Hotel, Wheeling, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/shedd_aquarium_model.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/shedd_aquarium_model.webp" alt="A white model of the Shedd Aquarium with a domed roof, a blue pool, and a path through its grounds." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4539907.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4539907.webp" alt="A railway line beside a brick-built desert scene." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4539994.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4539994.webp" alt="A group of brightly colored models beside parallel tracks." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4540014.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4540014.webp" alt="A town and garden spread across a railway curve." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4540204.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4540204.webp" alt="A waterfront with buildings, boats, and blue canals." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4540212.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_435665_4540212.webp" alt="A green landscape surrounded by an oval of track." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_436439_4543046.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_436439_4543046.webp" alt="A black and orange truck on a model city street." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_436439_4543055.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_436439_4543055.webp" alt="Several trains lined up on parallel tracks." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_436439_4543060.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/brickshelf_436439_4543060.webp" alt="A view at street level between brick-built storefronts." width="1067" height="1600" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

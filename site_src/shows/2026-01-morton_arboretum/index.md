@@ -65,7 +65,7 @@ breadcrumb_parent: shows/index.md
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-01-morton_arboretum/photos/morton_illuminated_knights_2026.webp"><img src="../../assets/images/shows/2026-01-morton_arboretum/photos/morton_illuminated_knights_2026.webp" alt="LEGO knights on horses with red-and-blue lion-emblem coverings beside a half-timbered building with glowing amber wall lamps." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Mounted knights in warm model lighting, Morton Arboretum, January 2026. Credit: NILTC archive; uploaded by Kerbear.</figcaption>
+<figcaption>Mounted knights in warm model lighting, Morton Arboretum, January 2026. Credit: NILTC archive; uploaded by Kerry.</figcaption>
 </figure>
 </div>
 

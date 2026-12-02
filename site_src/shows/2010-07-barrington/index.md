@@ -84,6 +84,30 @@ Barrington
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/red_passenger_train.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/red_passenger_train.webp" alt="A red-and-white passenger train passes buildings along parallel tracks." width="1600" height="1067" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592933.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592933.webp" alt="A wide view of the curved railway, buildings, and model trains." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592952.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592952.webp" alt="A tall red building beside the rails." width="1067" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592961.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592961.webp" alt="Elevated tracks and a covered bridge over wooded brick terrain." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592969.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592969.webp" alt="Model storefronts including a restaurant with a red EAT sign." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593028.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593028.webp" alt="An open-backed building full of rooms and brick-built furniture." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593042.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593042.webp" alt="A red and white model airplane on a tan base." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593067.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593067.webp" alt="A green stretch of railway with buildings and figures." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593452.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593452.webp" alt="A view down the track alongside multistory brick buildings." width="1067" height="1600" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

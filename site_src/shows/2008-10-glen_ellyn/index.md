@@ -85,6 +85,30 @@ The dates come from photographs taken at the display on both days.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-10-glen_ellyn/photos/elevated_city_railway.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/elevated_city_railway.webp" alt="An elevated railway curves in front of brightly colored city buildings." width="1600" height="1200" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490008.webp" alt="A rocky island with a small brick building and trees." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490010.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490010.webp" alt="A row of narrow brick buildings overlooking a street." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490031.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490031.webp" alt="Oversized minifigures beside a red club sign." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490142.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490142.webp" alt="An overhead view of a busy town intersection." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490236.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490236.webp" alt="A close view of a gray brick-built spacecraft." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490245.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490245.webp" alt="A wide view of skyscrapers and curved tracks." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490443.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490443.webp" alt="A display of tall, colorful brick-built figures." width="1600" height="1200" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490455.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490455.webp" alt="Yellow construction equipment in a sandy work site." width="1600" height="1200" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

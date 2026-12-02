@@ -33,6 +33,30 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-02-geneva/photos/space_train.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/space_train.webp" alt="A black-and-green space train with raised fins sits on parallel tracks." width="890" height="668" loading="lazy"></a>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102311.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102311.webp" alt="A yellow and black boxcar with a LEGO logo." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1103968.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1103968.webp" alt="Rows of white-armored minifigures outside a red storefront." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102248.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102248.webp" alt="A brown three-headed dog in a brick-built room." width="657" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102254.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102254.webp" alt="A blue-roofed building beside a village railway." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1104014.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1104014.webp" alt="A black hot rod on the model street." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102243.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102243.webp" alt="A small newsstand with a green awning." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102222.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1102222.webp" alt="A black steam locomotive on the exhibit tracks." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1103875.webp"><img src="../../assets/images/shows/2005-02-geneva/photos/brickshelf_117021_1103875.webp" alt="A yellow box truck passing a brick-built landscape." width="890" height="668" loading="lazy"></a>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -19,14 +19,50 @@ Cantigny
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp" alt="A light covering of snow outside the Cantigny Park visitor center." width="890" height="668" fetchpriority="high"></a>
-<figcaption>Cantigny Park during the 2004 Midwest LEGO Train Show.</figcaption>
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019733.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019733.webp" alt="A wide view of the city skyline and its elevated railway." width="890" height="668" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp" alt="A light covering of snow outside the Cantigny Park visitor center." width="890" height="668" loading="lazy"></a>
+<figcaption>Cantigny Park during the 2004 Midwest LEGO Train Show.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018112.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018112.webp" alt="A large brick-built spider beside curving tracks." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019734.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019734.webp" alt="A green and yellow locomotive next to a signal gantry." width="779" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018122.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018122.webp" alt="Minifigures gathered around a tall fireplace." width="640" height="480" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019736.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019736.webp" alt="A green Victorian-style house atop a rocky slope." width="575" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018128.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018128.webp" alt="A small brick shop with a snow-covered roof." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018134.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018134.webp" alt="A grand brick-built museum with a gray dome." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018146.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018146.webp" alt="A locomotive emerging beside a sign that reads Rock Ridge." width="890" height="668" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019742.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019742.webp" alt="A tower with a large white platform above the model railway." width="501" height="668" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
