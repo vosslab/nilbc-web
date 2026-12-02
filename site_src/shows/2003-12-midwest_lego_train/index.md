@@ -135,6 +135,6 @@ Cantigny
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=65252) &middot; Kenn collection on Brickshelf.
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=65252) &middot; Brickshelf (Kenn).
 
 <!-- END GENERATED: show-photo-credit -->

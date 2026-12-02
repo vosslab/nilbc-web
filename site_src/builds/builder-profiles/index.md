@@ -50,7 +50,7 @@ Roger explained how he built the NeotroN Off World Mining Camp with climbing tra
 
 <figure class="builder-profile__photo">
 <img src="../../assets/images/shows/2016-06-brickworld/photos/paris_night.webp" width="900" height="600" alt="White lights outline a LEGO Eiffel Tower above a dark Paris street scene." loading="lazy">
-<figcaption>The LEGO Eiffel Tower, lit by JIM at Brickworld Chicago 2016. <span class="builder-profile__credit">Photo credit &middot; Northern Illinois LEGO Train Club</span></figcaption>
+<figcaption>The LEGO Eiffel Tower, lit by JIM at Brickworld Chicago 2016. <span class="builder-profile__credit">Photo credit &middot; NILTC</span></figcaption>
 </figure>
 
 ## JIM { #jim }

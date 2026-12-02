@@ -160,6 +160,6 @@ The club report describes member modules, including a Swiss module with a workin
 
 ### Photo credit
 
-[Original club photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798) &middot; remy collection on Brickshelf.
+[Original club photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798) &middot; Brickshelf (remy).
 
 <!-- END GENERATED: show-photo-credit -->

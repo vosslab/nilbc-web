@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/morton_railway_city_overview_2024.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/morton_railway_city_overview_2024.webp" alt="A large LEGO city and railway layout with tall buildings and a green arched structure, surrounded by visitors in the exhibition room." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>City and railway display at Morton Arboretum, February 2024. Credit: NILTC archive; uploaded by Neil V..</figcaption>
+<figcaption>City and railway display. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -51,39 +51,39 @@ Andrew, Derek, Jim, Kevin, Mark, Matt, Michael, Neil, Roger, Scott H., Steve.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/off_road_buggy.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/off_road_buggy.webp" alt="A helmeted minifigure drives a gray-and-red off-road buggy past white roadside posts." width="1028" height="1286" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/meeting_train_noses.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/meeting_train_noses.webp" alt="The noses of a white streamlined train and a blue engine with a face meet on neighboring model tracks." width="824" height="1028" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/red_roofed_hotel.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/red_roofed_hotel.webp" alt="A white model hotel with red roofs stands below the club banner." width="1028" height="1286" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/autumn_rocks.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/autumn_rocks.webp" alt="A large green and gray brick-built figure stands amid trees and orange foliage beside the tracks." width="1028" height="1286" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/scarecrow_seedlings.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/scarecrow_seedlings.webp" alt="A minifigure scarecrow in a red shirt stands among rows of green seedlings." width="1080" height="1350" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/purple_shop_awnings.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/purple_shop_awnings.webp" alt="Minifigures line a sidewalk beneath purple shop awnings on a model city street." width="1080" height="1350" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/horned_dinosaur.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/horned_dinosaur.webp" alt="A brown horned dinosaur stands among low plants in front of a model street." width="824" height="1028" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/mr_ed.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/mr_ed.webp" alt="A gray LEGO horse stands under a brick-built speech bubble that reads &quot;Hello, I&#x27;m Mr. Ed.&quot;" width="1028" height="1286" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-02-morton_arboretum/photos/pond_musicians.webp"><img src="../../assets/images/shows/2024-02-morton_arboretum/photos/pond_musicians.webp" alt="Three minifigure musicians play lutes and a flute beside a model pond." width="1028" height="1286" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 </div>
 

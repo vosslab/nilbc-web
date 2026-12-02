@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp" alt="LEGO freight cars on parallel tracks, including a brown coal hopper and a red wagon carrying a yellow backhoe beside a pink-dressed minifigure." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Freight railway detail, Schaumburg, February 2026.</figcaption>
+<figcaption>Freight railway detail.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -51,15 +51,15 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026.webp" alt="Brick-built Mater tow truck and red Lightning McQueen on a gray tiled street, with a pink-dressed minifigure between them and buildings behind." width="1600" height="1228" loading="lazy"></a>
-<figcaption>Mater and Lightning McQueen, Schaumburg, February 2026.</figcaption>
+<figcaption>Mater and Lightning McQueen.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_pixel_flower_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_pixel_flower_2026.webp" alt="A black-outlined LEGO pixel flower with red petals, a yellow center, and green leaves in a reddish-brown pot, with a pink-dressed minifigure and curved railway tracks." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Pixel flower beside the railway, Schaumburg, February 2026.</figcaption>
+<figcaption>Pixel flower beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_medieval_forge_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_medieval_forge_2026.webp" alt="Medieval-style LEGO forge with a tan roof, gray-and-white masonry, a covered hearth, tool-filled crates, and minifigures on green baseplates." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Medieval forge detail, Schaumburg, February 2026.</figcaption>
+<figcaption>Medieval forge detail.</figcaption>
 </figure>
 </div>
 
@@ -74,6 +74,6 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 
 ### Photo credit
 
-NILTC member photo archive; uploaded by Kerry.
+NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

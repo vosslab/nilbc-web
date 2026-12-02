@@ -18,7 +18,7 @@ Elgin
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2018-11-elgin/photos/exhibit_overview.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/exhibit_overview.webp" alt="A wide view of the brick-built city layout shows tall tan and green towers and tracks beside the display edge." width="1600" height="1066" fetchpriority="high"></a>
-<figcaption>The city display in Elgin.</figcaption>
+<figcaption>City display.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -56,6 +56,6 @@ The library reported about 180 feet of track and displays from 13 club members.
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook album.
 
 <!-- END GENERATED: show-photo-credit -->

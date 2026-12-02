@@ -12,7 +12,7 @@ museums, conventions, and community events across the Chicago area.
 
 [![A busy brick-built harbor at the September 2025 Barrington Area Library show.](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp){ .editorial-photo width="1600" height="1200" }](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp)
 *[Whales in the harbor at Barrington Area Library, September 2025](shows/2025-09-barrington/index.md).
-Photo: NILTC archive; uploaded by Jason C.*
+Photo: NILTC archive.*
 
 ## Room and loading requirements
 

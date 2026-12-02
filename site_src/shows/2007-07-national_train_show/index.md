@@ -20,7 +20,7 @@ Detroit, MI
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/detroit_city_layout.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/detroit_city_layout.webp" alt="A miniature city with red, tan, and green skyscrapers stands alongside a sweeping railway curve." width="864" height="648" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -84,39 +84,39 @@ The club contributed to the joint LEGO display at the National Train Show.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/niltc_exhibit_banner.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/niltc_exhibit_banner.webp" alt="The Northern Illinois LEGO Train Club banner hangs at the Detroit train show." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747226.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747226.webp" alt="Trains running along the edge of the club display." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747227.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747227.webp" alt="The skyline of the club layout under the convention hall lights." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747230.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747230.webp" alt="A brick-built railway station labeled Crystal Lake." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747232.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747232.webp" alt="A yellow maintenance vehicle on the model street." width="600" height="800" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747237.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747237.webp" alt="A steam locomotive in front of a gray manor and trees." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747238.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747238.webp" alt="A sand-colored Star Wars diorama in the convention hall." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747240.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747240.webp" alt="A railway bridge on a rocky section at the front of the layout." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747242.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/brickshelf_277911_2747242.webp" alt="A minifigure pushing a walker across a model street." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 </div>
 

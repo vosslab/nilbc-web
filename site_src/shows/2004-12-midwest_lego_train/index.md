@@ -34,7 +34,7 @@ Cantigny
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp" alt="A light covering of snow outside the Cantigny Park visitor center." width="890" height="668" loading="lazy"></a>
-<figcaption>Cantigny Park during the 2004 Midwest LEGO Train Show.</figcaption>
+<figcaption>Cantigny Park visitor center.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018112.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1018112.webp" alt="A large brick-built spider beside curving tracks." width="640" height="480" loading="lazy"></a>
@@ -74,6 +74,6 @@ Cantigny
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=82977) &middot; Brickshelf album by Kenn.
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=82977) &middot; Brickshelf (Kenn).
 
 <!-- END GENERATED: show-photo-credit -->

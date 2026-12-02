@@ -95,6 +95,6 @@ Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 
 ### Photo credit
 
-NILTC archive; uploaded by Kerry.
+NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

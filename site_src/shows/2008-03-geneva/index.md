@@ -125,6 +125,6 @@ document the display on both days.
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=306958) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=306958) &middot; Brickshelf (Matt DeLanoy).
 
 <!-- END GENERATED: show-photo-credit -->

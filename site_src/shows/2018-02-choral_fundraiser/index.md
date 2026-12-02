@@ -100,6 +100,6 @@ The Chicago Choral Artists fundraiser took place in the Grace Lutheran School gy
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook album.
 
 <!-- END GENERATED: show-photo-credit -->

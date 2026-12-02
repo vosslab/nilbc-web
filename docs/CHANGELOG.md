@@ -14,6 +14,8 @@
 
 ### Behavior or Interface Changes
 
+- Shorten public photo source credits across the site. Remove repeated show names and dates
+  from gallery captions and retain archive uploader details in the catalog comments.
 - Require evidence for the exact event before adding a show photo. Exclude promotional images
   and off-site preparation from show galleries.
 - Show branch and campus qualifiers on a second line in Past shows. Use the same series names

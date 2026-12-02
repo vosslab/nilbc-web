@@ -15,7 +15,7 @@ A builder says the locomotive is a [MOC](#moc) and the train is heading onto the
 <figcaption markdown="1">
 Freight yard at [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md).
 The parallel tracks form the [yard](#yard); the locomotives and cars are
-[rolling stock](#rolling-stock). Photo: NILTC archive; uploaded by Jason C.
+[rolling stock](#rolling-stock). Photo: NILTC archive.
 </figcaption>
 </figure>
 

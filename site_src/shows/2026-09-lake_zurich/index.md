@@ -37,7 +37,7 @@ Lake Zurich
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_market_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_market_2026.webp" alt="Minifigures hold green vegetables beside a market cart beneath a dark-red-and-cream striped canopy; a white chicken stands nearby." width="1487" height="1600" loading="lazy"></a>
-<figcaption>Market stall at Ela Area, September 2026.</figcaption>
+<figcaption>Market stall.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_facade_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_facade_2026.webp" alt="A gray brick-built facade with arched windows, brown flower boxes, blue shop awnings, and a sidewalk bench." width="1078" height="1600" loading="lazy"></a>
@@ -99,6 +99,6 @@ Adam, Chris, DT, Kerry, Mark (Horse, Art, Drive), Matt, Neil, Roger (Space), Ste
 
 ### Photo credit
 
-NILTC archive; uploaded by Kerry.
+NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

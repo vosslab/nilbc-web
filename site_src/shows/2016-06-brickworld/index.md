@@ -19,7 +19,7 @@ Schaumburg, IL, 60173
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2016-06-brickworld/photos/paris_night.webp"><img src="../../assets/images/shows/2016-06-brickworld/photos/paris_night.webp" alt="A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night." width="900" height="600" fetchpriority="high"></a>
-<figcaption>Paris at Brickworld 2016.</figcaption>
+<figcaption>Paris in bricks.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -35,6 +35,6 @@ Schaumburg, IL, 60173
 
 ### Photo credit
 
-Northern Illinois LEGO Train Club.
+NILTC.
 
 <!-- END GENERATED: show-photo-credit -->

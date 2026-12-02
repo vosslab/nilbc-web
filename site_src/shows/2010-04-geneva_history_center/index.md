@@ -119,6 +119,6 @@ Geneva, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=432738) &middot; Brickshelf album by Kevin K. (ErasureMode).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=432738) &middot; Brickshelf (Kevin K.).
 
 <!-- END GENERATED: show-photo-credit -->

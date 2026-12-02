@@ -18,7 +18,7 @@ Palatine
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2024-05-palatine/photos/pig_truck.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/pig_truck.webp" alt="A blue LEGO truck carries a load of pigs past a police motorcycle on the model street." width="1080" height="1351" fetchpriority="high"></a>
-<figcaption>Credit: NILTC club Facebook account.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -55,11 +55,11 @@ Anna, Derek, DT, Eric, Jason, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, St
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-05-palatine/photos/colorful_horses.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/colorful_horses.webp" alt="Rows of colorful brick-built horses fill a white display base near a model railway." width="1310" height="792" loading="lazy"></a>
-<figcaption>Credit: NILTC club Instagram account.</figcaption>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-05-palatine/photos/flor_hotel.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/flor_hotel.webp" alt="A black sign reading Flor Hotel sits above rows of small windows on a white LEGO facade." width="1600" height="753" loading="lazy"></a>
-<figcaption>Credit: NILTC member photo archive.</figcaption>
+<figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 </div>
 

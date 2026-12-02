@@ -75,6 +75,6 @@ Cityscapes and running trains filled the display.
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->

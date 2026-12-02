@@ -97,6 +97,6 @@ Oak Lawn
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook album.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -20,7 +20,7 @@ Mid-America Center, Council Bluffs, IA
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_farm_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_farm_2026.webp" alt="A LEGO farm with a gray-roofed farmhouse, a red barn with exposed tan roof framing, a silo, a blue stream and bridges, and horse-drawn buggies." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Farm exhibit at Brick Days Omaha, April 2026. Credit: NILTC member photo archive; uploaded by Artemis3494.</figcaption>
+<figcaption>Farm exhibit.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -102,15 +102,15 @@ Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp" alt="A gray LEGO industrial cutaway with a glowing green column, yellow-railed platforms, pipes, minifigures, and a raised grated walkway." width="1600" height="887" loading="lazy"></a>
-<figcaption>Illuminated industrial cutaway at Brick Days Omaha, April 2026. Credit: NILTC member photo archive.</figcaption>
+<figcaption>Illuminated industrial cutaway.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp" alt="A long gray LEGO spacecraft with four rounded tanks, a yellow truss frame, dense pipework, and smaller models displayed behind it." width="1600" height="897" loading="lazy"></a>
-<figcaption>Space tanker with four rounded tanks at Brick Days Omaha, April 2026. Credit: NILTC member photo archive.</figcaption>
+<figcaption>Space tanker with four rounded tanks.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp" alt="Spacecraft models on raised stands beside curving model railway track and ribbed hoops, illuminated in blue-violet light with bright green and orange details." width="1251" height="1600" loading="lazy"></a>
-<figcaption>Space-themed tabletop display under blue-violet lighting, Brick Days Omaha, April 2026. Credit: NILTC member photo archive.</figcaption>
+<figcaption>Space-themed tabletop display under blue-violet lighting, Brick Days Omaha, April 2026.</figcaption>
 </figure>
 </div>
 
@@ -119,3 +119,11 @@ Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
 ## External links
 
 - [LOLUG Brick Days Omaha 2026 event listing](https://www.lolugclub.org/event/brick-days-omaha-2026/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC archive.
+
+<!-- END GENERATED: show-photo-credit -->

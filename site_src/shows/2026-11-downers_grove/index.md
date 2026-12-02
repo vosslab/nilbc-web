@@ -122,6 +122,6 @@ Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott H., Scott R., Sta
 
 ### Photo credit
 
-NILTC archive; uploaded by Yash.
+NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -18,7 +18,7 @@ Glen Ellyn
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/freight_yard.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/freight_yard.webp" alt="Locomotives, colorful loads, and freight cars crowd a miniature yard." width="720" height="540" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -84,39 +84,39 @@ his Millennium Falcon build.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/colorful_diesel_locomotives.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/colorful_diesel_locomotives.webp" alt="Blue, red, and orange freight locomotives stand side by side." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778781.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778781.webp" alt="A white Brickworld freight car on the rails." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778823.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778823.webp" alt="Parallel tracks passing brick-built houses and gardens." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778850.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778850.webp" alt="A model restaurant with a large red EAT sign." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778870.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778870.webp" alt="A cream-colored brick house with a brown roof." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802358.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802358.webp" alt="Minifigures on the roof of a building beside the railway." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802363.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802363.webp" alt="A gray exhibit enclosure surrounded by palm trees." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802383.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802383.webp" alt="A green garden crowded with tiny figures." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802418.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802418.webp" alt="A gray spacecraft with illuminated blue windows." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 </div>
 

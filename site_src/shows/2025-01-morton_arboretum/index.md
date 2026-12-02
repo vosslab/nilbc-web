@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp"><img src="../../assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp" alt="A gray LEGO castle gate above blue model water, with a lowered brown drawbridge, horse and cart, guards, and a boat with a white eagle-emblem sail." width="1600" height="1146" fetchpriority="high"></a>
-<figcaption>Castle gate and drawbridge, Morton Arboretum, January 2025.</figcaption>
+<figcaption>Castle gate and drawbridge.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -59,6 +59,6 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Jason, Jim, Kerry (Castle
 
 ### Photo credit
 
-NILTC archive; uploaded by Kerry.
+NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

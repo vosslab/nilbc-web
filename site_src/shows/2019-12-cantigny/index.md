@@ -18,7 +18,7 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp"><img src="../../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp" alt="A winding brick-built town and railway fill an island display in front of a fireplace and club banner." width="1600" height="1066" fetchpriority="high"></a>
-<figcaption>The Cantigny layout in 2019.</figcaption>
+<figcaption>Layout overview.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -59,6 +59,6 @@ Neighborhood.
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook album.
 
 <!-- END GENERATED: show-photo-credit -->

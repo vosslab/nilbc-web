@@ -32,6 +32,6 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->

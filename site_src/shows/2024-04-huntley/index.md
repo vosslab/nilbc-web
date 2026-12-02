@@ -68,6 +68,6 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Scott R.,
 
 ### Photo credit
 
-NILTC club Instagram account.
+NILTC Instagram post.
 
 <!-- END GENERATED: show-photo-credit -->

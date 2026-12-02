@@ -71,6 +71,6 @@ This was the club's first show at Addison Public Library, according to Kevin K.'
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=409094) &middot; Brickshelf album by Kevin K. (ErasureMode).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=409094) &middot; Brickshelf (Kevin K.).
 
 <!-- END GENERATED: show-photo-credit -->

@@ -152,6 +152,6 @@ Andrew, Derek, Eric, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Stash, Steve
 
 ### Photo credit
 
-NILTC club Instagram account.
+NILTC Instagram post.
 
 <!-- END GENERATED: show-photo-credit -->

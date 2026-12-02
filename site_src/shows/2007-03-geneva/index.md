@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-03-geneva/photos/city_railway_layout.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/city_railway_layout.webp" alt="Multiple rail lines curve through a dense city of tall brick-built buildings." width="720" height="540" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -84,39 +84,39 @@ breadcrumb_parent: shows/index.md
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water.webp" alt="Gray railway arches and rocky cliffs frame blue water below the layout." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375117.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375117.webp" alt="A brick-built dinosaur on a twisting path." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375223.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375223.webp" alt="A blue-roofed village beside railway curves and a water tower." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375282.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375282.webp" alt="An open-backed office model with rows of furnished rooms." width="600" height="800" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375289.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375289.webp" alt="A red and white corner building beside the exhibition track." width="600" height="800" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375300.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_240053_2375300.webp" alt="A white Ghostbusters car near a tunnel entrance." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_239541_2372484.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_239541_2372484.webp" alt="Brick-built flowers beneath a passing passenger train." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_239541_2372530.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_239541_2372530.webp" alt="A brick-built station platform beside the railway." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/brickshelf_239541_2372556.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/brickshelf_239541_2372556.webp" alt="An overhead view of a city intersection with white-armored minifigures." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 </div>
 

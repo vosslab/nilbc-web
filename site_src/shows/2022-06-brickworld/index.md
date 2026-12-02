@@ -90,7 +90,7 @@ Schaumburg, IL, 60173
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->
 

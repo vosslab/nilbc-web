@@ -73,6 +73,6 @@ The Chicago Tribune highlighted the detailed scenes that trains traveled through
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-03-aurora/photos/aurora_winter_railway_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_winter_railway_2026.webp" alt="A snow-covered brick-built woodland railway with bridges, a dark mill-like building, and connected architectural displays on black-skirted tables beside tall library windows." width="1600" height="900" fetchpriority="high"></a>
-<figcaption>Winter railway and connected displays at Aurora Public Library, March 2026. Credit: NILTC archive; uploaded by Scooty-Puff Jr..</figcaption>
+<figcaption>Winter railway and connected displays.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -52,11 +52,11 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp" alt="Snow-covered brick-built evergreen trees around a dark river, with a pale gray railway bridge on red-brown piers and a smaller brown trestle bridge upstream." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Snowy river and railway bridges at Aurora Public Library, March 2026. Credit: NILTC archive; uploaded by Devastated.</figcaption>
+<figcaption>Snowy river and railway bridges.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_towers_railway_2026.webp" alt="A pale turquoise and white brick-built palace-like building beside a dark clock tower, with curving railway tracks and more displays extending down a sunlit library atrium." width="1600" height="900" loading="lazy"></a>
-<figcaption>Towers beside the railway at Aurora Public Library, March 2026. Credit: NILTC archive; uploaded by Scooty-Puff Jr..</figcaption>
+<figcaption>Towers beside the railway.</figcaption>
 </figure>
 </div>
 
@@ -65,3 +65,11 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 ## External links
 
 - [Aurora Public Library - Santori Branch](https://aurorapubliclibrary.org/SantoriLibrary)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC archive.
+
+<!-- END GENERATED: show-photo-credit -->

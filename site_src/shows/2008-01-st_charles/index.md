@@ -121,6 +121,6 @@ This was the club's first show at St. Charles Public Library, according to Matt 
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=294681) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=294681) &middot; Brickshelf (Matt DeLanoy).
 
 <!-- END GENERATED: show-photo-credit -->

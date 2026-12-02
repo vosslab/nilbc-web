@@ -67,10 +67,12 @@ This hypothetical record describes one canonical image exported from a larger so
   height: 1200
 ```
 
-- Use concise, descriptive alt text and truthful captions. Identify only the scene, event, date,
-  and people supported by the available evidence.
-- Keep documented credits and public source links where appropriate. Distinguish the uploader
-  or collection owner from the photographer; do not turn an uploader credit into "Photos by."
+- Use concise, descriptive alt text and captions. On a show page, describe the scene and leave
+  the show name and dates in the page heading and introductory details.
+- Use short, accurate public source credits such as "NILTC Facebook post" or "NILTC archive."
+  Preserve required photographer and license credits. Record archive uploaders in the photo
+  catalog's source comments and keep original post links and private identifiers in the private
+  media records.
 - Keep the existing once-on-page-load photo-variety preference, not timed autoplay. This policy
   does not change gallery selection, the weekly homepage spotlight, or the presentation framework.
 - Preserve the prohibition on AI-authored event prose, show recaps, and awards narratives in

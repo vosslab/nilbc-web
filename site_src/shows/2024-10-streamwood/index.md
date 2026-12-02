@@ -18,7 +18,7 @@ Streamwood
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp" alt="A green LEGO monster between brown and yellow high-rises, with miniature street figures, vehicles, and a black-and-red steam locomotive in front." width="1230" height="1030" fetchpriority="high"></a>
-<figcaption>Monster and city detail, Poplar Creek Public Library, October 2024. Credit: NILTC archive; uploaded by PepaQuin.</figcaption>
+<figcaption>Monster and city detail.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -104,7 +104,6 @@ Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-10-streamwood/photos/monster_and_corn_minifigure.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/monster_and_corn_minifigure.webp" alt="A corn-costumed minifigure hangs upside down between sections of a large green LEGO monster." width="1021" height="1600" loading="lazy"></a>
-<figcaption>Credit: NILTC member photo archive.</figcaption>
 </figure>
 </div>
 
@@ -116,6 +115,8 @@ Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
+### Photo credit
 
+NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

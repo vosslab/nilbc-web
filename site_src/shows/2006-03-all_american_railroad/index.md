@@ -20,7 +20,7 @@ La Grange, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/skyscrapers_and_track.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/skyscrapers_and_track.webp" alt="A row of blue, green, and tan skyscrapers stands behind the railway." width="720" height="540" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -85,39 +85,39 @@ La Grange, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/long_city_block.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/long_city_block.webp" alt="Model trains and city streets run past a long row of brick-built towers." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1693999.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1693999.webp" alt="A train seen through a black truss bridge." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1694011.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1694011.webp" alt="A red steam train beside a blue-roofed village building." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1694019.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1694019.webp" alt="A black cat figure in a brick-built doorway." width="668" height="890" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694058.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694058.webp" alt="A silver and black spacecraft-shaped model at track level." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694069.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694069.webp" alt="Several passenger trains lined up across parallel tracks." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694087.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694087.webp" alt="A red brick-built dragon near a blue vehicle." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694091.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694091.webp" alt="A gray domed museum lined with columns." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694099.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694099.webp" alt="A red passenger trolley on the display railway." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 </div>
 

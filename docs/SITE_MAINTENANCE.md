@@ -217,9 +217,10 @@ for the grid, show-page or lead image, and native direct-image viewing; do not a
 
 Add ordered photos to [show_media.yml](../data/show_media.yml), keyed by the catalog event ID.
 Put a wide photo of the actual display first. Include one `path` relative to `site_src/`, concise
-`alt` text, and that WebP's actual pixel `width` and `height`. Add a supported `caption`, documented
-`credit`, and the original public gallery as `source_url` when available. Distinguish an uploader
-from the photographer. Set `gallery: true` on one photo per show to feature it in the Show gallery.
+`alt` text, and that WebP's actual pixel `width` and `height`. Add a scene-specific `caption` and
+a short, verified `credit`. Record uploader details in YAML comments. Add an accessible public
+gallery as `source_url` when available and keep Facebook links in the private media records.
+Set `gallery: true` on one photo per show to feature it in the Show gallery.
 The homepage spotlight rotates among those photos from completed public shows. A new selection
 takes effect each Monday through the existing GitHub Pages builds.
 

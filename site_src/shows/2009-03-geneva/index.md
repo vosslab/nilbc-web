@@ -70,6 +70,6 @@ breadcrumb_parent: shows/index.md
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=373952) &middot; Brickshelf album by Kevin K. (ErasureMode).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=373952) &middot; Brickshelf (Kevin K.).
 
 <!-- END GENERATED: show-photo-credit -->

@@ -69,7 +69,7 @@ breadcrumb_parent: shows/index.md
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->
 

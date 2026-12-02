@@ -20,7 +20,7 @@ Cantigny
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/village_railway_curve.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/village_railway_curve.webp" alt="Rail tracks curve around blue-roofed village buildings and a wooded hillside." width="720" height="540" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -87,39 +87,39 @@ Cantigny
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/vehicles_on_the_rails.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/vehicles_on_the_rails.webp" alt="A light blue car and a red steam locomotive sit among several tracks." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2165074.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2165074.webp" alt="A black steam locomotive on a pale stretch of track." width="974" height="553" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169942.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169942.webp" alt="A red city building beneath a rooftop billboard." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169949.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169949.webp" alt="A jeep and minifigures at a brick-built park entrance." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169952.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169952.webp" alt="A wide view of the train layout in Cantigny&#x27;s exhibition room." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170127.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170127.webp" alt="Brick-built skyscrapers rising above the display." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170197.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170197.webp" alt="Model trains below a blue elevated structure." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170223.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170223.webp" alt="A sand-colored village populated by minifigures." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170251.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170251.webp" alt="A view from above of a city block and model roads." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 </div>
 

@@ -34,7 +34,7 @@ Saturday evening.
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2018-12-cantigny/photos/cantigny_layout_overview.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/cantigny_layout_overview.webp" alt="A wide view of the central brick-built city layout beneath the ceiling beams and holiday fireplace at Cantigny." width="1600" height="1066" fetchpriority="high"></a>
-<figcaption>The Cantigny layout in 2018.</figcaption>
+<figcaption>Layout overview.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -68,6 +68,6 @@ Saturday evening.
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook album.
 
 <!-- END GENERATED: show-photo-credit -->

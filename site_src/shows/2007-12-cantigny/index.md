@@ -128,6 +128,6 @@ miniature harbor.
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=288287) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=288287) &middot; Brickshelf (Matt DeLanoy).
 
 <!-- END GENERATED: show-photo-credit -->

@@ -20,7 +20,7 @@ Cantigny
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room.webp" alt="A room-wide view of the Cantigny Christmas show layout with city blocks and multiple rail lines." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -86,39 +86,39 @@ first time.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house.webp" alt="A yellow house with a red roof stands by a garden and a white freight car." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken.webp" alt="Dark tentacles rise beside a ship in a brick-built harbor." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3585982.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3585982.webp" alt="A view down the exhibition room with rail lines alongside a blue harbor." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3586168.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3586168.webp" alt="A long brick-built building with a row of barred windows." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3587286.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3587286.webp" alt="Crossing train tracks around a brick-built industrial scene." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3587612.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3587612.webp" alt="A minifigure boat crew aboard a blue and black ship." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578074.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578074.webp" alt="A gray industrial building with three arched bays." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578163.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578163.webp" alt="A model library with white columns and an illuminated window." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578189.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578189.webp" alt="Two tall brick-built skyscrapers beneath the exhibition room windows." width="864" height="1152" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 </div>
 

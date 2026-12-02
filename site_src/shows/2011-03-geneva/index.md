@@ -111,6 +111,6 @@ breadcrumb_parent: shows/index.md
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=467285) &middot; ErasureMode collection on Brickshelf.
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=467285) &middot; Brickshelf (Kevin K.).
 
 <!-- END GENERATED: show-photo-credit -->

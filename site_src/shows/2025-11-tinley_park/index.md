@@ -18,7 +18,7 @@ Tinley Park
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_open_top_brewery_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_open_top_brewery_2025.webp" alt="An open-top reddish-brown LEGO brewery with gray tanks and pipes, minifigures, a glazed entrance, and surrounding model streets and vehicles." width="1200" height="1600" fetchpriority="high"></a>
-<figcaption>Open-top brewery model, Tinley Park, November 2025. Credit: NILTC archive; uploaded by SuzyQLew.</figcaption>
+<figcaption>Open-top brewery model. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -51,11 +51,11 @@ Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_railway_horse_figures_2025.webp" alt="Black model railway vehicles lying on their sides beside gray track, surrounded by rows of colorful brick-built horses on a white display base." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Railway models among brick-built horses, Tinley Park, November 2025. Credit: NILTC archive; uploaded by Andertoons.</figcaption>
+<figcaption>Railway models among brick-built horses. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/tinley_colorful_plaza_2025.webp" alt="Toy figures around a black H-marked LEGO platform bordered by red, green, yellow and blue transparent pieces, with clear columns and a trophy behind it." width="1600" height="820" loading="lazy"></a>
-<figcaption>Colorful plaza detail, Tinley Park, November 2025. Credit: NILTC archive; uploaded by Kerry.</figcaption>
+<figcaption>Colorful plaza detail. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade.webp" alt="White LEGO columns and a balustrade frame a view along a black-tiled model gallery." width="679" height="1600" loading="lazy"></a>
@@ -75,7 +75,7 @@ Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-11-tinley_park/photos/horses_along_the_tracks.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/horses_along_the_tracks.webp" alt="A black model locomotive lies on its side beside two freight cars and a group of brightly colored brick-built horses." width="1080" height="1351" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 </div>
 

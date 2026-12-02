@@ -243,6 +243,6 @@ Geneva, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573) &middot; ErasureMode collection on Brickshelf.
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573) &middot; Brickshelf (Kevin K.).
 
 <!-- END GENERATED: show-photo-credit -->

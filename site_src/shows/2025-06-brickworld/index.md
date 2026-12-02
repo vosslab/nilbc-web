@@ -18,7 +18,7 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp" alt="A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC." width="1600" height="733" fetchpriority="high"></a>
-<figcaption>Collaborative Castle Display by members of NILTC, Brickworld Chicago, June 2025. Credit: NILTC archive; uploaded by PepaQuin.</figcaption>
+<figcaption>NILTC&#x27;s collaborative castle display. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -72,39 +72,39 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/multicolored_animal.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/multicolored_animal.webp" alt="A large multicolored brick-built animal stands among rows of smaller figures beside curved railway tracks." width="1440" height="813" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/knights_on_bridge.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/knights_on_bridge.webp" alt="Knights with white eagles on black shields stand on a gray LEGO bridge over blue water." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/medieval_cottage.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/medieval_cottage.webp" alt="A close-up of a medieval LEGO cottage with a reddish-brown tiled roof, timber framing, and gray stonework." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/village_market.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/village_market.webp" alt="Striped market stalls and minifigure shoppers fill a wooded LEGO village square." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/livestock_pen.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/livestock_pen.webp" alt="LEGO cattle and a pink pig stand in a fenced pen beneath a yellow tree beside a blue-roofed building." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/two_masted_ship.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/two_masted_ship.webp" alt="A brown two-masted LEGO ship sits in blue water beside a wooded bank." width="1440" height="1085" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/village_well.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/village_well.webp" alt="Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall.webp" alt="White flowering vines climb a gray LEGO castle wall with battlements and a bridge over its blue moat." width="1440" height="1085" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/snowy_train_curve.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/snowy_train_curve.webp" alt="Orange locomotives round a snowy LEGO railway curve through evergreen trees, below the club banner." width="1440" height="1440" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook archive.</figcaption>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 </div>
 

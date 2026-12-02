@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/show_layout_curve.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/show_layout_curve.webp" alt="Several railway tracks loop around display buildings and a red-roofed structure." width="864" height="648" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -88,39 +88,39 @@ ready for this display.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/yellow_boxcar.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/yellow_boxcar.webp" alt="A yellow TTX boxcar sits on the railway tracks at the show." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743163.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743163.webp" alt="A red locomotive traveling around a blue-roofed village." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743206.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743206.webp" alt="Sand-colored buildings and figures in a Mos Eisley scene." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743244.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743244.webp" alt="A model root beer stand with a striped awning." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743252.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743252.webp" alt="A city street lined with red and tan buildings." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743287.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277610_2743287.webp" alt="Blue-uniformed minifigures beside a covered wagon and tracks." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+<figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277049_2738083.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277049_2738083.webp" alt="A large red creature on a railway table surrounded by models." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277049_2738098.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277049_2738098.webp" alt="Miniature vehicles outside a brick-built shop beside the track." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277049_2738112.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brickshelf_277049_2738112.webp" alt="Three oversized minifigures riding a gray model vehicle." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 </div>
 

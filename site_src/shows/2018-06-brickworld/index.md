@@ -19,7 +19,7 @@ Schaumburg, IL, 60173
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2018-06-brickworld/photos/convention_city_layout.webp"><img src="../../assets/images/shows/2018-06-brickworld/photos/convention_city_layout.webp" alt="Tall tan and green towers rise above a large brick-built city display in the convention hall." width="1600" height="1066" fetchpriority="high"></a>
-<figcaption>City layout at Brickworld.</figcaption>
+<figcaption>City layout.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -61,6 +61,6 @@ Schaumburg, IL, 60173
 
 ### Photo credit
 
-NILTC club Facebook account.
+NILTC Facebook album.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -136,6 +136,6 @@ Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, 
 
 ### Photo credit
 
-NILTC club Instagram account.
+NILTC Instagram post.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -94,6 +94,6 @@ Jason, Kerry, Mark, Neil, Roger, Stash, Susan, Tyler.
 
 ### Photo credit
 
-NILTC archive; uploaded by Kerry.
+NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -124,6 +124,6 @@ and the public hours.
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=146780) &middot; Brickshelf album by Kenn.
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=146780) &middot; Brickshelf (Kenn).
 
 <!-- END GENERATED: show-photo-credit -->
