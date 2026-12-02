@@ -7,8 +7,8 @@ import pytest
 from site_hooks import builder_profiles
 
 
-def test_builder_profiles_allow_a_profile_pending_photo_links(monkeypatch: object) -> None:
-	"""Keep a future profile public when only its original post is ready."""
+def test_builder_profiles_allow_a_profile_without_a_local_photo(monkeypatch: object) -> None:
+	"""Keep a profile public when only its original post is ready."""
 	monkeypatch.setattr(
 		builder_profiles,
 		"catalog",
@@ -18,7 +18,6 @@ def test_builder_profiles_allow_a_profile_pending_photo_links(monkeypatch: objec
 			"published": date(2026, 11, 28),
 			"source_url": "https://www.facebook.com/NILTC/posts/example",
 			"summary": "A future profile.",
-			"photo_urls": [],
 		}],
 	)
 
@@ -26,7 +25,6 @@ def test_builder_profiles_allow_a_profile_pending_photo_links(monkeypatch: objec
 
 	assert "Future Builder" in markdown
 	assert "Read the original Facebook post" in markdown
-	assert "original Facebook photo links" not in markdown
 
 
 def test_builder_profiles_render_credited_local_photos(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
@@ -49,7 +47,6 @@ def test_builder_profiles_render_credited_local_photos(tmp_path: Path, monkeypat
 		"  published: '2022-01-10'\n"
 		"  source_url: https://www.facebook.com/NILTC/posts/second\n"
 		"  summary: A later profile.\n"
-		"  photo_urls: ['https://example.org/photos/one']\n"
 		"  photo:\n"
 		f"    path: {photo_path}\n"
 		"    width: 1\n"
@@ -70,7 +67,6 @@ def test_builder_profiles_render_credited_local_photos(tmp_path: Path, monkeypat
 	assert markdown.index("#brick-maker") < markdown.index("#first-builder")
 	assert f'src="../../{photo_path}"' in markdown
 	assert 'alt="A castle &amp; trees"' in markdown
-	assert 'href="https://example.org/photos/one"' in markdown
 	assert "The builder&#x27;s castle." in markdown
 	assert 'href="https://example.org/album?photo=2&amp;page=1">Photographer &amp; Club</a>' in markdown
 	assert 'href="https://creativecommons.org/licenses/by-nd/2.0/">CC BY-ND 2.0</a>' in markdown

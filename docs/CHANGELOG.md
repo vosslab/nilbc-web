@@ -10,6 +10,27 @@
 
 ### Behavior or Interface Changes
 
+- Pin the May 2016 Chicago Choral Artists fundraiser to Grace Lutheran School as the likely
+  venue. Cite the Wednesday Journal for the confirmed February 2018 venue.
+- Move venue research notes from the public summaries to page source comments on four shows.
+- Remove the dead Daily Herald link from the 2010 Scarecrow Fest page and retain the official
+  Lincoln Park reference.
+- Update the March 2026 Aurora show to the current Santori Library website.
+- Link the April 2025 Brick Days Omaha show to Brickmania's event calendar after the retirement
+  of the LEGO Ambassador Network site.
+- Pin the retained 2003 What Will You Make? event to the Shops at North Bridge in Chicago.
+- Pin the October 2010 St. Charles Scarecrow Fest to Lincoln Park at West Main and 4th streets.
+- Add Forest View Educational Center's address and campus pin to the January 2007 FIRST LEGO
+  League tournament page. Note the fieldhouse as the likely location within the center.
+- Add the Pheasant Run Resort's historical address and site pin to the June 2002 convention page.
+- Pin the August 2005 LEGO Day at Wonder Works to the museum building in Oak Park.
+- Use the Lyons Township High School Fieldhouse address and map pin for the 2003 All American
+  Railroad Show. Mark the venue as inferred from later editions.
+- Use the McCormick Place campus pin for the October 2010 LEGO KidsFest show page.
+- Add the Johnsburg Public Library street address, directions, and building pin to the
+  April 2011 show page.
+- Remove Facebook photo collection links from show pages and builder profiles. Keep the
+  photos and credits hosted on the site.
 - Remove links to the retired club gallery from seven show pages and direct members to the
   club site's track specifications for track planning.
 - Credit Kerry by first name in public photo credits.
@@ -18,6 +39,7 @@
 
 ### Developer Tests and Notes
 
+- Add a Python checker for external links in the built site with verified Wayback suggestions.
 - Prune duplicate and fixture-specific tests while keeping coverage for public show data,
   track geometry, photo navigation, and accessible map and site navigation.
 

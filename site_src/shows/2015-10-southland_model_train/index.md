@@ -68,7 +68,3 @@ The Southland Model Train Show took place at Harold L. Richards High School,
 
 </div>
 </div>
-
-## External links
-
-- [Show photo album on Facebook](https://www.facebook.com/media/set/?set=a.10153383363373292.1073741994.626358291&type=3)

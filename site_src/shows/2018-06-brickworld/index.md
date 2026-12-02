@@ -55,9 +55,7 @@ Schaumburg, IL, 60173
 
 <!-- END GENERATED: show-photo-gallery -->
 
-## External links
-
-- [Show photo album](https://www.facebook.com/media/set/?set=a.2049215021809994&type=1&l=377e952776)
+## Sources
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

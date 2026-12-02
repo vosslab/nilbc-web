@@ -9,7 +9,12 @@ breadcrumb_parent: shows/index.md
 
 **May 14 - 15, 2016**
 
-River Forest, IL
+Grace Lutheran School gymnasium
+
+7300 Division Street, River Forest, IL 60305
+
+<!-- Venue research: Grace Lutheran School gymnasium is the likely venue based on the
+confirmed 2018 fundraiser. The club's 2016 listing records the dates and River Forest. -->
 
 </div>
 <div class="show-intro__media">
@@ -37,4 +42,3 @@ River Forest, IL
 
 - [Train run on YouTube](https://www.youtube.com/watch?v=fecOJ1u_Nfo)
 - [The train run from another angle](https://www.youtube.com/watch?v=ifHQSbRlGxY)
-- [Show photo album](https://www.facebook.com/media/set/?set=a.10153831285978292.1073742015.626358291&type=3)

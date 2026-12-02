@@ -28,5 +28,4 @@ The show took place at the Warrenville Park District Recreation Center,
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=inOjqYl-z6w)
-- [Photo album on Facebook](https://www.facebook.com/media/set/?set=a.1675567022508131&type=1&l=7e404cd1f0)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204183703/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-christmas-2017)

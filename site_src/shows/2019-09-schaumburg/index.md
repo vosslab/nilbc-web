@@ -52,6 +52,6 @@ breadcrumb_parent: shows/index.md
 
 ### Photo credit
 
-[Original club photos](https://www.facebook.com/media/set/?set=a.2604046339660190) &middot; NILTC club Facebook account.
+NILTC club Facebook account.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -84,4 +84,4 @@ Mark, Neil, Roger, Scott.
 
 ## External links
 
-- [Brick Days Omaha 2025 event listing](https://lan.lego.com/events/event/11314-brick-days-omaha-2025/)
+- [Brick Days Omaha in Brickmania's 2025 event calendar](https://brickmaniatoys.com/events-2025/)

@@ -9,9 +9,11 @@ breadcrumb_parent: shows/index.md
 
 **March 15, 2003**
 
-La Grange
+Lyons Township High School Fieldhouse
 
-IL
+La Grange, IL
+
+<!-- Venue research: The fieldhouse is inferred from later editions of the show. -->
 
 </div>
 <div class="show-intro__media">
@@ -79,3 +81,4 @@ The club brought a reduced layout to the railroad show.
 ## External links
 
 - [Club report](https://news.lugnet.com/announce/?n=2014)
+- [Show organizer and series history](https://www.mwr-nmra.org/divisions/dupage/dupage.aarrs.html)

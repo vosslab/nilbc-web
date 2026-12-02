@@ -10,7 +10,7 @@ own accounts. [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
 
 | Source | Saved images | Where to start |
 | --- | ---: | --- |
-| Facebook | 3,468 | Dated show albums and posts. 134 files also match photo IDs in the builder-profile catalog. |
+| Facebook | 3,468 | Dated show albums and posts. 134 files also match photo IDs in the private builder-profile source notes. |
 | Instagram | 828 | 818 files from the club account and 10 from a third-party account. The sample includes builds, show announcements, and visitor photos. Verify the event or build before choosing a photo. |
 | Discord | 1,336 archived attachments | The main show archive includes display photos and other attachments. Later batches contain 32 Downers Grove photos and 16 files from four recent conventions. Some follow-up files overlap earlier holdings. |
 

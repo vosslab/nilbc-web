@@ -13,6 +13,8 @@ Pheasant Run Resort
 
 St. Charles, IL
 
+The map marks the former resort site. The resort closed in 2020.
+
 </div>
 <div class="show-intro__media">
 

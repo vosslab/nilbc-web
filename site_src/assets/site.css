@@ -555,31 +555,7 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 }
 .md-typeset .builder-profile > p > a:only-child { font-weight: 700; }
 .builder-profile__photo a { text-decoration: underline; text-underline-offset: .15em; }
-.md-typeset .builder-profile details {
-  margin: .6rem 0 0;
-  padding: 0;
-  border: 0;
-  border-block-start: 1px solid var(--nilbc-rule);
-  border-radius: 0;
-  color: inherit;
-  background: transparent;
-  font-size: .75rem;
-  box-shadow: none;
-}
-.md-typeset .builder-profile details > summary {
-  min-block-size: 1.8rem;
-  margin: 0;
-  padding: .35rem 1.2rem .35rem 0;
-  color: var(--nilbc-blue-deep);
-  background: transparent;
-}
-.md-typeset .builder-profile details > summary::before { display: none; }
-.md-typeset .builder-profile details > summary::after {
-  inset-block-start: calc(50% - .5rem);
-  inset-inline-end: 0;
-  color: currentColor;
-}
-.md-typeset .builder-profile :is(a, summary):focus-visible {
+.md-typeset .builder-profile a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 2px;
 }

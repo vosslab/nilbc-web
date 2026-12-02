@@ -14,7 +14,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 PROFILES_PATH = ROOT / "data" / "builder_profiles.yml"
 REQUIRED_FIELDS = {"id", "name", "published", "source_url", "summary"}
-OPTIONAL_FIELDS = {"photo", "photo_urls"}
+OPTIONAL_FIELDS = {"photo"}
 PHOTO_TEXT_FIELDS = {"path", "alt", "caption", "credit"}
 PHOTO_DIMENSIONS = {"width", "height"}
 PHOTO_OPTIONAL_FIELDS = {"source_url", "license", "license_url"}
@@ -111,35 +111,17 @@ def catalog() -> list[dict[str, object]]:
 		if identifier in identifiers:
 			raise ValueError(f"{source}: duplicate id {identifier!r}")
 		identifiers.add(identifier)
-		photo_urls = entry.get("photo_urls", [])
-		if not isinstance(photo_urls, list) or not all(isinstance(url, str) for url in photo_urls):
-			raise ValueError(f"{source}: photo_urls must be a list of links")
 		profile = {
 			"id": identifier,
 			"name": _text(entry["name"], f"{source}: name"),
 			"published": _published(entry["published"], source),
 			"source_url": _url(_text(entry["source_url"], f"{source}: source_url"), f"{source}: source_url"),
 			"summary": _text(entry["summary"], f"{source}: summary"),
-			"photo_urls": [_url(url, f"{source}: photo_urls") for url in photo_urls],
 		}
 		if "photo" in entry:
 			profile["photo"] = _photo(entry["photo"], f"{source}: photo")
 		profiles.append(profile)
 	return sorted(profiles, key=lambda profile: profile["published"])
-
-
-def _photo_links_markdown(photo_urls: list[str]) -> str:
-	"""Render a compact native disclosure containing outbound photo source links."""
-	links = "".join(
-		f'<li><a href="{escape(url, quote=True)}">Photo {index}</a></li>'
-		for index, url in enumerate(photo_urls, start=1)
-	)
-	return (
-		"<details>\n"
-		f"<summary>{len(photo_urls)} original Facebook photo links</summary>\n"
-		f"<ul>{links}</ul>\n"
-		"</details>"
-	)
 
 
 def _photo_html(photo: dict, index: int) -> str:
@@ -181,9 +163,6 @@ def profiles_markdown() -> str:
 			str(profile["summary"]),
 			f'<a href="{post_url}">Read the original Facebook post</a>',
 		))
-		photo_urls = profile["photo_urls"]
-		if photo_urls:
-			entries.append(_photo_links_markdown(photo_urls))
 		entries.append("</article>")
 	entries.append("</div>")
 	markdown = "\n\n".join(entries)

@@ -146,6 +146,12 @@ fox_river_valley_public_library_dundee:
   coordinates: [42.103327, -88.267134]
   source: https://www.frvpld.info/branch/dundee-library
 
+# District 214's own campus map marker.
+forest_view_educational_center:
+  address: 2121 S. Goebbert Road, Arlington Heights, IL 60005
+  coordinates: [42.0463368, -87.9735968]
+  source: https://www.ce.d214.org/contact-us
+
 harper_college:
   address: Building M, 1200 W Algonquin Rd, Palatine, IL 60067
   coordinates: [42.081453, -88.072626]
@@ -174,6 +180,12 @@ illinois_railway_museum:
   coordinates: [42.227140, -88.530604]
   source: https://www.irm.org/contact/
 
+# Coordinates are from the placemark on the library's own map.
+johnsburg_public_library:
+  address: 3000 N. Johnsburg Road, Johnsburg, IL 60051
+  coordinates: [42.381864, -88.236426]
+  source: https://johnsburglibrary.org/contact-the-library/
+
 # Census Geocoder Public_AR_Current matched this address on 2026-11-29.
 joliet_public_library:
   address: 150 N. Ottawa St., Joliet, IL 60432
@@ -187,14 +199,19 @@ joliet_public_library_black_road:
   coordinates: [41.5372841, -88.1663485]
   source: https://jolietlibrary.org/hours-locations/
 
+# The Shops at North Bridge's building pin for the former LEGO store location.
+lego_store_north_bridge:
+  address: 520 N. Michigan Ave., Chicago, IL 60611
+  coordinates: [41.8914765, -87.6249183]
+  source: https://www.theshopsatnorthbridge.com/directory-map
+
 lyons_township_high_school_fieldhouse:
   address: North Campus Fieldhouse, 100 S Brainard Ave, La Grange, IL 60525
   coordinates: [41.812136, -87.879550]
   source: https://www.lths.net/student-resources12/assistant-principals-office/must-see-nc
 
 # Official school contact-page map marker, read 2026-11-29; not its map viewport.
-# The February 2018 event notice names the gymnasium; no 2016 assignment is inferred.
-chicago_choral_artists_fundraiser_show_oak_park_il:
+grace_lutheran_school_gymnasium:
   address: 7300 Division Street, River Forest, IL 60305
   coordinates: [41.9010814, -87.8077052]
   source: https://graceschoolrf.org/contact-us/
@@ -205,6 +222,14 @@ chicago_choral_artists_fundraiser_show_oak_park_il:
   address: 3S260 Warren Avenue, Warrenville, IL 60555
   coordinates: [41.82310753351, -88.180325278511]
   source: https://www.warrenvilleparks.org/about-us/
+
+# Choose Chicago's campus marker. The 2010 KidsFest notice names only McCormick Place.
+# The venue uses the Lake Shore Drive address in its contact information.
+# https://www.mccormickplace.com/about/contact-us/
+mccormick_place:
+  address: 2301 S. Lake Shore Drive, Chicago, IL 60616
+  coordinates: [41.8512289, -87.617034]
+  source: https://www.choosechicago.com/listing/mccormick-place-complex/
 
 mid_america_center:
   address: 1 Arena Way, Council Bluffs, IA 51501
@@ -246,6 +271,12 @@ palatine_public_library:
   coordinates: [42.121842, -88.036866]
   source: https://www.palatinelibrary.org/
 
+# Pin from the former resort listing: https://opendatany.com/place.php?id=ChIJD5fIDRoCD4gR9dviS1hJNC4
+pheasant_run_resort:
+  address: 4051 E. Main St., St. Charles, IL 60174
+  coordinates: [41.920308, -88.255334]
+  source: https://wordpress.cels.anl.gov/computingschool/location-details/directions/
+
 poplar_creek_public_library:
   address: 1405 S Park Ave, Streamwood, IL 60107
   coordinates: [42.008553, -88.175450]
@@ -265,6 +296,12 @@ southland_model_train_show:
   address: Harold L. Richards High School, 10601 S Central Ave, Oak Lawn, IL 60453
   coordinates: [41.699688, -87.759506]
   source: https://www.nasg.org/Dispatch/BackIssues/NASG_DISPATCH_2015_09.pdf
+
+# St. Charles Park District's map pin for Lincoln Park.
+st_charles_lincoln_park:
+  address: W. Main St. and 4th St., St. Charles, IL 60174
+  coordinates: [41.91338, -88.3186]
+  source: https://www.stcparks.org/location/lincoln-park/
 
 st_charles_public_library:
   address: 1 S 6th Ave, St. Charles, IL 60174
@@ -290,3 +327,9 @@ westin_north_shore_hotel:
   address: 601 N Milwaukee Ave, Wheeling, IL 60090
   coordinates: [42.150241, -87.913236]
   source: https://www.marriott.com/en-us/hotels/chiow-the-westin-chicago-north-shore/overview/
+
+# Coordinates are the center of the mapped museum footprint: https://www.openstreetmap.org/way/416824688
+wonder_works_childrens_museum:
+  address: 6445 W. North Ave., Oak Park, IL 60302
+  coordinates: [41.908871, -87.787066]
+  source: https://wonder-works.org/visit/directions/

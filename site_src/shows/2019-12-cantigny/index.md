@@ -59,6 +59,6 @@ Neighborhood.
 
 ### Photo credit
 
-[Original club photos](https://www.facebook.com/media/set/?set=a.2789198494478306) &middot; NILTC club Facebook account.
+NILTC club Facebook account.
 
 <!-- END GENERATED: show-photo-credit -->

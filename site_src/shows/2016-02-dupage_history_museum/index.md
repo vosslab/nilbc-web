@@ -26,9 +26,7 @@ Wheaton, IL, 60187
 </div>
 </div>
 
-## External links
-
-- [Show photo album](https://www.facebook.com/media/set/?set=a.10153619284983292.1073742009.626358291&type=3)
+## Sources
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

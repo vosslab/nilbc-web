@@ -75,4 +75,3 @@ The Chicago Tribune previewed trains and castles for the show at Oak Lawn Librar
 ## External links
 
 - [Chicago Tribune previewed trains and castles](https://www.chicagotribune.com/2016/03/31/lego-trains-castles-to-be-displayed-at-oak-lawn-library/)
-- [Show photo album](https://www.facebook.com/media/set/?set=a.10153753162323292.1073742013.626358291&type=3)

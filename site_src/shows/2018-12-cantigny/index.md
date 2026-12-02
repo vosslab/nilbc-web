@@ -63,7 +63,6 @@ Saturday evening.
 - [2018 Cantigny show album by Cale Leiphart](https://www.flickr.com/photos/steampoweredbricks/albums/72157676650475428/)
 - [Cale Leiphart's show report](https://brickmodelrailroader.com/index.php/2018/12/14/2018-cantigny-park-christmas-train-show/)
 - [Chicago Tribune preview](https://www.chicagotribune.com/2018/11/28/lego-train-show-chugs-into-cantigny/)
-- [More show photos on the club's Facebook page](https://www.facebook.com/media/set/?set=a.2131325796932249&type=1&l=960cd3ab7a)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

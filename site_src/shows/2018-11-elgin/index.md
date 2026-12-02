@@ -50,7 +50,6 @@ The library reported about 180 feet of track and displays from 13 club members.
 ## External links
 
 - [Library annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17)
-- [Photo album on Facebook](https://www.facebook.com/media/set/?set=a.2081250191939810&type=1&l=6ab833172d)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204202550/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-elgin-2018)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

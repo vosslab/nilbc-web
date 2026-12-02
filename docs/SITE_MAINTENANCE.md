@@ -83,6 +83,7 @@ When linking to a venue from a show page, use the venue's official catalog name 
 - Give the page one main heading that identifies the catalog show. Put the public dates and
   venue where a visitor can find them. Include the town and street address when recorded.
   A venue named in the heading needs no second introduction.
+  Keep the evidence and reasoning for inferred venues in HTML comments in the page source.
 - Use the same dates as the listing. A month-only listing such as **November 2028** stays
   month-only. For a members-only show, say whose members can attend.
 - Include the published visitor hours. Put host event pages and other external links in the
@@ -144,7 +145,8 @@ documents them. For a show without a layout SVG, use `track_feet` for a document
 attribute it on the show page. Past shows marks every length as approximate and displays a dash for
 unrecorded statistics. Use `host_url`
 for one event page, or `host_links` with `label` and `url` for separate
-listings by day. Use `photos_url` and legacy `pictures` to link to public albums.
+listings by day. Use `photos_url` and legacy `pictures` for albums that visitors can open
+without signing in. Keep Facebook photo and album URLs in the private media records.
 
 When `members_exhibiting` is absent, Past shows counts distinct names from the public layout's
 `labels` and `exhibitors`. Add or correct names in the layout so the show page and archive use
@@ -688,7 +690,7 @@ helps a new visitor understand the word. Keep published term names stable so lin
 
 For [Builder profiles](../site_src/builds/builder-profiles/index.md), update
 [builder_profiles.yml](../data/builder_profiles.yml). Keep the original credited name and date,
-write a short summary in your own words, and link to the original post and photos. For an image
+write a short summary in your own words, and link to the original post. For an image
 you can attribute and reuse, add a `photo` with its `path` relative to `site_src/`, actual `width`
 and `height`, `alt`, `caption`, and `credit`. Include the original photo's `source_url` and its
 `license` and `license_url` when applicable. Reuse a photo's existing site path or put a new
@@ -789,6 +791,26 @@ python3 -m pytest tests/
 
 Run `./run_playwright_tests.sh --build` when a browser-facing feature or layout changes. Install
 its dependencies with `npm install` and `npx playwright install chromium` when needed.
+
+### Check external links
+
+Build the site, then run the Python checker against its rendered pages.
+
+```bash
+source source_me.sh
+python3 -m mkdocs build --strict
+python3 devel/check_external_links.py
+```
+
+The checker groups outbound HTTP and HTTPS links by URL and lists the pages that use any link
+it could not verify. It checks missing-page headings as well as HTTP status codes. For broken
+links, it looks up a Wayback Machine capture and tries to open the replay before suggesting it.
+Review the captured content and update the link in its Markdown, data file, or template.
+The checker exits with status 1 if any links are broken or unverified. Hosts that block or
+throttle the checker may need a browser check. URL fragments are preserved in suggested links.
+
+To check one or more URLs directly, run `python3 devel/check_external_links.py --url URL` and
+repeat `--url` for each additional link.
 
 ## Refresh the website screenshots
 

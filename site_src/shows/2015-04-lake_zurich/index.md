@@ -70,4 +70,3 @@ Lake Zurich
 
 - [Ela Area Public Library](https://www.eapl.org/)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240418234806/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-lake-zurich-public-library-2015)
-- [Show photo album on Facebook](https://www.facebook.com/media/set/?set=a.10152959068263292.1073741967.626358291&type=3)

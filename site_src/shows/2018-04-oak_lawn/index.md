@@ -92,7 +92,6 @@ Oak Lawn
 ## External links
 
 - [Chicago Tribune covered the show at Oak Lawn Library](https://www.chicagotribune.com/2018/04/09/creative-freedom-on-display-at-massive-lego-display-in-oak-lawn/)
-- [Club Facebook photo album](https://www.facebook.com/media/set/?set=a.2049208635143966&type=1&l=04fd870669)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

@@ -27,6 +27,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   retain whole-drawing geometry outside each detail crop.
 - Use photographs from our Facebook, Instagram, and Discord accounts on the club website.
   Keep privacy screening and accurate attribution. Verify reuse separately for third-party photos.
+- Keep Facebook albums and photo collections in the private media records. Use local photos
+  for visitors to browse on the club website.
 - The Brickshelf photo mirror contains photographs from three club members. We can use those
   photographs on the club website without reuse restrictions.
 - Include an event in Past shows when we set up a club display. Use classes for activities

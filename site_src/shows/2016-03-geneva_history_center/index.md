@@ -65,7 +65,3 @@ Geneva, IL
 
 </div>
 </div>
-
-## External links
-
-- [Show photo album](https://www.facebook.com/media/set/?set=a.10153650371833292.1073742010.626358291&type=3)

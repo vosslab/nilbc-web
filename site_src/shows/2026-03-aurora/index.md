@@ -64,4 +64,4 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 
 ## External links
 
-- [Aurora Public Library - Santori Branch](https://www.aurorapubliclibrary.org/SantoriLibrary-13452)
+- [Aurora Public Library - Santori Branch](https://aurorapubliclibrary.org/SantoriLibrary)

@@ -161,7 +161,7 @@ venues:
     city: Aurora
     state: IL
     postal_code: '60506'
-    website: https://www.aurorapubliclibrary.org/SantoriLibrary-13452
+    website: https://aurorapubliclibrary.org/SantoriLibrary
     type: library
     region: Kane County
   wheaton_public_library:
@@ -242,8 +242,8 @@ venues:
     postal_code: ''
     type: library
     region: South Suburbs
-  chicago_choral_artists_fundraiser_show_oak_park_il:
-    name: Chicago Choral Artists Fundraiser Show - River Forest, IL
+  grace_lutheran_school_gymnasium:
+    name: Grace Lutheran School gymnasium
     address: 7300 Division Street
     city: River Forest
     state: IL
@@ -292,13 +292,6 @@ venues:
     type: library
     region: West Suburbs
     website: https://www.addisonlibrary.org/
-  chicago_choral_artists_fundraiser_river_forest:
-    name: Chicago Choral Artists Fundraiser - River Forest
-    address: ''
-    city: River Forest
-    state: IL
-    postal_code: ''
-    region: Near West Suburbs
   geneva_history_center:
     name: Geneva History Center
     address: ''
@@ -381,14 +374,13 @@ venues:
     postal_code: '60616'
     type: convention
     region: Chicago
-  st_charles_scarecrow_fest:
-    name: St. Charles Scarecrow Fest
-    address: ''
+  st_charles_lincoln_park:
+    name: Lincoln Park
     city: St. Charles
     state: IL
-    postal_code: ''
-    type: festival
+    type: park
     region: Kane County
+    website: https://www.stcparks.org/location/lincoln-park/
   schaumburg_public_library_central:
     name: Schaumburg Township District Library - Central Library
     address: 130 S. Roselle Road
@@ -441,11 +433,6 @@ venues:
     state: IL
     type: museum
     region: McHenry County
-  la_grange:
-    name: La Grange
-    city: La Grange
-    state: IL
-    region: Near West Suburbs
   lyons_township_high_school_fieldhouse:
     name: Lyons Township High School Fieldhouse
     city: La Grange
@@ -503,11 +490,13 @@ venues:
     state: MI
     type: convention
     region: Michigan
-  arlington_heights:
-    name: Arlington Heights
+  forest_view_educational_center:
+    name: Forest View Educational Center
     city: Arlington Heights
     state: IL
+    type: school
     region: Northwest Suburbs
+    website: https://www.ce.d214.org/contact-us
   wonder_works_childrens_museum:
     name: Wonder Works Children's Museum
     address: 6445 W. North Ave.
@@ -931,8 +920,6 @@ events:
   venue: bloomingdale_public_library
   start_date: '2019-02-23'
   end_date: '2019-02-24'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.2248764421855052&type=1&l=b18c68e7b7
 - id: 2018-12-cantigny
   name: 17th Annual LEGO Christmas Show - Cantigny
   archive_name: Cantigny Christmas Show
@@ -941,7 +928,6 @@ events:
   end_date: '2018-12-09'
   notes: '[Brick Model Railroader show report](https://brickmodelrailroader.com/index.php/2018/12/14/2018-cantigny-park-christmas-train-show/)'
   pictures:
-  - url: https://www.facebook.com/media/set/?set=a.2131325796932249&type=1&l=960cd3ab7a
   - url: https://www.flickr.com/photos/steampoweredbricks/albums/72157676650475428/
     title: 2018 Cantigny show album
     credit: Cale Leiphart
@@ -954,7 +940,6 @@ events:
   members_exhibiting: 13
   notes: '[Library annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17)'
   pictures:
-  - url: https://www.facebook.com/media/set/?set=a.2081250191939810&type=1&l=6ab833172d
   - url: https://web.archive.org/web/20231204202550/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-elgin-2018
     title: Archived photo album on Pirzyk.org
 - id: 2018-10-tinley_park
@@ -962,7 +947,6 @@ events:
   start_date: '2018-10-13'
   end_date: '2018-10-14'
   pictures:
-  - url: https://www.facebook.com/media/set/?set=a.2049172021814294&type=1&l=b88aa69884
   - url: https://web.archive.org/web/20231204201537/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-tingly-park-2018
     title: Archived photo album on Pirzyk.org
 - id: 2018-06-brickworld
@@ -971,35 +955,28 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2018-06-16'
   end_date: '2018-06-17'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.2049215021809994&type=1&l=377e952776
 - id: 2018-04-oak_lawn
   venue: oak_lawn_public_library
   start_date: '2018-04-07'
   end_date: '2018-04-08'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.2049208635143966&type=1&l=04fd870669
 - id: 2018-03-palatine
   venue: palatine_public_library
   start_date: '2018-03-24'
   end_date: '2018-03-25'
   track_feet: 200
   notes: '[Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.2049201865144643&type=1&l=3091eeebef
 - id: 2018-03-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
   start_date: '2018-03-10'
   end_date: '2018-03-11'
 - id: 2018-02-choral_fundraiser
+  name: Chicago Choral Artists Fundraiser Show - River Forest, IL
   archive_name: Chicago Choral Artists Fundraiser
-  venue: chicago_choral_artists_fundraiser_show_oak_park_il
+  venue: grace_lutheran_school_gymnasium
   event_type: Community Event
   start_date: '2018-02-17'
   end_date: '2018-02-18'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.1762340673830765&type=1&l=6bd2bb6bd3
 - id: 2017-12-warrenville_lego_christmas
   archive_name: LEGO Christmas Show
   venue: 16th_annual_lego_christmas_show_warrenville_il
@@ -1007,7 +984,6 @@ events:
   start_date: '2017-12-09'
   end_date: '2017-12-10'
   pictures:
-  - url: https://www.facebook.com/media/set/?set=a.1675567022508131&type=1&l=7e404cd1f0
   - url: https://web.archive.org/web/20231204183703/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-christmas-2017
     title: Archived photo album on Pirzyk.org
 - id: 2017-10-elk_grove_village
@@ -1064,35 +1040,28 @@ events:
   start_date: '2016-06-18'
   end_date: '2016-06-19'
   pictures:
-  - url: https://www.facebook.com/photo.php?fbid=10153908601338292&set=a.10153908601113292.1073742017.626358291&type=3
   - url: https://web.archive.org/web/20230324180423/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2016
     title: Archived photo album on Pirzyk.org
 - id: 2016-05-choral_fundraiser
+  name: Chicago Choral Artists Fundraiser - River Forest
   archive_name: Chicago Choral Artists Fundraiser
-  venue: chicago_choral_artists_fundraiser_river_forest
+  # Likely venue based on the 2018 edition. The 2016 listing names only River Forest.
+  venue: grace_lutheran_school_gymnasium
   event_type: Community Event
   start_date: '2016-05-14'
   end_date: '2016-05-15'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.10153831285978292.1073742015.626358291&type=3
 - id: 2016-04-oak_lawn
   venue: oak_lawn_public_library
   start_date: '2016-04-09'
   end_date: '2016-04-10'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.10153753162323292.1073742013.626358291&type=3
 - id: 2016-03-geneva_history_center
   venue: geneva_history_center
   start_date: '2016-03-05'
   end_date: '2016-03-06'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.10153650371833292.1073742010.626358291&type=3
 - id: 2016-02-dupage_history_museum
   venue: dupage_county_historical_museum
   start_date: '2016-02-20'
   end_date: '2016-02-21'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.10153619284983292.1073742009.626358291&type=3
 - id: 2016-02-abbey_resort
   venue: abbey_resort
   event_type: Community Event
@@ -1109,27 +1078,20 @@ events:
   pictures:
   - url: https://web.archive.org/web/20240304191034/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2015
     title: Archived photo album on Pirzyk.org
-  - url: https://www.facebook.com/media/set/?set=a.10153488743158292.1073742005.626358291&type=3
 - id: 2015-10-southland_model_train
   venue: southland_model_train_show
   start_date: '2015-10-10'
   end_date: '2015-10-11'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.10153383363373292.1073741994.626358291&type=3
 - id: 2015-09-itasca
   venue: itasca_community_library
   start_date: '2015-09-12'
   end_date: '2015-09-13'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.10153383332393292.1073741990.626358291&type=3
 - id: 2015-06-brickworld
   name: Brickworld
   archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2015-06-20'
   end_date: '2015-06-21'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.10153138787513292.1073741975.626358291&type=3
 - id: 2015-04-lake_zurich
   venue: ela_area_public_library
   start_date: '2015-04-18'
@@ -1137,7 +1099,6 @@ events:
   pictures:
   - url: https://web.archive.org/web/20240418234806/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-lake-zurich-public-library-2015
     title: Archived photo album on Pirzyk.org
-  - url: https://www.facebook.com/media/set/?set=a.10152959068263292.1073741967.626358291&type=3
 - id: 2015-03-geneva
   venue: geneva_public_library
   start_date: '2015-03-07'
@@ -1145,13 +1106,10 @@ events:
   pictures:
   - url: https://web.archive.org/web/20240304192421/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-geneva-library-2015
     title: Archived photo album on Pirzyk.org
-  - url: https://www.facebook.com/media/set/?set=a.10152862139643292.1073741964.626358291&type=3
 - id: 2015-02-st_charles
   venue: st_charles_public_library
   start_date: '2015-02-21'
   end_date: '2015-02-22'
-  pictures:
-  - url: https://www.facebook.com/media/set/?set=a.10152834074208292.1073741962.626358291&type=3
 - id: 2014-12-cantigny
   archive_name: Cantigny Christmas Show
   venue: cantigny
@@ -1160,7 +1118,6 @@ events:
   pictures:
   - url: https://web.archive.org/web/20231204193234/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2014
     title: Archived photo album on Pirzyk.org
-  - url: https://www.facebook.com/media/set/?set=a.10152672058728292.1073741932.626358291&type=3
 - id: 2014-10-crystal_lake
   venue: crystal_lake_public_library
   start_date: '2014-10-11'
@@ -1168,7 +1125,6 @@ events:
   pictures:
   - url: https://web.archive.org/web/20231204183529/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-crystal-lake-public-library-2014
     title: Archived photo album on Pirzyk.org
-  - url: https://www.facebook.com/media/set/?set=a.10152527495673292.1073741931.626358291&type=3
 - id: 2014-06-brickworld
   name: Brickworld
   archive_name: Brickworld Chicago
@@ -1371,7 +1327,8 @@ events:
     title: Brickshelf photo album
     credit: Kevin K. (ErasureMode)
 - id: 2010-10-st_charles_scarecrow_fest
-  venue: st_charles_scarecrow_fest
+  name: St. Charles Scarecrow Fest
+  venue: st_charles_lincoln_park
   event_type: Community Event
   start_date: '2010-10-08'
   end_date: '2010-10-10'
@@ -1701,7 +1658,7 @@ events:
     credit: Matt DeLanoy (PepaQuin)
 - id: 2007-01-first_lego_league
   name: Illinois FIRST LEGO League State Tournament
-  venue: arlington_heights
+  venue: forest_view_educational_center
   event_type: Community Event
   start_date: '2007-01-13'
   end_date: '2007-01-13'
@@ -1900,7 +1857,8 @@ events:
     credit: Kenn
 - id: 2003-03-all_american_railroad
   name: All American Railroad Show
-  venue: la_grange
+  # Building inferred from the series venue and the 2003 report of a high-school gym.
+  venue: lyons_township_high_school_fieldhouse
   event_type: Convention
   start_date: '2003-03-15'
   end_date: '2003-03-15'

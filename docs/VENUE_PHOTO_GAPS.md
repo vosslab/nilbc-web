@@ -105,7 +105,7 @@ may have event photographs or videos; all three Cary pages currently lead with c
 | Harper College | Building M, Palatine, for the 2002-2004 High Wheeler shows | Seek the fieldhouse exterior before the 2018 renovation. The college archives hold historical campus images. The marketing gallery advertises high-resolution downloads but restricts commercial use. [Organizer's venue report](https://foxvalleydivision.org/mwr-nmra/mwr2016/mwr-images/admin/bodmin20190505.pdf) &middot; [College archives](https://www.harpercollege.edu/library/archives/) &middot; [Marketing photo gallery](https://dept.harpercollege.edu/marketingservices/photos/photos.html) |
 | Lyons Township High School | North Campus Fieldhouse, La Grange, for the 2004 show | The fieldhouse is separate from the main school building. The Flickr exterior is all rights reserved. [School map](https://www.lths.net/student-resources12/assistant-principals-office/must-see-nc) &middot; [Flickr candidate](https://www.flickr.com/photos/debstromquist607/7410890600/) |
 | Southland Model Train Show | Harold L. Richards High School, 10601 S. Central Ave., Oak Lawn, in October 2015 | A contemporary listing identifies the school. No reusable exterior was verified. [September 2015 show listing](https://www.nasg.org/Dispatch/BackIssues/NASG_DISPATCH_2015_09.pdf) |
-| Chicago Choral Artists fundraiser | Grace Lutheran School gymnasium, 7300 Division St., River Forest, in 2018 | The contemporary listing gives the specific venue. School photos lack a verified open license. Keep this separate from the 2016 fundraiser's unverified building. [February 2018 listing](https://www.oakpark.com/2018/02/13/big-week-feb-14-21/) |
+| Chicago Choral Artists fundraiser | Grace Lutheran School gymnasium, 7300 Division St., River Forest, confirmed for 2018 and likely for 2016 | School photos lack a verified open license. [February 2018 listing](https://www.oakpark.com/2018/02/13/big-week-feb-14-21/) |
 | Pheasant Run Resort | Former resort in St. Charles, for the June 2002 show | Look for an archival photo of the intact resort. The local history museum has a historical image without posted reuse terms. [Museum record](https://www.stcmuseum.org/history-news/tag/Pheasant%2BRun) &middot; [City report](https://www.stcharlesil.gov/files/assets/city/v/1/public-meetings/plan-commission/2025/12-2-25/shops-at-pheasant-run.pdf) |
 | Westin Chicago North Shore | 601 N. Milwaukee Ave., Wheeling, for the 2008 and 2010-2012 shows | The 2008 and 2011 pages lead with calendars; the 2010 and 2012 pages now have setup videos. Venue and municipal galleries show the hotel with reuse rights unverified. [Hotel gallery](https://www.marriott.com/en-us/hotels/chiow-the-westin-chicago-north-shore/photos/) &middot; [Organizer location](https://news.lugnet.com/announce/?n=3494) |
 
@@ -136,7 +136,7 @@ Venue names come from the joined catalog. Full addresses are on the show pages w
 | Barrington Area Library | [2028-02-barrington](../site_src/shows/2028-02-barrington/index.md), [2008-07-barrington](../site_src/shows/2008-07-barrington/index.md) |
 | Bensenville Community Public Library | [2027-02-bensenville](../site_src/shows/2027-02-bensenville/index.md) |
 | Cary Area Public Library | [2027-11-cary](../site_src/shows/2027-11-cary/index.md), [2022-09-cary](../site_src/shows/2022-09-cary/index.md), [2012-10-cary](../site_src/shows/2012-10-cary/index.md) |
-| Chicago Choral Artists Fundraiser Show - River Forest, IL | [2018-02-choral_fundraiser](../site_src/shows/2018-02-choral_fundraiser/index.md) |
+| Grace Lutheran School gymnasium | [2018-02-choral_fundraiser](../site_src/shows/2018-02-choral_fundraiser/index.md) |
 | Crystal Lake Public Library | [2014-10-crystal_lake](../site_src/shows/2014-10-crystal_lake/index.md), [2013-09-crystal_lake](../site_src/shows/2013-09-crystal_lake/index.md), [2011-09-crystal_lake](../site_src/shows/2011-09-crystal_lake/index.md) |
 | Downers Grove Public Library | [2026-11-downers_grove](../site_src/shows/2026-11-downers_grove/index.md), [2023-09-downers_grove](../site_src/shows/2023-09-downers_grove/index.md) |
 | Ela Area Public Library | [2017-04-lake_zurich](../site_src/shows/2017-04-lake_zurich/index.md), [2015-04-lake_zurich](../site_src/shows/2015-04-lake_zurich/index.md) |
@@ -149,8 +149,7 @@ Venue names come from the joined catalog. Full addresses are on the show pages w
 | Itasca Community Library | [2015-09-itasca](../site_src/shows/2015-09-itasca/index.md) |
 | Joliet Public Library - Black Road Branch | [2027-09-joliet](../site_src/shows/2027-09-joliet/index.md) |
 | Joliet Public Library - Ottawa Street Branch | [2025-05-joliet](../site_src/shows/2025-05-joliet/index.md) |
-| La Grange | [2003-03-all_american_railroad](../site_src/shows/2003-03-all_american_railroad/index.md) |
-| Lyons Township High School Fieldhouse | [2004-03-all_american_railroad](../site_src/shows/2004-03-all_american_railroad/index.md) |
+| Lyons Township High School Fieldhouse | [2003-03-all_american_railroad](../site_src/shows/2003-03-all_american_railroad/index.md) (inferred venue), [2004-03-all_american_railroad](../site_src/shows/2004-03-all_american_railroad/index.md) |
 | Mid-America Center | [2027-05-brick_days](../site_src/shows/2027-05-brick_days/index.md), [2025-04-brick_days](../site_src/shows/2025-04-brick_days/index.md), [2024-03-brick_days](../site_src/shows/2024-03-brick_days/index.md), [2023-04-brick_days](../site_src/shows/2023-04-brick_days/index.md), [2022-04-brick_days](../site_src/shows/2022-04-brick_days/index.md), [2021-07-brick_days](../site_src/shows/2021-07-brick_days/index.md), [2019-03-brick_days](../site_src/shows/2019-03-brick_days/index.md), [2018-03-brick_days](../site_src/shows/2018-03-brick_days/index.md) |
 | Mount Prospect Public Library | [2028-08-mount_prospect](../site_src/shows/2028-08-mount_prospect/index.md), [2024-03-mount_prospect](../site_src/shows/2024-03-mount_prospect/index.md), [2019-04-mount_prospect](../site_src/shows/2019-04-mount_prospect/index.md) |
 | Oak Lawn Public Library | [2018-04-oak_lawn](../site_src/shows/2018-04-oak_lawn/index.md), [2016-04-oak_lawn](../site_src/shows/2016-04-oak_lawn/index.md), [2014-04-oak_lawn](../site_src/shows/2014-04-oak_lawn/index.md), [2012-02-oak_lawn](../site_src/shows/2012-02-oak_lawn/index.md) |
@@ -159,7 +158,7 @@ Venue names come from the joined catalog. Full addresses are on the show pages w
 | Schaumburg Township District Library | [2028-01-schaumburg](../site_src/shows/2028-01-schaumburg/index.md) |
 | Southland Model Train Show | [2015-10-southland_model_train](../site_src/shows/2015-10-southland_model_train/index.md) |
 | St. Charles Public Library | [2015-02-st_charles](../site_src/shows/2015-02-st_charles/index.md) |
-| St. Charles Scarecrow Fest | [2010-10-st_charles_scarecrow_fest](../site_src/shows/2010-10-st_charles_scarecrow_fest/index.md) |
+| Lincoln Park, St. Charles | [2010-10-st_charles_scarecrow_fest](../site_src/shows/2010-10-st_charles_scarecrow_fest/index.md) |
 | Tinley Park Public Library | [2028-11-tinley_park](../site_src/shows/2028-11-tinley_park/index.md) (month-only; no calendar) |
 | Villa Park Public Library | [2025-04-villa_park](../site_src/shows/2025-04-villa_park/index.md), [2023-03-villa_park](../site_src/shows/2023-03-villa_park/index.md) |
 | Westin North Shore Hotel | [2011-06-brickworld](../site_src/shows/2011-06-brickworld/index.md), [2008-06-brickworld](../site_src/shows/2008-06-brickworld/index.md) |
@@ -177,14 +176,18 @@ leads. An additional verified photo is optional, not an empty-lead correction.
 
 ## Shows with an unverified building
 
-- The 2003 All-American Railroad Show report gives La Grange. The organizer confirms the series
-  used Lyons Township High School, which is the recorded venue for 2004; verify the 2003 building
-  before reusing the fieldhouse exterior.
+- The 2003 All-American Railroad Show page uses the fieldhouse address based on later editions
+  of the show. The 2003 club report places the show in La Grange, and the organizer identifies
+  the school as the series venue.
   [2003 club report](https://news.lugnet.com/announce/?n=2014) &middot;
   [Organizer history](https://www.mwr-nmra.org/divisions/dupage/dupage.aarrs.html)
-- The October 2010 St. Charles Scarecrow Fest took place at Lincoln Park, at Main and Fourth
-  streets. Look for a reusable photo of the park or gazebo. The club's spot within the festival
-  remains unverified. [2010 festival listing](https://www.dailyherald.com/20101004/lifestyle/cheap-stuff-scarecrow-fest-country-music-fest-ann-hampton-callaway/) &middot;
+- The [May 2016 Chicago Choral Artists fundraiser](../site_src/shows/2016-05-choral_fundraiser/index.md)
+  uses the Grace Lutheran School pin based on the confirmed 2018 venue. The club's 2016 listing
+  gives the dates and River Forest.
+- The October 2010 St. Charles Scarecrow Fest page uses the festival site at Lincoln Park, at
+  West Main and Fourth streets. Look for a reusable photo of the park or gazebo. The club's spot
+  within the festival remains unverified. The October 4, 2010 Daily Herald festival listing
+  returns 404, and Wayback lists no capture for its URL.
   [Lincoln Park](https://www.stcparks.org/location/lincoln-park/)
 
 ## Press sources for covered venues

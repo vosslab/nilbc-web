@@ -53,7 +53,6 @@ Cityscapes and running trains filled the display.
 
 - [Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)
 - [Daily Herald covered the Palatine show](https://www.dailyherald.com/2018/03/24/lego-enthusiasts-thrill-to-see-trains-and-villages-in-palatine/)
-- [Club Facebook photo album](https://www.facebook.com/media/set/?set=a.2049201865144643&type=1&l=3091eeebef)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

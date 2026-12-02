@@ -9,9 +9,12 @@ breadcrumb_parent: shows/index.md
 
 **January 13, 2007**
 
-Arlington Heights
+Forest View Educational Center fieldhouse
 
 Arlington Heights, IL
+
+<!-- Venue research: The fieldhouse is the likely tournament location based on later editions.
+The map pin marks the educational center campus. -->
 
 </div>
 <div class="show-intro__media">
@@ -128,6 +131,8 @@ The club brought a small display to the state robotics tournament.
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=227219)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=227106)
 - [University of Illinois regional tournament report](https://ece.illinois.edu/news/2639)
+- [District 214 board minutes, January 2007](https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5711/D214/cc6afda0-d953-46e5-9d6c-93eac8beed1b/01_25_07_Minutes_.pdf?disposition=inline#page=5)
+- [Daily Herald coverage of the 2009 state tournament at the fieldhouse](https://www.dailyherald.com/20090114/news/statewide-lego-robot-competition-saturday-in-arlington-heights/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

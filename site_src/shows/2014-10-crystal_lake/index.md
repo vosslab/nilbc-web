@@ -70,4 +70,3 @@ Crystal Lake
 ## External links
 
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204183529/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-crystal-lake-public-library-2014)
-- [Show photo album on Facebook](https://www.facebook.com/media/set/?set=a.10152527495673292.1073741931.626358291&type=3)

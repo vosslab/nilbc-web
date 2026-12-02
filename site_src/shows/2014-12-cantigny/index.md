@@ -31,7 +31,6 @@ breadcrumb_parent: shows/index.md
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Daily Herald covered the holiday train show](https://www.dailyherald.com/2014/12/12/lego-train-show-continues-sunday-at-cantigny-park/)
 - [Archived club photo album on Pirzyk.org](https://web.archive.org/web/20231204193234/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2014)
-- [Show photo album on Facebook](https://www.facebook.com/media/set/?set=a.10152672058728292.1073741932.626358291&type=3)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

@@ -92,9 +92,9 @@ The Chicago Choral Artists fundraiser took place in the Grace Lutheran School gy
 
 <!-- END GENERATED: show-photo-gallery -->
 
-## External links
+## Sources
 
-- [Show photo album](https://www.facebook.com/media/set/?set=a.1762340673830765&type=1&l=6bd2bb6bd3)
+- [Wednesday Journal event listing, February 2018](https://www.oakpark.com/2018/02/13/big-week-feb-14-21/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

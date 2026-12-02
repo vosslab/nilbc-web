@@ -2398,7 +2398,6 @@
     width: 1600
     height: 1066
 2019-09-schaumburg:
-  source_url: https://www.facebook.com/media/set/?set=a.2604046339660190
   images:
   - path: assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve.webp
     alt: Red and white model buildings, street vehicles, and minifigures sit inside a curve in the railway.
@@ -2420,7 +2419,6 @@
     width: 1600
     height: 1066
 2019-12-cantigny:
-  source_url: https://www.facebook.com/media/set/?set=a.2789198494478306
   images:
   - path: assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp
     alt: A winding brick-built town and railway fill an island display in front of a fireplace and club banner.
@@ -2442,7 +2440,6 @@
     width: 1600
     height: 1066
 2021-12-cantigny:
-  source_url: https://www.facebook.com/photo.php?fbid=4829698807094921&set=pb.100069493687755.-2207520000
   images:
   - path: assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp
     alt: A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers.

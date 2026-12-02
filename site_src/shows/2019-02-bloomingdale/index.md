@@ -54,7 +54,6 @@ Bloomingdale
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=CR0Wz1ZfBmg)
 - [Bloomingdale Public Library](https://mybpl.org/)
-- [Show photo album](https://www.facebook.com/media/set/?set=a.2248764421855052&type=1&l=b18c68e7b7)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

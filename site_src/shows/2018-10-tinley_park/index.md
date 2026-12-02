@@ -53,7 +53,6 @@ Tinley Park
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=770-ELqjNSc)
-- [Photo album on Facebook](https://www.facebook.com/media/set/?set=a.2049172021814294&type=1&l=b88aa69884)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204201537/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-tingly-park-2018)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

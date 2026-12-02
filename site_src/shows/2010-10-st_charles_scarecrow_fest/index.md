@@ -9,7 +9,11 @@ breadcrumb_parent: shows/index.md
 
 **October 8 - 10, 2010**
 
+Lincoln Park
+
 St. Charles, IL
+
+<!-- Venue research: The map marks the festival site. The club's exact display spot is unknown. -->
 
 </div>
 <div class="show-intro__media">
@@ -68,3 +72,7 @@ St. Charles, IL
 
 </div>
 </div>
+
+## External links
+
+- [Lincoln Park, St. Charles Park District](https://www.stcparks.org/location/lincoln-park/)

@@ -28,4 +28,3 @@ Schaumburg, IL, 60173
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=V9hWqOtZQQg)
-- [Show photo album on Facebook](https://www.facebook.com/media/set/?set=a.10153138787513292.1073741975.626358291&type=3)
