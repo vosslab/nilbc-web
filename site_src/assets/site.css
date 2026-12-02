@@ -746,6 +746,7 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   object-fit: cover;
   background: var(--nilbc-paper);
 }
+.show-photo--flyer img { aspect-ratio: auto; object-fit: contain; }
 .show-photo-grid img { aspect-ratio: 4 / 3; object-fit: cover; }
 .show-video {
   display: block;

@@ -2,6 +2,8 @@
 
 ### Additions and New Features
 
+- Add ten credited photos from Matt De Lanoy's NILTC Flickr album to eight past-show pages.
+  Replace venue exteriors on the 2013 Geneva, Wizard World Chicago, and Addison pages.
 - Add 299 verified photos to 94 Past Shows pages from the club's Facebook, Instagram, Discord,
   and Brickshelf archives. Eight shows receive their first hosted show photos, and 94 completed
   shows now have at least twelve photos.
@@ -19,6 +21,8 @@
 
 ### Behavior or Interface Changes
 
+- Feature eight dated Cantigny LEGO Train Show flyers on their original show pages.
+- Exclude verified 2025 and later promotional graphics from the private photo collection.
 - Remove venue exterior photos and their credits from the nine show pages that have club photos.
 - Shorten public photo source credits across the site. Remove repeated show names and dates
   from gallery captions and retain archive uploader details in the catalog comments.
@@ -55,6 +59,18 @@
 
 ### Developer Tests and Notes
 
+- Compact private checkpoint trees, consolidate duplicate images and frames, and trace converted
+  working previews to their source inputs when receipts are available.
+- Group local archives by source and sort the still images by account, year, and show. Keep
+  unmatched images in monthly review folders and index metadata and exact duplicates.
+- Organize private image inventories, reconnect 243 hosted photos to verified originals, and draft
+  a plan for recovering show photos from a member's personal archive.
+- Review Matt De Lanoy's Flickr album and identify candidate photos for eight empty galleries.
+- Add a private Flickr downloader that reads a local album list and sorts photos and JSON metadata
+  by album, capture year, and month.
+- Add a private year-by-show photo index and record exact duplicates and recovered source paths.
+- Document private member-photo leads, including the Flickr group roster and photo pool, and the
+  separate reuse rules for press and hobby publications.
 - Record the show photo requirements in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) and the
   evidence required for gallery admission in [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md).
 - Add a private image date catalog for matching archived photos to show dates and source records.

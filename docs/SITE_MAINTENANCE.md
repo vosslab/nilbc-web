@@ -310,7 +310,8 @@ source source_me.sh
 python3 devel/catalog_image_dates.py
 ```
 
-The default scan reads images under `LOCAL_ONLY/` and writes `LOCAL_ONLY/image_dates.csv`.
+The default scan reads images under `LOCAL_ONLY/` and writes
+`LOCAL_ONLY/niltc/catalog/image_dates.csv`.
 Use `--root` and `--output` for a different source or report. The CSV records the capture
 timestamp and its metadata tag when available, with separate creation dates and filename
 hints. Keep the CSV with the private archives.
@@ -563,7 +564,7 @@ selected-source cleanup checkpoint:
 - [ ] Verify each selected source opens, has its correct source record, and supplies the necessary
   views. Resolve any newer-source conflict before removing its predecessor.
 - [ ] Make an exact allowlist of superseded working sources under
-  `LOCAL_ONLY/niltc-roger-snow-layouts/`. Remove only confirmed superseded copies. Retain one latest
+  `LOCAL_ONLY/niltc/layouts/Roger-Snow/`. Remove only confirmed superseded copies. Retain one latest
   logical layout per show, including both necessary views; do not make another draft backup or
   retain a draft chronology.
 - [ ] Update the retained source index, review notes, and obsolete companion source links. Preserve
@@ -610,7 +611,7 @@ for each scheme so you can compare them locally.
 
 ```sh
 source source_me.sh && python3 devel/generate_content.py --show-layout 2026-10-northbrook \
-  --preview-palettes LOCAL_ONLY/palette_previews
+  --preview-palettes LOCAL_ONLY/niltc/reviews/palette_previews
 ```
 
 ### Render and review diagrams
@@ -665,8 +666,8 @@ For the club's footage records, use the final drawing as the displayed arrangeme
 the **Tables** panel can identify the table's owner. Keep the spelling and initials that distinguish
 members. Record a joint assignment together when the drawing gives no individual split.
 
-Keep one private file at `LOCAL_ONLY/member_track/assignments/<event-id>.yml`. Record the
-`revision`, the PDF `source` relative to `LOCAL_ONLY/niltc-roger-snow-layouts/`, and a `members`
+Keep one private file at `LOCAL_ONLY/niltc/layouts/members/assignments/<event-id>.yml`. Record the
+`revision`, the PDF `source` relative to `LOCAL_ONLY/niltc/layouts/Roger-Snow/`, and a `members`
 mapping. Each entry has `areas` in the same stud coordinates as the layout YAML. For example,
 `Alex: {areas: [[128, 0, 192, 128]]}` describes a 60-by-40-inch module. Polygons work for angled
 tables. Follow printed module boundaries even where they bisect a table. When someone builds
@@ -687,13 +688,13 @@ the diagram, list its contributors in the public layout's `exhibitors` section u
 
 Have the reviewing LLM transcribe the final PDF roster, including freestanding displays and text outside
 the table outlines. Save the selected PDF's relative `source` path and independent `members` list in
-`LOCAL_ONLY/member_track/pdf_rosters.yml`. Record original captions, shared identities, and
+`LOCAL_ONLY/niltc/layouts/members/pdf_rosters.yml`. Record original captions, shared identities, and
 exclusions there when they need explanation. The report compares this list with the assignments.
 Set `public_name: Scott H.`, for example, to require that exact public credit. For namesakes,
 match each credit to its own display wherever the final drawing identifies the builder.
 
 Run `source source_me.sh && python3 devel/member_track.py` to regenerate `member_footage.csv`
-and `show_totals.csv` under `LOCAL_ONLY/member_track/`. The report measures each closed running
+and `show_totals.csv` under `LOCAL_ONLY/niltc/layouts/members/`. The report measures each closed running
 line through each member's area, including the actual path around a curve. A double-track
 straight contributes twice its length. The show total includes shared bridge gaps and unassigned
 track. Yards and sidings are outside this tally. The drawing scale is 32 studs per 10 inches.

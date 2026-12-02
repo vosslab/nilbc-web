@@ -16,9 +16,9 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp"><img src="../../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp" alt="A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers." width="1200" height="1600" fetchpriority="high"></a>
-<figcaption>Brick-built yellow bird.</figcaption>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2021-12-cantigny/photos/christmas_train_show_flyer.webp"><img src="../../assets/images/shows/2021-12-cantigny/photos/christmas_train_show_flyer.webp" alt="Nineteenth annual Cantigny Christmas LEGO Train Show flyer with a Santa minifigure, Christmas market, and model streets." width="828" height="1078" fetchpriority="high"></a>
+<figcaption>Original flyer for the nineteenth annual Christmas LEGO Train Show, December 4-5, 2021. Credit: NILTC.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -41,6 +41,10 @@ NILTC Facebook post.
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp"><img src="../../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp" alt="A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Brick-built yellow bird.</figcaption>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2021-12-cantigny/photos/layout_beneath_the_rafters.webp"><img src="../../assets/images/shows/2021-12-cantigny/photos/layout_beneath_the_rafters.webp" alt="Model buildings and green towers line a long display table below exposed rafters." width="1600" height="1063" loading="lazy"></a>
 <figcaption>The layout beneath the rafters.</figcaption>

@@ -18,8 +18,9 @@ Cantigny
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019733.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019733.webp" alt="A wide view of the city skyline and its elevated railway." width="890" height="668" fetchpriority="high"></a>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/midwest_lego_train_show_flyer.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/midwest_lego_train_show_flyer.webp" alt="Second Annual Midwest LEGO Train Show flyer with colorful LEGO bricks and a map to Cantigny Park." width="793" height="1014" fetchpriority="high"></a>
+<figcaption>Original flyer for the second Midwest LEGO Train Show at Cantigny, December 4-5, 2004. Credit: NILTC, via Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -32,6 +33,9 @@ Cantigny
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019733.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/brickshelf_107436_1019733.webp" alt="A wide view of the city skyline and its elevated railway." width="890" height="668" loading="lazy"></a>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp" alt="A light covering of snow outside the Cantigny Park visitor center." width="890" height="668" loading="lazy"></a>
 <figcaption>Cantigny Park visitor center.</figcaption>

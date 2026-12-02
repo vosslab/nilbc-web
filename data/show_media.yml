@@ -1398,6 +1398,13 @@
     width: 800
     height: 600
 2003-12-midwest_lego_train:
+  flyer:
+    path: assets/images/shows/2003-12-midwest_lego_train/photos/midwest_lego_train_show_flyer.webp
+    alt: First Annual Midwest LEGO Train Show flyer with colorful LEGO bricks and a map to Cantigny Park.
+    width: 782
+    height: 1014
+    caption: Original flyer for the first Midwest LEGO Train Show at Cantigny, December 6-7, 2003.
+    credit: NILTC, via Kenn's Brickshelf archive
   title: 1st Midwest LEGO Train Show
   source_url: https://www.brickshelf.com/cgi-bin/gallery.php?f=65252
   images:
@@ -3316,6 +3323,13 @@
     width: 1600
     height: 1066
 2019-12-cantigny:
+  flyer:
+    path: assets/images/shows/2019-12-cantigny/photos/christmas_train_show_flyer.webp
+    alt: Eighteenth annual Cantigny Christmas LEGO Train Show flyer with a Santa minifigure, holiday displays, and model boxcars.
+    width: 927
+    height: 1200
+    caption: Original flyer for the eighteenth annual Christmas LEGO Train Show, December 14-15, 2019.
+    credit: NILTC
   images:
   - path: assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp
     alt: A winding brick-built town and railway fill an island display in front of a fireplace and club banner.
@@ -3391,6 +3405,13 @@
     width: 1600
     height: 1066
 2021-12-cantigny:
+  flyer:
+    path: assets/images/shows/2021-12-cantigny/photos/christmas_train_show_flyer.webp
+    alt: Nineteenth annual Cantigny Christmas LEGO Train Show flyer with a Santa minifigure, Christmas market, and model streets.
+    width: 828
+    height: 1078
+    caption: Original flyer for the nineteenth annual Christmas LEGO Train Show, December 4-5, 2021.
+    credit: NILTC
   images:
   - path: assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp
     alt: A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers.
@@ -3848,6 +3869,13 @@
     width: 640
     height: 480
 2004-12-midwest_lego_train:
+  flyer:
+    path: assets/images/shows/2004-12-midwest_lego_train/photos/midwest_lego_train_show_flyer.webp
+    alt: Second Annual Midwest LEGO Train Show flyer with colorful LEGO bricks and a map to Cantigny Park.
+    width: 793
+    height: 1014
+    caption: Original flyer for the second Midwest LEGO Train Show at Cantigny, December 4-5, 2004.
+    credit: NILTC, via Kenn's Brickshelf archive
   title: 2nd Annual Midwest LEGO Train Show
   source_url: https://www.brickshelf.com/cgi-bin/gallery.php?f=82977
   images:
@@ -6691,6 +6719,13 @@
     width: 1600
     height: 1067
 2010-12-cantigny:
+  flyer:
+    path: assets/images/shows/2010-12-cantigny/photos/christmas_train_show_flyer.webp
+    alt: Ninth annual Cantigny Christmas LEGO Train Show flyer with a model Chicago skyline and trains.
+    width: 627
+    height: 786
+    caption: Original flyer for the ninth annual Christmas LEGO Train Show, December 11-12, 2010.
+    credit: NILTC
   title: Cantigny
   source_url: https://www.brickshelf.com/cgi-bin/gallery.php?f=454678
   images:
@@ -7411,6 +7446,13 @@
     width: 1600
     height: 1200
 2022-12-cantigny:
+  flyer:
+    path: assets/images/shows/2022-12-cantigny/photos/christmas_train_show_flyer.webp
+    alt: Twentieth annual Cantigny Christmas LEGO Train Show flyer with a spiral-lit tree and the NILTC and Windy City LUG logos.
+    width: 1284
+    height: 1345
+    caption: Original flyer for the twentieth annual Christmas LEGO Train Show, December 10-11, 2022.
+    credit: NILTC
   images:
   - path: assets/images/shows/2022-12-cantigny/photos/christmas_market.webp
     alt: A Christmas market with red-and-white striped stalls, gifts, and a tall brick-built tree.
@@ -8364,3 +8406,103 @@
     credit: NILTC Facebook post
     width: 828
     height: 492
+2010-10-st_charles_scarecrow_fest:
+  images:
+  - path: assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout.webp
+    alt: Brick-built towers and trains fill a display beneath the club banner.
+    caption: The club layout at Scarecrow Fest.
+    credit: Matt De Lanoy
+    width: 1152
+    height: 864
+    gallery: true
+  - path: assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train.webp
+    alt: A yellow passenger train passes a white hotel with red roofs and a scene under an open roof.
+    caption: The hotel and rail loop.
+    credit: Matt De Lanoy
+    width: 864
+    height: 648
+2010-10-lego_kidsfest:
+  images:
+  - path: assets/images/shows/2010-10-lego_kidsfest/photos/kidsfest_layout_from_above.webp
+    alt: An L-shaped LEGO train display stretches across blue carpet in a convention hall.
+    caption: The club layout from above.
+    credit: Matt De Lanoy
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2010-10-lego_kidsfest/photos/green_brick_towers.webp
+    alt: Tall towers made of green LEGO bricks rise toward the exhibition hall lights.
+    caption: Green brick towers.
+    credit: Matt De Lanoy
+    width: 864
+    height: 648
+2012-10-cary:
+  images:
+  - path: assets/images/shows/2012-10-cary/photos/two_haunted_houses.webp
+    alt: Two brick-built haunted houses with dark roofs and green siding stand side by side.
+    caption: Two takes on a haunted house.
+    credit: Matt De Lanoy
+    width: 1152
+    height: 864
+    gallery: true
+2012-12-cantigny:
+  images:
+  - path: assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner.webp
+    alt: Tracks curve around a model street and a broad red building, with wreaths hanging in the windows behind the display.
+    caption: A corner of Matt's layout.
+    credit: Matt De Lanoy
+    width: 864
+    height: 648
+    gallery: true
+2013-03-geneva:
+  images:
+  - path: assets/images/shows/2013-03-geneva/photos/geneva_layout.webp
+    alt: Parallel tracks pass miniature storefronts and towers beneath the club banner.
+    caption: The club's railway layout.
+    credit: Matt De Lanoy
+    width: 1152
+    height: 864
+    gallery: true
+2013-06-brickworld:
+  images:
+  - path: assets/images/shows/2013-06-brickworld/photos/brickworld_club_layout.webp
+    alt: Trains and city buildings line a long convention display behind a low metal railing.
+    caption: The club layout on the convention floor.
+    credit: Matt De Lanoy
+    width: 1152
+    height: 864
+    gallery: true
+2013-08-wizard_world:
+  images:
+  - path: assets/images/shows/2013-08-wizard_world/photos/brick_mosaics.webp
+    alt: Large brick mosaics and miniature buildings stand beneath the club banner.
+    caption: Brick mosaics at the club table.
+    credit: Matt De Lanoy
+    width: 1152
+    height: 864
+    gallery: true
+2013-10-addison:
+  images:
+  - path: assets/images/shows/2013-10-addison/photos/addison_library_layout.webp
+    alt: Tracks curve past a brick factory, a tall gray tower, and storefronts beside bright library windows.
+    caption: The train layout in the library.
+    credit: Matt De Lanoy
+    width: 1152
+    height: 864
+    gallery: true
+2015-12-cantigny:
+  flyer:
+    path: assets/images/shows/2015-12-cantigny/photos/christmas_train_show_flyer.webp
+    alt: Fourteenth annual Cantigny Christmas LEGO Train Show flyer featuring a large LEGO model of the USS Missouri.
+    width: 1276
+    height: 1586
+    caption: Original flyer for the fourteenth annual Christmas LEGO Train Show, December 12-13, 2015.
+    credit: NILTC
+2016-12-cantigny:
+  flyer:
+    path: assets/images/shows/2016-12-cantigny/photos/christmas_train_show_flyer.webp
+    alt: Green and white fifteenth annual Cantigny Christmas LEGO Train Show flyer with a model skyline and winter scenes.
+    width: 1236
+    height: 1600
+    caption: Original flyer for the fifteenth annual Christmas LEGO Train Show, December 10-11, 2016.
+    credit: NILTC

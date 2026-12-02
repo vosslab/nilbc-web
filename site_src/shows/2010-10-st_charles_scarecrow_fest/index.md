@@ -18,6 +18,18 @@ St. Charles, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout.webp"><img src="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout.webp" alt="Brick-built towers and trains fill a display beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
+<figcaption>The club layout at Scarecrow Fest.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -70,9 +82,27 @@ St. Charles, IL
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train.webp"><img src="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train.webp" alt="A yellow passenger train passes a white hotel with red roofs and a scene under an open roof." width="864" height="648" loading="lazy"></a>
+<figcaption>The hotel and rail loop.</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Lincoln Park, St. Charles Park District](https://www.stcparks.org/location/lincoln-park/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+Matt De Lanoy.
+
+<!-- END GENERATED: show-photo-credit -->

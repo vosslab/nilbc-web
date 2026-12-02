@@ -150,7 +150,7 @@ def _check_roster(show_id: str, roster: object, source: str, members: dict[str, 
 
 
 def _source_path(root: pathlib.Path, source: str) -> pathlib.Path:
-	archive = root / "LOCAL_ONLY/niltc-roger-snow-layouts"
+	archive = root / "LOCAL_ONLY/niltc/layouts/Roger-Snow"
 	path = (archive / source).resolve()
 	if not path.is_relative_to(archive.resolve()) or path.suffix.casefold() != ".pdf" or not path.is_file():
 		raise ValueError(f"Final drawing PDF is missing: {source}")
@@ -207,7 +207,7 @@ def _selected_layout(layout: model.Layout, assignment: dict[str, object]) -> mod
 def build_report(root: pathlib.Path, measure_layout: MeasureLayout = footage.measure_layout) -> tuple[str, str]:
 	"""Validate every private assignment and return the member and show CSV reports."""
 	assets = track.load_planner_assets(root / "data/show_layouts/planner_assets.json")
-	assignment_directory = root / "LOCAL_ONLY/member_track/assignments"
+	assignment_directory = root / "LOCAL_ONLY/niltc/layouts/members/assignments"
 	assignment_paths = {}
 	if assignment_directory.exists():
 		assignment_paths = {path.stem: path for path in assignment_directory.glob("*.yml")}
@@ -288,7 +288,7 @@ def _replace(path: pathlib.Path, content: str) -> None:
 def write_reports(root: pathlib.Path) -> tuple[pathlib.Path, pathlib.Path]:
 	"""Write validated private reports atomically and return their paths."""
 	member_csv, totals_csv = build_report(root)
-	output_directory = root / "LOCAL_ONLY/member_track"
+	output_directory = root / "LOCAL_ONLY/niltc/layouts/members"
 	output_directory.mkdir(parents=True, exist_ok=True)
 	member_path = output_directory / "member_footage.csv"
 	total_path = output_directory / "show_totals.csv"

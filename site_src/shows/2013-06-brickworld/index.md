@@ -25,6 +25,17 @@ Schaumburg, IL, 60173
 </div>
 </div>
 
+## Show photos
+
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2013-06-brickworld/photos/brickworld_club_layout.webp"><img src="../../assets/images/shows/2013-06-brickworld/photos/brickworld_club_layout.webp" alt="Trains and city buildings line a long convention display behind a low metal railing." width="1152" height="864" fetchpriority="high"></a>
+<figcaption>The club layout on the convention floor.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 ## Convention tour
 
 <figure class="show-photo">
@@ -39,3 +50,11 @@ Schaumburg, IL, 60173
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=yynelkYXKfc)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+Matt De Lanoy.
+
+<!-- END GENERATED: show-photo-credit -->

@@ -14,23 +14,17 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 </div>
 <div class="show-intro__media">
 
-<figure class="show-photo show-photo--lead">
-<a class="show-video" href="https://www.youtube.com/watch?v=QWoubb71WRw">
-<img src="https://i.ytimg.com/vi/QWoubb71WRw/hq720.jpg" srcset="https://i.ytimg.com/vi/QWoubb71WRw/mqdefault.jpg 320w, https://i.ytimg.com/vi/QWoubb71WRw/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
-<span>Watch the holiday show setup</span></a>
-<figcaption>A time-lapse of the club setting up for the twentieth annual show. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
-</figure>
-
-</div>
-</div>
-
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2022-12-cantigny/photos/christmas_market.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/christmas_market.webp" alt="A Christmas market with red-and-white striped stalls, gifts, and a tall brick-built tree." width="960" height="720" fetchpriority="high"></a>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/christmas_train_show_flyer.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/christmas_train_show_flyer.webp" alt="Twentieth annual Cantigny Christmas LEGO Train Show flyer with a spiral-lit tree and the NILTC and Windy City LUG logos." width="1284" height="1345" fetchpriority="high"></a>
+<figcaption>Original flyer for the twentieth annual Christmas LEGO Train Show, December 10-11, 2022. Credit: NILTC.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
+
+</div>
+</div>
 
 ## Christmas at Cantigny
 
@@ -41,6 +35,9 @@ The track layout used dual loops.
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-12-cantigny/photos/christmas_market.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/christmas_market.webp" alt="A Christmas market with red-and-white striped stalls, gifts, and a tall brick-built tree." width="960" height="720" loading="lazy"></a>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-12-cantigny/photos/trains_at_coaling_tower.webp"><img src="../../assets/images/shows/2022-12-cantigny/photos/trains_at_coaling_tower.webp" alt="Trains on several parallel tracks beside a tall timber coaling tower." width="794" height="960" loading="lazy"></a>
 </figure>
@@ -79,6 +76,15 @@ The track layout used dual loops.
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+## Setup video
+
+<figure class="show-photo show-photo--lead">
+<a class="show-video" href="https://www.youtube.com/watch?v=QWoubb71WRw">
+<img src="https://i.ytimg.com/vi/QWoubb71WRw/hq720.jpg" srcset="https://i.ytimg.com/vi/QWoubb71WRw/mqdefault.jpg 320w, https://i.ytimg.com/vi/QWoubb71WRw/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" loading="lazy" referrerpolicy="no-referrer">
+<span>Watch the holiday show setup</span></a>
+<figcaption>A time-lapse of the club setting up for the twentieth annual show. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
+</figure>
 
 ## External links
 

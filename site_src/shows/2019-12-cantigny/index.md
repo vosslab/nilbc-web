@@ -16,9 +16,9 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp"><img src="../../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp" alt="A winding brick-built town and railway fill an island display in front of a fireplace and club banner." width="1600" height="1066" fetchpriority="high"></a>
-<figcaption>Layout overview.</figcaption>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2019-12-cantigny/photos/christmas_train_show_flyer.webp"><img src="../../assets/images/shows/2019-12-cantigny/photos/christmas_train_show_flyer.webp" alt="Eighteenth annual Cantigny Christmas LEGO Train Show flyer with a Santa minifigure, holiday displays, and model boxcars." width="927" height="1200" fetchpriority="high"></a>
+<figcaption>Original flyer for the eighteenth annual Christmas LEGO Train Show, December 14-15, 2019. Credit: NILTC.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -36,6 +36,10 @@ Neighborhood.
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp"><img src="../../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp" alt="A winding brick-built town and railway fill an island display in front of a fireplace and club banner." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Layout overview.</figcaption>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-12-cantigny/photos/waterfront_and_towers.webp"><img src="../../assets/images/shows/2019-12-cantigny/photos/waterfront_and_towers.webp" alt="Boats sit below a green bridge and tall green and tan skyscrapers in the Cantigny layout." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Waterfront and towers.</figcaption>

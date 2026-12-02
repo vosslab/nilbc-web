@@ -14,15 +14,15 @@ of photos from its own accounts. [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
 | Instagram | 828 | 818 files from the club account and 10 from a third-party account. The sample includes builds, show announcements, and visitor photos. Verify the event or build before choosing a photo. |
 | Discord | 1,336 archived attachments | The main show archive includes display photos and other attachments. Later batches contain 32 Downers Grove photos and 16 files from four recent conventions. Some follow-up files overlap earlier holdings. |
 
-On a checkout with the archive, open `LOCAL_ONLY/media_catalog/README.md` for the file inventory,
+On a checkout with the archive, open `LOCAL_ONLY/niltc/catalog/README.md` for the file inventory,
 show index, labeled contact sheets, and import records. Keep original paths, source identifiers,
 and per-image review notes there. Use the public catalogs for what visitors can see on the site.
 [show_media.yml](../data/show_media.yml), [builder_profiles.yml](../data/builder_profiles.yml).
 
 ## Show photo coverage
 
-As of December 2, 2026, the catalog has **1,393 hosted show photographs across 120 of 173
-completed public shows**. **94 shows have at least 12 photographs**, and **53 have no hosted
+As of December 2, 2026, the catalog has **1,403 hosted show photographs across 128 of 173
+completed public shows**. **94 shows have at least 12 photographs**, and **45 have no hosted
 show photographs**. Some of those pages have a venue image, display diagram, video, or external
 album. [shows.yml](../data/shows.yml),
 [show_media.yml](../data/show_media.yml), [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
@@ -31,6 +31,9 @@ The December 2 refresh added 299 photos to 94 shows, including eight first galle
 used the new downloads of 3,470 Facebook photos and 820 club Instagram photos, along with
 verified Discord and Brickshelf originals. The private catalog keeps the evidence for each
 selected photo and a coverage count for each show.
+
+Ten credited photographs from club member Matt De Lanoy's NILTC Flickr album give eight shows
+their first hosted show photos. The site uses these photographs with his permission.
 
 ## Facebook show albums in the November snapshot
 

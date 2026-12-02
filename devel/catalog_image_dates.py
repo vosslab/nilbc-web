@@ -15,6 +15,7 @@ import itertools
 import subprocess
 
 DEFAULT_ROOT = pathlib.Path("LOCAL_ONLY")
+DEFAULT_OUTPUT = DEFAULT_ROOT / "niltc" / "catalog" / "image_dates.csv"
 IMAGE_EXTENSIONS = frozenset("""
 	3fr apng arw avif bmp bpg cr2 cr3 crw dcr dng erf exr fff flif gif gpr
 	hdr heic heif hif ico iiq j2c j2k jfif jng jp2 jpe jpeg jpf jpg jpx jxl
@@ -59,7 +60,7 @@ def parse_args() -> argparse.Namespace:
 	parser.add_argument("-r", "--root", dest="root", type=pathlib.Path, default=DEFAULT_ROOT,
 		help="image directory to scan recursively (default: LOCAL_ONLY)")
 	parser.add_argument("-o", "--output", dest="output", type=pathlib.Path,
-		default=DEFAULT_ROOT / "image_dates.csv", help="CSV path (default: LOCAL_ONLY/image_dates.csv)")
+		default=DEFAULT_OUTPUT, help=f"CSV path (default: {DEFAULT_OUTPUT})")
 	return parser.parse_args()
 
 

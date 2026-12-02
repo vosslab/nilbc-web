@@ -43,7 +43,10 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 		if source_url and (not isinstance(source_url, str) or urlparse(source_url).scheme not in {"http", "https"}):
 			raise ValueError(f"{show_id}: photo source needs an HTTP(S) URL")
 		expected = f"assets/images/shows/{show_id}/photos"
-		for image in entry.get("images", []):
+		images = entry.get("images", [])
+		if "flyer" in entry:
+			images = [*images, entry["flyer"]]
+		for image in images:
 			if not isinstance(image, dict):
 				raise ValueError(f"{show_id}: show image needs a mapping")
 			if "full_path" in image:
@@ -107,13 +110,19 @@ def show_photo_regions(show_media: dict) -> dict[str, dict[str, str]]:
 	regions = {}
 	for show_id, media in show_media.items():
 		images = media.get("images", [])
-		if not images:
+		flyer = media.get("flyer")
+		if not images and not flyer:
 			continue
 		credits = {image.get("credit") for image in images}
 		common_credit = images[0].get("credit") if len(credits) == 1 else None
-		parts = {"show-photos": _show_photo(images[0], lead=True, common_credit=common_credit)}
-		if len(images) > 1:
-			gallery = "\n".join(_show_photo(image, lead=False, common_credit=common_credit) for image in images[1:])
+		if flyer:
+			parts = {"show-photos": _show_photo(flyer, lead=True, common_credit=None, flyer=True)}
+			gallery_images = images
+		else:
+			parts = {"show-photos": _show_photo(images[0], lead=True, common_credit=common_credit)}
+			gallery_images = images[1:]
+		if gallery_images:
+			gallery = "\n".join(_show_photo(image, lead=False, common_credit=common_credit) for image in gallery_images)
 			parts["show-photo-gallery"] = f'## Show photos\n\n<div class="show-photo-grid">\n{gallery}\n</div>'
 		source = []
 		if media.get("source_url"):
@@ -126,7 +135,7 @@ def show_photo_regions(show_media: dict) -> dict[str, dict[str, str]]:
 	return regions
 
 
-def _show_photo(photo: dict, lead: bool, common_credit: str | None) -> str:
+def _show_photo(photo: dict, lead: bool, common_credit: str | None, flyer: bool = False) -> str:
 	"""A linked photo with its actual dimensions and available attribution."""
 	path = escape(f"../../{photo['path']}")
 	classes = "show-photo"
@@ -134,6 +143,8 @@ def _show_photo(photo: dict, lead: bool, common_credit: str | None) -> str:
 	if lead:
 		classes += " show-photo--lead"
 		priority = 'fetchpriority="high"'
+	if flyer:
+		classes += " show-photo--flyer"
 	caption = photo.get("caption", "")
 	if photo.get("credit") and photo["credit"] != common_credit:
 		credit = f"Credit: {photo['credit']}."

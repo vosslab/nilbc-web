@@ -14,24 +14,24 @@ Donald E. Stephens Convention Center, Rosemont, IL
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/donald_e_stephens_convention_center.webp"><img src="../../assets/images/venues/donald_e_stephens_convention_center.webp" alt="The Donald E. Stephens Convention Center&#x27;s gray facade and Rosemont sign across North River Road." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Donald E. Stephens Convention Center, 2009.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics.webp"><img src="../../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics.webp" alt="Large brick mosaics and miniature buildings stand beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
+<figcaption>Brick mosaics at the club table.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
 
 ## External links
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Donald_E._Stephens_Convention_Center.jpg">Donald E. Stephens Convention Center</a> by Zol87. <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Cropped to 16:10 and converted to WebP.</p>
+Matt De Lanoy.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

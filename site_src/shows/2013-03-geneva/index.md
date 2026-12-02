@@ -14,24 +14,24 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/geneva_public_library.webp"><img src="../../assets/images/venues/geneva_public_library.webp" alt="The former Geneva Public Library entrance on James Street, under dark wood trim beside ivy-covered stone." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Geneva Public Library - James Street, 2018.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2013-03-geneva/photos/geneva_layout.webp"><img src="../../assets/images/shows/2013-03-geneva/photos/geneva_layout.webp" alt="Parallel tracks pass miniature storefronts and towers beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
+<figcaption>The club&#x27;s railway layout.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
 
 ## External links
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Geneva_IL_Public_Library.jpg">Geneva IL Public Library</a> by 2cooljohn. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
+Matt De Lanoy.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

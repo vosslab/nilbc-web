@@ -92,6 +92,8 @@ existing generated photo regions.
 - Exclude promotional images from show galleries, including photos cropped out of flyers and
   social announcements. The club uses earlier show photos in its promotions. Find the original
   photograph and verify the show where it was taken before adding it to a gallery.
+- A dated historical club flyer may lead its matching show page. Identify the image as a flyer,
+  preserve the full artwork, and keep it separate from the on-site photographs.
 - Use show galleries for photos taken at the exact event, including documented on-site setup.
   Confirm the occurrence through a named on-site post, a dated event album, or a distinctive
   venue or layout match backed by capture-date evidence. Keep off-site preparation photos in

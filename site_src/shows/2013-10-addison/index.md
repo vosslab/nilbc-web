@@ -14,14 +14,14 @@ Addison
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/addison_public_library.webp"><img src="../../assets/images/venues/addison_public_library.webp" alt="The tan brick and glass Addison Public Library seen from the street." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Addison Public Library, 2019.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2013-10-addison/photos/addison_library_layout.webp"><img src="../../assets/images/shows/2013-10-addison/photos/addison_library_layout.webp" alt="Tracks curve past a brick factory, a tall gray tower, and storefronts beside bright library windows." width="1152" height="864" fetchpriority="high"></a>
+<figcaption>The train layout in the library.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -30,10 +30,10 @@ Addison
 
 - [Addison Public Library](https://www.addisonlibrary.org/)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://www.mapillary.com/app/?pKey=323123819168400">Addison Public Library exterior</a> by nheidenfelder91 on Mapillary. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
+Matt De Lanoy.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

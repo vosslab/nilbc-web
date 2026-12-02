@@ -74,7 +74,7 @@ occurrence still needs its own photo. [November 14-15, 2026 show](../site_src/sh
 ## Upcoming venue leads
 
 These named venues still have an upcoming page without a primary image. Other occurrences
-may have event photographs or videos; all three Cary pages currently lead with calendars.
+may have event photographs or videos. The 2012 Cary page now has an event photograph.
 
 | Venue | Building to match | Sourcing status |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ may have event photographs or videos; all three Cary pages currently lead with c
 | Mid-America Center | 1 Arena Way, Council Bluffs, IA | Page 22 of the visitor guide shows the building at dusk. An openly licensed original is still needed. The Commons photo shows an indoor rally. [Visitor guide](https://www.unleashcb.com/files/visitors_guide.pdf#page=22) &middot; [Venue address](https://www.councilbluffs-ia.gov/106/Arena-Convention-Center-Commission) |
 | Joliet Public Library | Ottawa Street Branch, 150 N. Ottawa St., for the 2025 show. The September 2027 show uses the Black Road Branch, 3395 Black Road. | The 2025 flyer identifies the branch. The Flickr exterior carries a noncommercial, no-derivatives license. [2025 flyer](https://jolietlibrary.org/wp-content/uploads/Summer-2025_english.pdf) &middot; [Flickr candidate](https://www.flickr.com/photos/stevenm_61/26596480509/) |
 | Poplar Creek Public Library | Main library, 1405 S. Park Ave., Streamwood | The library's Flickr renovation photo is all rights reserved. [Flickr candidate](https://www.flickr.com/photos/pclib/49704058523/) |
-| Cary Area Public Library | 1606 Three Oaks Road, Cary | The library's 2023 newsletter cover shows the current exterior without an open license. Earlier Commons geosearch and street-imagery checks yielded no usable facade. The 2012 page links to an exhibit photograph but does not display it as a lead. [Newsletter exterior](https://www.caryarealibrary.org/wp-content/uploads/2023/08/fall23web.pdf) |
+| Cary Area Public Library | 1606 Three Oaks Road, Cary | The library's 2023 newsletter cover shows the current exterior without an open license. Earlier Commons geosearch and street-imagery checks yielded no usable facade. [Newsletter exterior](https://www.caryarealibrary.org/wp-content/uploads/2023/08/fall23web.pdf) |
 | Barrington Area Library | 505 N. Northwest Highway, Barrington | The street photos reviewed are distant or face the road. The CC BY 2.0 photograph shows the sign and flowers. [Library website](https://www.balibrary.org/about-us) &middot; [Sign photo](https://www.flickr.com/photos/22711505@N05/5765889784/) |
 | Mount Prospect Public Library | Main library, 10 S. Emerson St., Mount Prospect | Earlier library-reference and Commons checks yielded no verified reusable exterior. The South Branch serves a different address. [Library locations](https://mppl.org/about-us/plan-your-visit/) |
 

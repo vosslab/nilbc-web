@@ -12,9 +12,9 @@ ROOT = pathlib.Path(__file__).parents[1]
 
 
 def test_private_report_keeps_trackless_and_unresolved_members_distinct(tmp_path: pathlib.Path) -> None:
-	assignment_directory = tmp_path / "LOCAL_ONLY/member_track/assignments"
+	assignment_directory = tmp_path / "LOCAL_ONLY/niltc/layouts/members/assignments"
 	assignment_directory.mkdir(parents=True)
-	source_directory = tmp_path / "LOCAL_ONLY/niltc-roger-snow-layouts/2026-01-01-example"
+	source_directory = tmp_path / "LOCAL_ONLY/niltc/layouts/Roger-Snow/2026-01-01-example"
 	source_directory.mkdir(parents=True)
 	(source_directory / "final.pdf").write_bytes(b"%PDF")
 	layout_directory = tmp_path / "data/show_layouts"
@@ -73,9 +73,9 @@ members:
 
 
 def test_private_report_rejects_a_missing_credit_for_a_trackless_namesake(tmp_path: pathlib.Path) -> None:
-	assignment_directory = tmp_path / "LOCAL_ONLY/member_track/assignments"
+	assignment_directory = tmp_path / "LOCAL_ONLY/niltc/layouts/members/assignments"
 	assignment_directory.mkdir(parents=True)
-	source_directory = tmp_path / "LOCAL_ONLY/niltc-roger-snow-layouts/example"
+	source_directory = tmp_path / "LOCAL_ONLY/niltc/layouts/Roger-Snow/example"
 	source_directory.mkdir(parents=True)
 	(source_directory / "final.pdf").write_bytes(b"%PDF")
 	layout_directory = tmp_path / "data/show_layouts"

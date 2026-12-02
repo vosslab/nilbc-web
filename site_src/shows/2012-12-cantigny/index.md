@@ -24,6 +24,17 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
+## Show photos
+
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner.webp"><img src="../../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner.webp" alt="Tracks curve around a model street and a broad red building, with wreaths hanging in the windows behind the display." width="864" height="648" fetchpriority="high"></a>
+<figcaption>A corner of Matt&#x27;s layout.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 ## Inside the Cantigny display
 
 Trains wound past Dale Klein's medieval village and a model of Hogwarts. The Daily Herald
@@ -60,3 +71,11 @@ described flickering torches inside the castle and a moving Whomping Willow.
 - [*The Fifth Element* ballroom scene](https://www.youtube.com/watch?v=WoahADDZ_mQ)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Daily Herald show report](https://www.dailyherald.com/20121209/news/lego-fans-flock-to-cantigny-show/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+Matt De Lanoy.
+
+<!-- END GENERATED: show-photo-credit -->

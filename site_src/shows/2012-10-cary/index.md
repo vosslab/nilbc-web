@@ -14,6 +14,18 @@ Cary
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2012-10-cary/photos/two_haunted_houses.webp"><img src="../../assets/images/shows/2012-10-cary/photos/two_haunted_houses.webp" alt="Two brick-built haunted houses with dark roofs and green siding stand side by side." width="1152" height="864" fetchpriority="high"></a>
+<figcaption>Two takes on a haunted house.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -62,10 +74,15 @@ Cary
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 ## External links
 
 - [The club's railway exhibit, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/8187475749/)
 - [Cary Area Public Library](https://www.caryarealibrary.org/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+Matt De Lanoy.
+
+<!-- END GENERATED: show-photo-credit -->

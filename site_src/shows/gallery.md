@@ -512,6 +512,54 @@ photos from members. Flickr requires sign-in to view the pool.
 
 <section markdown="1">
 
+## [Addison Public Library, October 2013](2013-10-addison/index.md)
+
+[![Tracks curve past a brick factory, a tall gray tower, and storefronts beside bright library windows.](../assets/images/shows/2013-10-addison/photos/addison_library_layout.webp){ width="1152" height="864" loading="lazy" }](2013-10-addison/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Wizard World Chicago, August 2013](2013-08-wizard_world/index.md)
+
+[![Large brick mosaics and miniature buildings stand beneath the club banner.](../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics.webp){ width="1152" height="864" loading="lazy" }](2013-08-wizard_world/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Brickworld, June 2013](2013-06-brickworld/index.md)
+
+[![Trains and city buildings line a long convention display behind a low metal railing.](../assets/images/shows/2013-06-brickworld/photos/brickworld_club_layout.webp){ width="1152" height="864" loading="lazy" }](2013-06-brickworld/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Geneva Public Library - James Street, March 2013](2013-03-geneva/index.md)
+
+[![Parallel tracks pass miniature storefronts and towers beneath the club banner.](../assets/images/shows/2013-03-geneva/photos/geneva_layout.webp){ width="1152" height="864" loading="lazy" }](2013-03-geneva/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Cantigny, December 2012](2012-12-cantigny/index.md)
+
+[![Tracks curve around a model street and a broad red building, with wreaths hanging in the windows behind the display.](../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner.webp){ width="864" height="648" loading="lazy" }](2012-12-cantigny/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Cary Area Public Library, October 2012](2012-10-cary/index.md)
+
+[![Two brick-built haunted houses with dark roofs and green siding stand side by side.](../assets/images/shows/2012-10-cary/photos/two_haunted_houses.webp){ width="1152" height="864" loading="lazy" }](2012-10-cary/index.md)
+
+</section>
+
+<section markdown="1">
+
 ## [Cantigny, December 2011](2011-12-cantigny/index.md)
 
 [![A broad brick-built railway and city display on black-skirted tables beneath a wooden ceiling.](../assets/images/shows/2011-12-cantigny/photos/cantigny_491127_img_0043.webp){ width="1600" height="1066" loading="lazy" }](2011-12-cantigny/index.md)
@@ -547,6 +595,22 @@ photos from members. Flickr requires sign-in to view the pool.
 ## [Geneva Public Library - James Street, March 2011](2011-03-geneva/index.md)
 
 [![An elevated railway curves around a LEGO city with red and brown towers, a blue-and-white building, and trees.](../assets/images/shows/2011-03-geneva/photos/geneva_2011_img_0169.webp){ width="1600" height="1067" loading="lazy" }](2011-03-geneva/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [LEGO® Kidsfest - Chicago, October 2010](2010-10-lego_kidsfest/index.md)
+
+[![An L-shaped LEGO train display stretches across blue carpet in a convention hall.](../assets/images/shows/2010-10-lego_kidsfest/photos/kidsfest_layout_from_above.webp){ width="1600" height="1200" loading="lazy" }](2010-10-lego_kidsfest/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [St. Charles Scarecrow Fest, October 2010](2010-10-st_charles_scarecrow_fest/index.md)
+
+[![Brick-built towers and trains fill a display beneath the club banner.](../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout.webp){ width="1152" height="864" loading="lazy" }](2010-10-st_charles_scarecrow_fest/index.md)
 
 </section>
 

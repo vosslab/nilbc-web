@@ -53,6 +53,17 @@ def test_shared_photo_credit_preserves_uploader_without_claiming_photography() -
 	assert linked_images and all(target == source for target, source in linked_images)
 
 
+def test_flyer_leads_while_first_show_photo_remains_in_gallery() -> None:
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	image = {"path": "display.webp", "alt": "LEGO display", "width": 800, "height": 600}
+	flyer = {**image, "path": "flyer.webp", "alt": "Original show flyer", "caption": "Show flyer.", "credit": "NILTC"}
+	regions = photo_module["show_photo_regions"]({"show": {"flyer": flyer, "images": [image]}})["show"]
+	lead = regions["show-photos"]
+	gallery = regions["show-photo-gallery"]
+	assert 'show-photo--flyer' in lead and 'Credit: NILTC.' in lead
+	assert 'display.webp' in gallery and 'flyer.webp' not in gallery
+
+
 @pytest.mark.parametrize("invalid", [
 	{"full_path": "alternate.webp"}, {"width": 1601}, {"height": 1601},
 ])

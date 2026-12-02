@@ -83,7 +83,7 @@ echo "==> lint"
 echo "==> format:check"
 	./node_modules/.bin/prettier --check --ignore-path .gitignore --ignore-path .prettierignore \
 	--ignore-path .prettierignore.local '**/*.{ts,tsx,mts,cts,js,mjs,cjs}' '!LOCAL_ONLY/facebook-gallery-dl/**' \
-	'!LOCAL_ONLY/show_content_recovery/facebook_complete_show_matching_01/source_inventory/**'
+	'!LOCAL_ONLY/niltc/recovery/facebook_complete_show_matching_01/source_inventory/**'
 if compgen -G 'tests/test_*.mjs' >/dev/null; then
 	echo "==> test:node"
 	node --import tsx --test 'tests/test_*.mjs'

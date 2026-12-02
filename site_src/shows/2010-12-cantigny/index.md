@@ -14,17 +14,11 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<figure class="show-photo show-photo--lead">
-<a class="show-video" href="https://www.youtube.com/watch?v=lWzswUi2p50">
-<img src="https://i.ytimg.com/vi/lWzswUi2p50/hq720.jpg" srcset="https://i.ytimg.com/vi/lWzswUi2p50/mqdefault.jpg 320w, https://i.ytimg.com/vi/lWzswUi2p50/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer">
-<span>Watch the 2010 Cantigny setup</span></a>
-<figcaption>A time-lapse of the club setting up its ninth annual holiday show at Cantigny. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
-</figure>
-
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792851.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792851.webp" alt="A wide view along the club&#x27;s railway and model city." width="1600" height="1067" fetchpriority="high"></a>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/christmas_train_show_flyer.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/christmas_train_show_flyer.webp" alt="Ninth annual Cantigny Christmas LEGO Train Show flyer with a model Chicago skyline and trains." width="627" height="786" fetchpriority="high"></a>
+<figcaption>Original flyer for the ninth annual Christmas LEGO Train Show, December 11-12, 2010. Credit: NILTC.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -44,6 +38,9 @@ This was the club's ninth annual holiday show at Cantigny.
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792851.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792851.webp" alt="A wide view along the club&#x27;s railway and model city." width="1600" height="1067" loading="lazy"></a>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792589.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792589.webp" alt="A red brick-built tower overlooking a city block." width="1600" height="1067" loading="lazy"></a>
 </figure>
@@ -82,6 +79,15 @@ This was the club's ninth annual holiday show at Cantigny.
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+## Setup video
+
+<figure class="show-photo show-photo--lead">
+<a class="show-video" href="https://www.youtube.com/watch?v=lWzswUi2p50">
+<img src="https://i.ytimg.com/vi/lWzswUi2p50/hq720.jpg" srcset="https://i.ytimg.com/vi/lWzswUi2p50/mqdefault.jpg 320w, https://i.ytimg.com/vi/lWzswUi2p50/hq720.jpg 1280w" sizes="(width < 31rem) calc(100vw - 3rem), 23rem" alt="" width="1280" height="720" loading="lazy" referrerpolicy="no-referrer">
+<span>Watch the 2010 Cantigny setup</span></a>
+<figcaption>A time-lapse of the club setting up its ninth annual holiday show at Cantigny. Video by <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
+</figure>
 
 ## External links
 

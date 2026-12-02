@@ -18,9 +18,9 @@ Cantigny
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593798.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593798.webp" alt="Parallel LEGO railway tracks pass a dense town of multistory buildings, a narrow tower, trees and a vertical LEGO sign." width="640" height="480" fetchpriority="high"></a>
-<figcaption>Town and railway section.</figcaption>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/midwest_lego_train_show_flyer.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/midwest_lego_train_show_flyer.webp" alt="First Annual Midwest LEGO Train Show flyer with colorful LEGO bricks and a map to Cantigny Park." width="782" height="1014" fetchpriority="high"></a>
+<figcaption>Original flyer for the first Midwest LEGO Train Show at Cantigny, December 6-7, 2003. Credit: NILTC, via Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -33,6 +33,10 @@ Cantigny
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593798.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593798.webp" alt="Parallel LEGO railway tracks pass a dense town of multistory buildings, a narrow tower, trees and a vertical LEGO sign." width="640" height="480" loading="lazy"></a>
+<figcaption>Town and railway section.</figcaption>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593802.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593802.webp" alt="Colorful LEGO locomotives occupy curved yard tracks outside a red multi-bay engine shed with a pale-green roof." width="640" height="480" loading="lazy"></a>
 <figcaption>Engine shed and yard.</figcaption>
