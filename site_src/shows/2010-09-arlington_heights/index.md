@@ -14,27 +14,38 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/ahml.webp"><img src="../../assets/images/venues/ahml.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Arlington Heights Memorial Library, 2020.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/elevated_city_loop.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/elevated_city_loop.webp" alt="An elevated railway loops around tall city buildings above ground-level tracks." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/roadside_billboard.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/roadside_billboard.webp" alt="A brick-built billboard and pink flowers stand above the road beside a railway." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=445518)
 - [Arlington Heights Memorial Library](https://www.ahml.info/)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:AHML.jpg">AHML</a> by R7mathews. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=445518) &middot; Brickshelf album by Kevin K. (ErasureMode).
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

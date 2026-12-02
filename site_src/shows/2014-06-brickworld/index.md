@@ -36,8 +36,36 @@ Schaumburg, IL, 60173
 
 [Watch 2014 tour on YouTube](https://www.youtube.com/watch?v=dmu6uiovP_Q)
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/superheroes_over_city_streets.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/superheroes_over_city_streets.webp" alt="Brick-built superheroes appear above red-roofed buildings, a yellow bus, and passing taxis." width="1600" height="1067" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct.webp" alt="A blue passenger train crosses a stone viaduct above steam locomotives and flower beds." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=545070)
 - [Watch on YouTube](https://www.youtube.com/watch?v=wIYXcj0pR0A)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304185114/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2014)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=545070) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

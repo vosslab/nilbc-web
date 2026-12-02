@@ -72,9 +72,37 @@ Westin North Shore Hotel, Wheeling, IL
 </div>
 </div>
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/city_railway_with_club_banner.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/city_railway_with_club_banner.webp" alt="Trains pass a curved elevated railway and skyscrapers below the club banner." width="1600" height="1067" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-06-brickworld/photos/shedd_aquarium_model.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/shedd_aquarium_model.webp" alt="A white model of the Shedd Aquarium with a domed roof, a blue pool, and a path through its grounds." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=435661)
 - [Watch on YouTube](https://www.youtube.com/watch?v=2EGj0zPVENI)
 - [Matt De Lanoy's Planet Express headquarters on Flickr](https://www.flickr.com/photos/pepa_quin/4729801909/)
 - [Planet Express photo album by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/albums/72157624347519408/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=435661) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

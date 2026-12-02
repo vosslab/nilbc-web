@@ -14,27 +14,38 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/geneva_public_library.webp"><img src="../../assets/images/venues/geneva_public_library.webp" alt="The former Geneva Public Library entrance on James Street, under dark wood trim beside ivy-covered stone." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Geneva Public Library - James Street, 2018.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2009-03-geneva/photos/downtown_railway_curve.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/downtown_railway_curve.webp" alt="Tracks curve around a dense row of brick-built storefronts on the library show layout." width="1600" height="1200" fetchpriority="high"></a>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-03-geneva/photos/club_railway_sign.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/club_railway_sign.webp" alt="A Northern Illinois LEGO Train Club sign stands above the railway display." width="1600" height="1200" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Club photo album, part 1 by Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.php?f=373952)
 - [Club photo album, part 2 by Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.php?f=373953)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Geneva_IL_Public_Library.jpg">Geneva IL Public Library</a> by 2cooljohn. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=373952) &middot; Brickshelf album by Kevin K. (ErasureMode).
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

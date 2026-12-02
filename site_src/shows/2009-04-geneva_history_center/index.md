@@ -14,6 +14,18 @@ Geneva, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner.webp" alt="A Northern Illinois LEGO Train Club show banner over the Geneva History Center entrance lists April 25 and 26." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>The show banner outside the Geneva History Center.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -63,9 +75,14 @@ Geneva, IL
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 ## External links
 
 - [Club photo album by Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.php?f=408944)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=408944) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

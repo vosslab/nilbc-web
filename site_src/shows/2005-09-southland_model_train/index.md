@@ -16,6 +16,17 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/elevated_city_railway.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/elevated_city_railway.webp" alt="An elevated railway curves between tall city buildings at the train show." width="890" height="668" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -66,12 +77,29 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 The Southland Model Railroad Show sign outside Harold L. Richards High School lists both days
 and the public hours.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/cinema_and_park.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/cinema_and_park.webp" alt="A red cinema sign faces a green park filled with minifigures." width="890" height="668" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=146780)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=146780) &middot; Brickshelf album by Kenn.
+
+<!-- END GENERATED: show-photo-credit -->

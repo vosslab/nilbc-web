@@ -16,6 +16,18 @@ Wheeling, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2007-06-brickworld/photos/inaugural_brickworld_train_car.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/inaugural_brickworld_train_car.webp" alt="A white and black freight car carries the Brickworld logo." width="800" height="600" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,13 +79,33 @@ Wheeling, IL
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
+The club exhibited at the first Brickworld convention in Wheeling.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-06-brickworld/photos/convention_train_layout.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/convention_train_layout.webp" alt="A broad view of the railway models on display in a Brickworld ballroom." width="864" height="648" loading="lazy"></a>
+<figcaption>Train displays at the first Brickworld. Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
 </div>
 
-The club exhibited at the first Brickworld convention in Wheeling.
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=262758)
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=279031)
+- [Brickshelf convention album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=279020)
+- [Brickshelf convention album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=262574)
 - [Brickworld organizer announcement](https://news.lugnet.com/events/brickworld/?n=4&t=i&v=a)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=279020)
+
+<!-- END GENERATED: show-photo-credit -->

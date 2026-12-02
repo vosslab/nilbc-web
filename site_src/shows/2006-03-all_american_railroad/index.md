@@ -16,6 +16,18 @@ La Grange, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/skyscrapers_and_track.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/skyscrapers_and_track.webp" alt="A row of blue, green, and tan skyscrapers stands behind the railway." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -66,10 +78,28 @@ La Grange, IL
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/long_city_block.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/long_city_block.webp" alt="Model trains and city streets run past a long row of brick-built towers." width="890" height="668" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=175333)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=175337)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=175337)
+
+<!-- END GENERATED: show-photo-credit -->

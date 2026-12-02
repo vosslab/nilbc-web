@@ -14,6 +14,18 @@ Geneva, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/street_and_rail_lines.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/street_and_rail_lines.webp" alt="Railway lines and a miniature street run between city buildings on the exhibition table." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -62,14 +74,36 @@ Geneva, IL
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 For the club's second show at the history center, Matt DeLanoy built a model of a historic
 Geneva house. It was also his last show with his Mos Pepa layout. Dated photographs document the
 display on both days.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_and_plaza.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_and_plaza.webp" alt="A pale clock tower overlooks a small plaza with a blue fountain." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market.webp" alt="A tan building with open arches is crowded with minifigures in a desert market scene." width="864" height="648" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=315792)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=339135)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=315792)
+
+<!-- END GENERATED: show-photo-credit -->

@@ -14,6 +14,17 @@ Harold L. Richards High School, 10601 S Central Avenue, Oak Lawn, IL, 60453
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/southland_show_layout.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/southland_show_layout.webp" alt="A wide view of the city layout and parallel railway tracks at the Southland show." width="1600" height="1067" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -62,9 +73,26 @@ Harold L. Richards High School, 10601 S Central Avenue, Oak Lawn, IL, 60453
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/packed_stadium.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/packed_stadium.webp" alt="A green playing field is surrounded by stands full of minifigures." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Club photo album by Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.php?f=408688)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=408688) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

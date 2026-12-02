@@ -14,6 +14,17 @@ Geneva, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp" alt="A tall black skyscraper and a red-roofed building stand inside a curve of track." width="720" height="540" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -60,14 +71,31 @@ Geneva, IL
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 Club members recreated historic Geneva buildings for the show. Matt DeLanoy worked his model of
 the Fabyan Windmill into his Star Wars layout.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance.webp" alt="The brick-built Jurassic Park gate stands amid dense greenery and curving track." width="720" height="540" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=249047)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=249356)
 - [Matt DeLanoy's April 25, 2007 show report](https://news.lugnet.com/announce/moc/?n=3907)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=249356) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+
+<!-- END GENERATED: show-photo-credit -->

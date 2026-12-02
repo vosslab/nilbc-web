@@ -16,6 +16,18 @@ Cantigny
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2006-12-cantigny/photos/village_railway_curve.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/village_railway_curve.webp" alt="Rail tracks curve around blue-roofed village buildings and a wooded hillside." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -68,11 +80,29 @@ Cantigny
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-12-cantigny/photos/vehicles_on_the_rails.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/vehicles_on_the_rails.webp" alt="A light blue car and a red steam locomotive sit among several tracks." width="890" height="668" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=218774)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=219373)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=219373)
+
+<!-- END GENERATED: show-photo-credit -->

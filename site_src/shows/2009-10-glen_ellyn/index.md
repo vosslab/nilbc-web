@@ -14,26 +14,37 @@ Glen Ellyn
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/glen_ellyn_public_library.webp"><img src="../../assets/images/venues/glen_ellyn_public_library.webp" alt="A Glen Ellyn Public Library sign stands in front of the brick building and its stone entrance arches." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Glen Ellyn Public Library, 2026.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2009-10-glen_ellyn/photos/railway_and_rocky_bridge.webp"><img src="../../assets/images/shows/2009-10-glen_ellyn/photos/railway_and_rocky_bridge.webp" alt="An elevated black railway bridge crosses a rocky valley in the brick-built layout." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-10-glen_ellyn/photos/woodland_cottage.webp"><img src="../../assets/images/shows/2009-10-glen_ellyn/photos/woodland_cottage.webp" alt="A small cottage and pale van sit beside flowers and trees." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Club photo album by Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.php?f=408429)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Glen_Ellyn_Public_Library_in_Illinois%2C_U.S._01.jpg">Glen Ellyn Public Library in Illinois, U.S. 01</a> by SimLibrarian. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=408429) &middot; Brickshelf album by Kevin K. (ErasureMode).
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

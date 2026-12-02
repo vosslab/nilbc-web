@@ -16,6 +16,18 @@ La Grange, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/trackside_view.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/trackside_view.webp" alt="A trackside view of the brick-built railway and the display tables beside it." width="600" height="800" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,10 +79,28 @@ La Grange, IL
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models.webp" alt="Dark locomotives and small spacecraft stand beside a curve in the exhibit." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=242766)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=242569)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=242766)
+
+<!-- END GENERATED: show-photo-credit -->

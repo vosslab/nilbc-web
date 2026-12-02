@@ -16,6 +16,17 @@ Wheeling, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/city_railway_and_towers.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/city_railway_and_towers.webp" alt="Rail lines and rocky gray viaducts wind past brick-built skyscrapers and a cable car." width="1600" height="1200" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -62,8 +73,17 @@ Wheeling, IL
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-06-brickworld/photos/railway_curve_and_stores.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/railway_curve_and_stores.webp" alt="Curving tracks wrap around a tan building and a red-roofed store." width="1600" height="1200" loading="lazy"></a>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
@@ -71,3 +91,11 @@ Wheeling, IL
 - [Brickshelf photo album, part 2 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=349916)
 - [Brickshelf photo album, part 3 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=349917)
 - [Event information from the host](https://news.lugnet.com/announce/?n=3752)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=349917) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

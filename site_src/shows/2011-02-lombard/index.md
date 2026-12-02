@@ -14,26 +14,37 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/helen_plum_library_lombard.webp"><img src="../../assets/images/venues/helen_plum_library_lombard.webp" alt="A walkway between brick walls leads to the entrance of the former Helen M. Plum Memorial Library on West Maple Street." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Helen Plum Library - Lombard, 2016.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2011-02-lombard/photos/busy_city_street.webp"><img src="../../assets/images/shows/2011-02-lombard/photos/busy_city_street.webp" alt="Brick-built cars line the streets beside tall colorful buildings and flower beds." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-02-lombard/photos/blue_station_and_tracks.webp"><img src="../../assets/images/shows/2011-02-lombard/photos/blue_station_and_tracks.webp" alt="A blue-roofed station stands beside a white train below an elevated track." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=463462)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Helen_M._Plum_Memorial_Library.jpg">Helen M. Plum Memorial Library</a> by Paul2520. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=463462) &middot; Brickshelf album by Kevin K. (ErasureMode).
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

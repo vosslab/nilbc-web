@@ -14,6 +14,17 @@ Barrington
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2008-07-barrington/photos/village_and_railway_loop.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/village_and_railway_loop.webp" alt="A railway loops around a blue-roofed house, a garden, and village buildings." width="1600" height="1200" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -63,10 +74,27 @@ Barrington
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-07-barrington/photos/sports_field_by_the_railway.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/sports_field_by_the_railway.webp" alt="Minifigures play on a green sports field beside a track and packed stands." width="1600" height="1200" loading="lazy"></a>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=343109)
 - [Library organizer's recap](https://nerdgirltalking.wordpress.com/2008/07/20/legos-galore/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=343109) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

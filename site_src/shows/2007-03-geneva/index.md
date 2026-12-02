@@ -14,6 +14,17 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2007-03-geneva/photos/city_railway_layout.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/city_railway_layout.webp" alt="Multiple rail lines curve through a dense city of tall brick-built buildings." width="720" height="540" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -65,10 +76,27 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water.webp" alt="Gray railway arches and rocky cliffs frame blue water below the layout." width="720" height="540" loading="lazy"></a>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=240053)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=239541)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=239541) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+
+<!-- END GENERATED: show-photo-credit -->

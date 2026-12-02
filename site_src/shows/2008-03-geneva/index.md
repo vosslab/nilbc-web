@@ -14,6 +14,17 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2008-03-geneva/photos/city_blocks_and_parallel_tracks.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/city_blocks_and_parallel_tracks.webp" alt="Parallel railway tracks run through dense city blocks and past a row of red buildings." width="720" height="540" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,12 +78,29 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 Matt DeLanoy debuted models of Planet Express and the Geneva Public Library. Dated photographs
 document the display on both days.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof.webp" alt="A railway curve passes a large building with a brown roof and flowering gardens." width="720" height="540" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=306958)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=306958) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+
+<!-- END GENERATED: show-photo-credit -->

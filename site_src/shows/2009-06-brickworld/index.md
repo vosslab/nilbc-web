@@ -14,6 +14,17 @@ Westin North Shore Hotel, Wheeling, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/airport_and_railway.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/airport_and_railway.webp" alt="Curving railway tracks surround a brick-built airfield, control towers, and harbor." width="1600" height="1067" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -61,11 +72,28 @@ Westin North Shore Hotel, Wheeling, IL
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building.webp" alt="A blue modern building has a glowing purple wall beside its railway siding." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickworld organizer announcement](https://news.lugnet.com/events/brickworld/?n=363&t=f&v=a)
 - [Public day schedule](https://www.wired.com/2009/05/only-days-left-to-register-for-brickworld-2009/)
 - [Club photo album by Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.php?f=389162)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=389162) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

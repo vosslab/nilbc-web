@@ -16,27 +16,39 @@ Cinergy Center
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/cinergy_center.webp"><img src="../../assets/images/venues/cinergy_center.webp" alt="The Cincinnati convention center at a street corner in its Duke Energy Center era, after the 2006 expansion." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Cinergy Center, 2019.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/joint_train_layout.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/joint_train_layout.webp" alt="Parallel tracks stretch down the combined LEGO train layout in the exhibition hall." width="890" height="668" fetchpriority="high"></a>
+<figcaption>The joint International LEGO Train Club Organization display.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/national_train_show_banner.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/national_train_show_banner.webp" alt="A National Train Show banner hangs above the entrance to the Cincinnati convention center." width="890" height="668" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=135779)
 - [Event information from the host](https://news.lugnet.com/events/?n=1480)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Duke_Energy_Convention_Center,_Cincinnati,_OH_(40255501013).jpg">Duke Energy Convention Center, Cincinnati, OH</a> by Warren LeMay. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=135779) &middot; Brickshelf album by Kenn.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

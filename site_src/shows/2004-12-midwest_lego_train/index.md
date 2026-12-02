@@ -16,14 +16,14 @@ Cantigny
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/cantigny.webp"><img src="../../assets/images/venues/cantigny.webp" alt="Cantigny&#x27;s brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers." width="1120" height="700" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Cantigny, 2023.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center.webp" alt="A light covering of snow outside the Cantigny Park visitor center." width="890" height="668" fetchpriority="high"></a>
+<figcaption>Cantigny Park during the 2004 Midwest LEGO Train Show.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -34,10 +34,10 @@ Cantigny
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Event information from the host](https://news.lugnet.com/announce/?n=2538)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Fountain_garden_WIKI.jpg">Fountain garden WIKI</a> by Gusolie. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=82977) &middot; Brickshelf album by Kenn.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

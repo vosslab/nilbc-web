@@ -16,6 +16,18 @@ Arlington Heights, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/train_display.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/train_display.webp" alt="Rows of brick-built locomotives and passenger cars at the state tournament display." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -64,13 +76,31 @@ Arlington Heights, IL
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
+The club brought a small display to the state robotics tournament.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/club_display_sign.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/club_display_sign.webp" alt="A Northern Illinois LEGO Train Club sign on the display table beside brick-built models." width="668" height="890" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
 </div>
 
-The club brought a small display to the state robotics tournament.
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=227219)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=227106)
 - [University of Illinois regional tournament report](https://ece.illinois.edu/news/2639)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=227106)
+
+<!-- END GENERATED: show-photo-credit -->

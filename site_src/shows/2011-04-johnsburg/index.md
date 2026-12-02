@@ -14,6 +14,17 @@ Johnsburg, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/johnsburg_city_layout.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/johnsburg_city_layout.webp" alt="City streets run between buildings and railway tracks on the Johnsburg library display." width="1600" height="1067" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -65,12 +76,32 @@ Johnsburg, IL
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
+The Brickshelf album credits 2 club members, Chris Rozek and Kevin Koehler, with the display.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/towers_and_raised_track.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/towers_and_raised_track.webp" alt="A brown pagoda and a tall red building stand within a curve of elevated track." width="1600" height="1067" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/library_display_overview.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/library_display_overview.webp" alt="The complete tabletop train display stands in front of three arched library windows." width="1600" height="1067" loading="lazy"></a>
+</figure>
 </div>
 
-The Brickshelf album credits 2 club members, Chris Rozek and Kevin Koehler, with the display.
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=469689)
 - [Johnsburg Public Library](https://johnsburglibrary.org/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=469689) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

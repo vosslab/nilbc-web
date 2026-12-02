@@ -16,6 +16,18 @@ Detroit, MI
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2007-07-national_train_show/photos/detroit_city_layout.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/detroit_city_layout.webp" alt="A miniature city with red, tan, and green skyscrapers stands alongside a sweeping railway curve." width="864" height="648" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -63,13 +75,31 @@ Detroit, MI
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
+The club contributed to the joint LEGO display at the National Train Show.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-07-national_train_show/photos/niltc_exhibit_banner.webp"><img src="../../assets/images/shows/2007-07-national_train_show/photos/niltc_exhibit_banner.webp" alt="The Northern Illinois LEGO Train Club banner hangs at the Detroit train show." width="800" height="600" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
 </div>
 
-The club contributed to the joint LEGO display at the National Train Show.
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=269073)
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=277897)
 - [Train show exhibitor announcement](https://news.lugnet.com/announce/?n=3567)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=269073)
+
+<!-- END GENERATED: show-photo-credit -->

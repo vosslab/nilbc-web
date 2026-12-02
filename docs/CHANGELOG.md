@@ -1,3 +1,15 @@
+## 2026-12-01
+
+### Additions and New Features
+
+- Recover three shows from the Brickshelf mirror for Past shows. Add What Will You Make? in
+  Chicago in 2003, the 2005 All American Railroad Show in La Grange, and LEGO Day at Wonder Works
+  in Oak Park in 2005.
+- Add 105 credited Brickshelf photographs to 51 historical show pages, including the three
+  recovered shows. Keep a private album-to-show index and link each export to its source file.
+- Record the club's permission to reuse photographs from the three members in the Brickshelf
+  mirror in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
+
 ## 2026-11-30
 
 The completed local implementation and archived required-completion plan below

@@ -16,6 +16,17 @@ Palatine, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/parallel_train_tracks.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/parallel_train_tracks.webp" alt="Several brick-built locomotives and train cars stand on parallel tracks." width="720" height="540" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -66,10 +77,27 @@ Palatine, IL
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/minifigure_sports_field.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/minifigure_sports_field.webp" alt="Minifigures fill a green sports field with blue-and-white stands." width="720" height="540" loading="lazy"></a>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=171697)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=171730)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=171730) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+
+<!-- END GENERATED: show-photo-credit -->

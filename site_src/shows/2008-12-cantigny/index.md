@@ -16,6 +16,18 @@ Cantigny
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room.webp" alt="A room-wide view of the Cantigny Christmas show layout with city blocks and multiple rail lines." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -64,11 +76,25 @@ Cantigny
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 At the seventh annual Christmas show, Matt DeLanoy displayed his Echo Base hangar scene for the
 first time.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house.webp" alt="A yellow house with a red roof stands by a garden and a white freight car." width="864" height="648" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken.webp" alt="Dark tentacles rise beside a ship in a brick-built harbor." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kevin K. (ErasureMode).</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
@@ -77,3 +103,11 @@ first time.
 - [Brickshelf photo album, part 3 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=356219)
 - [Club exhibitor's announcement](https://www.eurobricks.com/forum/forums/topic/19833-brickington-expands/)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=356219)
+
+<!-- END GENERATED: show-photo-credit -->

@@ -75,7 +75,35 @@ Westin North Shore Hotel, Wheeling, IL
 </div>
 </div>
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/camper_vans_beside_the_railway.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/camper_vans_beside_the_railway.webp" alt="Camper vans, cyclists, and flower beds sit alongside tracks below an elevated railway." width="1600" height="1067" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout.webp" alt="Several railway lines run between brick-built trees and across an elevated track." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=530082)
 - [Watch on YouTube](https://www.youtube.com/watch?v=kK4vBYX63sQ)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=530082) &middot; Brickshelf album by Kevin K. (ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

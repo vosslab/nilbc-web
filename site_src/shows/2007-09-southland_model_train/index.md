@@ -14,6 +14,18 @@ breadcrumb_parent: shows/index.md
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2007-09-southland_model_train/photos/show_layout_curve.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/show_layout_curve.webp" alt="Several railway tracks loop around display buildings and a red-roofed structure." width="864" height="648" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -66,13 +78,31 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 The club exhibited at Harold L. Richards High School. Matt DeLanoy had his Samus Aran figure
 ready for this display.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-09-southland_model_train/photos/yellow_boxcar.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/yellow_boxcar.webp" alt="A yellow TTX boxcar sits on the railway tracks at the show." width="800" height="600" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=277049)
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=277610)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=277049)
+
+<!-- END GENERATED: show-photo-credit -->

@@ -508,6 +508,22 @@ venues:
     city: Arlington Heights
     state: IL
     region: Northwest Suburbs
+  wonder_works_childrens_museum:
+    name: Wonder Works Children's Museum
+    address: 6445 W. North Ave.
+    city: Oak Park
+    state: IL
+    postal_code: '60302'
+    type: museum
+    region: Near West Suburbs
+    website: https://wonder-works.org/
+  lego_store_north_bridge:
+    name: LEGO Store at the Shops at North Bridge
+    address: 520 N. Michigan Ave.
+    city: Chicago
+    state: IL
+    type: retail
+    region: Chicago
 events:
 - id: 2028-11-tinley_park
   venue: tinley_park_public_library
@@ -1642,6 +1658,12 @@ events:
   - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=279031
     title: Brickshelf photo album
     credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=279020
+    title: Brickshelf convention album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=262574
+    title: Brickshelf convention album
+    credit: Matt DeLanoy (PepaQuin)
 - id: 2007-04-geneva_history_center
   venue: geneva_history_center
   start_date: '2007-04-21'
@@ -1770,6 +1792,20 @@ events:
   - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=146780
     title: Brickshelf photo album
     credit: Kenn
+- id: 2005-08-wonder_works
+  name: LEGO Day at Wonder Works
+  venue: wonder_works_childrens_museum
+  event_type: Community Event
+  start_date: '2005-08-06'
+  end_date: '2005-08-06'
+  hours: 2 to 5 p.m.
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=139976
+    title: Brickshelf photo album
+    credit: Kenn
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=159479
+    title: Brickshelf photo album
+    credit: Matt DeLanoy (PepaQuin)
 - id: 2005-07-national_train_show
   name: NMRA National Train Show
   venue: cinergy_center
@@ -1779,6 +1815,16 @@ events:
   host_url: https://news.lugnet.com/events/?n=1480
   pictures:
   - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=135779
+    title: Brickshelf photo album
+    credit: Kenn
+- id: 2005-03-all_american_railroad
+  name: All American Railroad Show
+  venue: lyons_township_high_school_fieldhouse
+  start_date: '2005-03-12'
+  end_date: '2005-03-12'
+  notes: '[Contemporary exhibitor announcement](https://chicagoswitching.com/news/2005LagrangeShow/)'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=121055
     title: Brickshelf photo album
     credit: Kenn
 - id: 2005-02-geneva
@@ -1830,6 +1876,16 @@ events:
   host_url: https://news.lugnet.com/trains/org/niltc/?n=75
   pictures:
   - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=65252
+- id: 2003-11-what_will_you_make
+  name: What Will You Make?
+  venue: lego_store_north_bridge
+  event_type: Community Event
+  start_date: '2003-11-15'
+  end_date: '2003-11-15'
+  pictures:
+  - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=63351
+    title: Brickshelf photo album
+    credit: Kenn
 - id: 2003-08-day_out_with_thomas
   name: Day Out with Thomas
   venue: illinois_railway_museum

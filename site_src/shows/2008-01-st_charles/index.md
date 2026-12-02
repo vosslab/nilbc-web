@@ -14,6 +14,17 @@ St. Charles
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/village_at_the_library.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/village_at_the_library.webp" alt="A stone wall, trees, and a blue-roofed building frame a green village scene." width="720" height="540" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -63,12 +74,29 @@ St. Charles
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
+This was the club's first show at St. Charles Public Library, according to Matt DeLanoy's album.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins.webp" alt="An orange-and-white truck stands beside minifigures and pumpkins on the layout." width="720" height="540" loading="lazy"></a>
+</figure>
 </div>
 
-This was the club's first show at St. Charles Public Library, according to Matt DeLanoy's album.
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=294681)
 - [St. Charles Public Library](https://www.scpld.org/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=294681) &middot; Brickshelf album by Matt DeLanoy (PepaQuin).
+
+<!-- END GENERATED: show-photo-credit -->

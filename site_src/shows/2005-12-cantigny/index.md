@@ -16,6 +16,18 @@ Cantigny
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/show_room_layout.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/show_room_layout.webp" alt="A wide view of the Christmas show layout with curved tracks and rows of buildings." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -67,11 +79,33 @@ Cantigny
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/park_fountain.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/park_fountain.webp" alt="A pale brick-built fountain stands among paths in a model park." width="890" height="668" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2005-12-cantigny/photos/open_backed_building.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/open_backed_building.webp" alt="An open-backed building reveals several furnished rooms and their minifigures." width="720" height="540" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=156578)
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=156542)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=156578)
+
+<!-- END GENERATED: show-photo-credit -->

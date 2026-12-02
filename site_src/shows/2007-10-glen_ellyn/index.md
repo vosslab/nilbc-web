@@ -14,6 +14,18 @@ Glen Ellyn
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/freight_yard.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/freight_yard.webp" alt="Locomotives, colorful loads, and freight cars crowd a miniature yard." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf album by Matt DeLanoy (PepaQuin).</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -62,13 +74,31 @@ Glen Ellyn
 
 <!-- END GENERATED: show-calendar -->
 
-</div>
-</div>
-
 At the club's first Glen Ellyn library show, Matt DeLanoy used a blacklight to show details in
 his Millennium Falcon build.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/colorful_diesel_locomotives.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/colorful_diesel_locomotives.webp" alt="Blue, red, and orange freight locomotives stand side by side." width="800" height="600" loading="lazy"></a>
+<figcaption>Credit: Brickshelf album by Kenn.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=281049)
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=283255)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=283255)
+
+<!-- END GENERATED: show-photo-credit -->

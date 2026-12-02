@@ -14,28 +14,39 @@ Addison
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/addison_public_library.webp"><img src="../../assets/images/venues/addison_public_library.webp" alt="The tan brick and glass Addison Public Library seen from the street." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Addison Public Library, 2019.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2009-11-addison/photos/crossroads_and_city_block.webp"><img src="../../assets/images/shows/2009-11-addison/photos/crossroads_and_city_block.webp" alt="Vehicles and minifigures surround a plaza at an intersection in the city layout." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
 
 This was the club's first show at Addison Public Library, according to Kevin K.'s album.
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-11-addison/photos/open_backed_town_buildings.webp"><img src="../../assets/images/shows/2009-11-addison/photos/open_backed_town_buildings.webp" alt="Two open-backed buildings with tall roofs show their furnished rooms." width="1600" height="1067" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Club photo album by Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.php?f=409094)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://www.mapillary.com/app/?pKey=323123819168400">Addison Public Library exterior</a> by nheidenfelder91 on Mapillary. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=409094) &middot; Brickshelf album by Kevin K. (ErasureMode).
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

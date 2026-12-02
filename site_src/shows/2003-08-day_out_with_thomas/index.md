@@ -16,14 +16,14 @@ Union, IL
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/illinois_railway_museum.webp"><img src="../../assets/images/venues/illinois_railway_museum.webp" alt="Illinois Railway Museum&#x27;s entrance marquee advertises Thomas the Tank Engine on August 15, 16, 17, 23 and 24." width="1200" height="750" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Illinois Railway Museum, 2003.</figcaption>
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/museum_event_sign.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/museum_event_sign.webp" alt="An Illinois Railway Museum sign lists the August dates for Thomas the Tank Engine." width="640" height="480" fetchpriority="high"></a>
+<figcaption>The museum&#x27;s event sign before opening day.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
@@ -39,10 +39,10 @@ with Thomas weekends.
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=53611)
 - [Club announcement](https://news.lugnet.com/announce/?n=2196)
 
-<!-- BEGIN GENERATED: venue-photo-credit -->
+<!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Illinois_Railway_Museum_August_2003_01.jpg">Illinois Railway Museum August 2003 01</a> by Michael Barera. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped to 16:10 and converted to WebP.</p>
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=53611) &middot; Brickshelf album by Kenn.
 
-<!-- END GENERATED: venue-photo-credit -->
+<!-- END GENERATED: show-photo-credit -->

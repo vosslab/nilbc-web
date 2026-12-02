@@ -16,6 +16,17 @@ Palatine, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/red_and_silver_locomotive.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/red_and_silver_locomotive.webp" alt="A red-and-silver Santa Fe locomotive on the exhibition tracks." width="640" height="480" fetchpriority="high"></a>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -64,10 +75,27 @@ Palatine, IL
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe.webp" alt="Two minifigures sit at a blue cafe table beside a window." width="640" height="480" loading="lazy"></a>
+</figure>
 </div>
-</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=74869)
 - [Club announcement](https://news.lugnet.com/trains/org/niltc/?n=86)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=74869) &middot; Brickshelf album by Kenn.
+
+<!-- END GENERATED: show-photo-credit -->
