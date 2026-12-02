@@ -213,7 +213,11 @@ def test_archive_uses_the_listed_name_and_recorded_statistics(monkeypatch: objec
 	assert '<th scope="col" data-sort="year" aria-sort="descending">Year</th>' in archive
 	assert '<time datetime="2018-11-30">Nov 30\N{EN DASH}Dec 02</time>' in archive
 	assert '<th scope="row"><a href="../2026-05-algonquin/">Annual Show</a></th>' in archive
-	assert '<th scope="row"><a href="../reported-show/">Library - West Branch</a></th>' in archive
+	assert (
+		'<th scope="row" data-sort-value="Library - West Branch"><a href="../reported-show/">'
+		'<span class="show-archive__title">Library</span> '
+		'<span class="show-archive__subtitle">West Branch</span></a></th>'
+	) in archive
 	assert "<td>Exampleville</td>" in archive
 	assert "<td>Council Bluffs, IA</td><td>Nebraska</td><td>Community Event</td>" in archive
 	assert "Event type" in archive
@@ -361,3 +365,24 @@ def test_show_page_sets_chronological_neighbors(monkeypatch: object) -> None:
 	shows.on_page_markdown("# Oldest", oldest_page, None, None)
 	assert "show_previous" not in oldest_page.meta
 	assert oldest_page.meta["show_next"]["name"] == "Middle"
+
+
+def test_show_archive_and_page_use_the_series_title_and_keep_edition_details(
+	monkeypatch: object,
+) -> None:
+	shows_by_id = {show.id: show for show in shows.catalog()}
+	cantigny = shows_by_id["2004-12-midwest_lego_train"]
+	monkeypatch.setattr(shows, "catalog", lambda: [cantigny])
+	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 2))
+	assert (
+		'<a href="../2004-12-midwest_lego_train/">Cantigny Christmas Show</a></th>'
+		in shows._archive_html([cantigny])
+	)
+
+	page = SimpleNamespace(file=SimpleNamespace(src_uri=f"shows/{cantigny.id}/index.md"), meta={})
+	shows.on_page_markdown(f"# {cantigny.name}\n", page, None, None)
+	content = shows.on_page_content(
+		f'<h1 id="2nd-annual-midwest-lego-train-show">{cantigny.name}</h1>', page, None, None,
+	)
+	assert '<h1 id="2nd-annual-midwest-lego-train-show">Cantigny Christmas Show</h1>' in content
+	assert '<p class="show-page__subtitle">2nd Annual Midwest LEGO Train Show</p>' in content

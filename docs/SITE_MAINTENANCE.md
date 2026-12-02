@@ -76,6 +76,11 @@ If the opening month changes, update the ID, page and image folders, media data,
 together. The catalog keeps the official show, venue, and branch names.
 The collection generator preserves individual show pages.
 
+Use `archive_name` on an event when its series has a stable Past shows label. Keep the
+edition's original name in `name` and in the page's Markdown heading. The site uses the
+archive label as the rendered heading and shows a distinct edition name below it. In both
+places, use a spaced hyphen before a branch, campus, or place qualifier to give it its own line.
+
 When linking to a venue from a show page, use the venue's official catalog name as the link text.
 
 ### What every show page needs

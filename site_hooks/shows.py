@@ -70,6 +70,11 @@ class Show:
 		return "month" not in self.data
 
 	@property
+	def archive_name(self) -> str:
+		"""Return the normalized label used in Past shows."""
+		return self.data.get("archive_name") or self.name
+
+	@property
 	def event_type(self) -> str | None:
 		"""Resolve an event's classification using the catalog's venue defaults."""
 		default = self.venue.get("default_event_type")
@@ -237,6 +242,37 @@ def _venue_line(show: Show, include_name: bool = True) -> str:
 
 def _link(show: Show, prefix: str = "", *, label: str | None = None) -> str:
 	return f"<a href=\"{escape(prefix + show.id)}/\">{escape(label or show.name)}</a>"
+
+
+def _split_show_name(name: str) -> tuple[str, str]:
+	"""Split a branch or place qualifier without splitting words like In-Town."""
+	title, _, subtitle = name.partition(" - ")
+	return title, subtitle
+
+
+def _show_page_title(show: Show) -> tuple[str, str]:
+	"""Use the archive title and retain a branch, place, or distinct edition name."""
+	title, subtitle = _split_show_name(show.archive_name)
+	if subtitle:
+		return title, subtitle
+	old_title, qualifier = _split_show_name(show.name)
+	if title.startswith(f"{old_title} "):
+		return title, ""
+	if title in {old_title, old_title.removesuffix(" Show")}:
+		return title, qualifier
+	return title, old_title
+
+
+def _archive_title_cell(show: Show) -> str:
+	"""Keep a show title and its branch in one link and one row header."""
+	title, subtitle = _split_show_name(show.archive_name)
+	if not subtitle:
+		return f'<th scope="row">{_link(show, "../", label=title)}</th>'
+	return (
+		f'<th scope="row" data-sort-value="{escape(show.archive_name)}">'
+		f'<a href="../{escape(show.id)}/"><span class="show-archive__title">{escape(title)}</span> '
+		f'<span class="show-archive__subtitle">{escape(subtitle)}</span></a></th>'
+	)
 
 
 def is_public(show: Show) -> bool:
@@ -555,7 +591,6 @@ def _archive_member_count(show: Show, layout: show_layouts.model.Layout | None) 
 
 def _archive_row(show: Show, assets: show_layouts.track.PlannerAssets) -> str:
 	"""Render the archive label and catalog municipality for one show."""
-	archive_name = show.data.get("archive_name")
 	village = show.venue.get("city")
 	state = show.venue.get("state")
 	if village and state and state != "IL":
@@ -581,7 +616,7 @@ def _archive_row(show: Show, assets: show_layouts.track.PlannerAssets) -> str:
 		f'style="--archive-year-color: {year_color}">{year_label}</td>'
 		f'<td data-sort-value="{date_key}"><time datetime="{show.start.isoformat()}">'
 		f"{escape(_archive_date_label(show))}</time></td>"
-		f'<th scope="row">{_link(show, "../", label=archive_name)}</th>'
+		f"{_archive_title_cell(show)}"
 		f"{''.join(_archive_cell(value) for value in cells)}{track_cell}"
 		f"{_archive_cell(show.data.get('layout_style'))}</tr>"
 	)
@@ -627,6 +662,10 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 						"name": neighbor.name,
 						"month": neighbor.start.strftime("%b %Y"),
 					}
+			title, subtitle = _show_page_title(show)
+			if (title, subtitle) != (show.name, "") and f"# {show.name}" in markdown.splitlines():
+				page.meta["show_heading"] = (title, subtitle)
+				page.meta.setdefault("title", title)
 			break
 		return markdown
 	if page.file.src_uri not in ("index.md", "shows/index.md", "shows/past-shows.md"):
@@ -638,3 +677,18 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 	if page.file.src_uri == "shows/index.md":
 		return markdown.replace("<!-- upcoming-shows -->", _upcoming_html(shows))
 	return markdown.replace("<!-- show-archive -->", _archive_html(shows))
+
+
+def on_page_content(html: str, page: Page, config: MkDocsConfig, files: Files) -> str:
+	"""Present the series and subtitle while preserving the original heading anchor."""
+	heading = page.meta.get("show_heading")
+	if heading is None:
+		return html
+	match = re.search(r"(<h1\b[^>]*>)[^<]*(.*?)</h1>", html, re.DOTALL)
+	if match is None:
+		return html
+	title, subtitle = heading
+	replacement = f"{match[1]}{escape(title)}{match[2]}</h1>"
+	if subtitle:
+		replacement += f'\n<p class="show-page__subtitle">{escape(subtitle)}</p>'
+	return html[:match.start()] + replacement + html[match.end():]

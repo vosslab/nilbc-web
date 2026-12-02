@@ -10,6 +10,8 @@
 
 ### Behavior or Interface Changes
 
+- Show branch and campus qualifiers on a second line in Past shows. Use the same series names
+  on individual show pages and keep distinct historical edition names as subtitles there.
 - Pin the May 2016 Chicago Choral Artists fundraiser to Grace Lutheran School as the likely
   venue. Cite the Wednesday Journal for the confirmed February 2018 venue.
 - Move venue research notes from the public summaries to page source comments on four shows.
