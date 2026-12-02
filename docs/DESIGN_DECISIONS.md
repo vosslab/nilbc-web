@@ -21,3 +21,18 @@ authoritative code or contract document, rather than a person.
 
 **Owner.** <the authoritative code or contract doc>
 ```
+
+### Evidence for show photos
+
+**Decision.** Use Facebook post dates to find candidates. Add an image to a show gallery when
+a named on-site post, dated event album, or capture-date evidence paired with a distinctive
+venue or layout match ties it to that specific show. Documented on-site setup qualifies.
+
+**Why.** Social media dates tell us when a photo was posted. Promotions reuse images from
+earlier shows, and the same builds appear at different shows.
+
+**Consequence.** Keep promotions, photos cropped from them, off-site preparation, and
+unconfirmed matches in the private archive. Publish verified photos as they become available,
+even when the gallery falls short of ten.
+
+**Owner.** [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md)

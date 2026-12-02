@@ -47,6 +47,8 @@
 
 ### Developer Tests and Notes
 
+- Record the show photo requirements in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) and the
+  evidence required for gallery admission in [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md).
 - Add a private image date catalog for matching archived photos to show dates and source records.
 - Add a Python checker for external links in the built site with verified Wayback suggestions.
 - Prune duplicate and fixture-specific tests while keeping coverage for public show data,

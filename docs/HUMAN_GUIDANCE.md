@@ -29,6 +29,11 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   Keep privacy screening and accurate attribution. Verify reuse separately for third-party photos.
 - Keep Facebook albums and photo collections in the private media records. Use local photos
   for visitors to browse on the club website.
+- Exclude all promotion images from show galleries. Mark uses photos from previous shows
+  to promote upcoming ones.
+- Use the exact Facebook post dates to find candidates and raise the confidence bar for
+  matching photos to a show.
+- I want at least ten photos on every show page.
 - The Brickshelf photo mirror contains photographs from three club members. We can use those
   photographs on the club website without reuse restrictions.
 - Include an event in Past shows when we set up a club display. Use classes for activities
