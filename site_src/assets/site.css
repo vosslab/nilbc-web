@@ -671,7 +671,7 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 .show-intro__facts > :last-child { margin-block-end: 0; }
 
 .md-typeset .show-venue {
-  flex: 0 1 12rem;
+  flex: 0 1 var(--show-venue-width, 12rem);
   max-inline-size: 100%;
   min-inline-size: 0;
   padding: .55rem;
@@ -701,7 +701,7 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   .md-typeset .show-venue { margin-inline-start: auto; }
 }
 @media (width < 40rem) {
-  .md-typeset .show-venue { flex-basis: 100%; max-inline-size: min(100%, 12rem); }
+  .md-typeset .show-venue { flex-basis: 100%; max-inline-size: min(100%, var(--show-venue-width, 12rem)); }
 }
 
 .show-date-calendars {

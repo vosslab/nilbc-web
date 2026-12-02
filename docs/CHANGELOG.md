@@ -2,15 +2,24 @@
 
 ### Additions and New Features
 
+- Add a Midwest venue map to out-of-region show pages, including Brick Days Omaha in
+  Council Bluffs and the National Train Shows in Cincinnati and Detroit.
 - Add 407 credited Brickshelf photos across 51 past shows, bringing each to ten photos.
   Add the first stills to Cantigny's December 2010 page and recover club display photos for
   Day Out with Thomas, the 2004 Midwest LEGO Train Show, and the 2009 Geneva History Center show.
 
 ### Behavior or Interface Changes
 
+- Remove links to the retired club gallery from seven show pages and direct members to the
+  club site's track specifications for track planning.
 - Credit Kerry by first name in public photo credits.
 - Keep the 2003 What Will You Make? event page and photos at their existing address. Remove the
   event from Past shows and show navigation. Clarify that a show requires a club display.
+
+### Developer Tests and Notes
+
+- Prune duplicate and fixture-specific tests while keeping coverage for public show data,
+  track geometry, photo navigation, and accessible map and site navigation.
 
 ## 2026-12-01
 

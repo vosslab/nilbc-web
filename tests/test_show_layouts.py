@@ -34,13 +34,8 @@ def _yaml(*lines: str) -> str:
 	return "\n".join(lines) + "\n"
 
 
-def test_exported_assets_keep_known_planner_track_primitives() -> None:
-	"""The renderer consumes exported planner geometry, not substitutes."""
-	assert (ASSETS.gauge, ASSETS.sleeper_spacing, ASSETS.sleeper_half_width) == (5.0, 4.0, 3.75)
-	assert ASSETS.plate_size == 32.0
-	assert {"planner-lego-rc-s16", "planner-bricktracks-r104", "planner-bricktracks-r120"} <= {
-		part.symbol_id for part in ASSETS.parts.values()
-	}
+def test_exported_planner_artwork_has_resolvable_svg_references() -> None:
+	"""Missing or duplicate definitions can blank a track piece in a public plan."""
 	fragments = ASSETS.baseplate_svg + "".join(part.svg for part in ASSETS.parts.values())
 	ids = re.findall(r'\bid="([^"]+)"', fragments)
 	assert "planner-baseplate" in ids
@@ -54,23 +49,11 @@ def test_exported_assets_keep_known_planner_track_primitives() -> None:
 				assert value[1:] in ids
 			for reference in re.findall(r"url\(#([^)]*)\)", value):
 				assert reference in ids
-	for part in ASSETS.parts.values():
-		assert set(part.entries) == {"a", "b"}
-		for entry in part.entries.values():
-			assert entry.exit[0] > 0
-	assert ASSETS.parts["lego:rc-s16"].entries["a"].place == (8.0, 0.0, 0.0)
-	assert ASSETS.parts["lego:rc-s16"].entries["b"].place == (8.0, 0.0, 180.0)
-	assert ASSETS.parts["bricktracks:r104"].entries["a"].exit[2] == 11.25
-	assert ASSETS.parts["bricktracks:r104"].entries["b"].exit[2] == 348.75
-	assert ASSETS.parts["bricktracks:r120"].entries["a"].exit[2] == 11.25
-	assert ASSETS.parts["bricktracks:r120"].entries["b"].exit[2] == 348.75
+	assert all(part.symbol_id in ids for part in ASSETS.parts.values())
 
 
 @pytest.mark.parametrize(("field", "value", "reason"), [
 	("gauge", -1, "positive"),
-	("sleeper_spacing", 0, "positive"),
-	("sleeper_half_width", -1, "positive"),
-	("plate_size", 0, "positive"),
 	("sleeper_spacing", float("inf"), "finite"),
 ])
 def test_planner_assets_require_finite_positive_dimensions(

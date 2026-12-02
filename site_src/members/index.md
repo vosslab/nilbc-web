@@ -29,10 +29,9 @@ eligibility, approvals, and how the club is governed.
 
 ## Plan your track
 
-Use the [Brick Track Planner](https://vosslab.github.io/brick-track-planner/) to design track for
-your assigned display space and make a parts list. Start with the dimensions and mainline shape
-the show coordinator gives you. To see how a layout fits together, open one of the planner's
-examples.
+Start with the dimensions and mainline shape the show coordinator gives you. Use the club's
+[track specifications](../standards/track-specifications.md) to plan your track placement,
+clearances, and corners.
 
 ## Ask about exhibiting
 

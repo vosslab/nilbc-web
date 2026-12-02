@@ -13,6 +13,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Phrase agent instructions as actions to take. Omit tools and actions outside
   the task so the guidance stays focused.
 - Keep site records such as shows, press coverage, and social accounts in `data/`.
+- Treat this website as the canonical source for club content. Link to local pages for club
+  information and leave `niltc.org` and other `vosslab.github.io` sites out of public links.
 - Generate static lists from YAML to Markdown locally, then commit and push the generated files.
 - Keep date-dependent content such as the next show in the GitHub Actions build.
 - Keep individual show pages editable so their content can vary from show to show.

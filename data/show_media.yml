@@ -34,7 +34,6 @@
     height: 900
 2026-10-northbrook:
   title: Northbrook Public Library
-  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-10-17-northbrook
   images:
   - path: assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp
     alt: A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track.
@@ -99,7 +98,6 @@
     height: 1190
 2026-09-lake_zurich:
   title: Ela Area Public Library
-  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-09-12-ela-area
   images:
   - path: assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp
     alt: A red brick-built Canadian Pacific diesel locomotive numbered 7309, with gray handrails and a black underframe, on display track.
@@ -164,7 +162,6 @@
     height: 1600
 2026-05-algonquin:
   title: Algonquin Area Public Library
-  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-05-02-algonquin
   images:
   - path: assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp
     alt: Colorful brick-built animals on white stepped shelves, including a moose, giraffe, zebra, purple elephant, and red-and-yellow horse.
@@ -223,7 +220,6 @@
     height: 1200
 2026-04-wheaton:
   title: Wheaton Public Library
-  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-04-11-wheaton
   images:
   - path: assets/images/shows/2026-04-wheaton/photos/wheaton_horses_2026.webp
     alt: Two white horse figures stand on a landscaped riverbank with blue water, gray rocks, green plants, and a forested cliff.
@@ -338,7 +334,6 @@
     height: 1200
 2025-12-arlington_heights:
   title: Arlington Heights Memorial Library
-  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-12-13-arlington-heights
   images:
   - path: assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp
     alt: Red-and-white striped market stalls, crowds of minifigures, snowy trees, and a red sleigh in a brick-built winter fair.
@@ -403,7 +398,6 @@
     height: 1200
 2025-10-oswego:
   title: Oswego Public Library
-  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-10-25-oswego
   images:
   - path: assets/images/shows/2025-10-oswego/photos/oswego_spider_2025.webp
     alt: A large brown brick-built spider carrying tan spiderlings stands over a forest diorama with plants, rocks, water, and a red mushroom.
@@ -438,7 +432,6 @@
     height: 1600
 2025-09-barrington:
   title: Barrington Area Library
-  source_url: https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-09-06-barrington
   images:
   - path: assets/images/shows/2025-09-barrington/photos/barrington_landscape_2025.webp
     alt: A brick-built rocky hill with dense green and yellow foliage, blue water, a small sailboat, railway tracks, and a yellow lattice tower.

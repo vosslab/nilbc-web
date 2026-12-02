@@ -37,6 +37,17 @@ def test_standalone_event_page_stays_out_of_show_listings(monkeypatch: object, t
 	assert 'href="../2025-06-event/"' not in shows._archive_html(listed)
 
 
+def test_show_venue_uses_midwest_map_when_the_local_map_cannot_show_a_pin() -> None:
+	show = make_show(
+		"show", "Show", "venue", {"name": "Convention Center", "city": "Council Bluffs", "state": "IA"},
+		date(2026, 5, 1), date(2026, 5, 2), {},
+	)
+	locations = {"venue": {"address": "1 Arena Way, Council Bluffs, IA", "coordinates": [41.24, -95.89]}}
+	card = library_map._show_venue_html(show, locations, {})
+	assert 'href="../../assets/maps/midwest.svg"' in card
+	assert re.search(r'<svg\b[^>]*role="img"[^>]*aria-label="[^"]*Council Bluffs[^"]*"', card)
+
+
 def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: object) -> None:
 	past_shows = [
 		make_show("recent", "Recent show", "library", {}, date(2026, 11, 15), date(2026, 11, 15), {}),

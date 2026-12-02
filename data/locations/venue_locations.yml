@@ -64,6 +64,17 @@ cantigny:
   coordinates: [41.856041, -88.161212]
   source: https://cantigny.org/plan-your-visit/location/
 
+# Census Public_AR_Current matched the coordinates for Cincinnati and Detroit on 2026-12-02.
+cinergy_center:
+  address: 525 Elm Street, Cincinnati, OH 45202
+  coordinates: [39.101062, -84.516366]
+  source: https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=525+Elm+Street+Cincinnati+OH+45202&benchmark=Public_AR_Current&format=json
+
+cobo_center:
+  address: 1 Washington Boulevard, Detroit, MI 48226
+  coordinates: [42.327148, -83.047962]
+  source: https://www.huntingtonplacedetroit.com/venue-info/contact/
+
 crystal_lake_public_library:
   address: 126 W Paddock St, Crystal Lake, IL 60014
   coordinates: [42.239356, -88.323420]

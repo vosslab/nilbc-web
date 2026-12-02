@@ -27,9 +27,11 @@ COUNTIES_PATH = LOCATION_DIRECTORY / "chicagoland_counties.json"
 MUNICIPALITIES_PATH = LOCATION_DIRECTORY / "municipalities.yml"
 LIBRARY_DISTRICTS_PATH = LOCATION_DIRECTORY / "library_service_areas.json"
 CONTEXT_PATH = LOCATION_DIRECTORY / "chicagoland_context.json"
+MIDWEST_STATES_PATH = LOCATION_DIRECTORY / "midwest_states.json"
 MARKER = "<!-- library-show-map -->"
 SHOW_PAGE_PATTERN = re.compile(r"shows/([a-z0-9][a-z0-9_-]*)/index\.md")
 VENUE_MAP_ASSET = "assets/maps/chicagoland.svg"
+MIDWEST_MAP_ASSET = "assets/maps/midwest.svg"
 
 # MkDocs calls on_files before rendering pages. It creates this complete card mapping once.
 SHOW_VENUE_CARDS: dict[str, str] = {}
@@ -38,6 +40,12 @@ MAP_WIDTH = 680
 MAP_HEIGHT = 590
 MAP_PADDING = 28
 MAP_BOUNDS = (-88.63, -87.18, 41.43, 42.35)
+MIDWEST_MAP_BOUNDS = (-104.15, -80.45, 35.9, 49.5)
+MIDWEST_STATE_COLORS = {
+	"IA": "#d9e6ca", "IL": "#c8ded9", "IN": "#f6ddb0", "KS": "#c8ded9",
+	"MI": "#d1e4f2", "MN": "#f6ddb0", "MO": "#f2d4c6", "ND": "#d9e6ca",
+	"NE": "#f6ddb0", "OH": "#d9e6ca", "SD": "#f2d4c6", "WI": "#d9e6ca",
+}
 
 # A few widely spaced labels orient the map without competing with its host towns.
 COUNTY_LABELS = {"McHenry", "Lake", "Kane"}
@@ -55,7 +63,7 @@ ROAD_LABEL_LOCATIONS = {
 
 
 def on_files(files: Files, config: MkDocsConfig) -> Files:
-	"""Generate the single regional map image shared by individual show pages."""
+	"""Generate the shared basemaps and cache the individual show venue cards."""
 	global SHOW_VENUE_CARDS
 	locations = venue_locations()
 	municipalities = _load_municipalities()
@@ -63,6 +71,7 @@ def on_files(files: Files, config: MkDocsConfig) -> Files:
 		show.id: _show_venue_html(show, locations, municipalities) for show in catalog(include_unlisted=True)
 	}
 	files.append(File.generated(config, VENUE_MAP_ASSET, content=_venue_map_base_svg()))
+	files.append(File.generated(config, MIDWEST_MAP_ASSET, content=_midwest_map_base_svg()))
 	return files
 
 
@@ -177,20 +186,21 @@ def _show_venue_html(
 	elif state == "IL":
 		coordinate = municipalities.get(town)
 
+	local_map = coordinate is not None and _is_in_map(coordinate)
+	midwest_map = coordinate is not None and not local_map and _is_in_map(coordinate, MIDWEST_MAP_BOUNDS)
+	card_class = "show-venue show-venue--midwest" if midwest_map else "show-venue"
 	parts = [
-		'<aside class="show-venue" aria-label="Show venue">',
+		f'<aside class="{card_class}" aria-label="Show venue">',
 		f'<p class="show-venue__name">{escape(venue_name)}</p>',
 	]
 	if address:
 		parts.append(f'<p class="show-venue__address">{escape(address)}</p>')
-	in_map = coordinate is not None and _is_in_map(coordinate)
-	if coordinate is not None and not in_map:
-		parts.append("<p>This venue is outside the Chicagoland map.</p>")
-	elif in_map and location is None:
+	if (local_map or midwest_map) and location is None:
 		parts.append(f"<p>Approximate pin: {escape(town)} town center.</p>")
 	parts.append(_venue_map_link(address, town, state))
-	if in_map:
-		parts.append(_venue_pin_svg(coordinate, exact=location is not None))
+	if local_map or midwest_map:
+		midwest_town = (town or state or "the Midwest") if midwest_map else None
+		parts.append(_venue_pin_svg(coordinate, exact=location is not None, midwest_town=midwest_town))
 	parts.append("</aside>")
 	html = "".join(parts)
 	return html
@@ -211,10 +221,10 @@ def _venue_address(venue: dict, location: dict | None) -> str | None:
 	return address
 
 
-def _is_in_map(coordinate: list[float] | tuple[float, float]) -> bool:
-	"""Return whether latitude/longitude falls inside the shared Chicagoland frame."""
+def _is_in_map(coordinate: list[float] | tuple[float, float], bounds: tuple[float, ...] = MAP_BOUNDS) -> bool:
+	"""Return whether latitude/longitude falls inside the selected map frame."""
 	latitude, longitude = coordinate
-	minimum_longitude, maximum_longitude, minimum_latitude, maximum_latitude = MAP_BOUNDS
+	minimum_longitude, maximum_longitude, minimum_latitude, maximum_latitude = bounds
 	return minimum_latitude <= latitude <= maximum_latitude and minimum_longitude <= longitude <= maximum_longitude
 
 
@@ -230,22 +240,64 @@ def _venue_map_link(address: str | None, town: str | None, state: str | None) ->
 	return ""
 
 
-def _venue_pin_svg(coordinate: list[float] | tuple[float, float], exact: bool) -> str:
-	"""Place a pin over the shared local SVG while keeping the map decorative."""
+def _venue_pin_svg(
+	coordinate: list[float] | tuple[float, float], exact: bool, *, midwest_town: str | None = None,
+) -> str:
+	"""Place a pin using the same projection as its shared basemap."""
 	latitude, longitude = coordinate
-	x, y = _point(longitude, latitude, _projection())
+	bounds = MIDWEST_MAP_BOUNDS if midwest_town else MAP_BOUNDS
+	x, y = _point(longitude, latitude, _projection(bounds))
 	pin_class = "show-venue__pin"
 	if not exact:
 		pin_class += " show-venue__pin--approximate"
-	asset_href = "../../" + VENUE_MAP_ASSET
+	asset_href = "../../" + (MIDWEST_MAP_ASSET if midwest_town else VENUE_MAP_ASSET)
+	accessibility = 'aria-hidden="true"'
+	label = ""
+	if midwest_town:
+		accessibility = f'role="img" aria-label="Midwest map with a venue pin in {escape(midwest_town)}"'
+		label_margin = 12 + 11 * len(midwest_town)
+		label_x = max(label_margin, min(MAP_WIDTH - label_margin, x))
+		label_y = y + 54 if y < MAP_HEIGHT - 65 else y - 27
+		label = f'<text class="show-venue__map-label" x="{label_x:.1f}" y="{label_y:.1f}">{escape(midwest_town)}</text>'
+	radius = 19 if midwest_town else 16
 	html = (
 		f'<svg class="show-venue__map" viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}" '
-		'aria-hidden="true" focusable="false">'
+		f'{accessibility} focusable="false">'
 		f'<image href="{asset_href}" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
-		f'<circle class="{pin_class}" cx="{x:.1f}" cy="{y:.1f}" r="16" />'
-		"</svg>"
+		f'<circle class="{pin_class}" cx="{x:.1f}" cy="{y:.1f}" r="{radius}" />'
+		f"{label}</svg>"
 	)
 	return html
+
+
+#============================================
+def _midwest_map_base_svg() -> str:
+	"""Draw the 12 Midwest states from the checked-in Census boundary rings."""
+	states = json.loads(MIDWEST_STATES_PATH.read_text(encoding="utf-8"))
+	projection = _projection(MIDWEST_MAP_BOUNDS)
+	paths = []
+	labels = []
+	for state, fill in MIDWEST_STATE_COLORS.items():
+		label = states[state]["label"]
+		_validate_point(label, state)
+		rings = states[state]["rings"]
+		for ring in rings:
+			_validate_ring(ring, state)
+		path = " ".join(_ring_path(ring, projection) for ring in rings)
+		x, y = _point(*label, projection)
+		paths.append(f'<path data-state="{state}" fill="{fill}" d="{path}" />')
+		labels.append(f'<text x="{x:.1f}" y="{y:.1f}">{state}</text>')
+	return (
+		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}">'
+		"<title>Midwest states</title>"
+		"<desc>State outlines from the 2025 U.S. Census Bureau Cartographic Boundary Files.</desc>"
+		f'<rect width="{MAP_WIDTH}" height="{MAP_HEIGHT}" fill="#f6f4ee" />'
+		f'<g fill-rule="evenodd" stroke="#798d91" stroke-width="2.5" stroke-linejoin="round">{"".join(paths)}</g>'
+		'<g fill="#354951" font-family="system-ui, sans-serif" font-size="33" font-weight="650" text-anchor="middle">'
+		f'{"".join(labels)}</g>'
+		'<text x="650" y="72" text-anchor="end" fill="#354951" font-family="system-ui, sans-serif" '
+		'font-size="35" font-weight="700">Midwest</text></svg>\n'
+	)
 
 
 def _venue_map_base_svg() -> str:
@@ -393,9 +445,9 @@ def _library_towns(
 		for show_list in by_venue.values():
 			show_list.sort(key=lambda show: (show.start, show.id), reverse=True)
 	return dict(sorted(towns.items(), key=lambda item: item[0].casefold()))
-def _projection() -> dict[str, float]:
-	"""Frame the host cluster and Chicago at a legible regional scale."""
-	minimum_longitude, maximum_longitude, minimum_latitude, maximum_latitude = MAP_BOUNDS
+def _projection(bounds: tuple[float, ...] = MAP_BOUNDS) -> dict[str, float]:
+	"""Fit the selected longitude/latitude bounds into the common SVG viewport."""
+	minimum_longitude, maximum_longitude, minimum_latitude, maximum_latitude = bounds
 	mean_latitude = (minimum_latitude + maximum_latitude) / 2
 	longitude_scale = math.cos(math.radians(mean_latitude))
 	usable_width = MAP_WIDTH - (2 * MAP_PADDING)

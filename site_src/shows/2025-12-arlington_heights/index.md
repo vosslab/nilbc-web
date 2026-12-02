@@ -96,8 +96,6 @@ Derek, DT, Eric, Jason, Joellen, Kerry, Mark, Matt, Neil, Roger (White Castle), 
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2025-12-13-arlington-heights)
 
 <!-- END GENERATED: show-photo-credit -->

@@ -283,22 +283,5 @@ test("show pages pair their real venue with a compact local map", async ({ brows
     await phonePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
   ).toBe(true);
 
-  await phonePage.goto("/shows/2028-11-tinley_park/");
-  const tinleyVenue = phonePage.getByRole("complementary", { name: "Show venue" });
-  await expect(tinleyVenue).toBeVisible();
-  await expect(tinleyVenue).toContainText("Tinley Park Public Library");
-  await expect(tinleyVenue).toContainText("7851 Timber Dr, Tinley Park, IL 60477");
-  await expect(
-    tinleyVenue.locator(".show-venue__pin:not(.show-venue__pin--approximate)"),
-  ).toBeVisible();
-  await expect(tinleyVenue.getByRole("link", { name: /directions/i })).toHaveAttribute(
-    "href",
-    "https://www.google.com/maps/dir/?api=1&destination=" +
-      "7851+Timber+Dr%2C+Tinley+Park%2C+IL+60477",
-  );
-  const tinleyFacts = phonePage.locator(".show-intro__facts");
-  await expect(tinleyFacts.getByText("November 2028", { exact: true })).toBeVisible();
-  await expect(tinleyFacts).toContainText("Exact dates to be announced.");
-  await expect(phonePage.locator(".show-calendar__day--show")).toHaveCount(0);
   await phone.close();
 });

@@ -725,6 +725,13 @@ The box labels the pin as a town center when the town is on the map. Keep the
 historic address for an older show if a venue has moved, and use a town pin when the branch is
 uncertain.
 
+Show venue cards use the Chicagoland map for nearby venues and the Midwest map for points
+outside that frame. The Midwest map uses the same longitude/latitude projection for the state
+outlines and venue pins. [midwest_states.json](../data/locations/midwest_states.json) retains
+the 12 Midwest states' rings from the Census 2025 1:20,000,000 KML, rounded to four decimal
+places, with separate points for the state labels. The build serves both map assets locally.
+[Census cartographic boundary files](https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary.2025.html)
+
 In [library_service_areas.json](../data/locations/library_service_areas.json), each service
 area lists matching catalog venue IDs in `venues`. Match the library operator rather than
 the town name. The map shades areas with completed shows. The boundary snapshot is a simplified

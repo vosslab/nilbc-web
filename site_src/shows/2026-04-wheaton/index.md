@@ -80,8 +80,6 @@ Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-[Original club photos](https://vosslab.github.io/old-nilbc-web/d-beta/shows/gallery/#show-2026-04-11-wheaton)
 
 <!-- END GENERATED: show-photo-credit -->

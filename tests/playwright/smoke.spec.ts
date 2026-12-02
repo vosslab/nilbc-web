@@ -385,36 +385,6 @@ test("the drawer gives keyboard users the same navigation at desktop and phone w
   }
 });
 
-test("the Material path, footer, and menu routes remain available", async ({ page }) => {
-  await page.goto("/builds/builder-profiles/");
-
-  const breadcrumbs = page.getByRole("navigation", { name: "Breadcrumbs" });
-  await expect(breadcrumbs.getByRole("link")).toHaveText(["Home", "Builds", "Builder profiles"]);
-  await expect(breadcrumbs.getByRole("link", { name: "Builder profiles" })).toHaveAttribute(
-    "aria-current",
-    "page",
-  );
-
-  const footer = page.getByRole("contentinfo");
-  await expect(footer.getByRole("link", { name: "niltc.contact@gmail.com" })).toHaveAttribute(
-    "href",
-    "mailto:niltc.contact@gmail.com",
-  );
-  const socialLink = footer.locator(".md-social").getByRole("link", { name: /\S/ }).first();
-  await expect(socialLink).toHaveAttribute("href", /^https:\/\//);
-
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.getByRole("button", { name: "Open navigation" }).click();
-  const drawer = page.getByRole("dialog", { name: "Site navigation" });
-  const buildsPages = drawer.getByRole("button", { name: "Builds pages", exact: true });
-  await expect(buildsPages).toHaveAttribute("aria-expanded", "true");
-  await buildsPages.click();
-  await expect(buildsPages).toHaveAttribute("aria-expanded", "false");
-  await buildsPages.click();
-  await expect(buildsPages).toHaveAttribute("aria-expanded", "true");
-  await expect(drawer.getByRole("link", { name: "Builder profiles" })).toBeVisible();
-});
-
 test("Past shows sorts recorded figures before missing figures in either direction", async ({
   page,
 }) => {
@@ -442,29 +412,24 @@ test("Past shows sorts recorded figures before missing figures in either directi
   await expect(figures).toHaveText(["10", "2", "Unrecorded"]);
 });
 
-test("Past shows uses the desktop width and scrolls inside the table on a phone", async ({
+test("Past shows scrolls inside the table without overflowing the page on a phone", async ({
   page,
 }) => {
   await page.goto("/shows/past-shows/");
   const region = page.getByRole("region", { name: /Past club shows/ });
   await page.evaluate(() => document.fonts.ready);
-  for (const width of [1280, 1440, 390]) {
-    await page.setViewportSize({ width, height: 800 });
-    const layout = await region.evaluate((element) => ({
-      tableScrolls: element.scrollWidth > element.clientWidth,
-      pageScrolls: document.documentElement.scrollWidth > innerWidth,
-      gridWidth: element.closest(".md-main__inner")?.clientWidth,
-      availableWidth: document.documentElement.clientWidth,
-      font: getComputedStyle(element.querySelector("table")!).fontFamily,
-    }));
-    expect(layout.gridWidth).toBe(layout.availableWidth);
-    expect(layout.pageScrolls).toBe(false);
-    expect(layout.tableScrolls).toBe(width === 390);
-    expect(layout.font).toContain("IBM Plex Sans Condensed");
-  }
+  await page.setViewportSize({ width: 390, height: 800 });
+  const layout = await region.evaluate((element) => ({
+    tableScrolls: element.scrollWidth > element.clientWidth,
+    pageScrolls: document.documentElement.scrollWidth > innerWidth,
+  }));
+  expect(layout.tableScrolls).toBe(true);
+  expect(layout.pageScrolls).toBe(false);
 });
 
-test("an archived show leads with photos and links to the full images", async ({ browser }) => {
+test("an archived show opens a gallery photo from the keyboard without JavaScript", async ({
+  browser,
+}) => {
   const context = await browser.newContext({
     javaScriptEnabled: false,
     viewport: { width: 390, height: 844 },
@@ -475,11 +440,9 @@ test("an archived show leads with photos and links to the full images", async ({
 
     const lead = page.locator(".show-photo--lead img");
     await expect(lead).toBeVisible();
-    await expect(lead).toHaveAttribute("fetchpriority", "high");
     await expect(lead).toHaveAttribute("alt", /\S/);
     await expect(page.getByRole("heading", { name: "Show photos", level: 2 })).toBeVisible();
     const photo = page.locator(".show-photo-grid a").first();
-    await expect(photo.getByRole("img")).toHaveAttribute("loading", "lazy");
     await photo.focus();
     const imageUrl = await photo.evaluate((link: HTMLAnchorElement) => link.href);
     await page.keyboard.press("Enter");

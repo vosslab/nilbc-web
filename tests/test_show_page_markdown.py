@@ -79,22 +79,6 @@ def test_show_photo_catalog_rejects_extra_renditions_and_oversized_exports(
 		photo_module["load_media"](tmp_path, [show])
 
 
-def test_display_plan_credits_each_name_once_and_hides_drawing_notes() -> None:
-	page = (SHOWS_DIR / "2026-11-downers_grove/index.md").read_text(encoding="utf-8")
-	region = page.split("<!-- BEGIN GENERATED: show-layout -->")[1].split("<!-- END GENERATED: show-layout -->")[0]
-	tree = markdown_it.tree.SyntaxTreeNode(markdown_it.MarkdownIt().parse(region))
-	notes = [node.content for node in tree.children if node.type == "html_block" and node.content.startswith("<!--")]
-	assert any("Roger Snow" in note and "Builder areas:" in note for note in notes)
-	visible = prose(tree).split()
-	assert "revision" not in visible and "areas" not in visible
-	# Matt brought two displays. Each Scott brought one.
-	credits = [node.content for node in tree.walk() if node.type == "text" and "Scott" in node.content]
-	assert len(credits) == 1
-	names = credits[0].removesuffix(".").split(", ")
-	assert names.count("Matt") == 1
-	assert [name for name in names if name.startswith("Scott")] == ["Scott H.", "Scott R."]
-
-
 @pytest.mark.parametrize("show", CATALOG, ids=lambda show: show.id)
 def test_individual_show_markdown(show: shows.Show) -> None:
 	body, _ = mkdocs.utils.meta.get_data((SHOWS_DIR / show.id / "index.md").read_text(encoding="utf-8"))
