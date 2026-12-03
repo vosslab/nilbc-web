@@ -24,6 +24,7 @@
 
 - Feature eight Cantigny flyers and the 2006 Southland and 2007 Geneva History Center flyers.
 - Exclude verified 2025 and later promotional graphics from the private photo collection.
+- Link the 2016 DuPage show to the museum report and record the five 2016 Facebook album leads.
 - Remove venue exterior photos and their credits from the nine show pages that have club photos.
 - Shorten public photo source credits across the site. Remove repeated show names and dates
   from gallery captions and retain archive uploader details in the catalog comments.
@@ -60,8 +61,8 @@
 
 ### Developer Tests and Notes
 
-- Verify packed checkpoints and retain provenance, duplicate records, and selected frames.
-  Separate print flyers from social promotions in the mostly-white review, retaining metadata.
+- Verify checkpoints and keep provenance, duplicate records, and frame picks. Sort print flyers from social promotions.
+- Archive the obsolete compact-video probe and its scratch helpers outside the test tree.
 - Sort archive photos by source, account, year, and show, with monthly folders for unmatched
   photos. Flatten social downloads and file Brickshelf recovery records with the source.
 - Reconnect 243 hosted photos to verified originals and record the remaining Jim Pirzyk album leads.
@@ -69,8 +70,7 @@
 - Review Matt De Lanoy's Flickr album and identify candidate photos for eight empty galleries.
 - Add a local-list Flickr downloader that files photos and JSON by album, capture year, and month.
 - Add a local photo index by show year and document `LOCAL_ONLY` as working storage.
-- Document private member-photo leads, including the Flickr group roster and photo pool, and the
-  separate reuse rules for press and hobby publications.
+- Document Flickr pool and member leads and the separate reuse rules for press and hobby photos.
 - Record the show photo requirements in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) and the
   evidence required for gallery admission in [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md).
 - Add a private image date catalog for matching archived photos to show dates and source records.

@@ -28,6 +28,8 @@ Wheaton, IL, 60187
 
 ## Sources
 
+- [DuPage County Historical Museum 2016 annual report](https://wheatonparkdistrict.com/wp-content/uploads/DCHM-2016-Final-Annual-Report.pdf#page=9) includes a show photograph credited to Ron Szymczak.
+
 <!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
