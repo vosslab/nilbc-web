@@ -76,7 +76,6 @@ breadcrumb_parent: shows/index.md
 </div>
 
 <!-- END GENERATED: show-calendar -->
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
@@ -125,6 +124,10 @@ breadcrumb_parent: shows/index.md
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/blue_truck_at_loading_dock.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/blue_truck_at_loading_dock.webp" alt="A blue truck and minifigures are parked beside a gray model loading dock." width="800" height="600" loading="lazy"></a>
 <figcaption>A delivery at the loading dock. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-geneva/photos/geneva_2007_table_plan.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/geneva_2007_table_plan.webp" alt="Dimensioned library floor plan with tables around an aisle and a separate yard." width="653" height="708" loading="lazy"></a>
+<figcaption>Original planning drawing for the club display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 

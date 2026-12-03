@@ -130,6 +130,10 @@ The club exhibited at the first Brickworld convention in Wheeling.
 <a href="../../assets/images/shows/2007-06-brickworld/photos/flowers_by_the_tracks.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/flowers_by_the_tracks.webp" alt="Beds of pink flowers and a white building sit beside several tracks." width="864" height="648" loading="lazy"></a>
 <figcaption>Flower beds beside the railway. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-06-brickworld/photos/brickworld_intermodal_layout_plan.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/brickworld_intermodal_layout_plan.webp" alt="Two connected LEGO railway displays with a town, a long intermodal yard, and a large open center." width="1298" height="822" loading="lazy"></a>
+<figcaption>Planned NILTC layout for Brickworld 2007. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

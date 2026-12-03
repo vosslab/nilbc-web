@@ -77,7 +77,6 @@ La Grange, IL
 </div>
 
 <!-- END GENERATED: show-calendar -->
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
@@ -126,6 +125,10 @@ La Grange, IL
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-03-all_american_railroad/photos/yellow_track_speeder.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/yellow_track_speeder.webp" alt="A small yellow railway speeder stands on track beside minifigures and a brown shed." width="890" height="668" loading="lazy"></a>
 <figcaption>A speeder by the track shed. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/all_american_railroad_2006_layout_plan.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/all_american_railroad_2006_layout_plan.webp" alt="Railway plan with an open center, a detached table, and groups of parallel tracks on two sides." width="780" height="722" loading="lazy"></a>
+<figcaption>Original planning drawing for the club display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 

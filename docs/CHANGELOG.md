@@ -2,6 +2,7 @@
 
 ### Additions and New Features
 
+- Add 17 credited historical layout drawings to 16 galleries and defer unverified track SVGs.
 - Add ten credited photos from Matt De Lanoy's NILTC Flickr album to eight past-show pages.
   Replace venue exteriors on the 2013 Geneva, Wizard World Chicago, and Addison pages.
 - Add 299 verified photos to 94 Past Shows pages from the club's Facebook, Instagram, Discord,
@@ -63,12 +64,11 @@
   Separate print flyers from social promotions in the mostly-white review, retaining metadata.
 - Sort archive photos by source, account, year, and show, with monthly folders for unmatched
   photos. Flatten social downloads and file Brickshelf recovery records with the source.
-- Reconnect 243 hosted photos to verified originals. Recover nine complete Cantigny 2015 photos
-  and one usable crop from Jim Pirzyk's archived album. Record leads for the remaining shows.
+- Reconnect 243 hosted photos to verified originals and record the remaining Jim Pirzyk album leads.
+  Recover nine Cantigny 2015 photos and a crop. Feature the 2017 Warrenville flyer on its show page.
 - Review Matt De Lanoy's Flickr album and identify candidate photos for eight empty galleries.
-- Add a private Flickr downloader that reads a local album list and sorts photos and JSON metadata
-  by album, capture year, and month.
-- Add a private photo index with one file per show year and record recovered source paths.
+- Add a local-list Flickr downloader that files photos and JSON by album, capture year, and month.
+- Add a local photo index by show year and document `LOCAL_ONLY` as working storage.
 - Document private member-photo leads, including the Flickr group roster and photo pool, and the
   separate reuse rules for press and hobby publications.
 - Record the show photo requirements in [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md) and the

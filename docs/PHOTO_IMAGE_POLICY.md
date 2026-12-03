@@ -26,7 +26,7 @@ original-resolution collection; visitors who want the fine details can come to t
   and any native direct-image link. Reuse the same path when another page needs that photograph.
 - Do not create separate `_thumb`, `_grid`, `_lead`, `_full`, or responsive-resolution copies
   of the same photograph. Different display sizes or a `srcset` do not justify extra files.
-- Direct-image viewing opens the same bounded WebP, not a larger companion or private original.
+- Direct-image viewing opens the same bounded WebP. Store source originals in the local archive.
   Fit the existing page design with CSS display sizing rather than additional encoded renditions.
 - Use one ordinary canonical filename, such as `station_scene.webp`, without display-role or
   known resolution-rendition suffixes such as `_thumb`, `_grid`, `_lead`, or `_full`. A lone
@@ -71,8 +71,7 @@ This hypothetical record describes one canonical image exported from a larger so
   the show name and dates in the page heading and introductory details.
 - Use short, accurate public source credits such as "NILTC Facebook post" or "NILTC archive."
   Preserve required photographer and license credits. Record archive uploaders in the photo
-  catalog's source comments and keep original post links and private identifiers in the private
-  media records.
+  catalog's source comments. Keep original post links and private identifiers in local media records.
 - Keep the existing once-on-page-load photo-variety preference, not timed autoplay. This policy
   does not change gallery selection, the weekly homepage spotlight, or the presentation framework.
 - Preserve the prohibition on AI-authored event prose, show recaps, and awards narratives in
@@ -97,13 +96,13 @@ existing generated photo regions.
 - Use show galleries for photos taken at the exact event, including documented on-site setup.
   Confirm the occurrence through a named on-site post, a dated event album, or a distinctive
   venue or layout match backed by capture-date evidence. Keep off-site preparation photos in
-  the private archive.
+  the local archive.
 - Publish only appropriate public source links and approved public credits. Keep private source
   identifiers, discussions, member requests, original private filenames, and local source URLs
   out of public documentation, metadata, and pages.
-- Keep retained source originals and full-resolution archives private in ignored `LOCAL_ONLY/`
-  storage or existing read-only archives, outside Git and deployment. A public medium-sized WebP
-  does not replace the private source record or grant permission to alter an archive.
+- Keep retained source originals, full-resolution archives, and surplus material in ignored
+  `LOCAL_ONLY/` storage or existing read-only archives, outside Git and deployment. Preserve the
+  source record when exporting selected images as public WebPs.
 
 ## Legacy migration status
 
@@ -114,5 +113,5 @@ Existing video-poster inventory is likewise not certified by this document.
 
 During an authorized consolidation, update all public references and actual dimensions to the
 single canonical WebP before retiring redundant public renditions. Keep source admission and
-provenance intact. This policy does not authorize deletion or alteration of originals, private
+provenance intact. This policy does not authorize deletion or alteration of originals, local
 source archives, historical proof packets, or existing builds; those remain protected.

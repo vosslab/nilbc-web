@@ -118,7 +118,6 @@ breadcrumb_parent: shows/index.md
 <!-- END GENERATED: show-calendar -->
 
 Matt DeLanoy included his Mos Pepa layout in the club display for the first time.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
@@ -171,6 +170,10 @@ Matt DeLanoy included his Mos Pepa layout in the club display for the first time
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-09-southland_model_train/photos/cantina_cutaway.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/cantina_cutaway.webp" alt="White-armored figures and other minifigures crowd a tan model cantina." width="890" height="668" loading="lazy"></a>
 <figcaption>Inside the cantina. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/southland_2006_layout_plan.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/southland_2006_layout_plan.webp" alt="Rectangular railway plan with a bridge and parallel tracks fanning into a long triangular yard." width="1107" height="641" loading="lazy"></a>
+<figcaption>Original planning drawing for the club display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 

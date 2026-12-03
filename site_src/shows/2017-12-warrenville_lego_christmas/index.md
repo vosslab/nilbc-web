@@ -27,9 +27,9 @@ The show took place at the Warrenville Park District Recreation Center,
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/warrenville_gym_display.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/warrenville_gym_display.webp" alt="Long display tables in the gym hold a model railway loop, a skyline, a medieval landscape and an airport." width="1600" height="1066" fetchpriority="high"></a>
-<figcaption>Railway layout and exhibits across the gym.</figcaption>
+<figure class="show-photo show-photo--lead show-photo--flyer">
+<a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/christmas_train_show_flyer.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/christmas_train_show_flyer.webp" alt="Red and green Christmas LEGO Train Show flyer with a collage of model railway displays." width="791" height="1024" fetchpriority="high"></a>
+<figcaption>Original club flyer for the 16th Annual LEGO Christmas Show, December 9-10, 2017. Credit: NILTC, via Jim Pirzyk&#x27;s Brickshelf archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -39,6 +39,10 @@ The show took place at the Warrenville Park District Recreation Center,
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/warrenville_gym_display.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/warrenville_gym_display.webp" alt="Long display tables in the gym hold a model railway loop, a skyline, a medieval landscape and an airport." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Railway layout and exhibits across the gym.</figcaption>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/express_beneath_viaduct.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/express_beneath_viaduct.webp" alt="A white streamlined passenger train passes beneath an elevated line next to orange locomotives." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Passenger train beneath the elevated line.</figcaption>

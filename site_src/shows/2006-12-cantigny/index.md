@@ -129,6 +129,10 @@ Cantigny
 <a href="../../assets/images/shows/2006-12-cantigny/photos/white_easter_train.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/white_easter_train.webp" alt="A white model steam locomotive pulls an open wagon of brightly colored pieces." width="974" height="603" loading="lazy"></a>
 <figcaption>A white locomotive and a colorful load. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2006-12-cantigny/photos/cantigny_glass_floor_plan.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/cantigny_glass_floor_plan.webp" alt="Colored layout plan with the NILTC yard running along an area marked Glass Floor." width="960" height="449" loading="lazy"></a>
+<figcaption>Original plan for the Cantigny Christmas Show display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

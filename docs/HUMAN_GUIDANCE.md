@@ -23,12 +23,14 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Use an LLM to supervise the conversion from Roger's PDF or image drawing to the site SVG.
   Tools help the LLM interpret each drawing. The renderer reproduces the reviewed layout.
 - Roger's PNG and image drawings are also authoritative sources, not only his PDFs.
+- For historical shows, defer the layout SVG when the surviving drawing does not establish a
+  buildable track plan. Use the credited archive drawing in the show gallery.
 - Use the selected whole Morton drawing as the base. Later diagram details supplement it;
   retain whole-drawing geometry outside each detail crop.
 - Use photographs from our Facebook, Instagram, and Discord accounts on the club website.
   Keep privacy screening and accurate attribution. Verify reuse separately for third-party photos.
-- Keep Facebook albums and photo collections in the private media records. Use local photos
-  for visitors to browse on the club website.
+- Use `LOCAL_ONLY/` for working files and surplus source material. Select the images that
+  belong on the club website. Keep Facebook album links and photo collection records local.
 - Exclude all promotion images from show galleries. Mark uses photos from previous shows
   to promote upcoming ones.
 - Use the exact Facebook post dates to find candidates and raise the confidence bar for

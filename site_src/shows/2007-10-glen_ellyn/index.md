@@ -126,6 +126,10 @@ his Millennium Falcon build.
 <a href="../../assets/images/shows/2007-10-glen_ellyn/photos/pineapple_underwater_town.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/pineapple_underwater_town.webp" alt="An orange pineapple house and other brick-built buildings stand on a blue underwater display." width="800" height="600" loading="lazy"></a>
 <figcaption>A brick-built Bikini Bottom. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/glen_ellyn_layout_plan.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/glen_ellyn_layout_plan.webp" alt="Glen Ellyn layout with two rail yards and a town display around a long open center." width="1196" height="776" loading="lazy"></a>
+<figcaption>Planned layout for the Glen Ellyn Public Library show. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

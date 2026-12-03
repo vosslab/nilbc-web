@@ -74,7 +74,6 @@ Geneva, IL
 
 Club members recreated historic Geneva buildings for the show. Matt DeLanoy worked his model of
 the Fabyan Windmill into his Star Wars layout.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
@@ -127,6 +126,10 @@ the Fabyan Windmill into his Star Wars layout.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through.webp" alt="A red-roofed model restaurant stands beside a narrow street and miniature signs." width="720" height="540" loading="lazy"></a>
 <figcaption>A restaurant along the model street. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_layout_plan.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_layout_plan.webp" alt="Color-coded plan with a perimeter railway, a small enclosed oval, and several sidings." width="788" height="647" loading="lazy"></a>
+<figcaption>Original planning drawing for the club display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 

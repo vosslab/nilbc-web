@@ -128,6 +128,10 @@ La Grange, IL
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard.webp" alt="A green brick-built house stands behind rows of white figures in its yard." width="800" height="600" loading="lazy"></a>
 <figcaption>The haunted house. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/all_american_railroad_layout_plan.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/all_american_railroad_layout_plan.webp" alt="Track plan with parallel yard tracks above and below an open yard-control area." width="531" height="746" loading="lazy"></a>
+<figcaption>Planned layout for the All American Railroad Show in La Grange. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
