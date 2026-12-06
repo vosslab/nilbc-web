@@ -99,6 +99,10 @@ GETs remain dated history, not current blockers, retroactive passes or a deploym
 
 ### Additions and New Features
 
+- Add 20 member-channel videos to 20 existing show pages: 19 from Matt (@PepaQuin) and one
+  Great Ball Contraption clip from Scott R. (@DHCP1121). Keep all prior content and players,
+  with lower Member video sections, linked channel credits, native YouTube links and one local
+  canonical poster each. Record the supplied member-channel identities in human guidance.
 - Document Matchstick's speaking style and sample lines in
   [MATCHSTICK_SPEAKING_STYLE.md](MATCHSTICK_SPEAKING_STYLE.md).
 - Recover 25 historical shows from the Brickshelf mirror and add credited album links or display
@@ -272,6 +276,16 @@ GETs remain dated history, not current blockers, retroactive passes or a deploym
 
 ### Developer Tests and Notes
 
+- Member-video verification preserves all 47 prior players; 20 additions bring the total to 67.
+  All 20 canonical posters decode, reproduce at quality 90 / method 6 and contain no EXIF or XMP.
+  Independent SPEC and different QUALITY reviews pass; fresh integration accepts without changes.
+  Strict build, full pytest (3303 passed, zero failures/errors/skips), npm and generator `--check`
+  exit zero. Maintained browser checks pass 17 tests; 80 member-control cases cover 20 videos at
+  phone/desktop widths with and without JavaScript: 40 single-iframe activations with focus,
+  40 no-JS poster journeys, 80 independent watch-link journeys and 120 Back returns, with zero
+  page/console errors. Provider/watch pages use inert controlled HTML, not actual playback or
+  availability proof. Two npm network attempts and 22 unsupported bypass probes are denied;
+  zero network operations execute. No deployment, staging or commit is claimed.
 - Remove the identity-checked obsolete compact-video probe after verifying its exact private archive.
   Unchanged full pytest passes all 3025 tests, including real checkout disk usage; guarded canonical
   npm and generator `--check` pass with zero protected attempts/operations and zero executed network.

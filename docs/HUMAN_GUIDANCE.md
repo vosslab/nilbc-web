@@ -41,6 +41,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Include an event in Past shows when we set up a club display. Use classes for activities
   where members teach or guide the public.
 - I do not want AI-authored event prose, show recaps, or awards narratives.
+- Matt (@PepaQuin) and Scott R. (@DHCP1121) are club members; I supplied their YouTube
+  channels as sources for member videos.
 - I do not want to download any videos, including private archival or verification copies.
   We can link to videos and embed YouTube videos; use metadata and poster stills only, not audio
   or stream downloads. Keep hosted MP4 and MOV files out of this site.
