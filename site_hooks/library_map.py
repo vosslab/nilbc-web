@@ -17,9 +17,11 @@ from shapely import get_parts, union_all
 from shapely.geometry import Polygon
 
 if __package__ == "site_hooks":
+	from site_hooks.coverage_regions import coverage_background
 	from site_hooks.shows import Show, _ranges_label, _today, catalog, venue_locations
 else:
 	# MkDocs adds the hook directory to the import path while loading it.
+	from coverage_regions import coverage_background
 	from shows import Show, _ranges_label, _today, catalog, venue_locations
 
 
@@ -62,13 +64,13 @@ MIDWEST_STATE_COLORS = {
 
 # A few widely spaced labels orient the map without competing with its host towns.
 COUNTY_LABELS = {"McHenry", "Lake", "Kane", "Kendall", "Will"}
-FEATURED_TOWN_LABELS = {
-	"Barrington": (10, -10),
-	"Elgin": (9, -8),
-	"Joliet": (10, 13),
-	"Schaumburg": (9, -12),
+CITY_LABEL_OFFSETS = {
+	"Aurora": (21, 5),
+	"Elgin": (-15, 7),
+	"Evanston": (13, 3),
+	"Joliet": (12, 18),
+	"Naperville": (0, 22),
 }
-PHONE_TOWN_LABELS = {"Barrington", "Elgin", "Joliet"}
 ROAD_LABEL_LOCATIONS = {
 	"I-55": (-88.163, 41.600), "I-88": (-88.495, 41.843), "I-90": (-88.546, 42.154),
 	"I-94": (-87.724, 41.948), "I-294": (-87.83104, 41.74199),
@@ -84,6 +86,7 @@ REGION_COLORS = {
 	"Kendall County": ("#e9ed9e", "#596129"),
 	"Southwest Suburbs": ("#b9d4eb", "#385975"),
 	"South Suburbs": ("#ecd4e4", "#694a63"),
+	"Chicago": ("#c1c6cf", "#4b5065"),
 }
 
 
@@ -140,15 +143,19 @@ def render_library_map(shows: list[Show], today: date) -> str:
 	left, top = _point(west, north, projection)
 	right, bottom = _point(east, south, projection)
 	frame = (left, top, right, bottom)
+	locations = venue_locations()
 	venue_regions = {
 		venue_id: _show_region(shows[0]) for venues in towns.values() for venue_id, shows in venues.items()
 	}
-	regions = set(venue_regions.values())
+	region_svg, background_regions = _regional_background_svg(
+		counties, context, shows, municipalities, locations, projection,
+	)
+	host_regions = set(venue_regions.values())
 	district_svg = _district_svg(venue_regions, projection)
 	county_svg = _county_svg(counties, projection)
 	context_svg = _context_svg(context, projection)
-	marker_svg = _markers_svg(towns, municipalities, venue_locations(), projection, frame)
-	label_svg = _orientation_labels_svg(context, towns, municipalities, projection)
+	marker_svg = _markers_svg(towns, municipalities, locations, projection, frame)
+	label_svg = _orientation_labels_svg(municipalities, projection)
 	place_count = len(towns)
 	show_count = sum(len(show_list) for venues in towns.values() for show_list in venues.values())
 	html = (
@@ -161,29 +168,28 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		f'<svg viewBox="{left:.2f} {top:.2f} {right - left:.2f} {bottom - top:.2f}" role="group" '
 		'aria-labelledby="library-map-svg-title" aria-describedby="library-map-svg-description">'
 		'<title id="library-map-svg-title">Map of library shows in Chicagoland</title>'
-		'<desc id="library-map-svg-description">Colored districts have recorded club shows. '
-		"Gray land has no recorded library show. Interstate and state route signs help orient the map. "
+		'<desc id="library-map-svg-description">Stronger colors mark recorded host districts. '
+		"Pale colors show the surrounding regions. Interstate and state route signs help orient the map. "
 		"Pins open library or town entries in the library show directory.</desc>"
 		'<g aria-hidden="true">'
 		f'<rect class="library-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
-		f"{district_svg}{county_svg}{context_svg}</g>{marker_svg}"
+		f"{region_svg}{district_svg}{county_svg}{context_svg}</g>{marker_svg}"
 		f'<g aria-hidden="true">{label_svg}</g>'
 		"</svg>"
+		'<div class="library-map__tooltip" aria-hidden="true" hidden></div>'
 		'<figcaption>'
-		f"{_region_legend(regions)}"
+		f"{_region_legend(host_regions, background_regions)}"
 		'<ul class="library-map__legend library-map__symbols" role="list" aria-label="Map key">'
-		'<li><span class="library-map__key library-map__key--district" aria-hidden="true"></span>'
-		'Land with no recorded library show</li>'
 		'<li><span class="library-map__key library-map__key--branch" aria-hidden="true"></span>Library building</li>'
 		'<li><span class="library-map__key library-map__key--approximate" aria-hidden="true"></span>Town center</li>'
 		'<li><span class="library-map__key library-map__key--road" aria-hidden="true"></span>Interstate</li>'
 		'<li><span class="library-map__key library-map__key--state-road" aria-hidden="true"></span>Illinois route</li>'
 		"</ul>"
-		'<p>Select a pin to see the shows at that library. Colors use the regions from the show '
-		'archive. Generalized district boundaries from the '
+		'<p>Select a pin to see the shows at that library. The suburban regions are approximate. '
+		'Generalized district boundaries from the '
 		'<a href="https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367">'
 		"Illinois Broadband Office and Connected Nation</a>.</p></figcaption>"
-		"</figure></section>"
+		'</figure><script src="../../assets/library_map_tooltip.js" defer></script></section>'
 	)
 	return html
 
@@ -565,20 +571,57 @@ def _region_attributes(region: str) -> str:
 	return attributes
 
 
-def _region_legend(regions: set[str]) -> str:
+def _region_legend(host_regions: set[str], background_regions: set[str]) -> str:
 	"""List the archive labels that appear on this map."""
+	regions = host_regions | background_regions
 	ordered = [region for region in REGION_COLORS if region in regions]
 	ordered.extend(sorted(regions.difference(REGION_COLORS)))
-	swatches = [
-		'<li><span class="library-map__key library-map__region-key" aria-hidden="true" '
-		f'{_region_attributes(region)}></span>{escape(region)}</li>'
-		for region in ordered
-	]
+	swatches = []
+	for region in ordered:
+		tint_only = "" if region in host_regions else " library-map__region-key--tint"
+		swatches.append(
+			f'<li><span class="library-map__key library-map__region-key{tint_only}" aria-hidden="true" '
+			f'{_region_attributes(region)}></span>{escape(region)}</li>'
+		)
 	legend = (
 		'<p class="library-map__legend-title">Past show regions</p>'
+		'<p class="library-map__legend-note">Strong color marks districts with a recorded library show. '
+		'Pale color marks the surrounding region.</p>'
 		f'<ul class="library-map__legend" role="list" aria-label="Past show regions">{"".join(swatches)}</ul>'
 	)
 	return legend
+
+
+def _regional_background_svg(
+	counties: list[dict], context: dict, shows: list[Show],
+	municipalities: dict[str, tuple[float, float]], locations: dict[str, dict], projection: dict[str, float],
+) -> tuple[str, set[str]]:
+	"""Color the areas surrounding recorded host districts using archive regions."""
+	county_shapes = {
+		county["name"]: union_all([_projected_polygon(ring, projection) for ring in county["polygons"]])
+		for county in counties
+	}
+	anchors = []
+	for show in shows:
+		region = _show_region(show)
+		if show.venue.get("state") != "IL" or region not in REGION_COLORS:
+			continue
+		city = show.venue.get("city")
+		coordinates = locations.get(show.venue_id, {}).get("coordinates") or municipalities.get(city)
+		if coordinates is not None:
+			latitude, longitude = coordinates
+			anchors.append((region, _point(longitude, latitude, projection)))
+	background = coverage_background(county_shapes, anchors)
+	if chicago := context["places"].get("Chicago"):
+		background["Chicago"] = union_all([_projected_polygon(ring, projection) for ring in chicago])
+	paths = []
+	for region, geometry in background.items():
+		polygons = [polygon for polygon in get_parts(geometry) if isinstance(polygon, Polygon)]
+		path = _polygon_paths(polygons)
+		paths.append(
+			f'<path class="library-map__region-tint" {_region_attributes(region)} fill-rule="evenodd" d="{path}" />'
+		)
+	return "".join(paths), set(background)
 
 
 def _district_svg(venue_regions: dict[str, str], projection: dict[str, float]) -> str:
@@ -607,11 +650,20 @@ def _district_svg(venue_regions: dict[str, str], projection: dict[str, float]) -
 
 def _district_path(rings: list[list[list[float]]], projection: dict[str, float]) -> str:
 	"""Serialize the smoothed district shells and retained holes as SVG subpaths."""
-	polygons = _generalized_district(rings, projection)
+	return _polygon_paths(_generalized_district(rings, projection))
+
+
+def _polygon_paths(polygons: list[Polygon]) -> str:
+	"""Serialize projected exteriors and interiors for an even-odd SVG fill."""
 	return "".join(
 		f"{_svg_line(list(ring.coords))} Z"
 		for polygon in polygons for ring in (polygon.exterior, *polygon.interiors)
 	)
+
+
+def _projected_polygon(ring: list[list[float]], projection: dict[str, float]) -> Polygon:
+	"""Project one ring into display units."""
+	return Polygon([_point(longitude, latitude, projection) for longitude, latitude in ring])
 
 
 def _generalized_district(rings: list[list[list[float]]], projection: dict[str, float]) -> list[Polygon]:
@@ -619,7 +671,7 @@ def _generalized_district(rings: list[list[list[float]]], projection: dict[str, 
 	shells = []
 	holes = []
 	for ring in rings:
-		polygon = Polygon([_point(longitude, latitude, projection) for longitude, latitude in ring])
+		polygon = _projected_polygon(ring, projection)
 		# Projection flips the snapshot's clockwise exteriors and counterclockwise holes.
 		parts = shells if polygon.exterior.is_ccw else holes
 		parts.append(polygon if polygon.is_valid else polygon.buffer(0))
@@ -748,34 +800,26 @@ def _marker_link(x: float, y: float, anchor: str, label: str, *, radius: float, 
 
 
 def _orientation_labels_svg(
-	context: dict,
-	towns: dict[str, dict[str, list[Show]]],
 	municipalities: dict[str, tuple[float, float]],
 	projection: dict[str, float],
 ) -> str:
-	"""Draw orientation labels above towns so shapes and pins never cover them."""
-	parts = []
-	chicago = context["places"].get("Chicago")
-	if chicago:
-		x, y = _county_label_position(chicago, projection)
-		parts.append(
-			f'<text class="library-map__context-label" x="{x:.1f}" y="{y:.1f}" '
-			'text-anchor="middle">Chicago</text>'
-		)
+	"""Place recognizable city names in open space near their Census centers."""
+	chicago_x, chicago_y = _point(-87.712, 41.769, projection)
 	lake_label_x, lake_label_y = _point(-87.665, 42.405, projection)
-	parts.append(
+	parts = [
+		f'<text class="library-map__context-label" x="{chicago_x:.1f}" y="{chicago_y:.1f}" '
+		'text-anchor="middle">Chicago</text>',
 		f'<text class="library-map__lake-label" x="{lake_label_x:.1f}" y="{lake_label_y:.1f}" '
-		'text-anchor="middle">Lake Michigan</text>'
-	)
-	for town, (offset_x, offset_y) in FEATURED_TOWN_LABELS.items():
-		if town not in towns:
+		f'text-anchor="middle">Lake <tspan x="{lake_label_x:.1f}" dy="1.15em">Michigan</tspan></text>',
+	]
+	for town, (offset_x, offset_y) in CITY_LABEL_OFFSETS.items():
+		if town not in municipalities:
 			continue
 		latitude, longitude = municipalities[town]
 		x, y = _point(longitude, latitude, projection)
-		phone_class = " library-map__town-label--phone" if town in PHONE_TOWN_LABELS else ""
 		parts.append(
-			f'<text class="library-map__town-label{phone_class}" x="{x + offset_x:.1f}" '
-			f'y="{y + offset_y:.1f}">{escape(town)}</text>'
+			f'<text class="library-map__town-label" x="{x + offset_x:.1f}" '
+			f'y="{y + offset_y:.1f}" text-anchor="middle">{escape(town)}</text>'
 		)
 	return "".join(parts)
 
@@ -827,8 +871,18 @@ def _directory_html(towns: dict[str, dict[str, list[Show]]], locations: dict[str
 			entries.append(_library_card(town, show_list, locations.get(show_list[0].venue_id), town_anchor, today))
 			# A shared pin starts at that town's first card in reading order.
 			town_anchor = ""
-	directory = f'<div class="library-directory">{"".join(entries)}</div>'
-	return directory
+	carousel = (
+		'<section class="library-carousel" hidden aria-label="Browse library cards" aria-roledescription="carousel">'
+		'<div class="library-carousel__scene"><div class="library-carousel__ring" aria-hidden="true"></div>'
+		'<a class="library-carousel__open"></a></div>'
+		'<div class="library-carousel__controls"><button type="button" data-step="-1">Previous</button>'
+		'<output aria-live="polite" aria-atomic="true"></output><button type="button" data-step="1">Next</button>'
+		'<a href="#library-cards">All library cards</a></div></section>'
+	)
+	return (
+		f'{carousel}<div class="library-directory" id="library-cards" tabindex="-1">{"".join(entries)}</div>'
+		'<script src="../../assets/library_carousel.js" defer></script>'
+	)
 
 
 def _library_card(town: str, shows: list[Show], location: dict | None, town_anchor: str, today: date) -> str:

@@ -57,24 +57,23 @@ the table also shows how many builders exhibited and details about the track and
 
 ## Library show map
 
-Select a town or library pin to open its entry in the Library show directory. The map runs
-from the Wisconsin line to southern Kendall County and Joliet. Color marks districts with a recorded
-library show, and gray land shows gaps in the archive. Interstate and Illinois Route 53
-shields help visitors get their bearings.
+Hover over or focus a pin to read the library name. Select it to open the Library show directory.
+The map runs from the Wisconsin line to southern Kendall County and Joliet. Strong colors mark
+districts with a recorded library show. Paler shades show the surrounding regions.
 [Open the library map](https://vosslab.github.io/nilbc-web/shows/library-map/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Chicagoland library show map with smoothed host districts in color, gray land between them, and the coverage legend beside the map.](screenshots/nilbc_library_map.webp)
+![Chicagoland library show map with stronger colors for host districts and paler shades across surrounding regions.](screenshots/nilbc_library_map.webp)
 <!-- screenshots:end -->
 
 ## Library show directory
 
-Open a stamped show date to see the event. Each manila card gives the library address and a
+Turn the carousel and select a card to jump to its branch. Open a stamped show date to see the event. Each manila card gives the library address and a
 directions link. Cards with more than four show dates have an **Earlier dates** section.
 [Open the library show directory](https://vosslab.github.io/nilbc-web/shows/library-directory/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Manila library catalog cards with library names, address and directions, stamped show dates, and round punches.](screenshots/nilbc_library_directory.webp)
+![A rotating row of punched library cards in a wooden drawer above the complete directory.](screenshots/nilbc_library_directory.webp)
 <!-- screenshots:end -->
 
 ## Press coverage
@@ -139,7 +138,7 @@ In a second terminal, use the installed Playwright Chromium and `cwebp` to recap
   capture nilbc_build_themes_phone builds/trains/ '.build-theme-ribbon' 390,844
   capture nilbc_past_shows shows/past-shows/ '.show-archive tbody tr'
   capture nilbc_library_map shows/library-map/ '.library-map__graphic svg' 1440,1080
-  capture nilbc_library_directory shows/library-directory/ '.library-directory__shows time'
+  capture nilbc_library_directory shows/library-directory/ '.library-carousel:not([hidden])'
   capture nilbc_press_coverage news/ '.press-card__links'
   capture nilbc_show_detail shows/2025-09-barrington/ 'img[src$="layout.svg"]' 1488,930
   capture nilbc_booking book-us/ '#room-and-loading-requirements'

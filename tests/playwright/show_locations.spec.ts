@@ -177,16 +177,28 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await page.goto("/shows/library-map/");
   const marker = page.locator('.library-map__marker[href*="#library-venue-"]').first();
   const branchUrl = new URL((await marker.getAttribute("href"))!, page.url());
-  await expect(page.getByRole("list", { name: "Map key" })).toContainText(
-    "Land with no recorded library show",
-  );
+  await expect(page.locator(".library-map__legend-note")).toContainText("Pale color");
   const routeShields = await page.locator(".library-map__road-shield > title").allTextContents();
   expect(routeShields).toEqual(expect.arrayContaining(["I-290", "I-355", "IL-53"]));
   await expect(page.locator(".library-map__district--host").first()).toBeVisible();
   await expect(page.getByRole("list", { name: "Past show regions" })).toContainText(
     "Northwest Suburbs",
   );
+  const tooltip = page.locator(".library-map__tooltip");
+  const libraryName = (await marker.getAttribute("aria-label"))!;
+  await marker.hover();
+  await expect(tooltip).toHaveText(libraryName);
+  await expect(tooltip).toBeVisible();
+  await tooltip.hover();
+  await expect(tooltip).toBeVisible();
+  await page.mouse.move(0, 0);
+  await expect(tooltip).toBeHidden();
+
   await marker.focus();
+  await expect(tooltip).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(tooltip).toBeHidden();
+  await expect(marker).toBeFocused();
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(branchUrl.href);
 

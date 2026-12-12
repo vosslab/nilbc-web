@@ -802,11 +802,15 @@ Pins link to town or branch entries in the separate Library show directory. The 
 is a simplified rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
 which requires attribution and disclosure of the derived change. The Nov. 28, 2026 snapshot
 keeps shapes intersecting the original map frame, simplified at 0.001 degrees in WGS84.
-The coverage map draws recorded host districts over a gray land tint. It grows and shrinks
-each host shape in SVG viewBox units to close narrow gaps, fills small enclosed pockets,
-and simplifies the remaining outlines. On refresh, keep the ring winding and reviewed
-`venues` joins. The map crops to the Wisconsin line, McHenry County on the west, Cook County
-on the east, and just below Joliet and southern Kendall County.
+The coverage map draws recorded host districts over paler regional fills. McHenry, Kane, and
+Kendall follow the county outlines. The suburban regions approximate the territories nearest
+the archive's venue points. The map uses the city outline for Chicago.
+
+The renderer grows and shrinks each host shape in SVG viewBox units to close narrow gaps, fills
+small enclosed pockets, and simplifies the remaining outlines. On refresh, keep the ring winding
+and reviewed `venues` joins. The Johnsburg Public Library District was added from the same source
+for the expanded northern frame. The map crops to the Wisconsin line, McHenry County on the west,
+Cook County on the east, and just below Joliet and southern Kendall County.
 [Boundary source layer](https://services.arcgis.com/R0IGaIgf2sox9aCY/ArcGIS/rest/services/IL_Boundary_Layers/FeatureServer/11)
 [Joliet city boundary source](https://services2.arcgis.com/RMSabPClYIvVQ6Si/arcgis/rest/services/PlanningPublic/FeatureServer)
 

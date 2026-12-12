@@ -2,6 +2,8 @@
 
 ### Behavior or Interface Changes
 
+- Add a hand-turned 3D card catalog above the complete library show directory. Each preview
+  opens its branch record with directions and show dates.
 - Feature ten visitor destinations on the homepage in four groups, with a separate FAQ link.
 - Add contextual routes to the library directory, Brick table, press coverage, and other
   featured pages from public content.
@@ -11,6 +13,10 @@
   show and smooth host district gaps and outlines.
 - Size road shields, place labels, and library dots for the tighter crop.
 - Show Illinois Route 53 only along its freeway segment from I-90 to Lake Cook Road.
+- Tint the areas around recorded districts with paler versions of their archive region colors
+  and add the Johnsburg district from the boundary source.
+- Give library pins a styled name label on hover or keyboard focus. Place major city labels
+  clear of the pins and road shields, and stack Lake Michigan on two lines.
 
 ### Fixes and Maintenance
 
