@@ -4,6 +4,7 @@ import re
 from types import SimpleNamespace
 
 import pytest
+from shapely import Point
 
 from site_hooks import library_map, shows
 
@@ -73,10 +74,38 @@ def test_library_map_draws_roads_without_shield_positions(monkeypatch: pytest.Mo
 		},
 	}
 
-	svg = library_map._context_svg(context, library_map._projection(library_map.LIBRARY_MAP_BOUNDS))
+	svg = library_map._context_svg(context, library_map._projection())
 
 	assert svg.count("<title>I-290</title>") == 1
 	assert svg.count("<title>I-94</title>") == 2
+
+
+def test_library_map_closes_narrow_gaps_and_keeps_large_uncovered_pockets() -> None:
+	projection = library_map._projection((0, 100, 0, 100))
+
+	def rectangle(west: float, east: float, south: float, north: float) -> list[list[float]]:
+		return [[west, south], [west, north], [east, north], [east, south], [west, south]]
+
+	rings = [
+		rectangle(0, 30, 0, 30),
+		rectangle(30.5, 45, 0, 30),
+		list(reversed(rectangle(4, 5, 4, 5))),
+		list(reversed(rectangle(10, 24, 9, 23))),
+	]
+
+	shape, = library_map._generalized_district(rings, projection)
+
+	assert shape.covers(Point(library_map._point(30.25, 15, projection)))
+	assert shape.covers(Point(library_map._point(4.5, 4.5, projection)))
+	assert not shape.covers(Point(library_map._point(16, 16, projection)))
+
+
+def test_library_map_only_draws_route_53_between_i90_and_lake_cook_road() -> None:
+	roads = library_map._load_context()["roads"]
+	line, = roads["IL-53"]
+	assert line[-1] == roads["I-290"][0][0]
+	assert line[0] == [-88.02901, 42.15373]
+	assert all(line[-1][1] <= latitude <= line[0][1] for _, latitude in line)
 
 
 def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: object) -> None:

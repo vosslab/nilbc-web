@@ -6,6 +6,11 @@
 - Add contextual routes to the library directory, Brick table, press coverage, and other
   featured pages from public content.
 - Lay out the Builds overview as a responsive photo grid and feature seasonal displays.
+- Crop the library show map from the Wisconsin line to southern Kendall County and Joliet,
+  with McHenry and Cook counties at the west and east edges. Tint land without a recorded
+  show and smooth host district gaps and outlines.
+- Size road shields, place labels, and library dots for the tighter crop.
+- Show Illinois Route 53 only along its freeway segment from I-90 to Lake Cook Road.
 
 ### Fixes and Maintenance
 

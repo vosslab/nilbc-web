@@ -178,7 +178,7 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   const marker = page.locator('.library-map__marker[href*="#library-venue-"]').first();
   const branchUrl = new URL((await marker.getAttribute("href"))!, page.url());
   await expect(page.getByRole("list", { name: "Map key" })).toContainText(
-    "Library district with no recorded show",
+    "Land with no recorded library show",
   );
   const routeShields = await page.locator(".library-map__road-shield > title").allTextContents();
   expect(routeShields).toEqual(expect.arrayContaining(["I-290", "I-355", "IL-53"]));

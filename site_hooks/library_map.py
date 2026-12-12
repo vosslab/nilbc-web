@@ -44,11 +44,13 @@ MAP_WIDTH = 680
 MAP_HEIGHT = 590
 MAP_PADDING = 28
 MAP_BOUNDS = (-88.63, -87.18, 41.43, 42.35)
+# Leave a narrow margin below Joliet's southern city limit (41.43016).
+LIBRARY_MAP_SOUTH_EDGE = 41.42
 # These thresholds are in SVG viewBox units and square viewBox units.
-DISTRICT_CLOSING_RADIUS = 2
+DISTRICT_CLOSING_RADIUS = 2.4
 DISTRICT_SIMPLIFY_TOLERANCE = .8
 DISTRICT_MIN_RING_AREA = 1.5
-DISTRICT_MAX_FILLED_HOLE_AREA = 125
+DISTRICT_MAX_FILLED_HOLE_AREA = 180
 MIDWEST_MAP_BOUNDS = (-104.15, -80.45, 35.9, 49.5)
 GENEVA_CURRENT_LIBRARY = "geneva_public_library_seventh_street"
 GENEVA_FORMER_LIBRARY = "geneva_public_library"
@@ -69,8 +71,8 @@ FEATURED_TOWN_LABELS = {
 PHONE_TOWN_LABELS = {"Barrington", "Elgin", "Joliet"}
 ROAD_LABEL_LOCATIONS = {
 	"I-55": (-88.163, 41.600), "I-88": (-88.495, 41.843), "I-90": (-88.546, 42.154),
-	"I-94": (-87.724, 41.948), "I-294": (-87.810, 41.730),
-	"I-290": (-87.85985, 41.87047), "I-355": (-88.01398, 41.64781), "IL-53": (-88.0039, 42.122),
+	"I-94": (-87.724, 41.948), "I-294": (-87.83104, 41.74199),
+	"I-290": (-87.85985, 41.87047), "I-355": (-88.01398, 41.64781), "IL-53": (-88.02901, 42.1615),
 }
 # Archive region names determine the fills. Colors are paired for paper and slate.
 REGION_COLORS = {
@@ -489,9 +491,10 @@ def _library_towns(
 
 
 def _library_map_bounds(counties: list[dict]) -> tuple[float, float, float, float]:
-	"""Frame the map by McHenry, Cook, Will, and the Wisconsin line."""
+	"""Frame the map by McHenry, Cook, southern Joliet, and the Wisconsin line."""
 	bounds = {county["name"]: _geographic_bounds(county["polygons"]) for county in counties}
-	return bounds["McHenry"][0], bounds["Cook"][1], bounds["Will"][2], max(bounds["McHenry"][3], bounds["Lake"][3])
+	north = max(bounds["McHenry"][3], bounds["Lake"][3])
+	return bounds["McHenry"][0], bounds["Cook"][1], LIBRARY_MAP_SOUTH_EDGE, north
 
 
 def _projection(bounds: tuple[float, ...] = MAP_BOUNDS) -> dict[str, float]:
@@ -660,7 +663,7 @@ def _context_svg(context: dict, projection: dict[str, float]) -> str:
 			label_class += " library-map__road-label--state"
 		_, number = name.split("-", 1)
 		shields.append(
-			f'<g class="library-map__road-shield" transform="translate({x:.1f} {y:.1f}) scale(.82)">'
+			f'<g class="library-map__road-shield" transform="translate({x:.1f} {y:.1f}) scale(.58)">'
 			f'<title>{escape(name)}</title><use href="#library-map-{shield}" />'
 			f'<text class="{label_class}" y="8" text-anchor="middle">{escape(number)}</text></g>'
 		)
@@ -739,7 +742,7 @@ def _marker_link(x: float, y: float, anchor: str, label: str, *, radius: float, 
 		f'<a class="{class_name}" href="../library-directory/#{anchor}" aria-label="{label_html}">'
 		f"<title>{label_html}</title>"
 		f'<circle class="library-map__marker-hit" cx="{x:.1f}" cy="{y:.1f}" r="{radius:.1f}" />'
-		f'<circle class="library-map__marker-pin" cx="{x:.1f}" cy="{y:.1f}" r="7" />'
+		f'<circle class="library-map__marker-pin" cx="{x:.1f}" cy="{y:.1f}" r="5" />'
 		"</a>"
 	)
 
@@ -762,7 +765,7 @@ def _orientation_labels_svg(
 	lake_label_x, lake_label_y = _point(-87.665, 42.405, projection)
 	parts.append(
 		f'<text class="library-map__lake-label" x="{lake_label_x:.1f}" y="{lake_label_y:.1f}" '
-		f'text-anchor="middle">Lake <tspan x="{lake_label_x:.1f}" dy="1.12em">Michigan</tspan></text>'
+		'text-anchor="middle">Lake Michigan</text>'
 	)
 	for town, (offset_x, offset_y) in FEATURED_TOWN_LABELS.items():
 		if town not in towns:

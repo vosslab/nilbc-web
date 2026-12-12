@@ -57,13 +57,14 @@ the table also shows how many builders exhibited and details about the track and
 
 ## Library show map
 
-Select a town or library pin to open its entry in the Library show directory. Colored districts
-have a show in the archive. Gray districts show gaps in recorded coverage. The interstate and
-Illinois Route 53 markers help visitors get their bearings.
+Select a town or library pin to open its entry in the Library show directory. The map runs
+from the Wisconsin line to southern Kendall County and Joliet. Color marks districts with a recorded
+library show, and gray land shows gaps in the archive. Interstate and Illinois Route 53
+shields help visitors get their bearings.
 [Open the library map](https://vosslab.github.io/nilbc-web/shows/library-map/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Library show map with colored host districts, gray districts without a recorded show, route shields, and ripples on Lake Michigan.](screenshots/nilbc_library_map.webp)
+![Chicagoland library show map with smoothed host districts in color, gray land between them, and the coverage legend beside the map.](screenshots/nilbc_library_map.webp)
 <!-- screenshots:end -->
 
 ## Library show directory

@@ -802,9 +802,13 @@ Pins link to town or branch entries in the separate Library show directory. The 
 is a simplified rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
 which requires attribution and disclosure of the derived change. The Nov. 28, 2026 snapshot
 keeps shapes intersecting the original map frame, simplified at 0.001 degrees in WGS84.
-The coverage map simplifies those shapes again in SVG viewBox units and skips tiny rings at
-display scale. On refresh, keep interior rings and preserve the reviewed `venues` joins.
+The coverage map draws recorded host districts over a gray land tint. It grows and shrinks
+each host shape in SVG viewBox units to close narrow gaps, fills small enclosed pockets,
+and simplifies the remaining outlines. On refresh, keep the ring winding and reviewed
+`venues` joins. The map crops to the Wisconsin line, McHenry County on the west, Cook County
+on the east, and just below Joliet and southern Kendall County.
 [Boundary source layer](https://services.arcgis.com/R0IGaIgf2sox9aCY/ArcGIS/rest/services/IL_Boundary_Layers/FeatureServer/11)
+[Joliet city boundary source](https://services2.arcgis.com/RMSabPClYIvVQ6Si/arcgis/rest/services/PlanningPublic/FeatureServer)
 
 The directory uses the same library show records as the map. Each card shows up to four recent
 dates. Earlier dates open in a native disclosure. Geneva's shared pin opens
@@ -831,10 +835,10 @@ Natural Earth 1:10 million lakes layer. [Census incorporated places](https://tig
 [Natural Earth lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/) &middot;
 [Census interstates](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/0)
 
-I-290 and I-355 use simplified Census interstate geometry. Illinois Route 53 uses simplified
-CMAP major-road geometry derived from IDOT's Illinois Roadway Information System. The stretch
-shared with I-290 uses the interstate line on the map.
+I-290 and I-355 use simplified Census interstate geometry. The map uses simplified CMAP
+geometry for the Illinois Route 53 freeway from I-90 near Schaumburg to Lake Cook Road.
 [CMAP major roads](https://services5.arcgis.com/LcMXE3TFhi1BSaCY/arcgis/rest/services/IRIS_Major_Roads/FeatureServer)
+[IDOT Route 53 location map](https://apps.dot.illinois.gov/eplan/DESENV/042426/013-62Y34/PLANS/PL-62Y34-013.pdf#page=10)
 
 ## Preview and check changes
 
