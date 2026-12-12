@@ -1,0 +1,375 @@
+/* One em on a brick is the distance between two stud centers.
+   The back edge projects .6 units right and .72 up from the front. */
+.brick-table .brick {
+  display: block;
+  position: absolute;
+  width: 4em;
+  height: 1.2em;
+  border-radius: .065em .025em .04em .055em;
+  background:
+    linear-gradient(100deg, #fff1, transparent 42%, #002e171c),
+    linear-gradient(#0b9753, #008342);
+  box-shadow:
+    inset .035em .04em .045em #95ffc44d,
+    inset -.03em -.025em .03em #00231559;
+}
+
+.brick-table .brick::before,
+.brick-table .brick::after {
+  position: absolute;
+  content: "";
+  border-radius: .04em;
+}
+
+.brick-table .brick::before {
+  bottom: calc(100% - .025em);
+  left: 0;
+  width: 100%;
+  height: .72em;
+  transform-origin: bottom left;
+  transform: skewX(-39.806deg);
+  background: linear-gradient(110deg, #4de48e, #21bf69 55%, #0aa857);
+  box-shadow: inset 0 .035em .04em #acffcf99;
+}
+
+.brick-table .brick::after {
+  left: calc(100% - .025em);
+  top: 0;
+  width: .6em;
+  height: 100%;
+  transform-origin: top left;
+  transform: skewY(-50.194deg);
+  background: linear-gradient(100deg, #006737, #004e2b);
+  box-shadow: inset 0 .035em #58d59f70, inset 0 -.045em #00231588;
+}
+
+.brick-table .studs {
+  position: absolute;
+  display: grid;
+  grid-template-columns: repeat(4, 1em);
+  grid-template-rows: repeat(2, .36em);
+  justify-items: center;
+  bottom: calc(100% + .13em);
+  left: .15em;
+}
+
+.brick-table .studs i {
+  position: relative;
+  width: .61em;
+  height: .37em;
+  background: linear-gradient(90deg, #09ab55, #22c377 20%, #00773d 76%, #006b34);
+  border-radius: 50% / .12em;
+  box-shadow: .035em .035em .045em #003a2177;
+}
+
+.brick-table .studs i:nth-child(-n+4) { left: .3em; }
+.brick-table .studs i::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: .23em;
+  border-radius: 50%;
+  background: linear-gradient(150deg, #7df2a6, #2eca74 65%);
+  box-shadow: inset .02em .03em .035em #d3ffce99;
+}
+
+/* The play table is independent of the site's light and dark palettes. */
+.brick-table {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .8rem;
+  max-width: 36rem;
+  margin-inline: auto;
+  color: var(--nilbc-ink);
+}
+
+.md-typeset .brick-intro h1 {
+  margin: 0;
+  color: var(--nilbc-ink);
+  font-size: clamp(1.4rem, 1rem + 2vw, 2.2rem);
+  font-weight: 750;
+  letter-spacing: -.035em;
+}
+.md-typeset .brick-intro p { margin: .55rem 0 0; }
+.md-typeset .brick-intro .matchstick-note { margin: .6rem 0; }
+.md-typeset .brick-intro .matchstick-note p { margin: 0; }
+.brick-keys { color: var(--nilbc-muted); font-size: .7rem; }
+@media (pointer: coarse) { .brick-keys { display: none; } }
+
+@media (min-width: 46rem) {
+  .brick-table {
+    grid-template-columns: clamp(10.5rem, 20vw, 16rem) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    column-gap: clamp(.8rem, 2.8vw, 2rem);
+    max-width: 61rem;
+    margin-block: 1rem;
+  }
+  .brick-table .bench { grid-column: 2; grid-row: 1 / 3; align-self: start; }
+}
+
+.brick-table .bench,
+.brick-table .supply {
+  container-type: inline-size;
+  position: relative;
+  background: #182b37;
+  border-radius: .8rem;
+  color: #fff;
+  box-shadow: 0 .3rem .75rem #00142d21;
+}
+
+/* Loose bricks come off the top of the pile first. */
+.brick-table .supply {
+  align-self: start;
+  overflow: hidden;
+  background: radial-gradient(ellipse at top, #415664, #22333d 80%);
+  box-shadow: inset 0 .15rem .55rem #00111e88, inset 0 0 0 .2rem #162a36;
+}
+.brick-table .remaining {
+  position: absolute;
+  top: .5rem;
+  left: .65rem;
+  font-weight: 700;
+  font-size: .75rem;
+}
+.brick-table .pile { position: relative; height: 45cqi; }
+.brick-table.can-drag .pile,
+.brick-table.can-drag .landing .brick {
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.brick-table.can-drag .landing .brick { pointer-events: auto; }
+.brick-table:has(> .held) { cursor: grabbing; }
+.brick-table > .held {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 200;
+  pointer-events: none;
+  filter: drop-shadow(0 .22em .16em #00152f66);
+}
+.brick-table .loose {
+  position: absolute;
+  font-size: 5.2cqi;
+  filter: drop-shadow(.05em .16em .14em #00100fc9);
+}
+.brick-table .loose:nth-child(12n + 1)  { left: 30%; top: 52%; rotate: -18deg; z-index: 4; }
+.brick-table .loose:nth-child(12n + 2)  { left: 62%; top: 58%; rotate: 10deg; z-index: 4; }
+.brick-table .loose:nth-child(12n + 3)  { left: 49%; top: 32%; rotate: 25deg; z-index: 3; }
+.brick-table .loose:nth-child(12n + 4)  { left: 7%; top: 54%; rotate: 17deg; z-index: 3; }
+.brick-table .loose:nth-child(12n + 5)  { left: 74%; top: 42%; rotate: -30deg; z-index: 2; }
+.brick-table .loose:nth-child(12n + 6)  { left: 40%; top: 75%; rotate: -12deg; z-index: 2; }
+.brick-table .loose:nth-child(12n + 7)  { left: 18%; top: 68%; rotate: 14deg; z-index: 2; }
+.brick-table .loose:nth-child(12n + 8)  { left: 30%; top: 36%; rotate: 7deg; }
+.brick-table .loose:nth-child(12n + 9)  { left: 79%; top: 72%; rotate: -27deg; }
+.brick-table .loose:nth-child(12n + 10) { left: 62%; top: 21%; rotate: -4deg; }
+.brick-table .loose:nth-child(12n + 11) { left: 56%; top: 74%; rotate: -35deg; }
+.brick-table .loose:nth-child(12n + 12) { left: 9%; top: 78%; rotate: -25deg; }
+.brick-table .loose:nth-child(n + 13) { translate: -.7em -.3em; z-index: auto; }
+
+@media (width < 46rem) {
+  .brick-table .pile { height: max(2.4rem, 12cqi); margin-left: 5rem; }
+  .brick-table .loose { font-size: 3.1cqi; }
+  .brick-table .remaining { top: 50%; translate: 0 -50%; font-size: .68rem; }
+  .brick-table { gap: .45rem; }
+  .md-typeset .brick-intro .matchstick-note { margin: .35rem 0; }
+}
+
+/* Bricks stack above the table. The controls sit below its front edge. */
+.brick-table .bench {
+  --board-studs: calc(var(--positions) + 3);
+  --stud: min(100cqi / (var(--board-studs) + 1.6), 34px);
+  display: grid;
+  grid-template-areas:
+    "table table table"
+    "aim aim aim"
+    "place undo reset";
+  grid-template-columns: 1.35fr .85fr 1fr;
+  grid-template-rows: auto auto auto;
+  isolation: isolate;
+  padding: .45rem;
+  gap: .45rem;
+}
+.brick-table .tabletop,
+.brick-table .landing {
+  grid-area: table;
+  position: relative;
+  pointer-events: none;
+  font-size: var(--stud);
+}
+.brick-table .tabletop {
+  min-height: max(17.6em, 15.5rem);
+  overflow: hidden;
+  border-radius: .5rem .5rem .15rem .15rem;
+  background:
+    radial-gradient(ellipse at 50% 90%, #485758, transparent 75%),
+    #293537;
+}
+.brick-table .tabletop::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 2.7em;
+  clip-path: polygon(5% 0, 95% 0, 100% 74%, 100% 100%, 0 100%, 0 74%);
+  background: linear-gradient(#809191, #5c7071 73%, #4a5c60 74%, #2b393c);
+}
+.brick-table .tabletop::after {
+  content: "";
+  position: absolute;
+  width: calc(var(--board-studs) * 1em);
+  left: calc(50% - (var(--board-studs) / 2 + .3) * 1em);
+  bottom: .8em;
+  height: .72em;
+  background: radial-gradient(ellipse .31em .14em, #9da9a8, #788a89 82%, #526466 94%, transparent)
+    0 0 / 1em .36em;
+  transform: skewX(-39.806deg);
+}
+
+/* Store each computed height as a number where available. This keeps
+   long stacks from repeatedly expanding the same max() expression. */
+@property --brick-height {
+  syntax: "<integer>";
+  inherits: true;
+  initial-value: 0;
+}
+.brick-turn,
+.brick-turn > .surface { display: contents; }
+.brick-turn { --brick-height: calc(var(--level) + 1); }
+.brick-turn > .landing {
+  --brick-x: calc(50% + (var(--offset) - var(--board-studs) / 2 - .3) * 1em);
+  --brick-bottom: calc(.8em + var(--level) * 1.2em);
+  z-index: calc((var(--positions) * var(--level)) + var(--offset));
+}
+.brick-turn:has(> .placement input:checked) > .landing {
+  min-height: calc((1.2 * var(--brick-height) + 2.6) * 1em);
+}
+.brick-turn > .landing .brick {
+  bottom: var(--brick-bottom);
+  left: var(--brick-x);
+  z-index: 1;
+}
+/* Only the stud columns touching the table or another brick cast contact shadows. */
+.brick-turn > .landing .contact-shadow {
+  position: absolute;
+  bottom: calc(var(--brick-bottom) - .035em);
+  left: calc(var(--brick-x) + var(--stud-offset) * 1em);
+  width: 1em;
+  height: .72em;
+  background: #0c1e19;
+  filter: blur(.045em);
+  transform-origin: bottom left;
+  transform: skewX(-39.806deg);
+  opacity: calc(.5 * clamp(0, 1 + var(--contact) - var(--level), 1));
+}
+.brick-turn[data-lifted] > .landing { display: none; }
+.brick-turn:not(:has(> .placement input:checked)) > .landing { visibility: hidden; }
+
+/* Committing a turn locks its radio group and reveals the next turn.
+   Keep the checkbox in place in the tab order as the undo control. */
+.brick-turn:not(:has(> .placement input:checked)) > :is(.surface, .built),
+.brick-turn:has(> .placement input:checked) > .aim,
+.brick-turn:has(> .surface > .brick-turn > .placement input:checked) > .placement,
+.placement input:checked ~ .place,
+.placement input:not(:checked) ~ .undo { display: none; }
+.brick-table .aim {
+  grid-area: aim;
+  display: grid;
+  grid-template-columns: repeat(var(--positions), minmax(0, 1fr));
+  margin: 0;
+  border: 0;
+  padding: 0 calc(50% - var(--positions) * var(--stud) / 2);
+  min-width: 0;
+}
+@container (width < 26rem) {
+  .brick-table .aim {
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+    padding: 0;
+  }
+}
+.brick-table .aim legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.brick-table .placement { grid-area: place; }
+.brick-table .placement:has(:checked),
+.brick-table button:disabled { grid-area: undo; }
+.brick-table button:disabled { opacity: .55; cursor: default; }
+.brick-table:has(#place-1:checked) button:disabled { display: none; }
+.brick-table button[type="reset"] { grid-area: reset; }
+.brick-table .built {
+  grid-area: aim;
+  align-content: center;
+  min-height: 44px;
+  color: #ffe299;
+  text-align: center;
+  margin: 0;
+  font-weight: 700;
+}
+.brick-table label { position: relative; display: grid; }
+.brick-table label input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.brick-table label > span,
+.brick-table button {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  background: #304958;
+  border: 1px solid #75919e;
+  border-radius: .4rem;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+}
+.brick-table .aim label { place-items: center; min-height: 44px; }
+.brick-table .aim span {
+  margin: 0 auto;
+  width: min(92%, 2.2rem);
+  min-height: 0;
+  font-size: clamp(.65rem, var(--stud), .8rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.brick-table .placement span,
+.brick-table button { padding: .25rem .15rem; font-size: .75rem; }
+.brick-table .place {
+  background: #ffdb6a;
+  border-color: #ffe9a6;
+  color: #192d3a;
+  box-shadow: inset 0 -.14rem #cf922e;
+}
+.brick-table button { background: transparent; color: #fff; }
+.brick-table .aim input:checked + span {
+  background: #ffdb6a;
+  color: #122b3b;
+  border-color: #ffdb6a;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.brick-table label:hover span,
+.brick-table button:enabled:hover { border-color: white; }
+.brick-table label:has(:focus-visible) span,
+.brick-table button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+.brick-table .brick-fallback { display: none; }
+@supports not (selector(:has(*)) and (width: 1cqi)) {
+  .brick-table :is(.bench, .supply) { display: none; }
+  .brick-table .brick-fallback { display: block; }
+}
+@media (forced-colors: active) {
+  .brick-table .landing .brick { border: 2px solid CanvasText; background: Canvas; }
+  .brick-table .aim input:checked + span { border: 3px solid Highlight; }
+}

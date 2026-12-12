@@ -1,0 +1,21 @@
+---
+title: Brick table
+description: Build a tower, a staircase or a wobbly wall with twenty green bricks at the Northern Illinois Brick Club's play table.
+template: brick_table.html
+---
+
+# 2&times;4 brick table
+
+<aside class="matchstick-note" markdown="1">
+
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+
+**Matchstick**
+How high can you stack them? Save a spot at the top for my tail!
+
+</aside>
+
+<span class="drag-hint" hidden>Drag bricks from the pile or move bricks you've stacked.</span>
+You can also pick a number and choose **Place brick**.
+
+<p class="brick-keys">Use Tab (Option+Tab in Safari) to move between controls, arrow keys to aim and Space to place or undo.</p>

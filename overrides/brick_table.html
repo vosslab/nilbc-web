@@ -1,0 +1,107 @@
+{% extends "main.html" %}
+{% set supply = 20 %}
+{% set positions = 21 %}
+
+{% block extrahead %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'assets/brick_table.css' | url }}">
+  <script type="module" src="{{ 'assets/brick_table.js' | url }}"></script>
+  <style>
+    .brick-table .bench {
+      --positions: {{ positions }};
+      {% for column in range(1, positions + 4) %}
+        --h{{ column }}: 0;
+      {% endfor %}
+    }
+    .brick-table.can-drag:has(#place-{{ supply }}:checked) .pile { pointer-events: none; }
+    {% for n in range(1, supply + 1) %}
+      .brick-table:has(#place-{{ n }}:checked) .loose:nth-child({{ n }}),
+      .brick-table:has(#place-{{ n }}:checked) .remaining span:nth-child({{ n }}),
+      .brick-table:not(:has(#place-{{ n }}:checked)) .remaining span:nth-child({{ n + 1 }}) {
+        display: none;
+      }
+    {% endfor %}
+    /* Each position spans four stud columns. Read their heights on the turn,
+       then pass the new heights to the next turn. A lifted brick adds no height. */
+    {% for pos in range(1, positions + 1) %}
+      .brick-turn:has(> .aim input[value="{{ pos }}"]:checked) {
+        --offset: {{ pos - 1 }};
+        {% for stud in range(4) %}
+          --support-{{ stud }}: var(--h{{ pos + stud }});
+        {% endfor %}
+        --level: max(var(--support-0), var(--support-1), var(--support-2), var(--support-3));
+      }
+      .brick-turn:not([data-lifted]):has(> .aim input[value="{{ pos }}"]:checked) > .surface {
+        {% for stud in range(4) %}
+          --h{{ pos + stud }}: var(--brick-height);
+        {% endfor %}
+      }
+    {% endfor %}
+    {% for stud in range(4) %}
+      .contact-shadow:nth-child({{ stud + 1 }}) {
+        --contact: var(--support-{{ stud }});
+        --stud-offset: {{ stud }};
+      }
+    {% endfor %}
+  </style>
+{% endblock %}
+
+{% macro brick() %}
+  <span class="brick" aria-hidden="true">
+    <span class="studs">{% for stud in range(8) %}<i></i>{% endfor %}</span>
+  </span>
+{% endmacro %}
+
+{# Each turn inherits the surface left by its parent. Its checkbox becomes
+   Undo when checked. Only the most recent placement can be undone. #}
+{% macro turn(n) %}
+  <div class="brick-turn">
+    <fieldset class="aim">
+      <legend>Position for brick {{ n }} of {{ supply }}</legend>
+      {% for pos in range(1, positions + 1) %}
+        <label for="aim-{{ n }}-{{ pos }}">
+          <input type="radio" id="aim-{{ n }}-{{ pos }}" name="aim-{{ n }}"
+                 value="{{ pos }}"{% if pos == (positions + 1) // 2 %} checked{% endif %}>
+          <span>{{ pos }}</span>
+        </label>
+      {% endfor %}
+    </fieldset>
+    <label class="placement" for="place-{{ n }}">
+      <input type="checkbox" id="place-{{ n }}">
+      <span class="place">Place brick</span>
+      <span class="undo">Undo</span>
+    </label>
+    <div class="landing" aria-hidden="true">
+      {% for stud in range(4) %}<span class="contact-shadow"></span>{% endfor %}
+      {{ brick() }}
+    </div>
+    {% if n < supply %}
+      <div class="surface">{{ turn(n + 1) }}</div>
+    {% else %}
+      <p class="built">All {{ supply }} bricks placed!</p>
+    {% endif %}
+  </div>
+{% endmacro %}
+
+{% block content %}
+  <form class="brick-table" aria-label="Brick table" autocomplete="off">
+    <div class="brick-intro">{{ super() }}</div>
+    <div class="supply">
+      <div class="pile" aria-hidden="true">
+        {% for n in range(supply) %}
+          <span class="loose">{{ brick() }}</span>
+        {% endfor %}
+      </div>
+      <div class="remaining" role="status">
+        Bricks left {% for n in range(supply, -1, -1) %}<span>{{ n }}</span>{% endfor %}
+      </div>
+    </div>
+    <div class="bench">
+      <div class="tabletop" aria-hidden="true"></div>
+      {{ turn(1) }}
+      <button type="button" disabled>Undo</button>
+      <button type="reset">Start over</button>
+    </div>
+    <p class="brick-fallback">To play, use a browser with CSS :has() and container query support.</p>
+  </form>
+{% endblock %}

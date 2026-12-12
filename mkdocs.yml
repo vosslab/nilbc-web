@@ -42,6 +42,7 @@ nav:
       - Show gallery: shows/gallery.md
   - Builds:
       - Worlds we build: builds/index.md
+      - Brick table: builds/brick-table.md
       - Castles: builds/castles.md
       - Holiday builds: builds/holiday.md
       - Builder profiles: builds/builder-profiles/index.md

@@ -2,6 +2,9 @@
 
 ### Additions and New Features
 
+- Add an experimental brick table under Builds. Stack twenty green 2x4 bricks across
+  twenty-one positions with one-stud spacing. Drag placed bricks to move them, and undo a move
+  to restore the build. The numbered placement controls work without JavaScript.
 - Add evidence-backed paths among Builder profiles, glossary terms, collaborative standards,
   visitor guidance, club history, and photographed builds.
 - Add a Holiday builds collection that follows winter scenes and seasonal displays through the
@@ -34,6 +37,8 @@
 
 ### Developer Tests and Notes
 
+- Check drag placement and cancellation, plus stacking, keyboard controls and reset with
+  JavaScript disabled.
 - Check generated relationship metadata, local links, and the rendered site after catalog edits.
 
 ## 2026-12-02
