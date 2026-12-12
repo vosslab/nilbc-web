@@ -22,3 +22,4 @@ With the panel in its slot, measure from the tabletop to the top of the panel. T
 
 Members may use custom panel sizes up to 1/8 inch thick. The member buys and transports any
 custom panels. [Skirting](skirting.md) attaches to the front of the same batten.
+See the [display standards](index.md) for the other pieces of a show layout.

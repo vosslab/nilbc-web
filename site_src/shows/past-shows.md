@@ -5,12 +5,16 @@ title: Past shows
 # Past shows
 
 Find a past library show by town on the [library show map](library-map.md).
+Open a show page to follow its earlier and later appearances, venue history, and related builds.
+The [show gallery](gallery.md) offers another path through the same archive by image.
 Every show listed here includes a club display. We organize Library Shows and Club Shows with a
 host venue. At Conventions and Community Events, we set up our displays at another group's event.
 Member counts come from show records or the people credited on the layout plan.
 All track lengths are approximate. We measure the main tracks on each layout plan, including
 bridges. For shows without a plan, we use estimates from show records when available.
 A dash means the detail is unknown.
+Curious how the shared railway fits together? The [track specifications](../standards/track-specifications.md)
+show the double-straight placement and curve sizes behind those layouts.
 
 <aside class="matchstick-note" markdown="1">
 

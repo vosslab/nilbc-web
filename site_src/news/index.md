@@ -15,6 +15,9 @@ Find newspaper stories, TV segments, and local guides about the club and its sho
 <!-- END GENERATED: social-links -->
 
 Read about the [club's history](../about/index.md) or find the [media contact](../about/index.md#media-inquiries).
+To see the displays behind the coverage, browse [upcoming shows](../shows/index.md), trace a
+specific model through the [show gallery](../shows/gallery.md), or explore the club's
+[trains, cities, castles, and other builds](../builds/index.md).
 
 <figure markdown="1">
 

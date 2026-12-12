@@ -45,9 +45,12 @@ off-season. The club recorded more than 10,800 attendees in
 [2011](../shows/2011-12-cantigny/index.md).
 
 Browse [past shows](../shows/past-shows.md) from the public debut to the present.
+Explore [what members build](../builds/index.md) to see the trains, cities, castles, and other
+scenes that make up those shows.
 
 Our displays are temporary and change to fit each venue. Check the [show schedule](../shows/index.md)
-to see where we'll be next, or read the [FAQ](../faq.md) to learn more about the displays.
+to see where we'll be next, read the [FAQ](../faq.md) to learn more about the displays, or
+[join the club](../join/index.md) to build with us.
 
 ### Photos from the club archive
 
@@ -58,7 +61,7 @@ to see where we'll be next, or read the [FAQ](../faq.md) to learn more about the
 *Brick Days in Nebraska.*
 
 ![Club builders pose with three brick-built guitars.](../assets/images/club/brick_guitar_exhibit.webp){ .editorial-photo width="958" height="701" loading="lazy" }
-*Brick guitars on display.*
+*Brick guitars on display, including [Chris Rozek's white Flying V](../builds/builder-profiles/index.md#chris-rozek).*
 
 ## Media inquiries
 

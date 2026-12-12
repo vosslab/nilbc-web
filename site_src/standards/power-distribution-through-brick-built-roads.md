@@ -64,3 +64,7 @@ studs), grade crossings, curves, and powered street signals.
 
 Jim Pirzyk's [Brickshelf gallery](https://www.brickshelf.com/cgi-bin/gallery.php?f=570120)
 has the original downloads and photos of the project.
+
+For current shared-city guidance, see the [collaborative skyscraper display](skyscrapers.md) and
+browse the [Northbrook street and tower](../shows/2026-10-northbrook/index.md), where city scenes
+meet the railway.

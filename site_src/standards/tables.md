@@ -116,3 +116,6 @@ This is not a complete construction drawing.*
    Use the supplied screws to fasten the bracket to the frame, two on each side of the bracket.
 6. Set the table upright. Use the palm sander to remove splinters and loose plywood layers at the
    edges. Seat all screws flush so LEGO bricks slide over the top and adjacent tables clamp flush.
+
+Fit the [Plexiglas](plexiglas.md) and [skirting](skirting.md) before the table goes into a club
+layout. Return to the [display standards](index.md) for track and shared-build guidance.

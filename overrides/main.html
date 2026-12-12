@@ -14,6 +14,50 @@
 {% endblock %}
 
 {% block content %}
+  {% macro show_discovery(discovery) %}
+    <nav class="show-discovery" aria-label="Explore related shows and builds">
+      <p class="show-discovery__title">Explore related shows and builds</p>
+      {% if discovery.venue %}
+        <section class="show-discovery__group" aria-labelledby="show-discovery-venue">
+          <p id="show-discovery-venue" class="show-discovery__label">At this venue</p>
+          <ul class="show-discovery__links">
+            {% for related_show in discovery.venue %}
+              <li>
+                <a href="{{ related_show.url | url }}">
+                  {{ related_show.name | e }}
+                  <span class="show-discovery__month">({{ related_show.month }})</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endif %}
+      {% if discovery.series %}
+        <section class="show-discovery__group" aria-labelledby="show-discovery-series">
+          <p id="show-discovery-series" class="show-discovery__label">In this series</p>
+          <ul class="show-discovery__links">
+            {% for related_show in discovery.series %}
+              <li>
+                <a href="{{ related_show.url | url }}">
+                  {{ related_show.name | e }}
+                  <span class="show-discovery__month">({{ related_show.month }})</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endif %}
+      <p class="show-discovery__topic">
+        {% if discovery.holiday %}
+          <a href="{{ 'builds/holiday/' | url }}">See holiday builds</a>
+        {% elif discovery.is_library %}
+          <a href="{{ 'shows/library-map/' | url }}">Find other library shows</a>
+        {% else %}
+          <a href="{{ 'builds/' | url }}">See the worlds we build</a>
+        {% endif %}
+      </p>
+    </nav>
+  {% endmacro %}
   {% if page and (page.meta.show_previous or page.meta.show_next) %}
     <nav class="show-sequence" aria-label="Shows by date">
       {% if page.meta.show_previous %}
@@ -32,7 +76,18 @@
       {% endif %}
     </nav>
   {% endif %}
-  {{ super() }}
+  {% set show_content = super() %}
+  {% if page and page.meta.show_discovery and '<div class="show-intro"' in show_content %}
+    {% set show_parts = show_content.split('<div class="show-intro"', 1) %}
+    {{ show_parts[0] }}
+    {{ show_discovery(page.meta.show_discovery) }}
+    <div class="show-intro"{{ show_parts[1] }}
+  {% elif page and page.meta.show_discovery %}
+    {{ show_content }}
+    {{ show_discovery(page.meta.show_discovery) }}
+  {% else %}
+    {{ show_content }}
+  {% endif %}
 {% endblock %}
 
 {% block scripts %}

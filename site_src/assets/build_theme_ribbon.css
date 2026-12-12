@@ -1,0 +1,90 @@
+.build-theme-ribbon {
+  --theme-ribbon-surface: #043e62;
+  --theme-ribbon-ink: #fff;
+  --theme-ribbon-link-ink: #fff;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  margin-block: 1.25rem;
+  overflow: hidden;
+  border-radius: var(--nilbc-radius);
+  background: var(--theme-ribbon-surface);
+  box-shadow: 0 .2rem .65rem color-mix(in srgb, #043e62 28%, transparent);
+}
+
+.md-typeset .build-theme-ribbon > p {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding-inline: 1rem;
+  color: var(--theme-ribbon-ink);
+  font-size: .75rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  background: color-mix(in srgb, #000 17%, transparent);
+}
+
+.md-typeset .build-theme-ribbon > ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .build-theme-ribbon > ul > li {
+  display: flex;
+  margin: 0;
+}
+
+.md-typeset .build-theme-ribbon a {
+  display: flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-inline: .55rem;
+  color: var(--theme-ribbon-link-ink);
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  border-inline-start: 1px solid color-mix(in srgb, #fff 30%, transparent);
+}
+
+.md-typeset .build-theme-ribbon a:is(:hover, :focus-visible) {
+  color: var(--theme-ribbon-link-ink);
+  background: color-mix(in srgb, #fff 16%, transparent);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.md-typeset .build-theme-ribbon a:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 3px solid var(--nilbc-gold);
+  outline-offset: -3px;
+}
+
+[data-md-color-scheme="slate"] .build-theme-ribbon {
+  --theme-ribbon-surface: #142c3b;
+  --theme-ribbon-ink: #e9f1f5;
+  --theme-ribbon-link-ink: #ceebfd;
+  box-shadow: 0 .2rem .65rem color-mix(in srgb, #000 38%, transparent);
+}
+
+@media (width < 40rem) {
+  .build-theme-ribbon { grid-template-columns: 1fr; }
+  .md-typeset .build-theme-ribbon > p {
+    min-block-size: 44px;
+    border-block-end: 1px solid color-mix(in srgb, #fff 30%, transparent);
+  }
+}
+
+@media (forced-colors: active) {
+  .build-theme-ribbon {
+    border: 1px solid CanvasText;
+    background: Canvas;
+    box-shadow: none;
+  }
+  .md-typeset .build-theme-ribbon > p,
+  .md-typeset .build-theme-ribbon a { color: LinkText; background: Canvas; }
+  .md-typeset .build-theme-ribbon a:focus-visible { outline-color: Highlight; }
+}

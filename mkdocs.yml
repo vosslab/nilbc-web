@@ -42,6 +42,8 @@ nav:
       - Show gallery: shows/gallery.md
   - Builds:
       - Worlds we build: builds/index.md
+      - Castles: builds/castles.md
+      - Holiday builds: builds/holiday.md
       - Builder profiles: builds/builder-profiles/index.md
       - AFOL glossary: glossary/index.md
   - Join the club: join/index.md
@@ -80,6 +82,8 @@ markdown_extensions:
 
 extra_css:
   - assets/site.css
+  - assets/build_theme_ribbon.css
+  - assets/show_navigation.css
   - assets/locations.css
 
 extra_javascript:

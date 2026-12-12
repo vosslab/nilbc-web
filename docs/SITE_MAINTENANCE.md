@@ -81,6 +81,12 @@ edition's original name in `name` and in the page's Markdown heading. The site u
 archive label as the rendered heading and shows a distinct edition name below it. In both
 places, use a spaced hyphen before a branch, campus, or place qualifier to give it its own line.
 
+Use `series` only when a show belongs to a documented recurring run whose public navigation
+identity differs from its `archive_name`, such as an annual event that temporarily changed venue
+or title. Otherwise, show discovery uses `archive_name`. Use `holiday_builds: true` only when the
+event has an evidenced seasonal display or build. It offers visitors the Holiday builds route and
+does not follow automatically from a December date.
+
 When linking to a venue from a show page, use the venue's official catalog name as the link text.
 
 ### What every show page needs
@@ -185,6 +191,11 @@ dates in the calendar, Home, and ZIP finder when applicable.
 Include events with a club display in the show listings. Set `listed_as_show: false` to keep a
 standalone event page and its photos at the same address while omitting it from show listings and
 show-to-show navigation.
+
+Keep public contextual links in an individual show's authored Markdown outside generated marker
+regions. The shared show navigation supplies dated, same-venue, documented-series, library-map,
+and Holiday builds routes from catalog data. Link to another public page only when the show record,
+its credited photos, or a named build supports that connection.
 
 ## Add photos and diagrams
 
@@ -719,11 +730,15 @@ coverage newest first.
 Update [social.yml](../data/social.yml) to change the display order, `name`, or `url` of a club
 account. Update [glossary.yml](../data/glossary.yml) to add a term under its existing section.
 Each term has a `term` and a plain-language `definition`. Use a short show-related example when it
-helps a new visitor understand the word. Keep published term names stable so links still work.
+helps a new visitor understand the word. Definitions support ordinary relative Markdown links when
+an exact public example or planning guide helps a reader continue. Keep published term names stable
+so links still work.
 
 For [Builder profiles](../site_src/builds/builder-profiles/index.md), update
 [builder_profiles.yml](../data/builder_profiles.yml). Keep the original credited name and date,
-write a short summary in your own words, and link to the original post. For an image
+write a short summary in your own words, and link to the original post. Summaries support ordinary
+relative Markdown links when the builder's account or credited image supports a specific route to a
+public build, show, historical record, or display guide. For an image
 you can attribute and reuse, add a `photo` with its `path` relative to `site_src/`, actual `width`
 and `height`, `alt`, `caption`, and `credit`. Include the original photo's `source_url` and its
 `license` and `license_url` when applicable. Reuse a photo's existing site path or put a new
@@ -737,6 +752,11 @@ Public pages live under [site_src](../site_src/). Open the page that matches the
 navigation, change the Markdown or front matter, and preview it. Write for a visitor who is new to
 the club. Keep dates, prices, accessibility details, and contact information tied to a verified
 source. Link to the show record or host page when information is specific to one event.
+
+Theme pages under [site_src/builds](../site_src/builds/) are compact photo collections. Reuse a
+credited local show image at its existing path, link its image and show heading to the source show,
+keep accurate alt text and public credit, and use `breadcrumb_parent: builds/index.md` to return
+readers to Worlds we build.
 
 Keep club content and downloads on this site. Use the Board's published
 [niltc-bylaws-v2.0.docx](../site_src/members/downloads/niltc-bylaws-v2.0.docx) for eligibility and

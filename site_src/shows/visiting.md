@@ -20,6 +20,8 @@ who's a duck. When you spot something clever, ask a builder how it was made.
 
 Find dates and locations on [upcoming shows](index.md). Check the host's listing for hours,
 admission, parking, and accessibility.
+The [library show map](library-map.md) and [show gallery](gallery.md) make good starting points for
+exploring earlier displays.
 
 ## At the display
 
@@ -28,3 +30,10 @@ admission, parking, and accessibility.
 - Photos are always encouraged.
 
 ![](../assets/images/club/show-rules-sign.png){ width="400" height="608" fetchpriority="high" }
+
+## Keep exploring
+
+Follow a build from a show into [the worlds we build](../builds/index.md). A train fan can learn
+the club's [track terms](../glossary/index.md#trains-and-show-displays), while a castle fan can
+see how the [shared landscape](../castle.md) goes together. Then browse the
+[Past shows archive](past-shows.md) for the next display to discover.

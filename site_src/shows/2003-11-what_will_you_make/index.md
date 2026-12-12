@@ -37,6 +37,10 @@ LEGO Store at the Shops at North Bridge, 520 N. Michigan Ave., Chicago, IL
 
 <!-- END GENERATED: show-photo-gallery -->
 
+The overhead photo captures a city display at the event. Explore today's
+[cities and landmarks](../../builds/index.md#cities) and the club's
+[collaborative skyscraper display](../../standards/skyscrapers.md).
+
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=63351)

@@ -18,6 +18,9 @@ the parking spots have room for wings.
 
 Browse [Past shows](past-shows.md), the [Library map](library-map.md), and [Show gallery](gallery.md).
 First visit? Read the [visitor guide](visiting.md).
+Looking for a particular kind of model? Explore [the worlds we build](../builds/index.md). For a
+winter scene, start with [Holiday builds](../builds/holiday.md). For a host town, start with the
+[library show map](library-map.md).
 
 <div>
 <search class="nearby-shows" data-nearby-shows hidden>

@@ -42,7 +42,7 @@ LEGO User Group. A club where fans meet, trade ideas, and often put on shows. So
 
 ### MOC
 
-My Own Creation. An original model a builder designed, like a brick version of your local library.
+My Own Creation. An original model a builder designed, like a brick version of your local library. Meet the people behind models like these in the [Builder profiles](../builds/builder-profiles/index.md).
 
 ### MOD
 
@@ -58,7 +58,7 @@ Work in progress. If someone says their station is a WIP, the platform might be 
 
 ### Collab
 
-A shared project. At a show, one builder's downtown, another's park, and a third's train station might all be part of the same collab.
+A shared project. At a show, one builder's downtown, another's park, and a third's train station might all be part of the same collab. The [Castle Collab guide](../castle.md) shows how one shared display comes together.
 
 ### Dark age
 
@@ -68,7 +68,7 @@ A fan's name for the years they spent away from the hobby before picking it up a
 
 ### Stud
 
-One of the round bumps that pieces click onto. Builders also measure in studs. A 2 x 4 brick is two studs wide and four long.
+One of the round bumps that pieces click onto. Builders also measure in studs. A 2 x 4 brick is two studs wide and four long. The [skyscraper display](../standards/skyscrapers.md) uses a shared grid measured in studs.
 
 ### Brick
 
@@ -84,7 +84,7 @@ A thin piece with a smooth top. Tiles are handy for sidewalks, floors, and signs
 
 ### Baseplate
 
-A large, thin sheet with studs that gives a scene a foundation. Builders often start a street or landscape on a baseplate.
+A large, thin sheet with studs that gives a scene a foundation. Builders often start a street or landscape on a baseplate. See how they anchor a city scene in the [skyscraper display](../standards/skyscrapers.md).
 
 ### Minifig
 
@@ -100,7 +100,7 @@ A plate that lets you build half a stud off the usual grid. A common 1 x 2 jumpe
 
 ### SNOT
 
-Studs Not on Top. Build sideways or upside down to put detail where you need it. A brick with side studs can hold tiles flat against the front of a locomotive.
+Studs Not on Top. Build sideways or upside down to put detail where you need it. A brick with side studs can hold tiles flat against the front of a locomotive. The shared city uses SNOT roads in its [skyscraper display](../standards/skyscrapers.md).
 
 ### Greebling
 
@@ -122,11 +122,11 @@ Building a subject at a much smaller scale than a minifig would fit. One brick m
 
 ### Layout
 
-The whole display or the way it's arranged. In a train layout, the track, trains, buildings, and scenery all count.
+The whole display or the way it's arranged. In a train layout, the track, trains, buildings, and scenery all count. Browse [show photos](../shows/gallery.md) to see how layouts change from one event to the next.
 
 ### Module
 
-A section built to fit alongside other sections. Think of a train passing from a farm straight into the next builder's town.
+A section built to fit alongside other sections. Think of a train passing from a farm straight into the next builder's town. The [Castle Collab guide](../castle.md) shows the connection points that let one builder's scene meet another's.
 
 ### MILS
 
@@ -134,19 +134,19 @@ Modular Integrated Landscaping System. A fan-created system for joining landscap
 
 ### Track plan
 
-A drawing that shows where the track will go. For a club show it helps builders see where their sections need to meet.
+A drawing that shows where the track will go. For a club show it helps builders see where their sections need to meet. The [Barrington 2025 display plan](../shows/2025-09-barrington/index.md#display-plan) shows the track, yard, and builder areas together.
 
 ### Mainline
 
-The primary route through the layout. Follow a train that keeps going past several scenes and you're probably watching the mainline.
+The primary route through the layout. Follow a train that keeps going past several scenes and you're probably watching the mainline. The club's [track specifications](../standards/track-specifications.md) set the placement and clearance for this shared route.
 
 ### Siding
 
-A track off the main route where a train can stop, wait, or pass another train. A siding gives a freight train somewhere to wait while a passenger train goes by.
+A track off the main route where a train can stop, wait, or pass another train. A siding gives a freight train somewhere to wait while a passenger train goes by. The [Barrington 2025 display plan](../shows/2025-09-barrington/index.md#display-plan) shows one beside the main routes.
 
 ### Switch or turnout
 
-A track piece that lets a train take one of two routes. Watch for a train taking the branch toward a station or a yard.
+A track piece that lets a train take one of two routes. Watch for a train taking the branch toward a station or a yard. The [track specifications](../standards/track-specifications.md) show the straight-track space that switches need.
 
 ### Yard
 
@@ -154,7 +154,7 @@ A group of tracks used to park, sort, or assemble trains. See the parallel track
 
 ### Rolling stock
 
-Railroad vehicles. Coaches, freight cars, and cabooses are examples you'll see on a display. The term can also include locomotives.
+Railroad vehicles. Coaches, freight cars, and cabooses are examples you'll see on a display. The term can also include locomotives. The [train specifications](../standards/train-specifications.md) keep these models clear of the shared track and scenery.
 
 ### Coupler
 
@@ -162,19 +162,19 @@ The connector that joins one train car to the next. Many LEGO trains use magnets
 
 ### L-gauge
 
-The name commonly used for the LEGO train track system and compatible track. Gauge refers to the spacing between the rails.
+The name commonly used for the LEGO train track system and compatible track. Gauge refers to the spacing between the rails. The [track specifications](../standards/track-specifications.md) show the club's working clearances for L-gauge trains.
 
 ### Curve radius (R40, R104, R120)
 
-The number is the radius in studs, from the center of the circle to the track centerline. An R40 curve takes a tighter turn than R104, so it fits in less space.
+The number is the radius in studs, from the center of the circle to the track centerline. An R40 curve takes a tighter turn than R104, so it fits in less space. See the club's [R120 and R104 corner standard](../standards/track-specifications.md#r120-and-r104-corners).
 
 ### Ballast
 
-Gravel beneath and around the ties on a real railroad. On a brick layout, look for layers of pieces that give the track a raised bed.
+Gravel beneath and around the ties on a real railroad. On a brick layout, look for layers of pieces that give the track a raised bed. The [track specifications](../standards/track-specifications.md) explain how it aligns with the shared track.
 
 ### 6-wide and 8-wide
 
-Ways to describe a train model's body width in studs. Side details can stick out, so clearance matters when trains pass each other or round a bend.
+Ways to describe a train model's body width in studs. Side details can stick out, so clearance matters when trains pass each other or round a bend. The [train specifications](../standards/train-specifications.md) give the club's fit checks.
 
 ## Finding parts
 
@@ -205,6 +205,8 @@ A LEGO design ID identifies a part design. An element ID identifies a particular
 Look for the parts and techniques in our [show photos](../shows/gallery.md).
 If you're bringing a module to a show, check the [member resources](../members/index.md)
 for the club's display standards and track planner.
+See [what members build](../builds/index.md) for the trains, cities, castles, and characters that
+put these terms to work.
 
 ## Further reading
 

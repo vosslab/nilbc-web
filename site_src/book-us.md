@@ -42,4 +42,7 @@ a better fit for your space, let us know you're interested.
 
 ## See what a show can be
 
-See the [show gallery](shows/gallery.md) and browse [past shows](shows/past-shows.md).
+The [Barrington show page](shows/2025-09-barrington/index.md) follows this library exhibit from
+the harbor photograph to its full display. The [library show map](shows/library-map.md) shows other
+host communities, while the [show gallery](shows/gallery.md) and [worlds we build](builds/index.md)
+show the kinds of scenes members bring to each layout.

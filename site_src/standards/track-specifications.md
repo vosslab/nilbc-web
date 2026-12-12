@@ -5,7 +5,7 @@ description: Mainline track placement, ballast, clearances, and corner geometry 
 # Track specifications
 
 These specifications apply to track along the front of the [club tables](tables.md).
-Each member supplies both mainlines across their tables.
+Each member supplies both [mainlines](../glossary/index.md#mainline) across their tables.
 
 ## Double straight standard
 
@@ -36,4 +36,7 @@ R104.
 
 ![Corner plan showing the outer R120 curve in red and the inner R104 curve in blue.](../assets/images/standards/track_corner.png){ width="408" height="418" }
 
-Check the [train specifications](train-specifications.md) when building locomotives and cars.
+Check the [train specifications](train-specifications.md) when building locomotives and cars. For a
+finished example, see the [Lake Zurich locomotive](../shows/2026-09-lake_zurich/index.md).
+Use the [member track-planning guide](../members/index.md#plan-your-track) after the show coordinator
+has assigned your space.

@@ -9,6 +9,9 @@ description: Learn how to join Northern Illinois Brick Club, what members build 
 our public shows. [Find a public show](../shows/index.md).
 
 We welcome builders with all kinds of brick projects.
+Explore [what members build](../builds/index.md) and the [show gallery](../shows/gallery.md) for
+a look at the displays we make together. If shared worlds appeal to you, see how a
+[Castle Collab module](../castle.md) joins the larger landscape.
 
 ## What members do
 

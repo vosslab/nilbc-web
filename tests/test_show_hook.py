@@ -3,6 +3,8 @@ from pathlib import Path
 import re
 from types import SimpleNamespace
 
+import pytest
+
 from site_hooks import library_map, shows
 
 
@@ -35,6 +37,19 @@ def test_standalone_event_page_stays_out_of_show_listings(monkeypatch: object, t
 	assert [entry.id for entry in shows.catalog(include_unlisted=True)] == ["2025-06-event", "2025-06-display"]
 	assert 'href="../2025-06-display/"' in shows._archive_html(listed)
 	assert 'href="../2025-06-event/"' not in shows._archive_html(listed)
+
+
+def test_catalog_rejects_an_explicit_null_series(monkeypatch: object, tmp_path: Path) -> None:
+	catalog_path = tmp_path / "shows.yml"
+	catalog_path.write_text(
+		"venues: {venue: {name: Venue}}\n"
+		"events:\n"
+		"- {id: 2025-06-display, venue: venue, date_ranges: [[2025-06-14, 2025-06-14]], series: null}\n",
+	)
+	monkeypatch.setattr(shows, "CATALOG_PATH", catalog_path)
+
+	with pytest.raises(ValueError, match="series must be a nonempty string"):
+		shows.catalog()
 
 
 def test_show_venue_uses_midwest_map_when_the_local_map_cannot_show_a_pin() -> None:
@@ -78,6 +93,21 @@ def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: o
 		featured.append(linked_shows[0])
 	assert featured[0] == featured[1]
 	assert featured[0] != featured[2]
+
+
+def test_past_show_spotlight_uses_the_show_page_title(monkeypatch: object) -> None:
+	show = make_show(
+		"featured", "Brickworld Chicago", "venue", {}, date(2026, 11, 15), date(2026, 11, 15),
+		{"archive_name": "Brickworld"},
+	)
+	media = {"featured": {"images": [{
+		"path": "featured.webp", "alt": "A display", "width": 480, "height": 360, "gallery": True,
+	}]}}
+	monkeypatch.setattr(shows, "show_media", lambda root: media)
+
+	html = shows._past_show_spotlight_html([show], date(2026, 11, 30))
+
+	assert '<h2 id="past-show-spotlight-title"><a href="shows/featured/">Brickworld</a></h2>' in html
 
 
 def test_past_show_spotlight_keeps_browse_links_when_no_show_qualifies(monkeypatch: object) -> None:
@@ -365,6 +395,55 @@ def test_show_page_sets_chronological_neighbors(monkeypatch: object) -> None:
 	shows.on_page_markdown("# Oldest", oldest_page, None, None)
 	assert "show_previous" not in oldest_page.meta
 	assert oldest_page.meta["show_next"]["name"] == "Middle"
+
+
+def test_show_page_sets_distinct_venue_and_series_connections(monkeypatch: object) -> None:
+	older_venue = make_show(
+		"2025-12-venue", "Earlier at the library", "library", {"name": "Library"},
+		date(2025, 12, 10), date(2025, 12, 11), {"series": "Winter tour"},
+	)
+	older_series = make_show(
+		"2025-12-series", "Earlier tour stop", "other-library", {"name": "Other Library"},
+		date(2025, 12, 14), date(2025, 12, 15), {"series": "Winter tour"},
+	)
+	current = make_show(
+		"2026-12-current", "Current show", "library", {"name": "Library", "type": "library"},
+		date(2026, 12, 10), date(2026, 12, 11), {"series": "Winter tour", "holiday_builds": True},
+	)
+	private_series = make_show(
+		"2026-12-private", "Private tour stop", "other-library", {"name": "Other Library"},
+		date(2026, 12, 12), date(2026, 12, 13),
+		{"series": "Winter tour", "visitor_access": "members_only"},
+	)
+	newer_series = make_show(
+		"2027-12-series", "Later tour stop", "other-library", {"name": "Other Library"},
+		date(2027, 12, 10), date(2027, 12, 11), {"series": "Winter tour"},
+	)
+	newer_venue = make_show(
+		"2027-01-venue", "Later at the library", "library", {"name": "Library"},
+		date(2027, 1, 10), date(2027, 1, 11), {"series": "Winter tour"},
+	)
+	entries = [newer_venue, newer_series, private_series, current, older_series, older_venue]
+	monkeypatch.setattr(shows, "catalog", lambda: entries)
+	page = SimpleNamespace(file=SimpleNamespace(src_uri="shows/2026-12-current/index.md"), meta={})
+
+	shows.on_page_markdown("# Current show", page, None, None)
+
+	discovery = page.meta["show_discovery"]
+	assert [link["name"] for link in discovery["venue"]] == [
+		"Earlier at the library", "Later at the library",
+	]
+	assert [link["name"] for link in discovery["series"]] == [
+		"Earlier tour stop",
+	]
+	assert discovery["holiday"] is True
+	assert discovery["is_library"] is True
+
+	private_discovery = shows._show_discovery(private_series, entries)
+	assert [link["name"] for link in private_discovery["venue"]] == [
+		"Earlier tour stop", "Later tour stop",
+	]
+	assert "Private tour stop" not in str(private_discovery)
 
 
 def test_show_archive_and_page_use_the_series_title_and_keep_edition_details(

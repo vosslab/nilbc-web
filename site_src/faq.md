@@ -9,7 +9,8 @@ description: Find out where the club meets, who can join, and how the trains and
 
 Members live across northern Illinois and southern Wisconsin. Our displays are temporary and
 travel to libraries and other venues. We meet quarterly, usually in the Schaumburg area.
-See the [show schedule](shows/index.md) for the next place to see a display.
+See the [show schedule](shows/index.md) for the next place to see a display, or read the
+[club's history](about/index.md) to see how the displays have changed over time.
 
 ## How do I join?
 
@@ -50,8 +51,16 @@ On our standard double-track turns, the outside curve has a radius of 120 studs 
 inside curve has a radius of 104 studs (R104). Those third-party curves are wider than LEGO's R40
 curves, giving larger, more detailed trains room to turn. See the
 [L-Gauge track geometry guide](https://l-gauge.org/wiki/index.php/Track_Geometry).
+Members who are planning a compatible train can use the club's
+[track specifications](standards/track-specifications.md) and
+[train specifications](standards/train-specifications.md).
 
 ## Where can I buy LEGO trains?
 
 Browse the [official LEGO trains and track catalog](https://www.lego.com/en-us/categories/vehicles/trains)
 or ask at a LEGO Store for train sets, track, and accessories.
+
+## Where can I see more?
+
+Browse the [show gallery](shows/gallery.md) for close views of past displays, follow the winter
+scenes in [Holiday builds](builds/holiday.md), or find a [public show](shows/index.md) to visit.

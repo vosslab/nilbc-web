@@ -3,12 +3,17 @@
 Build a medieval or fantasy scene that joins other members' modules into one display. The shared
 road and terrain let members add their modules in different combinations from show to show. At
 club shows, Castle Collab occupies its own island of tables. It can travel to Nebraska Brick Days and
-BrickFair Virginia, or appear at a virtual Brickworld show.
+BrickFair Virginia, or appear at a virtual Brickworld show. To browse castle scenes as a theme,
+visit [Castles](builds/castles.md); this page is the compatibility guide for the shared collab.
 
 ## Castle Collab at past shows
 
 - [Morton Arboretum, January 2025](shows/2025-01-morton_arboretum/index.md#display-plan) &mdash; Lisle
 - [Brickworld Holiday Joy, December 2024](shows/2024-12-brickworld_holiday_joy/index.md#display-plan) &mdash; Schaumburg
+
+For more castles, creatures, and scenes from club exhibitions, browse the
+[show gallery](shows/gallery.md). The requirements below are for builders contributing a Castle
+Collab module.
 
 ## Module size and layout
 
@@ -18,8 +23,8 @@ BrickFair Virginia, or appear at a virtual Brickworld show.
   standard.
 - On both sides of the third submodule, align the road opening with studs 17 through 32. You can
   bend the road on a wider module as long as it lines up again at the opposite edge.
-- Design each scene to work beside any other module. Keep features such as creeks within your
-  own scene so they have a natural ending before the seam.
+- Design each scene to work beside any other [module](glossary/index.md#module). Keep features such
+  as creeks within your own scene so they have a natural ending before the seam.
 
 ![Four separated submodules, with a tan road crossing the third green section](assets/images/standards/castle_submodules.webp){ width="270" }
 ![The assembled module with the dark tan road spanning both side edges](assets/images/standards/castle_joined_module.webp){ width="270" }
@@ -76,5 +81,7 @@ sides. Use black for the plates except for the dark tan road surface.
 | 1&times;8 plate | Red | 2 |
 | 1&times;12 plate | White | 2 |
 
-See the [club display standards](standards/index.md) and
-[collaborative skyscraper display](standards/skyscrapers.md).
+See the [club display standards](standards/index.md), [collaborative skyscraper display](standards/skyscrapers.md),
+and [member resources](members/index.md) for planning a display with the show coordinator. The
+[Morton Arboretum plan](shows/2025-01-morton_arboretum/index.md#display-plan) shows how a Castle
+Collab island can sit beside the main railway.

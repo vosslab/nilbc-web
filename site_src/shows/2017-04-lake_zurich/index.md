@@ -77,6 +77,10 @@ Lake Zurich
 </figure>
 </div>
 
+This table plan came from the NILTC archive through [Roger Snow](../../builds/builder-profiles/index.md#roger-snow).
+For the current approach to arranging a shared display, see the
+[display standards](../../standards/index.md).
+
 ## External links
 
 - [Ela Area Public Library](https://www.eapl.org/)

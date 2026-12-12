@@ -22,3 +22,6 @@ assigned tote. I'd read it a bedtime story if I knew where its ears were.
    front of the table. Pulling straight out at a 90-degree angle strains the glue, screws, and
    staples that hold the Velcro to the batten.
 2. Fold the skirting and put it back in its assigned tote.
+
+The [table guide](tables.md) shows where the skirting attaches. See the [member resources](../members/index.md)
+when preparing for an exhibition.

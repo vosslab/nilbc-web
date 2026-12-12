@@ -44,4 +44,6 @@ the road edge.
 - Parks, fountains, parking lots, public art such as a Picasso sculpture, and rundown lots
   add variety. These are good options if you have fewer bricks to work with.
 
-See the [club display standards](index.md) and [collaborative castle display](../castle.md).
+See the [club display standards](index.md), [collaborative castle display](../castle.md), and
+[Roger Snow's builder profile](../builds/builder-profiles/index.md#roger-snow). For a contemporary
+city example, visit the [Northbrook street and tower](../shows/2026-10-northbrook/index.md).

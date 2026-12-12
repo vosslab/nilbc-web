@@ -13,6 +13,9 @@ and track line up when the layout comes together.
 The three common tabletop sizes are 30 × 40, 40 × 40, and 40 × 60 inches. Check your assigned
 dimensions and connection points with the show coordinator before you build.
 
+New to the club? Visit [Worlds we build](../builds/index.md) for display ideas, then use the
+[member resources](../members/index.md) to prepare for an exhibition.
+
 ## Tables and barriers
 
 - [Tables](tables.md) covers club table sizes, trim, and how to build a 60 × 40-inch table.
@@ -27,6 +30,9 @@ dimensions and connection points with the show coordinator before you build.
 - [Collaborative castle display](../castle.md) explains how to contribute a compatible medieval module.
 - [Collaborative skyscraper display](skyscrapers.md) covers city blocks and street connections.
 
+See these requirements in use at [Brickworld Holiday Joy, December 2024](../shows/2024-12-brickworld_holiday_joy/index.md#display-plan),
+where a Castle Collab island sat beside connected club displays and main tracks.
+
 ![Top-down view of two parallel straight tracks on a green studded baseplate.](../assets/images/standards/track_double_straight.jpg){ width="400" height="402" }
 
 Double straight track placement from the club's [track specifications](track-specifications.md).
@@ -34,7 +40,8 @@ Double straight track placement from the club's [track specifications](track-spe
 ## From the archive
 
 - [Historic road-power project](power-distribution-through-brick-built-roads.md)
-  preserves Jim Pirzyk's 2017 presentation and model files for lighting brick-built streets.
+  preserves Jim Pirzyk's 2017 presentation and model files for lighting brick-built streets. Pair it
+  with the [city and landmark builds](../builds/index.md#cities) that give a streetscape a home.
 
 ## LEGO train references
 

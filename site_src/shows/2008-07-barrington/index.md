@@ -131,6 +131,10 @@ Barrington
 
 <!-- END GENERATED: show-photo-gallery -->
 
+The planning drawing was shared by [Roger Snow](../../builds/builder-profiles/index.md#roger-snow).
+Builders planning a city or railway display can compare it with today's
+[display standards](../../standards/index.md).
+
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=343109)

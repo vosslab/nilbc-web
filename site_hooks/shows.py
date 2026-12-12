@@ -121,6 +121,12 @@ def catalog(*, include_unlisted: bool = False) -> list[Show]:
 		listed_as_show = event.get("listed_as_show", True)
 		if not isinstance(listed_as_show, bool):
 			raise ValueError(f"{show_id}: listed_as_show must be a boolean")
+		series = event.get("series")
+		if "series" in event and (not isinstance(series, str) or not series.strip()):
+			raise ValueError(f"{show_id}: series must be a nonempty string")
+		holiday_builds = event.get("holiday_builds", False)
+		if not isinstance(holiday_builds, bool):
+			raise ValueError(f"{show_id}: holiday_builds must be a boolean")
 		name = event.get("name") or venues[venue_id].get("name", show_id)
 		show = Show(show_id, name, venue_id, venues[venue_id], date_ranges, event)
 		if show.event_type is not None and show.event_type not in EVENT_TYPES:
@@ -335,6 +341,7 @@ def _past_show_spotlight_html(shows: list[Show], today: date) -> str:
 		return html
 	week_index = (monday.toordinal() - 1) // 7
 	show, photo = eligible[week_index % len(eligible)]
+	show_title, _ = _show_page_title(show)
 	caption = photo.get("caption")
 	caption_html = f'<p class="home-spotlight__caption">{escape(caption)}</p>' if caption else ""
 	html = (
@@ -342,7 +349,7 @@ def _past_show_spotlight_html(shows: list[Show], today: date) -> str:
 		f'<img src="{escape(photo["path"])}" alt="{escape(photo["alt"])}" '
 		f'width="{photo["width"]:d}" height="{photo["height"]:d}" fetchpriority="high">'
 		'<div class="home-spotlight__copy"><p class="eyebrow">From past shows</p>'
-		f'<h2 id="past-show-spotlight-title">{_link(show, "shows/")}</h2>'
+		f'<h2 id="past-show-spotlight-title">{_link(show, "shows/", label=show_title)}</h2>'
 		f'<p><time datetime="{show.start:%Y-%m}">{show.start:%B %Y}</time></p>'
 		f'{caption_html}{links}</div></article>'
 	)
@@ -630,6 +637,64 @@ def _archive_cell(value: object) -> str:
 	return cell
 
 
+def _show_link_data(show: Show) -> dict[str, str]:
+	"""Build the small public link record used by show-page navigation."""
+	return {
+		"url": f"shows/{show.id}/",
+		"name": show.name,
+		"month": show.start.strftime("%b %Y"),
+	}
+
+
+def _nearest_related_shows(show: Show, candidates: list[Show]) -> list[Show]:
+	"""Return the nearest earlier and later entries from a sorted relationship group."""
+	ordered = sorted(candidates, key=lambda candidate: (candidate.start, candidate.id))
+	for index, candidate in enumerate(ordered):
+		if candidate.id != show.id:
+			continue
+		neighbors = []
+		if index:
+			neighbors.append(ordered[index - 1])
+		if index + 1 < len(ordered):
+			neighbors.append(ordered[index + 1])
+		return neighbors
+	return []
+
+
+def _public_neighbors(show: Show, candidates: list[Show]) -> list[Show]:
+	"""Find public neighbors while retaining a members-only page as the anchor."""
+	public_candidates = [candidate for candidate in candidates if is_public(candidate)]
+	if show not in public_candidates:
+		public_candidates.append(show)
+	neighbors = _nearest_related_shows(show, public_candidates)
+	public_neighbors = [candidate for candidate in neighbors if is_public(candidate)]
+	return public_neighbors
+
+
+def _show_discovery(show: Show, shows: list[Show]) -> dict[str, object]:
+	"""Describe a show's closest venue, series, seasonal, and library connections."""
+	venue_shows = [candidate for candidate in shows if candidate.venue_id == show.venue_id]
+	venue_neighbors = _public_neighbors(show, venue_shows)
+	series_name = show.data.get("series", show.archive_name)
+	series_shows = [
+		candidate
+		for candidate in shows
+		if candidate.data.get("series", candidate.archive_name) == series_name
+	]
+	series_neighbors = _public_neighbors(show, series_shows)
+	venue_neighbor_ids = {candidate.id for candidate in venue_neighbors}
+	series_neighbors = [
+		candidate for candidate in series_neighbors if candidate.id not in venue_neighbor_ids
+	]
+	discovery = {
+		"venue": [_show_link_data(candidate) for candidate in venue_neighbors],
+		"series": [_show_link_data(candidate) for candidate in series_neighbors],
+		"holiday": show.data.get("holiday_builds", False),
+		"is_library": show.event_type == "Library Show",
+	}
+	return discovery
+
+
 def on_files(files: Files, config: MkDocsConfig) -> Files:
 	"""Expose the ZIP data used by the browser."""
 	# Material copies its default favicon even when the theme uses our brand icon.
@@ -657,11 +722,8 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 			for key, neighbor_index in (("show_previous", index + 1), ("show_next", index - 1)):
 				if 0 <= neighbor_index < len(shows):
 					neighbor = shows[neighbor_index]
-					page.meta[key] = {
-						"url": f"shows/{neighbor.id}/",
-						"name": neighbor.name,
-						"month": neighbor.start.strftime("%b %Y"),
-					}
+					page.meta[key] = _show_link_data(neighbor)
+			page.meta["show_discovery"] = _show_discovery(show, shows)
 			title, subtitle = _show_page_title(show)
 			if (title, subtitle) != (show.name, "") and f"# {show.name}" in markdown.splitlines():
 				page.meta["show_heading"] = (title, subtitle)

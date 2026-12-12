@@ -4,8 +4,8 @@ description: Dimensions and clearance checks for locomotives and cars on the clu
 
 # Train specifications
 
-Use these dimensions to build locomotives and cars that fit the club's
-[track specifications](track-specifications.md).
+Use these dimensions to build locomotives and [rolling stock](../glossary/index.md#rolling-stock)
+that fit the club's [track specifications](track-specifications.md).
 
 ## Locomotive and car dimensions
 
@@ -31,3 +31,7 @@ it. I call it the Great Squeeze Parade. Every corner gets a close look.
 
 If the train hits a building, overhang, terrain, or another fixed feature, the builder of that
 feature decides whether to adjust, rebuild, or remove it. Run the train only once it clears the obstacle.
+
+Use the [track specifications](track-specifications.md) with the show coordinator's layout plan,
+then browse [train displays in the show gallery](../shows/gallery.md) or the [Lake Zurich
+locomotive](../shows/2026-09-lake_zurich/index.md).

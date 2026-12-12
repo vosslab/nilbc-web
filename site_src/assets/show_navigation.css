@@ -1,0 +1,66 @@
+.show-sequence {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+  margin-block-end: .35rem;
+}
+.md-typeset .show-sequence a {
+  justify-self: start;
+  min-block-size: 44px;
+  overflow-wrap: anywhere;
+  font-size: .7rem;
+  line-height: 1.3;
+}
+.md-typeset .show-sequence a[rel="next"] { grid-column: 2; justify-self: end; text-align: end; }
+.show-sequence a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.show-sequence__direction { display: block; font-weight: 750; text-decoration: underline; text-underline-offset: .15em; }
+.show-sequence__month { color: var(--nilbc-muted); white-space: nowrap; }
+
+.show-discovery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  margin-block: .5rem 1rem;
+  padding: .6rem .75rem;
+  border-inline-start: .25rem solid var(--nilbc-blue);
+  background: var(--nilbc-surface);
+  font-size: .76rem;
+  line-height: 1.35;
+}
+.md-typeset .show-discovery__title {
+  flex: 1 0 100%;
+  margin: 0;
+  color: var(--nilbc-ink);
+  font-weight: 750;
+}
+.show-discovery__group { min-inline-size: 0; }
+.md-typeset .show-discovery__label { margin: 0; color: var(--nilbc-muted); font-weight: 700; }
+.md-typeset .show-discovery__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .75rem;
+  margin: .1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .show-discovery__links li {
+  margin-inline-start: 0;
+  margin-block: 0;
+}
+.md-typeset .show-discovery__links a,
+.md-typeset .show-discovery__topic a {
+  display: inline-block;
+  min-block-size: 24px;
+  color: var(--nilbc-blue-deep);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.show-discovery__month { color: var(--nilbc-muted); white-space: nowrap; }
+.md-typeset .show-discovery__topic { align-self: end; margin: 0; }
+.show-discovery a:is(:hover, :focus-visible) { color: var(--nilbc-blue-deep); }
+.show-discovery a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+@media (pointer: coarse) {
+  .md-typeset .show-discovery__links a,
+  .md-typeset .show-discovery__topic a { min-block-size: 32px; }
+}
