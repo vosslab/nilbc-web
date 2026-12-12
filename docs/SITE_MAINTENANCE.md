@@ -799,8 +799,9 @@ the town name. The map colors districts with listed shows by the venue's archive
 Pins link to town or branch entries in the separate Library show directory. The boundary snapshot
 is a simplified rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
 which requires attribution and disclosure of the derived change. The Nov. 28, 2026 snapshot
-keeps shapes intersecting the map frame, simplified at 0.001 degrees in WGS84. On refresh,
-keep interior rings and preserve the reviewed `venues` joins.
+keeps shapes intersecting the original map frame, simplified at 0.001 degrees in WGS84.
+The coverage map simplifies those shapes again in SVG viewBox units and skips tiny rings at
+display scale. On refresh, keep interior rings and preserve the reviewed `venues` joins.
 [Boundary source layer](https://services.arcgis.com/R0IGaIgf2sox9aCY/ArcGIS/rest/services/IL_Boundary_Layers/FeatureServer/11)
 
 For ZIP search, use the host's official map or look up the host address in the

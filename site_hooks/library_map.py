@@ -13,6 +13,7 @@ import yaml
 from mkdocs.config.defaults import MkDocsConfig
 from mkdocs.structure.files import File, Files
 from mkdocs.structure.pages import Page
+from shapely.geometry import Polygon
 
 if __package__ == "site_hooks":
 	from site_hooks.shows import Show, _ranges_label, _today, catalog, venue_locations
@@ -41,6 +42,10 @@ MAP_WIDTH = 680
 MAP_HEIGHT = 590
 MAP_PADDING = 28
 MAP_BOUNDS = (-88.63, -87.18, 41.43, 42.35)
+LIBRARY_MAP_BOUNDS = (-88.71, -87.22, 41.26, 42.47)
+# These thresholds are in SVG viewBox units and square viewBox units.
+DISTRICT_SIMPLIFY_TOLERANCE = 1.35
+DISTRICT_MIN_RING_AREA = 1.5
 MIDWEST_MAP_BOUNDS = (-104.15, -80.45, 35.9, 49.5)
 GENEVA_CURRENT_LIBRARY = "geneva_public_library_seventh_street"
 GENEVA_FORMER_LIBRARY = "geneva_public_library"
@@ -51,7 +56,7 @@ MIDWEST_STATE_COLORS = {
 }
 
 # A few widely spaced labels orient the map without competing with its host towns.
-COUNTY_LABELS = {"McHenry", "Lake", "Kane"}
+COUNTY_LABELS = {"McHenry", "Lake", "Kane", "Kendall", "Will"}
 FEATURED_TOWN_LABELS = {
 	"Barrington": (10, -10),
 	"Elgin": (9, -8),
@@ -124,7 +129,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 			"</section>"
 		)
 		return html
-	projection = _projection()
+	projection = _projection(LIBRARY_MAP_BOUNDS)
 	venue_regions = {
 		venue_id: _show_region(shows[0]) for venues in towns.values() for venue_id, shows in venues.items()
 	}
@@ -146,8 +151,8 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		f'<svg viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}" role="group" '
 		'aria-labelledby="library-map-svg-title" aria-describedby="library-map-svg-description">'
 		'<title id="library-map-svg-title">Map of library shows in Chicagoland</title>'
-		'<desc id="library-map-svg-description">Colored library districts show the regions used '
-		"in the past shows archive. Interstate shields help orient the map. "
+		'<desc id="library-map-svg-description">Colored districts have recorded club shows and '
+		"gray districts have no recorded show. Interstate shields help orient the map. "
 		"Pins open library or town entries in the library show directory.</desc>"
 		'<g aria-hidden="true">'
 		f'<rect class="library-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
@@ -157,14 +162,14 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'<figcaption>'
 		f"{_region_legend(regions)}"
 		'<ul class="library-map__legend library-map__symbols" role="list" aria-label="Map key">'
-		'<li><span class="library-map__key library-map__key--district" aria-hidden="true"></span>Library service area</li>'
+		'<li><span class="library-map__key library-map__key--district" aria-hidden="true"></span>'
+		'Library district with no recorded show</li>'
 		'<li><span class="library-map__key library-map__key--branch" aria-hidden="true"></span>Library building</li>'
 		'<li><span class="library-map__key library-map__key--approximate" aria-hidden="true"></span>Town center</li>'
 		'<li><span class="library-map__key library-map__key--road" aria-hidden="true"></span>Interstate</li>'
 		"</ul>"
-		'<p>Select a pin for library shows. Color follows the archive region of each host '
-		'district. Library service areas can cross town and region lines. '
-		'Simplified boundaries from the '
+		'<p>Select a pin to see the shows at that library. Colored districts have recorded shows '
+		'and use the regions from the show archive. Generalized district boundaries from the '
 		'<a href="https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367">'
 		"Illinois Broadband Office and Connected Nation</a>.</p></figcaption>"
 		"</figure></section>"
@@ -559,16 +564,17 @@ def _region_legend(regions: set[str]) -> str:
 
 
 def _district_svg(venue_regions: dict[str, str], projection: dict[str, float]) -> str:
-	"""Give catalog hosts a regional fill and keep other districts as quiet outlines."""
+	"""Draw neutral districts first and layer the regions with recorded shows above them."""
 	with LIBRARY_DISTRICTS_PATH.open() as handle:
 		districts = json.load(handle)
-	parts = []
+	unrecorded = []
+	hosts = []
 	for district in districts:
 		name = escape(district["library"])
 		rings = district["polygons"]
 		for ring in rings:
 			_validate_ring(ring, name)
-		path = "".join(_ring_path(ring, projection) for ring in rings)
+		path = _district_path(rings, projection)
 		class_name = "library-map__district"
 		regions = {venue_regions[venue] for venue in district.get("venues", []) if venue in venue_regions}
 		attributes = ""
@@ -577,11 +583,22 @@ def _district_svg(venue_regions: dict[str, str], projection: dict[str, float]) -
 			name += " - " + escape(", ".join(sorted(regions)))
 		if len(regions) == 1:
 			attributes = f" {_region_attributes(next(iter(regions)))}"
+		parts = hosts if regions else unrecorded
 		parts.append(
 			f'<path class="{class_name}"{attributes} fill-rule="evenodd" d="{path}">'
 			f"<title>{name}</title></path>"
 		)
-	return "".join(parts)
+	return "".join(unrecorded + hosts)
+
+
+def _district_path(rings: list[list[list[float]]], projection: dict[str, float]) -> str:
+	"""Simplify in display units and omit islands or holes smaller than a visible patch."""
+	polygons = [Polygon([_point(longitude, latitude, projection) for longitude, latitude in ring]) for ring in rings]
+	visible = [polygon for polygon in polygons if polygon.area >= DISTRICT_MIN_RING_AREA]
+	if not visible:
+		visible = [max(polygons, key=lambda polygon: polygon.area)]
+	simplified = [polygon.simplify(DISTRICT_SIMPLIFY_TOLERANCE, preserve_topology=True) for polygon in visible]
+	return "".join(f"{_svg_line(list(polygon.exterior.coords))} Z" for polygon in simplified)
 
 
 def _context_svg(context: dict, projection: dict[str, float]) -> str:
@@ -600,16 +617,23 @@ def _context_svg(context: dict, projection: dict[str, float]) -> str:
 			f'<text class="library-map__road-label" y="8" text-anchor="middle">{escape(name[2:])}</text></g>'
 		)
 	svg = (
-		'<defs><linearGradient id="library-map-lake" x1="0%" y1="86%" x2="100%" y2="16%">'
+		'<defs><linearGradient id="library-map-lake" x1="4%" y1="82%" x2="78%" y2="22%">'
 		'<stop class="library-map__water-shore" offset="0%" />'
+		'<stop class="library-map__water-middle" offset="52%" />'
 		'<stop class="library-map__water-deep" offset="100%" /></linearGradient>'
+		'<pattern id="library-map-ripples" width="117" height="76" patternUnits="userSpaceOnUse">'
+		'<path class="library-map__ripple" d="M 9 15 q 4 -2.4 8 0 t 8 0 M 67 29 q 3 -1.6 6 0 t 6 0 '
+		'M 34 55 q 4 -2 8 0 t 8 0 M 94 62 q 3 -1.6 6 0 t 6 0" />'
+		'</pattern>'
+		f'<path id="library-map-lake-shape" fill-rule="evenodd" d="{lake_paths}" />'
 		f'<g id="library-map-interstates">{"".join(roads)}</g>'
 		'<g id="library-map-shield">'
 		'<path class="library-map__shield-body" d="M -21 -14 Q -13 -11 0 -15 Q 13 -11 21 -14 '
 		'L 21 0 Q 21 12 0 17 Q -21 12 -21 0 Z" />'
 		'<path class="library-map__shield-cap" d="M -19 -12 Q -11 -9 0 -13 Q 11 -9 19 -12 V -6 H -19 Z" />'
 		'</g></defs>'
-		f'<path class="library-map__water" fill-rule="evenodd" d="{lake_paths}" />'
+		'<use class="library-map__water" href="#library-map-lake-shape" />'
+		'<use class="library-map__water-texture" href="#library-map-lake-shape" />'
 		'<use class="library-map__road-case" href="#library-map-interstates" />'
 		'<use class="library-map__road" href="#library-map-interstates" />'
 		f'{"".join(shields)}'
@@ -624,29 +648,34 @@ def _markers_svg(
 	projection: dict[str, float],
 ) -> str:
 	"""Link building points or town centers, sharing a pin for Geneva's two addresses."""
-	parts = []
+	pins: list[tuple[tuple[float, float], str, str, bool]] = []
 	for town, venues in towns.items():
 		shared_geneva = {GENEVA_CURRENT_LIBRARY, GENEVA_FORMER_LIBRARY}.issubset(venues.keys() & locations.keys())
 		if any(venue_id not in locations for venue_id in venues):
 			latitude, longitude = municipalities[town]
-			x, y = _point(longitude, latitude, projection)
-			parts.append(
-				_marker_link(x, y, _town_anchor(town), f"{town}: town center", approximate=True)
-			)
+			point = _point(longitude, latitude, projection)
+			pins.append((point, _town_anchor(town), f"{town}: town center", True))
 		for venue_id, show_list in venues.items():
 			location = locations.get(venue_id)
 			if location is None or (shared_geneva and venue_id == GENEVA_FORMER_LIBRARY):
 				continue
 			latitude, longitude = location["coordinates"]
-			x, y = _point(longitude, latitude, projection)
+			point = _point(longitude, latitude, projection)
 			if shared_geneva and venue_id == GENEVA_CURRENT_LIBRARY:
-				parts.append(_marker_link(x, y, _town_anchor(town), "Geneva Public Library"))
+				pins.append((point, _town_anchor(town), "Geneva Public Library", False))
 			else:
-				parts.append(_marker_link(x, y, _venue_anchor(venue_id), _venue_name(show_list[0])))
+				pins.append((point, _venue_anchor(venue_id), _venue_name(show_list[0]), False))
+
+	parts = []
+	for point, anchor, label, approximate in pins:
+		distances = [math.dist(point, other) for other, _, _, _ in pins if point != other]
+		# Keep the hit circle clear of nearby pin centers, including after SVG rounding.
+		radius = min(15, max(1, min(distances, default=16) - 1))
+		parts.append(_marker_link(*point, anchor, label, radius=radius, approximate=approximate))
 	return "".join(parts)
 
 
-def _marker_link(x: float, y: float, anchor: str, label: str, *, approximate: bool = False) -> str:
+def _marker_link(x: float, y: float, anchor: str, label: str, *, radius: float, approximate: bool) -> str:
 	"""Render a named SVG link with a visible dot and larger pointer target."""
 	class_name = "library-map__marker"
 	if approximate:
@@ -655,7 +684,7 @@ def _marker_link(x: float, y: float, anchor: str, label: str, *, approximate: bo
 	return (
 		f'<a class="{class_name}" href="../library-directory/#{anchor}" aria-label="{label_html}">'
 		f"<title>{label_html}</title>"
-		f'<circle class="library-map__marker-hit" cx="{x:.1f}" cy="{y:.1f}" r="15" />'
+		f'<circle class="library-map__marker-hit" cx="{x:.1f}" cy="{y:.1f}" r="{radius:.1f}" />'
 		f'<circle class="library-map__marker-pin" cx="{x:.1f}" cy="{y:.1f}" r="7" />'
 		"</a>"
 	)
@@ -700,8 +729,13 @@ def _ring_path(ring: list[list[float]], projection: dict[str, float]) -> str:
 
 
 def _line_path(line: list[list[float]], projection: dict[str, float]) -> str:
-	"""Make one SVG path from an open road polyline."""
+	"""Project geographic coordinates into an SVG path."""
 	coordinates = [_point(float(point[0]), float(point[1]), projection) for point in line]
+	return _svg_line(coordinates)
+
+
+def _svg_line(coordinates: list[tuple[float, float]]) -> str:
+	"""Format a path from coordinates in the SVG viewport."""
 	start_x, start_y = coordinates[0]
 	return " ".join([f"M {start_x:.1f} {start_y:.1f}"] + [f"L {x:.1f} {y:.1f}" for x, y in coordinates[1:]])
 

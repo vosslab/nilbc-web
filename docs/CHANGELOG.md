@@ -18,6 +18,9 @@
 
 ### Behavior or Interface Changes
 
+- Widen the library show map to show more of Chicagoland, simplify district lines at display
+  scale, and add a shoreline and ripples to Lake Michigan. Shade districts without a recorded
+  show in gray so the gaps in coverage are easier to see.
 - Put Glenside Library on the map for its December show and use a single Geneva Public
   Library pin for the James Street and Seventh Street buildings.
 - Give each press story a summary card with a link to the show or related club material and a

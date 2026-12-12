@@ -177,7 +177,9 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await page.goto("/shows/library-map/");
   const marker = page.locator('.library-map__marker[href*="#library-venue-"]').first();
   const branchUrl = new URL((await marker.getAttribute("href"))!, page.url());
-  await expect(page.getByRole("list", { name: "Map key" })).toContainText("Library service area");
+  await expect(page.getByRole("list", { name: "Map key" })).toContainText(
+    "Library district with no recorded show",
+  );
   await expect(page.locator(".library-map__district--host").first()).toBeVisible();
   await expect(page.getByRole("list", { name: "Past show regions" })).toContainText(
     "Northwest Suburbs",
