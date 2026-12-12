@@ -497,10 +497,11 @@ def _library_towns(
 
 
 def _library_map_bounds(counties: list[dict]) -> tuple[float, float, float, float]:
-	"""Frame the map by McHenry, Cook, southern Joliet, and the Wisconsin line."""
+	"""Frame the map by western Kane and Kendall, eastern Cook, southern Joliet, and Wisconsin."""
 	bounds = {county["name"]: _geographic_bounds(county["polygons"]) for county in counties}
+	west = min(bounds["Kane"][0], bounds["Kendall"][0])
 	north = max(bounds["McHenry"][3], bounds["Lake"][3])
-	return bounds["McHenry"][0], bounds["Cook"][1], LIBRARY_MAP_SOUTH_EDGE, north
+	return west, bounds["Cook"][1], LIBRARY_MAP_SOUTH_EDGE, north
 
 
 def _projection(bounds: tuple[float, ...] = MAP_BOUNDS) -> dict[str, float]:

@@ -809,8 +809,9 @@ the archive's venue points. The map uses the city outline for Chicago.
 The renderer grows and shrinks each host shape in SVG viewBox units to close narrow gaps, fills
 small enclosed pockets, and simplifies the remaining outlines. On refresh, keep the ring winding
 and reviewed `venues` joins. The Johnsburg Public Library District was added from the same source
-for the expanded northern frame. The map crops to the Wisconsin line, McHenry County on the west,
-Cook County on the east, and just below Joliet and southern Kendall County.
+for the expanded northern frame. The rectangular map reaches the Wisconsin line on the north,
+the westernmost boundary of Kane and Kendall counties on the west, Cook County on the east,
+and just below Joliet and southern Kendall County on the south.
 [Boundary source layer](https://services.arcgis.com/R0IGaIgf2sox9aCY/ArcGIS/rest/services/IL_Boundary_Layers/FeatureServer/11)
 [Joliet city boundary source](https://services2.arcgis.com/RMSabPClYIvVQ6Si/arcgis/rest/services/PlanningPublic/FeatureServer)
 
