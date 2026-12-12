@@ -1,0 +1,28 @@
+:is(a[data-external-link]:not(.show-video), a.show-video[data-external-link] > span)::after {
+  display: inline-block;
+  margin-inline-start: .3em;
+  pointer-events: none;
+  content: "\2197";
+  content: "\2197" / "";
+}
+
+@supports (mask: url("external-link.svg")) {
+  :is(a[data-external-link]:not(.show-video), a.show-video[data-external-link] > span)::after {
+    inline-size: .72em;
+    block-size: .72em;
+    vertical-align: .04em;
+    background: currentColor;
+    mask: url("external-link.svg") center / contain no-repeat;
+    forced-color-adjust: none;
+    content: "";
+  }
+}
+
+.site-footer a.md-social__link[data-external-link] { position: relative; }
+.site-footer a.md-social__link[data-external-link]::after {
+  position: absolute;
+  inset-block-start: .1rem;
+  inset-inline-end: .1rem;
+  margin-inline-start: 0;
+  font-size: .6rem;
+}

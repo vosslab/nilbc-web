@@ -18,6 +18,8 @@
 
 ### Behavior or Interface Changes
 
+- Mark links to external websites with the Font Awesome external-link icon and an accessible
+  description. Video posters show the marker when they link out to YouTube.
 - Add generated show-page routes for the nearest earlier and later events at the same venue and
   in the same documented series. Keep the existing date sequence alongside those choices.
 - Add named next steps from a build, a builder, or a display requirement into the related public
