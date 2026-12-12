@@ -7,23 +7,7 @@ description: Explore the trains, cities, castles, spacecraft, and characters tha
 
 Trains run through many of our displays. Members also bring cities, castles, spacecraft, and character builds. Each public show combines work from different builders.
 
-<nav class="build-theme-ribbon" aria-label="Explore build themes" markdown="1">
-
-**Explore themes**
-
-- [Trains](trains.md)
-- [Cities &amp; skyscrapers](cities.md)
-- [Castles](castles.md)
-- [Creatures &amp; characters](creatures.md)
-- [Space](space.md)
-- [Planes](planes.md)
-- [Holiday](holiday.md)
-- [Halloween](halloween.md)
-- [Star Wars](star-wars.md)
-- [Harry Potter](harry-potter.md)
-- [Disney &amp; Pixar](disney.md)
-
-</nav>
+<!-- build-theme-ribbon -->
 
 <aside class="matchstick-note" markdown="1">
 

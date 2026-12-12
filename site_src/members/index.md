@@ -37,7 +37,7 @@ terms used in the standards.
 
 ## Choose a shared build
 
-Bring a [train or rail yard](../builds/index.md#trains), a [city scene](../builds/index.md#cities),
+Bring a [train or rail yard](../builds/trains.md), a [city scene](../builds/cities.md),
 or a [Castle Collab module](../castle.md). The [display themes](../standards/themes.md) and your
 coordinator help place it in the show layout.
 

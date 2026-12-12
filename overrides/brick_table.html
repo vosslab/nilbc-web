@@ -84,8 +84,9 @@
 {% endmacro %}
 
 {% block content %}
+  {% set intro, more_builds = super().split("<!-- brick-table-more-builds -->", 1) %}
   <form class="brick-table" aria-label="Brick table" autocomplete="off">
-    <div class="brick-intro">{{ super() }}</div>
+    <div class="brick-intro">{{ intro }}</div>
     <div class="supply">
       <div class="pile" aria-hidden="true">
         {% for n in range(supply) %}
@@ -104,4 +105,6 @@
     </div>
     <p class="brick-fallback">To play, use a browser with CSS :has() and container query support.</p>
   </form>
+  {{ more_builds }}
+  {% include "partials/build_theme_ribbon.html" %}
 {% endblock %}

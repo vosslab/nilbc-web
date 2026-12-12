@@ -37,8 +37,7 @@ The show took place at the Warrenville Park District Recreation Center,
 ## A returning clock tower
 
 The Hill Valley town square gives another *Back to the Future* connection after the clock tower at the
-[2016 Cantigny Christmas Show](../2016-12-cantigny/index.md). Find more seasonal scenes in the
-[holiday-build trail](../../builds/holiday.md).
+[2016 Cantigny Christmas Show](../2016-12-cantigny/index.md).
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
@@ -96,6 +95,9 @@ The Hill Valley town square gives another *Back to the Future* connection after 
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+Follow the harbor into other [castle scenes](../../builds/castles.md), or see more
+[holiday displays](../../builds/holiday.md).
 
 ## External links
 

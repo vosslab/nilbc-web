@@ -76,17 +76,29 @@
       {% endif %}
     </nav>
   {% endif %}
-  {% set show_content = super() %}
-  {% if page and page.meta.show_discovery and '<div class="show-intro"' in show_content %}
-    {% set show_parts = show_content.split('<div class="show-intro"', 1) %}
+  {% set content_html = super() %}
+  {% if page and page.file.src_uri.startswith("builds/") and page.meta.template != "brick_table.html" %}
+    {% set ribbon_marker = "<!-- build-theme-ribbon -->" %}
+    {% if ribbon_marker in content_html %}
+      {% set intro, body = content_html.split(ribbon_marker, 1) %}
+      {{ intro }}
+    {% else %}
+      {# Material supplies an h1 when the Markdown has no title heading. #}
+      {% set intro, body = content_html.split("</h1>", 1) %}
+      {{ intro }}</h1>
+    {% endif %}
+    {% include "partials/build_theme_ribbon.html" %}
+    {{ body }}
+  {% elif page and page.meta.show_discovery and '<div class="show-intro"' in content_html %}
+    {% set show_parts = content_html.split('<div class="show-intro"', 1) %}
     {{ show_parts[0] }}
     {{ show_discovery(page.meta.show_discovery) }}
     <div class="show-intro"{{ show_parts[1] }}
   {% elif page and page.meta.show_discovery %}
-    {{ show_content }}
+    {{ content_html }}
     {{ show_discovery(page.meta.show_discovery) }}
   {% else %}
-    {{ show_content }}
+    {{ content_html }}
   {% endif %}
 {% endblock %}
 

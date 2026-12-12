@@ -19,3 +19,9 @@ How high can you stack them? Save a spot at the top for my tail!
 You can also pick a number and choose **Place brick**.
 
 <p class="brick-keys">Use Tab (Option+Tab in Safari) to move between controls, arrow keys to aim and Space to place or undo.</p>
+
+<!-- brick-table-more-builds -->
+
+Looking for your next tower? See turrets in [Castles](castles.md), skylines in
+[Cities &amp; skyscrapers](cities.md), and the landmarks that inspired
+[JIM's builds](builder-profiles/index.md#jim).

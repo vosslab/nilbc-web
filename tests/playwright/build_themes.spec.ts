@@ -1,5 +1,58 @@
 import { expect, test } from "@playwright/test";
 
+test.use({ javaScriptEnabled: false });
+
+// The named ribbon and the current page state come from overrides/partials/build_theme_ribbon.html.
+test("the ribbon stays available across Builds and marks the current theme", async ({ page }) => {
+  const ribbon = page.getByRole("navigation", { name: "Explore build themes" });
+  await page.goto("/builds/");
+  const themeUrls = await ribbon
+    .getByRole("link")
+    .evaluateAll((links) => links.map((link) => (link as HTMLAnchorElement).href));
+  expect(themeUrls).toHaveLength(11);
+  for (const url of themeUrls) {
+    await page.goto(url);
+    await expect(ribbon).toBeVisible();
+    const currentTheme = ribbon.locator('[aria-current="page"]');
+    await expect(currentTheme).toBeVisible();
+    const otherThemes = await ribbon
+      .getByRole("link")
+      .evaluateAll((links) => links.map((link) => (link as HTMLAnchorElement).href));
+    expect(otherThemes).toEqual(themeUrls.filter((themeUrl) => themeUrl !== url));
+  }
+
+  await page.goto("/builds/builder-profiles/");
+  await expect(ribbon.getByRole("link")).toHaveCount(11);
+  await page.goto("/builds/brick-table/");
+  await expect(ribbon.getByRole("link")).toHaveCount(11);
+  const table = page.getByRole("form", { name: "Brick table" });
+  const tableEnd = await table.evaluate((form) => form.getBoundingClientRect().bottom);
+  const ribbonStart = await ribbon.evaluate((nav) => nav.getBoundingClientRect().top);
+  expect(ribbonStart).toBeGreaterThan(tableEnd);
+});
+
+test("a visitor can follow a different theme from the same show by keyboard", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/builds/");
+  await page
+    .getByRole("navigation", { name: "Explore build themes" })
+    .getByRole("link", { name: "Cities & skyscrapers", exact: true })
+    .press("Enter");
+  await expect(page).toHaveURL(/\/builds\/cities\/$/);
+  await page
+    .getByRole("heading", { name: "Northbrook Public Library, October 2026" })
+    .getByRole("link")
+    .press("Enter");
+  await expect(page).toHaveURL(/\/shows\/2026-10-northbrook\/$/);
+  await page.getByRole("link", { name: "Halloween builds", exact: true }).press("Enter");
+  await expect(page).toHaveURL(/\/builds\/halloween\/$/);
+  await page
+    .getByRole("heading", { name: "Cary Area Public Library, October 2012" })
+    .getByRole("link")
+    .press("Enter");
+  await expect(page).toHaveURL(/\/shows\/2012-10-cary\/$/);
+});
+
 test("the build-theme ribbon keeps public photo trails keyboard reachable", async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
   try {

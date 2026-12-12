@@ -45,7 +45,6 @@ test.describe("dragging bricks", () => {
     };
     const place = table.getByRole("checkbox", { name: "Place brick" });
     const bricks = table.locator(".landing .brick:visible");
-    const tabletop = (await table.locator(".tabletop").boundingBox())!;
     const count = table.getByRole("status");
 
     await aim();
@@ -67,6 +66,8 @@ test.describe("dragging bricks", () => {
     expect((await bricks.first().boundingBox())!.x).toBeCloseTo(bottom.x, 0);
     expect((await bricks.last().boundingBox())!.y).toBeCloseTo(top.y, 0);
 
+    // Playwright may scroll to the placement controls while building the stack.
+    const tabletop = (await table.locator(".tabletop").boundingBox())!;
     await page.mouse.move(bottom.x + bottom.width / 2, bottom.y + bottom.height / 2);
     await page.mouse.down();
     await page.mouse.move(tabletop.x + tabletop.width - 10, tabletop.y + tabletop.height / 2);

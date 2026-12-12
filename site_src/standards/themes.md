@@ -16,7 +16,7 @@ Pick a theme the whole family can enjoy.
 
 </aside>
 
-Start with a [train or rail yard](../builds/index.md#trains), [city scene](../builds/index.md#cities),
-[castle](../builds/index.md#castles), or [character build](../builds/index.md#creatures). The
+Start with a [train or rail yard](../builds/trains.md), [city scene](../builds/cities.md),
+[castle](../builds/castles.md), or [character build](../builds/creatures.md). The
 [show gallery](../shows/gallery.md) shows those ideas at past exhibitions. When an idea will join a
 shared layout, confirm its space and connections with the [club display standards](index.md).

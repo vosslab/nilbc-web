@@ -113,7 +113,7 @@ Eric recalled joining NILTC in 2002, traced the club's evolving train displays, 
 
 <time datetime="2022-04-30">April 30, 2022</time>
 
-Sarah described the challenges of a Ninjago-inspired dragon train and a LEGO recreation of the Sanctuary from The Walking Dead. Explore [creatures and characters](../index.md#creatures).
+Sarah described the challenges of a Ninjago-inspired dragon train and a LEGO recreation of the Sanctuary from The Walking Dead. Explore [creatures and characters](../creatures.md).
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid02tZPtSNXXD9cctL5jFcrJTPRDPRxR6krx2MC1mkEHYEDcxgLys35JgG1T7zVo9Mgdl">Read the original Facebook post</a>
 
@@ -173,7 +173,7 @@ Rob described how walking around Chicago skyscrapers helps him capture their det
 
 <time datetime="2023-02-24">February 24, 2023</time>
 
-Kevin shared original Prairie-style architecture and recognizable roadside landmarks, including a Culver's visitors called out by name. Explore [cities and landmarks](../index.md#cities).
+Kevin shared original Prairie-style architecture and recognizable roadside landmarks, including a Culver's visitors called out by name. Explore [cities and skyscrapers](../cities.md).
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid0T9AmRnFzafCaDcvxJrPEEqRuoabQ38gqvfzRUTZc3tCr2GfRbNjEQvYdWCKKCyJWl">Read the original Facebook post</a>
 

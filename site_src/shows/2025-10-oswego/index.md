@@ -97,6 +97,9 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 
 <!-- END GENERATED: show-photo-gallery -->
 
+Follow the drawbridge into more [castle builds](../../builds/castles.md), or see more
+[jets and airfields](../../builds/planes.md).
+
 ## External links
 
 <!-- BEGIN GENERATED: show-photo-credit -->

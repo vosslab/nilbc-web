@@ -89,6 +89,9 @@ Jason, Kerry, Mark, Neil, Roger, Stash, Susan, Tyler.
 
 <!-- END GENERATED: show-photo-gallery -->
 
+Find more [creatures and characters](../../builds/creatures.md) like the animals on the shelves,
+or compare the blue-and-gray ship with other [space builds](../../builds/space.md).
+
 ## External links
 
 - [Algonquin Public Library](https://www.aapld.org/)

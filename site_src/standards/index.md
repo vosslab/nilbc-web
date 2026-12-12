@@ -41,7 +41,7 @@ Double straight track placement from the club's [track specifications](track-spe
 
 - [Historic road-power project](power-distribution-through-brick-built-roads.md)
   preserves Jim Pirzyk's 2017 presentation and model files for lighting brick-built streets. Pair it
-  with the [city and landmark builds](../builds/index.md#cities) that give a streetscape a home.
+  with the [city and landmark builds](../builds/cities.md) that give a streetscape a home.
 
 ## LEGO train references
 

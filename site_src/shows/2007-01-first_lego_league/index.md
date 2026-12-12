@@ -134,6 +134,9 @@ The club brought a small display to the state robotics tournament.
 
 <!-- END GENERATED: show-photo-gallery -->
 
+See how this cockpit compares to other [space builds](../../builds/space.md), or find
+more [Harry Potter scenes](../../builds/harry-potter.md) beyond the Quidditch stands.
+
 ## External links
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=227219)

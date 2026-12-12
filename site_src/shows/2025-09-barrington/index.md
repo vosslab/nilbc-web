@@ -98,6 +98,9 @@ Adam, Anna, Derek, Eric, Jason, Kerry, Mark, Matt, Neil, Rob, Roger.
 
 <!-- END GENERATED: show-photo-gallery -->
 
+Follow the freight yard into more [train displays](../../builds/trains.md), or compare
+the helicopters with other [planes and airfields](../../builds/planes.md).
+
 ## External links
 
 <!-- BEGIN GENERATED: show-photo-credit -->

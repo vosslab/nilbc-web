@@ -11,7 +11,8 @@
   show archive.
 - Add a public Castle builds route for visitors. Keep the Castle Collab page focused on member
   module requirements and show planning.
-- Add a theme ribbon near the top of Worlds we build for direct exploration by subject.
+- Add a shared theme ribbon to every Builds page, with a folder tab for the current theme and
+  links to all the other themes. The Brick table puts the ribbon below the play area.
 - Add compact themed photo collections that reuse credited show images and return readers to
   their source shows.
 
@@ -21,6 +22,8 @@
   in the same documented series. Keep the existing date sequence alongside those choices.
 - Add named next steps from a build, a builder, or a display requirement into the related public
   example or planning guidance.
+- Link eight shows directly to the two build themes they feature. Give the Brick table and
+  What Will You Make? three destinations in their content and link member guidance to theme pages.
 
 ### Fixes and Maintenance
 
@@ -40,6 +43,7 @@
 - Check drag placement and cancellation, plus stacking, keyboard controls and reset with
   JavaScript disabled.
 - Check generated relationship metadata, local links, and the rendered site after catalog edits.
+- Check the three-destination minimum with `devel/check_content_links.py` after building the site.
 
 ## 2026-12-02
 
