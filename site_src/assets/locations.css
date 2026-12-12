@@ -216,28 +216,43 @@
 .md-typeset .library-map__directory-link { margin-block: .5rem .8rem; }
 .library-map__directory-link a { font-weight: 700; }
 
-.library-map__directory {
+.library-directory {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: .8rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
   align-items: start;
 }
 
-.library-map__town {
+.library-directory__card {
+  min-inline-size: 0;
   border: 1px solid var(--nilbc-rule);
   border-radius: var(--nilbc-radius);
-  padding: .7rem .85rem;
+  padding: .85rem 1rem;
+  background: var(--nilbc-surface);
+  overflow-wrap: anywhere;
+}
+
+.library-directory__card,
+.library-directory__location {
   scroll-margin-block-start: 4rem;
 }
 
-.library-map__town:target { border-color: var(--nilbc-blue-deep); background: var(--nilbc-surface); }
-.library-map__venue { scroll-margin-block-start: 4rem; }
-.library-map__venue:target > h3 { color: var(--nilbc-blue-deep); }
-.md-typeset .library-map__town h2 { margin-block: 0 .25rem; font-size: 1.15rem; font-weight: 750; }
-.md-typeset .library-map__town h3 { margin-block: .45rem .2rem; font-size: .95rem; font-weight: 700; }
-.md-typeset .library-map__town-region { margin-block: 0 .4rem; color: var(--nilbc-muted); font-size: .8rem; }
-.md-typeset .library-map__shows { margin-block: .3rem 0; }
-.library-map__show-date { color: var(--nilbc-muted); }
+.library-directory__card:is(:target, :focus-visible, :has(.library-directory__location:target)) {
+  outline: 2px solid var(--nilbc-blue-deep);
+  outline-offset: 2px;
+}
+
+.md-typeset .library-directory__card h2 { margin-block: 0 .2rem; font-size: 1.15rem; font-weight: 750; }
+.md-typeset .library-directory__card h3 {
+  margin-block: .65rem .25rem;
+  padding-block-start: .6rem;
+  border-block-start: 1px solid var(--nilbc-rule);
+  font-size: .85rem;
+  font-weight: 750;
+}
+.md-typeset .library-directory__card p { margin-block: 0 .5rem; }
+.library-directory__location { color: var(--nilbc-muted); font-size: .8rem; }
+.md-typeset .library-directory__shows { margin-block: 0; }
 
 @media (forced-colors: active) {
   /* Keep the legend matched to the explicitly colored inline map. */

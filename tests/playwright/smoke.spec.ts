@@ -9,6 +9,32 @@ const primaryLinks = [
   "Press & coverage",
 ];
 
+test("the header club name links home on desktop and mobile without JavaScript", async ({
+  browser,
+}) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, hasTouch: true });
+  try {
+    const page = await context.newPage();
+    const title = page
+      .getByRole("banner")
+      .getByRole("link", { name: "Northern Illinois Brick Club (NILBC)", exact: true });
+
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto("/shows/past-shows/");
+    await title.click();
+    await expect(page).toHaveURL("/");
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/shows/past-shows/");
+    await title.focus();
+    await expect(title).toBeFocused();
+    await title.tap();
+    await expect(page).toHaveURL("/");
+  } finally {
+    await context.close();
+  }
+});
+
 test("Home puts the next public show and visitor links in the first view", async ({ page }) => {
   await page.setViewportSize({ width: 1180, height: 738 });
   await page.goto("/");

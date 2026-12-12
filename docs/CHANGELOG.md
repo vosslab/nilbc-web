@@ -18,9 +18,14 @@
 
 ### Behavior or Interface Changes
 
+- Put Glenside Library on the map for its December show and use a single Geneva Public
+  Library pin for the James Street and Seventh Street buildings.
+- Give each press story a summary card with a link to the show or related club material and a
+  separate link to the original coverage.
+- Link the club name in the site header to the homepage.
 - Give the library show map an atlas-style interstate layer, quieter boundaries, and a Lake
   Michigan gradient. Color host districts by archive region and link pins to the standalone
-  Library show directory.
+  Library show directory, where each branch has a card with directions and show history.
 - Mark links to external websites with the Font Awesome external-link icon and an accessible
   description. Video posters show the marker when they link out to YouTube.
 - Add generated show-page routes for the nearest earlier and later events at the same venue and

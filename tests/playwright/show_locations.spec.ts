@@ -186,13 +186,13 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(branchUrl.href);
 
-  const branch = page.locator(branchUrl.hash);
+  const branch = page.getByRole("article").and(page.locator(branchUrl.hash));
   await expect(branch).toBeFocused();
   await expect(branch.getByRole("link", { name: /^Directions to/ })).toHaveAttribute(
     "href",
     /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&destination=/,
   );
-  const showLink = branch.locator(".library-map__shows a").first();
+  const showLink = branch.getByRole("list").getByRole("link").first();
   await expect(showLink).toBeVisible();
   await showLink.click();
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
@@ -204,6 +204,22 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await expect(
     page.getByRole("heading", { name: "Library show directory", level: 1 }),
   ).toBeVisible();
+  await page.goto("/shows/library-map/");
+  const geneva = page.getByRole("link", { name: /^Geneva Public Library/ });
+  await expect(geneva).toHaveCount(1);
+  await geneva.click();
+  await expect(page).toHaveURL(/\/shows\/library-directory\/#library-town-geneva$/);
+  for (const [branchName, street] of [
+    ["Geneva Public Library - James Street", "127 James St"],
+    ["Geneva Public Library - Seventh Street", "227 S Seventh St"],
+  ] as const) {
+    const card = page.getByRole("article", { name: branchName, exact: true });
+    await expect(card.getByRole("heading", { name: "Past shows" })).toBeVisible();
+    await expect(
+      card.getByRole("link", { name: `Directions to ${street}`, exact: false }),
+    ).toBeVisible();
+    await expect(card.getByRole("list").getByRole("link").first()).toBeVisible();
+  }
 
   const noJavaScript = await browser.newContext({ javaScriptEnabled: false });
   const noJavaScriptPage = await noJavaScript.newPage();
@@ -232,6 +248,15 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
     await touchPage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
   ).toBe(true);
   await touch.close();
+});
+
+test("the Glenside Library pin opens its December show from the directory", async ({ page }) => {
+  await page.goto("/shows/library-map/");
+  await page.getByRole("link", { name: "Glenside Library", exact: true }).click();
+  const card = page.getByRole("article", { name: "Glenside Library", exact: true });
+  await expect(card).toContainText("25 E Fullerton Ave");
+  await card.getByRole("link", { name: "Dec 12-13, 2026" }).click();
+  await expect(page).toHaveURL(/\/shows\/2026-12-glendale_heights\/$/);
 });
 
 test("show pages pair their real venue with a compact local map", async ({ browser }) => {

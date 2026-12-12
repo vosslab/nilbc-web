@@ -42,6 +42,8 @@ MAP_HEIGHT = 590
 MAP_PADDING = 28
 MAP_BOUNDS = (-88.63, -87.18, 41.43, 42.35)
 MIDWEST_MAP_BOUNDS = (-104.15, -80.45, 35.9, 49.5)
+GENEVA_CURRENT_LIBRARY = "geneva_public_library_seventh_street"
+GENEVA_FORMER_LIBRARY = "geneva_public_library"
 MIDWEST_STATE_COLORS = {
 	"IA": "#d9e6ca", "IL": "#c8ded9", "IN": "#f6ddb0", "KS": "#c8ded9",
 	"MI": "#d1e4f2", "MN": "#f6ddb0", "MO": "#f2d4c6", "ND": "#d9e6ca",
@@ -96,8 +98,9 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 	if page.file.src_uri == "shows/library-directory.md":
 		if markdown.count(DIRECTORY_MARKER) != 1:
 			raise ValueError(f"shows/library-directory.md must contain one {DIRECTORY_MARKER} marker")
-		towns = _library_towns(catalog(), _today(), _load_municipalities())
-		return markdown.replace(DIRECTORY_MARKER, _directory_html(towns, venue_locations()))
+		today = _today()
+		towns = _library_towns(catalog(), today, _load_municipalities())
+		return markdown.replace(DIRECTORY_MARKER, _directory_html(towns, venue_locations(), today))
 	show_match = SHOW_PAGE_PATTERN.fullmatch(page.file.src_uri)
 	if show_match is None:
 		return markdown
@@ -116,8 +119,8 @@ def render_library_map(shows: list[Show], today: date) -> str:
 	if not towns:
 		html = (
 			'<section class="library-map library-map__empty" aria-labelledby="library-map-heading">'
-		'<h2 class="visually-hidden" id="library-map-heading">Past library hosts</h2>'
-			"<p>Completed library shows will appear here as the catalog is mapped.</p>"
+			'<h2 class="visually-hidden" id="library-map-heading">Library show hosts</h2>'
+			"<p>Library shows will appear here as the catalog is mapped.</p>"
 			"</section>"
 		)
 		return html
@@ -135,14 +138,14 @@ def render_library_map(shows: list[Show], today: date) -> str:
 	show_count = sum(len(show_list) for venues in towns.values() for show_list in venues.values())
 	html = (
 		'<section class="library-map" aria-labelledby="library-map-heading">'
-		'<h2 class="visually-hidden" id="library-map-heading">Past library hosts</h2>'
-		f"<p>{place_count} Chicagoland communities have hosted {show_count} recorded library shows.</p>"
+		'<h2 class="visually-hidden" id="library-map-heading">Library show hosts</h2>'
+		f"<p>{show_count} recorded library shows across {place_count} Chicagoland communities.</p>"
 		'<p class="library-map__directory-link"><a href="../library-directory/">'
 		"Open the library show directory</a></p>"
 		'<figure class="library-map__graphic">'
 		f'<svg viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}" role="group" '
 		'aria-labelledby="library-map-svg-title" aria-describedby="library-map-svg-description">'
-		'<title id="library-map-svg-title">Map of past library shows in Chicagoland</title>'
+		'<title id="library-map-svg-title">Map of library shows in Chicagoland</title>'
 		'<desc id="library-map-svg-description">Colored library districts show the regions used '
 		"in the past shows archive. Interstate shields help orient the map. "
 		"Pins open library or town entries in the library show directory.</desc>"
@@ -447,10 +450,16 @@ def _library_towns(
 	today: date,
 	municipalities: dict[str, tuple[float, float]],
 ) -> dict[str, dict[str, list[Show]]]:
-	"""Group completed library shows by their catalog municipality."""
+	"""Group completed and featured public library shows by municipality."""
 	towns: dict[str, dict[str, list[Show]]] = {}
 	for show in shows:
-		if not show.is_past(today) or show.venue.get("type") != "library":
+		if show.venue.get("type") != "library":
+			continue
+		featured = (
+			show.data.get("include_on_library_map") is True
+			and show.data.get("visitor_access", "public") == "public"
+		)
+		if not (show.is_past(today) or featured):
 			continue
 		municipality = show.venue.get("city")
 		if not isinstance(municipality, str):
@@ -463,6 +472,8 @@ def _library_towns(
 		for show_list in by_venue.values():
 			show_list.sort(key=lambda show: (show.start, show.id), reverse=True)
 	return dict(sorted(towns.items(), key=lambda item: item[0].casefold()))
+
+
 def _projection(bounds: tuple[float, ...] = MAP_BOUNDS) -> dict[str, float]:
 	"""Fit the selected longitude/latitude bounds into the common SVG viewport."""
 	minimum_longitude, maximum_longitude, minimum_latitude, maximum_latitude = bounds
@@ -612,9 +623,10 @@ def _markers_svg(
 	locations: dict[str, dict],
 	projection: dict[str, float],
 ) -> str:
-	"""Link verified building points and use town centers for other recorded venues."""
+	"""Link building points or town centers, sharing a pin for Geneva's two addresses."""
 	parts = []
 	for town, venues in towns.items():
+		shared_geneva = {GENEVA_CURRENT_LIBRARY, GENEVA_FORMER_LIBRARY}.issubset(venues.keys() & locations.keys())
 		if any(venue_id not in locations for venue_id in venues):
 			latitude, longitude = municipalities[town]
 			x, y = _point(longitude, latitude, projection)
@@ -623,12 +635,14 @@ def _markers_svg(
 			)
 		for venue_id, show_list in venues.items():
 			location = locations.get(venue_id)
-			if location is None:
+			if location is None or (shared_geneva and venue_id == GENEVA_FORMER_LIBRARY):
 				continue
-			coordinates = location["coordinates"]
-			latitude, longitude = coordinates
+			latitude, longitude = location["coordinates"]
 			x, y = _point(longitude, latitude, projection)
-			parts.append(_marker_link(x, y, _venue_anchor(venue_id), _venue_name(show_list[0])))
+			if shared_geneva and venue_id == GENEVA_CURRENT_LIBRARY:
+				parts.append(_marker_link(x, y, _town_anchor(town), "Geneva Public Library"))
+			else:
+				parts.append(_marker_link(x, y, _venue_anchor(venue_id), _venue_name(show_list[0])))
 	return "".join(parts)
 
 
@@ -707,44 +721,56 @@ def _county_label_position(
 	return position
 
 
-def _directory_html(towns: dict[str, dict[str, list[Show]]], locations: dict[str, dict]) -> str:
-	"""Create the no-JavaScript A-Z directory backing every map marker."""
+def _directory_html(towns: dict[str, dict[str, list[Show]]], locations: dict[str, dict], today: date) -> str:
+	"""Render one card per venue in town and branch order."""
 	if not towns:
-		return "<p>Completed library shows will appear here as the catalog is mapped.</p>"
+		return "<p>Library shows will appear here as the catalog is mapped.</p>"
 	entries = []
 	for town, venues in towns.items():
-		venue_html = []
-		for venue_id, show_list in sorted(venues.items(), key=lambda item: _venue_name(item[1][0]).casefold()):
-			show_links = []
-			for show in show_list:
-				show_links.append(_show_link(show))
-			venue_name = _venue_name(show_list[0])
-			location = locations.get(venue_id)
-			address = location["address"] if location is not None else None
-			directions = ""
-			if address is not None:
-				url = f"https://www.google.com/maps/dir/?api=1&destination={quote_plus(address)}"
-				directions = f'<p><a href="{escape(url)}">Directions to {escape(address)}</a></p>'
-			venue_html.append(
-				f'<li class="library-map__venue" id="{_venue_anchor(venue_id)}" tabindex="-1">'
-				f'<h3>{escape(venue_name)}</h3>{directions}<ul class="library-map__shows">'
-				f"{''.join(show_links)}</ul></li>"
-			)
-		regions = sorted({_show_region(show_list[0]) for show_list in venues.values()})
-		entries.append(
-			f'<section class="library-map__town" id="{_town_anchor(town)}" tabindex="-1">'
-			f'<h2>{escape(town)}</h2><p class="library-map__town-region">{escape(", ".join(regions))}</p>'
-			f"<ul>{''.join(venue_html)}</ul></section>"
-		)
-	directory = f'<div class="library-map__directory">{"".join(entries)}</div>'
+		town_anchor = _town_anchor(town)
+		branches = sorted(venues.values(), key=lambda shows: _venue_name(shows[0]).casefold())
+		for show_list in branches:
+			entries.append(_library_card(town, show_list, locations.get(show_list[0].venue_id), town_anchor, today))
+			# A shared pin starts at that town's first card in reading order.
+			town_anchor = ""
+	directory = f'<div class="library-directory">{"".join(entries)}</div>'
 	return directory
 
 
+def _library_card(town: str, shows: list[Show], location: dict | None, town_anchor: str, today: date) -> str:
+	"""Keep the town and venue fragment targets with the corresponding card content."""
+	show = shows[0]
+	venue_anchor = _venue_anchor(show.venue_id)
+	heading_id = f"{venue_anchor}-heading"
+	town_attributes = f' id="{town_anchor}" tabindex="-1"' if town_anchor else ""
+	address = _venue_address(show.venue, location)
+	directions = ""
+	if address:
+		url = f"https://www.google.com/maps/dir/?api=1&destination={quote_plus(address)}"
+		address_html = escape(address)
+		directions = (
+			f'<p>{address_html}<br />'
+			f'<a href="{escape(url)}" aria-label="Directions to {address_html}">Directions</a></p>'
+		)
+	show_links = "".join(_show_link(show) for show in shows)
+	list_heading = "Past shows" if show.is_past(today) else "Show dates"
+	card = (
+		f'<article class="library-directory__card" id="{venue_anchor}" '
+		f'tabindex="-1" aria-labelledby="{heading_id}">'
+		f'<h2 id="{heading_id}">{escape(_venue_name(show))}</h2>'
+		f'<p class="library-directory__location"{town_attributes}>'
+		f"{escape(town)} &middot; {escape(_show_region(show))}</p>"
+		f'{directions}<h3>{list_heading}</h3><ul class="library-directory__shows">{show_links}</ul>'
+		"</article>"
+	)
+	return card
+
+
 def _show_link(show: Show) -> str:
-	"""Link a past show by date, omitting a venue-name duplicate in its own listing."""
+	"""Link a show by date, omitting a venue-name duplicate in its own listing."""
 	date_label = _date_label(show)
 	date_html = (
-		f'<time class="library-map__show-date" datetime="{show.start.isoformat()}">'
+		f'<time datetime="{show.start.isoformat()}">'
 		f"{escape(date_label)}</time>"
 	)
 	venue_name = _venue_name(show)

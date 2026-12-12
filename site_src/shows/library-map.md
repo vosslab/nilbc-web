@@ -1,6 +1,6 @@
 ---
 title: Library show map
-description: Find Chicagoland towns and libraries that have hosted a Northern Illinois Brick Club show.
+description: Find Northern Illinois Brick Club shows at Chicagoland libraries.
 ---
 
 # Library show map

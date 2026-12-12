@@ -8,7 +8,7 @@ test("links that leave the site have a visible icon and accessible description",
   await page.goto("/news/");
 
   const story = page.getByRole("link", {
-    name: "Building creativity with Legos",
+    name: "Open the original: Building creativity with Legos",
     exact: true,
   });
   await expect(story).toHaveAccessibleDescription("External site");
@@ -31,4 +31,18 @@ test("links that leave the site have a visible icon and accessible description",
   await expect(
     page.getByRole("link", { name: "Watch the display video" }),
   ).toHaveAccessibleDescription("External site");
+});
+
+test("press cards summarize stories and link to their shows on the club site", async ({ page }) => {
+  await page.goto("/news/");
+
+  const card = page.locator(".press-card").filter({
+    has: page.getByRole("heading", { name: "For LEGO fans, show in St. Charles hits the spot" }),
+  });
+  await expect(card).toContainText("city waterfront");
+
+  const show = card.getByRole("link", { name: /Explore St\. Charles Public Library/ });
+  await expect(show).not.toHaveAttribute("data-external-link");
+  await show.click();
+  await expect(page).toHaveURL(/\/shows\/2025-03-st_charles\/$/);
 });

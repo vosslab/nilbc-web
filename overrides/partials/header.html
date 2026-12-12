@@ -7,7 +7,7 @@
       {% include ".icons/material/menu.svg" %}
       <span class="visually-hidden">Open navigation</span>
     </a>
-    <span class="site-club-name">{{ config.site_name }} <strong>(NILBC)</strong></span>
+    <a href="{{ nav.homepage.url | url }}" class="site-club-name"{% if page and page.is_homepage %} aria-current="page"{% endif %}>{{ config.site_name }} <strong>(NILBC)</strong></a>
     {# Material manages the palette while the header exposes one light/dark action. #}
     <div hidden>{% include "partials/palette.html" %}</div>
     {% include "partials/javascripts/palette.html" %}

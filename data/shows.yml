@@ -607,6 +607,7 @@ events:
   venue: glenside_library
   start_date: '2026-12-12'
   end_date: '2026-12-13'
+  include_on_library_map: true
   hours: Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
   host_links:
     - label: Saturday event information from the host

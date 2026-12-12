@@ -12,6 +12,9 @@ import collections.abc
 # PIP3 modules
 import yaml
 
+# Local modules
+import site_hooks.shows
+
 
 DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
 SECTIONS = {"television": "Television", "article": "Articles", "guide": "Local guides"}
@@ -98,18 +101,48 @@ def _read_entries(filename: str, required: tuple[str, ...], optional: tuple[str,
 
 def _load_catalog() -> list[dict]:
 	"""Load validated press entries in reverse chronological order."""
-	entries = _read_entries("news.yml", ("kind", "outlet", "title", "url"), ("date",))
+	entries = _read_entries("news.yml", ("kind", "outlet", "title", "url", "summary"), ("date", "show", "related"))
+	shows = {show.id: show for show in site_hooks.shows.catalog(include_unlisted=True)}
 	catalog = []
 	for index, entry in enumerate(entries, start=1):
 		source = f"data/news.yml entry {index}"
 		if entry["kind"] not in SECTIONS:
 			raise ValueError(f"{source}: kind must be television, article, or guide")
 		day = _read_date(entry["date"], source) if "date" in entry else None
-		catalog.append({**entry, "date": day})
+		local_url, local_label = _local_destination(entry, shows, source)
+		catalog.append({**entry, "date": day, "local_url": local_url, "local_label": local_label})
 
 	return sorted(
 		catalog, key=lambda entry: entry["date"].toordinal() if entry["date"] else 0, reverse=True
 	)
+
+
+def _local_destination(entry: dict, shows: dict[str, site_hooks.shows.Show], source: str) -> tuple[str, str]:
+	"""Use a catalog show for exact coverage, or a labeled related page for broader stories."""
+	if "show" in entry:
+		show_id = entry["show"]
+		if "related" in entry or not isinstance(show_id, str) or show_id not in shows:
+			raise ValueError(f"{source}: show must be a catalog show ID and stand on its own")
+		show = shows[show_id]
+		path = f"shows/{show.id}/index.md"
+		label = f"Explore {show.archive_name} ({show.start:%B %Y})"
+	else:
+		related = entry.get("related")
+		if not isinstance(related, dict) or related.keys() != {"path", "label"}:
+			raise ValueError(f"{source}: add a show or a related page with a path and label")
+		path = related["path"]
+		label = related["label"]
+		if not isinstance(label, str) or not label.strip():
+			raise ValueError(f"{source}: related label must be a nonempty string")
+
+	if not isinstance(path, str) or not re.fullmatch(r"[a-z0-9_-]+(?:/[a-z0-9_-]+)*\.md(?:#[a-z0-9_-]+)?", path):
+		raise ValueError(f"{source}: local destination must be a supported site Markdown path")
+	page, separator, anchor = path.partition("#")
+	if not (DATA_DIR.parent / "site_src" / page).is_file():
+		raise ValueError(f"{source}: local destination {page} does not exist")
+	route = page.removesuffix(".md").removesuffix("/index")
+	url = f"../{route}/{separator}{anchor}" if route != "index" else f"../{separator}{anchor}"
+	return url, label
 
 
 def social_markdown() -> str:
@@ -147,18 +180,26 @@ def footer_config() -> str:
 	return yaml.safe_dump({"extra": {"social": _footer_social()}}, sort_keys=False)
 
 
-def _entry_list(entries: collections.abc.Iterable[dict]) -> str:
-	items = []
+def _entry_cards(entries: collections.abc.Iterable[dict], heading: str) -> str:
+	"""Render compact summaries, with site links before the original coverage links."""
+	cards = []
 	for entry in entries:
 		day = entry["date"]
 		date_text = ""
 		if day:
-			date_text = f'<time datetime="{day.isoformat()}">{day:%B} {day.day}, {day:%Y}</time> &middot; '
-		items.append(
-			f'<li>{date_text}{html.escape(entry["outlet"])} &mdash; '
-			f'<a href="{html.escape(entry["url"])}">{html.escape(entry["title"])}</a></li>'
+			date_text = f' &middot; <time datetime="{day.isoformat()}">{day:%B} {day.day}, {day:%Y}</time>'
+		title = html.escape(entry["title"])
+		cards.append(
+			f'<article class="press-card">\n'
+			f'<{heading}>{title}</{heading}>\n'
+			f'<p class="press-card__byline">{html.escape(entry["outlet"])}{date_text}</p>\n'
+			f'<p>{html.escape(entry["summary"])}</p>\n'
+			'<footer class="press-card__links">\n'
+			f'<a href="{html.escape(entry["local_url"])}">{html.escape(entry["local_label"])}</a>\n'
+			f'<a href="{html.escape(entry["url"])}" aria-label="Open the original: {title}">Open the original</a>\n'
+			'</footer>\n</article>'
 		)
-	return "\n".join(["<ul>", *items, "</ul>"])
+	return "\n".join(['<div class="press-grid">', *cards, "</div>"])
 
 
 def _decade(entry: dict) -> str:
@@ -177,7 +218,7 @@ def press_markdown() -> str:
 		sections.append(f"## {heading}")
 		if kind == "article":
 			for decade, articles in itertools.groupby(matching, key=_decade):
-				sections.extend([f"### {decade}", _entry_list(articles)])
+				sections.extend([f"### {decade}", _entry_cards(articles, "h4")])
 		else:
-			sections.append(_entry_list(matching))
+			sections.append(_entry_cards(matching, "h3"))
 	return "\n\n".join(sections)

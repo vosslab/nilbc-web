@@ -117,11 +117,15 @@ body, .md-typeset {
 }
 .site-club-name {
   margin-inline-end: auto;
+  padding-block: .15rem;
   padding-inline-end: .4rem;
+  color: inherit;
   font-size: clamp(.65rem, 2.1vw, .9rem);
   font-weight: 600;
   line-height: 1.1;
 }
+.site-club-name:hover { text-decoration: underline; text-underline-offset: .15em; }
+.site-club-name:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .site-club-name strong {
   font-size: 1.12em;
   font-weight: 800;

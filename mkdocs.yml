@@ -89,6 +89,7 @@ extra_css:
   - assets/build_theme_ribbon.css
   - assets/show_navigation.css
   - assets/locations.css
+  - assets/press_cards.css
 
 extra_javascript:
   - path: assets/theme_palette.js

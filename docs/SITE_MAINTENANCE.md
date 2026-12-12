@@ -716,15 +716,20 @@ Keep the assignment files with the club's PDF archive when backing up the ledger
 
 Add one entry per article, television segment, or local guide to [news.yml](../data/news.yml).
 Use `article`, `television`, or `guide` for `kind`. Provide an outlet, title, and direct public
-URL. Include a quoted publication date when known. The site groups entries by type and lists dated
-coverage newest first.
+URL, plus a brief original summary. Include a quoted publication date when known. Use `show`
+with the catalog ID for a story about a specific event. For a guide, a builder profile, or a story
+without a confirmed event, use `related` with a `path` relative to `site_src/` and a link
+`label` that describes the connection. The path can include a heading anchor. The site groups
+cards by type and lists dated coverage newest first.
 
 ```yaml
 - kind: television
   outlet: Example News
   title: A visit to the club's LEGO train display
   url: https://example.org/local-news/lego-trains
-  date: '2027-10-18'
+  date: '2025-03-24'
+  summary: A news team visits the club's March display at St. Charles Public Library.
+  show: 2025-03-st_charles
 ```
 
 Update [social.yml](../data/social.yml) to change the display order, `name`, or `url` of a club
@@ -769,7 +774,8 @@ Edit the public [display standards](../site_src/standards/index.md) as club prac
 
 The venue record in [shows.yml](../data/shows.yml) identifies the host and its city. Add a Census
 place point to [municipalities.yml](../data/locations/municipalities.yml) when the town is new.
-The map draws a library appearance after its final public day.
+The map draws a library appearance after its final public day. Set `include_on_library_map: true`
+on a public library show to list it in the map and directory before the show ends.
 
 Put a verified venue address, coordinates, and source in
 [venue_locations.yml](../data/locations/venue_locations.yml). Coordinates are `[latitude,
@@ -789,7 +795,7 @@ places, with separate points for the state labels. The build serves both map ass
 
 In [library_service_areas.json](../data/locations/library_service_areas.json), each service
 area lists matching catalog venue IDs in `venues`. Match the library operator rather than
-the town name. The map colors districts with completed shows by the venue's archive region.
+the town name. The map colors districts with listed shows by the venue's archive region.
 Pins link to town or branch entries in the separate Library show directory. The boundary snapshot
 is a simplified rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
 which requires attribution and disclosure of the derived change. The Nov. 28, 2026 snapshot
