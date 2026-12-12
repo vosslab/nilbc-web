@@ -31,6 +31,7 @@ CONTEXT_PATH = LOCATION_DIRECTORY / "chicagoland_context.json"
 MIDWEST_STATES_PATH = LOCATION_DIRECTORY / "midwest_states.json"
 MARKER = "<!-- library-show-map -->"
 DIRECTORY_MARKER = "<!-- library-show-directory -->"
+DIRECTORY_RECENT_SHOWS = 4
 SHOW_PAGE_PATTERN = re.compile(r"shows/([a-z0-9][a-z0-9_-]*)/index\.md")
 VENUE_MAP_ASSET = "assets/maps/chicagoland.svg"
 MIDWEST_MAP_ASSET = "assets/maps/midwest.svg"
@@ -67,6 +68,7 @@ PHONE_TOWN_LABELS = {"Barrington", "Elgin", "Joliet"}
 ROAD_LABEL_LOCATIONS = {
 	"I-55": (-88.163, 41.600), "I-88": (-88.495, 41.843), "I-90": (-88.546, 42.154),
 	"I-94": (-87.724, 41.948), "I-294": (-87.810, 41.730),
+	"I-290": (-87.85985, 41.87047), "I-355": (-88.01398, 41.64781), "IL-53": (-88.02827, 42.15493),
 }
 # Archive region names determine the fills. Colors are paired for paper and slate.
 REGION_COLORS = {
@@ -152,7 +154,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'aria-labelledby="library-map-svg-title" aria-describedby="library-map-svg-description">'
 		'<title id="library-map-svg-title">Map of library shows in Chicagoland</title>'
 		'<desc id="library-map-svg-description">Colored districts have recorded club shows and '
-		"gray districts have no recorded show. Interstate shields help orient the map. "
+		"gray districts have no recorded show. Interstate and state route signs help orient the map. "
 		"Pins open library or town entries in the library show directory.</desc>"
 		'<g aria-hidden="true">'
 		f'<rect class="library-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
@@ -167,6 +169,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'<li><span class="library-map__key library-map__key--branch" aria-hidden="true"></span>Library building</li>'
 		'<li><span class="library-map__key library-map__key--approximate" aria-hidden="true"></span>Town center</li>'
 		'<li><span class="library-map__key library-map__key--road" aria-hidden="true"></span>Interstate</li>'
+		'<li><span class="library-map__key library-map__key--state-road" aria-hidden="true"></span>Illinois route</li>'
 		"</ul>"
 		'<p>Select a pin to see the shows at that library. Colored districts have recorded shows '
 		'and use the regions from the show archive. Generalized district boundaries from the '
@@ -602,19 +605,30 @@ def _district_path(rings: list[list[list[float]]], projection: dict[str, float])
 
 
 def _context_svg(context: dict, projection: dict[str, float]) -> str:
-	"""Draw the lake, cased interstate lines, and route shields behind the community pins."""
+	"""Draw the lake, roads, and route signs behind the community pins."""
 	lake_paths = "".join(_ring_path(ring, projection) for ring in context["lake"])
-	roads = []
+	interstates = []
+	state_roads = []
 	shields = []
 	for name, lines in context["roads"].items():
+		is_state_route = name.startswith("IL-")
+		roads = state_roads if is_state_route else interstates
 		paths = "".join(_line_path(line, projection) for line in lines)
 		roads.append(f'<path d="{paths}"><title>{escape(name)}</title></path>')
-		longitude, latitude = ROAD_LABEL_LOCATIONS[name]
+		label_position = ROAD_LABEL_LOCATIONS.get(name)
+		if label_position is None:
+			continue
+		longitude, latitude = label_position
 		x, y = _point(longitude, latitude, projection)
+		shield = "state-shield" if is_state_route else "interstate-shield"
+		label_class = "library-map__road-label"
+		if is_state_route:
+			label_class += " library-map__road-label--state"
+		_, number = name.split("-", 1)
 		shields.append(
-			f'<g class="library-map__road-shield" transform="translate({x:.1f} {y:.1f})">'
-			f'<title>{escape(name)}</title><use href="#library-map-shield" />'
-			f'<text class="library-map__road-label" y="8" text-anchor="middle">{escape(name[2:])}</text></g>'
+			f'<g class="library-map__road-shield" transform="translate({x:.1f} {y:.1f}) scale(.82)">'
+			f'<title>{escape(name)}</title><use href="#library-map-{shield}" />'
+			f'<text class="{label_class}" y="8" text-anchor="middle">{escape(number)}</text></g>'
 		)
 	svg = (
 		'<defs><linearGradient id="library-map-lake" x1="4%" y1="82%" x2="78%" y2="22%">'
@@ -626,14 +640,17 @@ def _context_svg(context: dict, projection: dict[str, float]) -> str:
 		'M 34 55 q 4 -2 8 0 t 8 0 M 94 62 q 3 -1.6 6 0 t 6 0" />'
 		'</pattern>'
 		f'<path id="library-map-lake-shape" fill-rule="evenodd" d="{lake_paths}" />'
-		f'<g id="library-map-interstates">{"".join(roads)}</g>'
-		'<g id="library-map-shield">'
+		f'<g id="library-map-interstates">{"".join(interstates)}</g>'
+		f'<g id="library-map-state-roads">{"".join(state_roads)}</g>'
+		'<g id="library-map-interstate-shield">'
 		'<path class="library-map__shield-body" d="M -21 -14 Q -13 -11 0 -15 Q 13 -11 21 -14 '
 		'L 21 0 Q 21 12 0 17 Q -21 12 -21 0 Z" />'
 		'<path class="library-map__shield-cap" d="M -19 -12 Q -11 -9 0 -13 Q 11 -9 19 -12 V -6 H -19 Z" />'
-		'</g></defs>'
+		'</g><rect id="library-map-state-shield" class="library-map__state-shield" '
+		'x="-16" y="-12" width="32" height="28" rx="6" /></defs>'
 		'<use class="library-map__water" href="#library-map-lake-shape" />'
 		'<use class="library-map__water-texture" href="#library-map-lake-shape" />'
+		'<use class="library-map__state-road" href="#library-map-state-roads" />'
 		'<use class="library-map__road-case" href="#library-map-interstates" />'
 		'<use class="library-map__road" href="#library-map-interstates" />'
 		f'{"".join(shields)}'
@@ -783,10 +800,19 @@ def _library_card(town: str, shows: list[Show], location: dict | None, town_anch
 		url = f"https://www.google.com/maps/dir/?api=1&destination={quote_plus(address)}"
 		address_html = escape(address)
 		directions = (
-			f'<p>{address_html}<br />'
+			f'<p class="library-directory__address">{address_html}<br />'
 			f'<a href="{escape(url)}" aria-label="Directions to {address_html}">Directions</a></p>'
 		)
-	show_links = "".join(_show_link(show) for show in shows)
+	recent_links = "".join(_show_link(show) for show in shows[:DIRECTORY_RECENT_SHOWS])
+	earlier_shows = shows[DIRECTORY_RECENT_SHOWS:]
+	earlier_dates = ""
+	if earlier_shows:
+		earlier_links = "".join(_show_link(show) for show in earlier_shows)
+		earlier_dates = (
+			'<details class="library-directory__earlier">'
+			f'<summary>Earlier dates ({len(earlier_shows)})</summary>'
+			f'<ul class="library-directory__shows" role="list">{earlier_links}</ul></details>'
+		)
 	list_heading = "Past shows" if show.is_past(today) else "Show dates"
 	card = (
 		f'<article class="library-directory__card" id="{venue_anchor}" '
@@ -794,7 +820,8 @@ def _library_card(town: str, shows: list[Show], location: dict | None, town_anch
 		f'<h2 id="{heading_id}">{escape(_venue_name(show))}</h2>'
 		f'<p class="library-directory__location"{town_attributes}>'
 		f"{escape(town)} &middot; {escape(_show_region(show))}</p>"
-		f'{directions}<h3>{list_heading}</h3><ul class="library-directory__shows">{show_links}</ul>'
+		f'{directions}<div class="library-directory__ledger"><h3>{list_heading}</h3>'
+		f'<ul class="library-directory__shows" role="list">{recent_links}</ul>{earlier_dates}</div>'
 		"</article>"
 	)
 	return card
@@ -811,7 +838,7 @@ def _show_link(show: Show) -> str:
 	if show.name == venue_name:
 		link_text = date_html
 	else:
-		link_text = f"{date_html} - {escape(show.name)}"
+		link_text = f'{date_html} <span class="library-directory__show-name">{escape(show.name)}</span>'
 	link = f'<a href="../{escape(show.id)}/">{link_text}</a>'
 	item = f"<li>{link}</li>"
 	return item

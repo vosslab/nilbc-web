@@ -5,7 +5,10 @@ come from the local GitHub Pages preview. Upcoming dates change as the schedule 
 [Visit the live club website](https://vosslab.github.io/nilbc-web/).
 
 - [Home](#home) and [Visit on a phone](#visit-on-a-phone)
-- [Past shows](#past-shows), [Library show map](#library-show-map), and [A show page](#a-show-page)
+- [Build themes on a phone](#build-themes-on-a-phone)
+- [Past shows](#past-shows) and [A show page](#a-show-page)
+- [Library show map](#library-show-map) and [Library show directory](#library-show-directory)
+- [Press coverage](#press-coverage)
 - [For libraries and venues](#for-libraries-and-venues)
 - [Refresh the collection](#refresh-the-collection)
 
@@ -19,7 +22,7 @@ The homepage spotlights a past show with a photo from the archive.
 [Open Home](https://vosslab.github.io/nilbc-web/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Club homepage with Matchstick, the next public show, and brick-built animals from the Algonquin library show.](screenshots/nilbc_homepage.webp)
+![Club homepage with Matchstick, the next public show at Glenside Library, and a spotlight on Brickworld Chicago.](screenshots/nilbc_homepage.webp)
 <!-- screenshots:end -->
 
 ## Visit on a phone
@@ -29,7 +32,17 @@ the venue, or use the ZIP finder to look within 10 miles.
 [Open Visit](https://vosslab.github.io/nilbc-web/shows/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Phone view of Visit with the ZIP finder and the Glenside Library show dates, hours, and highlighted calendar days.](screenshots/nilbc_visit_phone.webp)
+![Phone view of Visit with the ZIP finder and the first upcoming show at Glenside Library.](screenshots/nilbc_visit_phone.webp)
+<!-- screenshots:end -->
+
+## Build themes on a phone
+
+The theme ribbon appears on every Builds page. On a phone, its rows wrap so all of the themes
+are available at once. The folder tab marks the current theme.
+[Open Trains](https://vosslab.github.io/nilbc-web/builds/trains/).
+
+<!-- screenshots:begin (managed by screenshot-docs) -->
+![Trains page on a phone with the Trains folder tab selected and the ten other theme links in wrapped rows.](screenshots/nilbc_build_themes_phone.webp)
 <!-- screenshots:end -->
 
 ## Past shows
@@ -44,12 +57,33 @@ the table also shows how many builders exhibited and details about the track and
 
 ## Library show map
 
-Select a town or library pin to open its entry in the Library show directory. Interstate shields,
-colored host districts, and Lake Michigan help visitors get their bearings.
+Select a town or library pin to open its entry in the Library show directory. Colored districts
+have a show in the archive. Gray districts show gaps in recorded coverage. The interstate and
+Illinois Route 53 markers help visitors get their bearings.
 [Open the library map](https://vosslab.github.io/nilbc-web/shows/library-map/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Library show map with blue interstate lines, route shields, eight region colors, and a blue Lake Michigan gradient.](screenshots/nilbc_library_map.webp)
+![Library show map with colored host districts, gray districts without a recorded show, route shields, and ripples on Lake Michigan.](screenshots/nilbc_library_map.webp)
+<!-- screenshots:end -->
+
+## Library show directory
+
+Open a stamped show date to see the event. Each manila card gives the library address and a
+directions link. Cards with more than four show dates have an **Earlier dates** section.
+[Open the library show directory](https://vosslab.github.io/nilbc-web/shows/library-directory/).
+
+<!-- screenshots:begin (managed by screenshot-docs) -->
+![Manila library catalog cards with library names, address and directions, stamped show dates, and round punches.](screenshots/nilbc_library_directory.webp)
+<!-- screenshots:end -->
+
+## Press coverage
+
+Press cards summarize each story and link to the show or related club material. The separate
+original-story link takes you to the publisher or video.
+[Open Press & coverage](https://vosslab.github.io/nilbc-web/news/).
+
+<!-- screenshots:begin (managed by screenshot-docs) -->
+![Press coverage cards with an outlet, a summary, a related show link, and a separate original-story link.](screenshots/nilbc_press_coverage.webp)
 <!-- screenshots:end -->
 
 ## A show page
@@ -70,7 +104,7 @@ from room dimensions and truck access to dates and budget.
 [Open the booking page](https://vosslab.github.io/nilbc-web/book-us/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Booking page with room and truck access requirements, an inquiry checklist, and the booking email button.](screenshots/nilbc_booking.webp)
+![Booking page with an inquiry button, a brick-built harbor, and room and truck access requirements.](screenshots/nilbc_booking.webp)
 <!-- screenshots:end -->
 
 ## Refresh the collection
@@ -101,8 +135,11 @@ In a second terminal, use the installed Playwright Chromium and `cwebp` to recap
 
   capture nilbc_homepage '' '.home-spotlight > img'
   capture nilbc_visit_phone shows/ '#upcoming-shows-title' 390,844
+  capture nilbc_build_themes_phone builds/trains/ '.build-theme-ribbon' 390,844
   capture nilbc_past_shows shows/past-shows/ '.show-archive tbody tr'
   capture nilbc_library_map shows/library-map/ '.library-map__graphic svg' 1440,1080
+  capture nilbc_library_directory shows/library-directory/ '.library-directory__shows time'
+  capture nilbc_press_coverage news/ '.press-card__links'
   capture nilbc_show_detail shows/2025-09-barrington/ 'img[src$="layout.svg"]' 1488,930
   capture nilbc_booking book-us/ '#room-and-loading-requirements'
 )

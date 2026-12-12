@@ -11,9 +11,9 @@ and two of 230 public content pages fell below three distinct in-content destina
 Give visitors a clear sense of where they are and a reason to follow the next link. Use outward
 folder curves for the current theme, size the curves and spacing from shared CSS values, put hit
 areas inside the links, and let CSS balance rows and draw separators where supported.
-[Folder tabs demo](https://codepen.io/diegohaz/pen/vEmPKzv) ·
-[Scaling the corner cut](https://bsky.app/profile/haz.dev/post/3n4bmjux6sk2s) ·
-[Clickable navigation gaps](https://bsky.app/profile/haz.dev/post/3n43va2emps2e) ·
+[Folder tabs demo](https://codepen.io/diegohaz/pen/vEmPKzv) *
+[Scaling the corner cut](https://bsky.app/profile/haz.dev/post/3n4bmjux6sk2s) *
+[Clickable navigation gaps](https://bsky.app/profile/haz.dev/post/3n43va2emps2e) *
 [Wrapping toolbar](https://bsky.app/profile/haz.dev/post/3n4dolhe2qc2x)
 
 ## Scope and contracts
@@ -41,6 +41,6 @@ areas inside the links, and let CSS balance rows and draw separators where suppo
 | --- | --- | --- | --- |
 | 1 | Share and restyle the ribbon | Check all Build routes, color schemes, forced colors, narrow widths, enlarged text, and focus. | All themes remain reachable with JavaScript disabled. |
 | 2 | Add direct paths | Give Brick table and What Will You Make? three destinations. Link the eight shows featured in two photo collections to both themes. Update indirect theme links in Builder profiles and member guidance. | Readers can change themes from a source show without returning to the hub. |
-| 3 | Verify the built site | Build strictly, audit public articles and base-path URLs, and test the Cities → Northbrook → Halloween → Cary journey and Brick table controls. | Every article meets the minimum, and the ribbon works at phone and desktop widths. |
+| 3 | Verify the built site | Build strictly, audit public articles and base-path URLs, and test the Cities -> Northbrook -> Halloween -> Cary journey and Brick table controls. | Every article meets the minimum, and the ribbon works at phone and desktop widths. |
 
 *Plan created with `vosslab-skills:medium-plan-drafter`.*

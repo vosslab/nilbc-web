@@ -6,6 +6,8 @@ regions in tracked Markdown. Individual show pages have their own editable Markd
 for the details and photos available for that event.
 
 For Matchstick's speech bubbles, see [MATCHSTICK_SPEAKING_STYLE.md](MATCHSTICK_SPEAKING_STYLE.md).
+For source formats and build recovery, see [FILE_FORMATS.md](FILE_FORMATS.md) and
+[TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
 ## Choose the right file
 
@@ -804,6 +806,10 @@ The coverage map simplifies those shapes again in SVG viewBox units and skips ti
 display scale. On refresh, keep interior rings and preserve the reviewed `venues` joins.
 [Boundary source layer](https://services.arcgis.com/R0IGaIgf2sox9aCY/ArcGIS/rest/services/IL_Boundary_Layers/FeatureServer/11)
 
+The directory uses the same library show records as the map. Each card shows up to four recent
+dates. Earlier dates open in a native disclosure. Geneva's shared pin opens
+the town entry with separate cards for the James Street and Seventh Street buildings.
+
 For ZIP search, use the host's official map or look up the host address in the
 [Census Geocoder](https://geocoding.geo.census.gov/geocoder/). Add the verified point to
 [venue_locations.yml](../data/locations/venue_locations.yml). The full schedule includes shows
@@ -817,13 +823,18 @@ file contains the exterior rings for Cook, DuPage, Kane, Kendall, Lake, McHenry,
 [Census county outlines](https://www2.census.gov/geo/tiger/GENZ2025/kml/cb_2025_us_county_500k.zip)
 
 The [local map geometry](../data/locations/chicagoland_context.json) supplies
-Lake Michigan, the interstate lines, and the Chicago label position. Boundary geometry uses
+Lake Michigan, the highway lines, and the Chicago label position. Boundary geometry uses
 longitude, latitude pairs. Town and branch points use latitude, longitude.
 Keep the simplified geometry in the repository so previews and Pages builds can draw
 the map offline. The lake follows the western and southern shore of Lake Michigan from the
 Natural Earth 1:10 million lakes layer. [Census incorporated places](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4) &middot;
 [Natural Earth lakes](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/) &middot;
 [Census interstates](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/0)
+
+I-290 and I-355 use simplified Census interstate geometry. Illinois Route 53 uses simplified
+CMAP major-road geometry derived from IDOT's Illinois Roadway Information System. The stretch
+shared with I-290 uses the interstate line on the map.
+[CMAP major roads](https://services5.arcgis.com/LcMXE3TFhi1BSaCY/arcgis/rest/services/IRIS_Major_Roads/FeatureServer)
 
 ## Preview and check changes
 
@@ -852,6 +863,12 @@ python3 -m pytest tests/
 
 Run `./run_playwright_tests.sh --build` when a browser-facing feature or layout changes. Install
 its dependencies with `npm install` and `npx playwright install chromium` when needed.
+
+Before editing browser-facing HTML, CSS, or JavaScript, search Modern Web Guidance for the
+interaction and retrieve the guide that matches. Recent examples are semantic press and
+library cards, the directory's native date disclosure, and keyboard navigation from map
+pins. Verify the rendered behavior with Playwright.
+[WEB_STYLE.md](WEB_STYLE.md) and [PLAYWRIGHT_USAGE.md](PLAYWRIGHT_USAGE.md)
 
 ### Check external links
 

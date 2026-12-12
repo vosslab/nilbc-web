@@ -18,6 +18,10 @@
 
 ### Behavior or Interface Changes
 
+- Style the library directory as matching manila catalog cards with punched holes and
+  stamped show dates. Open Earlier dates on a card to see the rest of its show history.
+- Add I-290, I-355, and Illinois Route 53 to the library show map, and make the interstate
+  shields smaller.
 - Widen the library show map to show more of Chicagoland, simplify district lines at display
   scale, and add a shoreline and ripples to Lake Michigan. Shade districts without a recorded
   show in gray so the gaps in coverage are easier to see.
@@ -40,6 +44,9 @@
 
 ### Fixes and Maintenance
 
+- Refresh the README and site handbooks, document the library map build failure, and recapture
+  the public site, including the library catalog, press cards, and mobile build themes.
+- Keep the library map build working when a road has geometry but no shield position yet.
 - Rotate the changelog and preserve complete day blocks in [CHANGELOG-2026-12a.md](CHANGELOG-2026-12a.md).
 
 ### Removals and Deprecations
@@ -57,6 +64,8 @@
   JavaScript disabled.
 - Check generated relationship metadata, local links, and the rendered site after catalog edits.
 - Check the three-destination minimum with `devel/check_content_links.py` after building the site.
+- Check library and press cards and map pin navigation against Modern Web Guidance. At a
+  390-pixel viewport, the pin hit areas fall below 24 CSS pixels and several are closely spaced.
 
 ## 2026-12-02
 

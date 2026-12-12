@@ -180,6 +180,8 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await expect(page.getByRole("list", { name: "Map key" })).toContainText(
     "Library district with no recorded show",
   );
+  const routeShields = await page.locator(".library-map__road-shield > title").allTextContents();
+  expect(routeShields).toEqual(expect.arrayContaining(["I-290", "I-355", "IL-53"]));
   await expect(page.locator(".library-map__district--host").first()).toBeVisible();
   await expect(page.getByRole("list", { name: "Past show regions" })).toContainText(
     "Northwest Suburbs",
@@ -234,6 +236,16 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await expect(
     noJavaScriptPage.getByRole("heading", { name: "Library show directory", level: 1 }),
   ).toBeVisible();
+  const jamesStreet = noJavaScriptPage.getByRole("article", {
+    name: "Geneva Public Library - James Street",
+    exact: true,
+  });
+  const earliestShow = jamesStreet.getByRole("link", { name: /Feb 12-13, 2005/i });
+  await expect(earliestShow).toBeHidden();
+  await jamesStreet.getByText(/^Earlier dates/).click();
+  await expect(earliestShow).toBeVisible();
+  await earliestShow.click();
+  await expect(noJavaScriptPage).toHaveURL(/\/shows\/2005-02-geneva\/$/);
   await noJavaScript.close();
 
   const touch = await browser.newContext({

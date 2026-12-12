@@ -63,6 +63,22 @@ def test_show_venue_uses_midwest_map_when_the_local_map_cannot_show_a_pin() -> N
 	assert re.search(r'<svg\b[^>]*role="img"[^>]*aria-label="[^"]*Council Bluffs[^"]*"', card)
 
 
+def test_library_map_draws_roads_without_shield_positions(monkeypatch: pytest.MonkeyPatch) -> None:
+	monkeypatch.setattr(library_map, "ROAD_LABEL_LOCATIONS", {"I-94": (-87.724, 41.948)})
+	context = {
+		"lake": [],
+		"roads": {
+			"I-290": [[[-87.86, 41.87], [-87.63, 41.88]]],
+			"I-94": [[[-87.76, 41.96], [-87.72, 41.94]]],
+		},
+	}
+
+	svg = library_map._context_svg(context, library_map._projection(library_map.LIBRARY_MAP_BOUNDS))
+
+	assert svg.count("<title>I-290</title>") == 1
+	assert svg.count("<title>I-94</title>") == 2
+
+
 def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: object) -> None:
 	past_shows = [
 		make_show("recent", "Recent show", "library", {}, date(2026, 11, 15), date(2026, 11, 15), {}),
