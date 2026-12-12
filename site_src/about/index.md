@@ -52,6 +52,10 @@ Our displays are temporary and change to fit each venue. Check the [show schedul
 to see where we'll be next, read the [FAQ](../faq.md) to learn more about the displays, or
 [join the club](../join/index.md) to build with us.
 
+The [library show map](../shows/library-map.md) shows the Chicagoland communities where the club
+has exhibited. The [library show directory](../shows/library-directory.md) gathers each library's
+dates and directions.
+
 ### Photos from the club archive
 
 ![Club members pose in front of a decorated Christmas tree.](../assets/images/club/cantigny_group_2010.webp){ .editorial-photo width="400" height="369" loading="lazy" }

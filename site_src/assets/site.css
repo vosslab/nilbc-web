@@ -427,6 +427,44 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 .home-next-show { min-inline-size: 0; }
 .home-next-show > * { margin: 0; }
 
+.home-destinations {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+}
+.home-destinations > div {
+  padding: .5rem .75rem;
+  border-block-start: 2px solid var(--nilbc-blue-deep);
+  border-radius: var(--nilbc-radius);
+  background: var(--nilbc-surface);
+}
+.md-typeset .home-destinations h2 {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: normal;
+}
+.md-typeset .home-destinations ul {
+  margin: .1rem 0 0;
+  list-style: none;
+}
+.md-typeset .home-destinations ul > li { margin: 0; }
+.md-typeset .home-destinations a {
+  display: flex;
+  align-items: center;
+  min-block-size: 2.2rem;
+  color: var(--nilbc-blue-deep);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+@media (width < 22rem) {
+  .home-destinations { grid-template-columns: 1fr; }
+}
+@media (width >= 48rem) {
+  .home-destinations { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
 .home-audiences {
   display: flex;
   flex-wrap: wrap;
@@ -486,6 +524,26 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   max-block-size: 16rem;
 }
 .md-typeset :is(.editorial-photo, .show-gallery img) { border-radius: var(--nilbc-radius); }
+.builds-overview {
+  display: grid;
+  gap: 1.25rem;
+  margin-block-start: 1.25rem;
+}
+@media (width >= 44rem) {
+  .builds-overview { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (width >= 66rem) {
+  .builds-overview { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.builds-overview > section { min-inline-size: 0; }
+.md-typeset .builds-overview h2 { margin: 0; }
+.md-typeset .builds-overview img {
+  inline-size: 100%;
+  max-inline-size: none;
+  max-block-size: none;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
 .show-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));

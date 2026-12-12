@@ -4,7 +4,8 @@ title: Past shows
 
 # Past shows
 
-Find a past library show by town on the [library show map](library-map.md).
+Find a past library show by town on the [library show map](library-map.md), or compare branch
+dates and directions in the [library show directory](library-directory.md).
 Open a show page to follow its earlier and later appearances, venue history, and related builds.
 The [show gallery](gallery.md) offers another path through the same archive by image.
 Every show listed here includes a club display. We organize Library Shows and Club Shows with a

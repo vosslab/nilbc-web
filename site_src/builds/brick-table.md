@@ -24,4 +24,5 @@ You can also pick a number and choose **Place brick**.
 
 Looking for your next tower? See turrets in [Castles](castles.md), skylines in
 [Cities &amp; skyscrapers](cities.md), and the landmarks that inspired
-[JIM's builds](builder-profiles/index.md#jim).
+[JIM's builds](builder-profiles/index.md#jim). [Worlds we build](index.md) has the full set of
+themes, while the [show gallery](../shows/gallery.md) shows them together at public displays.

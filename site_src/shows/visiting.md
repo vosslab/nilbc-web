@@ -21,7 +21,8 @@ who's a duck. When you spot something clever, ask a builder how it was made.
 Find dates and locations on [upcoming shows](index.md). Check the host's listing for hours,
 admission, parking, and accessibility.
 The [library show map](library-map.md) and [show gallery](gallery.md) make good starting points for
-exploring earlier displays.
+exploring earlier displays. The [library show directory](library-directory.md) lists the dates and
+directions for every recorded library host.
 
 ## At the display
 

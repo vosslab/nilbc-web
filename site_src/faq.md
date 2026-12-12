@@ -37,6 +37,7 @@ The LEGO Group does not sponsor the club.
 Members design most of what you see, working from photos, other references, or their imagination.
 We call those original models [MOCs](glossary/index.md#moc), short for My Own Creations. You may
 also spot official LEGO sets among the vehicles and trains. Explore [what members build](builds/index.md).
+Try arranging a small idea yourself at the [2&times;4 brick table](builds/brick-table.md).
 
 [![A red brick-built Canadian Pacific locomotive numbered 7309 on display track.](assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp)
 *[Canadian Pacific 7309 at Ela Area Public Library, September 2026](shows/2026-09-lake_zurich/index.md).
@@ -64,3 +65,4 @@ or ask at a LEGO Store for train sets, track, and accessories.
 
 Browse the [show gallery](shows/gallery.md) for close views of past displays, follow the winter
 scenes in [Holiday builds](builds/holiday.md), or find a [public show](shows/index.md) to visit.
+Read [Press & coverage](news/index.md) for stories and video from the club's shows.

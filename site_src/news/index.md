@@ -435,9 +435,11 @@ From the club archive: [Cantigny, December 2016](../shows/2016-12-cantigny/index
 
 Read about the [club's history](../about/index.md), browse [upcoming shows](../shows/index.md),
 or find more displays in the [show gallery](../shows/gallery.md) and [builds](../builds/index.md).
+The [library show map](../shows/library-map.md) and [library show directory](../shows/library-directory.md)
+help trace coverage stories back to their Chicagoland hosts.
 
 <!-- BEGIN GENERATED: social-links -->
 
-<p>Follow us on <a href="https://www.instagram.com/niltc/">Instagram</a>, <a href="https://www.facebook.com/NILTC">Facebook</a>, <a href="https://www.youtube.com/channel/UCMU0Eiw6H903-Lgzayy_yVQ">YouTube</a>, and <a href="https://www.flickr.com/groups/1797131@N23/">Flickr</a> for club updates and show photos.</p>
+<p>Follow us on <a href="https://www.instagram.com/niltc/">Instagram</a>, <a href="https://www.facebook.com/NILTC">Facebook</a>, and <a href="https://www.youtube.com/channel/UCMU0Eiw6H903-Lgzayy_yVQ">YouTube</a> for club updates and show photos.</p>
 
 <!-- END GENERATED: social-links -->

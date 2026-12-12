@@ -14,6 +14,7 @@ visit [Castles](builds/castles.md); this page is the compatibility guide for the
 For more castles, creatures, and scenes from club exhibitions, browse the
 [show gallery](shows/gallery.md). The requirements below are for builders contributing a Castle
 Collab module.
+To experiment with a small tower first, use the [2&times;4 brick table](builds/brick-table.md).
 
 ## Module size and layout
 

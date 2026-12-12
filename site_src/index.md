@@ -24,12 +24,44 @@ description: Adult brick builders across northern Illinois, sharing trains, citi
 <!-- next-show -->
   </section>
 
+  <nav class="home-destinations" aria-label="Explore the club">
+    <div>
+      <h2>Plan a visit</h2>
+      <ul role="list">
+        <li><a href="shows/">Upcoming shows</a></li>
+        <li><a href="shows/library-map/">Library show map</a></li>
+        <li><a href="shows/library-directory/">Library show directory</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>See displays</h2>
+      <ul role="list">
+        <li><a href="builds/">Worlds we build</a></li>
+        <li><a href="shows/gallery/">Show gallery</a></li>
+        <li><a href="shows/past-shows/">Past shows</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Try a build</h2>
+      <ul role="list">
+        <li><a href="builds/brick-table/">Brick table</a></li>
+        <li><a href="standards/track-specifications/">Track specifications</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Get to know the club</h2>
+      <ul role="list">
+        <li><a href="about/">About the club</a></li>
+        <li><a href="news/">Press &amp; coverage</a></li>
+      </ul>
+    </div>
+  </nav>
+
   <nav class="home-audiences" aria-label="Club information">
     <a href="join/">Join the club</a>
-    <a href="builds/">See what members build</a>
     <a href="book-us/">Bring a LEGO exhibit to your library or event</a>
     <a href="members/">Member resources</a>
-    <a href="news/">Press &amp; coverage</a>
+    <a href="faq/">Frequently asked questions</a>
   </nav>
 
 <!-- past-show-spotlight -->

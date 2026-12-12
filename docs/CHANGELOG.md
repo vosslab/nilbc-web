@@ -1,3 +1,17 @@
+## 2026-12-12
+
+### Behavior or Interface Changes
+
+- Feature ten visitor destinations on the homepage in four groups, with a separate FAQ link.
+- Add contextual routes to the library directory, Brick table, press coverage, and other
+  featured pages from public content.
+- Lay out the Builds overview as a responsive photo grid and feature seasonal displays.
+
+### Fixes and Maintenance
+
+- Match the builder profile catalog to the published theme links so regeneration preserves them.
+- Remove the members-only Flickr group from the show gallery, press page, and site footer.
+
 ## 2026-12-11
 
 ### Additions and New Features

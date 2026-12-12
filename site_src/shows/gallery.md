@@ -11,9 +11,8 @@ Follow a favorite model into [the worlds we build](../builds/index.md). A tower 
 [city-display guide](../standards/skyscrapers.md), a medieval scene to the
 [Castle Collab guide](../castle.md), and a winter model to [Holiday builds](../builds/holiday.md).
 The [full Past shows archive](past-shows.md) is another way to continue the search.
-
-The [club photo pool on Flickr](https://www.flickr.com/groups/1797131@N23/pool/) also collects
-photos from members. Flickr requires sign-in to view the pool.
+To choose an earlier library stop by location, use the [library show map](library-map.md) or
+the [library show directory](library-directory.md).
 
 <!-- BEGIN GENERATED: show-gallery -->
 

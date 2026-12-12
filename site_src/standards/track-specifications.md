@@ -40,3 +40,7 @@ Check the [train specifications](train-specifications.md) when building locomoti
 finished example, see the [Lake Zurich locomotive](../shows/2026-09-lake_zurich/index.md).
 Use the [member track-planning guide](../members/index.md#plan-your-track) after the show coordinator
 has assigned your space.
+
+To sketch a small structure before bringing it to the layout, try the interactive
+[2&times;4 brick table](../builds/brick-table.md). [Worlds we build](../builds/index.md) shows
+the trains, cities, and other scenes that use these shared connections.

@@ -26,6 +26,8 @@ St. Charles
 </div>
 </div>
 
+Read the club's [summary of the Chicago Tribune coverage](../../news/index.md#2020s).
+
 ## Show layout {#display-plan}
 
 This simplified drawing shows the planned display footprints and main railway routes, including
