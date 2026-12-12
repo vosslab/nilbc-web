@@ -44,12 +44,12 @@ the table also shows how many builders exhibited and details about the track and
 
 ## Library show map
 
-Select a town or library marker to find its show history. The map uses county boundaries,
-library service areas, and Lake Michigan to help visitors get their bearings.
+Select a town or library pin to open its entry in the Library show directory. Interstate shields,
+colored host districts, and Lake Michigan help visitors get their bearings.
 [Open the library map](https://vosslab.github.io/nilbc-web/shows/library-map/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Library show map with past host districts shaded in gold, blue library pins, and the Lake Michigan shoreline.](screenshots/nilbc_library_map.webp)
+![Library show map with blue interstate lines, route shields, eight region colors, and a blue Lake Michigan gradient.](screenshots/nilbc_library_map.webp)
 <!-- screenshots:end -->
 
 ## A show page
@@ -102,7 +102,7 @@ In a second terminal, use the installed Playwright Chromium and `cwebp` to recap
   capture nilbc_homepage '' '.home-spotlight > img'
   capture nilbc_visit_phone shows/ '#upcoming-shows-title' 390,844
   capture nilbc_past_shows shows/past-shows/ '.show-archive tbody tr'
-  capture nilbc_library_map shows/library-map/ '.library-map__graphic svg'
+  capture nilbc_library_map shows/library-map/ '.library-map__graphic svg' 1440,1080
   capture nilbc_show_detail shows/2025-09-barrington/ 'img[src$="layout.svg"]' 1488,930
   capture nilbc_booking book-us/ '#room-and-loading-requirements'
 )

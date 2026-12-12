@@ -175,15 +175,18 @@ test("the ZIP finder filters locally, clears cleanly, and keeps a safe fallback"
 
 test("the library map leads to a branch, directions, and its show", async ({ browser, page }) => {
   await page.goto("/shows/library-map/");
-  const marker = page.locator('.library-map__marker[href^="#library-venue-"]').first();
-  const branchHash = await marker.getAttribute("href");
+  const marker = page.locator('.library-map__marker[href*="#library-venue-"]').first();
+  const branchUrl = new URL((await marker.getAttribute("href"))!, page.url());
   await expect(page.getByRole("list", { name: "Map key" })).toContainText("Library service area");
   await expect(page.locator(".library-map__district--host").first()).toBeVisible();
+  await expect(page.getByRole("list", { name: "Past show regions" })).toContainText(
+    "Northwest Suburbs",
+  );
   await marker.focus();
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(new RegExp(`${branchHash}$`));
+  await expect(page).toHaveURL(branchUrl.href);
 
-  const branch = page.locator(branchHash!);
+  const branch = page.locator(branchUrl.hash);
   await expect(branch).toBeFocused();
   await expect(branch.getByRole("link", { name: /^Directions to/ })).toHaveAttribute(
     "href",
@@ -195,9 +198,12 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
 
   await page.goto("/shows/library-map/");
-  const directoryLink = page.getByRole("link", { name: "Find a town in the list" });
+  const directoryLink = page.getByRole("link", { name: "Open the library show directory" });
   await directoryLink.click();
-  await expect(page.getByRole("heading", { name: "Library show directory" })).toBeFocused();
+  await expect(page).toHaveURL(/\/shows\/library-directory\/$/);
+  await expect(
+    page.getByRole("heading", { name: "Library show directory", level: 1 }),
+  ).toBeVisible();
 
   const noJavaScript = await browser.newContext({ javaScriptEnabled: false });
   const noJavaScriptPage = await noJavaScript.newPage();
@@ -205,10 +211,11 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await expect(noJavaScriptPage.locator(".show-list .show-card").first()).toBeVisible();
   await expect(noJavaScriptPage.locator("[data-nearby-shows]")).toBeHidden();
   await noJavaScriptPage.goto("/shows/library-map/");
-  await noJavaScriptPage.getByRole("link", { name: "Find a town in the list" }).click();
+  await noJavaScriptPage.getByRole("link", { name: "Open the library show directory" }).click();
+  await expect(noJavaScriptPage).toHaveURL(/\/shows\/library-directory\/$/);
   await expect(
-    noJavaScriptPage.getByRole("heading", { name: "Library show directory" }),
-  ).toBeFocused();
+    noJavaScriptPage.getByRole("heading", { name: "Library show directory", level: 1 }),
+  ).toBeVisible();
   await noJavaScript.close();
 
   const touch = await browser.newContext({
@@ -218,9 +225,9 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   const touchPage = await touch.newPage();
   await touchPage.goto("/shows/library-map/");
   const touchMarker = touchPage.locator(".library-map__marker").first();
-  const touchHash = await touchMarker.getAttribute("href");
+  const touchTarget = new URL((await touchMarker.getAttribute("href"))!, touchPage.url());
   await touchMarker.tap();
-  await expect(touchPage).toHaveURL(new RegExp(`${touchHash}$`));
+  await expect(touchPage).toHaveURL(touchTarget.href);
   expect(
     await touchPage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
   ).toBe(true);

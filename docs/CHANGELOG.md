@@ -18,6 +18,9 @@
 
 ### Behavior or Interface Changes
 
+- Give the library show map an atlas-style interstate layer, quieter boundaries, and a Lake
+  Michigan gradient. Color host districts by archive region and link pins to the standalone
+  Library show directory.
 - Mark links to external websites with the Font Awesome external-link icon and an accessible
   description. Video posters show the marker when they link out to YouTube.
 - Add generated show-page routes for the nearest earlier and later events at the same venue and

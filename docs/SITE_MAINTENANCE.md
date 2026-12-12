@@ -789,8 +789,9 @@ places, with separate points for the state labels. The build serves both map ass
 
 In [library_service_areas.json](../data/locations/library_service_areas.json), each service
 area lists matching catalog venue IDs in `venues`. Match the library operator rather than
-the town name. The map shades areas with completed shows. The boundary snapshot is a simplified
-rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
+the town name. The map colors districts with completed shows by the venue's archive region.
+Pins link to town or branch entries in the separate Library show directory. The boundary snapshot
+is a simplified rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
 which requires attribution and disclosure of the derived change. The Nov. 28, 2026 snapshot
 keeps shapes intersecting the map frame, simplified at 0.001 degrees in WGS84. On refresh,
 keep interior rings and preserve the reviewed `venues` joins.
