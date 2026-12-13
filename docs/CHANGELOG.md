@@ -7,9 +7,11 @@
   before scaling the animation for the web.
 - Add a chest-up "WE WANT YOU" Matchstick poster to the dedicated membership inquiry form page.
 - Split the club's 4x PNG exports into 42 individually linkable Matchstick building steps.
-  Add a POV-Ray turntable with a stop control.
+  Group the guide into five named assemblies with jump links and step ranges.
+  Add a POV-Ray turntable with a stop control and a nine-second rotation.
   Mirror the original Matchstick artwork in the speech bubbles so he faces the text.
-  Use that artwork for the still view on the mascot page and keep the editable Studio source local.
+  Show the ninth pose from the original turntable on the mascot page until a visitor starts rotation.
+  Keep the editable Studio source local.
 - Add a Matchstick mascot page with building instructions, parts inventory, printable artwork,
   and club logos. Link his speech bubbles to the page and outline them in both color schemes.
 

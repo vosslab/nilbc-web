@@ -22,6 +22,7 @@
 }
 .matchstick-instructions__jump a:focus-visible { outline: 3px solid var(--nilbc-gold); outline-offset: 2px; }
 .matchstick-instructions { max-inline-size: 54rem; }
+.matchstick-instructions h2[id] { scroll-margin-block-start: 4rem; }
 .md-typeset .matchstick-instructions figure {
   scroll-margin-block-start: 1rem;
   margin: 0 0 1.5rem;

@@ -12,6 +12,7 @@ import argparse
 import collections
 import math
 import pathlib
+import shutil
 import subprocess
 import tempfile
 import zipfile
@@ -23,6 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = ROOT / "matchstick" / "Dragon_Mascot.io"
 PORTRAIT = ROOT / "LOCAL_ONLY" / "matchstick" / "portrait-preview.webp"
 TURNTABLE = ROOT / "site_src" / "assets" / "images" / "brand" / "matchstick_turntable.webp"
+DEFAULT_ANGLE = 291  # Three-quarter view, frame 9 of the original rotation.
 FRAME_COUNT = 60
 SIZE = 1120
 PORTRAIT_CROP = (316, 100, 524, 970)
@@ -201,7 +203,7 @@ def main() -> None:
 		if render_portrait:
 			scene = temporary_path / "portrait.pov"
 			png = temporary_path / "portrait.png"
-			write_scene(scene, geometry, 243, 24)
+			write_scene(scene, geometry, DEFAULT_ANGLE, 24)
 			render(scene, png)
 			webp(png, PORTRAIT)
 		if render_turntable:
@@ -210,13 +212,14 @@ def main() -> None:
 				scene = temporary_path / f"frame-{index:02}.pov"
 				png = temporary_path / f"frame-{index:02}.png"
 				frame = temporary_path / f"frame-{index:02}.webp"
-				write_scene(scene, geometry, 243 + index * 360 / FRAME_COUNT)
+				write_scene(scene, geometry, DEFAULT_ANGLE + index * 360 / FRAME_COUNT)
 				render(scene, png)
 				turntable_frame(png, frame)
 				frames.append(frame)
 			TURNTABLE.parent.mkdir(parents=True, exist_ok=True)
+			shutil.copyfile(frames[0], TURNTABLE.with_name("matchstick_default_pose.webp"))
 			subprocess.run([
-				"img2webp", "-loop", "0", "-d", "100", "-lossy", "-q", "88", "-m", "6", "-exact",
+				"img2webp", "-loop", "0", "-d", "150", "-lossy", "-q", "88", "-m", "6", "-exact",
 				*map(str, frames), "-o", str(TURNTABLE),
 			], check=True)
 	print(f"Rendered {sum(map(len, triangles.values()))} triangles from {MODEL.name}")

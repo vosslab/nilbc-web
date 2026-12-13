@@ -12,8 +12,10 @@ if (turntable) {
     button.textContent = rotating ? "Stop rotation" : "Rotate Matchstick";
   }
 
-  setRotation(!motion.matches);
+  setRotation(false);
   button.hidden = false;
   button.addEventListener("click", () => setRotation(!rotating));
-  motion.addEventListener("change", () => setRotation(!motion.matches));
+  motion.addEventListener("change", () => {
+    if (motion.matches) setRotation(false);
+  });
 }
