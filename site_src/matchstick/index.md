@@ -7,9 +7,9 @@ description: Meet the Northern Illinois Brick Club dragon, build the 151-piece m
 
 <div class="matchstick-profile" markdown="1">
 
-<figure class="matchstick-turntable">
-  <img src="../assets/images/brand/matchstick_default_pose.webp" data-turntable="../assets/images/brand/matchstick_turntable.webp" alt="Matchstick, the red brick-built dragon with purple horns, blue wings, and a tan belly.">
-  <button type="button" hidden>Rotate Matchstick</button>
+<figure class="matchstick-turntable" data-matchstick-motion>
+  <img src="../assets/images/brand/matchstick_default_pose.webp" data-animation="../assets/images/brand/matchstick_turntable.webp" alt="Matchstick, the red brick-built dragon with purple horns, blue wings, and a tan belly.">
+  <button type="button" data-stop-label="Stop rotation" hidden>Rotate Matchstick</button>
 </figure>
 
 <div markdown="1">
@@ -32,6 +32,17 @@ the model for ages 7 and up.
 
 </div>
 </div>
+
+<details id="matchstick-in-motion" markdown="1">
+<summary>Watch Matchstick come to life</summary>
+
+<video class="matchstick-idle-player" controls playsinline loop preload="none" width="600" height="600" poster="../assets/images/brand/matchstick_default_pose.webp" aria-label="Matchstick sways, turns his head, and moves his horns, wings, and arms">
+  <source src="../assets/images/brand/matchstick_idle.mp4" type="video/mp4">
+</video>
+
+[Download the transparent animation (WebP)](../assets/images/brand/matchstick_idle.webp){ download="matchstick_idle.webp" }
+
+</details>
 
 ## Watch Matchstick come together
 

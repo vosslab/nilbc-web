@@ -109,7 +109,7 @@
 
 {% block scripts %}
   {{ super() }}
-  {% if page and page.file.src_uri == "matchstick/index.md" %}
+  {% if page and page.file.src_uri in ["index.md", "matchstick/index.md"] %}
     <script src="{{ 'assets/matchstick_turntable.js' | url }}" defer></script>
   {% endif %}
   {% if page and page.file.src_uri == "join/inquiry.md" %}

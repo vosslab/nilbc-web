@@ -1,6 +1,17 @@
+## 2026-12-13
+
+### Behavior or Interface Changes
+
+- Add a tightly cropped Matchstick animation to the homepage with a stop button and a static
+  default for reduced-motion visitors.
+- Double the Matchstick idle loop to 12 seconds and give the wings a wider, quicker flap.
+
 ## 2026-12-12
 
 ### Behavior or Interface Changes
+
+- Add a six-second Matchstick idle loop. The head, horns, wings, and arms move at their
+  attachment points as the body turns gently from side to side.
 
 - Follow the flat Studio model's 60 authored steps in the falling-brick animation. Show all
   151 bricks in 38.75 seconds, with two full turns to reveal the rear placements. Render the

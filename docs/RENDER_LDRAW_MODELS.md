@@ -111,3 +111,19 @@ two full turns. Both exports hold the finished three-quarter view for 1.25 secon
 The MP4 renders at 60 fps and the looping WebP renders at 24 fps. Both follow the same
 38.75-second sequence and are published as `matchstick_fall` assets. Use `--format mp4` or
 `--format webp` to regenerate one export.
+
+### Render the finished dragon in motion
+
+```bash
+source source_me.sh && python3 devel/render_matchstick_idle.py
+```
+
+The [idle renderer](../devel/render_matchstick_idle.py) reads the original grouped Studio model.
+It places the head pivot at the centre of the tow ball and keeps both horns attached to the head
+as it turns. Each horn rocks about its ear bar, each wing about its mounting pin, and each arm
+about its shoulder stud. The whole figure turns about the midpoint between the feet. The wings
+make 11 flaps in the 12-second loop, with a slight variation in speed and sweep. The renderer
+exports a 60 fps MP4 and a 24 fps WebP with transparency.
+
+The idle renderer also crops a 12 fps transparent loop and its first frame for the homepage.
+Use `--home-only` to regenerate those crops from the existing idle WebP.

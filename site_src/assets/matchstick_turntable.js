@@ -1,21 +1,22 @@
-const turntable = document.querySelector(".matchstick-turntable");
-if (turntable) {
-  const image = turntable.querySelector("img");
-  const button = turntable.querySelector("button");
+const mascot = document.querySelector("[data-matchstick-motion]");
+if (mascot) {
+  const image = mascot.querySelector("img");
+  const button = mascot.querySelector("button");
   const portrait = image.src;
-  const motion = matchMedia("(prefers-reduced-motion: reduce)");
-  let rotating = false;
+  const playLabel = button.textContent;
+  const motion = matchMedia("(prefers-reduced-motion: no-preference)");
+  let playing = false;
 
-  function setRotation(enabled) {
-    rotating = enabled;
-    image.src = rotating ? image.dataset.turntable : portrait;
-    button.textContent = rotating ? "Stop rotation" : "Rotate Matchstick";
+  function setPlaying(enabled) {
+    playing = enabled;
+    image.src = playing ? image.dataset.animation : portrait;
+    button.textContent = playing ? button.dataset.stopLabel : playLabel;
   }
 
-  setRotation(false);
+  setPlaying(motion.matches && mascot.hasAttribute("data-autoplay"));
   button.hidden = false;
-  button.addEventListener("click", () => setRotation(!rotating));
+  button.addEventListener("click", () => setPlaying(!playing));
   motion.addEventListener("change", () => {
-    if (motion.matches) setRotation(false);
+    if (!motion.matches) setPlaying(false);
   });
 }

@@ -10,13 +10,16 @@ description: Adult brick builders across northern Illinois, sharing trains, citi
       <h1 id="home-title" tabindex="-1">Many interests. <em>One club.</em></h1>
       <p class="home-intro__lede">See <a href="builds/trains/">running trains</a>, <a href="builds/cities/">brick-built cities</a>, <a href="builds/castles/">castles</a>, and more at our public shows across northern Illinois.</p>
       <p class="rename-note">The same club, called Northern Illinois LEGO Train Club until 2027.</p>
-      <div class="home-actions">
-        <a class="home-button home-button--primary" href="shows/">Find a show</a>
-      </div>
     </div>
-    <figure class="matchstick">
-      <img src="assets/images/brand/matchstick.webp" width="320" height="525" alt="Matchstick, the club's red brick-built dragon mascot." loading="lazy">
-      <figcaption><a href="matchstick/">Meet Matchstick</a></figcaption>
+    <div class="home-actions">
+      <a class="home-button home-button--primary" href="shows/">Find a show</a>
+    </div>
+    <figure class="matchstick" data-matchstick-motion data-autoplay>
+      <img src="assets/images/brand/matchstick_home_still.webp" data-animation="assets/images/brand/matchstick_home.webp" width="144" height="224" alt="Matchstick, the club's red brick-built dragon mascot." decoding="async">
+      <figcaption>
+        <a href="matchstick/">Meet Matchstick</a>
+        <button type="button" data-stop-label="Stop animation" hidden>Play animation</button>
+      </figcaption>
     </figure>
   </section>
 

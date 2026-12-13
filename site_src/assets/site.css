@@ -327,7 +327,8 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 .home-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.3fr) minmax(9rem, .42fr);
-  gap: clamp(.75rem, 2vw, 1.5rem);
+  grid-template-areas: "copy mascot" "actions mascot";
+  column-gap: clamp(.75rem, 2vw, 1.5rem);
   align-items: center;
   padding-block-end: .6rem;
   border-block-end: 1px solid var(--nilbc-ink);
@@ -371,7 +372,8 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   font-size: .86rem;
 }
 
-.home-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-block-start: 1rem; }
+.home-intro__copy { grid-area: copy; align-self: end; }
+.home-actions { grid-area: actions; align-self: start; display: flex; flex-wrap: wrap; gap: .65rem; margin-block-start: 1rem; }
 
 .md-typeset .home-button {
   display: inline-flex;
@@ -389,9 +391,14 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 .md-typeset .home-button:hover { background: var(--nilbc-blue); color: #fff; }
 .md-typeset .home-button:focus-visible, .home a:focus-visible { outline: 3px solid var(--nilbc-gold); outline-offset: 3px; }
 
-.matchstick { margin: 0; text-align: center; }
-.matchstick img { display: block; inline-size: min(100%, 7.5rem); block-size: auto; margin-inline: auto; }
-.matchstick figcaption { color: var(--nilbc-muted); font-size: .78rem; }
+.md-typeset .home .matchstick { grid-area: mascot; margin: 0; text-align: center; }
+.matchstick img { display: block; inline-size: min(100%, 5.5rem); block-size: auto; margin-inline: auto; }
+.md-typeset .matchstick figcaption {
+  display: grid;
+  justify-items: center;
+  margin: .2rem auto 0;
+  font-size: .78rem;
+}
 
 .md-typeset .matchstick-note {
   --bubble-paper: #fff0cc;
@@ -935,12 +942,16 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 @media (width >= 64rem) {
   .md-typeset .home { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: end; }
   .home-intro { grid-template-columns: minmax(0, 1fr) minmax(0, .32fr); border: 0; }
-  .md-typeset .home .matchstick { margin: 0; }
 }
 
 @media (width < 45rem) {
-  .home-intro { grid-template-columns: 1fr; }
-  .md-typeset .matchstick { display: none; }
+  .home-intro {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    grid-template-areas: "copy copy" "actions mascot";
+    row-gap: .65rem;
+  }
+  .home-actions { align-self: center; margin-block-start: 0; }
+  .matchstick img { inline-size: 3.2rem; }
 }
 
 [data-md-color-scheme="slate"] {

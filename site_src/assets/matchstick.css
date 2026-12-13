@@ -24,6 +24,13 @@
   cursor: pointer;
 }
 .matchstick-turntable button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.matchstick figcaption button {
+  min-block-size: 24px;
+  color: var(--nilbc-muted);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.matchstick figcaption button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .matchstick-coloring img {
   inline-size: 7rem;
   border: 1px solid var(--nilbc-rule);
@@ -35,7 +42,8 @@
   .matchstick-profile, .matchstick-coloring { grid-template-columns: auto minmax(0, 1fr); }
 }
 
-.matchstick-build-player {
+.matchstick-build-player,
+.matchstick-idle-player {
   display: block;
   width: min(100%, 600px);
   height: auto;
