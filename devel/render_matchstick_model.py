@@ -46,6 +46,18 @@ def part_path(name: str) -> pathlib.Path:
 	raise FileNotFoundError(name)
 
 
+def use_curved_cheeks(local_parts: dict[str, list[str]]) -> None:
+	"""Use matching 48-segment sphere and cylinder sections for the cheek domes."""
+	dome = "1871.dat"
+	lines = part_path(dome).read_text().splitlines()
+	for index, line in enumerate(lines):
+		if line.startswith("1 "):
+			transform, name = line.rsplit(maxsplit=1)
+			if (ldraw.LDRAW / "p" / "48" / name).is_file():
+				lines[index] = f"{transform} 48/{name}"
+	local_parts[dome] = lines
+
+
 def model_triangles(segments: int = 48) -> dict[int, list[tuple[tuple[float, float, float], ...]]]:
 	"""Expand the LDraw model embedded in the supplied Studio archive."""
 	with tempfile.TemporaryDirectory() as temporary:
@@ -54,16 +66,7 @@ def model_triangles(segments: int = 48) -> dict[int, list[tuple[tuple[float, flo
 			model.write_bytes(archive.read("model.ldr"))
 		main_part, local_parts = ldraw.mpd_parts(model)
 		if segments == 48:
-			# The four cheek domes reference matching sphere and cylinder sections.
-			# Upgrade their curved faces together, leaving printed eye geometry alone.
-			dome = "1871.dat"
-			lines = part_path(dome).read_text().splitlines()
-			for index, line in enumerate(lines):
-				if line.startswith("1 "):
-					transform, name = line.rsplit(maxsplit=1)
-					if (ldraw.LDRAW / "p" / "48" / name).is_file():
-						lines[index] = f"{transform} 48/{name}"
-			local_parts[dome] = lines
+			use_curved_cheeks(local_parts)
 		triangles: dict[int, list[tuple[tuple[float, float, float], ...]]] = collections.defaultdict(list)
 		identity = (1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0)
 		original_part_path = ldraw.part_path
@@ -109,6 +112,7 @@ def shaded_faces(faces: list[tuple[tuple[float, float, float], ...]]) -> list[st
 def write_geometry(
 	geometry: pathlib.Path,
 	triangles: dict[int, list[tuple[tuple[float, float, float], ...]]],
+	placement: str = "translate <30, .4, 35>",
 ) -> None:
 	"""Write the model meshes once for every portrait and turntable frame."""
 	colors = ldraw.colour_map()
@@ -124,12 +128,12 @@ def write_geometry(
 		)
 		lines.append('}')
 	# Center the LDraw bounds x=-30, y=-.4, z=-35 in POV coordinates before applying a view angle.
-	lines.extend(('translate <30, .4, 35>', '}'))
+	lines.extend((placement, '}'))
 	geometry.write_text("\n".join(lines) + "\n")
 
 
 def write_scene(
-	scene: pathlib.Path, geometry: pathlib.Path, angle: float, field_of_view: float = 32,
+	scene: pathlib.Path, geometry: pathlib.Path, angle: float | str, field_of_view: float = 32,
 ) -> None:
 	"""Write one transparent scene that includes the centered shared model geometry."""
 	scene.write_text("\n".join((
@@ -145,7 +149,7 @@ def write_scene(
 		'light_source { <210, 310, 300> color rgb <.55, .56, .58>*Exposure '
 		'area_light <310, 0, 0>, <0, 240, -120>, 5, 5 adaptive 1 area_illumination on }',
 		f'#include "{geometry}"',
-		f'object {{ Matchstick rotate y*{angle:.3f} }}',
+		f'object {{ Matchstick rotate y*{angle} }}',
 	)) + "\n")
 
 
@@ -155,6 +159,11 @@ def render(scene: pathlib.Path, output: pathlib.Path) -> None:
 		"povray", f"+I{scene}", f"+O{output}", f"+W{SIZE}", f"+H{SIZE}", "+FN16", "+UA", "File_Gamma=1",
 		"+A0.2", "+R3", "+Q9", "-D",
 	], check=True)
+	tone_map(output)
+
+
+def tone_map(output: pathlib.Path) -> None:
+	"""Map a linear POV-Ray PNG into the shared Matchstick display color space."""
 	linear = output.with_suffix(".linear.png")
 	output.rename(linear)
 	# Undo the exposure offset, then gently roll off values above 0.6 toward display white.

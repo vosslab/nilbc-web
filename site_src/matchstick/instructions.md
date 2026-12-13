@@ -6,7 +6,9 @@ breadcrumb_parent: matchstick/index.md
 
 # Build Matchstick
 
-One illustrated step at a time. Tap a picture to open its detailed version, then keep scrolling when you are ready for the next brick.
+Tap any step to open its full-size illustration.
+
+[Watch the falling bricks](index.md#watch-matchstick-come-together).
 
 <nav class="matchstick-instructions__jump" aria-label="Jump to a build section">
   <a href="#feet-and-tail">Feet and tail (1&ndash;12)</a>

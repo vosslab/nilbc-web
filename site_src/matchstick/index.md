@@ -33,6 +33,16 @@ the model for ages 7 and up.
 </div>
 </div>
 
+## Watch Matchstick come together
+
+<video class="matchstick-build-player" controls playsinline preload="none" width="600" height="600" poster="../assets/images/brand/matchstick_default_pose.webp" aria-label="Matchstick turning as 151 bricks drop into place over 60 steps">
+  <source src="../assets/images/brand/matchstick_fall.mp4" type="video/mp4">
+</video>
+
+Matchstick turns twice as 151 bricks fall into place over 60 steps, bringing his wings and tail into view.
+
+[Download the animated WebP](../assets/images/brand/matchstick_fall.webp){ download="matchstick_fall.webp" }
+
 ## Color Matchstick
 
 <div class="matchstick-coloring" markdown="1">

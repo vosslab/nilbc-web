@@ -10,3 +10,5 @@ tree-sitter-rust  # Rust grammar for the Graphify cfg(test) prune step
 
 # === LOCAL DEVELOPMENT DEPENDENCIES === [ADD REPOSITORY-SPECIFIC DEPENDENCIES HERE]
 markdown-it-py  # read headings, paragraphs, links, and images in authored show Markdown
+Pillow  # composite and encode the Matchstick building animation
+lxml  # read the authored Studio instruction sequence for the Matchstick renderer

@@ -93,3 +93,21 @@ throughout the rotation. The alpha channel passes through separately from the co
 ```bash
 source source_me.sh && python3 devel/render_matchstick_model.py
 ```
+
+## Render the falling bricks
+
+Run on the Studio render Mac with Pillow, Helvetica, FFmpeg, POV-Ray, and ImageMagick installed.
+
+```bash
+source source_me.sh && python3 devel/render_matchstick_fall.py
+```
+
+The [falling-brick renderer](../devel/render_matchstick_fall.py) reads the private
+`matchstick/Dragon_Mascot_Copy.io`. Its flat part list contains 151 bricks in 60 nonempty Studio
+steps. Each 0.625-second step follows the authored order. Bricks in the same step land in quick
+succession. POV-Ray renders the incoming bricks and seated model together while the model makes
+two full turns. Both exports hold the finished three-quarter view for 1.25 seconds.
+
+The MP4 renders at 60 fps and the looping WebP renders at 24 fps. Both follow the same
+38.75-second sequence and are published as `matchstick_fall` assets. Use `--format mp4` or
+`--format webp` to regenerate one export.

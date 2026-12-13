@@ -2,6 +2,10 @@
 
 ### Behavior or Interface Changes
 
+- Follow the flat Studio model's 60 authored steps in the falling-brick animation. Show all
+  151 bricks in 38.75 seconds, with two full turns to reveal the rear placements. Render the
+  MP4 at 60 fps and the WebP at 24 fps. Link the illustrated instructions to the falling-brick player.
+- Retire the earlier booklet animation from the site and direct its renderer to local preview storage.
 - Relight Matchstick's rotating model with broad area lights and a shadowless fill.
   Use denser cheek geometry, smooth curved highlights, and tone-map the 16-bit frames
   before scaling the animation for the web.
