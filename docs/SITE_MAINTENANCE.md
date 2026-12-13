@@ -201,6 +201,8 @@ its credited photos, or a named build supports that connection.
 
 ## Add photos and diagrams
 
+For modeled track illustrations, follow [Render a LEGO baseplate](RENDER_LDRAW_MODELS.md).
+
 Use [SOCIAL_IMAGE_CATALOG.md](SOCIAL_IMAGE_CATALOG.md) to find archived show photos,
 see coverage gaps, and check which collections need source or reuse review.
 
@@ -249,8 +251,7 @@ Apply [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md) to locally hosted poster st
 Keep videos linked or YouTube-embedded, never downloaded or hosted, including private copies.
 
 Keep show facts and lead media together in the intro. Put the show photo or video first; if neither
-exists, use the matching venue exterior; if no matching exterior exists, use the exact-date
-calendar when available.
+exists, use the matching venue exterior when available.
 
 ```markdown
 # Example Public Library
@@ -278,13 +279,12 @@ links`; include its region whenever the show has multiple photos. Put applicable
 regions under `## External links` at the page bottom. Run the local collection generator to check
 image paths and metadata. Commit the Markdown, catalog, and images together.
 
-For a page with no show photo or video and no matching venue exterior, put the exact-date
-calendar region inside `show-intro__media`:
-
-```markdown
-<!-- BEGIN GENERATED: show-calendar -->
-<!-- END GENERATED: show-calendar -->
-```
+The show template puts dates, visitor hours, the venue locator, and directions in a shared
+infobox. Exact dates from the catalog also supply the expandable calendar. A month-only listing
+keeps its recorded date wording. Leave the media wrapper empty when there is no suitable image.
+On wide screens a lead image sits beside the infobox. Records without lead media use that space
+for dates and venue details. Keep layout plans, member lists, galleries, and source links in
+the article when records exist.
 
 Run `source source_me.sh && python3 devel/generate_content.py` to fill generated regions.
 
@@ -718,7 +718,8 @@ Keep the assignment files with the club's PDF archive when backing up the ledger
 
 Add one entry per article, television segment, or local guide to [news.yml](../data/news.yml).
 Use `article`, `television`, or `guide` for `kind`. Provide an outlet, title, and direct public
-URL, plus a brief original summary. Include a quoted publication date when known. Use `show`
+URL. Add a brief summary when the original report supports it. If the article text is unavailable,
+the card can use the linked show record's venue and dates. Include a quoted publication date when known. Use `show`
 with the catalog ID for a story about a specific event. For a guide, a builder profile, or a story
 without a confirmed event, use `related` with a `path` relative to `site_src/` and a link
 `label` that describes the connection. The path can include a heading anchor. The site groups
@@ -802,7 +803,7 @@ Pins link to town or branch entries in the separate Library show directory. The 
 is a simplified rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
 which requires attribution and disclosure of the derived change. The Nov. 28, 2026 snapshot
 keeps shapes intersecting the original map frame, simplified at 0.001 degrees in WGS84.
-The coverage map draws recorded host districts over paler regional fills. McHenry, Kane, and
+The coverage map draws districts represented by library show records over paler regional fills. McHenry, Kane, and
 Kendall follow the county outlines. The suburban regions approximate the territories nearest
 the archive's venue points. The map uses the city outline for Chicago.
 

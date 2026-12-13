@@ -79,8 +79,7 @@ Lake Zurich
 
 <!-- END GENERATED: show-photo-gallery -->
 
-WGN's Around Town visited the brick-built Shedd Aquarium model before this show. Find the
-segment in [Press &amp; coverage](../../news/index.md#television).
+See the [WGN Around Town coverage record](../../news/index.md#television).
 
 ## Show layout {#display-plan}
 

@@ -8,7 +8,7 @@ import urllib.parse
 
 
 class ContentLinks(html.parser.HTMLParser):
-	"""Read canonical URLs and links in Material's article, outside the theme ribbon."""
+	"""Read canonical URLs and links in Material's article, outside the section ribbon."""
 
 	def __init__(self) -> None:
 		super().__init__()
@@ -29,7 +29,7 @@ class ContentLinks(html.parser.HTMLParser):
 			self.article_depth += 1
 		if not self.article_depth:
 			return
-		if tag == "nav" and (self.ribbon_depth or "build-theme-ribbon" in classes):
+		if tag == "nav" and (self.ribbon_depth or "section-ribbon" in classes):
 			self.ribbon_depth += 1
 		if tag == "a" and href and not self.ribbon_depth:
 			self.hrefs.add(href)

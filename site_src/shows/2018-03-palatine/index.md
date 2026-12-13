@@ -30,8 +30,6 @@ Palatine
 
 The library advertised about 200 feet of track.
 
-Cityscapes and running trains filled the display.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
@@ -87,7 +85,7 @@ Cityscapes and running trains filled the display.
 
 ## External links
 
-- [Library spring newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf)
+- [Palatine Library's spring 2018 newsletter, page 4](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf#page=4)
 - [Daily Herald covered the Palatine show](https://www.dailyherald.com/2018/03/24/lego-enthusiasts-thrill-to-see-trains-and-villages-in-palatine/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

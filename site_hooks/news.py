@@ -101,7 +101,7 @@ def _read_entries(filename: str, required: tuple[str, ...], optional: tuple[str,
 
 def _load_catalog() -> list[dict]:
 	"""Load validated press entries in reverse chronological order."""
-	entries = _read_entries("news.yml", ("kind", "outlet", "title", "url", "summary"), ("date", "show", "related"))
+	entries = _read_entries("news.yml", ("kind", "outlet", "title", "url"), ("date", "show", "related", "summary"))
 	shows = {show.id: show for show in site_hooks.shows.catalog(include_unlisted=True)}
 	catalog = []
 	for index, entry in enumerate(entries, start=1):
@@ -109,15 +109,23 @@ def _load_catalog() -> list[dict]:
 		if entry["kind"] not in SECTIONS:
 			raise ValueError(f"{source}: kind must be television, article, or guide")
 		day = _read_date(entry["date"], source) if "date" in entry else None
-		local_url, local_label = _local_destination(entry, shows, source)
-		catalog.append({**entry, "date": day, "local_url": local_url, "local_label": local_label})
+		local_url, local_label, club_summary = _local_destination(entry, shows, source)
+		catalog.append({
+			**entry,
+			"date": day,
+			"local_url": local_url,
+			"local_label": local_label,
+			"summary": entry.get("summary", club_summary),
+		})
 
 	return sorted(
 		catalog, key=lambda entry: entry["date"].toordinal() if entry["date"] else 0, reverse=True
 	)
 
 
-def _local_destination(entry: dict, shows: dict[str, site_hooks.shows.Show], source: str) -> tuple[str, str]:
+def _local_destination(
+	entry: dict, shows: dict[str, site_hooks.shows.Show], source: str,
+) -> tuple[str, str, str]:
 	"""Use a catalog show for exact coverage, or a labeled related page for broader stories."""
 	if "show" in entry:
 		show_id = entry["show"]
@@ -126,6 +134,9 @@ def _local_destination(entry: dict, shows: dict[str, site_hooks.shows.Show], sou
 		show = shows[show_id]
 		path = f"shows/{show.id}/index.md"
 		label = f"Explore {show.archive_name} ({show.start:%B %Y})"
+		venue = show.venue["name"]
+		city = show.venue["city"]
+		club_summary = f"Club show listing: {venue}, {city} · {site_hooks.shows._label(show)}."
 	else:
 		related = entry.get("related")
 		if not isinstance(related, dict) or related.keys() != {"path", "label"}:
@@ -134,6 +145,7 @@ def _local_destination(entry: dict, shows: dict[str, site_hooks.shows.Show], sou
 		label = related["label"]
 		if not isinstance(label, str) or not label.strip():
 			raise ValueError(f"{source}: related label must be a nonempty string")
+		club_summary = ""
 
 	if not isinstance(path, str) or not re.fullmatch(r"[a-z0-9_-]+(?:/[a-z0-9_-]+)*\.md(?:#[a-z0-9_-]+)?", path):
 		raise ValueError(f"{source}: local destination must be a supported site Markdown path")
@@ -142,7 +154,7 @@ def _local_destination(entry: dict, shows: dict[str, site_hooks.shows.Show], sou
 		raise ValueError(f"{source}: local destination {page} does not exist")
 	route = page.removesuffix(".md").removesuffix("/index")
 	url = f"../{route}/{separator}{anchor}" if route != "index" else f"../{separator}{anchor}"
-	return url, label
+	return url, label, club_summary
 
 
 def social_markdown() -> str:
@@ -181,7 +193,7 @@ def footer_config() -> str:
 
 
 def _entry_cards(entries: collections.abc.Iterable[dict], heading: str) -> str:
-	"""Render compact summaries, with site links before the original coverage links."""
+	"""Render source records with their related, dated club record."""
 	cards = []
 	for entry in entries:
 		day = entry["date"]
@@ -189,13 +201,16 @@ def _entry_cards(entries: collections.abc.Iterable[dict], heading: str) -> str:
 		if day:
 			date_text = f' &middot; <time datetime="{day.isoformat()}">{day:%B} {day.day}, {day:%Y}</time>'
 		title = html.escape(entry["title"])
+		local_url = html.escape(entry["local_url"])
+		local_label = html.escape(entry["local_label"])
+		summary = f'<p>{html.escape(entry["summary"])}</p>\n' if entry["summary"] else ""
 		cards.append(
 			f'<article class="press-card">\n'
 			f'<{heading}>{title}</{heading}>\n'
 			f'<p class="press-card__byline">{html.escape(entry["outlet"])}{date_text}</p>\n'
-			f'<p>{html.escape(entry["summary"])}</p>\n'
+			f'{summary}'
 			'<footer class="press-card__links">\n'
-			f'<a href="{html.escape(entry["local_url"])}">{html.escape(entry["local_label"])}</a>\n'
+			f'<a href="{local_url}">{local_label}</a>\n'
 			f'<a href="{html.escape(entry["url"])}" aria-label="Open the original: {title}">Open the original</a>\n'
 			'</footer>\n</article>'
 		)

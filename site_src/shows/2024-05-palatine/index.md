@@ -26,10 +26,6 @@ Palatine
 </div>
 </div>
 
-## Display
-
-Cityscapes and running trains filled the display.
-
 ## Show layout {#display-plan}
 
 Two tracks circled the cityscapes around a broad, open courtyard.

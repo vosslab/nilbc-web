@@ -29,8 +29,6 @@ Streamwood
 
 The library advertised about 200 feet of track.
 
-Cityscapes and running trains filled the display.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

@@ -38,11 +38,11 @@ the venue, or use the ZIP finder to look within 10 miles.
 ## Build themes on a phone
 
 The theme ribbon appears on every Builds page. On a phone, its rows wrap so all of the themes
-are available at once. The folder tab marks the current theme.
+are available at once. A rounded pill marks the current theme.
 [Open Trains](https://vosslab.github.io/nilbc-web/builds/trains/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Trains page on a phone with the Trains folder tab selected and the ten other theme links in wrapped rows.](screenshots/nilbc_build_themes_phone.webp)
+![Trains page on a phone with the Trains pill selected and the ten other theme links in wrapped rows.](screenshots/nilbc_build_themes_phone.webp)
 <!-- screenshots:end -->
 
 ## Past shows
@@ -59,7 +59,7 @@ the table also shows how many builders exhibited and details about the track and
 
 Hover over or focus a pin to read the library name. Select it to open the Library show directory.
 The map runs from the Wisconsin line to southern Kendall County and Joliet. Strong colors mark
-districts with a recorded library show. Paler shades show the surrounding regions.
+districts represented by a library show record. Paler shades show the surrounding regions.
 [Open the library map](https://vosslab.github.io/nilbc-web/shows/library-map/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
@@ -68,12 +68,13 @@ districts with a recorded library show. Paler shades show the surrounding region
 
 ## Library show directory
 
-Turn the carousel and select a card to jump to its branch. Open a stamped show date to see the event. Each manila card gives the library address and a
-directions link. Cards with more than four show dates have an **Earlier dates** section.
+Swipe across the drawer or use Previous and Next to flip through the cards. Select a card to open
+its branch. Open a stamped show date to see the event. Each manila card gives the library
+address and a directions link. Cards with more than four show dates have an **Earlier dates** section.
 [Open the library show directory](https://vosslab.github.io/nilbc-web/shows/library-directory/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![A rotating row of punched library cards in a wooden drawer above the complete directory.](screenshots/nilbc_library_directory.webp)
+![Landscape catalog cards stacked front to back in a wooden drawer above the complete directory.](screenshots/nilbc_library_directory.webp)
 <!-- screenshots:end -->
 
 ## Press coverage
@@ -88,13 +89,13 @@ original-story link takes you to the publisher or video.
 
 ## A show page
 
-Every show has a page with its dates and venue. The venue box gives visitors an address,
-directions, and a compact Chicagoland map where the club has location records. Archive pages
-add photos, track plans, and exhibit details where available.
+The show infobox gathers dates, venue details, and a locator map where coordinates are available.
+Open **Show calendar** to see recorded show days. On wide screens, the lead photograph and
+display plan sit beside the infobox. On a phone, the photograph comes first.
 [Open the September 2025 Barrington show](https://vosslab.github.io/nilbc-web/shows/2025-09-barrington/).
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
-![Barrington show page with a riverside railway photo, a library address and map pin, and a display plan.](screenshots/nilbc_show_detail.webp)
+![Barrington show page with a riverside railway photo, a date and venue infobox, and the start of the show layout section.](screenshots/nilbc_show_detail.webp)
 <!-- screenshots:end -->
 
 ## For libraries and venues
@@ -135,7 +136,7 @@ In a second terminal, use the installed Playwright Chromium and `cwebp` to recap
 
   capture nilbc_homepage '' '.home-spotlight > img'
   capture nilbc_visit_phone shows/ '#upcoming-shows-title' 390,844
-  capture nilbc_build_themes_phone builds/trains/ '.build-theme-ribbon' 390,844
+  capture nilbc_build_themes_phone builds/trains/ '.section-ribbon' 390,844
   capture nilbc_past_shows shows/past-shows/ '.show-archive tbody tr'
   capture nilbc_library_map shows/library-map/ '.library-map__graphic svg' 1440,1080
   capture nilbc_library_directory shows/library-directory/ '.library-carousel:not([hidden])'

@@ -149,8 +149,9 @@ test("visitors can find a show, its history, and booking details", async ({ page
     "Home",
     "Visit",
   ]);
+  const showRibbon = page.getByRole("navigation", { name: "Explore shows" });
   for (const name of [/^past shows$/i, /^library map$/i, /^show gallery$/i]) {
-    await expect(page.locator("article").getByRole("link", { name, exact: true })).toBeVisible();
+    await expect(showRibbon.getByRole("link", { name, exact: true })).toBeVisible();
   }
   if (nextShowUrl) {
     const visitShowLinks = page.locator(".show-list .show-card h4 a");
@@ -167,7 +168,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
       .getByRole("link", { name: "Visit", exact: true })
       .click();
   }
-  await page.getByRole("link", { name: "Visitor guide" }).click();
+  await showRibbon.getByRole("link", { name: "Visitor guide" }).click();
   await expect(page.getByRole("heading", { name: "Visiting a show", level: 1 })).toBeVisible();
 
   await page.goto("/shows/past-shows/");

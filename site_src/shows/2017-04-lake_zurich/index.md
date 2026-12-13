@@ -77,9 +77,8 @@ Lake Zurich
 </figure>
 </div>
 
-This table plan came from the NILTC archive through [Roger Snow](../../builds/builder-profiles/index.md#roger-snow).
-For the current approach to arranging a shared display, see the
-[display standards](../../standards/index.md).
+Explore [Roger Snow's builder profile](../../builds/builder-profiles/index.md#roger-snow)
+and the current [display standards](../../standards/index.md).
 
 ## External links
 

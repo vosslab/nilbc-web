@@ -26,7 +26,7 @@ St. Charles
 </div>
 </div>
 
-Read the club's [summary of the Chicago Tribune coverage](../../news/index.md#2020s).
+Read the [Chicago Tribune coverage record](../../news/index.md#2020s).
 
 ## Show layout {#display-plan}
 

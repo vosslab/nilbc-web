@@ -1,0 +1,47 @@
+{% if page.url.startswith("shows/") %}
+  {% set title = "Explore shows" %}
+  {% set items = [
+    ("shows/", "Upcoming shows"), ("shows/visiting/", "Visitor guide"),
+    ("shows/past-shows/", "Past shows"), ("shows/gallery/", "Show gallery"),
+    ("shows/library-map/", "Library map"), ("shows/library-directory/", "Library directory")
+  ] %}
+{% elif page.url.startswith("standards/") or page.url == "castle/" %}
+  {% set title = "Display standards" %}
+  {% set items = [
+    ("standards/", "Overview"), ("standards/tables/", "Tables"),
+    ("standards/plexiglas/", "Plexiglas"), ("standards/skirting/", "Skirting"),
+    ("standards/themes/", "Themes"), ("standards/track-specifications/", "Track"),
+    ("standards/train-specifications/", "Trains"), ("castle/", "Castle collab"),
+    ("standards/skyscrapers/", "Skyscrapers"),
+    ("standards/power-distribution-through-brick-built-roads/", "Historic road power")
+  ] %}
+{% else %}
+  {% set title = "Explore themes" %}
+  {% set items = [
+    ("builds/trains/", "Trains"),
+    ("builds/cities/", "Cities & skyscrapers"),
+    ("builds/castles/", "Castles"),
+    ("builds/creatures/", "Creatures & characters"),
+    ("builds/space/", "Space"),
+    ("builds/planes/", "Planes"),
+    ("builds/holiday/", "Holiday"),
+    ("builds/halloween/", "Halloween"),
+    ("builds/star-wars/", "Star Wars"),
+    ("builds/harry-potter/", "Harry Potter"),
+    ("builds/disney/", "Disney & Pixar")
+  ] %}
+{% endif %}
+<nav class="section-ribbon" aria-label="{{ 'Explore build themes' if page.url.startswith('builds/') else title }}">
+  <p class="section-ribbon__title">{{ title }}</p>
+  <ul>
+    {% for route, label in items %}
+      <li>
+        {% if page.url == route %}
+          <span class="section-ribbon__item" aria-current="page">{{ label | e }}</span>
+        {% else %}
+          <a class="section-ribbon__item" href="{{ route | url }}">{{ label | e }}</a>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

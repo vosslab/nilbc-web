@@ -37,10 +37,9 @@ LEGO Store at the Shops at North Bridge, 520 N. Michigan Ave., Chicago, IL
 
 <!-- END GENERATED: show-photo-gallery -->
 
-The overhead photo captures a city display at the event. Compare it with the
-[December 2003 train show skyline](../2003-12-midwest_lego_train/index.md),
-explore more [cities and skyscrapers](../../builds/cities.md), or see how the club plans
-a [collaborative skyscraper display](../../standards/skyscrapers.md).
+Explore [cities and skyscrapers](../../builds/cities.md), the
+[collaborative skyscraper display](../../standards/skyscrapers.md), and the
+[December 2003 train show](../2003-12-midwest_lego_train/index.md).
 
 ## External links
 

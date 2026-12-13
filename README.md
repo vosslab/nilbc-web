@@ -19,8 +19,8 @@ The screenshots show the local build.
 - [Find a show](https://vosslab.github.io/nilbc-web/shows/) for dates and venue details. Enter a
   ZIP code to look for shows within 10 miles, or choose **Past shows** to browse the archive.
   First time? See [what to expect at a show](https://vosslab.github.io/nilbc-web/shows/visiting/).
-- [Explore the library show map](https://vosslab.github.io/nilbc-web/shows/library-map/) to see
-  where the club has exhibited. Select a pin to find that library's show dates and directions.
+- [Explore the library show map](https://vosslab.github.io/nilbc-web/shows/library-map/).
+  Select a pin to look up the library's show dates.
 - [See what members build](https://vosslab.github.io/nilbc-web/builds/), from shared rail layouts to
   castles, spacecraft, and city streets.
 - [Join the club](https://vosslab.github.io/nilbc-web/join/) if you're an adult builder who wants to

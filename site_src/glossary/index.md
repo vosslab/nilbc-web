@@ -146,7 +146,7 @@ A track off the main route where a train can stop, wait, or pass another train. 
 
 ### Switch or turnout
 
-A track piece that lets a train take one of two routes. Watch for a train taking the branch toward a station or a yard. The [track specifications](../standards/track-specifications.md) show the straight-track space that switches need.
+A track piece that lets a train take one of two routes. Watch for a train taking the branch toward a station or a yard. The [track specifications](../standards/track-specifications.md) set the mainline placement and clearance around it.
 
 ### Yard
 

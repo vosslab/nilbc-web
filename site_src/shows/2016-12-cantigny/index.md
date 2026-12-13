@@ -31,10 +31,8 @@ breadcrumb_parent: shows/index.md
 The Daily Herald spotted a clock tower from *Back to the Future*, Batman on a rooftop, and a
 melting snowman at the Cantigny Visitors Center display.
 
-The [2017 Warrenville Christmas Show](../2017-12-warrenville_lego_christmas/index.md) adds a
-clock-topped Hill Valley courthouse to the next holiday display.
-Follow the [holiday-build trail](../../builds/holiday.md) for markets, winter towns, and more seasonal
-displays.
+Explore the [2017 Warrenville Christmas Show](../2017-12-warrenville_lego_christmas/index.md)
+and [holiday builds](../../builds/holiday.md).
 
 ## Setup video
 

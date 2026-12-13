@@ -5,14 +5,9 @@ description: See holiday trains, winter towns, and Christmas markets in Northern
 
 # Holiday builds
 
-Winter shows give the club's railways, towns, and characters a different setting. Follow the
-lights, markets, and small seasonal scenes through these displays.
-
-The holiday series began with [Cantigny's 2002 model train show](../shows/2002-12-cantigny/index.md)
-and returned there for the [twentieth annual display in 2022](../shows/2022-12-cantigny/index.md).
-The [2017 Warrenville Christmas Show](../shows/2017-12-warrenville_lego_christmas/index.md) carried
-the same seasonal tradition onward. The [past-show archive](../shows/past-shows.md) keeps its changing
-venues and layouts together.
+The archive includes [Cantigny's 2002 model train show](../shows/2002-12-cantigny/index.md),
+the [16th annual Christmas show in Warrenville](../shows/2017-12-warrenville_lego_christmas/index.md),
+and the [20th annual Christmas show at Cantigny in 2022](../shows/2022-12-cantigny/index.md).
 
 <div class="show-gallery build-photo-gallery" markdown="1">
 

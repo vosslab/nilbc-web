@@ -42,7 +42,6 @@ a better fit for your space, let us know you're interested.
 
 ## See what a show can be
 
-The [Barrington show page](shows/2025-09-barrington/index.md) follows this library exhibit from
-the harbor photograph to its full display. The [library show map](shows/library-map.md) shows other
-host communities, while the [show gallery](shows/gallery.md) and [worlds we build](builds/index.md)
-show the kinds of scenes members bring to each layout.
+See the [floor plan and photos from Barrington Area Library](shows/2025-09-barrington/index.md#display-plan).
+Find other hosts on the [library show map](shows/library-map.md), or browse the
+[show gallery](shows/gallery.md) and [builds by theme](builds/index.md).

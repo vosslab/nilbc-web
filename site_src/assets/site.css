@@ -424,6 +424,41 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 .md-typeset .matchstick-note a:is(:hover, :focus-visible) { color: var(--nilbc-blue-deep); }
 .matchstick-note a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
+.md-typeset .membership-inquiry {
+  max-inline-size: 42rem;
+  margin-block: 1rem 1.5rem;
+  padding: 1rem;
+  border: 1px solid var(--nilbc-blue-deep);
+  border-radius: var(--nilbc-radius);
+  background: var(--nilbc-surface);
+}
+.md-typeset .membership-inquiry > :first-child { margin-block-start: 0; }
+.membership-inquiry label,
+.membership-inquiry input,
+.membership-inquiry textarea,
+.membership-inquiry__status { display: block; }
+.membership-inquiry label { margin-block-end: .2rem; font-weight: 700; }
+.membership-inquiry input,
+.membership-inquiry textarea {
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-block-size: 3rem;
+  padding: .65rem;
+  border: 1px solid var(--nilbc-muted);
+  border-radius: .2rem;
+  background: var(--md-default-bg-color);
+  color: inherit;
+  font: inherit;
+  font-size: max(1rem, 1em);
+}
+.membership-inquiry textarea { min-block-size: 8rem; resize: vertical; }
+.membership-inquiry input:focus-visible,
+.membership-inquiry textarea:focus-visible,
+.membership-inquiry button:focus-visible { outline: 3px solid var(--nilbc-gold); outline-offset: 2px; }
+.membership-inquiry :is(input, textarea):user-invalid { border-color: var(--nilbc-red); }
+.membership-inquiry p > span:not([aria-hidden]) { color: var(--nilbc-muted); font-size: .82rem; }
+.membership-inquiry__status { min-block-size: 1.5rem; margin-block: .6rem 0; }
+
 .home-next-show { min-inline-size: 0; }
 .home-next-show > * { margin: 0; }
 
@@ -680,7 +715,7 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 .md-typeset .show-card__access { color: var(--nilbc-ink); }
 .visit-month .show-calendar { inline-size: min(100%, 14rem); padding-inline: .45rem; }
 
-.md-typeset:has(.show-intro) > h1 { color: var(--nilbc-ink); font-weight: 800; line-height: 1.15; }
+.md-typeset:has(.show-record) > h1 { color: var(--nilbc-ink); font-weight: 800; line-height: 1.15; }
 .md-typeset > h1:has(+ .show-page__subtitle) { margin-block-end: .12em; }
 .md-typeset .show-page__subtitle {
   color: var(--nilbc-muted);
@@ -688,25 +723,6 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   line-height: 1.3;
   margin-block: 0 1rem;
 }
-.show-intro {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: start;
-  gap: clamp(.75rem, 2vw, 1.6rem);
-  margin-block: 0 1rem;
-}
-.show-intro__facts { flex: 1 1 auto; }
-.show-intro:has(.show-intro__media) .show-intro__facts {
-  flex-grow: 0;
-  inline-size: fit-content;
-  max-inline-size: min(100%, 25rem);
-}
-.show-intro__media { flex: 1 1 min(100%, 14rem); max-inline-size: min(100%, 23rem); }
-.show-intro__facts,
-.show-intro__media { min-inline-size: 0; }
-.show-intro__facts > :first-child { margin-block-start: 0; }
-.show-intro__facts > :last-child { margin-block-end: 0; }
-
 .md-typeset .show-venue {
   flex: 0 1 var(--show-venue-width, 12rem);
   max-inline-size: 100%;
@@ -732,8 +748,8 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   border: 1px solid var(--nilbc-rule);
   border-radius: .25rem;
 }
-.show-venue__pin { fill: #b52319; stroke: #fff; stroke-width: 5; }
-.show-venue__pin--approximate { fill: #fff; stroke: #b52319; stroke-width: 6; }
+.show-venue__pin { fill: #083f58; stroke: #fff8e7; stroke-width: 5; }
+.show-venue__pin--approximate { fill: #fff8e7; stroke: #083f58; stroke-width: 6; }
 @media (width >= 50rem) {
   .md-typeset .show-venue { margin-inline-start: auto; }
 }

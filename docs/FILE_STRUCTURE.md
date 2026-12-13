@@ -29,7 +29,7 @@ the home, booking, FAQ, and shared-project pages.
 - `images/` contains brand, club, venue, standards, builder, and show media.
 - `fonts/` contains locally served typefaces and licenses.
 - `locations.css` styles the library map, directory, and venue cards. `press_cards.css` styles
-  coverage cards, `build_theme_ribbon.css` styles the Builds ribbon, and `site.css` provides shared
+  coverage cards, `section_ribbon.css` styles the section ribbons, and `site.css` provides shared
   presentation.
 - JavaScript files add progressive enhancement for specific features. They are loaded by
   [mkdocs.yml](../mkdocs.yml) or the relevant [overrides/](../overrides/) template.

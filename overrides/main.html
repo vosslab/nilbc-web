@@ -34,7 +34,7 @@
       {% endif %}
       {% if discovery.series %}
         <section class="show-discovery__group" aria-labelledby="show-discovery-series">
-          <p id="show-discovery-series" class="show-discovery__label">In this series</p>
+          <p id="show-discovery-series" class="show-discovery__label">Related shows</p>
           <ul class="show-discovery__links">
             {% for related_show in discovery.series %}
               <li>
@@ -58,6 +58,28 @@
       </p>
     </nav>
   {% endmacro %}
+  {% set content_html = super() %}
+  {% if page and (page.url.startswith(("builds/", "shows/", "standards/")) or page.url == "castle/") and page.meta.template != "brick_table.html" %}
+    {% set ribbon_marker = "<!-- build-theme-ribbon -->" %}
+    {% if ribbon_marker in content_html %}
+      {% set intro, body = content_html.split(ribbon_marker, 1) %}
+      {{ intro }}
+    {% else %}
+      {# Material supplies an h1 when the Markdown has no title heading. #}
+      {% set intro, body = content_html.split("</h1>", 1) %}
+      {{ intro }}</h1>
+      {% if page.meta.show_heading and body.lstrip().startswith('<p class="show-page__subtitle">') %}
+        {% set subtitle, body = body.split("</p>", 1) %}
+        {{ subtitle }}</p>
+      {% endif %}
+    {% endif %}
+    {% include "partials/section_ribbon.html" %}
+    {% set content_html = body %}
+  {% endif %}
+  {{ content_html }}
+  {% if page and page.meta.show_discovery %}
+    {{ show_discovery(page.meta.show_discovery) }}
+  {% endif %}
   {% if page and (page.meta.show_previous or page.meta.show_next) %}
     <nav class="show-sequence" aria-label="Shows by date">
       {% if page.meta.show_previous %}
@@ -76,34 +98,13 @@
       {% endif %}
     </nav>
   {% endif %}
-  {% set content_html = super() %}
-  {% if page and page.file.src_uri.startswith("builds/") and page.meta.template != "brick_table.html" %}
-    {% set ribbon_marker = "<!-- build-theme-ribbon -->" %}
-    {% if ribbon_marker in content_html %}
-      {% set intro, body = content_html.split(ribbon_marker, 1) %}
-      {{ intro }}
-    {% else %}
-      {# Material supplies an h1 when the Markdown has no title heading. #}
-      {% set intro, body = content_html.split("</h1>", 1) %}
-      {{ intro }}</h1>
-    {% endif %}
-    {% include "partials/build_theme_ribbon.html" %}
-    {{ body }}
-  {% elif page and page.meta.show_discovery and '<div class="show-intro"' in content_html %}
-    {% set show_parts = content_html.split('<div class="show-intro"', 1) %}
-    {{ show_parts[0] }}
-    {{ show_discovery(page.meta.show_discovery) }}
-    <div class="show-intro"{{ show_parts[1] }}
-  {% elif page and page.meta.show_discovery %}
-    {{ content_html }}
-    {{ show_discovery(page.meta.show_discovery) }}
-  {% else %}
-    {{ content_html }}
-  {% endif %}
 {% endblock %}
 
 {% block scripts %}
   {{ super() }}
+  {% if page and page.file.src_uri == "join/inquiry.md" %}
+    <script src="{{ 'assets/membership_inquiry.js' | url }}" defer></script>
+  {% endif %}
   {% if page and page.file.src_uri == "shows/past-shows.md" %}
     <script src="{{ 'assets/archive.js' | url }}" defer></script>
   {% endif %}

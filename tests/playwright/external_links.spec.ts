@@ -33,13 +33,14 @@ test("links that leave the site have a visible icon and accessible description",
   ).toHaveAccessibleDescription("External site");
 });
 
-test("press cards summarize stories and link to their shows on the club site", async ({ page }) => {
+test("press cards provide sourced club-record context and link to their shows", async ({ page }) => {
   await page.goto("/news/");
 
   const card = page.locator(".press-card").filter({
     has: page.getByRole("heading", { name: "For LEGO fans, show in St. Charles hits the spot" }),
   });
-  await expect(card).toContainText("city waterfront");
+  await expect(card).toContainText("St. Charles Public Library");
+  await expect(card).toContainText("March 22 - 23, 2025");
 
   const show = card.getByRole("link", { name: /Explore St\. Charles Public Library/ });
   await expect(show).not.toHaveAttribute("data-external-link");

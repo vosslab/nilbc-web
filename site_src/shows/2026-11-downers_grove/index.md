@@ -144,8 +144,8 @@ Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott H., Scott R., Sta
 
 <!-- END GENERATED: show-photo-gallery -->
 
-Follow the dragons along the railway to more [creatures and characters](../../builds/creatures.md),
-or see other [Harry Potter builds](../../builds/harry-potter.md) alongside the Quidditch pitch.
+Explore [creatures and characters](../../builds/creatures.md) and
+[Harry Potter builds](../../builds/harry-potter.md).
 
 ## External links
 

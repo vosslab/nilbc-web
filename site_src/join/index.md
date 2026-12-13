@@ -1,6 +1,6 @@
 ---
 title: Join the club
-description: Learn how to join Northern Illinois Brick Club, what members build together, and what to include in your first email.
+description: Learn how to start a membership inquiry, what members build together, and what to expect next.
 ---
 
 # Join the club
@@ -18,40 +18,29 @@ a look at the displays we make together. If shared worlds appeal to you, see how
 - Bring builds to public shows and help assemble shared displays.
 - Build rail, city, and castle layouts together.
 - Trade ideas about building techniques, lighting, parts, and stories.
-- Meet other adult builders from northern Illinois and southern Wisconsin.
+- Meet other adult builders from northern Illinois, southern Wisconsin, and northwestern Indiana.
 
-## Start your application
+## Start a membership inquiry
 
-<aside class="matchstick-note" markdown="1">
-
-![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
-
-**Matchstick**
-Say hello in your first email and tell us what you're building. If it's a submarine, I'd like to
-apply for the job of snack captain.
-
-</aside>
-
-- Your name and age.
-- The area where you live.
-- What you like to build and projects you are working on.
-- Links to photos or videos of your builds, if you have them.
-
-[Email niltc.contact@gmail.com](mailto:niltc.contact@gmail.com?subject=Membership%20inquiry){ .md-button .md-button--primary }
+[Open the membership inquiry form](inquiry.md){ .md-button .md-button--primary }
 
 ## What happens next
 
-We'll invite you to a club meeting and ask you to bring a build or two to share. We hold general
-membership meetings quarterly, usually in the Schaumburg area. Email us for the next meeting's
-details. You can also meet members at a [public show](../shows/index.md).
+Email the club to ask about the current membership process and meeting details. The bylaws require
+an application process and Board approval for membership. You can also meet members at a
+[public show](../shows/index.md).
 
-After you meet the club, fill out a membership application. The Board must approve each
-application under the [club bylaws (DOCX)](../members/downloads/niltc-bylaws-v2.0.docx).
+## Bringing a build to the shared train layout
 
-## Annual dues
+Members exhibiting along the shared train layout bring two rows of compatible track across the
+front of their display. On a 30-inch table, that typically leaves 20 inches for the display. On a
+40-inch table, it leaves 30 inches. The club can help members learn the standard and provide track
+for a member's first few shows. See the [track specifications](../standards/track-specifications.md).
 
-Current annual dues are **$50 for individual membership** and **$75 for joint membership**.
-Joint membership covers additional eligible adults who live at the same address as a member.
-Pay your dues when you complete the application.
+## Dues
+
+The [club bylaws (DOCX)](../members/downloads/niltc-bylaws-v2.0.docx) call for the Board to
+recommend dues each year. Current-year dues are payable when the application is complete.
+Email the club for the current rates.
 
 Already a member or planning to exhibit with us? See the [member resources](../members/index.md).

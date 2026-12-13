@@ -132,8 +132,8 @@ Cantigny
 
 <!-- END GENERATED: show-photo-gallery -->
 
-See more [cities and skyscrapers](../../builds/cities.md) like this skyline, or follow
-the theater queue to other [Star Wars builds](../../builds/star-wars.md).
+Explore [cities and skyscrapers](../../builds/cities.md) and
+[Star Wars builds](../../builds/star-wars.md).
 
 ## External links
 

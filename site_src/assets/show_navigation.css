@@ -64,3 +64,83 @@
   .md-typeset .show-discovery__links a,
   .md-typeset .show-discovery__topic a { min-block-size: 32px; }
 }
+
+.md-content__inner:has(.show-record) { container: show-page / inline-size; }
+.show-record {
+  display: flow-root;
+}
+.show-record > .show-intro__media,
+.show-record__story { min-inline-size: 0; }
+.show-record .show-intro__media,
+.md-typeset .show-record .show-photo--lead {
+  max-inline-size: 100%;
+}
+.show-record .show-photo--lead img {
+  max-block-size: 26rem;
+  object-fit: contain;
+  background: var(--nilbc-surface);
+}
+.show-record .show-photo--flyer img { inline-size: auto; margin-inline: auto; }
+.show-infobox {
+  display: flow-root;
+  margin-block: .75rem;
+  padding: .85rem;
+  border: 1px solid var(--nilbc-rule);
+  border-block-start: .2rem solid var(--nilbc-blue);
+  border-radius: var(--nilbc-radius);
+  background: var(--nilbc-surface);
+}
+.md-typeset .show-infobox > h2 {
+  margin: 0 0 .5rem;
+  font-size: 1rem;
+  font-weight: 750;
+}
+.show-infobox .show-intro__facts { font-size: .85rem; }
+.show-infobox .show-intro__facts p { margin-block: .3rem; }
+.md-typeset .show-record__calendar {
+  margin-block: .65rem 0;
+  padding: 0;
+  font-size: .8rem;
+  box-shadow: none;
+}
+.md-typeset .show-record__calendar summary { margin: 0; }
+.show-record__calendar .show-date-calendars { justify-content: center; }
+.show-record .show-venue {
+  margin: .65rem 0 0;
+  padding: .65rem 0 0;
+  max-inline-size: none;
+  border: 0;
+  border-block-start: 1px solid var(--nilbc-rule);
+  border-radius: 0;
+}
+.show-record .show-venue__map { max-inline-size: 19rem; }
+.show-record__story h2 { border-block-end: 1px solid var(--nilbc-rule); padding-block-end: .25rem; }
+.show-record ~ .show-sequence { margin-block-start: 1rem; }
+
+@container show-page (min-width: 38rem) {
+  .show-record:has(> .show-intro__media) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(13rem, 30%);
+    grid-template-rows: auto 1fr;
+    grid-template-areas: "lead info" "story info";
+    align-items: start;
+    column-gap: 1.25rem;
+  }
+  .show-record > .show-intro__media { grid-area: lead; }
+  .show-infobox { grid-area: info; margin-block: 0; }
+  .show-record__story { grid-area: story; }
+  .show-record:not(:has(> .show-intro__media)) .show-infobox {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(12rem, 19rem);
+    grid-template-rows: auto auto 1fr;
+    gap: 0 1rem;
+    align-items: start;
+  }
+  .show-record:not(:has(> .show-intro__media)) .show-venue {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    padding: 0;
+    margin: 0;
+    border: 0;
+  }
+}

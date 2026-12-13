@@ -6,7 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Disney and Pixar
 
-Mater and Lightning McQueen brought a scene from Pixar's *Cars* to the Schaumburg display.
+A scene from Pixar's *Cars* appeared at the Schaumburg display.
 
 <div class="show-gallery build-photo-gallery" markdown="1">
 

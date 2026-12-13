@@ -1,0 +1,100 @@
+.section-ribbon {
+  --ribbon-surface: #043e62;
+  --ribbon-hover: #205775;
+  --ribbon-rule: #ffffff4d;
+  display: flex;
+  flex-direction: column;
+  margin-block: 1rem 1.25rem;
+  border-radius: var(--nilbc-radius);
+  background: var(--ribbon-surface);
+  color: #fff;
+}
+
+.md-typeset .section-ribbon__title {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: .45rem .75rem;
+  border-block-end: 1px solid var(--ribbon-rule);
+  font-size: .75rem;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.md-typeset .section-ribbon ul {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  flex-wrap: wrap balance;
+  min-inline-size: 0;
+  margin: 0;
+  padding: .3rem;
+  gap: .15rem;
+  list-style: none;
+}
+
+.md-typeset .section-ribbon li {
+  display: flex;
+  flex: 0 1 auto;
+  max-inline-size: 100%;
+  margin: 0;
+}
+
+.md-typeset .section-ribbon__item {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 0;
+  min-block-size: 44px;
+  padding: .35rem .5rem;
+  border-radius: 999px;
+  color: inherit;
+  font-size: .85rem;
+  font-weight: 650;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  text-align: center;
+  text-decoration: none;
+}
+
+.md-typeset a.section-ribbon__item:is(:hover, :focus-visible) {
+  background: var(--ribbon-hover);
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.md-typeset a.section-ribbon__item:focus-visible {
+  outline: 2px solid #ffd080;
+  outline-offset: -3px;
+}
+
+.md-typeset .section-ribbon__item[aria-current="page"] {
+  background: #fff3cb;
+  color: #173448;
+  font-weight: 800;
+}
+
+[data-md-color-scheme="slate"] .section-ribbon {
+  --ribbon-surface: #142c3b;
+  --ribbon-hover: #23495d;
+}
+
+@media (width >= 64rem) {
+  .section-ribbon { flex-direction: row; }
+  .md-typeset .section-ribbon__title {
+    border-block-end: 0;
+    border-inline-end: 1px solid var(--ribbon-rule);
+  }
+}
+
+@media (forced-colors: active) {
+  .section-ribbon { border: 1px solid CanvasText; }
+  .md-typeset a.section-ribbon__item { color: LinkText; }
+  .md-typeset a.section-ribbon__item:focus-visible { outline-color: Highlight; }
+  .md-typeset .section-ribbon__item[aria-current="page"] {
+    outline: 2px solid CanvasText;
+    outline-offset: -2px;
+  }
+}

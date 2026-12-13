@@ -1,0 +1,51 @@
+0 FILE track_double_straight.ldr
+0 NILBC double-straight display-track standard
+0 Name: track_double_straight.ldr
+0 !LDRAW_ORG Model
+0
+0 A 32 x 32 green baseplate.  The tracks run along the X axis.
+0 Front/mainline track centre: Z=-160 (studs 5-12 from the front edge).
+0 Rear/mainline track centre:  Z= 160 (studs 21-28 from the front edge).
+0 Each 53401 straight is 16 studs long; two per line make a 32-stud run.
+0 The light-bluish-gray ballast is twelve studs wide and two plates high.
+0 Coordinate convention: baseplate top is Y=0; ballast tops are Y=-8/-16.
+0 53401 has a sleeper underside at local Y=8, so its origin is Y=-24.
+0
+1 2 0 0 0 1 0 0 0 1 0 0 0 1 3811.dat
+0 Two 12-stud-wide, two-plate-high ballast beds.
+1 71 0 0 -160 1 0 0 0 1 0 0 0 1 ballast-lane.ldr
+1 71 0 0 160 1 0 0 0 1 0 0 0 1 ballast-lane.ldr
+0 Four 6-wide straight track elements: two joined in each mainline.
+1 72 -160 -24 -160 1 0 0 0 1 0 0 0 1 53401.dat
+1 72 160 -24 -160 1 0 0 0 1 0 0 0 1 53401.dat
+1 72 -160 -24 160 1 0 0 0 1 0 0 0 1 53401.dat
+1 72 160 -24 160 1 0 0 0 1 0 0 0 1 53401.dat
+
+0 FILE ballast-lane.ldr
+0 One 32 x 12-stud ballast bed, assembled from 2 x 4 plates.
+0 Plate origins are on their top planes: lower course Y=-8, upper Y=-16.
+1 16 -280 -8 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 -200 -8 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 -120 -8 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 -40 -8 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 40 -8 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 120 -8 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 200 -8 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 280 -8 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 -280 -16 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 -200 -16 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 -120 -16 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 -40 -16 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 40 -16 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 120 -16 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 200 -16 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+1 16 280 -16 0 1 0 0 0 1 0 0 0 1 ballast-row.ldr
+
+0 FILE ballast-row.ldr
+0 Six 2 x 4 plates, spanning twelve studs across one track bed.
+1 16 0 0 -100 1 0 0 0 1 0 0 0 1 3020.dat
+1 16 0 0 -60 1 0 0 0 1 0 0 0 1 3020.dat
+1 16 0 0 -20 1 0 0 0 1 0 0 0 1 3020.dat
+1 16 0 0 20 1 0 0 0 1 0 0 0 1 3020.dat
+1 16 0 0 60 1 0 0 0 1 0 0 0 1 3020.dat
+1 16 0 0 100 1 0 0 0 1 0 0 0 1 3020.dat

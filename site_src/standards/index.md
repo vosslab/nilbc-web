@@ -30,10 +30,10 @@ New to the club? Visit [Worlds we build](../builds/index.md) for display ideas, 
 - [Collaborative castle display](../castle.md) explains how to contribute a compatible medieval module.
 - [Collaborative skyscraper display](skyscrapers.md) covers city blocks and street connections.
 
-See these requirements in use at [Brickworld Holiday Joy, December 2024](../shows/2024-12-brickworld_holiday_joy/index.md#display-plan),
-where a Castle Collab island sat beside connected club displays and main tracks.
+The [Brickworld Holiday Joy, December 2024 display plan](../shows/2024-12-brickworld_holiday_joy/index.md#display-plan)
+shows one documented arrangement of connected club displays, main tracks, and a Castle Collab island.
 
-![Top-down view of two parallel straight tracks on a green studded baseplate.](../assets/images/standards/track_double_straight.jpg){ width="400" height="402" }
+![Rendered LEGO baseplate with two parallel straight tracks on raised ballast.](../assets/images/standards/track_double_straight.webp){ width="720" }
 
 Double straight track placement from the club's [track specifications](track-specifications.md).
 

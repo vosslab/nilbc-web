@@ -463,9 +463,8 @@
 }
 
 .library-carousel {
-  --carousel-card-width: 19rem;
-  --carousel-card-height: 15rem;
-  --carousel-radius: 20.5rem;
+  --carousel-card-width: min(31rem, 86vw);
+  --carousel-card-height: calc(var(--carousel-card-width) * .6);
   --carousel-wood-light: #b7783d;
   --carousel-wood-dark: #492816;
   position: relative;
@@ -495,10 +494,12 @@
   position: relative;
   z-index: 1;
   display: grid;
-  min-block-size: calc(var(--carousel-card-height) + 1.5rem);
+  min-block-size: calc(var(--carousel-card-height) + 2rem);
   overflow: hidden;
-  perspective: 42rem;
-  perspective-origin: 50% 43%;
+  padding-block: .6rem 1.35rem;
+  perspective: 64rem;
+  perspective-origin: 50% 0;
+  touch-action: pan-y;
 }
 
 .library-carousel__ring {
@@ -507,9 +508,7 @@
   place-self: center;
   inline-size: var(--carousel-card-width);
   block-size: var(--carousel-card-height);
-  transform: translateZ(calc(-1 * var(--carousel-radius))) rotateY(var(--turn, 0deg));
   transform-style: preserve-3d;
-  transition: transform 600ms cubic-bezier(.22, .8, .2, 1);
 }
 
 .library-carousel__open {
@@ -527,13 +526,48 @@
   min-inline-size: 0;
   block-size: var(--carousel-card-height);
   min-block-size: 0;
-  padding: .85rem 1.2rem 2rem;
+  padding: 1rem 1.35rem 2rem;
   overflow: hidden;
+  background: radial-gradient(circle at var(--catalog-hole), transparent .38rem, var(--catalog-paper) .42rem);
   text-decoration: none;
-  transform: rotateY(var(--angle)) translateZ(var(--carousel-radius));
-  transform-style: preserve-3d;
-  backface-visibility: hidden;
-  transition: filter 400ms ease, opacity 400ms ease;
+  transform-origin: 50% 0;
+  transition: transform 280ms ease-out, opacity 180ms ease-out;
+}
+
+.library-carousel__face[data-layer="front"] {
+  z-index: 3;
+  transform: translateY(0) rotateX(0);
+}
+
+.library-carousel__face[data-layer="next"] {
+  z-index: 2;
+  opacity: .88;
+  transform: translateY(.72rem) scale(.965) rotateX(-7deg);
+}
+
+.library-carousel__face[data-layer="back"] {
+  z-index: 1;
+  opacity: .68;
+  transform: translateY(1.3rem) scale(.93) rotateX(-11deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .library-carousel--turning[data-turn="next"] .library-carousel__face[data-layer="front"] {
+    animation: library-card-forward 360ms ease-out;
+  }
+  .library-carousel--turning[data-turn="previous"] .library-carousel__face[data-layer="front"] {
+    animation: library-card-back 360ms ease-out;
+  }
+}
+
+@keyframes library-card-forward {
+  from { transform: translateY(1.4rem) rotateX(-36deg); opacity: .2; }
+  to { transform: translateY(0) rotateX(0); opacity: 1; }
+}
+
+@keyframes library-card-back {
+  from { transform: translateY(-1rem) rotateX(25deg); opacity: .2; }
+  to { transform: translateY(0) rotateX(0); opacity: 1; }
 }
 
 .library-carousel__face.library-directory__card::before {
@@ -640,20 +674,28 @@
 
 @media (max-width: 36rem) {
   .library-carousel {
-    --carousel-card-width: min(13rem, 72vw);
-    --carousel-card-height: 16rem;
-    --carousel-radius: min(14rem, 78vw);
+    --carousel-card-width: min(22rem, 88vw);
     padding-inline: .45rem;
   }
 
-  .library-carousel__face.library-directory__card { padding: .95rem .85rem 2rem; }
-  .library-carousel__index { margin-block-end: 1.05rem; }
+  .library-carousel__face.library-directory__card { padding: .7rem 1rem 1.7rem; }
+  .library-carousel__index,
+  .library-carousel__town,
+  .library-carousel__date { font-size: .62rem; line-height: 1.15; }
+  .library-carousel__index { margin-block-end: .3rem; }
   .library-carousel__name { font-size: 1.13rem; }
-  .library-carousel__date { margin-block-start: .8rem; }
+  .library-carousel__face[data-long-title] .library-carousel__name {
+    font-size: .85rem;
+    line-height: 1.02;
+  }
+  .library-carousel__face[data-long-title] .library-carousel__town {
+    font-size: .58rem;
+    line-height: 1.1;
+  }
+  .library-carousel__date { margin-block-start: .3rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .library-carousel__ring,
   .library-carousel__face.library-directory__card { transition: none; }
 }
 

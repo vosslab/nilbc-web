@@ -26,10 +26,6 @@ Streamwood
 </div>
 </div>
 
-## Display
-
-Cityscapes and running trains filled the display.
-
 ## Show layout {#display-plan}
 
 Two tracks circled an open center and crossed bridges on two sides of the display.

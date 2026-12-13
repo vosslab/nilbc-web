@@ -23,6 +23,14 @@ small jokes and characters that have wandered into someone else's part of the la
 LEGO is a trademark of the LEGO Group, which does not sponsor the club.
 Under our original name, we were a Recognized LEGO User Group in the former LEGO Ambassador Network.
 
+## Club activities
+
+**January 9, 2023 club post** · Set draft of LEGO Classic sets 11011 and 11022.
+[Club post](https://www.facebook.com/NILTC/posts/6048552608542862).
+
+![Club members gather around a brick-built train poster at a meeting.](../assets/images/club/niltc_meeting_2004.webp){ .editorial-photo width="755" height="566" loading="lazy" }
+*[NILTC meeting, January 10, 2004](https://www.brickshelf.com/cgi-bin/gallery.php?f=68841). Source: Brickshelf uploader niltc.*
+
 ## A shared history
 
 Tim Courtney announced the club's formation on August 2, 2001.
@@ -52,9 +60,8 @@ Our displays are temporary and change to fit each venue. Check the [show schedul
 to see where we'll be next, read the [FAQ](../faq.md) to learn more about the displays, or
 [join the club](../join/index.md) to build with us.
 
-The [library show map](../shows/library-map.md) shows the Chicagoland communities where the club
-has exhibited. The [library show directory](../shows/library-directory.md) gathers each library's
-dates and directions.
+Find libraries on the [show map](../shows/library-map.md) or look up their show dates in the
+[library directory](../shows/library-directory.md).
 
 ### Photos from the club archive
 

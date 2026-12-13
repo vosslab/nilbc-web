@@ -97,8 +97,8 @@ Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 
 <!-- END GENERATED: show-photo-gallery -->
 
-Compare the club corner tower with other [cities and skyscrapers](../../builds/cities.md),
-or follow the haunted house to more [Halloween builds](../../builds/halloween.md).
+Explore [cities and skyscrapers](../../builds/cities.md) and
+[Halloween builds](../../builds/halloween.md).
 
 ## External links
 

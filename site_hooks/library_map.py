@@ -18,11 +18,13 @@ from shapely.geometry import Polygon
 
 if __package__ == "site_hooks":
 	from site_hooks.coverage_regions import coverage_background
-	from site_hooks.shows import Show, _ranges_label, _today, catalog, venue_locations
+	from site_hooks.shows import Show, _ranges_label, _today, catalog, show_calendar_html, venue_locations
 else:
 	# MkDocs adds the hook directory to the import path while loading it.
 	from coverage_regions import coverage_background
-	from shows import Show, _ranges_label, _today, catalog, venue_locations
+	from shows import Show, _ranges_label, _today, catalog, show_calendar_html, venue_locations
+
+from site_hooks.show_record import show_record_markdown
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,6 +43,7 @@ MIDWEST_MAP_ASSET = "assets/maps/midwest.svg"
 
 # MkDocs calls on_files before rendering pages. It creates this complete card mapping once.
 SHOW_VENUE_CARDS: dict[str, str] = {}
+SHOW_CALENDARS: dict[str, str] = {}
 
 MAP_WIDTH = 680
 MAP_HEIGHT = 590
@@ -92,11 +95,13 @@ REGION_COLORS = {
 
 def on_files(files: Files, config: MkDocsConfig) -> Files:
 	"""Generate the shared basemaps and cache the individual show venue cards."""
-	global SHOW_VENUE_CARDS
+	global SHOW_VENUE_CARDS, SHOW_CALENDARS
 	locations = venue_locations()
 	municipalities = _load_municipalities()
+	events = catalog(include_unlisted=True)
+	SHOW_CALENDARS = {show.id: show_calendar_html(show) for show in events}
 	SHOW_VENUE_CARDS = {
-		show.id: _show_venue_html(show, locations, municipalities) for show in catalog(include_unlisted=True)
+		show.id: _show_venue_html(show, locations, municipalities) for show in events
 	}
 	files.append(File.generated(config, VENUE_MAP_ASSET, content=_venue_map_base_svg()))
 	files.append(File.generated(config, MIDWEST_MAP_ASSET, content=_midwest_map_base_svg()))
@@ -121,7 +126,7 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 	show_id = show_match.group(1)
 	if show_id not in SHOW_VENUE_CARDS:
 		raise ValueError(f"{show_id}: generated show page has no venue card")
-	return _append_to_show_intro(markdown, SHOW_VENUE_CARDS[show_id], show_id)
+	return show_record_markdown(markdown, SHOW_VENUE_CARDS[show_id], SHOW_CALENDARS[show_id])
 
 
 def render_library_map(shows: list[Show], today: date) -> str:
@@ -160,15 +165,15 @@ def render_library_map(shows: list[Show], today: date) -> str:
 	show_count = sum(len(show_list) for venues in towns.values() for show_list in venues.values())
 	html = (
 		'<section class="library-map" aria-labelledby="library-map-heading">'
-		'<h2 class="visually-hidden" id="library-map-heading">Library show hosts</h2>'
-		f"<p>{show_count} recorded library shows across {place_count} Chicagoland communities.</p>"
+		'<h2 class="visually-hidden" id="library-map-heading">Library show locations</h2>'
+		f"<p>{show_count} library show records across {place_count} Chicagoland communities.</p>"
 		'<p class="library-map__directory-link"><a href="../library-directory/">'
 		"Open the library show directory</a></p>"
 		'<figure class="library-map__graphic">'
 		f'<svg viewBox="{left:.2f} {top:.2f} {right - left:.2f} {bottom - top:.2f}" role="group" '
 		'aria-labelledby="library-map-svg-title" aria-describedby="library-map-svg-description">'
-		'<title id="library-map-svg-title">Map of library shows in Chicagoland</title>'
-		'<desc id="library-map-svg-description">Stronger colors mark recorded host districts. '
+		'<title id="library-map-svg-title">Map of library show records in Chicagoland</title>'
+		'<desc id="library-map-svg-description">Stronger colors mark library districts represented by a show record. '
 		"Pale colors show the surrounding regions. Interstate and state route signs help orient the map. "
 		"Pins open library or town entries in the library show directory.</desc>"
 		'<g aria-hidden="true">'
@@ -185,30 +190,13 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'<li><span class="library-map__key library-map__key--road" aria-hidden="true"></span>Interstate</li>'
 		'<li><span class="library-map__key library-map__key--state-road" aria-hidden="true"></span>Illinois route</li>'
 		"</ul>"
-		'<p>Select a pin to see the shows at that library. The suburban regions are approximate. '
+		'<p>Select a pin to see the library show records. The suburban regions are approximate. '
 		'Generalized district boundaries from the '
 		'<a href="https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367">'
 		"Illinois Broadband Office and Connected Nation</a>.</p></figcaption>"
 		'</figure><script src="../../assets/library_map_tooltip.js" defer></script></section>'
 	)
 	return html
-
-
-def _append_to_show_intro(markdown: str, venue_box: str, show_id: str) -> str:
-	"""Put venue information last in the show-intro without editing every page."""
-	intro_start = markdown.find('<div class="show-intro"')
-	if intro_start < 0:
-		raise ValueError(f"{show_id}: show page needs a show-intro div")
-	depth = 0
-	for match in re.finditer(r"</?div\b[^>]*>", markdown[intro_start:], re.IGNORECASE):
-		if match.group().startswith("</"):
-			depth -= 1
-		else:
-			depth += 1
-		if depth == 0:
-			closing_offset = intro_start + match.start()
-			return markdown[:closing_offset] + venue_box + "\n" + markdown[closing_offset:]
-	raise ValueError(f"{show_id}: show-intro div does not close")
 
 
 def _show_venue_html(
@@ -344,7 +332,12 @@ def _midwest_map_base_svg() -> str:
 
 
 def _venue_map_base_svg() -> str:
-	"""Build the quiet local map base used behind each show-page venue pin."""
+	"""Build the local map base used behind each show-page venue pin.
+
+	The compact map uses the same water, road hierarchy, and quiet county lines as the
+	library-history map.  It deliberately omits district fills and local labels because
+	the pin and the venue card provide the page's precise location.
+	"""
 	projection = _projection()
 	counties = _load_counties()
 	context = _load_context()
@@ -353,24 +346,42 @@ def _venue_map_base_svg() -> str:
 		for county in counties for ring in county["polygons"]
 	)
 	lake_paths = "".join(_ring_path(ring, projection) for ring in context["lake"])
-	road_paths = "".join(
-		f'<path class="venue-map__road" d="{_line_path(line, projection)}" />'
-		for lines in context["roads"].values() for line in lines
+	interstate_paths = "".join(
+		f'<path d="{_line_path(line, projection)}"><title>{escape(name)}</title></path>'
+		for name, lines in context["roads"].items() if not name.startswith("IL-")
+		for line in lines
+	)
+	state_road_paths = "".join(
+		f'<path d="{_line_path(line, projection)}"><title>{escape(name)}</title></path>'
+		for name, lines in context["roads"].items() if name.startswith("IL-")
+		for line in lines
 	)
 	chicago = context["places"].get("Chicago")
 	labels = _venue_map_labels(chicago, projection)
 	svg = (
 		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}">'
 		"<style>"
-		".venue-map__land{fill:#f5efe4}.venue-map__water{fill:#91d1e0}"
-		".venue-map__county{fill:none;stroke:#9b8d7d;stroke-width:3}"
-		".venue-map__road{fill:none;stroke:#c9b9a8;stroke-width:3;stroke-linecap:round}"
-		".venue-map__label{fill:#425765;font:600 32px 'Atkinson Hyperlegible Next',sans-serif;letter-spacing:.02em}"
-		".venue-map__lake-label{fill:#14566a;font:italic 30px 'Atkinson Hyperlegible Next',sans-serif}"
+		".venue-map__land{fill:#e1e5e8}.venue-map__water{fill:url(#venue-map-lake);stroke:#82aeb6;stroke-width:1}"
+		".venue-map__water-texture{fill:url(#venue-map-ripples)}.venue-map__ripple{fill:none;stroke:#fff;"
+		"stroke-linecap:round;stroke-width:1.3;opacity:.39}.venue-map__county{fill:none;stroke:#a3adb4;stroke-width:.85}"
+		".venue-map__road,.venue-map__road-case,.venue-map__state-road{fill:none;stroke-linecap:round;stroke-linejoin:round}"
+		".venue-map__road{stroke:#2559a4;stroke-width:3.6}.venue-map__road-case{stroke:#fff8e7;stroke-width:6.4}"
+		".venue-map__state-road{stroke:#a66c2d;stroke-width:2.8}"
+		".venue-map__label{fill:#2b4352;font:650 24px 'Atkinson Hyperlegible Next',sans-serif;letter-spacing:.02em}"
+		".venue-map__lake-label{fill:#2b4352;font:italic 19px 'Atkinson Hyperlegible Next',sans-serif;letter-spacing:.06em}"
 		"</style>"
+		'<defs><linearGradient id="venue-map-lake" x1="4%" y1="82%" x2="78%" y2="22%">'
+		'<stop stop-color="#d6ece8" offset="0%"/><stop stop-color="#a6d3de" offset="52%"/>'
+		'<stop stop-color="#71afcc" offset="100%"/></linearGradient>'
+		'<pattern id="venue-map-ripples" width="117" height="76" patternUnits="userSpaceOnUse">'
+		'<path class="venue-map__ripple" d="M 9 15 q 4 -2.4 8 0 t 8 0 M 67 29 q 3 -1.6 6 0 t 6 0 '
+		'M 34 55 q 4 -2 8 0 t 8 0 M 94 62 q 3 -1.6 6 0 t 6 0"/></pattern></defs>'
 		f'<rect class="venue-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
 		f'<path class="venue-map__water" fill-rule="evenodd" d="{lake_paths}" />'
-		f"{road_paths}{county_paths}{labels}</svg>"
+		f'<path class="venue-map__water-texture" fill-rule="evenodd" d="{lake_paths}" />'
+		f'<g class="venue-map__state-road">{state_road_paths}</g>'
+		f'<g class="venue-map__road-case">{interstate_paths}</g>'
+		f'<g class="venue-map__road">{interstate_paths}</g>{county_paths}{labels}</svg>'
 	)
 	return svg
 
@@ -383,7 +394,8 @@ def _venue_map_labels(chicago: list[list[list[float]]] | None, projection: dict[
 		parts.append(f'<text class="venue-map__label" x="{x:.1f}" y="{y:.1f}" text-anchor="middle">Chicago</text>')
 	lake_x, lake_y = _point(-87.35, 42.14, projection)
 	parts.append(
-		f'<text class="venue-map__lake-label" x="{lake_x:.1f}" y="{lake_y:.1f}" text-anchor="middle">Lake Michigan</text>'
+		f'<text class="venue-map__lake-label" x="{lake_x:.1f}" y="{lake_y:.1f}" text-anchor="middle">'
+		f'Lake<tspan x="{lake_x:.1f}" dy="1.15em">Michigan</tspan></text>'
 	)
 	return "".join(parts)
 
@@ -585,10 +597,10 @@ def _region_legend(host_regions: set[str], background_regions: set[str]) -> str:
 			f'{_region_attributes(region)}></span>{escape(region)}</li>'
 		)
 	legend = (
-		'<p class="library-map__legend-title">Past show regions</p>'
-		'<p class="library-map__legend-note">Strong color marks districts with a recorded library show. '
+		'<p class="library-map__legend-title">Library show regions</p>'
+		'<p class="library-map__legend-note">Strong color marks a district represented by a library show record. '
 		'Pale color marks the surrounding region.</p>'
-		f'<ul class="library-map__legend" role="list" aria-label="Past show regions">{"".join(swatches)}</ul>'
+		f'<ul class="library-map__legend" role="list" aria-label="Library show regions">{"".join(swatches)}</ul>'
 	)
 	return legend
 

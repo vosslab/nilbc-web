@@ -12,7 +12,8 @@ For a complete editing example, see [SITE_MAINTENANCE.md](SITE_MAINTENANCE.md).
 - The `venue` key on a show points to a record under `venues` in the same catalog.
   Keep distinct IDs for former and current library buildings so show records retain the
   address used at the time.
-- Press entries include the outlet, title, original URL, and a short summary. Point a story
+- Press entries include the outlet, title, and original URL. A short summary is optional
+  when source text can be verified. Point a story
   about a documented event to its `show` ID. For broader coverage, use a `related` site path
   and a link label. [news.yml](../data/news.yml)
 - Edit the catalog behind a generated Markdown block and rerun the content generator. Write

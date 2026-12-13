@@ -7,16 +7,16 @@ description: Find out where the club meets, who can join, and how the trains and
 
 ## Where is the club based?
 
-Members live across northern Illinois and southern Wisconsin. Our displays are temporary and
-travel to libraries and other venues. We meet quarterly, usually in the Schaumburg area.
+The club welcomes builders from northern Illinois, southern Wisconsin, and northwestern Indiana. Our displays are temporary and
+travel to libraries and other venues. The bylaws provide for quarterly general membership meetings.
 See the [show schedule](shows/index.md) for the next place to see a display, or read the
 [club's history](about/index.md) to see how the displays have changed over time.
 
 ## How do I join?
 
-Builders age 18 and older can apply. Start by emailing us about what you like to build. We will
-invite you to a club meeting and ask you to bring a build or two. See [Join the club](join/index.md)
-for the application steps and current dues. Families and young builders are welcome at public shows.
+Builders age 18 and older can [start a membership inquiry](join/inquiry.md) about what they like to build. The bylaws
+require an application process and Board approval. See [Join the club](join/index.md) for
+membership details. Families and young builders are welcome at public shows.
 
 ## Is everything made from LEGO?
 

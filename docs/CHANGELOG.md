@@ -2,7 +2,26 @@
 
 ### Behavior or Interface Changes
 
-- Add a hand-turned 3D card catalog above the complete library show directory. Each preview
+- Give individual shows a responsive facts and venue infobox, an expandable calendar for dated
+  events, and a wider column for photos and layout plans. Restyle venue locator maps to match
+  the library atlas.
+
+- Move the membership email form to its own page at `/join/inquiry/`, linked from Join and FAQ.
+
+- Add wrapped navigation ribbons throughout Shows and Display standards, including individual shows
+  and Castle Collab. Use a rounded current-page pill across those sections and Builds.
+
+- Replace the low-resolution double-track image with a tightly framed, near-overhead 2352 × 2301 render
+  of a downloadable LDraw model. Softer shadows and brighter ambient light reveal the ballast studs.
+  Explain the shared
+  train-layout track responsibility, first-show support, and typical remaining display depth.
+- Remove unverified promises about membership invitations, meeting locations, and current dues.
+  The Join and FAQ pages now limit their process claims to the published bylaws and direct visitors
+  to contact the club for current procedures and amounts.
+- Add a membership inquiry form that prepares a complete email for the published club mailbox.
+- Include northwestern Indiana in the club's public member area and explain the shared-layout track expectation.
+- Add the set-draft listing and credited 2004 meeting photograph to About.
+- Add a swipeable 3D card drawer above the complete library show directory. Each preview
   opens its branch record with directions and show dates.
 - Feature ten visitor destinations on the homepage in four groups, with a separate FAQ link.
 - Add contextual routes to the library directory, Brick table, press coverage, and other
@@ -20,6 +39,17 @@
 
 ### Fixes and Maintenance
 
+- Document how to reproduce the double-straight baseplate render and use its camera and lighting
+  for other LDraw assemblies in [Render a LEGO baseplate](RENDER_LDRAW_MODELS.md).
+
+- [Review the last 24 hours of public copy](SHOW_PROSE_REVIEW.md#december-12-public-page-audit).
+  Remove unsupported connections between exhibits. Keep verified reporting on press cards and
+  use club-catalog dates and venues where the article text could not be confirmed.
+- Describe the library map as show records, so the featured scheduled library show is not presented as a past host.
+  Say which directory cards have an address or directions link, since older records do not always identify a branch.
+- Record the [club feedback review](CLUB_FEEDBACK_REVIEW.md) and [show prose review](SHOW_PROSE_REVIEW.md). Remove repeated display copy from four show pages and the redundant Member Resources aside.
+- Review the newly added build-theme prose against its linked show records. Remove the unsupported
+  Warrenville continuity claim and restore the front-edge wording for shared track.
 - Match the builder profile catalog to the published theme links so regeneration preserves them.
 - Remove the members-only Flickr group from the show gallery, press page, and site footer.
 

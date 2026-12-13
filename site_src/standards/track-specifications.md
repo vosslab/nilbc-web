@@ -4,8 +4,9 @@ description: Mainline track placement, ballast, clearances, and corner geometry 
 
 # Track specifications
 
-These specifications apply to track along the front of the [club tables](tables.md).
-Each member supplies both [mainlines](../glossary/index.md#mainline) across their tables.
+These specifications apply when a display joins the shared train layout along the front of the
+[club tables](tables.md). Each connected display carries both
+[mainlines](../glossary/index.md#mainline) across its front edge.
 
 ## Double straight standard
 
@@ -13,7 +14,16 @@ Each member supplies both [mainlines](../glossary/index.md#mainline) across thei
 - The second track occupies studs 21 through 28, leaving four studs at the back edge of the
   baseplate and eight studs between the tracks.
 
-![Two straight tracks run parallel across a green baseplate, with four studs at each edge and eight studs between the tracks.](../assets/images/standards/track_double_straight.jpg){ width="400" height="402" }
+![Two parallel runs of straight LEGO track raised on ballast plates across a green 32-by-32-stud baseplate.](../assets/images/standards/track_double_straight.webp){ width="720" }
+
+[Download the editable LDraw model](../assets/models/track_double_straight.ldr) to open it in BrickLink Studio or LeoCAD.
+
+### Preparing your first shared-track display
+
+Tell the show coordinator your display size before you build. On the common 30-inch-deep tables,
+the 10-inch mainline corridor leaves about 20 inches for your display. On a 40-inch-deep table,
+it leaves about 30 inches. The club can provide track for a member's first few shows and help you
+learn this standard. Bring your own connected baseplate track for later shared-layout shows.
 
 ## Ballast and clearances
 

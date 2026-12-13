@@ -25,7 +25,7 @@ workflow builds `dist/`, uploads it as a Pages artifact, and has a separate depl
   generated files during a build.
 - [site_hooks/external_links.py](../site_hooks/external_links.py) decorates rendered off-site links
   with the bundled up-right-from-square icon and an accessible description.
-- [overrides/](../overrides/) extends Material templates. It supplies the global build-theme ribbon,
+- [overrides/](../overrides/) extends Material templates. It supplies the Builds, Shows, and Standards ribbons,
   show navigation, and page-specific templates such as the interactive brick table.
 - [site_src/assets/](../site_src/assets/) contains presentation code. `site.css` provides the shared
   theme; `locations.css` styles maps, venue cards, and the card-catalog directory; `press_cards.css`

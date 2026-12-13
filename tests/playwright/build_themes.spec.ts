@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test.use({ javaScriptEnabled: false });
 
-// The named ribbon and the current page state come from overrides/partials/build_theme_ribbon.html.
+// The named ribbon and the current page state come from overrides/partials/section_ribbon.html.
 test("the ribbon stays available across Builds and marks the current theme", async ({ page }) => {
   const ribbon = page.getByRole("navigation", { name: "Explore build themes" });
   await page.goto("/builds/");

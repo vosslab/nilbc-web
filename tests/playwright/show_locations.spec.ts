@@ -181,7 +181,7 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   const routeShields = await page.locator(".library-map__road-shield > title").allTextContents();
   expect(routeShields).toEqual(expect.arrayContaining(["I-290", "I-355", "IL-53"]));
   await expect(page.locator(".library-map__district--host").first()).toBeVisible();
-  await expect(page.getByRole("list", { name: "Past show regions" })).toContainText(
+  await expect(page.getByRole("list", { name: "Library show regions" })).toContainText(
     "Northwest Suburbs",
   );
   const tooltip = page.locator(".library-map__tooltip");
@@ -290,10 +290,10 @@ test("show pages pair their real venue with a compact local map", async ({ brows
   const desktopPage = await desktop.newPage();
   await desktopPage.goto("/shows/2025-09-barrington/");
 
-  const intro = desktopPage.locator(".show-intro");
-  const leadPhoto = intro.locator(".show-photo--lead");
+  const record = desktopPage.locator(".show-record");
+  const leadPhoto = record.locator(".show-photo--lead");
   const venue = desktopPage.getByRole("complementary", { name: "Show venue" });
-  await expect(intro.locator(".show-intro__facts")).toContainText("September 6 - 7, 2025");
+  await expect(record.locator(".show-intro__facts")).toContainText("September 6 - 7, 2025");
   await expect(leadPhoto).toBeVisible();
   await expect(venue).toBeVisible();
   await expect(venue.locator("svg.show-venue__map")).toBeVisible();
@@ -325,8 +325,8 @@ test("show pages pair their real venue with a compact local map", async ({ brows
   });
   const phonePage = await phone.newPage();
   await phonePage.goto("/shows/2025-09-barrington/");
-  const phoneIntro = phonePage.locator(".show-intro");
-  const phoneMedia = phoneIntro.locator(".show-intro__media");
+  const phoneRecord = phonePage.locator(".show-record");
+  const phoneMedia = phoneRecord.locator(".show-intro__media");
   const phoneVenue = phonePage.getByRole("complementary", { name: "Show venue" });
   await expect(phoneMedia).toBeVisible();
   await expect(phoneVenue).toBeVisible();
