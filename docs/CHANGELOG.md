@@ -2,6 +2,9 @@
 
 ### Behavior or Interface Changes
 
+- Animate the library drawer so the front card tips forward on Next and rises back on Previous.
+  Reduced-motion navigation changes cards immediately.
+
 - Give individual shows a responsive facts and venue infobox, an expandable calendar for dated
   events, and a wider column for photos and layout plans. Restyle venue locator maps to match
   the library atlas.

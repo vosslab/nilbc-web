@@ -41,10 +41,7 @@
     face.children[2].textContent = record.querySelector(".library-directory__location").textContent;
     face.children[3].textContent = record.querySelector("time").textContent;
   }
-  function render(direction = "") {
-    carousel.dataset.turn = direction;
-    carousel.classList.remove("library-carousel--turning");
-    if (direction) requestAnimationFrame(() => carousel.classList.add("library-carousel--turning"));
+  function render() {
     fill(faces[0], records[wrap(position)], wrap(position), "front");
     fill(faces[1], records[wrap(position + 1)], wrap(position + 1), "next");
     if (faces[2]) fill(faces[2], records[wrap(position + 2)], wrap(position + 2), "back");
@@ -55,9 +52,26 @@
     status.textContent = `${wrap(position) + 1} / ${records.length}`;
     status.setAttribute("aria-label", `${name}, card ${wrap(position) + 1} of ${records.length}`);
   }
+  const allowMotion = window.matchMedia("(prefers-reduced-motion: no-preference)");
   function move(step) {
-    position += step;
-    render(step > 0 ? "next" : "previous");
+    // Finish an interrupted turn at its selected record before starting the next.
+    ring.querySelector("[data-turn-card]")?.remove();
+    const from = faces[0];
+    const movingCard = allowMotion.matches ? from.cloneNode(true) : null;
+    position = wrap(position + step);
+    render();
+    if (!movingCard) return;
+
+    // On Previous the returning card rises in front of the card we just left.
+    if (step < 0) fill(movingCard, records[position], position, "front");
+    movingCard.dataset.turnCard = step > 0 ? "fall" : "rise";
+    ring.append(movingCard);
+    const [turn] = movingCard.getAnimations();
+    if (turn) {
+      turn.finished.then(() => movingCard.remove(), () => movingCard.remove());
+    } else {
+      movingCard.remove();
+    }
   }
 
   for (const button of carousel.querySelectorAll("button[data-step]")) {

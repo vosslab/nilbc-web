@@ -531,7 +531,6 @@
   background: radial-gradient(circle at var(--catalog-hole), transparent .38rem, var(--catalog-paper) .42rem);
   text-decoration: none;
   transform-origin: 50% 0;
-  transition: transform 280ms ease-out, opacity 180ms ease-out;
 }
 
 .library-carousel__face[data-layer="front"] {
@@ -552,22 +551,25 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .library-carousel--turning[data-turn="next"] .library-carousel__face[data-layer="front"] {
-    animation: library-card-forward 360ms ease-out;
+  .library-carousel__face[data-turn-card] {
+    z-index: 4;
+    transform-origin: 50% 98%;
+    animation: library-card-tip 520ms cubic-bezier(.42, 0, .8, .55) both;
   }
-  .library-carousel--turning[data-turn="previous"] .library-carousel__face[data-layer="front"] {
-    animation: library-card-back 360ms ease-out;
+
+  .library-carousel__face[data-turn-card="rise"] {
+    animation-direction: reverse;
+  }
+
+  .library-carousel__ring:has([data-turn-card="rise"]) > [data-layer="front"]:not([data-turn-card]) {
+    visibility: hidden;
   }
 }
 
-@keyframes library-card-forward {
-  from { transform: translateY(1.4rem) rotateX(-36deg); opacity: .2; }
-  to { transform: translateY(0) rotateX(0); opacity: 1; }
-}
-
-@keyframes library-card-back {
-  from { transform: translateY(-1rem) rotateX(25deg); opacity: .2; }
-  to { transform: translateY(0) rotateX(0); opacity: 1; }
+@keyframes library-card-tip {
+  0% { transform: rotateX(0deg); }
+  75% { opacity: 1; }
+  100% { transform: translateY(.8rem) rotateX(-89deg); opacity: 0; }
 }
 
 .library-carousel__face.library-directory__card::before {
@@ -693,10 +695,6 @@
     line-height: 1.1;
   }
   .library-carousel__date { margin-block-start: .3rem; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .library-carousel__face.library-directory__card { transition: none; }
 }
 
 @media (max-width: 30rem) {
