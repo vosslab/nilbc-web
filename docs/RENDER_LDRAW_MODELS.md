@@ -79,9 +79,16 @@ shares, link its editable file beside the image, as on the
 Studio file is a private render source. Keep it in the local `matchstick/` directory and publish
 the rendered images on the [mascot page](../site_src/matchstick/index.md).
 
-To rebuild the transparent speech-bubble portrait and the rotating WebP from the local Studio
+To rebuild the rotating WebP from the local Studio
 file, run the [Matchstick renderer](../devel/render_matchstick_model.py) from the repository root.
-Add `--portrait` for a faster check of the camera angle and lighting.
+Use `--portrait` to save a lighting preview under `LOCAL_ONLY/matchstick/`. The speech bubbles use the club artwork.
+
+The Matchstick renderer also requires ImageMagick (`magick`) and the WebP animation encoder
+(`img2webp`). The cheek domes use Studio's 48-segment curved primitives by default.
+For a geometry comparison, render a preview with `--portrait --curve-segments 16`.
+Each frame reserves one stop of highlight detail in a linear 16-bit PNG. A fixed curve
+compresses the brightest values before conversion to sRGB, keeping exposure consistent
+throughout the rotation. The alpha channel passes through separately from the color adjustment.
 
 ```bash
 source source_me.sh && python3 devel/render_matchstick_model.py

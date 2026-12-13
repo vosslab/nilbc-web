@@ -8,7 +8,7 @@ Choose a show below.
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **[Matchstick](../matchstick/index.md)**
 Before you go, ask the host about show hours, parking, admission, and accessibility. On my map,

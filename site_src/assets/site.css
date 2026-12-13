@@ -405,7 +405,7 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   color: var(--nilbc-ink);
 }
 .md-typeset .matchstick-note > p { margin: 0; }
-.matchstick-note img { display: block; inline-size: 100%; block-size: auto; }
+.matchstick-note img { display: block; inline-size: 100%; block-size: auto; transform: scaleX(-1); }
 .matchstick-note > p:last-child {
   position: relative;
   padding: .55rem .8rem;

@@ -8,7 +8,7 @@ description: Meet the Northern Illinois Brick Club dragon, build the 151-piece m
 <div class="matchstick-profile" markdown="1">
 
 <figure class="matchstick-turntable">
-  <img src="../assets/images/brand/matchstick_portrait.webp" data-turntable="../assets/images/brand/matchstick_turntable.webp" alt="Matchstick, the red brick-built dragon with purple horns, blue wings, and a tan belly.">
+  <img src="../assets/images/brand/matchstick.webp" data-turntable="../assets/images/brand/matchstick_turntable.webp" alt="Matchstick, the red brick-built dragon with purple horns, blue wings, and a tan belly.">
   <button type="button" hidden>Rotate Matchstick</button>
 </figure>
 

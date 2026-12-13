@@ -11,7 +11,7 @@ Trains run through many of our displays. Members also bring cities, castles, spa
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
+![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
 
 **[Matchstick](../matchstick/index.md)**
 Pick a landing spot on one of these [castles](#castles), or [build me a tower at the brick table](brick-table.md).
