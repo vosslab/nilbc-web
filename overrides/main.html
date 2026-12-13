@@ -1,5 +1,12 @@
 {% extends "base.html" %}
 
+{% block extrahead %}
+  {{ super() }}
+  {% if page and page.file.src_uri == "matchstick/instructions.md" %}
+    <link rel="stylesheet" href="{{ 'assets/matchstick_instructions.css' | url }}">
+  {% endif %}
+{% endblock %}
+
 {% block site_meta %}
   {{ super() }}
   <meta name="color-scheme" content="light dark">
@@ -102,6 +109,9 @@
 
 {% block scripts %}
   {{ super() }}
+  {% if page and page.file.src_uri == "matchstick/index.md" %}
+    <script src="{{ 'assets/matchstick_turntable.js' | url }}" defer></script>
+  {% endif %}
   {% if page and page.file.src_uri == "join/inquiry.md" %}
     <script src="{{ 'assets/membership_inquiry.js' | url }}" defer></script>
   {% endif %}

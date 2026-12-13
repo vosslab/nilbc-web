@@ -1,0 +1,36 @@
+.matchstick-profile,
+.matchstick-coloring {
+  display: grid;
+  gap: .5rem clamp(1rem, 4vw, 3rem);
+  align-items: center;
+  justify-items: start;
+  max-inline-size: 54rem;
+}
+.md-typeset .matchstick-profile > p,
+.md-typeset .matchstick-coloring > p { margin: 0; }
+.md-typeset .matchstick-turntable {
+  display: grid;
+  justify-items: center;
+  gap: .5rem;
+  margin: 0;
+}
+.matchstick-turntable img { inline-size: min(15rem, 70vw); block-size: 15rem; object-fit: contain; }
+.matchstick-turntable button {
+  padding: .4rem .8rem;
+  border: 1px solid var(--nilbc-blue);
+  border-radius: 2rem;
+  color: var(--nilbc-blue-deep);
+  font: inherit;
+  cursor: pointer;
+}
+.matchstick-turntable button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.matchstick-coloring img {
+  inline-size: 7rem;
+  border: 1px solid var(--nilbc-rule);
+}
+.matchstick-logos p { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; }
+.matchstick-logos img:first-child { inline-size: min(6rem, 30%); }
+.matchstick-logos img:last-child { inline-size: min(24rem, 100%); }
+@media (width >= 40rem) {
+  .matchstick-profile, .matchstick-coloring { grid-template-columns: auto minmax(0, 1fr); }
+}

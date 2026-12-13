@@ -19,9 +19,9 @@ show the double-straight placement and curve sizes behind those layouts.
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
 
-**Matchstick**
+**[Matchstick](../matchstick/index.md)**
 Pick a show name to see what happened and look for photos. I'm officially on the lookout for a
 tiny dog driving a truck.
 

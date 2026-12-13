@@ -21,9 +21,9 @@ that fit the club's [track specifications](track-specifications.md).
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
 
-**Matchstick**
+**[Matchstick](../matchstick/index.md)**
 If your train is wider than 8-wide, push it slowly all the way around the layout before you run
 it. I call it the Great Squeeze Parade. Every corner gets a close look.
 

@@ -12,9 +12,9 @@ Slide the panel into the routed slot on the back of the front batten of the [clu
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
 
-**Matchstick**
+**[Matchstick](../matchstick/index.md)**
 With the panel in its slot, measure from the tabletop to the top of the panel. The limit is
 9 1/2 inches. My ruler has put on its serious face.
 

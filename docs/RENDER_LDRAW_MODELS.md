@@ -73,6 +73,16 @@ Compare the render with the dimensions on the page it will illustrate. On the do
 count four studs from each baseplate edge to the nearest track and eight between the tracks.
 The light gray ballast is one way to achieve the specified two-plate height.
 
-Embed the WebP with alt text describing what the builder needs to see, and link the editable
-model beside it. The [track specifications page](../site_src/standards/track-specifications.md)
-shows both links in context.
+Embed the WebP with alt text describing what the builder needs to see. For a model the club
+shares, link its editable file beside the image, as on the
+[track specifications page](../site_src/standards/track-specifications.md). Matchstick's
+Studio file is a private render source. Keep it in the local `matchstick/` directory and publish
+the rendered images on the [mascot page](../site_src/matchstick/index.md).
+
+To rebuild the transparent speech-bubble portrait and the rotating WebP from the local Studio
+file, run the [Matchstick renderer](../devel/render_matchstick_model.py) from the repository root.
+Add `--portrait` for a faster check of the camera angle and lighting.
+
+```bash
+source source_me.sh && python3 devel/render_matchstick_model.py
+```

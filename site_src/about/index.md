@@ -19,6 +19,7 @@ built, from trains and cities to castles, spacecraft, and creatures.
 
 At a show, the trains connect scenes that members build in different styles. Look closely for
 small jokes and characters that have wandered into someone else's part of the layout.
+[Meet Matchstick](../matchstick/index.md), the club's brick-built dragon.
 
 LEGO is a trademark of the LEGO Group, which does not sponsor the club.
 Under our original name, we were a Recognized LEGO User Group in the former LEGO Ambassador Network.

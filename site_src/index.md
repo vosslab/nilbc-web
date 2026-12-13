@@ -16,7 +16,7 @@ description: Adult brick builders across northern Illinois, sharing trains, citi
     </div>
     <figure class="matchstick">
       <img src="assets/images/brand/matchstick.webp" width="320" height="525" alt="Matchstick, the club's red brick-built dragon mascot." loading="lazy">
-      <figcaption>Meet Matchstick</figcaption>
+      <figcaption><a href="matchstick/">Meet Matchstick</a></figcaption>
     </figure>
   </section>
 

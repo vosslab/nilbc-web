@@ -2,6 +2,13 @@
 
 ### Behavior or Interface Changes
 
+- Add a chest-up “WE WANT YOU” Matchstick poster to the dedicated membership inquiry form page.
+- Split the club's 4× PNG exports into 42 individually linkable Matchstick building steps.
+  Add a POV-Ray turntable with a stop control.
+  Use a transparent model portrait in the speech bubbles and keep the editable Studio source local.
+- Add a Matchstick mascot page with building instructions, parts inventory, printable artwork,
+  and club logos. Link his speech bubbles to the page and outline them in both color schemes.
+
 - Animate the library drawer so the front card tips forward on Next and rises back on Previous.
   Reduced-motion navigation changes cards immediately.
 

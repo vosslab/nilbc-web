@@ -1,0 +1,46 @@
+.matchstick-instructions__jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-block: 1rem;
+}
+.md-typeset .matchstick-instructions__jump a {
+  min-block-size: 2.5rem;
+  padding: .55rem .7rem;
+  border: 1px solid var(--nilbc-rule);
+  border-radius: 100vmax;
+  background: var(--nilbc-surface);
+  color: var(--nilbc-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.matchstick-instructions__jump a:is(:hover, :focus-visible) {
+  border-color: var(--nilbc-blue);
+  /* The source diagrams use black linework: retain a real paper ground in dark mode. */
+  background: #fff;
+  color: var(--nilbc-blue-deep);
+}
+.matchstick-instructions__jump a:focus-visible { outline: 3px solid var(--nilbc-gold); outline-offset: 2px; }
+.matchstick-instructions { max-inline-size: 54rem; }
+.md-typeset .matchstick-instructions figure {
+  scroll-margin-block-start: 1rem;
+  margin: 0 0 1.5rem;
+  padding: .5rem;
+  border: 1px solid var(--nilbc-rule);
+  border-radius: var(--nilbc-radius);
+  background: var(--nilbc-paper);
+}
+.matchstick-instructions img { display: block; inline-size: 100%; block-size: auto; }
+.md-typeset .matchstick-instructions figcaption {
+  margin: .3rem .25rem 0;
+  color: var(--nilbc-muted);
+  font-size: .85rem;
+  font-weight: 700;
+}
+@media (width >= 50rem) {
+  .matchstick-instructions { max-inline-size: 42rem; }
+}
+@media (forced-colors: active) {
+  .md-typeset .matchstick-instructions__jump a,
+  .md-typeset .matchstick-instructions figure { border-color: CanvasText; }
+}

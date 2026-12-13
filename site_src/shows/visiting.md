@@ -8,9 +8,9 @@ description: Plan your visit and enjoy a Northern Illinois Brick Club show.
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
 
-**Matchstick**
+**[Matchstick](../matchstick/index.md)**
 Pick a train and follow it with your eyes. Let's pretend it's rushing a crown to the mayor,
 who's a duck. When you spot something clever, ask a builder how it was made.
 

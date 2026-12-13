@@ -8,9 +8,9 @@ template: brick_table.html
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
 
-**Matchstick**
+**[Matchstick](../matchstick/index.md)**
 How high can you stack them? Save a spot at the top for my tail!
 
 </aside>

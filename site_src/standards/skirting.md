@@ -10,9 +10,9 @@ each [club table](tables.md), beneath the [Plexiglas](plexiglas.md) barrier.
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
 
-**Matchstick**
+**[Matchstick](../matchstick/index.md)**
 Peel the skirt back over itself, slowly and close to the table. Fold it and tuck it into its
 assigned tote. I'd read it a bedtime story if I knew where its ears were.
 

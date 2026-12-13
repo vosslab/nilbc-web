@@ -5,6 +5,8 @@ site_description: See our brick-built worlds at public shows around northern Ill
 site_url: https://vosslab.github.io/nilbc-web/
 docs_dir: site_src
 site_dir: dist
+exclude_docs: |
+  /matchstick/**/*.[iI][oO]
 
 watch:
   - data
@@ -66,6 +68,7 @@ nav:
   - Press & coverage: news/index.md
   - About:
       - About: about/index.md
+      - Meet Matchstick: matchstick/index.md
       - Frequently asked questions: faq.md
 
 extra:
@@ -85,6 +88,7 @@ markdown_extensions:
 
 extra_css:
   - assets/site.css
+  - assets/matchstick.css
   - assets/external_links.css
   - assets/section_ribbon.css
   - assets/show_navigation.css

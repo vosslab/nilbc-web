@@ -18,16 +18,21 @@ import tempfile
 STUDIO = pathlib.Path("/Applications/Studio 2.0")
 LDRAW = STUDIO / "ldraw"
 COLOUR_FILE = LDRAW / "LDConfig.ldr"
+STUDIO_COLOUR_FILE = STUDIO / "data" / "StudioColorDefinition.txt"
 COLOUR_RE = re.compile(r"^0 !COLOUR .*? CODE\s+(\d+)\s+VALUE\s+(#[0-9A-Fa-f]{6})")
 
 
 def colour_map() -> dict[int, str]:
-	"""Read the official LDraw color values bundled with Studio."""
+	"""Read LDraw colors, including Studio-specific material definitions."""
 	colors = {16: "#a0a5a9"}
 	for line in COLOUR_FILE.read_text().splitlines():
 		match = COLOUR_RE.match(line)
 		if match:
 			colors[int(match.group(1))] = match.group(2)
+	for line in STUDIO_COLOUR_FILE.read_text().splitlines()[1:]:
+		fields = line.split("\t")
+		if len(fields) > 8 and fields[2].lstrip("-").isdigit() and re.fullmatch(r"#[0-9A-Fa-f]{6}", fields[8]):
+			colors.setdefault(int(fields[2]), fields[8])
 	return colors
 
 
@@ -104,9 +109,11 @@ def expand(
 			expand(child_lines, child_name, color, next_matrix, next_offset, triangles, stack, local_parts)
 			continue
 		point_count = 3 if line_type == 3 else 4
-		if len(fields) != 2 + point_count * 3:
+		if len(fields) < 2 + point_count * 3:
 			continue
-		coordinates = tuple(float(value) for value in fields[2:])
+		# Studio's LEGO parts can append per-vertex normals after standard
+		# LDraw coordinates. Geometry expansion only needs the coordinate prefix.
+		coordinates = tuple(float(value) for value in fields[2 : 2 + point_count * 3])
 		points = []
 		for index in range(point_count):
 			local = coordinates[index * 3 : index * 3 + 3]

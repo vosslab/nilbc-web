@@ -5,6 +5,8 @@ description: Prepare an email to the club about membership and what you build.
 
 # Membership inquiry
 
+![WE WANT YOU. Matchstick tips forward beneath Uncle Sam's hat, pointing a brick claw at the reader.](../assets/images/brand/matchstick-we-want-you.webp){ width="320" height="400" }
+
 Use this form to prepare a message, then send it from your email app.
 
 <form class="membership-inquiry" action="mailto:niltc.contact@gmail.com?subject=Membership%20inquiry" method="post" enctype="text/plain" aria-labelledby="membership-inquiry-heading">

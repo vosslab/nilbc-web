@@ -17,9 +17,9 @@ The slides show the assembly in detail, including connector orientation and the 
 
 <aside class="matchstick-note" markdown="1">
 
-![](../assets/images/brand/matchstick.webp){ width="320" height="525" }
+![](../assets/images/brand/matchstick_portrait.webp){ width="262" height="485" }
 
-**Matchstick**
+**[Matchstick](../matchstick/index.md)**
 Jim Pirzyk's 2017 road project lit up the tiny streets. Imagine the moths lining up for the
 grand opening! Our trains run on batteries now, and the club has retired its 9-volt track.
 
