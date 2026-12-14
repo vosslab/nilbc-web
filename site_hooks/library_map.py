@@ -24,6 +24,7 @@ else:
 	from coverage_regions import coverage_background
 	from shows import Show, _ranges_label, _today, catalog, show_calendar_html, venue_locations
 
+from site_hooks.compact_maps import midwest_map_svg, venue_map_svg
 from site_hooks.show_record import show_record_markdown
 
 
@@ -40,6 +41,8 @@ DIRECTORY_RECENT_SHOWS = 4
 SHOW_PAGE_PATTERN = re.compile(r"shows/([a-z0-9][a-z0-9_-]*)/index\.md")
 VENUE_MAP_ASSET = "assets/maps/chicagoland.svg"
 MIDWEST_MAP_ASSET = "assets/maps/midwest.svg"
+UPCOMING_CARDS_MARKER = "<!-- upcoming-show-cards -->"
+NEUTRAL_REGION_COLORS = ("#d6cbb8", "#595449")
 
 # MkDocs calls on_files before rendering pages. It creates this complete card mapping once.
 SHOW_VENUE_CARDS: dict[str, str] = {}
@@ -103,7 +106,9 @@ def on_files(files: Files, config: MkDocsConfig) -> Files:
 	SHOW_VENUE_CARDS = {
 		show.id: _show_venue_html(show, locations, municipalities) for show in events
 	}
-	files.append(File.generated(config, VENUE_MAP_ASSET, content=_venue_map_base_svg()))
+	files.append(File.generated(
+		config, VENUE_MAP_ASSET, content=_venue_map_base_svg(events, locations, municipalities),
+	))
 	files.append(File.generated(config, MIDWEST_MAP_ASSET, content=_midwest_map_base_svg()))
 	return files
 
@@ -120,6 +125,16 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 		today = _today()
 		towns = _library_towns(catalog(), today, _load_municipalities())
 		return markdown.replace(DIRECTORY_MARKER, _directory_html(towns, venue_locations(), today))
+	if page.file.src_uri == "shows/index.md":
+		if markdown.count(UPCOMING_CARDS_MARKER) != 1:
+			raise ValueError(f"shows/index.md must contain one {UPCOMING_CARDS_MARKER} marker")
+		from site_hooks.upcoming_cards import render_upcoming_cards
+		locations = venue_locations()
+		municipalities = _load_municipalities()
+		cards = render_upcoming_cards(
+			catalog(), _today(), lambda show: _upcoming_venue_html(show, locations, municipalities),
+		)
+		return markdown.replace(UPCOMING_CARDS_MARKER, cards)
 	show_match = SHOW_PAGE_PATTERN.fullmatch(page.file.src_uri)
 	if show_match is None:
 		return markdown
@@ -211,30 +226,52 @@ def _show_venue_html(
 	address = _venue_address(venue, location)
 	town = venue.get("city")
 	state = venue.get("state")
-	coordinate = None
-	if location is not None:
-		coordinate = location["coordinates"]
-	elif state == "IL":
-		coordinate = municipalities.get(town)
-
-	local_map = coordinate is not None and _is_in_map(coordinate)
-	midwest_map = coordinate is not None and not local_map and _is_in_map(coordinate, MIDWEST_MAP_BOUNDS)
+	map_html, midwest_map = _venue_map_html(location, town, state, municipalities, asset_prefix="../../")
 	card_class = "show-venue show-venue--midwest" if midwest_map else "show-venue"
 	parts = [
-		f'<aside class="{card_class}" aria-label="Show venue">',
+		f'<aside class="{card_class}" {_region_attributes(_show_region(show))} aria-label="Show venue">',
 		f'<p class="show-venue__name">{escape(venue_name)}</p>',
 	]
 	if address:
 		parts.append(f'<p class="show-venue__address">{escape(address)}</p>')
-	if (local_map or midwest_map) and location is None:
+	if map_html and location is None:
 		parts.append(f"<p>Approximate pin: {escape(town)} town center.</p>")
-	parts.append(_venue_map_link(address, town, state))
-	if local_map or midwest_map:
-		midwest_town = (town or state or "the Midwest") if midwest_map else None
-		parts.append(_venue_pin_svg(coordinate, exact=location is not None, midwest_town=midwest_town))
-	parts.append("</aside>")
+	link = _venue_map_link(address, town, state)
+	if link:
+		parts.append(f"<p>{link}</p>")
+	parts.extend((map_html, "</aside>"))
 	html = "".join(parts)
 	return html
+
+
+def _upcoming_venue_html(
+	show: Show,
+	locations: dict[str, dict],
+	municipalities: dict[str, tuple[float, float]],
+) -> tuple[str, str]:
+	"""Render the compact map before its linked address in an upcoming-show card."""
+	venue = show.venue
+	location = locations.get(show.venue_id)
+	address = _venue_address(venue, location)
+	town = venue.get("city")
+	state = venue.get("state")
+	map_html, midwest_map = _venue_map_html(location, town, state, municipalities, asset_prefix="../")
+	classes = "show-venue show-venue--upcoming"
+	if midwest_map:
+		classes += " show-venue--midwest"
+	parts = [f'<aside class="{classes}" aria-label="Show venue">']
+	if map_html:
+		parts.append(map_html)
+	else:
+		map_note = "Use the address below for directions." if address else "Venue map to be announced."
+		parts.append(f'<div class="show-venue__map show-venue__map--unavailable">{map_note}</div>')
+	link = _venue_map_link(address, town, state, address_link=True)
+	if link:
+		parts.append(f'<p class="show-venue__address">{link}</p>')
+	if map_html and location is None:
+		parts.append(f"<p>Approximate pin: {escape(town)} town center.</p>")
+	parts.append("</aside>")
+	return _region_attributes(_show_region(show)), "".join(parts)
 
 
 def _venue_address(venue: dict, location: dict | None) -> str | None:
@@ -259,20 +296,37 @@ def _is_in_map(coordinate: list[float] | tuple[float, float], bounds: tuple[floa
 	return minimum_latitude <= latitude <= maximum_latitude and minimum_longitude <= longitude <= maximum_longitude
 
 
-def _venue_map_link(address: str | None, town: str | None, state: str | None) -> str:
+def _venue_map_link(address: str | None, town: str | None, state: str | None, *, address_link: bool = False) -> str:
 	"""Link only to the recorded address or the clearly identified town area."""
 	if address:
 		url = f"https://www.google.com/maps/dir/?api=1&destination={quote_plus(address)}"
-		return f'<p><a href="{escape(url)}">Directions in Google Maps</a></p>'
-	if town and state:
+		label = address if address_link else "Directions in Google Maps"
+	elif town and state:
 		area = f"{town}, {state}"
 		url = f"https://www.google.com/maps/search/?api=1&query={quote_plus(area)}"
-		return f'<p><a href="{escape(url)}">View {escape(town)} on Google Maps</a></p>'
-	return ""
+		label = area if address_link else f"View {town} on Google Maps"
+	else:
+		return ""
+	return f'<a href="{escape(url)}">{escape(label)}</a>'
+
+
+def _venue_map_html(
+	location: dict | None, town: str | None, state: str | None,
+	municipalities: dict[str, tuple[float, float]], *, asset_prefix: str,
+) -> tuple[str, bool]:
+	"""Use the exact venue or town center and return whether it needs the wider map."""
+	coordinate = location["coordinates"] if location else municipalities.get(town) if town and state == "IL" else None
+	if coordinate is None:
+		return "", False
+	midwest = not _is_in_map(coordinate)
+	if midwest and not _is_in_map(coordinate, MIDWEST_MAP_BOUNDS):
+		return "", False
+	label = (town or state or "the Midwest") if midwest else None
+	return _venue_pin_svg(coordinate, exact=location is not None, midwest_town=label, asset_prefix=asset_prefix), midwest
 
 
 def _venue_pin_svg(
-	coordinate: list[float] | tuple[float, float], exact: bool, *, midwest_town: str | None = None,
+	coordinate: list[float] | tuple[float, float], exact: bool, *, midwest_town: str | None, asset_prefix: str,
 ) -> str:
 	"""Place a pin using the same projection as its shared basemap."""
 	latitude, longitude = coordinate
@@ -281,7 +335,7 @@ def _venue_pin_svg(
 	pin_class = "show-venue__pin"
 	if not exact:
 		pin_class += " show-venue__pin--approximate"
-	asset_href = "../../" + (MIDWEST_MAP_ASSET if midwest_town else VENUE_MAP_ASSET)
+	asset_href = asset_prefix + (MIDWEST_MAP_ASSET if midwest_town else VENUE_MAP_ASSET)
 	accessibility = 'aria-hidden="true"'
 	label = ""
 	if midwest_town:
@@ -306,32 +360,19 @@ def _midwest_map_base_svg() -> str:
 	"""Draw the 12 Midwest states from the checked-in Census boundary rings."""
 	states = json.loads(MIDWEST_STATES_PATH.read_text(encoding="utf-8"))
 	projection = _projection(MIDWEST_MAP_BOUNDS)
-	paths = []
-	labels = []
-	for state, fill in MIDWEST_STATE_COLORS.items():
-		label = states[state]["label"]
-		_validate_point(label, state)
-		rings = states[state]["rings"]
-		for ring in rings:
+	for state in MIDWEST_STATE_COLORS:
+		_validate_point(states[state]["label"], state)
+		for ring in states[state]["rings"]:
 			_validate_ring(ring, state)
-		path = " ".join(_ring_path(ring, projection) for ring in rings)
-		x, y = _point(*label, projection)
-		paths.append(f'<path data-state="{state}" fill="{fill}" d="{path}" />')
-		labels.append(f'<text x="{x:.1f}" y="{y:.1f}">{state}</text>')
-	return (
-		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}">'
-		"<title>Midwest states</title>"
-		"<desc>State outlines from the 2025 U.S. Census Bureau Cartographic Boundary Files.</desc>"
-		f'<rect width="{MAP_WIDTH}" height="{MAP_HEIGHT}" fill="#f6f4ee" />'
-		f'<g fill-rule="evenodd" stroke="#798d91" stroke-width="2.5" stroke-linejoin="round">{"".join(paths)}</g>'
-		'<g fill="#354951" font-family="system-ui, sans-serif" font-size="33" font-weight="650" text-anchor="middle">'
-		f'{"".join(labels)}</g>'
-		'<text x="650" y="72" text-anchor="end" fill="#354951" font-family="system-ui, sans-serif" '
-		'font-size="35" font-weight="700">Midwest</text></svg>\n'
+	return midwest_map_svg(
+		states, MIDWEST_STATE_COLORS, width=MAP_WIDTH, height=MAP_HEIGHT, projection=projection,
+		point=_point, ring_path=_ring_path,
 	)
 
 
-def _venue_map_base_svg() -> str:
+def _venue_map_base_svg(
+	shows: list[Show], locations: dict[str, dict], municipalities: dict[str, tuple[float, float]],
+) -> str:
 	"""Build the local map base used behind each show-page venue pin.
 
 	The compact map uses the same water, road hierarchy, and quiet county lines as the
@@ -341,49 +382,14 @@ def _venue_map_base_svg() -> str:
 	projection = _projection()
 	counties = _load_counties()
 	context = _load_context()
-	county_paths = "".join(
-		f'<path class="venue-map__county" d="{_ring_path(ring, projection)}" />'
-		for county in counties for ring in county["polygons"]
-	)
-	lake_paths = "".join(_ring_path(ring, projection) for ring in context["lake"])
-	interstate_paths = "".join(
-		f'<path d="{_line_path(line, projection)}"><title>{escape(name)}</title></path>'
-		for name, lines in context["roads"].items() if not name.startswith("IL-")
-		for line in lines
-	)
-	state_road_paths = "".join(
-		f'<path d="{_line_path(line, projection)}"><title>{escape(name)}</title></path>'
-		for name, lines in context["roads"].items() if name.startswith("IL-")
-		for line in lines
-	)
 	chicago = context["places"].get("Chicago")
 	labels = _venue_map_labels(chicago, projection)
-	svg = (
-		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {MAP_WIDTH} {MAP_HEIGHT}">'
-		"<style>"
-		".venue-map__land{fill:#e1e5e8}.venue-map__water{fill:url(#venue-map-lake);stroke:#82aeb6;stroke-width:1}"
-		".venue-map__water-texture{fill:url(#venue-map-ripples)}.venue-map__ripple{fill:none;stroke:#fff;"
-		"stroke-linecap:round;stroke-width:1.3;opacity:.39}.venue-map__county{fill:none;stroke:#a3adb4;stroke-width:.85}"
-		".venue-map__road,.venue-map__road-case,.venue-map__state-road{fill:none;stroke-linecap:round;stroke-linejoin:round}"
-		".venue-map__road{stroke:#2559a4;stroke-width:3.6}.venue-map__road-case{stroke:#fff8e7;stroke-width:6.4}"
-		".venue-map__state-road{stroke:#a66c2d;stroke-width:2.8}"
-		".venue-map__label{fill:#2b4352;font:650 24px 'Atkinson Hyperlegible Next',sans-serif;letter-spacing:.02em}"
-		".venue-map__lake-label{fill:#2b4352;font:italic 19px 'Atkinson Hyperlegible Next',sans-serif;letter-spacing:.06em}"
-		"</style>"
-		'<defs><linearGradient id="venue-map-lake" x1="4%" y1="82%" x2="78%" y2="22%">'
-		'<stop stop-color="#d6ece8" offset="0%"/><stop stop-color="#a6d3de" offset="52%"/>'
-		'<stop stop-color="#71afcc" offset="100%"/></linearGradient>'
-		'<pattern id="venue-map-ripples" width="117" height="76" patternUnits="userSpaceOnUse">'
-		'<path class="venue-map__ripple" d="M 9 15 q 4 -2.4 8 0 t 8 0 M 67 29 q 3 -1.6 6 0 t 6 0 '
-		'M 34 55 q 4 -2 8 0 t 8 0 M 94 62 q 3 -1.6 6 0 t 6 0"/></pattern></defs>'
-		f'<rect class="venue-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
-		f'<path class="venue-map__water" fill-rule="evenodd" d="{lake_paths}" />'
-		f'<path class="venue-map__water-texture" fill-rule="evenodd" d="{lake_paths}" />'
-		f'<g class="venue-map__state-road">{state_road_paths}</g>'
-		f'<g class="venue-map__road-case">{interstate_paths}</g>'
-		f'<g class="venue-map__road">{interstate_paths}</g>{county_paths}{labels}</svg>'
+	regions, _ = _regional_background_svg(counties, context, shows, municipalities, locations, projection)
+	return venue_map_svg(
+		counties, context, regions.replace("library-map__region-tint", "venue-map__region-tint"),
+		width=MAP_WIDTH, height=MAP_HEIGHT, projection=projection, ring_path=_ring_path,
+		line_path=_line_path, labels=labels,
 	)
-	return svg
 
 
 def _venue_map_labels(chicago: list[list[list[float]]] | None, projection: dict[str, float]) -> str:
@@ -579,7 +585,7 @@ def _show_region(show: Show) -> str:
 
 def _region_attributes(region: str) -> str:
 	"""Use the same pair of colors for a district and its legend swatch."""
-	light, dark = REGION_COLORS.get(region, ("#d6cbb8", "#595449"))
+	light, dark = REGION_COLORS.get(region, NEUTRAL_REGION_COLORS)
 	attributes = f'data-region="{escape(region)}" style="--region-light:{light};--region-dark:{dark}"'
 	return attributes
 

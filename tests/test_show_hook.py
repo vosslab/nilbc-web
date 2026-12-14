@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import pytest
 from shapely import Point
 
-from site_hooks import library_map, shows
+from site_hooks import library_map, shows, upcoming_cards
 
 
 def make_show(
@@ -183,7 +183,7 @@ def test_past_show_spotlight_keeps_browse_links_when_no_show_qualifies(monkeypat
 	assert 'href="shows/closing/"' in shows._past_show_spotlight_html(entries, date(2026, 12, 7))
 
 
-def test_visit_groups_shows_in_date_order_and_marks_each_day(monkeypatch: object) -> None:
+def test_nearby_listing_groups_shows_in_date_order_and_marks_each_day(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 1))
 	entries = [
 		make_show("third", "Third", "venue", {"name": "Venue"}, date(2027, 2, 13), date(2027, 2, 14), {}),
@@ -205,7 +205,45 @@ def test_visit_groups_shows_in_date_order_and_marks_each_day(monkeypatch: object
 	assert "<span>Sun</span>" not in html
 
 
-def test_cross_month_show_stays_up_through_its_last_day(monkeypatch: object) -> None:
+def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> None:
+	"""The Visit page is an event directory, rather than a calendar-month grouping."""
+	entries = [
+		make_show(
+			"2027-05-brick-days", "Brick Days Omaha", "omaha",
+			{"name": "Mid-America Center", "region": "Nebraska"},
+			date(2027, 5, 1), date(2027, 5, 2), {},
+		),
+		make_show(
+			"2027-05-elk-grove", "Elk Grove Village Public Library", "elk-grove",
+			{"name": "Elk Grove Village Public Library", "region": "Northwest Suburbs"},
+			date(2027, 5, 15), date(2027, 5, 16), {"hours": "9:00 a.m. to 5:00 p.m."},
+		),
+	]
+	visited: list[str] = []
+
+	def venue(show: shows.Show) -> tuple[str, str]:
+		visited.append(show.id)
+		return (
+			f' data-region="{show.venue["region"]}" style="--show-region: var(--region-color)"',
+			'<aside class="show-venue"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=1+Main+St">'
+			"Directions to 1 Main St</a></aside>",
+		)
+
+	html = upcoming_cards.render_upcoming_cards(entries, date(2027, 4, 30), venue)
+
+	assert visited == ["2027-05-brick-days", "2027-05-elk-grove"]
+	assert re.findall(r'<article class="upcoming-show" data-show-id="([^"]+)"', html) == [
+		"2027-05-brick-days", "2027-05-elk-grove",
+	]
+	assert "Sat&ndash;Sun, May 1&ndash;2</time>, 2027" in html
+	assert "Sat&ndash;Sun, May 15&ndash;16</time>, 2027" in html
+	assert "9am to 5pm" in html
+	assert html.count('class="upcoming-show__calendar"') == 2
+	assert 'data-region="Northwest Suburbs"' in html
+	assert 'https://www.google.com/maps/dir/?api=1&amp;destination=1+Main+St' in html
+
+
+def test_nearby_listing_keeps_cross_month_show_through_its_last_day(monkeypatch: object) -> None:
 	show = make_show(
 		"weekend", "Weekend", "venue", {}, date(2026, 12, 31), date(2027, 1, 2), {},
 	)
@@ -226,7 +264,7 @@ def test_cross_month_show_stays_up_through_its_last_day(monkeypatch: object) -> 
 	assert 'href="shows/past-shows/"' in shows._next_show_html([show])
 
 
-def test_disjoint_show_weekends_keep_one_show_and_mark_only_public_days(monkeypatch: object) -> None:
+def test_nearby_listing_marks_only_public_days_for_disjoint_show_weekends(monkeypatch: object) -> None:
 	show = make_show(
 		"thomas", "Day Out with Thomas", "museum", {"name": "Museum"},
 		date(2003, 8, 15), date(2003, 8, 24), {},
@@ -343,15 +381,15 @@ def test_member_only_show_has_explicit_access_and_stays_out_of_next_public_show(
 
 	assert not shows.is_public(member_only)
 	assert 'href="shows/public-show/"' in shows._next_show_html([member_only, public_show])
-	visit_html = shows._upcoming_html([member_only, public_show])
-	assert visit_html.count('class="visit-month"') == 1
-	assert visit_html.count("show-calendar__day--show") == 4
-	assert 'class="show-card__access"><strong>Open only to host members with timed tickets.' in visit_html
-	assert 'data-show-id="member-display" data-zip-eligible data-show-lat="41.1"' in visit_html
-	assert 'data-show-id="public-show" data-zip-eligible data-show-lat="41.2"' in visit_html
+	nearby_html = shows._upcoming_html([member_only, public_show])
+	assert nearby_html.count('class="visit-month"') == 1
+	assert nearby_html.count("show-calendar__day--show") == 4
+	assert 'class="show-card__access"><strong>Open only to host members with timed tickets.' in nearby_html
+	assert 'data-show-id="member-display" data-zip-eligible data-show-lat="41.1"' in nearby_html
+	assert 'data-show-id="public-show" data-zip-eligible data-show-lat="41.2"' in nearby_html
 
 
-def test_month_only_show_displays_month_and_keeps_unknown_dates_out_of_day_based_views(
+def test_nearby_listing_keeps_unknown_month_only_dates_out_of_day_based_views(
 	monkeypatch: object,
 ) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))

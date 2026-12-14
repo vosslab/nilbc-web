@@ -157,8 +157,7 @@ def prepare_frame(source: pathlib.Path, frame: pathlib.Path) -> dict:
 	is_svg = source.suffix.lower() == '.svg'
 	if is_svg:
 		subprocess.run(
-			['rsvg-convert', '--keep-aspect-ratio', '--width', '1800', '--height', '1800',
-			 '--output', str(frame)],
+			['rsvg-convert', '--keep-aspect-ratio', '--width', '1800', '--height', '1800', '--output', str(frame)],
 			input=source.read_bytes(), capture_output=True, check=True, timeout=30,
 		)
 	with PIL.Image.open(frame if is_svg else source) as image:
@@ -253,7 +252,7 @@ def main() -> None:
 	"""Update the catalog or export the current progress."""
 	parser = argparse.ArgumentParser(description=__doc__)
 	parser.add_argument('--archive', type=pathlib.Path, default=ARCHIVE)
-	parser.add_argument('--limit', type=int, default=-1, help='Maximum unfinished images to describe per model (default: all)')
+	parser.add_argument('--limit', type=int, default=-1, help='Maximum unfinished images per model (default: all)')
 	mode = parser.add_mutually_exclusive_group()
 	mode.add_argument('--inventory-only', action='store_true', help='Scan paths and hashes without inference')
 	mode.add_argument('--export-only', action='store_true', help='Export the saved inventory and descriptions')

@@ -6,6 +6,132 @@ const ZIP_FIXTURE = `zip,lat,lon
 11111,41.0000,-88.0000
 `;
 
+test("the dedicated ZIP finder is reachable and searches the generated show list", async ({
+  page,
+}) => {
+  let indexRequest = "";
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/shows/nearby/");
+
+  await expect(
+    page.getByRole("heading", { name: "Find a show near you by ZIP code", level: 1 }),
+  ).toBeVisible();
+  const finder = page.locator("[data-nearby-shows]");
+  await expect(finder).toBeVisible();
+  const eligibleCard = page
+    .locator(".show-list [data-zip-eligible][data-show-lat][data-show-lon]")
+    .first();
+  await expect(eligibleCard).toBeVisible();
+  const latitude = await eligibleCard.getAttribute("data-show-lat");
+  const longitude = await eligibleCard.getAttribute("data-show-lon");
+  const showLink = eligibleCard.getByRole("link");
+  const showPath = new URL((await showLink.getAttribute("href"))!, page.url()).pathname;
+  expect(latitude).not.toBeNull();
+  expect(longitude).not.toBeNull();
+  expect(showPath).toMatch(/^\/shows\/[^/]+\/$/);
+
+  const centroidResponse = await page.request.get("/assets/data/zip_centroids.csv");
+  expect(centroidResponse.status()).toBe(200);
+
+  await page.route("**/assets/data/zip_centroids.csv", async (route) => {
+    indexRequest = new URL(route.request().url()).pathname;
+    await route.fulfill({
+      contentType: "text/csv",
+      body: `zip,lat,lon\n11111,${latitude},${longitude}\n`,
+    });
+  });
+  const zipInput = page.getByRole("textbox", { name: "U.S. ZIP code" });
+  await expect(zipInput).toBeInViewport();
+  await zipInput.fill("11111");
+  await zipInput.press("Enter");
+
+  await expect(finder.getByRole("status")).toContainText("within 10 miles of 11111");
+  const results = finder.locator("[data-nearby-shows-results]");
+  await expect(results).toBeVisible();
+  const resultHref = await results
+    .getByRole("link", { name: await showLink.innerText() })
+    .getAttribute("href");
+  expect(new URL(resultHref!, page.url()).pathname).toBe(showPath);
+  expect(indexRequest).toBe("/assets/data/zip_centroids.csv");
+
+  await page.goto("/");
+  await expect(
+    page.getByRole("link", { name: "Find a show near you by ZIP code", exact: true }),
+  ).toHaveAttribute("href", /shows\/nearby\/$/);
+  await page.goto("/shows/");
+  await expect(
+    page.getByRole("link", { name: "Find a show near you by ZIP code", exact: true }),
+  ).toHaveAttribute("href", /nearby\/$/);
+});
+
+async function expectEqualCardGeometry(page: Page, width: number): Promise<void> {
+  await page.setViewportSize({ width, height: 844 });
+  await page.evaluate(() => document.fonts.ready);
+  const cards = page.locator(".upcoming-show");
+  await expect(cards.first()).toBeVisible();
+  expect(await cards.count()).toBeGreaterThan(0);
+
+  const cardBoxes = await cards.evaluateAll((elements) =>
+    elements.map((element) => element.getBoundingClientRect().toJSON()),
+  );
+  const firstCardBox = cardBoxes[0];
+  for (const box of cardBoxes) {
+    expect(Math.abs(box.width - firstCardBox.width)).toBeLessThan(1);
+    expect(Math.abs(box.height - firstCardBox.height)).toBeLessThan(1);
+  }
+  expect(
+    await cards.evaluateAll((elements) =>
+      elements.every((element) => element.scrollHeight <= element.clientHeight + 1),
+    ),
+  ).toBe(true);
+
+  const mappedCard = cards
+    .filter({ has: page.locator(".upcoming-show__calendar") })
+    .filter({ has: page.locator(".show-venue") })
+    .first();
+  await expect(mappedCard.locator("header > :first-child")).toHaveRole("heading");
+  await expect(mappedCard.getByRole("heading", { level: 3 })).toBeVisible();
+  await expect(mappedCard.locator(".upcoming-show__dates time").first()).toBeVisible();
+  await expect(mappedCard.locator(".upcoming-show__calendar")).toBeVisible();
+  const directions = mappedCard.locator(".show-venue__address a");
+  await expect(directions).toHaveText(/.+/);
+  await expect(directions).toHaveAttribute(
+    "href",
+    /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&destination=/,
+  );
+  expect(await mappedCard.getAttribute("data-region")).not.toBeNull();
+
+  const mapAssetHref = await mappedCard.locator(".show-venue__map image").getAttribute("href");
+  expect(mapAssetHref).not.toBeNull();
+  const mapAsset = await page.request.get(new URL(mapAssetHref!, page.url()).href);
+  expect(mapAsset.ok()).toBe(true);
+  const mappedCards = cards
+    .filter({ has: page.locator(".upcoming-show__calendar") })
+    .filter({ has: page.locator(".show-venue__map") });
+  const calendarBoxes = await mappedCards
+    .locator(".upcoming-show__calendar")
+    .evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().toJSON()));
+  const mapBoxes = await mappedCards
+    .locator(".show-venue__map")
+    .evaluateAll((elements) => elements.map((element) => element.getBoundingClientRect().toJSON()));
+  expect(calendarBoxes.length).toBeGreaterThan(0);
+  expect(mapBoxes).toHaveLength(calendarBoxes.length);
+  const firstFrame = calendarBoxes[0];
+  for (const box of [...calendarBoxes, ...mapBoxes]) {
+    expect(Math.abs(box.width - firstFrame.width)).toBeLessThan(1);
+    expect(Math.abs(box.height - firstFrame.height)).toBeLessThan(1);
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(
+    true,
+  );
+}
+
+test("Visit gives every upcoming show its own compact, mapped card", async ({ page }) => {
+  await page.goto("/shows/");
+  await expectEqualCardGeometry(page, 390);
+  await expectEqualCardGeometry(page, 1440);
+});
+
 async function loadNearbyFixture(page: Page): Promise<void> {
   const fixture = `
     <script defer src="/assets/nearby_shows.js"></script>
@@ -240,6 +366,9 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   const noJavaScript = await browser.newContext({ javaScriptEnabled: false });
   const noJavaScriptPage = await noJavaScript.newPage();
   await noJavaScriptPage.goto("/shows/");
+  await expect(noJavaScriptPage.locator(".upcoming-show").first()).toBeVisible();
+  await expect(noJavaScriptPage.locator("[data-nearby-shows]")).toBeHidden();
+  await noJavaScriptPage.goto("/shows/nearby/");
   await expect(noJavaScriptPage.locator(".show-list .show-card").first()).toBeVisible();
   await expect(noJavaScriptPage.locator("[data-nearby-shows]")).toBeHidden();
   await noJavaScriptPage.goto("/shows/library-map/");

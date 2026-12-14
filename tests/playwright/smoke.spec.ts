@@ -40,7 +40,7 @@ test("Home puts the next public show and visitor links in the first view", async
   await page.goto("/");
   await page.evaluate(() => document.fonts.ready);
 
-  const findShow = page.getByRole("link", { name: "Find a show" });
+  const findShow = page.getByRole("link", { name: "Find a show", exact: true });
   const nextShow = page.getByRole("region", { name: "Next public show", exact: true });
   await expect(page.getByRole("heading", { level: 1 })).toBeInViewport({ ratio: 1 });
   await expect(findShow).toBeInViewport({ ratio: 1 });
@@ -142,7 +142,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
       "Our next public show will be announced here.",
     );
   }
-  await page.getByRole("link", { name: "Find a show" }).click();
+  await page.getByRole("link", { name: "Find a show", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Visit", level: 1 })).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Show navigation" })).toHaveCount(0);
   await expect(page.getByRole("navigation", { name: "Breadcrumbs" }).getByRole("link")).toHaveText([
@@ -154,7 +154,7 @@ test("visitors can find a show, its history, and booking details", async ({ page
     await expect(showRibbon.getByRole("link", { name, exact: true })).toBeVisible();
   }
   if (nextShowUrl) {
-    const visitShowLinks = page.locator(".show-list .show-card h4 a");
+    const visitShowLinks = page.locator(".upcoming-shows .upcoming-show h3 a");
     const nextShowIndex = await visitShowLinks.evaluateAll(
       (links, expectedUrl) =>
         links.findIndex((link) => (link as HTMLAnchorElement).href === expectedUrl),
@@ -257,6 +257,10 @@ test("the fallback navigation stays keyboard reachable without JavaScript", asyn
   await home.focus();
   await page.keyboard.press("Tab");
   await expect(navigation.getByRole("link", { name: "Visit", exact: true })).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(
+    navigation.getByRole("link", { name: "Find a show by ZIP code", exact: true }),
+  ).toBeFocused();
   await page.keyboard.press("Tab");
   await expect(navigation.getByRole("link", { name: "Past shows", exact: true })).toBeFocused();
   await page.keyboard.press("Tab");
@@ -382,6 +386,10 @@ test("the drawer gives keyboard users the same navigation at desktop and phone w
     await visitPages.focus();
     await page.keyboard.press("Enter");
     await expect(visitPages).toHaveAttribute("aria-expanded", "true");
+    await page.keyboard.press("Tab");
+    await expect(
+      drawer.getByRole("link", { name: "Find a show by ZIP code", exact: true }),
+    ).toBeFocused();
     await page.keyboard.press("Tab");
     await expect(drawer.getByRole("link", { name: "Past shows" })).toBeFocused();
     await expect(drawer.getByRole("link", { name: "Library show map" })).toBeVisible();

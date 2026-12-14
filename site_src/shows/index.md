@@ -22,49 +22,6 @@ Looking for a particular kind of model? Explore [the worlds we build](../builds/
 winter scene, start with [Holiday builds](../builds/holiday.md). For a host town, start with the
 [library show map](library-map.md).
 
-<div>
-<search class="nearby-shows" data-nearby-shows hidden>
-  <details>
-  <summary id="nearby-shows-title">Find a show near you by ZIP code</summary>
-  <p id="nearby-shows-help">
-    Find dated shows with a mapped venue within 10 miles. Results list any membership
-    requirements. Distances are straight-line estimates from a point in your ZIP area.
-    Your ZIP stays in your browser.
-  </p>
-  <form
-    class="nearby-shows__form"
-    data-nearby-shows-form
-    data-zip-index="../assets/data/zip_centroids.csv"
-    aria-labelledby="nearby-shows-title"
-  >
-    <label class="nearby-shows__label" for="nearby-zip">U.S. ZIP code</label>
-    <div class="nearby-shows__controls">
-      <input
-        class="nearby-shows__input"
-        id="nearby-zip"
-        name="zip"
-        type="text"
-        autocomplete="postal-code"
-        inputmode="numeric"
-        enterkeyhint="search"
-        autocapitalize="none"
-        autocorrect="off"
-        spellcheck="false"
-        pattern="[0-9]{5}"
-        maxlength="5"
-        required
-        aria-describedby="nearby-shows-help"
-      >
-      <button class="nearby-shows__submit" type="submit">Find nearby shows</button>
-      <button class="nearby-shows__clear" type="button" data-nearby-shows-clear hidden>
-        Show all upcoming shows
-      </button>
-    </div>
-    <p class="nearby-shows__status" data-nearby-shows-status role="status"></p>
-  </form>
-  <ol class="nearby-shows__results" data-nearby-shows-results aria-label="Nearby shows" hidden></ol>
-  </details>
-</search>
-</div>
+[Find a show near you by ZIP code](nearby.md){ .md-button .md-button--primary }
 
-<!-- upcoming-shows -->
+<!-- upcoming-show-cards -->

@@ -39,6 +39,7 @@ nav:
   - Home: index.md
   - Visit:
       - Visit: shows/index.md
+      - Find a show by ZIP code: shows/nearby.md
       - Past shows: shows/past-shows.md
       - Library show map: shows/library-map.md
       - Library show directory: shows/library-directory.md
@@ -93,6 +94,7 @@ extra_css:
   - assets/section_ribbon.css
   - assets/show_navigation.css
   - assets/locations.css
+  - assets/upcoming_shows.css
   - assets/press_cards.css
 
 extra_javascript:

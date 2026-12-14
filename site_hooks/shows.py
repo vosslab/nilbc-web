@@ -490,7 +490,7 @@ def _show_coordinates(venue_id: str, locations: dict[str, dict]) -> str:
 	return f' data-show-lat="{latitude}" data-show-lon="{longitude}"'
 
 
-def _upcoming_html(shows: list[Show]) -> str:
+def _upcoming_html(shows: list[Show], *, show_prefix: str = "") -> str:
 	"""List the shows and their remaining dates in chronological month groups."""
 	today = _today()
 	months: dict[date, list[Show]] = {}
@@ -505,7 +505,7 @@ def _upcoming_html(shows: list[Show]) -> str:
 		first_day = max(today, month)
 		entries.sort(key=lambda show: _next_date(show, first_day))
 		heading_id = f"visit-month-{month:%Y-%m}"
-		cards = "".join(_show_card(show, locations) for show in entries)
+		cards = "".join(_show_card(show, locations, show_prefix=show_prefix) for show in entries)
 		dated_shows = [show for show in entries if show.has_exact_dates]
 		calendar = _month_calendar_html(month, dated_shows, heading_id, first_day)
 		groups.append(
@@ -525,7 +525,7 @@ def _upcoming_html(shows: list[Show]) -> str:
 	return html
 
 
-def _show_card(show: Show, locations: dict[str, dict]) -> str:
+def _show_card(show: Show, locations: dict[str, dict], *, show_prefix: str = "") -> str:
 	"""Render one listing with its date precision and visitor access."""
 	date_value = show.start.isoformat() if show.has_exact_dates else show.data["month"]
 	date_note = "" if show.has_exact_dates else " &middot; Dates to be announced"
@@ -541,7 +541,7 @@ def _show_card(show: Show, locations: dict[str, dict]) -> str:
 		zip_attrs = f' data-zip-eligible{_show_coordinates(show.venue_id, locations)}'
 	html = (
 		f'<article class="show-card" data-show-id="{escape(show.id)}"{zip_attrs}>'
-		f"<h4>{_link(show)}</h4>"
+		f"<h4>{_link(show, show_prefix)}</h4>"
 		f'<p><time class="show-card__when" datetime="{date_value}">'
 		f'{escape(_label(show))}</time>{date_note}{location}</p>'
 		f"{note_html}{hours}</article>"
@@ -730,14 +730,14 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 				page.meta.setdefault("title", title)
 			break
 		return markdown
-	if page.file.src_uri not in ("index.md", "shows/index.md", "shows/past-shows.md"):
+	if page.file.src_uri not in ("index.md", "shows/nearby.md", "shows/past-shows.md"):
 		return markdown
 	shows = catalog()
 	if page.file.src_uri == "index.md":
 		markdown = markdown.replace("<!-- next-show -->", _next_show_html(shows))
 		return markdown.replace("<!-- past-show-spotlight -->", _past_show_spotlight_html(shows, _today()))
-	if page.file.src_uri == "shows/index.md":
-		return markdown.replace("<!-- upcoming-shows -->", _upcoming_html(shows))
+	if page.file.src_uri == "shows/nearby.md":
+		return markdown.replace("<!-- upcoming-shows -->", _upcoming_html(shows, show_prefix="../"))
 	return markdown.replace("<!-- show-archive -->", _archive_html(shows))
 
 

@@ -2,6 +2,9 @@
 
 ### Additions and New Features
 
+- Give each upcoming show an equal-size, region-tinted card with a compact calendar, venue map,
+  linked address, and visitor hours. Use the library map palette on individual show maps.
+- Give the ZIP-code show finder its own page and link to it from Home and Visit.
 - Add a read-only Discord image downloader that takes a channel ID and saves original
   attachments from posts strictly after a Central calendar date.
 - Add an hours-only mode to the content generator. Edit `data/shows.yml` to add, change,
@@ -12,7 +15,8 @@
 
 ### Fixes and Maintenance
 
-- Add April 3–4, 2027 visitor hours for the Huntley Area Public Library show.
+- Apply the repository code style to the archive caption runner.
+- Add April 3-4, 2027 visitor hours for the Huntley Area Public Library show.
 - Record that Hermes runs and verifies routine website maintenance.
 - Add confirmed visitor hours for Bensenville, Elk Grove Village, Joliet, Streamwood,
   Arlington Heights, and Schaumburg to Visit and the individual show pages. Include Friday in
