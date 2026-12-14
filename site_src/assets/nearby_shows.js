@@ -1,55 +1,30 @@
 const nearbySection = document.querySelector("[data-nearby-shows]");
-const showList = document.querySelector(".show-list");
-const results = nearbySection?.querySelector("[data-nearby-shows-results]");
+const cardsTemplate = document.querySelector("template[data-nearby-shows-cards]");
+const results = document.querySelector("[data-nearby-shows-results]");
 
-if (nearbySection && showList && results) {
-  const cards = [...showList.querySelectorAll(".show-card")];
-  const eligibleCards = cards.filter((card) => card.hasAttribute("data-zip-eligible"));
+if (nearbySection && cardsTemplate && results) {
+  const form = nearbySection.querySelector("[data-nearby-shows-form]");
+  const input = form?.querySelector("#nearby-zip");
+  const clearButton = nearbySection.querySelector("[data-nearby-shows-clear]");
+  const status = nearbySection.querySelector("[data-nearby-shows-status]");
+  const grid = results.querySelector("[data-nearby-shows-grid]");
 
-  if (eligibleCards.length) {
-    const months = showList.querySelectorAll(".visit-month");
-    const markedDays = showList.querySelectorAll(".show-calendar__day--show");
-    const form = nearbySection.querySelector("[data-nearby-shows-form]");
-    const input = form.querySelector("#nearby-zip");
-    const clearButton = nearbySection.querySelector("[data-nearby-shows-clear]");
-    const status = nearbySection.querySelector("[data-nearby-shows-status]");
+  if (form && input && clearButton && status && grid) {
+    const cards = [...cardsTemplate.content.querySelectorAll(".upcoming-show")];
+    const locatedShows = cards.flatMap((card) => {
+      const latitude = Number(card.dataset.showLat);
+      const longitude = Number(card.dataset.showLon);
+      if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return [];
+      return [{ card, latitude, longitude }];
+    });
     let zipCentroids;
+    let zipCentroidsRequest;
     let searchNumber = 0;
 
-    function updateVisibility(visibleCards) {
-      const visibleShows = new Set([...visibleCards].map((card) => card.dataset.showId));
-      cards.forEach((card) => {
-        card.hidden = !visibleCards.has(card);
-      });
-      months.forEach((month) => {
-        month.hidden = !month.querySelector(".show-card:not([hidden])");
-      });
-      markedDays.forEach((day) => {
-        const showLabels = day.querySelectorAll("[data-calendar-show]");
-        showLabels.forEach((label) => {
-          label.hidden = !visibleShows.has(label.dataset.calendarShow);
-        });
-        day.classList.toggle(
-          "show-calendar__day--show",
-          day.querySelector("[data-calendar-show]:not([hidden])") !== null,
-        );
-      });
-    }
-
-    function showAll() {
-      updateVisibility(new Set(cards));
+    function clearResults() {
+      grid.replaceChildren();
       results.hidden = true;
-      results.replaceChildren();
       clearButton.hidden = true;
-    }
-
-    function mappedShows() {
-      return eligibleCards.flatMap((card) => {
-        const latitude = Number(card.dataset.showLat);
-        const longitude = Number(card.dataset.showLon);
-        if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return [];
-        return [{ card, latitude, longitude }];
-      });
     }
 
     function distanceInMiles(latitudeA, longitudeA, latitudeB, longitudeB) {
@@ -67,51 +42,58 @@ if (nearbySection && showList && results) {
 
     async function getZipCentroids() {
       if (zipCentroids) return zipCentroids;
+      if (zipCentroidsRequest) return zipCentroidsRequest;
 
-      const indexUrl = new URL(form.dataset.zipIndex, window.location.href);
-      const response = await fetch(indexUrl);
-      if (!response.ok) throw new Error(`ZIP index request failed: ${response.status}`);
+      zipCentroidsRequest = (async () => {
+        const indexUrl = new URL(form.dataset.zipIndex, window.location.href);
+        const response = await fetch(indexUrl);
+        if (!response.ok) throw new Error(`ZIP index request failed: ${response.status}`);
 
-      const rows = (await response.text()).trim().split(/\r?\n/);
-      const header = rows.shift();
-      if (header !== "zip,lat,lon") throw new Error("Unexpected ZIP index format");
+        const rows = (await response.text()).trim().split(/\r?\n/);
+        const header = rows.shift();
+        if (header !== "zip,lat,lon") throw new Error("Unexpected ZIP index format");
 
-      zipCentroids = new Map(
-        rows.flatMap((row) => {
-          const [zip, latitude, longitude] = row.split(",");
-          const lat = Number(latitude);
-          const lon = Number(longitude);
-          if (!/^\d{5}$/.test(zip) || !Number.isFinite(lat) || !Number.isFinite(lon)) return [];
-          return [[zip, { latitude: lat, longitude: lon }]];
-        }),
-      );
-      return zipCentroids;
+        zipCentroids = new Map(
+          rows.flatMap((row) => {
+            const [zip, latitude, longitude] = row.split(",");
+            const lat = Number(latitude);
+            const lon = Number(longitude);
+            if (!/^\d{5}$/.test(zip) || !Number.isFinite(lat) || !Number.isFinite(lon)) return [];
+            return [[zip, { latitude: lat, longitude: lon }]];
+          }),
+        );
+        return zipCentroids;
+      })();
+
+      try {
+        return await zipCentroidsRequest;
+      } finally {
+        zipCentroidsRequest = undefined;
+      }
+    }
+
+    function cardWithDistance(card, distance) {
+      const clone = card.cloneNode(true);
+      const heading = clone.querySelector(".upcoming-show__heading");
+      if (heading) {
+        const distanceElement = document.createElement("p");
+        distanceElement.className = "upcoming-show__distance";
+        distanceElement.textContent = `${distance.toFixed(1)} miles away`;
+        heading.append(distanceElement);
+      }
+      return clone;
     }
 
     function showMatches(matches) {
-      const seen = new Set();
+      const fragment = document.createDocumentFragment();
       for (const { card, distance } of matches.sort(
         (first, second) => first.distance - second.distance,
       )) {
-        const id = card.dataset.showId;
-        if (seen.has(id)) continue;
-        seen.add(id);
-
-        const item = document.createElement("li");
-        const link = card.querySelector("h4 a").cloneNode(true);
-        const date = card.querySelector(".show-card__when").cloneNode(true);
-        const location = card.querySelector(".show-card__location")?.textContent;
-        const accessNote = card.querySelector(".show-card__access strong")?.cloneNode(true);
-        const details = document.createElement("span");
-        details.className = "nearby-shows__result-details";
-        if (location) details.append(`${location} · `);
-        details.append(date, ` · ${distance.toFixed(1)} miles away`);
-        item.append(link, details);
-        if (accessNote) item.append(accessNote);
-        results.append(item);
+        fragment.append(cardWithDistance(card, distance));
       }
-      results.hidden = seen.size === 0;
-      return seen.size;
+      grid.replaceChildren(fragment);
+      results.hidden = matches.length === 0;
+      return matches.length;
     }
 
     form.addEventListener("submit", async (event) => {
@@ -119,50 +101,45 @@ if (nearbySection && showList && results) {
 
       const zip = input.value.trim();
       const currentSearch = ++searchNumber;
-      showAll();
-      status.textContent = "";
+      clearResults();
+      clearButton.hidden = false;
+      status.textContent = "Looking for nearby shows...";
 
       let centroids;
       try {
         centroids = await getZipCentroids();
       } catch {
         if (currentSearch !== searchNumber) return;
-        status.textContent = "Nearby search is unavailable right now. Showing all upcoming shows.";
+        status.textContent = "Nearby search is unavailable right now. Please try again.";
         return;
       }
       if (currentSearch !== searchNumber) return;
 
       const searchLocation = centroids.get(zip);
       if (!searchLocation) {
-        status.textContent = `ZIP code ${zip} is not in the local location data. Showing all upcoming shows.`;
+        status.textContent = `ZIP code ${zip} is not in the local location data.`;
         return;
       }
 
-      const locatedShows = mappedShows();
-      const matches = locatedShows.map((show) => ({
-        ...show,
-        distance: distanceInMiles(
-          searchLocation.latitude,
-          searchLocation.longitude,
-          show.latitude,
-          show.longitude,
-        ),
-      }));
-      const nearbyMatches = matches.filter((show) => show.distance <= 10);
-      const nearbyCards = new Set(nearbyMatches.map((show) => show.card));
-
-      updateVisibility(nearbyCards);
+      const nearbyMatches = locatedShows
+        .map((show) => ({
+          ...show,
+          distance: distanceInMiles(
+            searchLocation.latitude,
+            searchLocation.longitude,
+            show.latitude,
+            show.longitude,
+          ),
+        }))
+        .filter((show) => show.distance <= 10);
       const matchCount = showMatches(nearbyMatches);
-      clearButton.hidden = false;
 
-      const upcomingShows = new Set(eligibleCards.map((card) => card.dataset.showId));
-      const locatedShowIds = new Set(locatedShows.map(({ card }) => card.dataset.showId));
-      const unmappedCount = upcomingShows.size - locatedShowIds.size;
+      const unmappedCount = cards.length - locatedShows.length;
       const matchText = matchCount
         ? `${matchCount} upcoming ${matchCount === 1 ? "show is" : "shows are"} within 10 miles of ${zip}.`
         : `No mapped shows are within 10 miles of ${zip}.`;
       const unmappedText = unmappedCount
-        ? ` ${unmappedCount} upcoming ${unmappedCount === 1 ? "show has" : "shows have"} no mapped location.`
+        ? ` ${unmappedCount} upcoming ${unmappedCount === 1 ? "dated show has" : "dated shows have"} no verified map location.`
         : "";
       status.textContent = `${matchText}${unmappedText}`;
     });
@@ -170,8 +147,8 @@ if (nearbySection && showList && results) {
     clearButton.addEventListener("click", () => {
       searchNumber += 1;
       form.reset();
-      showAll();
-      status.textContent = "Showing all upcoming shows.";
+      clearResults();
+      status.textContent = "";
       input.focus();
     });
 

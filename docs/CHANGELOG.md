@@ -18,6 +18,15 @@
 
 ### Fixes and Maintenance
 
+- Reduce spacing above page content and add Font Awesome icons alongside the compact Explore
+  shows links.
+- Start the ZIP finder with an empty search and show matches in the same cards used on Visit.
+- Tighten upcoming show cards with full-width linked addresses, larger region labels, and a red
+  iCalendar icon with a tooltip. Shorten the Morton Arboretum admission note.
+- Match compact venue maps to the library map's county frame. Enlarge the pins, add outer county
+  labels, and move the Chicago label toward the lake.
+- Show calendars directly on show pages and display destination names and months in both
+  show navigation rows.
 - Split the maintenance guide, library directory, and show archive styles into smaller files.
 - Validate published Matchstick instruction images and regenerate press listings from the catalog.
 - Clear codebase checks by writing PDF tool messages to the CLI streams, using an explicit archive

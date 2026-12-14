@@ -496,74 +496,6 @@ def venue_address(venue: dict, location: dict | None) -> str | None:
 	return address
 
 
-def _show_coordinates(venue_id: str, locations: dict[str, dict]) -> str:
-	"""Attach verified venue coordinates when a distance can be calculated."""
-	location = locations.get(venue_id)
-	if location is None:
-		return ""
-	latitude, longitude = location["coordinates"]
-	return f' data-show-lat="{latitude}" data-show-lon="{longitude}"'
-
-
-def _upcoming_html(shows: list[Show], *, show_prefix: str = "") -> str:
-	"""List the shows and their remaining dates in chronological month groups."""
-	today = _today()
-	months: dict[date, list[Show]] = {}
-	for show in shows:
-		for month in _show_months(show, today):
-			months.setdefault(month, []).append(show)
-	if not months:
-		return "<p>Check back for our next show.</p>"
-	locations = venue_locations()
-	groups = []
-	for month, entries in sorted(months.items()):
-		first_day = max(today, month)
-		entries.sort(key=lambda show: _next_date(show, first_day))
-		heading_id = f"visit-month-{month:%Y-%m}"
-		cards = "".join(_show_card(show, locations, show_prefix=show_prefix) for show in entries)
-		dated_shows = [show for show in entries if show.has_exact_dates]
-		calendar = _month_calendar_html(month, dated_shows, heading_id, first_day)
-		groups.append(
-			'<section class="visit-month">'
-			f'<h3 id="{heading_id}">{month:%B %Y}</h3>'
-			f'<div class="visit-month__events">{cards}</div>{calendar}</section>'
-		)
-	html = (
-		'<section class="show-list" aria-labelledby="upcoming-shows-title">'
-		'<h2 id="upcoming-shows-title">Upcoming shows</h2>'
-		+ (
-			'<p class="show-list__key">Circled dates are show days.</p>'
-			if any(show.has_exact_dates for entries in months.values() for show in entries) else ""
-		)
-		+ f'{"".join(groups)}</section>'
-	)
-	return html
-
-
-def _show_card(show: Show, locations: dict[str, dict], *, show_prefix: str = "") -> str:
-	"""Render one listing with its date precision and visitor access."""
-	date_value = show.start.isoformat() if show.has_exact_dates else show.data["month"]
-	date_note = "" if show.has_exact_dates else " &middot; Dates to be announced"
-	venue = _venue_line(show, include_name=show.name != show.venue.get("name", show.name))
-	location = f'<br><span class="show-card__location">{escape(venue)}</span>' if venue else ""
-	hours = f"<p>{escape(str(show.data['hours']))}</p>" if show.data.get("hours") else ""
-	note_html = ""
-	zip_attrs = ""
-	if not is_public(show):
-		note = show.data.get("visitor_access_note", "Open to members of the host venue only.")
-		note_html = f'<p class="show-card__access"><strong>{escape(str(note))}</strong></p>'
-	if show.has_exact_dates:
-		zip_attrs = f' data-zip-eligible{_show_coordinates(show.venue_id, locations)}'
-	html = (
-		f'<article class="show-card" data-show-id="{escape(show.id)}"{zip_attrs}>'
-		f"<h4>{_link(show, show_prefix)}</h4>"
-		f'<p><time class="show-card__when" datetime="{date_value}">'
-		f'{escape(_label(show))}</time>{date_note}{location}</p>'
-		f"{note_html}{hours}</article>"
-	)
-	return html
-
-
 def _archive_html(shows: list[Show]) -> str:
 	"""Render the complete past-show table with a keyboard-scrollable container."""
 	headings = (
@@ -662,7 +594,7 @@ def _show_link_data(show: Show) -> dict[str, str]:
 
 
 def _navigation_location(show: Show) -> str:
-	"""Name a venue compactly in a chronological navigation tooltip."""
+	"""Name a venue compactly in chronological navigation."""
 	if show.venue.get("type") == "library" and show.venue.get("city"):
 		return str(show.venue["city"])
 	if show.venue.get("name"):
@@ -673,11 +605,20 @@ def _navigation_location(show: Show) -> str:
 def _sequence_link(show: Show, *, direction: str, at_venue: str | None = None) -> dict[str, str]:
 	"""Build one navigation target and its descriptive accessible label."""
 	month = show.start.strftime("%B %Y")
+	destination = show.archive_name if show.event_type in ("Convention", "Community Event") else _navigation_location(show)
 	if at_venue:
 		label = f"{direction} at {at_venue}: {month}"
 	else:
-		label = f"{direction} show: {_navigation_location(show)}, {month}"
-	return {"url": f"shows/{show.id}/", "label": label}
+		label = f"{direction} show: {destination}, {month}"
+	return {
+		"url": f"shows/{show.id}/",
+		"label": label,
+		"destination": destination,
+		"date": month,
+		"short_date": show.start.strftime("%b %Y"),
+		"brief_date": show.start.strftime("%b '%y"),
+		"month": show.start.strftime("%Y-%m"),
+	}
 
 
 def _adjacent_shows(show: Show, candidates: list[Show]) -> tuple[Show | None, Show | None]:
@@ -778,14 +719,12 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 				page.meta.setdefault("title", title)
 			break
 		return markdown
-	if page.file.src_uri not in ("index.md", "shows/nearby.md", "shows/past-shows.md"):
+	if page.file.src_uri not in ("index.md", "shows/past-shows.md"):
 		return markdown
 	shows = catalog()
 	if page.file.src_uri == "index.md":
 		markdown = markdown.replace("<!-- next-show -->", _next_show_html(shows))
 		return markdown.replace("<!-- past-show-spotlight -->", _past_show_spotlight_html(shows, _today()))
-	if page.file.src_uri == "shows/nearby.md":
-		return markdown.replace("<!-- upcoming-shows -->", _upcoming_html(shows, show_prefix="../"))
 	return markdown.replace("<!-- show-archive -->", _archive_html(shows))
 
 

@@ -9,10 +9,10 @@ breadcrumb_parent: shows/index.md
 
 **March 6 - 7, 2027**
 
-4100 Illinois Route 53, Lisle, IL, 60532
+4100 Illinois Route 53, Lisle, IL 60532
 
 **Admission**<br>
-The show is open to Morton Arboretum members only. Buy a timed ticket online in advance from the Arboretum.
+Members only. Book a timed ticket online.
 
 **Visitor hours**<br>
 Saturday, 8 a.m.-6 p.m. and Sunday, 8 a.m.-4 p.m.

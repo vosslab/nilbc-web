@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import pytest
 from shapely import Point
 
-from site_hooks import library_map, shows, upcoming_cards
+from site_hooks import library_map, show_record, shows, upcoming_cards
 
 
 def make_show(
@@ -21,6 +21,18 @@ def make_show(
 ) -> shows.Show:
 	"""Build a show with one normalized public date range by default."""
 	return shows.Show(show_id, name, venue_id, venue, date_ranges or ((start, end),), data)
+
+
+def test_show_schedule_displays_its_calendar_without_a_disclosure() -> None:
+	calendar = '<div class="show-date-calendars"><section class="show-calendar">May 2027</section></div>'
+	export = SimpleNamespace(asset_path="assets/calendars/show.ics", google_links=())
+
+	html = show_record._schedule_html(calendar, export)
+
+	assert '<div class="show-record__calendar">' in html
+	assert calendar in html
+	assert "<details" not in html
+	assert "<summary" not in html
 
 
 def test_standalone_event_page_stays_out_of_show_listings(monkeypatch: object, tmp_path: Path) -> None:
@@ -59,7 +71,8 @@ def test_show_venue_uses_midwest_map_when_the_local_map_cannot_show_a_pin() -> N
 		date(2026, 5, 1), date(2026, 5, 2), {},
 	)
 	locations = {"venue": {"address": "1 Arena Way, Council Bluffs, IA", "coordinates": [41.24, -95.89]}}
-	card = library_map._show_venue_html(show, locations, {})
+	bounds = library_map._library_map_bounds(library_map._load_counties())
+	card = library_map._show_venue_html(show, locations, {}, bounds)
 	assert 'href="../../assets/maps/midwest.svg"' in card
 	assert re.search(r'<svg\b[^>]*role="img"[^>]*aria-label="[^"]*Council Bluffs[^"]*"', card)
 
@@ -74,7 +87,8 @@ def test_library_map_draws_roads_without_shield_positions(monkeypatch: pytest.Mo
 		},
 	}
 
-	svg = library_map._context_svg(context, library_map._projection())
+	bounds = library_map._library_map_bounds(library_map._load_counties())
+	svg = library_map._context_svg(context, library_map._projection(bounds))
 
 	assert svg.count("<title>I-290</title>") == 1
 	assert svg.count("<title>I-94</title>") == 2
@@ -183,28 +197,6 @@ def test_past_show_spotlight_keeps_browse_links_when_no_show_qualifies(monkeypat
 	assert 'href="shows/closing/"' in shows._past_show_spotlight_html(entries, date(2026, 12, 7))
 
 
-def test_nearby_listing_groups_shows_in_date_order_and_marks_each_day(monkeypatch: object) -> None:
-	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 1))
-	entries = [
-		make_show("third", "Third", "venue", {"name": "Venue"}, date(2027, 2, 13), date(2027, 2, 14), {}),
-		make_show(
-			"second", "Second", "venue", {"name": "Venue"}, date(2026, 12, 20), date(2026, 12, 21), {},
-		),
-		make_show(
-			"first", "First", "venue", {"name": "Venue"}, date(2026, 12, 2), date(2026, 12, 2), {},
-		),
-	]
-
-	html = shows._upcoming_html(entries)
-
-	assert re.findall(r'<h3[^>]*>([^<]+)</h3>', html) == ["December 2026", "February 2027"]
-	assert re.findall(r'<h4><a[^>]*>([^<]+)</a></h4>', html) == ["First", "Second", "Third"]
-	assert html.count("show-calendar__day--show") == 5
-	assert html.count('class="show-list__key"') == 1
-	assert "<span>Su</span><span>Mo</span>" in html
-	assert "<span>Sun</span>" not in html
-
-
 def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> None:
 	"""The Visit page is an event directory, rather than a calendar-month grouping."""
 	entries = [
@@ -221,12 +213,12 @@ def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> No
 	]
 	visited: list[str] = []
 
-	def venue(show: shows.Show) -> tuple[str, str]:
+	def venue(show: shows.Show) -> upcoming_cards.UpcomingVenue:
 		visited.append(show.id)
-		return (
-			f' data-region="{show.venue["region"]}" style="--show-region: var(--region-color)"',
-			'<aside class="show-venue"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=1+Main+St">'
-			"Directions to 1 Main St</a></aside>",
+		return upcoming_cards.UpcomingVenue(
+			attributes=f' data-region="{show.venue["region"]}" style="--show-region: var(--region-color)"',
+			details_html='<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=1+Main+St">1 Main St</a></p>',
+			map_html='<aside class="show-venue"></aside>',
 		)
 
 	html = upcoming_cards.render_upcoming_cards(entries, date(2027, 4, 30), venue, {})
@@ -243,24 +235,15 @@ def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> No
 	assert 'https://www.google.com/maps/dir/?api=1&amp;destination=1+Main+St' in html
 
 
-def test_nearby_listing_keeps_cross_month_show_through_its_last_day(monkeypatch: object) -> None:
+def test_show_months_keeps_cross_month_show_through_its_last_day(monkeypatch: object) -> None:
 	show = make_show(
 		"weekend", "Weekend", "venue", {}, date(2026, 12, 31), date(2027, 1, 2), {},
 	)
-	monkeypatch.setattr(shows, "_today", lambda: date(2026, 12, 30))
-	html = shows._upcoming_html([show])
-	assert html.count('href="weekend/"') == 2
-	assert html.count("show-calendar__day--show") == 3
-
-	monkeypatch.setattr(shows, "_today", lambda: date(2027, 1, 2))
-	html = shows._upcoming_html([show])
-	assert "December 2026" not in html
-	assert "January 2027" in html
-	assert html.count("show-calendar__day--show") == 1
-	assert 'show-calendar__day--show" datetime="2027-01-02"' in html
+	assert shows._show_months(show, date(2026, 12, 30)) == [date(2026, 12, 1), date(2027, 1, 1)]
+	assert shows._show_months(show, date(2027, 1, 2)) == [date(2027, 1, 1)]
 
 	monkeypatch.setattr(shows, "_today", lambda: date(2027, 1, 3))
-	assert 'href="weekend/"' not in shows._upcoming_html([show])
+	assert shows._show_months(show, date(2027, 1, 3)) == []
 	assert 'href="shows/past-shows/"' in shows._next_show_html([show])
 
 
@@ -272,7 +255,7 @@ def test_nearby_listing_marks_only_public_days_for_disjoint_show_weekends(monkey
 	)
 	monkeypatch.setattr(shows, "_today", lambda: date(2003, 8, 19))
 
-	calendar = shows._upcoming_html([show])
+	calendar = shows._month_calendar_html(date(2003, 8, 1), [show], "august-2003", date(2003, 8, 19))
 
 	assert "August 15-17 and 23-24, 2003" in shows._next_show_html([show])
 	assert calendar.count("show-calendar__day--show") == 2
@@ -360,10 +343,6 @@ def test_archive_counts_unique_layout_credits_including_exhibit_only_builders(
 
 def test_member_only_show_has_explicit_access_and_stays_out_of_next_public_show(monkeypatch: object) -> None:
 	monkeypatch.setattr(shows, "_today", lambda: date(2026, 11, 28))
-	monkeypatch.setattr(shows, "venue_locations", lambda: {
-		"garden": {"coordinates": [41.1, -88.1]},
-		"library": {"coordinates": [41.2, -88.2]},
-	})
 	member_only = make_show(
 		"member-display", "Member display", "garden",
 		{"name": "Garden", "city": "Lisle", "type": "garden"},
@@ -381,12 +360,10 @@ def test_member_only_show_has_explicit_access_and_stays_out_of_next_public_show(
 
 	assert not shows.is_public(member_only)
 	assert 'href="shows/public-show/"' in shows._next_show_html([member_only, public_show])
-	nearby_html = shows._upcoming_html([member_only, public_show])
-	assert nearby_html.count('class="visit-month"') == 1
-	assert nearby_html.count("show-calendar__day--show") == 4
-	assert 'class="show-card__access"><strong>Open only to host members with timed tickets.' in nearby_html
-	assert 'data-show-id="member-display" data-zip-eligible data-show-lat="41.1"' in nearby_html
-	assert 'data-show-id="public-show" data-zip-eligible data-show-lat="41.2"' in nearby_html
+	assert upcoming_cards._access_html(member_only) == (
+		'<p class="upcoming-show__access"><strong>Open only to host members with timed tickets.</strong></p>'
+	)
+	assert upcoming_cards._access_html(public_show) == ""
 
 
 def test_nearby_listing_keeps_unknown_month_only_dates_out_of_day_based_views(
@@ -400,15 +377,10 @@ def test_nearby_listing_keeps_unknown_month_only_dates_out_of_day_based_views(
 		{"month": "2028-11"},
 	)
 
-	html = shows._upcoming_html([show])
+	venue = lambda _: upcoming_cards.UpcomingVenue("", "", "")
+	html = upcoming_cards.render_upcoming_cards([show], date(2026, 11, 28), venue, {}, zip_locations={})
 
-	assert 'datetime="2028-11"' in html
-	assert "November 2028" in html
-	assert "Dates to be announced" in html
-	assert 'href="tinley-park/"' in html
-	assert "data-zip-eligible" not in html
-	assert "show-calendar__day--show" not in html
-	assert "show-list__key" not in html
+	assert html == '<template data-nearby-shows-cards></template>'
 	assert "Tinley Park" not in shows._next_show_html([show])
 	assert shows.show_calendar_html(show) == ""
 
@@ -461,15 +433,23 @@ def test_show_page_sets_chronological_and_venue_navigation(monkeypatch: object) 
 	assert middle_page.meta["show_sequence"] == {
 		"previous_at_venue": {
 			"url": "shows/2026-11-oldest/", "label": "Previous at Elmwood: November 2026",
+			"destination": "Elmwood", "date": "November 2026", "short_date": "Nov 2026", "month": "2026-11",
+			"brief_date": "Nov '26",
 		},
 		"previous": {
 			"url": "shows/2026-11-oldest/", "label": "Previous show: Elmwood, November 2026",
+			"destination": "Elmwood", "date": "November 2026", "short_date": "Nov 2026", "month": "2026-11",
+			"brief_date": "Nov '26",
 		},
 		"next": {
 			"url": "shows/2027-01-newest/", "label": "Next show: Elmwood, January 2027",
+			"destination": "Elmwood", "date": "January 2027", "short_date": "Jan 2027", "month": "2027-01",
+			"brief_date": "Jan '27",
 		},
 		"next_at_venue": {
 			"url": "shows/2027-01-newest/", "label": "Next at Elmwood: January 2027",
+			"destination": "Elmwood", "date": "January 2027", "short_date": "Jan 2027", "month": "2027-01",
+			"brief_date": "Jan '27",
 		},
 	}
 	assert "show_previous" not in middle_page.meta
@@ -508,19 +488,11 @@ def test_show_sequence_uses_venue_ids_and_includes_restricted_shows() -> None:
 		}, date(2027, 5, 15), date(2027, 5, 16), {},
 	)
 	sequence = shows._show_sequence(current, [later, current, private, older])
-	assert sequence == {
-		"previous_at_venue": {
-			"url": "shows/2022-09-elk/", "label": "Previous at Elk Grove Village: September 2022",
-		},
-		"previous": {
-			"url": "shows/2022-10-private/", "label": "Previous show: Cary, October 2022",
-		},
-		"next": {
-			"url": "shows/2027-05-elk/", "label": "Next show: Elk Grove Village, May 2027",
-		},
-		"next_at_venue": {
-			"url": "shows/2027-05-elk/", "label": "Next at Elk Grove Village: May 2027",
-		},
+	assert {step: target["url"] for step, target in sequence.items() if target is not None} == {
+		"previous_at_venue": "shows/2022-09-elk/",
+		"previous": "shows/2022-10-private/",
+		"next": "shows/2027-05-elk/",
+		"next_at_venue": "shows/2027-05-elk/",
 	}
 
 

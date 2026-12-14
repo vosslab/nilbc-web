@@ -29,7 +29,7 @@ def _schedule_html(calendar: str, export: CalendarExport | None) -> str:
 	"""Keep the visual calendar and import links together in the show details box."""
 	sections = []
 	if calendar:
-		sections.append(f'<details class="show-record__calendar"><summary>Show calendar</summary>\n{calendar}\n</details>')
+		sections.append(f'<div class="show-record__calendar">\n{calendar}\n</div>')
 	if export is not None:
 		asset = escape(export.asset_path)
 		links = [f'<a href="../../{asset}" download>Download calendar file (.ics)</a>']

@@ -6,10 +6,12 @@
     'next': 'm9 6 6 6-6 6',
     'next_at_venue': 'm5 6 6 6-6 6m8-12 6 6-6 6',
   } %}
+  {% set is_archive = step == 'archive' %}
   {% set label = target.label if target else unavailable %}
-  <div class="show-sequence__item">
+  <div class="show-sequence__item" data-show-tooltip>
     {% if target %}
-      <a class="show-sequence__control" data-show-step="{{ step }}" aria-label="{{ label | e }}"
+      <a class="show-sequence__control{% if is_archive %} show-sequence__control--archive{% endif %}"
+        data-show-step="{{ step }}" aria-label="{{ label | e }}"
         href="{{ target.url | url }}"{% if relation %} rel="{{ relation }}"{% endif %}>
     {% else %}
       <button class="show-sequence__control" data-show-step="{{ step }}" aria-label="{{ label | e }}"
@@ -19,6 +21,16 @@
         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
         <path d="{{ paths[step] }}"/>
       </svg>
+      {% if target and not is_archive %}
+        <span class="show-sequence__destination">
+          <strong class="show-sequence__name">{{ target.destination | e }}</strong>
+          <time class="show-sequence__date" datetime="{{ target.month | e }}">
+            <span class="show-sequence__full-date">{{ target.date | e }}</span>
+            <span class="show-sequence__short-date">{{ target.short_date | e }}</span>
+            <span class="show-sequence__brief-date">{{ target.brief_date | e }}</span>
+          </time>
+        </span>
+      {% endif %}
     {% if target %}</a>{% else %}</button>{% endif %}
     <span class="show-sequence__tooltip" aria-hidden="true">{{ label | e }}</span>
   </div>

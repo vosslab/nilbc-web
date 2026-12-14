@@ -4,6 +4,8 @@ title: Visit
 
 # Visit
 
+<div class="page-intro" markdown="1">
+
 Choose a show below.
 
 <aside class="matchstick-note" markdown="1">
@@ -23,5 +25,7 @@ winter scene, start with [Holiday builds](../builds/holiday.md). For a host town
 [library show map](library-map.md).
 
 [Find a show near you by ZIP code](nearby.md){ .md-button .md-button--primary }
+
+</div>
 
 <!-- upcoming-show-cards -->

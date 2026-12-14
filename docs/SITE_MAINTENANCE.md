@@ -130,10 +130,9 @@ published the days.
 
 Every entry in `data/shows.yml` is approved for publication and the catalog has no status field.
 Use `month: '2028-11'` when the days are unknown, or exact dates when the host has published them.
-The public schedule uses one chronology grouped by month, with compact calendars for exact dates
-and a members-only badge where applicable. Home features exact-date public shows; the ZIP finder
-includes nearby shows with exact dates and shows membership requirements on each result. A month-only
-entry has no calendar. The homepage treats a show as current through its final day in
+Visit shows one card per event. The ZIP finder starts with an empty search and displays the same
+cards for nearby shows with exact dates, including membership requirements when applicable.
+Home features exact-date public shows and treats a show as current through its final day in
 America/Chicago. For members-only events, set
 `visitor_access: members_only` and use `visitor_access_note` for eligibility and ticket details.
 

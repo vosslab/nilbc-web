@@ -4,6 +4,8 @@ title: Past shows
 
 # Past shows
 
+<div class="page-intro" markdown="1">
+
 Find a past library show by town on the [library show map](library-map.md), or compare branch
 dates and directions in the [library show directory](library-directory.md).
 Open a show page to follow its earlier and later appearances, venue history, and related builds.
@@ -29,5 +31,7 @@ tiny dog driving a truck.
 
 Scroll the table sideways to see more columns.
 { .show-archive__scroll-hint }
+
+</div>
 
 <!-- show-archive -->

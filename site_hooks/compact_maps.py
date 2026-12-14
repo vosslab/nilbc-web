@@ -46,6 +46,7 @@ def venue_map_svg(
 	*,
 	width: int,
 	height: int,
+	view_box: str,
 	projection: dict[str, float],
 	ring_path: Callable[[list[list[float]], dict[str, float]], str],
 	line_path: Callable[[list[list[float]], dict[str, float]], str],
@@ -87,11 +88,14 @@ def venue_map_svg(
 		".venue-map__road-case{stroke:var(--road-case);stroke-width:6.4}"
 		".venue-map__state-road{stroke:var(--state-road);stroke-width:2.8}"
 		".venue-map__label{fill:var(--label);font:650 24px 'Atkinson Hyperlegible Next',sans-serif;"
-		"letter-spacing:.02em}.venue-map__lake-label{fill:var(--label);font:italic 19px "
+		"letter-spacing:.02em;paint-order:stroke;stroke:var(--region-base);stroke-width:2;stroke-linejoin:round}"
+		".venue-map__lake-label{fill:var(--label);font:italic 19px "
 		"'Atkinson Hyperlegible Next',sans-serif;letter-spacing:.06em}"
+		".venue-map__county-label{fill:var(--label);font:600 13px 'Atkinson Hyperlegible Next',sans-serif;"
+		"letter-spacing:.03em;opacity:.72}"
 	)
 	return (
-		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}"><style>{style}</style>'
+		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{view_box}"><style>{style}</style>'
 		'<defs><linearGradient id="venue-map-lake" x1="4%" y1="82%" x2="78%" y2="22%">'
 		'<stop stop-color="var(--water-shore)" offset="0%"/><stop stop-color="var(--water-middle)" offset="52%"/>'
 		'<stop stop-color="var(--water-deep)" offset="100%"/></linearGradient>'

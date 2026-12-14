@@ -5,12 +5,6 @@ description: Find upcoming Northern Illinois Brick Club shows within 10 miles of
 
 # Find a show near you by ZIP code { #nearby-shows-title }
 
-<p id="nearby-shows-help">
-  Enter a five-digit U.S. ZIP code to find upcoming dated shows with a mapped venue within 10
-  miles. Distances are straight-line estimates from a point in the ZIP area. Your ZIP stays in
-  your browser. Results include any visitor or membership requirements.
-</p>
-
 <div>
 <search class="nearby-shows" data-nearby-shows hidden>
   <form
@@ -37,15 +31,19 @@ description: Find upcoming Northern Illinois Brick Club shows within 10 miles of
         required
         aria-describedby="nearby-shows-help"
       >
-      <button class="nearby-shows__submit" type="submit">Find nearby shows</button>
-      <button class="nearby-shows__clear" type="button" data-nearby-shows-clear hidden>
-        Show all upcoming shows
-      </button>
+      <button class="nearby-shows__submit" type="submit">Find shows</button>
     </div>
+    <p class="nearby-shows__help" id="nearby-shows-help">
+      Enter five digits to find shows within 10 miles in a straight line. Your ZIP stays in your browser.
+    </p>
     <p class="nearby-shows__status" data-nearby-shows-status role="status"></p>
+    <button class="nearby-shows__clear" type="button" data-nearby-shows-clear hidden>Clear search</button>
   </form>
-  <ol class="nearby-shows__results" data-nearby-shows-results aria-label="Nearby shows" hidden></ol>
 </search>
+<noscript><p><a href="../">Browse all upcoming shows</a></p></noscript>
+<section class="upcoming-shows" data-nearby-shows-results aria-labelledby="nearby-shows-results-title" hidden>
+  <h2 id="nearby-shows-results-title">Nearby shows</h2>
+  <div class="upcoming-shows__cards" data-nearby-shows-grid></div>
+</section>
+<!-- upcoming-show-cards -->
 </div>
-
-<!-- upcoming-shows -->

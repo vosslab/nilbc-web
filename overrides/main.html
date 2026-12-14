@@ -70,7 +70,8 @@
   {% if page and page.meta.show_sequence %}
     {{ show_sequence(page.meta.show_sequence, "top") }}
   {% endif %}
-  {% if page and (page.url.startswith(("builds/", "shows/", "standards/")) or page.url == "castle/") and page.meta.template != "brick_table.html" %}
+  {% if page and (page.url.startswith(("builds/", "shows/", "standards/")) or page.url == "castle/")
+    and page.url != "shows/nearby/" and page.meta.template != "brick_table.html" %}
     {% set ribbon_marker = "<!-- build-theme-ribbon -->" %}
     {% if ribbon_marker in content_html %}
       {% set intro, body = content_html.split(ribbon_marker, 1) %}
@@ -110,7 +111,7 @@
   {% if page and page.file.src_uri == "shows/nearby.md" %}
     <script src="{{ 'assets/nearby_shows.js' | url }}" defer></script>
   {% endif %}
-  {% if page and page.meta.show_sequence %}
+  {% if page and (page.meta.show_sequence or page.file.src_uri in ["shows/index.md", "shows/nearby.md"]) %}
     <script src="{{ 'assets/show_sequence.js' | url }}" defer></script>
   {% endif %}
   {% if page and "show-video" in page.content %}

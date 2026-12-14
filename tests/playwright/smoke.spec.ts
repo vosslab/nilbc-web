@@ -121,6 +121,7 @@ test("the home spotlight connects visitors to a past show and its photo without 
 });
 
 test("visitors can find a show, its history, and booking details", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto("/");
   await page.keyboard.press("Tab");
   await expect(page.getByRole("link", { name: "Skip to content" })).toBeFocused();
@@ -150,6 +151,22 @@ test("visitors can find a show, its history, and booking details", async ({ page
     "Visit",
   ]);
   const showRibbon = page.getByRole("navigation", { name: "Explore shows" });
+  const ribbonItems = showRibbon.locator(".section-ribbon__item");
+  await expect(ribbonItems).toHaveText([
+    "Upcoming shows",
+    "Find by ZIP code",
+    "Visitor guide",
+    "Past shows",
+    "Show gallery",
+    "Library map",
+    "Library directory",
+  ]);
+  await expect(ribbonItems.locator('[aria-hidden="true"] svg')).toHaveCount(7);
+  await page.evaluate(() => document.fonts.ready);
+  const itemTops = await ribbonItems.evaluateAll((items) =>
+    items.map((item) => item.getBoundingClientRect().top),
+  );
+  expect(Math.max(...itemTops) - Math.min(...itemTops)).toBeLessThan(1);
   for (const name of [/^past shows$/i, /^library map$/i, /^show gallery$/i]) {
     await expect(showRibbon.getByRole("link", { name, exact: true })).toBeVisible();
   }

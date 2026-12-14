@@ -1,17 +1,17 @@
 .upcoming-shows {
-  margin-block: 1.35rem 0;
+  margin-block: .65rem 0;
 }
 
 .upcoming-shows__cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
-  grid-auto-rows: minmax(18.5rem, 1fr);
-  gap: 1.15rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 23.5rem), 1fr));
+  grid-auto-rows: 1fr;
+  gap: .9rem;
   align-items: stretch;
 }
 
 .md-typeset .upcoming-shows > h2 {
-  margin: 0 0 .7rem;
+  margin: 0 0 .45rem;
   color: var(--nilbc-ink);
   font-weight: 800;
 }
@@ -20,13 +20,13 @@
   --upcoming-region: var(--region-light, var(--nilbc-rule));
   --upcoming-paper: color-mix(in srgb, var(--upcoming-region) 36%, var(--nilbc-paper));
   --upcoming-edge: color-mix(in srgb, var(--upcoming-region) 58%, var(--nilbc-ink));
-  --upcoming-visual-height: 8.75rem;
+  --upcoming-visual-height: 8.65rem;
   display: grid;
   grid-template-rows: 1fr auto;
-  gap: .85rem;
+  gap: .6rem;
   container-type: inline-size;
   min-inline-size: 0;
-  padding: .85rem;
+  padding: .7rem;
   border: 1px solid var(--nilbc-rule);
   border-block-start: .3rem solid var(--upcoming-edge);
   border-radius: .2rem .2rem .65rem .65rem;
@@ -42,11 +42,14 @@
   box-shadow: 0 .15rem .4rem rgb(0 0 0 / .24);
 }
 
-.upcoming-show__heading { position: relative; }
+.upcoming-show__heading {
+  position: relative;
+  line-height: 1.35;
+}
 
 .md-typeset .upcoming-show__heading h3 {
   margin: 0;
-  padding-inline-end: 40px;
+  padding-inline-end: 42px;
   color: var(--nilbc-ink);
   font-size: 1.24rem;
   font-weight: 800;
@@ -66,20 +69,25 @@
   text-decoration-color: currentColor;
 }
 
-.md-typeset .upcoming-show__calendar-download {
+.upcoming-show__calendar-action {
   position: absolute;
   inset-block-start: 0;
   inset-inline-end: 0;
+}
+
+.md-typeset .upcoming-show__calendar-download {
   display: grid;
   place-items: center;
-  inline-size: 32px;
-  block-size: 32px;
+  inline-size: 36px;
+  block-size: 36px;
   padding: 0;
   border: 1px solid var(--nilbc-rule);
   border-radius: var(--nilbc-radius);
   background: var(--nilbc-paper);
   color: var(--nilbc-blue-deep);
 }
+
+.upcoming-show__calendar-download img { display: block; }
 
 .md-typeset a.upcoming-show__calendar-download:is(:hover, :focus-visible) {
   border-color: currentColor;
@@ -91,31 +99,76 @@
   opacity: .56;
 }
 
-.md-typeset .upcoming-show__region {
-  margin: .2rem 0 0;
-  color: var(--nilbc-ink);
+.upcoming-show__calendar-tooltip {
+  display: none;
+  position: absolute;
+  z-index: 3;
+  inset-block-start: 100%;
+  inset-inline-end: 0;
+  inline-size: max-content;
+  max-inline-size: min(11rem, 78cqi);
+  padding: .3rem .5rem;
+  border: 1px solid transparent;
+  border-radius: var(--nilbc-radius);
+  background: var(--nilbc-ink);
+  color: var(--nilbc-paper);
   font-size: .73rem;
-  font-weight: 750;
+  text-align: center;
+}
+
+.upcoming-show__calendar-action:not([data-tooltip-dismissed]) > :focus-visible + .upcoming-show__calendar-tooltip {
+  display: block;
+}
+
+@media (hover: hover) {
+  .upcoming-show__calendar-action:hover:not([data-tooltip-dismissed]) > .upcoming-show__calendar-tooltip {
+    display: block;
+  }
+}
+
+@media (forced-colors: active) {
+  .upcoming-show__calendar-tooltip { border-color: CanvasText; }
+}
+
+.upcoming-show__when {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .12rem .65rem;
+  margin-block-start: .32rem;
+}
+
+.md-typeset .upcoming-show__region {
+  margin: 0;
+  color: var(--nilbc-ink);
+  font-size: .93rem;
+  font-weight: 800;
 }
 
 .md-typeset .upcoming-show__dates {
-  margin: .4rem 0 .15rem;
-  font-size: 1rem;
+  margin: 0;
+  font-size: .95rem;
   font-weight: 750;
 }
 
-.md-typeset :is(.upcoming-show__hours, .upcoming-show__access) {
-  margin: .2rem 0 0;
+.md-typeset .upcoming-show__heading :is(.upcoming-show__hours, .upcoming-show__access, .show-venue__address) {
+  margin: .12rem 0 0;
+}
+
+.md-typeset .upcoming-show__map-note {
+  margin: .12rem 0 0;
+  color: var(--nilbc-muted);
+  font-size: .72rem;
 }
 
 .upcoming-show__visuals {
   display: grid;
-  gap: .65rem;
+  gap: .52rem;
   align-items: start;
   min-inline-size: 0;
 }
 
-@container (min-width: 14.5rem) {
+@container (min-width: 12rem) {
   .upcoming-show__visuals {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -132,7 +185,7 @@
 
 .upcoming-show__calendar {
   min-inline-size: 0;
-  padding: .45rem;
+  padding: .36rem .45rem;
 }
 
 .upcoming-show .show-calendar {
@@ -142,7 +195,7 @@
 }
 
 .upcoming-show__calendar-month {
-  margin-block-end: .3rem;
+  margin-block-end: .18rem;
   font-size: .82rem;
   font-weight: 750;
   line-height: 1.2;
@@ -157,9 +210,18 @@
 }
 
 .upcoming-show :is(.show-calendar__day, .show-calendar__blank) {
-  inline-size: min(100%, .94rem);
-  min-block-size: .94rem;
+  inline-size: min(100%, .89rem);
+  min-block-size: .89rem;
   font-size: .69rem;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+@container (max-width: 14.5rem) {
+  .upcoming-show__calendar { padding-inline: .24rem; }
+  .upcoming-show .show-calendar__weekdays { font-size: .56rem; }
+  .upcoming-show .show-calendar__days { column-gap: .025rem; }
+  .upcoming-show :is(.show-calendar__day, .show-calendar__blank) { font-size: .65rem; }
 }
 
 .md-typeset .upcoming-show .show-venue--upcoming {
@@ -183,13 +245,10 @@
   text-align: center;
 }
 
-.md-typeset .upcoming-show .show-venue--upcoming .show-venue__address {
-  min-block-size: 3.4rem;
-  margin: .35rem 0 0;
-}
-
-.md-typeset .upcoming-show .show-venue__address a {
+.md-typeset .upcoming-show__heading .show-venue__address a {
   color: var(--nilbc-blue-deep);
+  text-decoration: underline;
+  text-underline-offset: .12em;
 }
 
 .upcoming-show a:focus-visible {

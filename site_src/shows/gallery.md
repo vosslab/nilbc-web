@@ -5,6 +5,8 @@ description: Photos and albums from Northern Illinois Brick Club shows.
 
 # Show gallery
 
+<div class="page-intro" markdown="1">
+
 Choose a photo to open that show's page.
 
 Follow a favorite model into [the worlds we build](../builds/index.md). A tower can lead to the
@@ -13,6 +15,8 @@ Follow a favorite model into [the worlds we build](../builds/index.md). A tower 
 The [full Past shows archive](past-shows.md) is another way to continue the search.
 To choose an earlier library stop by location, use the [library show map](library-map.md) or
 the [library show directory](library-directory.md).
+
+</div>
 
 <!-- BEGIN GENERATED: show-gallery -->
 
