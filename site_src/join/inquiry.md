@@ -10,7 +10,7 @@ description: Prepare an email to the club about membership and what you build.
 Use this form to prepare a message, then send it from your email app.
 
 <form class="membership-inquiry" action="mailto:niltc.contact@gmail.com?subject=Membership%20inquiry" method="post" enctype="text/plain" aria-labelledby="membership-inquiry-heading">
-  <h2 id="membership-inquiry-heading">Tell us about your building</h2>
+  <h2 id="membership-inquiry-heading">Tell us about your experience with building</h2>
   <p>Required fields are marked <span aria-hidden="true">*</span>.</p>
   <p><label for="membership-name">Name <span aria-hidden="true">*</span></label><input id="membership-name" name="name" autocomplete="name" required></p>
   <p><label for="membership-email">Email <span aria-hidden="true">*</span></label><input id="membership-email" name="email" type="email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" required></p>

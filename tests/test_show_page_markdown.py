@@ -31,12 +31,12 @@ def test_show_directories_match_the_catalog() -> None:
 	assert pages == {show.id for show in CATALOG}, "Keep one individual page per catalog entry"
 
 
-@pytest.mark.parametrize(("old_hours", "catalog_hours"), [
-	(None, "9 a.m. to noon"), ("Noon to 4 p.m.", "9 a.m. to noon"),
-	("Noon to 4 p.m.", None), (None, None),
+@pytest.mark.parametrize(("old_text", "visitor_text"), [
+	(None, "Sat: Morning and afternoon"), ("Sun: Afternoon", "Sat: Morning and afternoon"),
+	("Sun: Afternoon", None), (None, None),
 ])
-def test_sync_visitor_hours_preserves_unrelated_show_content(
-	old_hours: str | None, catalog_hours: str | None,
+def test_sync_visitor_periods_preserves_unrelated_show_content(
+	old_text: str | None, visitor_text: str | None,
 ) -> None:
 	root = pathlib.Path(file_utils.get_repo_root())
 	generator = runpy.run_path(str(root / "devel" / "generate_content.py"))
@@ -47,11 +47,11 @@ def test_sync_visitor_hours_preserves_unrelated_show_content(
 		'## Story\n\nPhotos and visitor information from the host.\n'
 	)
 	label = "\n\n**Visitor hours**<br>\n"
-	before = page.format(hours=label + old_hours if old_hours else "")
-	expected = page.format(hours=label + catalog_hours if catalog_hours else "")
-	after = sync(before, catalog_hours)
+	before = page.format(hours=label + old_text if old_text else "")
+	expected = page.format(hours=label + visitor_text if visitor_text else "")
+	after = sync(before, visitor_text)
 	assert after == expected
-	assert sync(after, catalog_hours) == after
+	assert sync(after, visitor_text) == after
 
 
 def test_shared_photo_credit_preserves_uploader_without_claiming_photography() -> None:
@@ -152,12 +152,13 @@ def test_individual_show_markdown(show: shows.Show) -> None:
 
 	date = shows._label(show)
 	assert f" {words(date)} " in re.sub(r"\b(to|through) ", "", intro_text), f"Check the public dates: {date}"
-	intro_facts = (
-		show.venue["name"], show.venue.get("city"), show.venue.get("address"), show.data.get("hours"),
-	)
+	visitor_text = show.visitor_periods_text(short_days=True) or show.data.get("archived_hours")
+	intro_facts = (show.venue["name"], show.venue.get("city"), show.venue.get("address"), visitor_text)
 	for fact in intro_facts:
 		if fact:
 			assert f" {words(fact)} " in intro_text, f"Include the catalog detail in the summary: {fact}"
+	if source_hours := show.data.get("source_hours"):
+		assert f" {words(str(source_hours))} " not in intro_text, "Publish broad visitor periods"
 	if not shows.is_public(show):
 		assert re.search(r"\bmembers? only\b", intro_text), "Explain the host's members-only admission"
 

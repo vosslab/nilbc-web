@@ -9,7 +9,10 @@ SITE_URL = "https://vosslab.github.io/nilbc-web/"
 
 
 def make_show(
-	show_id: str, date_ranges: tuple[tuple[date, date], ...], data: dict | None = None,
+	show_id: str,
+	date_ranges: tuple[tuple[date, date], ...],
+	data: dict | None = None,
+	visitor_periods: tuple[tuple[date, tuple[str, ...]], ...] = (),
 ) -> Show:
 	"""Create a concrete show with compact catalog data for calendar exports."""
 	show = Show(
@@ -19,6 +22,7 @@ def make_show(
 		{"name": "Library, North; East", "type": "library"},
 		date_ranges,
 		data or {},
+		visitor_periods,
 	)
 	return show
 
@@ -27,7 +31,8 @@ def test_exact_calendar_export_uses_exclusive_all_day_end_and_escapes_text() -> 
 	show = make_show(
 		"2027-05-brick_days",
 		((date(2027, 5, 1), date(2027, 5, 2)),),
-		{"hours": "Saturday 9 a.m. to 5 p.m."},
+		{"source_hours": "Saturday 9 a.m. to 5 p.m."},
+		((date(2027, 5, 1), ("morning", "afternoon")), (date(2027, 5, 2), ("afternoon",))),
 	)
 	export = calendar_export(show, date(2027, 4, 1), SITE_URL, "1 Main St, North; East")
 
@@ -39,7 +44,9 @@ def test_exact_calendar_export_uses_exclusive_all_day_end_and_escapes_text() -> 
 	assert "SUMMARY:Brick Days\\, North\\; East" in content
 	assert "LOCATION:1 Main St\\, North\\; East" in content
 	unfolded = content.replace("\r\n ", "")
-	assert "DESCRIPTION:https://vosslab.github.io/nilbc-web/shows/2027-05-brick_days/\\nHours:" in unfolded
+	assert "DESCRIPTION:https://vosslab.github.io/nilbc-web/shows/2027-05-brick_days/\\nVisitor hours: " in unfolded
+	assert "Saturday: Morning and afternoon · Sunday: Afternoon" in unfolded
+	assert "9 a.m." not in unfolded
 	assert "UID:2027-05-brick_days-1@vosslab.github.io" in content
 
 
@@ -47,6 +54,10 @@ def test_disjoint_calendar_ranges_get_separate_events_and_google_dates() -> None
 	show = make_show(
 		"2027-05-split",
 		((date(2027, 5, 1), date(2027, 5, 2)), (date(2027, 5, 15), date(2027, 5, 16))),
+		visitor_periods=(
+			(date(2027, 5, 1), ("morning",)), (date(2027, 5, 2), ("afternoon",)),
+			(date(2027, 5, 15), ("morning", "afternoon")), (date(2027, 5, 16), ("afternoon",)),
+		),
 	)
 	export = calendar_export(show, date(2027, 4, 1), SITE_URL, None)
 
@@ -64,6 +75,14 @@ def test_disjoint_calendar_ranges_get_separate_events_and_google_dates() -> None
 	parameters = [parse_qs(urlsplit(url).query) for _, url in export.google_links]
 	assert [query["dates"] for query in parameters] == [["20270501/20270503"], ["20270515/20270517"]]
 	assert parameters[1]["location"] == ["Library, North; East"]
+	assert parameters[0]["details"] == [
+		"https://vosslab.github.io/nilbc-web/shows/2027-05-split/\n"
+		"Visitor hours: Saturday: Morning · Sunday: Afternoon",
+	]
+	assert parameters[1]["details"] == [
+		"https://vosslab.github.io/nilbc-web/shows/2027-05-split/\n"
+		"Visitor hours: Saturday: Morning and afternoon · Sunday: Afternoon",
+	]
 
 
 def test_ongoing_range_keeps_its_actual_start_date() -> None:

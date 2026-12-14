@@ -18,9 +18,13 @@ def make_show(
 	end: date,
 	data: dict,
 	date_ranges: tuple[tuple[date, date], ...] | None = None,
+	visitor_periods: tuple[tuple[date, tuple[str, ...]], ...] = (),
 ) -> shows.Show:
 	"""Build a show with one normalized public date range by default."""
-	return shows.Show(show_id, name, venue_id, venue, date_ranges or ((start, end),), data)
+	return shows.Show(
+		show_id, name, venue_id, venue, date_ranges or ((start, end),), data,
+		visitor_periods=visitor_periods,
+	)
 
 
 def test_show_schedule_displays_its_calendar_without_a_disclosure() -> None:
@@ -208,7 +212,11 @@ def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> No
 		make_show(
 			"2027-05-elk-grove", "Elk Grove Village Public Library", "elk-grove",
 			{"name": "Elk Grove Village Public Library", "region": "Northwest Suburbs"},
-			date(2027, 5, 15), date(2027, 5, 16), {"hours": "9:00 a.m. to 5:00 p.m."},
+			date(2027, 5, 15), date(2027, 5, 16), {"source_hours": "9:00 a.m. to 5:00 p.m."},
+			visitor_periods=(
+				(date(2027, 5, 15), ("morning", "afternoon")),
+				(date(2027, 5, 16), ("afternoon",)),
+			),
 		),
 	]
 	visited: list[str] = []
@@ -229,7 +237,8 @@ def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> No
 	]
 	assert "Sat&ndash;Sun, May 1&ndash;2</time>, 2027" in html
 	assert "Sat&ndash;Sun, May 15&ndash;16</time>, 2027" in html
-	assert "9am to 5pm" in html
+	assert "Sat: Morning and afternoon &middot; Sun: Afternoon" in html
+	assert "9:00 a.m. to 5:00 p.m." not in html
 	assert html.count('class="upcoming-show__calendar"') == 2
 	assert 'data-region="Northwest Suburbs"' in html
 	assert 'https://www.google.com/maps/dir/?api=1&amp;destination=1+Main+St' in html

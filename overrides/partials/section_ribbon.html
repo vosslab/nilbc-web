@@ -1,19 +1,13 @@
 {% if page.url.startswith("shows/") %}
   {% set title = "Explore shows" %}
-  {% set show_icons = {
-    "shows/": "calendar-days",
-    "shows/nearby/": "magnifying-glass-location",
-    "shows/visiting/": "circle-info",
-    "shows/past-shows/": "clock-rotate-left",
-    "shows/gallery/": "images",
-    "shows/library-map/": "map-location-dot",
-    "shows/library-directory/": "book-open"
-  } %}
   {% set items = [
-    ("shows/", "Upcoming shows"), ("shows/nearby/", "Find by ZIP code"),
-    ("shows/visiting/", "Visitor guide"),
-    ("shows/past-shows/", "Past shows"), ("shows/gallery/", "Show gallery"),
-    ("shows/library-map/", "Library map"), ("shows/library-directory/", "Library directory")
+    ("shows/", "Upcoming shows", "calendar-days"),
+    ("shows/nearby/", "Find by ZIP code", "magnifying-glass-location"),
+    ("shows/visiting/", "Visitor guide", "circle-info"),
+    ("shows/past-shows/", "Past shows", "clock-rotate-left"),
+    ("shows/gallery/", "Show gallery", "images"),
+    ("shows/library-map/", "Library map", "map-location-dot"),
+    ("shows/library-directory/", "Library directory", "book-open")
   ] %}
 {% elif page.url.startswith("standards/") or page.url == "castle/" %}
   {% set title = "Display standards" %}
@@ -44,22 +38,19 @@
 <nav class="section-ribbon{% if page.url.startswith('shows/') %} section-ribbon--shows{% endif %}" aria-label="{{ 'Explore build themes' if page.url.startswith('builds/') else title }}">
   <p class="section-ribbon__title">{{ title }}</p>
   <ul>
-    {% for route, label in items %}
+    {% for item in items %}
+      {% set route, label = item[:2] %}
+      {% set contents %}
+        {% if item[2] is defined %}
+          <span class="section-ribbon__icon" aria-hidden="true">{% include ".icons/fontawesome/solid/" ~ item[2] ~ ".svg" %}</span>
+        {% endif %}
+        {{ label | e }}
+      {% endset %}
       <li>
         {% if page.url == route %}
-          <span class="section-ribbon__item" aria-current="page">
-            {% if show_icons is defined %}
-              <span class="section-ribbon__icon" aria-hidden="true">{% include ".icons/fontawesome/solid/" ~ show_icons[route] ~ ".svg" %}</span>
-            {% endif %}
-            {{ label | e }}
-          </span>
+          <span class="section-ribbon__item" aria-current="page">{{ contents }}</span>
         {% else %}
-          <a class="section-ribbon__item" href="{{ route | url }}">
-            {% if show_icons is defined %}
-              <span class="section-ribbon__icon" aria-hidden="true">{% include ".icons/fontawesome/solid/" ~ show_icons[route] ~ ".svg" %}</span>
-            {% endif %}
-            {{ label | e }}
-          </a>
+          <a class="section-ribbon__item" href="{{ route | url }}">{{ contents }}</a>
         {% endif %}
       </li>
     {% endfor %}

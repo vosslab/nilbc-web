@@ -58,7 +58,7 @@ class CalendarExport:
 				f"DTEND;VALUE=DATE:{end_exclusive:%Y%m%d}",
 				f"SUMMARY:{_ical_text(self._show.name)}",
 				f"LOCATION:{_ical_text(self._location)}",
-				f"DESCRIPTION:{_ical_text(_description(self._show, self._site_url))}",
+				f"DESCRIPTION:{_ical_text(_description(self._show, self._site_url, calendar_range))}",
 				f"URL:{_show_url(self._site_url, self._show)}",
 				"TRANSP:TRANSPARENT",
 				"END:VEVENT",
@@ -113,12 +113,12 @@ def register_calendar_exports(
 	return exports
 
 
-def _description(show: Show, site_url: str) -> str:
+def _description(show: Show, site_url: str, calendar_range: CalendarRange) -> str:
 	"""Keep confirmed visitor information in a plain-text calendar description."""
 	parts = [_show_url(site_url, show)]
-	hours = show.data.get("hours")
-	if hours:
-		parts.append(f"Hours: {hours}")
+	visitor_periods = show.visitor_periods_text(within=(calendar_range.start, calendar_range.end))
+	if visitor_periods:
+		parts.append(f"Visitor hours: {visitor_periods}")
 	if not is_public(show):
 		note = show.data.get("visitor_access_note", "Open to members of the host venue only.")
 		parts.append(f"Access: {note}")
@@ -139,7 +139,7 @@ def _google_url(show: Show, site_url: str, location: str, calendar_range: Calend
 		"action": "TEMPLATE",
 		"text": show.name,
 		"dates": f"{calendar_range.start:%Y%m%d}/{end_exclusive:%Y%m%d}",
-		"details": _description(show, site_url),
+		"details": _description(show, site_url, calendar_range),
 		"location": location,
 	}
 	url = GOOGLE_CALENDAR_URL + "?" + urlencode(parameters)

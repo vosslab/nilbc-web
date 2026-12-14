@@ -58,17 +58,16 @@
 }
 
 .md-typeset .section-ribbon--shows .section-ribbon__item {
-  gap: .28rem;
+  gap: .22rem;
+  padding-inline: .18rem;
   font-size: .74rem;
-  overflow-wrap: normal;
-  white-space: nowrap;
 }
 
 .section-ribbon__icon {
   display: flex;
   flex: 0 0 auto;
-  inline-size: .85rem;
-  block-size: .85rem;
+  inline-size: .8rem;
+  block-size: .8rem;
 }
 
 .section-ribbon__icon svg {
@@ -102,26 +101,15 @@
 }
 
 @media (width >= 64rem) {
-  .section-ribbon {
+  .section-ribbon:not(.section-ribbon--shows) {
     flex-direction: row;
     align-items: safe center;
   }
 
-  .md-typeset .section-ribbon__title {
+  .md-typeset .section-ribbon:not(.section-ribbon--shows) .section-ribbon__title {
     border-block-end: 0;
     border-inline-end: 1px solid var(--ribbon-rule);
   }
-
-  .section-ribbon--shows {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .md-typeset .section-ribbon--shows .section-ribbon__title {
-    border-inline-end: 0;
-    border-block-end: 1px solid var(--ribbon-rule);
-  }
-
 }
 
 @media (width >= 70rem) {
@@ -137,7 +125,11 @@
 }
 
 @media (width < 64rem) {
-  .md-typeset .section-ribbon--shows ul > li:last-child { margin-inline: auto; }
+  .md-typeset .section-ribbon--shows ul { justify-content: center; gap: .12rem .15rem; }
+}
+
+@media (48rem <= width < 64rem) {
+  .md-typeset .section-ribbon--shows ul { flex-wrap: wrap balance; }
 }
 
 @media (forced-colors: active) {

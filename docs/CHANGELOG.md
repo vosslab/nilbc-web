@@ -18,6 +18,7 @@
 
 ### Fixes and Maintenance
 
+- Clarify the opening prompt on the membership inquiry form.
 - Reduce spacing above page content and add Font Awesome icons alongside the compact Explore
   shows links.
 - Start the ZIP finder with an empty search and show matches in the same cards used on Visit.

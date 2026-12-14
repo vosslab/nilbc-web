@@ -544,12 +544,19 @@ events:
   venue: schaumburg_public_library_central
   start_date: '2028-01-14'
   end_date: '2028-01-16'
-  hours: Friday 9 a.m. to 6 p.m., Saturday 9 a.m. to 4 p.m., and Sunday 10 a.m. to 3 p.m.
+  visitor_periods:
+    '2028-01-14': [morning, afternoon]
+    '2028-01-15': [morning, afternoon]
+    '2028-01-16': [morning, afternoon]
+  source_hours: Friday 9 a.m. to 6 p.m., Saturday 9 a.m. to 4 p.m., and Sunday 10 a.m. to 3 p.m.
 - id: 2027-12-arlington_heights
   venue: ahml
   start_date: '2027-12-04'
   end_date: '2027-12-05'
-  hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
+  visitor_periods:
+    '2027-12-04': [morning, afternoon]
+    '2027-12-05': [morning, afternoon]
+  source_hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
 - id: 2027-11-cary
   venue: cary_area_library
   start_date: '2027-11-06'
@@ -558,7 +565,10 @@ events:
   venue: poplar_creek_public_library
   start_date: '2027-10-02'
   end_date: '2027-10-03'
-  hours: Saturday during library hours (9 a.m. to 5 p.m.) and Sunday noon to 5 p.m.
+  visitor_periods:
+    '2027-10-02': [morning, afternoon]
+    '2027-10-03': [afternoon]
+  source_hours: Saturday during library hours (9 a.m. to 5 p.m.) and Sunday noon to 5 p.m.
   host_links:
     - label: Saturday event information from the host
       url: https://pclib.libcal.com/event/16378814
@@ -568,32 +578,47 @@ events:
   venue: joliet_public_library_black_road
   start_date: '2027-09-11'
   end_date: '2027-09-12'
-  hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
+  visitor_periods:
+    '2027-09-11': [morning, afternoon]
+    '2027-09-12': [afternoon]
+  source_hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
 - id: 2027-06-brickworld
   name: Brickworld - Chicago
   archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2027-06-19'
   end_date: '2027-06-20'
-  hours: Saturday 9 a.m. to 4 p.m. and Sunday 10 a.m. to 3 p.m.
+  visitor_periods:
+    '2027-06-19': [morning, afternoon]
+    '2027-06-20': [morning, afternoon]
+  source_hours: Saturday 9 a.m. to 4 p.m. and Sunday 10 a.m. to 3 p.m.
   host_url: https://www.brickworld.com/convention-schedule
 - id: 2027-05-elk_grove_village
   venue: elk_grove_village_public_library
   start_date: '2027-05-15'
   end_date: '2027-05-16'
-  hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
+  visitor_periods:
+    '2027-05-15': [morning, afternoon]
+    '2027-05-16': [afternoon]
+  source_hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
 - id: 2027-05-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
   start_date: '2027-05-01'
   end_date: '2027-05-02'
-  hours: Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
+  visitor_periods:
+    '2027-05-01': [morning, afternoon]
+    '2027-05-02': [morning, afternoon]
+  source_hours: Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
   host_url: https://www.brickdays.com/brick-days-omaha
 - id: 2027-04-huntley
   venue: huntley_area_public_library
   start_date: '2027-04-03'
   end_date: '2027-04-04'
-  hours: Saturday 9 a.m. to 4:30 p.m. and Sunday noon to 4:30 p.m.
+  visitor_periods:
+    '2027-04-03': [morning, afternoon]
+    '2027-04-04': [afternoon]
+  source_hours: Saturday 9 a.m. to 4:30 p.m. and Sunday noon to 4:30 p.m.
 - id: 2027-03-morton_arboretum
   venue: morton_arboretum
   start_date: '2027-03-06'
@@ -601,18 +626,27 @@ events:
   visitor_access: members_only
   visitor_access_note: Members only. Book a timed ticket online.
   host_url: https://mortonarb.org/explore/activities/events/lego-trains/
-  hours: Saturday, 8 a.m.-6 p.m. and Sunday, 8 a.m.-4 p.m.
+  visitor_periods:
+    '2027-03-06': [morning, afternoon]
+    '2027-03-07': [morning, afternoon]
+  source_hours: Saturday, 8 a.m.-6 p.m. and Sunday, 8 a.m.-4 p.m.
 - id: 2027-02-bensenville
   venue: bensenville_community_public_library
   start_date: '2027-02-06'
   end_date: '2027-02-07'
-  hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
+  visitor_periods:
+    '2027-02-06': [morning, afternoon]
+    '2027-02-07': [afternoon]
+  source_hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
   host_url: https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017
 - id: 2027-01-nicholas_conservatory
   venue: nicholas_conservatory_gardens
   start_date: '2027-01-09'
   end_date: '2027-01-10'
-  hours: Saturday and Sunday 10 a.m. to 3 p.m.
+  visitor_periods:
+    '2027-01-09': [morning, afternoon]
+    '2027-01-10': [morning, afternoon]
+  source_hours: Saturday and Sunday 10 a.m. to 3 p.m.
   notes: Included with regular admission.
   host_url: https://nicholasconservatory.com/sinnissippi-station/
 - id: 2026-12-glendale_heights
@@ -620,7 +654,10 @@ events:
   start_date: '2026-12-12'
   end_date: '2026-12-13'
   include_on_library_map: true
-  hours: Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
+  visitor_periods:
+    '2026-12-12': [morning, afternoon]
+    '2026-12-13': [afternoon]
+  source_hours: Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
   host_links:
     - label: Saturday event information from the host
       url: https://glenside.librarycalendar.com/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69347
@@ -785,7 +822,7 @@ events:
   venue: mount_prospect_public_library
   start_date: '2024-03-09'
   end_date: '2024-03-10'
-  hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
+  archived_hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
   layout_style: Double-track rectangular loop
   notes: '[Archived library program guide](https://web.archive.org/web/20240219041334/https://mppl.org/wp-content/uploads/2024/02/Newsletter-March-April-2024-FINAL-131.pdf) and [archived library board report](https://web.archive.org/web/20240513211646/https://mppl.org/wp-content/uploads/2024/04/April-2024-Board-Packet_s.pdf)'
 - id: 2024-02-morton_arboretum
@@ -1775,7 +1812,7 @@ events:
     title: Brickshelf photo album
     credit: Kenn
 - id: 2005-09-southland_model_train
-  hours: 10 a.m. to 5 p.m. both days
+  archived_hours: 10 a.m. to 5 p.m. both days
   venue: southland_model_train_show
   start_date: '2005-09-24'
   end_date: '2005-09-25'
@@ -1789,7 +1826,7 @@ events:
   event_type: Community Event
   start_date: '2005-08-06'
   end_date: '2005-08-06'
-  hours: 2 to 5 p.m.
+  archived_hours: 2 to 5 p.m.
   pictures:
   - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=139976
     title: Brickshelf photo album
