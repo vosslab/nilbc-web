@@ -11,6 +11,9 @@ breadcrumb_parent: shows/index.md
 
 11000 Ruth Rd, Huntley, IL 60142
 
+**Visitor hours**<br>
+Saturday 9 a.m. to 4:30 p.m. and Sunday noon to 4:30 p.m.
+
 </div>
 <div class="show-intro__media">
 

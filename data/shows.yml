@@ -593,6 +593,7 @@ events:
   venue: huntley_area_public_library
   start_date: '2027-04-03'
   end_date: '2027-04-04'
+  hours: Saturday 9 a.m. to 4:30 p.m. and Sunday noon to 4:30 p.m.
 - id: 2027-03-morton_arboretum
   venue: morton_arboretum
   start_date: '2027-03-06'

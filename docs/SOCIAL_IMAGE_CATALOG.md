@@ -22,6 +22,24 @@ for cross-posted photos. Check a new download's SHA-256 against the manifest bef
 The private catalog under `LOCAL_ONLY/catalog/` holds the show index, source links, and content descriptions. Use the public catalogs for what visitors can see on the site.
 [show_media.yml](../data/show_media.yml), [builder_profiles.yml](../data/builder_profiles.yml).
 
+## Download new Discord images
+
+Hermes runs this from the repository root using an authorized channel ID and its existing
+read-only Discord access:
+
+```bash
+source source_me.sh && python3 tools/download_discord_images.py \
+  --channel-id "$CHANNEL_ID" --after "$SHOW_END_DATE" --output "temp/discord-$CHANNEL_ID"
+```
+
+Use the last show date for a multi-day event. `--after YYYY-MM-DD` skips the whole date and
+earlier posts in Central time. The tool saves directly attached AVIF, BMP, GIF, JPEG, PNG,
+TIFF, and WebP images up to 32 MiB, not videos, threads, or linked albums. Reuse the same
+private destination to skip previously verified downloads. Its `manifest.json` records post
+times, attachment IDs, and SHA-256 hashes without signed download links. Review the images
+and check for duplicates in the private archive before filing; downloading does not change
+the archive or website.
+
 ## Search image contents
 
 `LOCAL_ONLY/catalog/image_catalog.jsonl` has one record per unique image, with every matching path
