@@ -40,6 +40,7 @@ workflow builds `dist/`, uploads it as a Pages artifact, and has a separate depl
    `BEGIN GENERATED` and `END GENERATED` markers. It produces the gallery, press and social regions,
    glossary, builder profiles, eligible show-page regions and layout SVGs, plus
    [mkdocs_social.yml](../mkdocs_social.yml).
+   It also syncs the Visitor hours paragraph on show pages from `data/shows.yml`.
 3. MkDocs loads [site_hooks/](../site_hooks/) and [overrides/](../overrides/) while it renders the
    site. The show hook makes date-sensitive listings; the library hook injects the map, directory,
    and venue cards; the external-link hook marks rendered HTTP(S) destinations outside the site's

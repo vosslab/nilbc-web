@@ -10,6 +10,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 
 - Keep the Pages template at the repository root for my manual setup. Give it the
   build, artifact upload, and deployment steps. Run the release gates locally.
+- Hermes maintains this website. Run the maintenance commands and verify the results; do not
+  hand the routine work back to me.
 - Phrase agent instructions as actions to take. Omit tools and actions outside
   the task so the guidance stays focused.
 - Keep site records such as shows, press coverage, and social accounts in `data/`.

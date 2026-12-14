@@ -11,6 +11,7 @@ breadcrumb_parent: shows/index.md
 
 10601 S Central Avenue, Oak Lawn, IL, 60453
 
+**Visitor hours**<br>
 10 a.m. to 5 p.m. both days
 
 </div>

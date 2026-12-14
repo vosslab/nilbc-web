@@ -534,7 +534,7 @@ events:
 - id: 2028-03-morton_arboretum
   venue: morton_arboretum
   start_date: '2028-03-04'
-  end_date: '2028-03-05'
+  end_date: '2028-03-12'
   notes: Check with the Arboretum for admission and visitor hours once the event is announced.
 - id: 2028-02-barrington
   venue: barrington_area_library
@@ -542,12 +542,14 @@ events:
   end_date: '2028-02-20'
 - id: 2028-01-schaumburg
   venue: schaumburg_public_library_central
-  start_date: '2028-01-15'
+  start_date: '2028-01-14'
   end_date: '2028-01-16'
+  hours: Friday 9 a.m. to 6 p.m., Saturday 9 a.m. to 4 p.m., and Sunday 10 a.m. to 3 p.m.
 - id: 2027-12-arlington_heights
   venue: ahml
   start_date: '2027-12-04'
   end_date: '2027-12-05'
+  hours: Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
 - id: 2027-11-cary
   venue: cary_area_library
   start_date: '2027-11-06'
@@ -556,10 +558,17 @@ events:
   venue: poplar_creek_public_library
   start_date: '2027-10-02'
   end_date: '2027-10-03'
+  hours: Saturday during library hours (9 a.m. to 5 p.m.) and Sunday noon to 5 p.m.
+  host_links:
+    - label: Saturday event information from the host
+      url: https://pclib.libcal.com/event/16378814
+    - label: Sunday event information from the host
+      url: https://pclib.libcal.com/event/16379103
 - id: 2027-09-joliet
   venue: joliet_public_library_black_road
   start_date: '2027-09-11'
   end_date: '2027-09-12'
+  hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
 - id: 2027-06-brickworld
   name: Brickworld - Chicago
   archive_name: Brickworld Chicago
@@ -572,6 +581,7 @@ events:
   venue: elk_grove_village_public_library
   start_date: '2027-05-15'
   end_date: '2027-05-16'
+  hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
 - id: 2027-05-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
@@ -595,6 +605,7 @@ events:
   venue: bensenville_community_public_library
   start_date: '2027-02-06'
   end_date: '2027-02-07'
+  hours: Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
   host_url: https://bensenville.librarycalendar.com/event/northern-illinois-lego-train-club-display-6017
 - id: 2027-01-nicholas_conservatory
   venue: nicholas_conservatory_gardens

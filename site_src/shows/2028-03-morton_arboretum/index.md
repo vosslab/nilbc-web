@@ -7,11 +7,11 @@ breadcrumb_parent: shows/index.md
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
-**March 4 - 5, 2028**
+**March 4 - 12, 2028**
 
 4100 Illinois Route 53, Lisle, IL, 60532
 
-Admission and visitor hours to be announced.
+Admission details to be announced.
 
 </div>
 <div class="show-intro__media">

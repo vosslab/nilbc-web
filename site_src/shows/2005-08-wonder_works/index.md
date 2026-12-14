@@ -11,6 +11,7 @@ breadcrumb_parent: shows/index.md
 
 Wonder Works Children's Museum, 6445 W. North Ave., Oak Park, IL
 
+**Visitor hours**<br>
 2 to 5 p.m.
 
 </div>

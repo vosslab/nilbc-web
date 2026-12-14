@@ -2,12 +2,19 @@
 
 ### Additions and New Features
 
+- Add an hours-only mode to the content generator. Edit `data/shows.yml` to add, change,
+  or remove visitor hours on individual show pages without regenerating other content.
 - Catalog loose images in `LOCAL_ONLY/` by SHA-256 and preserve every archive path.
   Save both local model captions, OCR, and image details in a resumable SQLite cache
   and a searchable JSON Lines export.
 
 ### Fixes and Maintenance
 
+- Record that Hermes runs and verifies routine website maintenance.
+- Add confirmed visitor hours for Bensenville, Elk Grove Village, Joliet, Streamwood,
+  Arlington Heights, and Schaumburg to Visit and the individual show pages. Include Friday in
+  the Schaumburg show and extend the 2028 Morton Arboretum exhibit to March 12.
+  Leave unconfirmed hours blank.
 - Consolidate the private photo archive into one browsable copy per photo. Sort confirmed
   matches by source, then by show. Group unresolved photos by source and known dates. Record
   original source identifiers and show evidence in the photo manifest. Recover 22 originals for the 2002 TCA

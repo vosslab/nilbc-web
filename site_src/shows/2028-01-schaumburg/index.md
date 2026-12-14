@@ -7,9 +7,12 @@ breadcrumb_parent: shows/index.md
 <div class="show-intro" markdown="1">
 <div class="show-intro__facts" markdown="1">
 
-**January 15 - 16, 2028**
+**January 14 - 16, 2028**
 
 130 S. Roselle Road, Schaumburg, IL 60193
+
+**Visitor hours**<br>
+Friday 9 a.m. to 6 p.m., Saturday 9 a.m. to 4 p.m., and Sunday 10 a.m. to 3 p.m.
 
 </div>
 <div class="show-intro__media">
@@ -42,7 +45,7 @@ breadcrumb_parent: shows/index.md
 <time class="show-calendar__day" datetime="2028-01-11">11</time>
 <time class="show-calendar__day" datetime="2028-01-12">12</time>
 <time class="show-calendar__day" datetime="2028-01-13">13</time>
-<time class="show-calendar__day" datetime="2028-01-14">14</time>
+<time class="show-calendar__day show-calendar__day--show" datetime="2028-01-14">14<span class="visually-hidden">: Schaumburg Township District Library - Central Library</span></time>
 <time class="show-calendar__day show-calendar__day--show" datetime="2028-01-15">15<span class="visually-hidden">: Schaumburg Township District Library - Central Library</span></time>
 <time class="show-calendar__day show-calendar__day--show" datetime="2028-01-16">16<span class="visually-hidden">: Schaumburg Township District Library - Central Library</span></time>
 <time class="show-calendar__day" datetime="2028-01-17">17</time>

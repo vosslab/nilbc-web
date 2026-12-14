@@ -11,6 +11,9 @@ breadcrumb_parent: shows/index.md
 
 200 S. Church Road, Bensenville, IL, 60106
 
+**Visitor hours**<br>
+Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
+
 </div>
 <div class="show-intro__media">
 

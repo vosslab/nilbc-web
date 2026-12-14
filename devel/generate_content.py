@@ -4,8 +4,32 @@
 import argparse
 import html
 import pathlib
+import re
 import subprocess
 import sys
+
+
+SHOW_FACTS = re.compile(r'^<div class="show-intro__facts" markdown="1">\n\n(.*?)\n\n</div>$', re.M | re.S)
+VISITOR_HOURS_LABEL = "**Visitor hours**<br>"
+
+
+#============================================
+def show_hours_markdown(markdown: str, hours: str | None) -> str:
+	"""Sync just the visitor-hours paragraph in a show page's facts block."""
+	facts = SHOW_FACTS.search(markdown)
+	if facts is None:
+		raise ValueError("Show page needs a show-intro__facts block")
+	paragraphs = facts.group(1).split("\n\n")
+	hours_text = html.escape(" ".join((hours or "").split()), quote=False)
+	replacement = [f"{VISITOR_HOURS_LABEL}\n{hours_text}"] if hours_text else []
+	for index, paragraph in enumerate(paragraphs):
+		if paragraph.split("\n", 1)[0] == VISITOR_HOURS_LABEL:
+			paragraphs[index:index + 1] = replacement
+			break
+	else:
+		paragraphs.extend(replacement)
+	start, end = facts.span(1)
+	return markdown[:start] + "\n\n".join(paragraphs) + markdown[end:]
 
 
 def replace_region(markdown: str, name: str, content: str) -> str:
@@ -96,16 +120,32 @@ def show_layout_outputs(
 	return outputs
 
 
-def generated_outputs(root: pathlib.Path, show_ids: set[str] | None = None) -> dict[pathlib.Path, str]:
+def generated_outputs(
+	root: pathlib.Path, show_ids: set[str] | None = None, *, hours_only: bool = False,
+) -> dict[pathlib.Path, str]:
 	"""Render and validate every output before writing any file."""
+	import site_hooks.shows
+
+	shows = site_hooks.shows.catalog(include_unlisted=True)
+	outputs = {}
+	for show in shows:
+		path = root / "site_src" / "shows" / show.id / "index.md"
+		markdown = path.read_text(encoding="utf-8")
+		try:
+			updated = show_hours_markdown(markdown, show.data.get("hours"))
+		except ValueError as exc:
+			raise ValueError(f"{path.relative_to(root)}: {exc}") from exc
+		if updated != markdown:
+			outputs[path] = updated
+	if hours_only:
+		return outputs
+
 	import site_hooks.builder_profiles
 	import site_hooks.glossary
 	import site_hooks.news
-	import site_hooks.shows
 	import show_photos
 	import venue_photos
 
-	shows = site_hooks.shows.catalog(include_unlisted=True)
 	media = show_photos.load_media(root, shows)
 	venue_media = venue_photos.load_venue_photos(root, shows)
 	listed_shows = site_hooks.shows.catalog()
@@ -119,7 +159,6 @@ def generated_outputs(root: pathlib.Path, show_ids: set[str] | None = None) -> d
 			site_hooks.builder_profiles.profiles_markdown(),
 		),
 	)
-	outputs = {}
 	for relative_path, name, content in regions:
 		path = root / relative_path
 		markdown = outputs[path] if path in outputs else path.read_text(encoding="utf-8")
@@ -127,7 +166,7 @@ def generated_outputs(root: pathlib.Path, show_ids: set[str] | None = None) -> d
 	photo_regions = show_photos.show_photo_regions(media)
 	shows_by_id = {show.id: show for show in shows}
 	for path in (root / "site_src" / "shows").glob("*/index.md"):
-		markdown = path.read_text(encoding="utf-8")
+		markdown = outputs[path] if path in outputs else path.read_text(encoding="utf-8")
 		show_id = path.parent.name
 		show_regions = photo_regions.get(show_id, {}).copy()
 		for name in ("show-photos", "show-photo-gallery", "show-photo-credit"):
@@ -162,6 +201,7 @@ def main() -> None:
 	"""Update tracked content, or report stale outputs during local review."""
 	parser = argparse.ArgumentParser(description=__doc__)
 	parser.add_argument("--check", action="store_true", help="Report stale files without writing")
+	parser.add_argument("--show-hours", action="store_true", help="Sync only show page visitor hours")
 	parser.add_argument(
 		"--show-layout", nargs="*", metavar="SHOW_ID",
 		help="Regenerate one or more display plans, or every checked-in layout source",
@@ -171,6 +211,8 @@ def main() -> None:
 		help="Write one standalone SVG per color scheme to this directory",
 	)
 	args = parser.parse_args()
+	if args.show_hours and (args.show_layout is not None or args.preview_palettes is not None):
+		parser.error("--show-hours cannot be combined with layout options")
 	result = subprocess.run(
 		["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True, check=True,
 	)
@@ -180,7 +222,7 @@ def main() -> None:
 	if args.preview_palettes is not None:
 		outputs = show_layout_outputs(root, show_ids, preview_dir=args.preview_palettes)
 	elif args.show_layout is None:
-		outputs = generated_outputs(root)
+		outputs = generated_outputs(root, hours_only=args.show_hours)
 	else:
 		outputs = show_layout_outputs(root, show_ids)
 	changed = [
@@ -189,13 +231,14 @@ def main() -> None:
 	]
 	if args.check and changed:
 		stale = ", ".join(str(path.relative_to(root) if path.is_relative_to(root) else path) for path in changed)
-		raise ValueError(f"Regenerate local content with devel/generate_content.py: {stale}")
+		command = "devel/generate_content.py --show-hours" if args.show_hours else "devel/generate_content.py"
+		raise ValueError(f"Regenerate local content with {command}: {stale}")
 	for path in changed:
 		path.parent.mkdir(parents=True, exist_ok=True)
 		path.write_text(outputs[path], encoding="utf-8")
 		print(f"Updated {path.relative_to(root) if path.is_relative_to(root) else path}")
 	if not changed:
-		print("Generated collection content is current.")
+		print("Show page visitor hours are current." if args.show_hours else "Generated collection content is current.")
 
 
 if __name__ == "__main__":

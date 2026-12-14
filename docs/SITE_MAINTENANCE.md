@@ -13,7 +13,8 @@ For source formats and build recovery, see [FILE_FORMATS.md](FILE_FORMATS.md) an
 
 | When you need to change | Edit | What the site updates |
 | --- | --- | --- |
-| A show, venue, hours, or show statistics | [shows.yml](../data/shows.yml) and the show's Markdown | Listings and the individual show page |
+| A show, venue, or show statistics | [shows.yml](../data/shows.yml) and the show's Markdown | Listings and the individual show page |
+| Visitor hours | The event's `hours` in [shows.yml](../data/shows.yml), then `generate_content.py --show-hours` | Listings and the individual show page |
 | An individual show's story or photos | `site_src/shows/<event-id>/index.md` and its show folder | That show's page |
 | Photos featured in the gallery | [show_media.yml](../data/show_media.yml) | Show gallery and homepage spotlight |
 | A reusable venue exterior photo | [venue_photos.yml](../data/venue_photos.yml) and `site_src/assets/images/venues/` | Matching future or sparse show pages |
@@ -37,10 +38,10 @@ python3 devel/generate_content.py --check
 ```
 
 This updates generated regions in the show gallery, Press & coverage, glossary, builder profiles,
-and marked individual show photo, calendar, and venue-photo regions. It also updates the tracked
-[mkdocs_social.yml](../mkdocs_social.yml) used for the native Material social footer. Review those
-files together with the YAML changes, then commit and push them. Keep authored introductions and
-closing paragraphs outside the generated regions.
+and marked individual show photo, calendar, and venue-photo regions. It also syncs show page
+visitor hours and updates [mkdocs_social.yml](../mkdocs_social.yml) for the Material social footer.
+Review the generated files together with the YAML changes, then commit and push them. Keep authored
+introductions and closing paragraphs outside the generated regions.
 
 The next-show summary, Visit listings and calendar, past-show archive, and library map use the
 current Chicago date during the site build. The daily Pages rebuild keeps those views current.
@@ -73,10 +74,10 @@ state abbreviation in the Village column.
 
 Create or edit `site_src/shows/<event-id>/index.md` for that event's public page. Use another show
 page as a starting point and tailor its headings, photos, practical details, and story to the show.
-When changing dates, hours, or venue facts, update both the catalog record and the event's page.
+When changing dates or venue facts, update both the catalog record and the event's page.
 If the opening month changes, update the ID, page and image folders, media data, and links
 together. The catalog keeps the official show, venue, and branch names.
-The collection generator preserves individual show pages.
+The collection generator preserves authored prose on individual show pages.
 
 Use `archive_name` on an event when its series has a stable Past shows label. Keep the
 edition's original name in `name` and in the page's Markdown heading. The site uses the
@@ -99,8 +100,8 @@ When linking to a venue from a show page, use the venue's official catalog name 
   Keep the evidence and reasoning for inferred venues in HTML comments in the page source.
 - Use the same dates as the listing. A month-only listing such as **November 2028** stays
   month-only. For a members-only show, say whose members can attend.
-- Include the published visitor hours. Put host event pages and other external links in the
-  bottom `External links` section.
+- Generate published visitor hours from the catalog. Put host event pages and other external
+  links in the bottom `External links` section.
   Give each show photo or diagram alt text that describes what it shows.
 
 A sparse archive entry can stop there. When there is more to tell, choose headings that fit the
@@ -185,10 +186,18 @@ show's Markdown when it belongs there too.
 
 ### Typical show update
 
-When a host confirms new visitor hours, find the event ID in `shows.yml`, update `hours` and its
-Markdown page, then check the monthly chronology and show page in preview. For a new event, verify
-the venue entry, add an approved item under `events:`, and create its Markdown page. Check exact
-dates in the calendar, Home, and ZIP finder when applicable.
+When a host confirms visitor hours, edit the event's `hours` in [shows.yml](../data/shows.yml).
+Use plain text for the public schedule. Run this to update just the hours on show pages:
+
+```bash
+source source_me.sh && python3 devel/generate_content.py --show-hours
+```
+
+Add `--check` to list stale pages without writing. If you remove `hours` from the catalog, the
+next sync removes that page's Visitor hours paragraph. Preview the monthly chronology and the
+individual show page. For a new event, verify the venue entry, add an approved item under
+`events:`, and create its Markdown page. Check exact dates in the calendar, Home, and ZIP finder
+when applicable.
 
 Include events with a club display in the show listings. Set `listed_as_show: false` to keep a
 standalone event page and its photos at the same address while omitting it from show listings and

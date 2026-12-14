@@ -10,6 +10,7 @@ import markdown_it.tree
 import mkdocs.utils.meta
 import pytest
 
+import file_utils
 import site_hooks.shows as shows
 
 
@@ -28,6 +29,29 @@ def prose(node: markdown_it.tree.SyntaxTreeNode) -> str:
 def test_show_directories_match_the_catalog() -> None:
 	pages = {page.parent.name for page in SHOWS_DIR.glob("*/index.md")}
 	assert pages == {show.id for show in CATALOG}, "Keep one individual page per catalog entry"
+
+
+@pytest.mark.parametrize(("old_hours", "catalog_hours"), [
+	(None, "9 a.m. to noon"), ("Noon to 4 p.m.", "9 a.m. to noon"),
+	("Noon to 4 p.m.", None), (None, None),
+])
+def test_sync_visitor_hours_preserves_unrelated_show_content(
+	old_hours: str | None, catalog_hours: str | None,
+) -> None:
+	root = pathlib.Path(file_utils.get_repo_root())
+	generator = runpy.run_path(str(root / "devel" / "generate_content.py"))
+	sync = generator["show_hours_markdown"]
+	page = (
+		'<div class="show-intro__facts" markdown="1">\n\n'
+		'**April 3, 2027**\n\nAddress\n\n**Admission**<br>\nFree.{hours}\n\n</div>\n\n'
+		'## Story\n\nPhotos and visitor information from the host.\n'
+	)
+	label = "\n\n**Visitor hours**<br>\n"
+	before = page.format(hours=label + old_hours if old_hours else "")
+	expected = page.format(hours=label + catalog_hours if catalog_hours else "")
+	after = sync(before, catalog_hours)
+	assert after == expected
+	assert sync(after, catalog_hours) == after
 
 
 def test_shared_photo_credit_preserves_uploader_without_claiming_photography() -> None:
