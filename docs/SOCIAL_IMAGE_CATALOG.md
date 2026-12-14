@@ -14,10 +14,36 @@ of photos from its own accounts. [HUMAN_GUIDANCE.md](HUMAN_GUIDANCE.md).
 | Instagram | 828 | 818 files from the club account and 10 from a third-party account. The sample includes builds, show announcements, and visitor photos. Verify the event or build before choosing a photo. |
 | Discord | 1,336 archived attachments | The main show archive includes display photos and other attachments. Later batches contain 32 Downers Grove photos and 16 files from four recent conventions. Some follow-up files overlap earlier holdings. |
 
-On a checkout with the archive, open `LOCAL_ONLY/niltc/catalog/README.md` for the file inventory,
-show index, labeled contact sheets, and import records. Keep original paths, source identifiers,
-and per-image review notes there. Use the public catalogs for what visitors can see on the site.
+On a checkout with the archive, browse `LOCAL_ONLY/photos/<source>/<year>/<show-id>/` for
+show photos from that source. Browse `LOCAL_ONLY/photos/needs_sorting/` by source, account,
+and known date when the show is unresolved. `LOCAL_ONLY/photos/manifest.jsonl` records the
+canonical file, source paths, hashes, and assignment evidence. It lists all recorded sources
+for cross-posted photos. Check a new download's SHA-256 against the manifest before adding it.
+The private catalog under `LOCAL_ONLY/catalog/` holds the show index, source links, and content descriptions. Use the public catalogs for what visitors can see on the site.
 [show_media.yml](../data/show_media.yml), [builder_profiles.yml](../data/builder_profiles.yml).
+
+## Search image contents
+
+`LOCAL_ONLY/catalog/image_catalog.jsonl` has one record per unique image, with every matching path
+relative to `LOCAL_ONLY/`. Search the Moondream description, ViT-GPT2 caption, and Tesseract
+OCR fields. For event dates and credits, use the archive's source records. Treat model captions
+as search leads and check the image before reusing them.
+
+Run the catalog tool on Apple Silicon with the Screenshot AI Renamer checkout at
+`~/nsh/screenshot-ai-renamer-macos`, its cached models, Tesseract, and `rsvg-convert` for SVGs.
+
+```bash
+source source_me.sh && python3 tools/catalog_local_images.py
+```
+
+The tool runs Moondream and ViT-GPT2 in separate processes so each has its own Metal runtime.
+It saves each model result by image hash in `LOCAL_ONLY/catalog/image_catalog.sqlite3` and refreshes
+the JSON Lines file every 100 attempts and on exit. Rerun it to process new images and retry partial records. Use `--inventory-only` to scan paths and hashes without inference,
+or `--export-only` to refresh the JSON Lines file from saved progress.
+
+The scan covers loose images and links to files within the archive. It renders SVGs and
+describes the first frame of animated images. Images packed in ZIP or TAR files and
+images embedded in documents are outside the scan.
 
 ## Show photo coverage
 

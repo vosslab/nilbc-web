@@ -19,5 +19,6 @@ _temp*.?*
 /test-results/
 /.hermes/
 /package-lock.json
+/_temp/
 
 # raw Matchstick content is fine on GitHub, but should not be on webpage

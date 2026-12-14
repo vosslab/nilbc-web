@@ -15,7 +15,7 @@ import itertools
 import subprocess
 
 DEFAULT_ROOT = pathlib.Path("LOCAL_ONLY")
-DEFAULT_OUTPUT = DEFAULT_ROOT / "niltc" / "catalog" / "image_dates.csv"
+DEFAULT_OUTPUT = DEFAULT_ROOT / "catalog" / "image_dates.csv"
 IMAGE_EXTENSIONS = frozenset("""
 	3fr apng arw avif bmp bpg cr2 cr3 crw dcr dng erf exr fff flif gif gpr
 	hdr heic heif hif ico iiq j2c j2k jfif jng jp2 jpe jpeg jpf jpg jpx jxl

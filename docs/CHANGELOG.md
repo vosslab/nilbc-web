@@ -1,3 +1,29 @@
+## 2026-12-14
+
+### Additions and New Features
+
+- Catalog loose images in `LOCAL_ONLY/` by SHA-256 and preserve every archive path.
+  Save both local model captions, OCR, and image details in a resumable SQLite cache
+  and a searchable JSON Lines export.
+
+### Fixes and Maintenance
+
+- Consolidate the private photo archive into one browsable copy per photo. Sort confirmed
+  matches by source, then by show. Group unresolved photos by source and known dates. Record
+  original source identifiers and show evidence in the photo manifest. Recover 22 originals for the 2002 TCA
+  Convention from the restored working snapshot.
+- Remove the old build and review checkpoint archive from the active local photo workspace.
+- Document the scope of the NILTC photo collection, source-first filing, and checks for duplicate
+  downloads within a source and across sources.
+- File 97 existing Discord photos under their shows using the saved batch associations and exact hashes.
+- Preserve Facebook and Instagram post dates as hash-linked source records. File five Instagram
+  show flyers using the dates and venues printed on the artwork.
+- Consolidate verified Discord download copies into the photo archive and keep their receipts together.
+- Check new download folders against the canonical photo archive and against other files in the pull.
+- Run archive caption models in separate processes and keep progress for each model by image hash.
+- Use direct private catalog, layout, and reference folders. Keep audits and temporary reviews
+  in the repository scratch area. Link published website photos to source hashes in the photo manifest.
+
 ## 2026-12-13
 
 ### Behavior or Interface Changes
