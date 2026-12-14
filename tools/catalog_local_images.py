@@ -135,6 +135,23 @@ def export_catalog(database: sqlite3.Connection, catalog: pathlib.Path) -> None:
 
 
 #============================================
+def save_description(catalog: pathlib.Path, digest: str, complete: bool, result: dict) -> None:
+	"""Commit a model result to the current archive database."""
+	payload = (digest, complete, json.dumps(result, ensure_ascii=False))
+	statement = 'INSERT OR REPLACE INTO descriptions VALUES (?, ?, ?)'
+	for attempt in range(2):
+		try:
+			with contextlib.closing(sqlite3.connect(catalog / 'image_catalog.sqlite3', timeout=30)) as database:
+				with database:
+					database.execute(statement, payload)
+			return
+		except sqlite3.OperationalError as error:
+			# A sync can replace the database between opening it and committing the row.
+			if attempt or error.sqlite_errorcode != sqlite3.SQLITE_READONLY_DBMOVED:
+				raise
+
+
+#============================================
 def prepare_frame(source: pathlib.Path, frame: pathlib.Path) -> dict:
 	"""Normalize orientation and transparency before OCR and inference."""
 	is_svg = source.suffix.lower() == '.svg'
@@ -156,17 +173,17 @@ def prepare_frame(source: pathlib.Path, frame: pathlib.Path) -> dict:
 
 
 #============================================
-def describe_inventory(database: sqlite3.Connection, archive: pathlib.Path, catalog: pathlib.Path,
-		backend: str, limit: int) -> None:
+def describe_inventory(archive: pathlib.Path, catalog: pathlib.Path, backend: str, limit: int) -> None:
 	"""Fill missing descriptions for one model and save each result."""
-	pending = database.execute(
-		'SELECT files.sha256, path, stamp, result FROM files '
-		'LEFT JOIN descriptions USING (sha256) '
-		'WHERE path IN (SELECT min(path) FROM files WHERE sha256 IS NOT NULL GROUP BY sha256) '
-		"AND (length(trim(coalesce(json_extract(result, ?), ''))) = 0 OR json_type(result, '$.ocr') IS NULL) "
-		'ORDER BY result IS NOT NULL, path LIMIT ?',
-		(f'$.captions."{backend}".text', limit),
-	).fetchall()
+	with contextlib.closing(open_database(catalog)) as database:
+		pending = database.execute(
+			'SELECT files.sha256, path, stamp, result FROM files '
+			'LEFT JOIN descriptions USING (sha256) '
+			'WHERE path IN (SELECT min(path) FROM files WHERE sha256 IS NOT NULL GROUP BY sha256) '
+			"AND (length(trim(coalesce(json_extract(result, ?), ''))) = 0 OR json_type(result, '$.ocr') IS NULL) "
+			'ORDER BY result IS NOT NULL, path LIMIT ?',
+			(f'$.captions."{backend}".text', limit),
+		).fetchall()
 	if not pending:
 		return
 	if not (RENAMER / 'screenshot_lib/image_captions.py').is_file():
@@ -195,14 +212,11 @@ def describe_inventory(database: sqlite3.Connection, archive: pathlib.Path, cata
 			except (OSError, ValueError, PIL.Image.DecompressionBombError, subprocess.SubprocessError) as error:
 				result = previous | {'error': str(error)}
 				complete = False
-			with database:
-				database.execute(
-					'INSERT OR REPLACE INTO descriptions VALUES (?, ?, ?)',
-					(row['sha256'], complete, json.dumps(result, ensure_ascii=False)),
-				)
+			save_description(catalog, row['sha256'], complete, result)
 			if count % 100 == 0:
 				print(f'{backend}: attempted {count:,} of {len(pending):,} image descriptions.', file=sys.stderr)
-				export_catalog(database, catalog)
+				with contextlib.closing(open_database(catalog)) as database:
+					export_catalog(database, catalog)
 		print(f'{backend}: attempted {len(pending):,} image descriptions.', file=sys.stderr)
 
 
@@ -282,10 +296,11 @@ def main() -> None:
 				return
 			refresh_inventory(database, archive)
 			export_catalog(database, catalog)
-			if args.backend:
-				try:
-					describe_inventory(database, archive, catalog, args.backend, args.limit)
-				finally:
+		if args.backend:
+			try:
+				describe_inventory(archive, catalog, args.backend, args.limit)
+			finally:
+				with contextlib.closing(open_database(catalog)) as database:
 					export_catalog(database, catalog)
 
 

@@ -28,6 +28,7 @@
 - Consolidate verified Discord download copies into the photo archive and keep their receipts together.
 - Check new download folders against the canonical photo archive and against other files in the pull.
 - Run archive caption models in separate processes and keep progress for each model by image hash.
+- Retry archive caption writes when file sync replaces the SQLite progress database mid-run.
 - Use direct private catalog, layout, and reference folders. Keep audits and temporary reviews
   in the repository scratch area. Link published website photos to source hashes in the photo manifest.
 
