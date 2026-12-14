@@ -17,11 +17,11 @@ from shapely import get_parts, union_all
 from shapely.geometry import Polygon
 
 if __package__ == "site_hooks":
-	from site_hooks.coverage_regions import coverage_background
+	from site_hooks.coverage_regions import SUBURBAN_REGIONS, coverage_background
 	from site_hooks.shows import Show, _today, catalog, show_calendar_html, venue_locations
 else:
 	# MkDocs adds the hook directory to the import path while loading it.
-	from coverage_regions import coverage_background
+	from coverage_regions import SUBURBAN_REGIONS, coverage_background
 	from shows import Show, _today, catalog, show_calendar_html, venue_locations
 
 from site_hooks.calendar_exports import CalendarExport, register_calendar_exports
@@ -36,6 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LOCATION_DIRECTORY = ROOT / "data" / "locations"
 COUNTIES_PATH = LOCATION_DIRECTORY / "chicagoland_counties.json"
 MUNICIPALITIES_PATH = LOCATION_DIRECTORY / "municipalities.yml"
+REGION_ANCHORS_PATH = LOCATION_DIRECTORY / "region_anchors.yml"
 LIBRARY_DISTRICTS_PATH = LOCATION_DIRECTORY / "library_service_areas.json"
 CONTEXT_PATH = LOCATION_DIRECTORY / "chicagoland_context.json"
 MIDWEST_STATES_PATH = LOCATION_DIRECTORY / "midwest_states.json"
@@ -116,7 +117,7 @@ def on_files(files: Files, config: MkDocsConfig) -> Files:
 		show.id: _show_venue_html(show, locations, municipalities, local_bounds) for show in events
 	}
 	files.append(File.generated(
-		config, VENUE_MAP_ASSET, content=_venue_map_base_svg(events, locations, municipalities, counties, local_bounds),
+		config, VENUE_MAP_ASSET, content=_venue_map_base_svg(municipalities, counties, local_bounds),
 	))
 	files.append(File.generated(config, MIDWEST_MAP_ASSET, content=_midwest_map_base_svg()))
 	return files
@@ -184,7 +185,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		venue_id: _show_region(shows[0]) for venues in towns.values() for venue_id, shows in venues.items()
 	}
 	region_svg, background_regions = _regional_background_svg(
-		counties, context, shows, municipalities, locations, projection,
+		counties, context, municipalities, projection,
 	)
 	host_regions = set(venue_regions.values())
 	district_svg = _district_svg(venue_regions, projection)
@@ -379,8 +380,7 @@ def _midwest_map_base_svg() -> str:
 
 
 def _venue_map_base_svg(
-	shows: list[Show], locations: dict[str, dict], municipalities: dict[str, tuple[float, float]],
-	counties: list[dict], bounds: tuple[float, ...],
+	municipalities: dict[str, tuple[float, float]], counties: list[dict], bounds: tuple[float, ...],
 ) -> str:
 	"""Draw the cropped Chicagoland base and its shared orientation labels."""
 	projection = _projection(bounds)
@@ -390,7 +390,7 @@ def _venue_map_base_svg(
 		county["name"]: _county_label_position(county["polygons"], projection)
 		for county in counties if county["name"] in COUNTY_LABELS
 	}
-	regions, _ = _regional_background_svg(counties, context, shows, municipalities, locations, projection)
+	regions, _ = _regional_background_svg(counties, context, municipalities, projection)
 	return venue_map_svg(
 		counties, context, regions.replace("library-map__region-tint", "venue-map__region-tint"),
 		width=MAP_WIDTH, height=MAP_HEIGHT, view_box=view_box, projection=projection, ring_path=_ring_path,
@@ -611,25 +611,39 @@ def _region_legend(host_regions: set[str], background_regions: set[str]) -> str:
 	return legend
 
 
+def _suburban_anchors(
+	municipalities: dict[str, tuple[float, float]], projection: dict[str, float],
+) -> list[tuple[str, tuple[float, float]]]:
+	"""Project the reference towns that define the shared suburban basemap."""
+	with REGION_ANCHORS_PATH.open() as handle:
+		regions = yaml.safe_load(handle)
+	if not isinstance(regions, dict) or regions.keys() != SUBURBAN_REGIONS:
+		raise ValueError("region_anchors.yml needs a town list for each suburban region")
+	anchors = []
+	used_towns = set()
+	for region, towns in regions.items():
+		if not isinstance(towns, list) or not towns:
+			raise ValueError(f"{region}: add at least one reference town")
+		for town in towns:
+			if not isinstance(town, str) or town not in municipalities:
+				raise ValueError(f"{region}: unknown reference town {town!r}")
+			if town in used_towns:
+				raise ValueError(f"{region}: duplicate reference town {town!r}")
+			used_towns.add(town)
+			latitude, longitude = municipalities[town]
+			anchors.append((region, _point(longitude, latitude, projection)))
+	return anchors
+
+
 def _regional_background_svg(
-	counties: list[dict], context: dict, shows: list[Show],
-	municipalities: dict[str, tuple[float, float]], locations: dict[str, dict], projection: dict[str, float],
+	counties: list[dict], context: dict, municipalities: dict[str, tuple[float, float]], projection: dict[str, float],
 ) -> tuple[str, set[str]]:
-	"""Color the areas surrounding recorded host districts using archive regions."""
+	"""Draw the regional tints shared by the library map and venue maps."""
 	county_shapes = {
 		county["name"]: union_all([_projected_polygon(ring, projection) for ring in county["polygons"]])
 		for county in counties
 	}
-	anchors = []
-	for show in shows:
-		region = _show_region(show)
-		if show.venue.get("state") != "IL" or region not in REGION_COLORS:
-			continue
-		city = show.venue.get("city")
-		coordinates = locations.get(show.venue_id, {}).get("coordinates") or municipalities.get(city)
-		if coordinates is not None:
-			latitude, longitude = coordinates
-			anchors.append((region, _point(longitude, latitude, projection)))
+	anchors = _suburban_anchors(municipalities, projection)
 	background = coverage_background(county_shapes, anchors)
 	if chicago := context["places"].get("Chicago"):
 		background["Chicago"] = union_all([_projected_polygon(ring, projection) for ring in chicago])

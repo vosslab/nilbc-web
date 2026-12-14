@@ -159,6 +159,17 @@ def test_library_map_only_draws_route_53_between_i90_and_lake_cook_road() -> Non
 	assert all(line[-1][1] <= latitude <= line[0][1] for _, latitude in line)
 
 
+def test_library_map_uses_geographic_anchors_for_northern_suburban_regions() -> None:
+	"""Keep northern map colors based on geography instead of show-count density."""
+	municipalities = library_map._load_municipalities()
+	projection = library_map._projection(library_map._library_map_bounds(library_map._load_counties()))
+	anchors = library_map._suburban_anchors(municipalities, projection)
+
+	for town, region in (("Deerfield", "North Suburbs"), ("Wheeling", "Northwest Suburbs")):
+		latitude, longitude = municipalities[town]
+		assert (region, library_map._point(longitude, latitude, projection)) in anchors
+
+
 def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: object) -> None:
 	past_shows = [
 		make_show("recent", "Recent show", "library", {}, date(2026, 11, 15), date(2026, 11, 15), {}),

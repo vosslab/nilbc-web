@@ -1,0 +1,50 @@
+# Editorial place anchors keep the regional map stable as show history grows.
+# Names resolve through municipalities.yml, using Census representative points.
+North Suburbs:
+  - Deerfield
+  - Evanston
+  - Grayslake
+  - Gurnee
+  - Highland Park
+  - Lake Forest
+  - Libertyville
+  - Lincolnshire
+  - Mundelein
+  - Northbrook
+  - Vernon Hills
+  - Waukegan
+Northwest Suburbs:
+  - Arlington Heights
+  - Barrington
+  - Elk Grove Village
+  - Itasca
+  - Lake Zurich
+  - Mount Prospect
+  - Palatine
+  - Rosemont
+  - Schaumburg
+  - Streamwood
+  - Wheeling
+Near West Suburbs:
+  - Addison
+  - Bensenville
+  - Downers Grove
+  - La Grange
+  - Lombard
+  - Oak Park
+  - River Forest
+  - Villa Park
+Far West Suburbs:
+  - Bloomingdale
+  - Glen Ellyn
+  - Glendale Heights
+  - Lisle
+  - Warrenville
+  - Wheaton
+Southwest Suburbs:
+  - Joliet
+  - Lockport
+  - New Lenox
+South Suburbs:
+  - Oak Lawn
+  - Tinley Park

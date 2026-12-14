@@ -19,6 +19,8 @@
 
 ### Fixes and Maintenance
 
+- Draw suburban map regions from reference towns so the North and Northwest fills reflect local
+  geography even where the club has few show records.
 - Give Near West and Far West suburbs distinct colors on maps and show cards.
 - Enlarge and shorten compact-map county labels and reduce the venue pin size on show pages.
 - Keep the Explore shows ribbon available on the ZIP finder.

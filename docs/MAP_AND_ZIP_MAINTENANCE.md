@@ -28,14 +28,23 @@ Pins link to town or branch entries in the separate Library show directory. The 
 is a simplified rendering of the [Illinois Broadband Office and Connected Nation's Library Districts layer](https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367),
 which requires attribution and disclosure of the derived change. The Nov. 28, 2026 snapshot
 keeps shapes intersecting the original map frame, simplified at 0.001 degrees in WGS84.
-The coverage map draws districts represented by library show records over paler regional fills. McHenry, Kane, and
-Kendall follow the county outlines. The suburban regions approximate the territories nearest
-the archive's venue points. The map uses the city outline for Chicago.
+The coverage map draws districts represented by library show records over paler regional fills.
+McHenry, Kane, and Kendall follow the county outlines. Chicago follows the city outline.
+The suburban fills follow the nearest reference towns listed in
+[region_anchors.yml](../data/locations/region_anchors.yml). Their coordinates come from the Census
+place points in [municipalities.yml](../data/locations/municipalities.yml). Library show records
+determine the pins and highlighted districts.
+[Census place coordinates](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html)
+
+For the northern suburbs, use Wheeling, Palatine, and Arlington Heights as Northwest examples.
+Deerfield, Northbrook, Vernon Hills, and Libertyville are North examples. Use the town groups
+to guide the approximate shading around the Des Plaines River and Milwaukee Avenue.
+[North and Northwest reference map](https://www.spudart.org/blog/images/2005/chicago_suburb_map.jpg)
 
 Use I-355 as a guide when assigning western venues in Cook and DuPage counties to a region.
 Near West covers locations east of the tollway, including Oak Park, Villa Park, and Lombard.
 Far West covers locations west of it, including Glen Ellyn, Wheaton, and Warrenville.
-The venue assignments drive the shared palette for map fills, library districts, and show cards.
+The same palette appears on map fills, library districts, and show cards.
 [Illinois Tollway system map](https://agency.illinoistollway.com/travel-information/maps)
 
 The renderer grows and shrinks each host shape in SVG viewBox units to close narrow gaps, fills
