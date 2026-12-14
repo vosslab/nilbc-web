@@ -12,7 +12,7 @@ breadcrumb_parent: shows/index.md
 25 E Fullerton Ave, Glendale Heights, IL, 60139
 
 **Visitor hours**<br>
-Saturday all day during library hours, 9 a.m. to 5 p.m. Sunday 1 to 4 p.m.
+Sat: Morning and afternoon · Sun: Afternoon
 
 </div>
 <div class="show-intro__media">

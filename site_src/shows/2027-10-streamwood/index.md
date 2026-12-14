@@ -12,7 +12,7 @@ breadcrumb_parent: shows/index.md
 1405 S Park Ave, Streamwood, IL 60107
 
 **Visitor hours**<br>
-Saturday during library hours (9 a.m. to 5 p.m.) and Sunday noon to 5 p.m.
+Sat: Morning and afternoon · Sun: Afternoon
 
 </div>
 <div class="show-intro__media">

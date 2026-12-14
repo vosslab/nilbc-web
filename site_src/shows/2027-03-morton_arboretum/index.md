@@ -15,7 +15,7 @@ breadcrumb_parent: shows/index.md
 Members only. Book a timed ticket online.
 
 **Visitor hours**<br>
-Saturday, 8 a.m.-6 p.m. and Sunday, 8 a.m.-4 p.m.
+Sat: Morning and afternoon · Sun: Morning and afternoon
 
 </div>
 <div class="show-intro__media">

@@ -20,10 +20,10 @@
   --upcoming-region: var(--region-light, var(--nilbc-rule));
   --upcoming-paper: color-mix(in srgb, var(--upcoming-region) 36%, var(--nilbc-paper));
   --upcoming-edge: color-mix(in srgb, var(--upcoming-region) 58%, var(--nilbc-ink));
-  --upcoming-visual-height: 8.65rem;
+  --upcoming-calendar-height: 8.65rem;
   display: grid;
-  grid-template-rows: 1fr auto;
-  gap: .6rem;
+  grid-template-rows: auto 1fr;
+  gap: .45rem;
   container-type: inline-size;
   min-inline-size: 0;
   padding: .7rem;
@@ -135,7 +135,6 @@
   flex-wrap: wrap;
   align-items: baseline;
   gap: .12rem .65rem;
-  margin-block-start: .32rem;
 }
 
 .md-typeset .upcoming-show__region {
@@ -151,7 +150,7 @@
   font-weight: 750;
 }
 
-.md-typeset .upcoming-show__heading :is(.upcoming-show__hours, .upcoming-show__access, .show-venue__address) {
+.md-typeset .upcoming-show__details :is(.upcoming-show__hours, .upcoming-show__access, .show-venue__address) {
   margin: .12rem 0 0;
 }
 
@@ -161,30 +160,54 @@
   font-size: .72rem;
 }
 
-.upcoming-show__visuals {
+.upcoming-show__body {
   display: grid;
+  grid-template-areas:
+    "details"
+    "map"
+    "calendar";
   gap: .52rem;
+  align-content: start;
   align-items: start;
   min-inline-size: 0;
 }
 
+.upcoming-show__details {
+  grid-area: details;
+  min-inline-size: 0;
+  line-height: 1.35;
+}
+
 @container (min-width: 12rem) {
-  .upcoming-show__visuals {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .upcoming-show__body {
+    grid-template-areas:
+      "details map"
+      "calendar calendar";
+    grid-template-columns: minmax(0, 1fr) min(42%, 11.5rem);
+  }
+}
+
+@container (min-width: 18rem) {
+  .upcoming-show__body {
+    grid-template-areas:
+      "details map"
+      "calendar map";
+    grid-template-rows: max-content 1fr;
   }
 }
 
 .upcoming-show :is(.upcoming-show__calendar, .show-venue__map) {
   box-sizing: border-box;
   inline-size: 100%;
-  block-size: var(--upcoming-visual-height);
   border: 1px solid var(--nilbc-rule);
   border-radius: .4rem;
   background: var(--nilbc-paper);
 }
 
 .upcoming-show__calendar {
+  grid-area: calendar;
   min-inline-size: 0;
+  block-size: var(--upcoming-calendar-height);
   padding: .36rem .45rem;
 }
 
@@ -225,8 +248,10 @@
 }
 
 .md-typeset .upcoming-show .show-venue--upcoming {
+  grid-area: map;
+  inline-size: 100%;
   margin: 0;
-  max-inline-size: 100%;
+  max-inline-size: 11.5rem;
   padding: 0;
   border: 0;
   background: transparent;
@@ -238,6 +263,15 @@
   margin: 0;
 }
 
+.md-typeset .upcoming-show .upcoming-show__map-link {
+  display: block;
+  border-radius: .4rem;
+}
+
+.upcoming-show__map-link:is(:hover, :focus-visible) .show-venue__map {
+  border-color: var(--nilbc-blue-deep);
+}
+
 .upcoming-show .show-venue__map--unavailable {
   display: grid;
   place-items: center;
@@ -245,7 +279,7 @@
   text-align: center;
 }
 
-.md-typeset .upcoming-show__heading .show-venue__address a {
+.md-typeset .upcoming-show__details .show-venue__address a {
   color: var(--nilbc-blue-deep);
   text-decoration: underline;
   text-underline-offset: .12em;

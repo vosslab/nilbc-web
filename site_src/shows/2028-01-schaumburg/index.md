@@ -12,7 +12,7 @@ breadcrumb_parent: shows/index.md
 130 S. Roselle Road, Schaumburg, IL 60193
 
 **Visitor hours**<br>
-Friday 9 a.m. to 6 p.m., Saturday 9 a.m. to 4 p.m., and Sunday 10 a.m. to 3 p.m.
+Fri: Morning and afternoon · Sat: Morning and afternoon · Sun: Morning and afternoon
 
 </div>
 <div class="show-intro__media">

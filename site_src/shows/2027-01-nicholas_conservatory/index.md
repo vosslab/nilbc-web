@@ -12,7 +12,7 @@ breadcrumb_parent: shows/index.md
 1354 N 2nd Street, Rockford, IL, 61107
 
 **Visitor hours**<br>
-Saturday and Sunday 10 a.m. to 3 p.m.
+Sat: Morning and afternoon · Sun: Morning and afternoon
 
 **Admission**<br>
 The display is included with regular admission.

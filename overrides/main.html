@@ -1,5 +1,8 @@
 {% extends "base.html" %}
 
+{% set has_show_photos = page and '<div class="show-record">' in page.content
+  and '<figure class="show-photo' in page.content %}
+
 {% block extrahead %}
   {{ super() }}
   {% if page and page.file.src_uri == "matchstick/instructions.md" %}
@@ -71,7 +74,7 @@
     {{ show_sequence(page.meta.show_sequence, "top") }}
   {% endif %}
   {% if page and (page.url.startswith(("builds/", "shows/", "standards/")) or page.url == "castle/")
-    and page.url != "shows/nearby/" and page.meta.template != "brick_table.html" %}
+    and page.meta.template != "brick_table.html" %}
     {% set ribbon_marker = "<!-- build-theme-ribbon -->" %}
     {% if ribbon_marker in content_html %}
       {% set intro, body = content_html.split(ribbon_marker, 1) %}
@@ -95,6 +98,9 @@
   {% if page and page.meta.show_sequence %}
     {{ show_sequence(page.meta.show_sequence, "bottom") }}
   {% endif %}
+  {% if has_show_photos %}
+    {% include "partials/show_photo_viewer.html" %}
+  {% endif %}
 {% endblock %}
 
 {% block scripts %}
@@ -117,7 +123,7 @@
   {% if page and "show-video" in page.content %}
     <script src="{{ 'assets/show_video.js' | url }}" defer></script>
   {% endif %}
-  {% if page and "show-photo-grid" in page.content %}
+  {% if has_show_photos %}
     <script src="{{ 'assets/show_photos.js' | url }}" defer></script>
   {% endif %}
 {% endblock %}

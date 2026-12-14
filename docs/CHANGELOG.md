@@ -2,6 +2,7 @@
 
 ### Additions and New Features
 
+- Open show photos in a full-browser viewer with looping photo navigation and a download link.
 - Add calendar downloads to upcoming show cards and iCalendar and Google Calendar links to show details.
 - Add matching five-button navigation rows above and below show pages for browsing by date or venue.
 - Give each upcoming show an equal-size, region-tinted card with a compact calendar, venue map,
@@ -18,6 +19,10 @@
 
 ### Fixes and Maintenance
 
+- Enlarge and shorten compact-map county labels and reduce the venue pin size on show pages.
+- Keep the Explore shows ribbon available on the ZIP finder.
+- Place full-proportion venue maps beside upcoming show details and link them to the show page.
+- Show morning, afternoon, and evening visitor periods on show cards, details, and calendar exports.
 - Clarify the opening prompt on the membership inquiry form.
 - Reduce spacing above page content and add Font Awesome icons alongside the compact Explore
   shows links.

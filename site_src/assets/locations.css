@@ -21,10 +21,7 @@
   fill: var(--region-light, #083f58);
 }
 
-.md-typeset #nearby-shows-title {
-  margin-block: clamp(.8rem, 4vh, 2.6rem) .6rem;
-  text-align: center;
-}
+.md-typeset #nearby-shows-title { text-align: center; }
 
 .md-typeset .nearby-shows {
   inline-size: min(100%, 27rem);

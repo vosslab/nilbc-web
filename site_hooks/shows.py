@@ -31,6 +31,7 @@ LOCATIONS = ROOT / "data" / "locations"
 VENUE_LOCATIONS_PATH = LOCATIONS / "venue_locations.yml"
 CHICAGO = ZoneInfo("America/Chicago")
 EVENT_TYPES = ("Library Show", "Club Show", "Convention", "Community Event")
+VISITOR_PERIODS = ("morning", "afternoon", "evening")
 ARCHIVE_FIRST_YEAR = 2002
 # Alternate hue families and fill grades from docs/COLOR_PALETTE.md.
 ARCHIVE_YEAR_COLORS = (
@@ -53,6 +54,7 @@ class Show:
 	venue: dict
 	date_ranges: tuple[tuple[date, date], ...]
 	data: dict
+	visitor_periods: tuple[tuple[date, tuple[str, ...]], ...] = ()
 
 	@property
 	def start(self) -> date:
@@ -85,6 +87,23 @@ class Show:
 	def is_past(self, today: date) -> bool:
 		"""Identify dated shows whose last day has passed."""
 		return self.has_exact_dates and self.end < today
+
+	def visitor_periods_text(
+		self, *, short_days: bool = False, within: tuple[date, date] | None = None,
+	) -> str:
+		"""Format the published periods for the show or one of its calendar ranges."""
+		start, end = within or (self.start, self.end)
+		day_format = "%a" if short_days else "%A"
+		if (end - start).days >= 7:
+			day_format += ", %b %-d"
+		labels = []
+		for day, periods in self.visitor_periods:
+			if start <= day <= end:
+				period_label = (
+					f"{', '.join(periods[:-1])} and {periods[-1]}" if len(periods) > 1 else periods[0]
+				)
+				labels.append(f"{day.strftime(day_format)}: {period_label.capitalize()}")
+		return " · ".join(labels)
 
 
 def catalog(*, include_unlisted: bool = False) -> list[Show]:
@@ -128,7 +147,8 @@ def catalog(*, include_unlisted: bool = False) -> list[Show]:
 		if not isinstance(holiday_builds, bool):
 			raise ValueError(f"{show_id}: holiday_builds must be a boolean")
 		name = event.get("name") or venues[venue_id].get("name", show_id)
-		show = Show(show_id, name, venue_id, venues[venue_id], date_ranges, event)
+		visitor_periods = _visitor_periods(event, show_id, date_ranges)
+		show = Show(show_id, name, venue_id, venues[venue_id], date_ranges, event, visitor_periods)
 		if show.event_type is not None and show.event_type not in EVENT_TYPES:
 			raise ValueError(f"{show_id}: unknown event type {show.event_type!r}")
 		if listed_as_show or include_unlisted:
@@ -191,6 +211,30 @@ def _date(value: object, show_id: str, field: str) -> date:
 		except ValueError as error:
 			raise ValueError(f"{show_id}: invalid {field} `{value}`") from error
 	raise ValueError(f"{show_id}: {field} needs an ISO date")
+
+
+def _visitor_periods(
+	event: dict, show_id: str, date_ranges: tuple[tuple[date, date], ...],
+) -> tuple[tuple[date, tuple[str, ...]], ...]:
+	"""Read only explicitly published periods on scheduled show days."""
+	raw = event.get("visitor_periods", {})
+	if not isinstance(raw, dict):
+		raise ValueError(f"{show_id}: visitor_periods must map dates to lists of periods")
+	if raw and "month" in event:
+		raise ValueError(f"{show_id}: visitor_periods require exact show dates")
+	days: dict[date, tuple[str, ...]] = {}
+	for key, periods in raw.items():
+		if not isinstance(key, str) and type(key) is not date:
+			raise ValueError(f"{show_id}: visitor_periods needs ISO dates")
+		day = _date(key, show_id, "visitor_periods")
+		if day in days or not any(start <= day <= end for start, end in date_ranges):
+			raise ValueError(f"{show_id}: visitor_periods needs a unique scheduled date, got {day}")
+		if not isinstance(periods, list) or not periods or any(period not in VISITOR_PERIODS for period in periods):
+			raise ValueError(f"{show_id}: visitor_periods for {day} needs morning, afternoon, or evening")
+		if len(set(periods)) != len(periods):
+			raise ValueError(f"{show_id}: visitor_periods for {day} repeats a period")
+		days[day] = tuple(period for period in VISITOR_PERIODS if period in periods)
+	return tuple(sorted(days.items()))
 
 
 def _today() -> date:

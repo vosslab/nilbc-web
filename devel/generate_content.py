@@ -131,8 +131,9 @@ def generated_outputs(
 	for show in shows:
 		path = root / "site_src" / "shows" / show.id / "index.md"
 		markdown = path.read_text(encoding="utf-8")
+		hours = show.visitor_periods_text(short_days=True) or show.data.get("archived_hours")
 		try:
-			updated = show_hours_markdown(markdown, show.data.get("hours"))
+			updated = show_hours_markdown(markdown, hours)
 		except ValueError as exc:
 			raise ValueError(f"{path.relative_to(root)}: {exc}") from exc
 		if updated != markdown:

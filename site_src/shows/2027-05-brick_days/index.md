@@ -14,7 +14,7 @@ Mid-America Center
 1 Arena Way, Council Bluffs, IA 51501
 
 **Visitor hours**<br>
-Saturday 10 a.m. to 5 p.m. and Sunday 10 a.m. to 4 p.m.
+Sat: Morning and afternoon · Sun: Morning and afternoon
 
 </div>
 <div class="show-intro__media">

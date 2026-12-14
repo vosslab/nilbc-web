@@ -12,7 +12,7 @@ breadcrumb_parent: shows/index.md
 1001 Wellington Ave, Elk Grove Village, IL 60007
 
 **Visitor hours**<br>
-Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.
+Sat: Morning and afternoon · Sun: Afternoon
 
 </div>
 <div class="show-intro__media">

@@ -6,7 +6,6 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date
 from html import escape
-import re
 
 import site_hooks.shows
 from site_hooks.calendar_exports import CalendarExport
@@ -14,11 +13,13 @@ from site_hooks.calendar_exports import CalendarExport
 
 @dataclass(frozen=True)
 class UpcomingVenue:
-	"""Keep venue text and the map separate so the address can span the card."""
+	"""Provide the venue details, basemap and fallback for an upcoming card."""
 
 	attributes: str
 	details_html: str
 	map_html: str
+	midwest_map: bool = False
+	map_note: str = "Venue map to be announced."
 
 
 VenueRenderer = Callable[[site_hooks.shows.Show], UpcomingVenue]
@@ -68,16 +69,11 @@ def _dates_html(show: site_hooks.shows.Show) -> str:
 
 
 def _hours_html(show: site_hooks.shows.Show) -> str:
-	"""Normalize conventional clock punctuation without changing the schedule's meaning."""
-	hours = show.data.get("hours")
+	"""Show the published visitor periods in a compact line."""
+	hours = show.visitor_periods_text(short_days=True)
 	if not hours:
 		return ""
-	label = str(hours)
-	label = re.sub(r"(\d):00\s*a\.m\.", r"\1am", label)
-	label = re.sub(r"(\d):00\s*p\.m\.", r"\1pm", label)
-	label = re.sub(r"\s*a\.m\.", "am", label)
-	label = re.sub(r"\s*p\.m\.", "pm", label)
-	return f'<p class="upcoming-show__hours">{escape(label)}</p>'
+	return f'<p class="upcoming-show__hours">{escape(hours)}</p>'
 
 
 def _access_html(show: site_hooks.shows.Show) -> str:
@@ -122,6 +118,21 @@ def _calendar_action(show: site_hooks.shows.Show, export: CalendarExport | None,
 	)
 
 
+def _map_panel(show: site_hooks.shows.Show, venue: UpcomingVenue, prefix: str) -> str:
+	"""Link the map to the show, using a text panel when coordinates are unavailable."""
+	classes = "show-venue show-venue--upcoming"
+	if venue.midwest_map:
+		classes += " show-venue--midwest"
+	if venue.map_html:
+		content = (
+			f'<a class="upcoming-show__map-link" href="{escape(prefix + show.id)}/" '
+			f'aria-label="View show details for {escape(show.name)}">{venue.map_html}</a>'
+		)
+	else:
+		content = f'<div class="show-venue__map show-venue__map--unavailable">{escape(venue.map_note)}</div>'
+	return f'<aside class="{classes}" aria-label="Show venue map">{content}</aside>'
+
+
 def _card_html(
 	show: site_hooks.shows.Show, today: date, venue: VenueRenderer, export: CalendarExport | None,
 	*, prefix: str, location: dict | None,
@@ -139,10 +150,11 @@ def _card_html(
 		f'<article class="upcoming-show" data-show-id="{escape(show.id)}" {show_venue.attributes}{coordinates}>'
 		'<header class="upcoming-show__heading">'
 		f"<h3>{site_hooks.shows._link(show, prefix)}</h3>"
-		f"{_calendar_action(show, export, prefix + '../')}"
+		f"{_calendar_action(show, export, prefix + '../')}</header>"
+		'<div class="upcoming-show__body"><div class="upcoming-show__details">'
 		f'<div class="upcoming-show__when"><p class="upcoming-show__dates">{_dates_html(show)}</p>{region_html}</div>'
-		f"{_hours_html(show)}{_access_html(show)}{show_venue.details_html}</header>"
-		f'<div class="upcoming-show__visuals">{calendar_html}{show_venue.map_html}</div>'
+		f"{_hours_html(show)}{_access_html(show)}{show_venue.details_html}</div>"
+		f"{_map_panel(show, show_venue, prefix)}{calendar_html}</div>"
 		"</article>"
 	)
 	return html

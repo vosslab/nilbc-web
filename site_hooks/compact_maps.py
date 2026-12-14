@@ -50,7 +50,8 @@ def venue_map_svg(
 	projection: dict[str, float],
 	ring_path: Callable[[list[list[float]], dict[str, float]], str],
 	line_path: Callable[[list[list[float]], dict[str, float]], str],
-	labels: str,
+	county_positions: dict[str, tuple[float, float]],
+	point: Callable[[float, float, dict[str, float]], tuple[float, float]],
 ) -> str:
 	"""Draw a compact Chicagoland venue map with shared regional geography."""
 	county_paths = "".join(
@@ -68,6 +69,7 @@ def venue_map_svg(
 		for name, lines in context["roads"].items() if name.startswith("IL-")
 		for line in lines
 	)
+	labels = _venue_map_labels(county_positions, projection, point)
 	style = (
 		":root{--land:#e1e5e8;--region-base:#f8f8f5;--line:#a3adb4;--label:#2b4352;"
 		"--road:#2559a4;--road-case:#fff8e7;--state-road:#a66c2d;--water-shore:#d6ece8;"
@@ -91,8 +93,9 @@ def venue_map_svg(
 		"letter-spacing:.02em;paint-order:stroke;stroke:var(--region-base);stroke-width:2;stroke-linejoin:round}"
 		".venue-map__lake-label{fill:var(--label);font:italic 19px "
 		"'Atkinson Hyperlegible Next',sans-serif;letter-spacing:.06em}"
-		".venue-map__county-label{fill:var(--label);font:600 13px 'Atkinson Hyperlegible Next',sans-serif;"
-		"letter-spacing:.03em;opacity:.72}"
+		".venue-map__county-label{fill:var(--label);font:600 24px 'Atkinson Hyperlegible Next',sans-serif;"
+		"letter-spacing:.03em;paint-order:stroke;stroke:var(--region-base);stroke-width:2;"
+		"stroke-linejoin:round;opacity:.84}"
 	)
 	return (
 		f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{view_box}"><style>{style}</style>'
@@ -108,3 +111,30 @@ def venue_map_svg(
 		f'<g class="venue-map__state-road">{state_roads}</g><g class="venue-map__road-case">{interstates}</g>'
 		f'<g class="venue-map__road">{interstates}</g>{county_paths}{labels}</svg>'
 	)
+
+
+def _venue_map_labels(
+	county_positions: dict[str, tuple[float, float]],
+	projection: dict[str, float],
+	point: Callable[[float, float, dict[str, float]], tuple[float, float]],
+) -> str:
+	"""Label the outer counties, Chicago, and Lake Michigan on the cropped map."""
+	parts = []
+	for name, (x, y) in county_positions.items():
+		if name == "McHenry":
+			x += 10
+		parts.append(
+			f'<text class="venue-map__county-label" x="{x:.1f}" y="{y:.1f}" '
+			f'text-anchor="middle">{escape(name)}</text>'
+		)
+	chicago_x, chicago_y = point(-87.55, 41.94, projection)
+	parts.append(
+		f'<text class="venue-map__label" x="{chicago_x:.1f}" y="{chicago_y:.1f}" '
+		'text-anchor="end">Chicago</text>'
+	)
+	lake_x, lake_y = point(-87.65, 42.23, projection)
+	parts.append(
+		f'<text class="venue-map__lake-label" x="{lake_x:.1f}" y="{lake_y:.1f}" text-anchor="middle">'
+		f'Lake<tspan x="{lake_x:.1f}" dy="1.15em">Michigan</tspan></text>'
+	)
+	return "".join(parts)

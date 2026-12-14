@@ -74,12 +74,12 @@ if (nearbySection && cardsTemplate && results) {
 
     function cardWithDistance(card, distance) {
       const clone = card.cloneNode(true);
-      const heading = clone.querySelector(".upcoming-show__heading");
-      if (heading) {
+      const details = clone.querySelector(".upcoming-show__details");
+      if (details) {
         const distanceElement = document.createElement("p");
         distanceElement.className = "upcoming-show__distance";
         distanceElement.textContent = `${distance.toFixed(1)} miles away`;
-        heading.append(distanceElement);
+        details.append(distanceElement);
       }
       return clone;
     }

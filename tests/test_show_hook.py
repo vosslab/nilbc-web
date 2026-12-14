@@ -69,6 +69,39 @@ def test_catalog_rejects_an_explicit_null_series(monkeypatch: object, tmp_path: 
 		shows.catalog()
 
 
+def test_catalog_validates_visitor_period_days_and_normalizes_their_order(
+	monkeypatch: object, tmp_path: Path,
+) -> None:
+	catalog_path = tmp_path / "shows.yml"
+	catalog_path.write_text(
+		"venues: {venue: {name: Venue}}\n"
+		"events:\n"
+		"- id: 2027-05-split\n"
+		"  venue: venue\n"
+		"  date_ranges: [[2027-05-01, 2027-05-02], [2027-05-15, 2027-05-16]]\n"
+		"  visitor_periods:\n"
+		"    '2027-05-16': [evening, morning, afternoon]\n"
+		"    '2027-05-01': [afternoon]\n",
+	)
+	monkeypatch.setattr(shows, "CATALOG_PATH", catalog_path)
+
+	show, = shows.catalog()
+
+	assert show.visitor_periods == (
+		(date(2027, 5, 1), ("afternoon",)),
+		(date(2027, 5, 16), ("morning", "afternoon", "evening")),
+	)
+	assert show.visitor_periods_text() == (
+		"Saturday, May 1: Afternoon · Sunday, May 16: Morning, afternoon and evening"
+	)
+
+	catalog_path.write_text(
+		catalog_path.read_text().replace("'2027-05-16'", "'2027-05-08'"),
+	)
+	with pytest.raises(ValueError, match="unique scheduled date"):
+		shows.catalog()
+
+
 def test_show_venue_uses_midwest_map_when_the_local_map_cannot_show_a_pin() -> None:
 	show = make_show(
 		"show", "Show", "venue", {"name": "Convention Center", "city": "Council Bluffs", "state": "IA"},
@@ -226,7 +259,7 @@ def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> No
 		return upcoming_cards.UpcomingVenue(
 			attributes=f' data-region="{show.venue["region"]}" style="--show-region: var(--region-color)"',
 			details_html='<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=1+Main+St">1 Main St</a></p>',
-			map_html='<aside class="show-venue"></aside>',
+			map_html='<svg class="show-venue__map"></svg>',
 		)
 
 	html = upcoming_cards.render_upcoming_cards(entries, date(2027, 4, 30), venue, {})
@@ -237,11 +270,20 @@ def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> No
 	]
 	assert "Sat&ndash;Sun, May 1&ndash;2</time>, 2027" in html
 	assert "Sat&ndash;Sun, May 15&ndash;16</time>, 2027" in html
-	assert "Sat: Morning and afternoon &middot; Sun: Afternoon" in html
+	assert "Sat: Morning and afternoon · Sun: Afternoon" in html
 	assert "9:00 a.m. to 5:00 p.m." not in html
 	assert html.count('class="upcoming-show__calendar"') == 2
 	assert 'data-region="Northwest Suburbs"' in html
 	assert 'https://www.google.com/maps/dir/?api=1&amp;destination=1+Main+St' in html
+
+
+def test_visit_card_hides_unpublished_periods_even_when_source_hours_exist() -> None:
+	show = make_show(
+		"2027-05-private-hours", "Private hours", "venue", {}, date(2027, 5, 1), date(2027, 5, 1),
+		{"source_hours": "9 a.m. to 5 p.m."},
+	)
+
+	assert upcoming_cards._hours_html(show) == ""
 
 
 def test_show_months_keeps_cross_month_show_through_its_last_day(monkeypatch: object) -> None:

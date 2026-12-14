@@ -12,7 +12,7 @@ breadcrumb_parent: shows/index.md
 500 N. Dunton Ave., Arlington Heights, IL, 60004
 
 **Visitor hours**<br>
-Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
+Sat: Morning and afternoon · Sun: Morning and afternoon
 
 </div>
 <div class="show-intro__media">

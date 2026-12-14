@@ -14,7 +14,7 @@ For source formats and build recovery, see [FILE_FORMATS.md](FILE_FORMATS.md) an
 | When you need to change | Edit | What the site updates |
 | --- | --- | --- |
 | A show, venue, or show statistics | [shows.yml](../data/shows.yml) and the show's Markdown | Listings and the individual show page |
-| Visitor hours | The event's `hours` in [shows.yml](../data/shows.yml), then `generate_content.py --show-hours` | Listings and the individual show page |
+| Visitor hours | The event's `visitor_periods` in [shows.yml](../data/shows.yml), then `generate_content.py --show-hours` | Listings, individual show pages, and calendar descriptions |
 | An individual show's story or photos | `site_src/shows/<event-id>/index.md` and its show folder | That show's page |
 | Photos featured in the gallery | [show_media.yml](../data/show_media.yml) | Show gallery and homepage spotlight |
 | A reusable venue exterior photo | [venue_photos.yml](../data/venue_photos.yml) and `site_src/assets/images/venues/` | Matching future or sparse show pages |
@@ -185,15 +185,25 @@ show's Markdown when it belongs there too.
 
 ### Typical show update
 
-When a host confirms visitor hours, edit the event's `hours` in [shows.yml](../data/shows.yml).
-Use plain text for the public schedule. Run this to update just the hours on show pages:
+In [shows.yml](../data/shows.yml), use `visitor_periods` to list confirmed visitor periods by
+show date. Each date can use `morning`, `afternoon`, or `evening`.
+
+```yaml
+visitor_periods:
+  '2027-02-06': [morning, afternoon]
+  '2027-02-07': [afternoon]
+```
+
+Use `source_hours` when keeping the exact hours from a host as a reference. The site publishes
+the broader periods. Add only dates with known visitor periods. Run this to update just the
+hours on show pages:
 
 ```bash
 source source_me.sh && python3 devel/generate_content.py --show-hours
 ```
 
-Add `--check` to list stale pages without writing. If you remove `hours` from the catalog, the
-next sync removes that page's Visitor hours paragraph. Preview the monthly chronology and the
+Add `--check` to list stale pages without writing. Removing `visitor_periods` removes the Visitor
+hours paragraph from a current show's page at the next sync. Preview the Visit listing and the
 individual show page. For a new event, verify the venue entry, add an approved item under
 `events:`, and create its Markdown page. Check exact dates in the calendar, Home, and ZIP finder
 when applicable.

@@ -242,7 +242,9 @@ def _show_venue_html(
 	address = venue_address(venue, location)
 	town = venue.get("city")
 	state = venue.get("state")
-	map_html, midwest_map = _venue_map_html(location, town, state, municipalities, local_bounds, asset_prefix="../../")
+	map_html, midwest_map = _venue_map_html(
+		location, town, state, municipalities, local_bounds, asset_prefix="../../", pin_radius=13,
+	)
 	card_class = "show-venue show-venue--midwest" if midwest_map else "show-venue"
 	parts = [
 		f'<aside class="{card_class}" {_region_attributes(_show_region(show))} aria-label="Show venue">',
@@ -274,19 +276,15 @@ def _upcoming_venue_html(
 	address = venue_address(venue, location)
 	town = venue.get("city")
 	state = venue.get("state")
-	map_html, midwest_map = _venue_map_html(location, town, state, municipalities, local_bounds, asset_prefix=asset_prefix)
-	classes = "show-venue show-venue--upcoming"
-	if midwest_map:
-		classes += " show-venue--midwest"
+	map_html, midwest_map = _venue_map_html(
+		location, town, state, municipalities, local_bounds, asset_prefix=asset_prefix, pin_radius=20,
+	)
 	link = _venue_map_link(address, town, state, address_link=True)
 	details = f'<p class="show-venue__address">{link}</p>' if link else ""
 	if map_html and location is None:
 		details += f'<p class="upcoming-show__map-note">Approximate pin: {escape(town)} town center.</p>'
-	if not map_html:
-		map_note = "Use the address for directions." if link else "Venue map to be announced."
-		map_html = f'<div class="show-venue__map show-venue__map--unavailable">{map_note}</div>'
-	map_panel = f'<aside class="{classes}" aria-label="Show venue map">{map_html}</aside>'
-	return UpcomingVenue(_region_attributes(_show_region(show)), details, map_panel)
+	map_note = "Use the address for directions." if link else "Venue map to be announced."
+	return UpcomingVenue(_region_attributes(_show_region(show)), details, map_html, midwest_map, map_note)
 
 
 def _is_in_map(coordinate: list[float] | tuple[float, float], bounds: tuple[float, ...]) -> bool:
@@ -313,6 +311,7 @@ def _venue_map_link(address: str | None, town: str | None, state: str | None, *,
 def _venue_map_html(
 	location: dict | None, town: str | None, state: str | None,
 	municipalities: dict[str, tuple[float, float]], local_bounds: tuple[float, ...], *, asset_prefix: str,
+	pin_radius: int,
 ) -> tuple[str, bool]:
 	"""Use the exact venue or town center and return whether it needs the wider map."""
 	coordinate = location["coordinates"] if location else municipalities.get(town) if town and state == "IL" else None
@@ -324,13 +323,14 @@ def _venue_map_html(
 	label = (town or state or "the Midwest") if midwest else None
 	map_html = _venue_pin_svg(
 		coordinate, local_bounds, location is not None, midwest_town=label, asset_prefix=asset_prefix,
+		pin_radius=pin_radius,
 	)
 	return map_html, midwest
 
 
 def _venue_pin_svg(
 	coordinate: list[float] | tuple[float, float], local_bounds: tuple[float, ...], exact: bool,
-	*, midwest_town: str | None, asset_prefix: str,
+	*, midwest_town: str | None, asset_prefix: str, pin_radius: int,
 ) -> str:
 	"""Place a pin using the same projection as its shared basemap."""
 	latitude, longitude = coordinate
@@ -351,7 +351,7 @@ def _venue_pin_svg(
 		label_x = max(label_margin, min(MAP_WIDTH - label_margin, x))
 		label_y = y + 54 if y < MAP_HEIGHT - 65 else y - 27
 		label = f'<text class="show-venue__map-label" x="{label_x:.1f}" y="{label_y:.1f}">{escape(midwest_town)}</text>'
-	radius = 19 if midwest_town else 20
+	radius = pin_radius - 1 if midwest_town else pin_radius
 	html = (
 		f'<svg class="show-venue__map" viewBox="{left} {top} {width} {height}" '
 		f'{accessibility} focusable="false">'
@@ -385,38 +385,16 @@ def _venue_map_base_svg(
 	projection = _projection(bounds)
 	view_box = " ".join(f"{value:.2f}" for value in _map_frame(bounds, projection))
 	context = _load_context()
-	labels = _venue_map_labels(counties, projection)
+	county_positions = {
+		county["name"]: _county_label_position(county["polygons"], projection)
+		for county in counties if county["name"] in COUNTY_LABELS
+	}
 	regions, _ = _regional_background_svg(counties, context, shows, municipalities, locations, projection)
 	return venue_map_svg(
 		counties, context, regions.replace("library-map__region-tint", "venue-map__region-tint"),
 		width=MAP_WIDTH, height=MAP_HEIGHT, view_box=view_box, projection=projection, ring_path=_ring_path,
-		line_path=_line_path, labels=labels,
+		line_path=_line_path, county_positions=county_positions, point=_point,
 	)
-
-
-def _venue_map_labels(counties: list[dict], projection: dict[str, float]) -> str:
-	"""Label Chicago, the lake, and outer counties without obscuring venue dots."""
-	county_labels = {"Kane", "Kendall", "Lake", "McHenry", "Will"}
-	parts = []
-	for county in counties:
-		if county["name"] not in county_labels:
-			continue
-		x, y = _county_label_position(county["polygons"], projection)
-		parts.append(
-			f'<text class="venue-map__county-label" x="{x:.1f}" y="{y:.1f}" '
-			f'text-anchor="middle">{escape(county["name"])} County</text>'
-		)
-	chicago_x, chicago_y = _point(-87.55, 41.94, projection)
-	parts.append(
-		f'<text class="venue-map__label" x="{chicago_x:.1f}" y="{chicago_y:.1f}" '
-		'text-anchor="end">Chicago</text>'
-	)
-	lake_x, lake_y = _point(-87.65, 42.23, projection)
-	parts.append(
-		f'<text class="venue-map__lake-label" x="{lake_x:.1f}" y="{lake_y:.1f}" text-anchor="middle">'
-		f'Lake<tspan x="{lake_x:.1f}" dy="1.15em">Michigan</tspan></text>'
-	)
-	return "".join(parts)
 
 
 def _load_counties() -> list[dict]:
