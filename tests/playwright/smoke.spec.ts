@@ -195,7 +195,9 @@ test("visitors can find a show, its history, and booking details", async ({ page
   const dates = await archive
     .locator("tbody time")
     .evaluateAll((times) => times.map((time) => time.getAttribute("datetime")));
-  expect(dates).toEqual([...dates].sort());
+  expect(dates).toEqual(
+    [...dates].sort((left, right) => String(left).localeCompare(String(right))),
+  );
 
   const villageButton = archive.getByRole("button", { name: "Village", exact: true });
   await villageButton.focus();

@@ -2,6 +2,8 @@
 
 ### Additions and New Features
 
+- Add calendar downloads to upcoming show cards and iCalendar and Google Calendar links to show details.
+- Add matching five-button navigation rows above and below show pages for browsing by date or venue.
 - Give each upcoming show an equal-size, region-tinted card with a compact calendar, venue map,
   linked address, and visitor hours. Use the library map palette on individual show maps.
 - Give the ZIP-code show finder its own page and link to it from Home and Visit.
@@ -12,9 +14,14 @@
 - Catalog loose images in `LOCAL_ONLY/` by SHA-256 and preserve every archive path.
   Save both local model captions, OCR, and image details in a resumable SQLite cache
   and a searchable JSON Lines export.
+- Let the image catalog runner caption a single archive folder and publish the full catalog.
 
 ### Fixes and Maintenance
 
+- Split the maintenance guide, library directory, and show archive styles into smaller files.
+- Validate published Matchstick instruction images and regenerate press listings from the catalog.
+- Clear codebase checks by writing PDF tool messages to the CLI streams, using an explicit archive
+  date comparator in Playwright, and applying the configured formatter.
 - Apply the repository code style to the archive caption runner.
 - Add April 3-4, 2027 visitor hours for the Huntley Area Public Library show.
 - Record that Hermes runs and verifies routine website maintenance.

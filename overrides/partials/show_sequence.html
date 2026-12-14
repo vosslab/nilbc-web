@@ -1,0 +1,35 @@
+{% macro control(step, target, unavailable, relation=none) %}
+  {% set paths = {
+    'previous_at_venue': 'M11 6l-6 6 6 6m8-12-6 6 6 6',
+    'previous': 'm15 6-6 6 6 6',
+    'archive': 'M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm3.3 0v16m5.4-16v16M4 9.3h16M4 14.7h16',
+    'next': 'm9 6 6 6-6 6',
+    'next_at_venue': 'm5 6 6 6-6 6m8-12 6 6-6 6',
+  } %}
+  {% set label = target.label if target else unavailable %}
+  <div class="show-sequence__item">
+    {% if target %}
+      <a class="show-sequence__control" data-show-step="{{ step }}" aria-label="{{ label | e }}"
+        href="{{ target.url | url }}"{% if relation %} rel="{{ relation }}"{% endif %}>
+    {% else %}
+      <button class="show-sequence__control" data-show-step="{{ step }}" aria-label="{{ label | e }}"
+        type="button" disabled>
+    {% endif %}
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="{{ paths[step] }}"/>
+      </svg>
+    {% if target %}</a>{% else %}</button>{% endif %}
+    <span class="show-sequence__tooltip" aria-hidden="true">{{ label | e }}</span>
+  </div>
+{% endmacro %}
+
+{% macro show_sequence(sequence, position) %}
+  <nav class="show-sequence show-sequence--{{ position }}" aria-label="Show navigation">
+    {{ control('previous_at_venue', sequence.previous_at_venue, 'No earlier show at this venue') }}
+    {{ control('previous', sequence.previous, 'No earlier show', 'prev') }}
+    {{ control('archive', {'url': 'shows/past-shows/', 'label': 'Browse all past shows'}, none) }}
+    {{ control('next', sequence.next, 'No later show', 'next') }}
+    {{ control('next_at_venue', sequence.next_at_venue, 'No later show at this venue') }}
+  </nav>
+{% endmacro %}

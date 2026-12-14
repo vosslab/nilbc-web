@@ -18,14 +18,17 @@ from shapely.geometry import Polygon
 
 if __package__ == "site_hooks":
 	from site_hooks.coverage_regions import coverage_background
-	from site_hooks.shows import Show, _ranges_label, _today, catalog, show_calendar_html, venue_locations
+	from site_hooks.shows import Show, _today, catalog, show_calendar_html, venue_locations
 else:
 	# MkDocs adds the hook directory to the import path while loading it.
 	from coverage_regions import coverage_background
-	from shows import Show, _ranges_label, _today, catalog, show_calendar_html, venue_locations
+	from shows import Show, _today, catalog, show_calendar_html, venue_locations
 
+from site_hooks.calendar_exports import CalendarExport, register_calendar_exports
 from site_hooks.compact_maps import midwest_map_svg, venue_map_svg
+from site_hooks.library_directory import render_library_directory, town_anchor, venue_anchor, venue_name
 from site_hooks.show_record import show_record_markdown
+from site_hooks.shows import venue_address
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,7 +40,6 @@ CONTEXT_PATH = LOCATION_DIRECTORY / "chicagoland_context.json"
 MIDWEST_STATES_PATH = LOCATION_DIRECTORY / "midwest_states.json"
 MARKER = "<!-- library-show-map -->"
 DIRECTORY_MARKER = "<!-- library-show-directory -->"
-DIRECTORY_RECENT_SHOWS = 4
 SHOW_PAGE_PATTERN = re.compile(r"shows/([a-z0-9][a-z0-9_-]*)/index\.md")
 VENUE_MAP_ASSET = "assets/maps/chicagoland.svg"
 MIDWEST_MAP_ASSET = "assets/maps/midwest.svg"
@@ -47,6 +49,7 @@ NEUTRAL_REGION_COLORS = ("#d6cbb8", "#595449")
 # MkDocs calls on_files before rendering pages. It creates this complete card mapping once.
 SHOW_VENUE_CARDS: dict[str, str] = {}
 SHOW_CALENDARS: dict[str, str] = {}
+SHOW_CALENDAR_EXPORTS: dict[str, CalendarExport] = {}
 
 MAP_WIDTH = 680
 MAP_HEIGHT = 590
@@ -98,11 +101,14 @@ REGION_COLORS = {
 
 def on_files(files: Files, config: MkDocsConfig) -> Files:
 	"""Generate the shared basemaps and cache the individual show venue cards."""
-	global SHOW_VENUE_CARDS, SHOW_CALENDARS
+	global SHOW_VENUE_CARDS, SHOW_CALENDARS, SHOW_CALENDAR_EXPORTS
 	locations = venue_locations()
 	municipalities = _load_municipalities()
 	events = catalog(include_unlisted=True)
 	SHOW_CALENDARS = {show.id: show_calendar_html(show) for show in events}
+	SHOW_CALENDAR_EXPORTS = register_calendar_exports(
+		files, config, events, _today(), lambda show: venue_address(show.venue, locations.get(show.venue_id)),
+	)
 	SHOW_VENUE_CARDS = {
 		show.id: _show_venue_html(show, locations, municipalities) for show in events
 	}
@@ -124,7 +130,7 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 			raise ValueError(f"shows/library-directory.md must contain one {DIRECTORY_MARKER} marker")
 		today = _today()
 		towns = _library_towns(catalog(), today, _load_municipalities())
-		return markdown.replace(DIRECTORY_MARKER, _directory_html(towns, venue_locations(), today))
+		return markdown.replace(DIRECTORY_MARKER, render_library_directory(towns, venue_locations(), today, _show_region))
 	if page.file.src_uri == "shows/index.md":
 		if markdown.count(UPCOMING_CARDS_MARKER) != 1:
 			raise ValueError(f"shows/index.md must contain one {UPCOMING_CARDS_MARKER} marker")
@@ -133,6 +139,7 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 		municipalities = _load_municipalities()
 		cards = render_upcoming_cards(
 			catalog(), _today(), lambda show: _upcoming_venue_html(show, locations, municipalities),
+			SHOW_CALENDAR_EXPORTS,
 		)
 		return markdown.replace(UPCOMING_CARDS_MARKER, cards)
 	show_match = SHOW_PAGE_PATTERN.fullmatch(page.file.src_uri)
@@ -141,7 +148,9 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 	show_id = show_match.group(1)
 	if show_id not in SHOW_VENUE_CARDS:
 		raise ValueError(f"{show_id}: generated show page has no venue card")
-	return show_record_markdown(markdown, SHOW_VENUE_CARDS[show_id], SHOW_CALENDARS[show_id])
+	return show_record_markdown(
+		markdown, SHOW_VENUE_CARDS[show_id], SHOW_CALENDARS[show_id], SHOW_CALENDAR_EXPORTS.get(show_id),
+	)
 
 
 def render_library_map(shows: list[Show], today: date) -> str:
@@ -221,16 +230,16 @@ def _show_venue_html(
 ) -> str:
 	"""Render one self-contained venue card with an exact or town-center map pin."""
 	venue = show.venue
-	venue_name = _venue_name(show)
+	name = venue_name(show)
 	location = locations.get(show.venue_id)
-	address = _venue_address(venue, location)
+	address = venue_address(venue, location)
 	town = venue.get("city")
 	state = venue.get("state")
 	map_html, midwest_map = _venue_map_html(location, town, state, municipalities, asset_prefix="../../")
 	card_class = "show-venue show-venue--midwest" if midwest_map else "show-venue"
 	parts = [
 		f'<aside class="{card_class}" {_region_attributes(_show_region(show))} aria-label="Show venue">',
-		f'<p class="show-venue__name">{escape(venue_name)}</p>',
+		f'<p class="show-venue__name">{escape(name)}</p>',
 	]
 	if address:
 		parts.append(f'<p class="show-venue__address">{escape(address)}</p>')
@@ -252,7 +261,7 @@ def _upcoming_venue_html(
 	"""Render the compact map before its linked address in an upcoming-show card."""
 	venue = show.venue
 	location = locations.get(show.venue_id)
-	address = _venue_address(venue, location)
+	address = venue_address(venue, location)
 	town = venue.get("city")
 	state = venue.get("state")
 	map_html, midwest_map = _venue_map_html(location, town, state, municipalities, asset_prefix="../")
@@ -272,21 +281,6 @@ def _upcoming_venue_html(
 		parts.append(f"<p>Approximate pin: {escape(town)} town center.</p>")
 	parts.append("</aside>")
 	return _region_attributes(_show_region(show)), "".join(parts)
-
-
-def _venue_address(venue: dict, location: dict | None) -> str | None:
-	"""Use the verified location address or a complete address in the catalog."""
-	if location is not None:
-		return location["address"]
-	street = venue.get("address")
-	town = venue.get("city")
-	state = venue.get("state")
-	if not (street and town and state):
-		return None
-	address = f"{street}, {town}, {state}"
-	if venue.get("postal_code"):
-		address += f" {venue['postal_code']}"
-	return address
 
 
 def _is_in_map(coordinate: list[float] | tuple[float, float], bounds: tuple[float, ...] = MAP_BOUNDS) -> bool:
@@ -780,7 +774,7 @@ def _markers_svg(
 		if any(venue_id not in locations for venue_id in venues):
 			latitude, longitude = municipalities[town]
 			point = _point(longitude, latitude, projection)
-			pins.append((point, _town_anchor(town), f"{town}: town center", True))
+			pins.append((point, town_anchor(town), f"{town}: town center", True))
 		for venue_id, show_list in venues.items():
 			location = locations.get(venue_id)
 			if location is None or (shared_geneva and venue_id == GENEVA_FORMER_LIBRARY):
@@ -788,9 +782,9 @@ def _markers_svg(
 			latitude, longitude = location["coordinates"]
 			point = _point(longitude, latitude, projection)
 			if shared_geneva and venue_id == GENEVA_CURRENT_LIBRARY:
-				pins.append((point, _town_anchor(town), "Geneva Public Library", False))
+				pins.append((point, town_anchor(town), "Geneva Public Library", False))
 			else:
-				pins.append((point, _venue_anchor(venue_id), _venue_name(show_list[0]), False))
+				pins.append((point, venue_anchor(venue_id), venue_name(show_list[0]), False))
 
 	left, top, right, bottom = frame
 	pins = [pin for pin in pins if left <= pin[0][0] <= right and top <= pin[0][1] <= bottom]
@@ -876,118 +870,3 @@ def _geographic_bounds(polygons: list[list[list[float]]]) -> tuple[float, float,
 	minimum_latitude = min(point[1] for point in points)
 	maximum_latitude = max(point[1] for point in points)
 	return minimum_longitude, maximum_longitude, minimum_latitude, maximum_latitude
-
-
-def _directory_html(towns: dict[str, dict[str, list[Show]]], locations: dict[str, dict], today: date) -> str:
-	"""Render one card per venue in town and branch order."""
-	if not towns:
-		return "<p>Library shows will appear here as the catalog is mapped.</p>"
-	entries = []
-	for town, venues in towns.items():
-		town_anchor = _town_anchor(town)
-		branches = sorted(venues.values(), key=lambda shows: _venue_name(shows[0]).casefold())
-		for show_list in branches:
-			entries.append(_library_card(town, show_list, locations.get(show_list[0].venue_id), town_anchor, today))
-			# A shared pin starts at that town's first card in reading order.
-			town_anchor = ""
-	carousel = (
-		'<section class="library-carousel" hidden aria-label="Browse library cards" aria-roledescription="carousel">'
-		'<div class="library-carousel__scene"><div class="library-carousel__ring" aria-hidden="true"></div>'
-		'<a class="library-carousel__open"></a></div>'
-		'<div class="library-carousel__controls"><button type="button" data-step="-1">Previous</button>'
-		'<output aria-live="polite" aria-atomic="true"></output><button type="button" data-step="1">Next</button>'
-		'<a href="#library-cards">All library cards</a></div></section>'
-	)
-	return (
-		f'{carousel}<div class="library-directory" id="library-cards" tabindex="-1">{"".join(entries)}</div>'
-		'<script src="../../assets/library_carousel.js" defer></script>'
-	)
-
-
-def _library_card(town: str, shows: list[Show], location: dict | None, town_anchor: str, today: date) -> str:
-	"""Keep the town and venue fragment targets with the corresponding card content."""
-	show = shows[0]
-	venue_anchor = _venue_anchor(show.venue_id)
-	heading_id = f"{venue_anchor}-heading"
-	town_attributes = f' id="{town_anchor}" tabindex="-1"' if town_anchor else ""
-	address = _venue_address(show.venue, location)
-	directions = ""
-	if address:
-		url = f"https://www.google.com/maps/dir/?api=1&destination={quote_plus(address)}"
-		address_html = escape(address)
-		directions = (
-			f'<p class="library-directory__address">{address_html}<br />'
-			f'<a href="{escape(url)}" aria-label="Directions to {address_html}">Directions</a></p>'
-		)
-	recent_links = "".join(_show_link(show) for show in shows[:DIRECTORY_RECENT_SHOWS])
-	earlier_shows = shows[DIRECTORY_RECENT_SHOWS:]
-	earlier_dates = ""
-	if earlier_shows:
-		earlier_links = "".join(_show_link(show) for show in earlier_shows)
-		earlier_dates = (
-			'<details class="library-directory__earlier">'
-			f'<summary>Earlier dates ({len(earlier_shows)})</summary>'
-			f'<ul class="library-directory__shows" role="list">{earlier_links}</ul></details>'
-		)
-	list_heading = "Past shows" if show.is_past(today) else "Show dates"
-	card = (
-		f'<article class="library-directory__card" id="{venue_anchor}" '
-		f'tabindex="-1" aria-labelledby="{heading_id}">'
-		f'<h2 id="{heading_id}">{escape(_venue_name(show))}</h2>'
-		f'<p class="library-directory__location"{town_attributes}>'
-		f"{escape(town)} &middot; {escape(_show_region(show))}</p>"
-		f'{directions}<div class="library-directory__ledger"><h3>{list_heading}</h3>'
-		f'<ul class="library-directory__shows" role="list">{recent_links}</ul>{earlier_dates}</div>'
-		"</article>"
-	)
-	return card
-
-
-def _show_link(show: Show) -> str:
-	"""Link a show by date, omitting a venue-name duplicate in its own listing."""
-	date_label = _date_label(show)
-	date_html = (
-		f'<time datetime="{show.start.isoformat()}">'
-		f"{escape(date_label)}</time>"
-	)
-	venue_name = _venue_name(show)
-	if show.name == venue_name:
-		link_text = date_html
-	else:
-		link_text = f'{date_html} <span class="library-directory__show-name">{escape(show.name)}</span>'
-	link = f'<a href="../{escape(show.id)}/">{link_text}</a>'
-	item = f"<li>{link}</li>"
-	return item
-
-
-def _venue_name(show: Show) -> str:
-	"""Return the catalog venue name, which is required for a linked library listing."""
-	name = show.venue["name"]
-	if not isinstance(name, str):
-		raise ValueError(f"{show.venue_id}: venue name needs text")
-	return name
-
-
-def _date_label(show: Show) -> str:
-	"""Format a show date range in a compact, scan-friendly form."""
-	if len(show.date_ranges) > 1:
-		return _ranges_label(show.date_ranges, "%b %-d")
-	if show.start == show.end:
-		label = show.start.strftime("%b %-d, %Y")
-	elif show.start.year == show.end.year and show.start.month == show.end.month:
-		label = f"{show.start.strftime('%b %-d')}-{show.end.strftime('%-d, %Y')}"
-	else:
-		label = f"{show.start.strftime('%b %-d, %Y')}-{show.end.strftime('%b %-d, %Y')}"
-	return label
-
-
-def _town_anchor(town: str) -> str:
-	"""Generate stable unique section identifiers from municipality names."""
-	slug = re.sub(r"[^a-z0-9]+", "-", town.casefold()).strip("-")
-	anchor = f"library-town-{slug}"
-	return anchor
-
-
-def _venue_anchor(venue_id: str) -> str:
-	"""Use the catalog key for a stable library directory destination."""
-	return f"library-venue-{escape(venue_id)}"

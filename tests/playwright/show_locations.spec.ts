@@ -132,6 +132,69 @@ test("Visit gives every upcoming show its own compact, mapped card", async ({ pa
   await expectEqualCardGeometry(page, 1440);
 });
 
+test("upcoming shows offer accurate calendar downloads and Google Calendar links", async ({
+  page,
+}) => {
+  await page.goto("/shows/");
+  const elkCard = page.locator('.upcoming-show[data-show-id="2027-05-elk_grove_village"]');
+  await expect(elkCard).toBeVisible();
+  const cardDownload = elkCard.locator("a.upcoming-show__calendar-download[download]");
+  await expect(cardDownload).toHaveAccessibleName(/Elk Grove Village Public Library/);
+  const cardHref = await cardDownload.getAttribute("href");
+  expect(cardHref).not.toBeNull();
+  expect(new URL(cardHref!, page.url()).pathname).toBe(
+    "/assets/calendars/2027-05-elk_grove_village.ics",
+  );
+
+  const downloadStarted = page.waitForEvent("download");
+  await cardDownload.click();
+  const download = await downloadStarted;
+  expect(await download.failure()).toBeNull();
+  expect(download.suggestedFilename()).toBe("2027-05-elk_grove_village.ics");
+
+  const calendarResponse = await page.request.get(new URL(cardHref!, page.url()).href);
+  expect(calendarResponse.ok()).toBe(true);
+  const calendar = (await calendarResponse.text()).replace(/\r?\n[ \t]/g, "");
+  expect(calendar).toContain("BEGIN:VCALENDAR\r\n");
+  expect(calendar).toContain("DTSTART;VALUE=DATE:20270515");
+  expect(calendar).toContain("DTEND;VALUE=DATE:20270517");
+  expect(calendar).toContain("LOCATION:1001 Wellington Ave\\, Elk Grove Village\\, IL 60007");
+  expect(calendar).toContain("Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.");
+
+  await page.goto("/shows/2027-05-elk_grove_village/");
+  const detailLinks = page.locator(".show-record__calendar-links");
+  await expect(detailLinks).toBeVisible();
+  const detailDownload = detailLinks.getByRole("link", { name: "Download calendar file (.ics)" });
+  await expect(detailDownload).toHaveAttribute("download", "");
+  const detailHref = await detailDownload.getAttribute("href");
+  expect(new URL(detailHref!, page.url()).pathname).toBe(
+    "/assets/calendars/2027-05-elk_grove_village.ics",
+  );
+  const google = detailLinks.getByRole("link", { name: "Add to Google Calendar" });
+  const googleHref = await google.getAttribute("href");
+  const googleUrl = new URL(googleHref!);
+  expect(googleUrl.origin).toBe("https://calendar.google.com");
+  expect(googleUrl.searchParams.get("action")).toBe("TEMPLATE");
+  expect(googleUrl.searchParams.get("dates")).toBe("20270515/20270517");
+  expect(googleUrl.searchParams.get("text")).toBe("Elk Grove Village Public Library");
+  expect(googleUrl.searchParams.get("location")).toBe(
+    "1001 Wellington Ave, Elk Grove Village, IL 60007",
+  );
+  expect(googleUrl.searchParams.get("details")).toContain(
+    "Saturday 9 a.m. to 5 p.m. and Sunday 1 to 5 p.m.",
+  );
+
+  await page.goto("/shows/2022-10-elk_grove_village/");
+  await expect(page.locator(".show-record__calendar-links")).toHaveCount(0);
+
+  await page.goto("/shows/");
+  const tinleyCard = page.locator('.upcoming-show[data-show-id="2028-11-tinley_park"]');
+  await expect(tinleyCard).toBeVisible();
+  await expect(tinleyCard.getByRole("button", { name: /dates to be announced/i })).toBeDisabled();
+  await page.goto("/shows/2028-11-tinley_park/");
+  await expect(page.locator(".show-record__calendar-links")).toHaveCount(0);
+});
+
 async function loadNearbyFixture(page: Page): Promise<void> {
   const fixture = `
     <script defer src="/assets/nearby_shows.js"></script>
@@ -471,4 +534,140 @@ test("show pages pair their real venue with a compact local map", async ({ brows
   ).toBe(true);
 
   await phone.close();
+});
+
+test("show pages keep compact chronological navigation in a fixed, repeatable row", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/shows/2022-10-elk_grove_village/");
+
+  const sequences = page.getByRole("navigation", { name: "Show navigation" });
+  await expect(sequences).toHaveCount(2);
+  const topSequence = page.locator('nav.show-sequence--top[aria-label="Show navigation"]');
+  const bottomSequence = page.locator('nav.show-sequence--bottom[aria-label="Show navigation"]');
+  await expect(topSequence).toHaveCount(1);
+  await expect(bottomSequence).toHaveCount(1);
+
+  const steps = ["previous_at_venue", "previous", "archive", "next", "next_at_venue"];
+  for (const sequence of [topSequence, bottomSequence]) {
+    await expect(sequence.locator(".show-sequence__control")).toHaveCount(steps.length);
+    await expect(sequence.locator(".show-sequence__tooltip")).toHaveCount(steps.length);
+    for (const step of steps) {
+      await expect(sequence.locator(`[data-show-step="${step}"]`)).toHaveCount(1);
+      await expect(
+        sequence.locator(
+          `.show-sequence__item:has([data-show-step="${step}"]) .show-sequence__tooltip`,
+        ),
+      ).toHaveCount(1);
+    }
+  }
+  const [topContract, bottomContract] = await sequences.evaluateAll((rows) =>
+    rows.map((row) =>
+      Array.from(row.querySelectorAll(".show-sequence__control"), (control) => ({
+        step: control.getAttribute("data-show-step"),
+        href: control.getAttribute("href"),
+        label: control.getAttribute("aria-label"),
+        disabled: control instanceof HTMLButtonElement && control.disabled,
+      })),
+    ),
+  );
+  expect(topContract?.map((control) => control.step)).toEqual(steps);
+  expect(bottomContract).toEqual(topContract);
+
+  const expectedLinks = [
+    [
+      "previous_at_venue",
+      "/shows/2017-10-elk_grove_village/",
+      "Previous at Elk Grove Village: October 2017",
+    ],
+    ["previous", "/shows/2022-09-cary/", "Previous show: Cary, September 2022"],
+    ["archive", "/shows/past-shows/", "Browse all past shows"],
+    ["next", "/shows/2022-12-cantigny/", "Next show: Cantigny, December 2022"],
+    ["next_at_venue", "/shows/2027-05-elk_grove_village/", "Next at Elk Grove Village: May 2027"],
+  ] as const;
+  for (const [step, expectedPath, expectedLabel] of expectedLinks) {
+    const control = topSequence.locator(`[data-show-step="${step}"]`);
+    await expect(control).toHaveAccessibleName(expectedLabel);
+    const href = await control.getAttribute("href");
+    expect(href).not.toBeNull();
+    expect(new URL(href!, page.url()).pathname).toBe(expectedPath);
+  }
+
+  const breadcrumb = page.getByRole("navigation", { name: "Breadcrumbs" });
+  const title = page.getByRole("heading", { level: 1 });
+  const [breadcrumbBox, topBox, titleBox] = await Promise.all([
+    breadcrumb.boundingBox(),
+    topSequence.boundingBox(),
+    title.boundingBox(),
+  ]);
+  expect(breadcrumbBox).not.toBeNull();
+  expect(topBox).not.toBeNull();
+  expect(titleBox).not.toBeNull();
+  expect(topBox!.y).toBeGreaterThanOrEqual(breadcrumbBox!.y + breadcrumbBox!.height - 1);
+  expect(titleBox!.y).toBeGreaterThanOrEqual(topBox!.y + topBox!.height - 1);
+
+  const tooltip = topSequence.locator(
+    '.show-sequence__item:has([data-show-step="previous"]) .show-sequence__tooltip',
+  );
+  await expect(tooltip).toBeHidden();
+  await topSequence.locator('[data-show-step="previous"]').hover();
+  await expect(tooltip).toBeVisible();
+  await expect(tooltip).toHaveText("Previous show: Cary, September 2022");
+  await page.keyboard.press("Escape");
+  await expect(tooltip).toBeHidden();
+  const previousControl = topSequence.locator('[data-show-step="previous"]');
+  await previousControl.focus();
+  await expect(tooltip).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(tooltip).toBeHidden();
+  await expect(previousControl).toBeFocused();
+
+  await page.goto("/shows/2028-11-tinley_park/");
+  const endpointSequence = page.locator('nav.show-sequence--top[aria-label="Show navigation"]');
+  for (const step of ["next", "next_at_venue"]) {
+    const control = endpointSequence.locator(`[data-show-step="${step}"]`);
+    await expect(control).toHaveJSProperty("tagName", "BUTTON");
+    await expect(control).toBeDisabled();
+  }
+
+  await page.goto("/shows/2022-09-cary/");
+  const firstNext = page
+    .locator('nav.show-sequence--top[aria-label="Show navigation"]')
+    .locator('[data-show-step="next"]');
+  const firstNextBox = await firstNext.boundingBox();
+  expect(firstNextBox).not.toBeNull();
+  await page.mouse.click(
+    firstNextBox!.x + firstNextBox!.width / 2,
+    firstNextBox!.y + firstNextBox!.height / 2,
+  );
+  await expect(page).toHaveURL(/\/shows\/2022-10-elk_grove_village\/$/);
+
+  const repeatedNext = page
+    .locator('nav.show-sequence--top[aria-label="Show navigation"]')
+    .locator('[data-show-step="next"]');
+  const repeatedNextBox = await repeatedNext.boundingBox();
+  expect(repeatedNextBox).not.toBeNull();
+  expect(Math.abs(repeatedNextBox!.x - firstNextBox!.x)).toBeLessThan(1);
+  expect(Math.abs(repeatedNextBox!.y - firstNextBox!.y)).toBeLessThan(1);
+  await page.mouse.click(
+    firstNextBox!.x + firstNextBox!.width / 2,
+    firstNextBox!.y + firstNextBox!.height / 2,
+  );
+  await expect(page).toHaveURL(/\/shows\/2022-12-cantigny\/$/);
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  const mobileSequence = page.locator('nav.show-sequence--top[aria-label="Show navigation"]');
+  const mobileBoxes = await mobileSequence
+    .locator(".show-sequence__control")
+    .evaluateAll((controls) => controls.map((control) => control.getBoundingClientRect().toJSON()));
+  expect(mobileBoxes).toHaveLength(steps.length);
+  for (const box of mobileBoxes) {
+    expect(Math.abs(box.width - mobileBoxes[0].width)).toBeLessThan(1);
+    expect(Math.abs(box.height - mobileBoxes[0].height)).toBeLessThan(1);
+    expect(Math.abs(box.y - mobileBoxes[0].y)).toBeLessThan(1);
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(
+    true,
+  );
 });

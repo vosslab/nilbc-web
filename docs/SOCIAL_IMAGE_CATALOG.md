@@ -56,8 +56,10 @@ source source_me.sh && python3 tools/catalog_local_images.py
 
 The tool runs Moondream and ViT-GPT2 in separate processes so each has its own Metal runtime.
 It saves each model result by image hash in `LOCAL_ONLY/catalog/image_catalog.sqlite3` and refreshes
-the JSON Lines file every 100 attempts and on exit. Rerun it to process new images and retry partial records. Use `--inventory-only` to scan paths and hashes without inference,
-or `--export-only` to refresh the JSON Lines file from saved progress.
+the JSON Lines file every 100 attempts and on exit. Rerun it to process new images and retry partial
+records. Pass `--folder photos/SOURCE/YYYY/SHOW-ID` to run inference on one show folder and still
+publish the full catalog. Use `--inventory-only` to scan paths and hashes without inference or
+`--export-only` to refresh the JSON Lines file from saved progress.
 
 The scan covers loose images and links to files within the archive. It renders SVGs and
 describes the first frame of animated images. Images packed in ZIP or TAR files and

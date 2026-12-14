@@ -8,6 +8,7 @@ from html import escape
 import re
 
 import site_hooks.shows
+from site_hooks.calendar_exports import CalendarExport
 
 
 VenueRenderer = Callable[[site_hooks.shows.Show], tuple[str, str]]
@@ -89,7 +90,30 @@ def _calendar_html(show: site_hooks.shows.Show, today: date) -> str:
 	return html
 
 
-def _card_html(show: site_hooks.shows.Show, today: date, venue: VenueRenderer) -> str:
+def _calendar_action(show: site_hooks.shows.Show, export: CalendarExport | None) -> str:
+	"""Add a compact calendar download without changing the card's title order."""
+	icon = (
+		'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" '
+		'stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
+		'<rect x="3" y="5" width="18" height="16" rx="2"/> '
+		'<path d="M3 10h18M8 3v4m8-4v4m-4 6v5m-2.5-2.5h5"/></svg>'
+	)
+	classes = 'class="upcoming-show__calendar-download"'
+	name = escape(show.name)
+	if export is None:
+		return (
+			f'<button {classes} type="button" disabled aria-label="Calendar dates to be announced for {name}" '
+			f'title="Calendar dates to be announced">{icon}</button>'
+		)
+	return (
+		f'<a {classes} href="../{escape(export.asset_path)}" download '
+		f'aria-label="Download calendar file for {name} (.ics)" title="Download calendar file (.ics)">{icon}</a>'
+	)
+
+
+def _card_html(
+	show: site_hooks.shows.Show, today: date, venue: VenueRenderer, export: CalendarExport | None,
+) -> str:
 	"""Render one show card with separate calendar and venue visuals."""
 	attributes, venue_panel = venue(show)
 	calendar_html = _calendar_html(show, today)
@@ -99,6 +123,7 @@ def _card_html(show: site_hooks.shows.Show, today: date, venue: VenueRenderer) -
 		f'<article class="upcoming-show" data-show-id="{escape(show.id)}"{attributes}>'
 		'<header class="upcoming-show__heading">'
 		f"<h3>{site_hooks.shows._link(show)}</h3>"
+		f"{_calendar_action(show, export)}"
 		f'<p class="upcoming-show__dates">{_dates_html(show)}</p>'
 		f"{_hours_html(show)}{_access_html(show)}{region_html}</header>"
 		f'<div class="upcoming-show__visuals">{calendar_html}{venue_panel}</div>'
@@ -108,14 +133,14 @@ def _card_html(show: site_hooks.shows.Show, today: date, venue: VenueRenderer) -
 
 
 def render_upcoming_cards(
-	shows: list[site_hooks.shows.Show], today: date, venue: VenueRenderer,
+	shows: list[site_hooks.shows.Show], today: date, venue: VenueRenderer, exports: dict[str, CalendarExport],
 ) -> str:
 	"""Render each current or future catalog event as an independent show card."""
 	upcoming = [show for show in shows if site_hooks.shows._next_date(show, today) is not None]
 	if not upcoming:
 		return "<p>Check back for our next show.</p>"
 	upcoming.sort(key=lambda show: (site_hooks.shows._next_date(show, today), show.id))
-	cards = "".join(_card_html(show, today, venue) for show in upcoming)
+	cards = "".join(_card_html(show, today, venue, exports.get(show.id)) for show in upcoming)
 	html = (
 		'<section class="upcoming-shows" aria-labelledby="upcoming-shows-title">'
 		'<h2 id="upcoming-shows-title">Upcoming shows</h2>'

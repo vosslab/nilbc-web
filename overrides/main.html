@@ -21,6 +21,7 @@
 {% endblock %}
 
 {% block content %}
+  {% from "partials/show_sequence.html" import show_sequence with context %}
   {% macro show_discovery(discovery) %}
     <nav class="show-discovery" aria-label="Explore related shows and builds">
       <p class="show-discovery__title">Explore related shows and builds</p>
@@ -66,6 +67,9 @@
     </nav>
   {% endmacro %}
   {% set content_html = super() %}
+  {% if page and page.meta.show_sequence %}
+    {{ show_sequence(page.meta.show_sequence, "top") }}
+  {% endif %}
   {% if page and (page.url.startswith(("builds/", "shows/", "standards/")) or page.url == "castle/") and page.meta.template != "brick_table.html" %}
     {% set ribbon_marker = "<!-- build-theme-ribbon -->" %}
     {% if ribbon_marker in content_html %}
@@ -87,23 +91,8 @@
   {% if page and page.meta.show_discovery %}
     {{ show_discovery(page.meta.show_discovery) }}
   {% endif %}
-  {% if page and (page.meta.show_previous or page.meta.show_next) %}
-    <nav class="show-sequence" aria-label="Shows by date">
-      {% if page.meta.show_previous %}
-        {% set previous = page.meta.show_previous %}
-        <a href="{{ previous.url | url }}" rel="prev">
-          <span class="show-sequence__direction"><span aria-hidden="true">&laquo;</span> Previous show</span>
-          {{ previous.name | e }} <span class="show-sequence__month">({{ previous.month }})</span>
-        </a>
-      {% endif %}
-      {% if page.meta.show_next %}
-        {% set next_show = page.meta.show_next %}
-        <a href="{{ next_show.url | url }}" rel="next">
-          <span class="show-sequence__direction">Next show <span aria-hidden="true">&raquo;</span></span>
-          {{ next_show.name | e }} <span class="show-sequence__month">({{ next_show.month }})</span>
-        </a>
-      {% endif %}
-    </nav>
+  {% if page and page.meta.show_sequence %}
+    {{ show_sequence(page.meta.show_sequence, "bottom") }}
   {% endif %}
 {% endblock %}
 
@@ -120,6 +109,9 @@
   {% endif %}
   {% if page and page.file.src_uri == "shows/nearby.md" %}
     <script src="{{ 'assets/nearby_shows.js' | url }}" defer></script>
+  {% endif %}
+  {% if page and page.meta.show_sequence %}
+    <script src="{{ 'assets/show_sequence.js' | url }}" defer></script>
   {% endif %}
   {% if page and "show-video" in page.content %}
     <script src="{{ 'assets/show_video.js' | url }}" defer></script>

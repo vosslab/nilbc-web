@@ -68,7 +68,10 @@
     ring.append(movingCard);
     const [turn] = movingCard.getAnimations();
     if (turn) {
-      turn.finished.then(() => movingCard.remove(), () => movingCard.remove());
+      turn.finished.then(
+        () => movingCard.remove(),
+        () => movingCard.remove(),
+      );
     } else {
       movingCard.remove();
     }

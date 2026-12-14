@@ -2,6 +2,7 @@
 
 from html import escape
 import pathlib
+import re
 from urllib.parse import urlparse
 
 from site_hooks.shows import Show, show_media
@@ -32,7 +33,12 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 				and relative[1].endswith(".webp")
 				and relative[1].removesuffix(".webp") in venue_ids
 			)
-			if not (valid_shared_image or valid_layout or valid_photo or valid_venue_photo):
+			valid_matchstick_instruction = (
+				len(relative) == 3
+				and relative[:2] == ("matchstick", "instructions")
+				and re.fullmatch(r"step-[0-9]{2}\.webp", relative[2]) is not None
+			)
+			if not (valid_shared_image or valid_layout or valid_photo or valid_venue_photo or valid_matchstick_instruction):
 				raise ValueError(f"public image has an invalid location: assets/images/{asset.relative_to(image_root)}")
 	for show_id, entry in media.items():
 		if show_id not in valid_ids:

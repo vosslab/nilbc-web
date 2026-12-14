@@ -172,16 +172,19 @@ def prepare_frame(source: pathlib.Path, frame: pathlib.Path) -> dict:
 
 
 #============================================
-def describe_inventory(archive: pathlib.Path, catalog: pathlib.Path, backend: str, limit: int) -> None:
+def describe_inventory(
+	archive: pathlib.Path, catalog: pathlib.Path, backend: str, limit: int, *, folder_prefix: str = '',
+) -> None:
 	"""Fill missing descriptions for one model and save each result."""
 	with contextlib.closing(open_database(catalog)) as database:
 		pending = database.execute(
 			'SELECT files.sha256, path, stamp, result FROM files '
 			'LEFT JOIN descriptions USING (sha256) '
-			'WHERE path IN (SELECT min(path) FROM files WHERE sha256 IS NOT NULL GROUP BY sha256) '
-			"AND (length(trim(coalesce(json_extract(result, ?), ''))) = 0 OR json_type(result, '$.ocr') IS NULL) "
-			'ORDER BY result IS NOT NULL, path LIMIT ?',
-			(f'$.captions."{backend}".text', limit),
+			'WHERE path IN (SELECT min(path) FROM files WHERE sha256 IS NOT NULL '
+			'AND substr(path, 1, length(:folder)) = :folder GROUP BY sha256) '
+			"AND (length(trim(coalesce(json_extract(result, :caption), ''))) = 0 OR json_type(result, '$.ocr') IS NULL) "
+			'ORDER BY result IS NOT NULL, path LIMIT :limit',
+			{'folder': folder_prefix, 'caption': f'$.captions."{backend}".text', 'limit': limit},
 		).fetchall()
 	if not pending:
 		return
@@ -253,6 +256,7 @@ def main() -> None:
 	parser = argparse.ArgumentParser(description=__doc__)
 	parser.add_argument('--archive', type=pathlib.Path, default=ARCHIVE)
 	parser.add_argument('--limit', type=int, default=-1, help='Maximum unfinished images per model (default: all)')
+	parser.add_argument('--folder', type=pathlib.Path, help='Describe images under this folder within the archive')
 	mode = parser.add_mutually_exclusive_group()
 	mode.add_argument('--inventory-only', action='store_true', help='Scan paths and hashes without inference')
 	mode.add_argument('--export-only', action='store_true', help='Export the saved inventory and descriptions')
@@ -265,6 +269,15 @@ def main() -> None:
 		parser.error(f'Archive directory does not exist: {archive}')
 	if args.limit != -1 and args.limit < 1:
 		parser.error('--limit must be a positive integer')
+	folder_prefix = ''
+	if args.folder is not None:
+		if args.inventory_only or args.export_only or args.check_intake is not None:
+			parser.error('--folder is available when generating captions')
+		folder = (archive / args.folder).resolve()
+		if not folder.is_dir() or not folder.is_relative_to(archive):
+			parser.error('--folder must be an existing directory within the archive')
+		if folder != archive:
+			folder_prefix = folder.relative_to(archive).as_posix() + '/'
 	if args.check_intake is not None:
 		incoming = args.check_intake.resolve()
 		if not (incoming.is_file() or incoming.is_dir()):
@@ -277,6 +290,8 @@ def main() -> None:
 		for backend in BACKENDS:
 			command = [sys.executable, str(pathlib.Path(__file__).resolve()), '--archive', str(archive),
 				'--limit', str(args.limit), '--backend', backend]
+			if folder_prefix:
+				command.extend(('--folder', folder_prefix))
 			status = subprocess.run(command, check=False).returncode
 			if status:
 				parser.exit(1, f'{backend} worker stopped with exit status {status}.\n')
@@ -297,7 +312,7 @@ def main() -> None:
 			export_catalog(database, catalog)
 		if args.backend:
 			try:
-				describe_inventory(archive, catalog, args.backend, args.limit)
+				describe_inventory(archive, catalog, args.backend, args.limit, folder_prefix=folder_prefix)
 			finally:
 				with contextlib.closing(open_database(catalog)) as database:
 					export_catalog(database, catalog)

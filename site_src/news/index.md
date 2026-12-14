@@ -27,7 +27,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h3>Building creativity with Legos</h3>
 <p class="press-card__byline">KETV &middot; <time datetime="2018-03-11">March 11, 2018</time></p>
-<p>Club show listing: Mid-America Center, Council Bluffs * March 10 - 11, 2018.</p>
+<p>Club show listing: Mid-America Center, Council Bluffs · March 10 - 11, 2018.</p>
 <footer class="press-card__links">
 <a href="../shows/2018-03-brick_days/">Explore Brick Days Omaha (March 2018)</a>
 <a href="https://www.ketv.com/article/building-creativity-with-legos/19399686" aria-label="Open the original: Building creativity with Legos">Open the original</a>
@@ -52,7 +52,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>For LEGO fans, show in St. Charles hits the spot</h4>
 <p class="press-card__byline">Chicago Tribune &middot; <time datetime="2025-03-24">March 24, 2025</time></p>
-<p>Club show listing: St. Charles Public Library, St. Charles * March 22 - 23, 2025.</p>
+<p>Club show listing: St. Charles Public Library, St. Charles · March 22 - 23, 2025.</p>
 <footer class="press-card__links">
 <a href="../shows/2025-03-st_charles/">Explore St. Charles Public Library (March 2025)</a>
 <a href="https://www.chicagotribune.com/2025/03/24/for-lego-fans-show-in-st-charles-hits-the-spot/" aria-label="Open the original: For LEGO fans, show in St. Charles hits the spot">Open the original</a>
@@ -70,7 +70,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>LEGO trains and displays at Dundee Library</h4>
 <p class="press-card__byline">Chicago Tribune &middot; <time datetime="2023-04-01">April 1, 2023</time></p>
-<p>Club show listing: Fox River Valley Public Library - Dundee, East Dundee * April 1 - 2, 2023.</p>
+<p>Club show listing: Fox River Valley Public Library - Dundee, East Dundee · April 1 - 2, 2023.</p>
 <footer class="press-card__links">
 <a href="../shows/2023-04-east_dundee/">Explore Fox River Valley Public Library - Dundee (April 2023)</a>
 <a href="https://www.chicagotribune.com/2023/04/01/lego-displays-creating-elaborate-scenes-traveled-by-model-trains-on-display-at-dundee-library/" aria-label="Open the original: LEGO trains and displays at Dundee Library">Open the original</a>
@@ -79,7 +79,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego Train Show returns to Cantigny</h4>
 <p class="press-card__byline">Chicago Tribune &middot; <time datetime="2022-11-29">November 29, 2022</time></p>
-<p>Club show listing: Cantigny, Wheaton * December 10 - 11, 2022.</p>
+<p>Club show listing: Cantigny, Wheaton · December 10 - 11, 2022.</p>
 <footer class="press-card__links">
 <a href="../shows/2022-12-cantigny/">Explore Cantigny Christmas Show (December 2022)</a>
 <a href="https://www.chicagotribune.com/2022/11/29/lego-train-show-returns-to-cantigny/" aria-label="Open the original: Lego Train Show returns to Cantigny">Open the original</a>
@@ -93,7 +93,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>17 years on, LEGO train show still inspires and delights</h4>
 <p class="press-card__byline">Chicago Tribune &middot; <time datetime="2019-12-13">December 13, 2019</time></p>
-<p>Club show listing: Cantigny, Wheaton * December 14 - 15, 2019.</p>
+<p>Club show listing: Cantigny, Wheaton · December 14 - 15, 2019.</p>
 <footer class="press-card__links">
 <a href="../shows/2019-12-cantigny/">Explore Cantigny Christmas Show (December 2019)</a>
 <a href="https://www.chicagotribune.com/2019/12/13/17-years-on-lego-train-show-still-inspires-and-delights/" aria-label="Open the original: 17 years on, LEGO train show still inspires and delights">Open the original</a>
@@ -102,7 +102,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Cantigny&#x27;s Lego wonderland in The Mix</h4>
 <p class="press-card__byline">Chicago Sun-Times &middot; <time datetime="2019-12-11">December 11, 2019</time></p>
-<p>Club show listing: Cantigny, Wheaton * December 14 - 15, 2019.</p>
+<p>Club show listing: Cantigny, Wheaton · December 14 - 15, 2019.</p>
 <footer class="press-card__links">
 <a href="../shows/2019-12-cantigny/">Explore Cantigny Christmas Show (December 2019)</a>
 <a href="https://chicago.suntimes.com/entertainment-and-culture/2019/12/11/21002042/things-to-do-in-chicago-merry-chicago-lego-wonderland-dec-12-18" aria-label="Open the original: Cantigny&#x27;s Lego wonderland in The Mix">Open the original</a>
@@ -111,7 +111,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>LEGO train show chugs into Cantigny</h4>
 <p class="press-card__byline">Chicago Tribune &middot; <time datetime="2018-11-28">November 28, 2018</time></p>
-<p>Club show listing: Cantigny, Wheaton * December 8 - 9, 2018.</p>
+<p>Club show listing: Cantigny, Wheaton · December 8 - 9, 2018.</p>
 <footer class="press-card__links">
 <a href="../shows/2018-12-cantigny/">Explore Cantigny Christmas Show (December 2018)</a>
 <a href="https://www.chicagotribune.com/2018/11/28/lego-train-show-chugs-into-cantigny/" aria-label="Open the original: LEGO train show chugs into Cantigny">Open the original</a>
@@ -120,7 +120,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>&#x27;Creative freedom&#x27; on display at massive Lego display in Oak Lawn</h4>
 <p class="press-card__byline">Chicago Tribune &middot; <time datetime="2018-04-09">April 9, 2018</time></p>
-<p>Club show listing: Oak Lawn Public Library, Oak Lawn * April 7 - 8, 2018.</p>
+<p>Club show listing: Oak Lawn Public Library, Oak Lawn · April 7 - 8, 2018.</p>
 <footer class="press-card__links">
 <a href="../shows/2018-04-oak_lawn/">Explore Oak Lawn Public Library (April 2018)</a>
 <a href="https://www.chicagotribune.com/2018/04/09/creative-freedom-on-display-at-massive-lego-display-in-oak-lawn/" aria-label="Open the original: &#x27;Creative freedom&#x27; on display at massive Lego display in Oak Lawn">Open the original</a>
@@ -129,7 +129,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego enthusiasts thrill to see trains and villages in Palatine</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2018-03-24">March 24, 2018</time></p>
-<p>Club show listing: Palatine Public Library, Palatine * March 24 - 25, 2018.</p>
+<p>Club show listing: Palatine Public Library, Palatine · March 24 - 25, 2018.</p>
 <footer class="press-card__links">
 <a href="../shows/2018-03-palatine/">Explore Palatine Public Library (March 2018)</a>
 <a href="https://www.dailyherald.com/2018/03/24/lego-enthusiasts-thrill-to-see-trains-and-villages-in-palatine/" aria-label="Open the original: Lego enthusiasts thrill to see trains and villages in Palatine">Open the original</a>
@@ -138,7 +138,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Expo featuring everything Lego (including battleship with half-million bricks) draws thousands</h4>
 <p class="press-card__byline">Omaha World-Herald &middot; <time datetime="2018-03-12">March 12, 2018</time></p>
-<p>Club show listing: Mid-America Center, Council Bluffs * March 10 - 11, 2018.</p>
+<p>Club show listing: Mid-America Center, Council Bluffs · March 10 - 11, 2018.</p>
 <footer class="press-card__links">
 <a href="../shows/2018-03-brick_days/">Explore Brick Days Omaha (March 2018)</a>
 <a href="https://omaha.com/lifestyles/article_1a398985-b41c-5482-89f5-e267110c41c7.html" aria-label="Open the original: Expo featuring everything Lego (including battleship with half-million bricks) draws thousands">Open the original</a>
@@ -147,7 +147,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Brick Days a Lego lover&#x27;s dream at Mid-America Center</h4>
 <p class="press-card__byline">The Daily Nonpareil &middot; <time datetime="2018-03-11">March 11, 2018</time></p>
-<p>Club show listing: Mid-America Center, Council Bluffs * March 10 - 11, 2018.</p>
+<p>Club show listing: Mid-America Center, Council Bluffs · March 10 - 11, 2018.</p>
 <footer class="press-card__links">
 <a href="../shows/2018-03-brick_days/">Explore Brick Days Omaha (March 2018)</a>
 <a href="https://nonpareilonline.com/news/local/article_da67310a-24ba-11e8-85c4-77982128d0b5.html" aria-label="Open the original: Brick Days a Lego lover&#x27;s dream at Mid-America Center">Open the original</a>
@@ -156,7 +156,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego train exhibit in Arlington Heights draws thousands</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2017-02-11">February 11, 2017</time></p>
-<p>Club show listing: Arlington Heights Memorial Library, Arlington Heights * February 11 - 12, 2017.</p>
+<p>Club show listing: Arlington Heights Memorial Library, Arlington Heights · February 11 - 12, 2017.</p>
 <footer class="press-card__links">
 <a href="../shows/2017-02-arlington_heights/">Explore Arlington Heights Memorial Library (February 2017)</a>
 <a href="https://www.dailyherald.com/article/20170211/news/170219748/" aria-label="Open the original: Lego train exhibit in Arlington Heights draws thousands">Open the original</a>
@@ -174,7 +174,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Cantigny&#x27;s Lego Train Show a surefire holiday hit</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2016-12-04">December 4, 2016</time></p>
-<p>In the preview, Jamie LeBlanc describes a Hill Valley town square and a model of Chicago's Prudential Building.</p>
+<p>In the preview, Jamie LeBlanc describes a Hill Valley town square and a model of Chicago&#x27;s Prudential Building.</p>
 <footer class="press-card__links">
 <a href="../shows/2016-12-cantigny/">Explore Cantigny Christmas Show (December 2016)</a>
 <a href="https://www.dailyherald.com/20161204/lifestyle/cantignys-lego-train-show-a-surefire-holiday-hit/" aria-label="Open the original: Cantigny&#x27;s Lego Train Show a surefire holiday hit">Open the original</a>
@@ -183,7 +183,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Northern Illinois LEGO Train Club Display Coming to River Forest</h4>
 <p class="press-card__byline">Chicago Tribune (archived community submission) &middot; <time datetime="2016-04-29">April 29, 2016</time></p>
-<p>Club show listing: Grace Lutheran School gymnasium, River Forest * May 14 - 15, 2016.</p>
+<p>Club show listing: Grace Lutheran School gymnasium, River Forest · May 14 - 15, 2016.</p>
 <footer class="press-card__links">
 <a href="../shows/2016-05-choral_fundraiser/">Explore Chicago Choral Artists Fundraiser (May 2016)</a>
 <a href="https://web.archive.org/web/20160503110157/http://www.chicagotribune.com/suburbs/elmhurst/community/chi-ugc-article-northern-illinois-lego-train-club-display-com-2016-05-02-story.html" aria-label="Open the original: Northern Illinois LEGO Train Club Display Coming to River Forest">Open the original</a>
@@ -192,7 +192,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego trains, castles to be displayed at Oak Lawn Library</h4>
 <p class="press-card__byline">Chicago Tribune &middot; <time datetime="2016-03-31">March 31, 2016</time></p>
-<p>Club show listing: Oak Lawn Public Library, Oak Lawn * April 9 - 10, 2016.</p>
+<p>Club show listing: Oak Lawn Public Library, Oak Lawn · April 9 - 10, 2016.</p>
 <footer class="press-card__links">
 <a href="../shows/2016-04-oak_lawn/">Explore Oak Lawn Public Library (April 2016)</a>
 <a href="https://www.chicagotribune.com/2016/03/31/lego-trains-castles-to-be-displayed-at-oak-lawn-library/" aria-label="Open the original: Lego trains, castles to be displayed at Oak Lawn Library">Open the original</a>
@@ -219,7 +219,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Cantigny&#x27;s Lego display brings out the kid in everyone</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2015-12-10">December 10, 2015</time></p>
-<p>Jamie LeBlanc describes a new 25-foot amusement park with working lights in the club's 2015 display.</p>
+<p>Jamie LeBlanc describes a new 25-foot amusement park with working lights in the club&#x27;s 2015 display.</p>
 <footer class="press-card__links">
 <a href="../shows/2015-12-cantigny/">Explore Cantigny Christmas Show (December 2015)</a>
 <a href="https://www.dailyherald.com/20151210/news/cantignys-lego-display-brings-out-the-kid-in-everyone/" aria-label="Open the original: Cantigny&#x27;s Lego display brings out the kid in everyone">Open the original</a>
@@ -228,7 +228,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>LEGO train show chugs into Cantigny</h4>
 <p class="press-card__byline">Chicago Tribune &middot; <time datetime="2015-12-09">December 9, 2015</time></p>
-<p>Club show listing: Cantigny, Wheaton * December 12 - 13, 2015.</p>
+<p>Club show listing: Cantigny, Wheaton · December 12 - 13, 2015.</p>
 <footer class="press-card__links">
 <a href="../shows/2015-12-cantigny/">Explore Cantigny Christmas Show (December 2015)</a>
 <a href="https://www.chicagotribune.com/2015/12/09/lego-train-show-chugs-into-cantigny-2/" aria-label="Open the original: LEGO train show chugs into Cantigny">Open the original</a>
@@ -246,7 +246,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>LEGO fans piece together a good time in Geneva</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2015-03-07">March 7, 2015</time></p>
-<p>Club show listing: Geneva Public Library - James Street, Geneva * March 7 - 8, 2015.</p>
+<p>Club show listing: Geneva Public Library - James Street, Geneva · March 7 - 8, 2015.</p>
 <footer class="press-card__links">
 <a href="../shows/2015-03-geneva/">Explore Geneva Public Library - James Street (March 2015)</a>
 <a href="https://www.dailyherald.com/2015/03/07/lego-fans-piece-together-a-good-time-in-geneva/" aria-label="Open the original: LEGO fans piece together a good time in Geneva">Open the original</a>
@@ -255,7 +255,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego creations draw crowds at Geneva Public Library</h4>
 <p class="press-card__byline">Kane County Chronicle via Shaw Local &middot; <time datetime="2015-03-07">March 7, 2015</time></p>
-<p>Club show listing: Geneva Public Library - James Street, Geneva * March 7 - 8, 2015.</p>
+<p>Club show listing: Geneva Public Library - James Street, Geneva · March 7 - 8, 2015.</p>
 <footer class="press-card__links">
 <a href="../shows/2015-03-geneva/">Explore Geneva Public Library - James Street (March 2015)</a>
 <a href="https://www.shawlocal.com/2015/03/07/lego-creations-draw-crowds-at-geneva-public-library/ayg8bdw/" aria-label="Open the original: Lego creations draw crowds at Geneva Public Library">Open the original</a>
@@ -264,7 +264,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego train show continues Sunday at Cantigny Park</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2014-12-12">December 12, 2014</time></p>
-<p>Club show listing: Cantigny, Wheaton * December 13 - 14, 2014.</p>
+<p>Club show listing: Cantigny, Wheaton · December 13 - 14, 2014.</p>
 <footer class="press-card__links">
 <a href="../shows/2014-12-cantigny/">Explore Cantigny Christmas Show (December 2014)</a>
 <a href="https://www.dailyherald.com/2014/12/12/lego-train-show-continues-sunday-at-cantigny-park/" aria-label="Open the original: Lego train show continues Sunday at Cantigny Park">Open the original</a>
@@ -290,7 +290,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego fans flock to Cantigny for holiday train show</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2013-12-15">December 15, 2013</time></p>
-<p>Club show listing: Cantigny, Wheaton * December 14 - 15, 2013.</p>
+<p>Club show listing: Cantigny, Wheaton · December 14 - 15, 2013.</p>
 <footer class="press-card__links">
 <a href="../shows/2013-12-cantigny/">Explore Cantigny Christmas Show (December 2013)</a>
 <a href="https://www.dailyherald.com/2013/12/15/lego-fans-flock-to-cantigny-for-holiday-train-show/" aria-label="Open the original: Lego fans flock to Cantigny for holiday train show">Open the original</a>
@@ -317,7 +317,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego train show chugs into Cantigny</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2012-12-06">December 6, 2012</time></p>
-<p>Club show listing: Cantigny, Wheaton * December 8 - 9, 2012.</p>
+<p>Club show listing: Cantigny, Wheaton · December 8 - 9, 2012.</p>
 <footer class="press-card__links">
 <a href="../shows/2012-12-cantigny/">Explore Cantigny Christmas Show (December 2012)</a>
 <a href="https://www.dailyherald.com/2012/12/06/lego-train-show-chugs-into-cantigny/" aria-label="Open the original: Lego train show chugs into Cantigny">Open the original</a>
@@ -344,7 +344,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego train show comes to Geneva</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2011-04-26">April 26, 2011</time></p>
-<p>Club show listing: Geneva History Center, Geneva * April 30, 2011 - May 1, 2011.</p>
+<p>Club show listing: Geneva History Center, Geneva · April 30, 2011 - May 1, 2011.</p>
 <footer class="press-card__links">
 <a href="../shows/2011-04-geneva_history_center/">Explore Geneva History Center (April 2011)</a>
 <a href="https://www.dailyherald.com/2011/04/26/lego-train-show-comes-to-geneva/" aria-label="Open the original: Lego train show comes to Geneva">Open the original</a>
@@ -353,7 +353,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego buffs impress crowd at Lombard show</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2011-02-26">February 26, 2011</time></p>
-<p>Club show listing: Helen Plum Library - Lombard, Lombard * February 26 - 27, 2011.</p>
+<p>Club show listing: Helen Plum Library - Lombard, Lombard · February 26 - 27, 2011.</p>
 <footer class="press-card__links">
 <a href="../shows/2011-02-lombard/">Explore Helen Plum Library (February 2011)</a>
 <a href="https://www.dailyherald.com/2011/02/26/lego-buffs-impress-crowd-at-lombard-show/" aria-label="Open the original: Lego buffs impress crowd at Lombard show">Open the original</a>
@@ -371,7 +371,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Get creative at history center&#x27;s Lego event</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2010-04-20">April 20, 2010</time></p>
-<p>Club show listing: Geneva History Center, Geneva * April 24 - 25, 2010.</p>
+<p>Club show listing: Geneva History Center, Geneva · April 24 - 25, 2010.</p>
 <footer class="press-card__links">
 <a href="../shows/2010-04-geneva_history_center/">Explore Geneva History Center (April 2010)</a>
 <a href="https://www.dailyherald.com/2010/04/20/get-creative-at-history-centers-lego-event/" aria-label="Open the original: Get creative at history center&#x27;s Lego event">Open the original</a>

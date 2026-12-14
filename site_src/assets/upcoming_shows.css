@@ -42,8 +42,11 @@
   box-shadow: 0 .15rem .4rem rgb(0 0 0 / .24);
 }
 
+.upcoming-show__heading { position: relative; }
+
 .md-typeset .upcoming-show__heading h3 {
   margin: 0;
+  padding-inline-end: 40px;
   color: var(--nilbc-ink);
   font-size: 1.24rem;
   font-weight: 800;
@@ -61,6 +64,31 @@
 
 .md-typeset .upcoming-show__heading h3 a:hover {
   text-decoration-color: currentColor;
+}
+
+.md-typeset .upcoming-show__calendar-download {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  display: grid;
+  place-items: center;
+  inline-size: 32px;
+  block-size: 32px;
+  padding: 0;
+  border: 1px solid var(--nilbc-rule);
+  border-radius: var(--nilbc-radius);
+  background: var(--nilbc-paper);
+  color: var(--nilbc-blue-deep);
+}
+
+.md-typeset a.upcoming-show__calendar-download:is(:hover, :focus-visible) {
+  border-color: currentColor;
+  color: var(--nilbc-blue-deep);
+}
+
+.md-typeset .upcoming-show__calendar-download:disabled {
+  color: var(--nilbc-muted);
+  opacity: .56;
 }
 
 .md-typeset .upcoming-show__region {

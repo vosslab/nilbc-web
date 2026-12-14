@@ -3,6 +3,8 @@
 from html import escape
 import re
 
+from site_hooks.calendar_exports import CalendarExport
+
 
 def _take_div(markdown: str, class_name: str) -> tuple[str, str]:
 	"""Extract the contents of a known authoring wrapper, preserving nested markup."""
@@ -23,7 +25,21 @@ def _visible_content(source: str) -> str:
 	return re.sub(r"<!--.*?-->", "", source, flags=re.DOTALL).strip()
 
 
-def show_record_markdown(markdown: str, venue: str, calendar: str) -> str:
+def _schedule_html(calendar: str, export: CalendarExport | None) -> str:
+	"""Keep the visual calendar and import links together in the show details box."""
+	sections = []
+	if calendar:
+		sections.append(f'<details class="show-record__calendar"><summary>Show calendar</summary>\n{calendar}\n</details>')
+	if export is not None:
+		asset = escape(export.asset_path)
+		links = [f'<a href="../../{asset}" download>Download calendar file (.ics)</a>']
+		links.extend(f'<a href="{escape(url)}">{escape(label)}</a>' for label, url in export.google_links)
+		sections.append(f'<div class="show-record__calendar-links" role="group" aria-label="Add to calendar">'
+			f'{" ".join(links)}</div>')
+	return f'<div class="show-record__schedule">{"".join(sections)}</div>' if sections else ""
+
+
+def show_record_markdown(markdown: str, venue: str, calendar: str, export: CalendarExport | None) -> str:
 	"""Build the infobox while keeping the article, credits, and anchors in Markdown."""
 	# Calendar blocks can occur beside the photo or later in an older article.
 	markdown = re.sub(r"<!-- BEGIN GENERATED: show-calendar -->.*?<!-- END GENERATED: show-calendar -->",
@@ -48,8 +64,9 @@ def show_record_markdown(markdown: str, venue: str, calendar: str) -> str:
 		'<h2 id="show-details-title">Show details</h2>',
 		f'<div class="show-intro__facts" markdown="1">\n\n{facts}\n\n</div>',
 	))
-	if calendar:
-		sections.append(f'<details class="show-record__calendar"><summary>Show calendar</summary>\n{calendar}\n</details>')
+	schedule = _schedule_html(calendar, export)
+	if schedule:
+		sections.append(schedule)
 	sections.extend((venue, "</section>"))
 	if story:
 		sections.append(f'<div class="show-record__story" markdown="1">\n\n{story}\n\n</div>')

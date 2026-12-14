@@ -114,6 +114,30 @@ def test_show_photo_catalog_rejects_extra_renditions_and_oversized_exports(
 		photo_module["load_media"](tmp_path, [show])
 
 
+@pytest.mark.parametrize(("filename", "valid"), [
+	("step-01.webp", True),
+	("step-1.webp", False),
+	("overview.webp", False),
+])
+def test_public_matchstick_instruction_image_paths_are_explicitly_validated(
+	tmp_path: pathlib.Path, filename: str, valid: bool,
+) -> None:
+	"""Keep the published Matchstick instructions in their dedicated image namespace."""
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	asset = tmp_path / "site_src" / "assets" / "images" / "matchstick" / "instructions" / filename
+	asset.parent.mkdir(parents=True)
+	asset.touch()
+	media_path = tmp_path / "data" / "show_media.yml"
+	media_path.parent.mkdir()
+	media_path.write_text("{}\n", encoding="utf-8")
+
+	if valid:
+		assert photo_module["load_media"](tmp_path, [CATALOG[0]]) == {}
+	else:
+		with pytest.raises(ValueError, match="invalid location"):
+			photo_module["load_media"](tmp_path, [CATALOG[0]])
+
+
 @pytest.mark.parametrize("show", CATALOG, ids=lambda show: show.id)
 def test_individual_show_markdown(show: shows.Show) -> None:
 	body, _ = mkdocs.utils.meta.get_data((SHOWS_DIR / show.id / "index.md").read_text(encoding="utf-8"))

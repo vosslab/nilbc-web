@@ -8,7 +8,7 @@ import { parseArgs } from "node:util";
 import { resolve, parse, format } from "node:path";
 import { pathToFileURL } from "node:url";
 import { existsSync } from "node:fs";
-import { cwd } from "node:process";
+import { cwd, stderr, stdout } from "node:process";
 
 async function main() {
   const options = {
@@ -22,8 +22,9 @@ async function main() {
 
   // Validate required flags
   if (!input) {
-    console.error("Error: --input flag is required");
-    process.exit(1);
+    stderr.write("Error: --input flag is required\n");
+    process.exitCode = 1;
+    return;
   }
 
   // Derive output filename from input if not provided
@@ -37,16 +38,20 @@ async function main() {
       input.startsWith("https://") ||
       input.startsWith("file://")
     ) {
-      console.error("Error: --output flag is required when input is a URL");
-      process.exit(1);
+      stderr.write("Error: --output flag is required when input is a URL\n");
+      process.exitCode = 1;
+      return;
     }
 
     // Derive output from input: same directory + same basename + .pdf extension
     const parsed = parse(input);
     // Check if input already ends with .pdf to avoid overwriting
     if (parsed.ext.toLowerCase() === ".pdf") {
-      console.error(`Error: input file already has .pdf extension, cannot derive output: ${input}`);
-      process.exit(1);
+      stderr.write(
+        `Error: input file already has .pdf extension, cannot derive output: ${input}\n`,
+      );
+      process.exitCode = 1;
+      return;
     }
     outputPath = format({
       dir: parsed.dir || ".",
@@ -63,8 +68,9 @@ async function main() {
     // Resolve relative paths against cwd
     const filePath = resolve(cwd(), input);
     if (!existsSync(filePath)) {
-      console.error(`Error: input file not found: ${filePath}`);
-      process.exit(1);
+      stderr.write(`Error: input file not found: ${filePath}\n`);
+      process.exitCode = 1;
+      return;
     }
     url = pathToFileURL(filePath).href;
   }
@@ -93,7 +99,7 @@ async function main() {
   });
 
   await browser.close();
-  console.log(`PDF generated: ${outputPath}`);
+  stdout.write(`PDF generated: ${outputPath}\n`);
 }
 
 await main();

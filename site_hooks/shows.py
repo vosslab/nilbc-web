@@ -481,6 +481,21 @@ def venue_locations() -> dict[str, dict]:
 	return locations
 
 
+def venue_address(venue: dict, location: dict | None) -> str | None:
+	"""Use the verified location address or a complete address from the catalog."""
+	if location is not None:
+		return location["address"]
+	street = venue.get("address")
+	town = venue.get("city")
+	state = venue.get("state")
+	if not (street and town and state):
+		return None
+	address = f"{street}, {town}, {state}"
+	if venue.get("postal_code"):
+		address += f" {venue['postal_code']}"
+	return address
+
+
 def _show_coordinates(venue_id: str, locations: dict[str, dict]) -> str:
 	"""Attach verified venue coordinates when a distance can be calculated."""
 	location = locations.get(venue_id)
@@ -646,19 +661,54 @@ def _show_link_data(show: Show) -> dict[str, str]:
 	}
 
 
-def _nearest_related_shows(show: Show, candidates: list[Show]) -> list[Show]:
-	"""Return the nearest earlier and later entries from a sorted relationship group."""
+def _navigation_location(show: Show) -> str:
+	"""Name a venue compactly in a chronological navigation tooltip."""
+	if show.venue.get("type") == "library" and show.venue.get("city"):
+		return str(show.venue["city"])
+	if show.venue.get("name"):
+		return str(show.venue["name"])
+	return show.name
+
+
+def _sequence_link(show: Show, *, direction: str, at_venue: str | None = None) -> dict[str, str]:
+	"""Build one navigation target and its descriptive accessible label."""
+	month = show.start.strftime("%B %Y")
+	if at_venue:
+		label = f"{direction} at {at_venue}: {month}"
+	else:
+		label = f"{direction} show: {_navigation_location(show)}, {month}"
+	return {"url": f"shows/{show.id}/", "label": label}
+
+
+def _adjacent_shows(show: Show, candidates: list[Show]) -> tuple[Show | None, Show | None]:
+	"""Return the previous and next show in chronological order."""
 	ordered = sorted(candidates, key=lambda candidate: (candidate.start, candidate.id))
 	for index, candidate in enumerate(ordered):
-		if candidate.id != show.id:
-			continue
-		neighbors = []
-		if index:
-			neighbors.append(ordered[index - 1])
-		if index + 1 < len(ordered):
-			neighbors.append(ordered[index + 1])
-		return neighbors
-	return []
+		if candidate.id == show.id:
+			previous = ordered[index - 1] if index else None
+			next_show = ordered[index + 1] if index + 1 < len(ordered) else None
+			return previous, next_show
+	return None, None
+
+
+def _show_sequence(show: Show, shows: list[Show]) -> dict[str, dict[str, str] | None]:
+	"""Describe chronological and same-venue targets for a five-button control row."""
+	previous, next_show = _adjacent_shows(show, shows)
+	venue_shows = [candidate for candidate in shows if candidate.venue_id == show.venue_id]
+	previous_at_venue, next_at_venue = _adjacent_shows(show, venue_shows)
+	venue_name = _navigation_location(show)
+	return {
+		"previous_at_venue": (
+			_sequence_link(previous_at_venue, direction="Previous", at_venue=venue_name)
+			if previous_at_venue else None
+		),
+		"previous": _sequence_link(previous, direction="Previous") if previous else None,
+		"next": _sequence_link(next_show, direction="Next") if next_show else None,
+		"next_at_venue": (
+			_sequence_link(next_at_venue, direction="Next", at_venue=venue_name)
+			if next_at_venue else None
+		),
+	}
 
 
 def _public_neighbors(show: Show, candidates: list[Show]) -> list[Show]:
@@ -666,8 +716,8 @@ def _public_neighbors(show: Show, candidates: list[Show]) -> list[Show]:
 	public_candidates = [candidate for candidate in candidates if is_public(candidate)]
 	if show not in public_candidates:
 		public_candidates.append(show)
-	neighbors = _nearest_related_shows(show, public_candidates)
-	public_neighbors = [candidate for candidate in neighbors if is_public(candidate)]
+	neighbors = _adjacent_shows(show, public_candidates)
+	public_neighbors = [candidate for candidate in neighbors if candidate is not None and is_public(candidate)]
 	return public_neighbors
 
 
@@ -712,17 +762,15 @@ def on_page_markdown(markdown: str, page: Page, config: MkDocsConfig, files: Fil
 	if re.fullmatch(r"shows/[a-z0-9][a-z0-9_-]*/index\.md", page.file.src_uri):
 		show_id = page.file.src_uri.split("/")[1]
 		shows = catalog()
-		for index, show in enumerate(shows):
+		for show in shows:
 			if show.id != show_id:
 				continue
 			page.meta["breadcrumb_parent"] = (
 				"shows/past-shows.md" if show.is_past(_today()) else "shows/index.md"
 			)
-			# The catalog sorts from newest to oldest.
-			for key, neighbor_index in (("show_previous", index + 1), ("show_next", index - 1)):
-				if 0 <= neighbor_index < len(shows):
-					neighbor = shows[neighbor_index]
-					page.meta[key] = _show_link_data(neighbor)
+			page.meta.pop("show_previous", None)
+			page.meta.pop("show_next", None)
+			page.meta["show_sequence"] = _show_sequence(show, shows)
 			page.meta["show_discovery"] = _show_discovery(show, shows)
 			title, subtitle = _show_page_title(show)
 			if (title, subtitle) != (show.name, "") and f"# {show.name}" in markdown.splitlines():

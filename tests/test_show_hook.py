@@ -229,7 +229,7 @@ def test_visit_cards_keep_same_month_shows_separate_with_human_schedules() -> No
 			"Directions to 1 Main St</a></aside>",
 		)
 
-	html = upcoming_cards.render_upcoming_cards(entries, date(2027, 4, 30), venue)
+	html = upcoming_cards.render_upcoming_cards(entries, date(2027, 4, 30), venue, {})
 
 	assert visited == ["2027-05-brick-days", "2027-05-elk-grove"]
 	assert re.findall(r'<article class="upcoming-show" data-show-id="([^"]+)"', html) == [
@@ -437,17 +437,17 @@ def test_show_source_remains_editable_while_breadcrumb_follows_the_date(monkeypa
 	assert 'href="../weekend/"' in shows._archive_html([show])
 
 
-def test_show_page_sets_chronological_neighbors(monkeypatch: object) -> None:
+def test_show_page_sets_chronological_and_venue_navigation(monkeypatch: object) -> None:
 	newest = make_show(
-		"2027-01-newest", "Newest", "library", {"name": "Library"},
+		"2027-01-newest", "Newest", "library", {"name": "Library", "city": "Elmwood", "type": "library"},
 		date(2027, 1, 10), date(2027, 1, 11), {},
 	)
 	middle = make_show(
-		"2026-12-middle", "Middle", "library", {"name": "Library"},
+		"2026-12-middle", "Middle", "library", {"name": "Library", "city": "Elmwood", "type": "library"},
 		date(2026, 12, 12), date(2026, 12, 13), {},
 	)
 	oldest = make_show(
-		"2026-11-oldest", "Oldest", "library", {"name": "Library"},
+		"2026-11-oldest", "Oldest", "library", {"name": "Library", "city": "Elmwood", "type": "library"},
 		date(2026, 11, 1), date(2026, 11, 30), {"month": "2026-11"},
 	)
 	monkeypatch.setattr(shows, "catalog", lambda: [newest, middle, oldest])
@@ -458,26 +458,70 @@ def test_show_page_sets_chronological_neighbors(monkeypatch: object) -> None:
 
 	middle_page = page_for(middle)
 	assert shows.on_page_markdown("# Middle", middle_page, None, None) == "# Middle"
-	assert middle_page.meta["show_previous"] == {
-		"url": "shows/2026-11-oldest/",
-		"name": "Oldest",
-		"month": "Nov 2026",
+	assert middle_page.meta["show_sequence"] == {
+		"previous_at_venue": {
+			"url": "shows/2026-11-oldest/", "label": "Previous at Elmwood: November 2026",
+		},
+		"previous": {
+			"url": "shows/2026-11-oldest/", "label": "Previous show: Elmwood, November 2026",
+		},
+		"next": {
+			"url": "shows/2027-01-newest/", "label": "Next show: Elmwood, January 2027",
+		},
+		"next_at_venue": {
+			"url": "shows/2027-01-newest/", "label": "Next at Elmwood: January 2027",
+		},
 	}
-	assert middle_page.meta["show_next"] == {
-		"url": "shows/2027-01-newest/",
-		"name": "Newest",
-		"month": "Jan 2027",
-	}
+	assert "show_previous" not in middle_page.meta
+	assert "show_next" not in middle_page.meta
 
 	newest_page = page_for(newest)
 	shows.on_page_markdown("# Newest", newest_page, None, None)
-	assert newest_page.meta["show_previous"]["name"] == "Middle"
-	assert "show_next" not in newest_page.meta
+	assert newest_page.meta["show_sequence"]["previous"]["label"] == "Previous show: Elmwood, December 2026"
+	assert newest_page.meta["show_sequence"]["next"] is None
+	assert newest_page.meta["show_sequence"]["next_at_venue"] is None
 
 	oldest_page = page_for(oldest)
 	shows.on_page_markdown("# Oldest", oldest_page, None, None)
-	assert "show_previous" not in oldest_page.meta
-	assert oldest_page.meta["show_next"]["name"] == "Middle"
+	assert oldest_page.meta["show_sequence"]["previous"] is None
+	assert oldest_page.meta["show_sequence"]["next"]["label"] == "Next show: Elmwood, December 2026"
+
+
+def test_show_sequence_uses_venue_ids_and_includes_restricted_shows() -> None:
+	older = make_show(
+		"2022-09-elk", "Elk Grove Village Public Library", "elk-grove", {
+			"name": "Elk Grove Village Public Library", "city": "Elk Grove Village", "type": "library",
+		}, date(2022, 9, 17), date(2022, 9, 18), {},
+	)
+	private = make_show(
+		"2022-10-private", "Private exhibit", "nearby", {"name": "Nearby Library", "city": "Cary", "type": "library"},
+		date(2022, 10, 1), date(2022, 10, 2), {"visitor_access": "members_only"},
+	)
+	current = make_show(
+		"2022-10-elk", "Elk Grove Village Public Library", "elk-grove", {
+			"name": "Elk Grove Village Public Library", "city": "Elk Grove Village", "type": "library",
+		}, date(2022, 10, 22), date(2022, 10, 23), {},
+	)
+	later = make_show(
+		"2027-05-elk", "Elk Grove Village Public Library", "elk-grove", {
+			"name": "Elk Grove Village Public Library", "city": "Elk Grove Village", "type": "library",
+		}, date(2027, 5, 15), date(2027, 5, 16), {},
+	)
+	sequence = shows._show_sequence(current, [later, current, private, older])
+	assert sequence == {
+		"previous_at_venue": {
+			"url": "shows/2022-09-elk/", "label": "Previous at Elk Grove Village: September 2022",
+		},
+		"previous": {
+			"url": "shows/2022-10-private/", "label": "Previous show: Cary, October 2022",
+		},
+		"next": {
+			"url": "shows/2027-05-elk/", "label": "Next show: Elk Grove Village, May 2027",
+		},
+		"next_at_venue": {
+			"url": "shows/2027-05-elk/", "label": "Next at Elk Grove Village: May 2027",
+		},
+	}
 
 
 def test_show_page_sets_distinct_venue_and_series_connections(monkeypatch: object) -> None:

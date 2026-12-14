@@ -33,7 +33,9 @@ test("links that leave the site have a visible icon and accessible description",
   ).toHaveAccessibleDescription("External site");
 });
 
-test("press cards provide sourced club-record context and link to their shows", async ({ page }) => {
+test("press cards provide sourced club-record context and link to their shows", async ({
+  page,
+}) => {
   await page.goto("/news/");
 
   const card = page.locator(".press-card").filter({
