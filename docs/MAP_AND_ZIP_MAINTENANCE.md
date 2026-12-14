@@ -32,6 +32,12 @@ The coverage map draws districts represented by library show records over paler 
 Kendall follow the county outlines. The suburban regions approximate the territories nearest
 the archive's venue points. The map uses the city outline for Chicago.
 
+Use I-355 as a guide when assigning western venues in Cook and DuPage counties to a region.
+Near West covers locations east of the tollway, including Oak Park, Villa Park, and Lombard.
+Far West covers locations west of it, including Glen Ellyn, Wheaton, and Warrenville.
+The venue assignments drive the shared palette for map fills, library districts, and show cards.
+[Illinois Tollway system map](https://agency.illinoistollway.com/travel-information/maps)
+
 The renderer grows and shrinks each host shape in SVG viewBox units to close narrow gaps, fills
 small enclosed pockets, and simplifies the remaining outlines. On refresh, keep the ring winding
 and reviewed `venues` joins. The Johnsburg Public Library District was added from the same source

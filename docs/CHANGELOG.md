@@ -19,6 +19,7 @@
 
 ### Fixes and Maintenance
 
+- Give Near West and Far West suburbs distinct colors on maps and show cards.
 - Enlarge and shorten compact-map county labels and reduce the venue pin size on show pages.
 - Keep the Explore shows ribbon available on the ZIP finder.
 - Place full-proportion venue maps beside upcoming show details and link them to the show page.

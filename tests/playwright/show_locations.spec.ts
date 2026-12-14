@@ -489,8 +489,16 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   const routeShields = await page.locator(".library-map__road-shield > title").allTextContents();
   expect(routeShields).toEqual(expect.arrayContaining(["I-290", "I-355", "IL-53"]));
   await expect(page.locator(".library-map__district--host").first()).toBeVisible();
-  await expect(page.getByRole("list", { name: "Library show regions" })).toContainText(
-    "Northwest Suburbs",
+  const regionalLegend = page.getByRole("list", { name: "Library show regions" });
+  await expect(regionalLegend).toContainText("Northwest Suburbs");
+  await expect(regionalLegend).toContainText("Near West Suburbs");
+  await expect(regionalLegend).toContainText("Far West Suburbs");
+  const nearWestTint = page.locator('.library-map__region-tint[data-region="Near West Suburbs"]');
+  const farWestTint = page.locator('.library-map__region-tint[data-region="Far West Suburbs"]');
+  await expect(nearWestTint.first()).toBeVisible();
+  await expect(farWestTint.first()).toBeVisible();
+  expect(await nearWestTint.first().evaluate((path) => getComputedStyle(path).fill)).not.toBe(
+    await farWestTint.first().evaluate((path) => getComputedStyle(path).fill),
   );
   const tooltip = page.locator(".library-map__tooltip");
   const libraryName = (await marker.getAttribute("aria-label"))!;

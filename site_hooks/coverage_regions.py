@@ -18,7 +18,8 @@ COUNTY_REGIONS = {
 SUBURBAN_REGIONS = frozenset({
 	"North Suburbs",
 	"Northwest Suburbs",
-	"West Suburbs",
+	"Near West Suburbs",
+	"Far West Suburbs",
 	"Southwest Suburbs",
 	"South Suburbs",
 })
