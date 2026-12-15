@@ -5,8 +5,8 @@ description: Invite Northern Illinois Brick Club to bring a brick-built display 
 
 # Bring a LEGO exhibit to your library or event
 
-We bring running LEGO trains, city scenes, castles, spacecraft, and creatures to libraries,
-museums, conventions, and community events across the Chicago area.
+We bring brick-built trains, city scenes, castles, spacecraft, and creatures to libraries,
+museums, conventions, and community events.
 
 [Ask about booking an exhibit](mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation){ .md-button .md-button--primary }
 
@@ -17,8 +17,7 @@ Photo: NILTC archive.*
 ## Room and loading requirements
 
 We plan each layout around the room, with space for visitors to move around the exhibit.
-For a sense of scale, our 2003 show at the Illinois Railway Museum used a 30-by-30-foot
-exhibit inside a 40-by-40-foot tent. [Club history](about/index.md#a-shared-history)
+For an example of a past display, see the [club history](about/index.md#a-shared-history).
 
 If your room is small or has an unusual shape, send us the measurements anyway.
 We'll see what kind of show would fit.
@@ -34,7 +33,6 @@ Along with your room and loading details, include:
 
 - Your venue's name and address, plus a contact name and the best way to reach them.
 - Your proposed dates, public hours, and when we can get into the room to set up and pack up.
-  For weekend library shows, we plan for Friday setup and public hours on Saturday and Sunday.
 - Expected attendance and your event budget.
 
 We'll confirm the exhibit size, schedule, and fee with you. If a LEGO building class would be

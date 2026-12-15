@@ -76,6 +76,44 @@ stations-and-rail-yards:
   - assets/images/shows/2017-12-warrenville_lego_christmas/photos/freight_yard_curve_2017.webp
   - assets/images/shows/2017-12-warrenville_lego_christmas/photos/gabled_passenger_station_2017.webp
   - assets/images/shows/2017-10-elk_grove_village/photos/rail_junction_through_city_2017.webp
+bridges-and-tunnels:
+  images:
+  - assets/images/shows/2014-06-brickworld/photos/purple_train_on_red_truss_bridge_2014.webp
+  - assets/images/shows/2008-04-geneva_history_center/photos/red_column_railway_tunnel_2008.webp
+  - assets/images/shows/2022-09-cary/photos/white_arch_bridge_2022.webp
+  - assets/images/shows/2005-07-national_train_show/photos/union_pacific_4373_on_trestle_2005.webp
+  - assets/images/shows/2025-01-morton_arboretum/photos/morton_castle_drawbridge_2025.webp
+  - assets/images/shows/2009-03-geneva/photos/santa_fe_locomotive_at_tunnel_portal_2009.webp
+  - assets/images/shows/2026-06-brickworld/photos/bridge_and_waterfront_2026.webp
+  - assets/images/shows/2025-04-brick_days/photos/snowy_trestle_2025.webp
+  - assets/images/shows/2023-01-nicholas_conservatory/photos/wooden_garden_footbridge_2023.webp
+  - assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp
+  - assets/images/shows/2004-03-high_wheeler/photos/black_steam_train_over_water_2004.webp
+  - assets/images/shows/2005-07-national_train_show/photos/light_blue_car_water_bridge_2005.webp
+  - assets/images/shows/2005-08-wonder_works/photos/brown_footbridge_train_layout_2005.webp
+  - assets/images/shows/2005-09-southland_model_train/photos/red_locomotive_railway_tunnel_2005.webp
+  - assets/images/shows/2006-03-all_american_railroad/photos/train_through_black_truss_bridge_2006.webp
+  - assets/images/shows/2012-06-brickworld/photos/raised_railway_bridges_and_trains_2012.webp
+  - assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp
+  - assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct_2014.webp
+  - assets/images/shows/2009-09-southland_model_train/photos/gray_bridge_between_buildings_2009.webp
+  - assets/images/shows/2010-07-barrington/photos/covered_bridge_and_elevated_track_2010.webp
+  - assets/images/shows/2010-12-cantigny/photos/lit_treasure_tunnel_2010.webp
+  - assets/images/shows/2011-04-geneva_history_center/photos/railway_viaduct_in_woodland_2011.webp
+  - assets/images/shows/2011-09-crystal_lake/photos/fantasy_landscape_and_railway_viaduct_2011.webp
+  - assets/images/shows/2011-12-cantigny/photos/stone_viaduct_and_ravine_2011.webp
+  - assets/images/shows/2017-12-warrenville_lego_christmas/photos/express_beneath_viaduct_2017.webp
+  - assets/images/shows/2018-03-palatine/photos/passenger_train_on_the_bridge_2018.webp
+  - assets/images/shows/2018-10-tinley_park/photos/harbor_bridge_2018.webp
+  - assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge_2026.webp
+  - assets/images/shows/2019-03-brick_days/photos/layout_bridge_church_2019.webp
+  - assets/images/shows/2021-07-brick_days/photos/footbridge_over_the_pond_2021.webp
+  - assets/images/shows/2022-03-streamwood/photos/arched_city_bridge_2022.webp
+  - assets/images/shows/2006-03-high_wheeler/photos/brown_railway_viaduct_over_water_2006.webp
+  - assets/images/shows/2025-06-brickworld/photos/knights_on_bridge_2025.webp
+  - assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge_2025.webp
+  - assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp
+  - assets/images/shows/2011-03-geneva/photos/railway_footbridge_2011.webp
 cities:
   images:
   - assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp
@@ -111,7 +149,7 @@ cities:
   - assets/images/shows/2011-09-crystal_lake/photos/diner_and_flower_gardens_2011.webp
   - assets/images/shows/2026-12-glendale_heights/photos/city_street_2026.webp
   - assets/images/shows/2026-10-northbrook/photos/northbrook_tower_2026.webp
-  - assets/images/shows/2018-03-palatine/photos/city_intersection_2018.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp
   club_images:
   - path: assets/images/club/dupage_county_historical_museum_model_2014.webp
     alt: A brick-built museum with steep red roofs, a round corner tower, and ivy along one wall.
@@ -125,6 +163,44 @@ cities:
     credit: NILTC website
     width: 900
     height: 600
+industries:
+  images:
+  - assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp
+  - assets/images/shows/2011-12-cantigny/photos/acme_factory_2011.webp
+  - assets/images/shows/2011-12-cantigny/photos/industrial_waterfront_2011.webp
+  - assets/images/shows/2008-07-barrington/photos/construction_below_elevated_track_2008.webp
+  - assets/images/shows/2021-12-cantigny/photos/grain_elevator_and_freight_yard_2021.webp
+  - assets/images/shows/2022-03-streamwood/photos/industrial_freight_yard_2022.webp
+  - assets/images/shows/2011-12-cantigny/photos/timber_hoist_at_castle_harbor_2011.webp
+  - assets/images/shows/2008-10-glen_ellyn/photos/oil_pumps_above_retaining_wall_2008.webp
+  - assets/images/shows/2002-06-tca_convention/photos/red_engine_shed_exterior_2002.webp
+  - assets/images/shows/2003-12-midwest_lego_train/photos/dock_and_cargo_crane_2003.webp
+  - assets/images/shows/2003-12-midwest_lego_train/photos/zacktron_mobile_crane_2003.webp
+  - assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane_2006.webp
+  - assets/images/shows/2007-03-geneva/photos/blue_truck_at_loading_dock_2007.webp
+  - assets/images/shows/2008-12-cantigny/photos/industrial_railway_crossing_2008.webp
+  - assets/images/shows/2008-12-cantigny/photos/arched_window_industrial_building_2008.webp
+  - assets/images/shows/2008-12-cantigny/photos/three_bay_industrial_building_2008.webp
+  - assets/images/shows/2010-07-barrington/photos/club_logo_water_tower_2010.webp
+  - assets/images/shows/2009-12-cantigny/photos/yellow_crane_by_tracks_2009.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp
+  - assets/images/shows/2010-09-arlington_heights/photos/canal_cargo_ship_2010.webp
+  - assets/images/shows/2002-06-tca_convention/photos/refinery_and_railway_2002.webp
+  - assets/images/shows/2011-12-cantigny/photos/ship_dry_dock_2011.webp
+  - assets/images/shows/2015-06-brickworld/photos/railway_express_mail_loading_2015.webp
+  - assets/images/shows/2018-02-choral_fundraiser/photos/freight_building_2018.webp
+  - assets/images/shows/2018-02-choral_fundraiser/photos/trackside_industrial_building_2018.webp
+  - assets/images/shows/2003-12-midwest_lego_train/photos/engine_shed_and_yard_2003.webp
+  - assets/images/shows/2021-07-brick_days/photos/acme_loading_bays_2021.webp
+  - assets/images/shows/2022-02-geneva/photos/lumber_loading_2022.webp
+  - assets/images/shows/2009-12-cantigny/photos/excavation_beside_the_railway_2009.webp
+  - assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp
+  - assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp
+  - assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp
+  - assets/images/shows/2026-10-northbrook/photos/northbrook_crane_2026.webp
+  - assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp
+  - assets/images/shows/2002-06-tca_convention/photos/town_street_crane_2002.webp
+  - assets/images/shows/2005-09-southland_model_train/photos/white_ship_harbor_cranes_2005.webp
 landscapes:
   images:
   - assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp
@@ -364,6 +440,7 @@ harry-potter:
   - assets/images/shows/2005-09-southland_model_train/photos/red_storefront_garden_2005.webp
   - assets/images/shows/2005-08-wonder_works/photos/harry_potter_train_layout_2005.webp
   - assets/images/shows/2007-01-first_lego_league/photos/quidditch_stands_2007.webp
+  - assets/images/shows/2025-10-oswego/photos/quidditch_spectator_towers_2025.webp
   - assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch_2026.webp
   - assets/images/shows/2005-07-national_train_show/photos/wizarding_bank_goblins_2005.webp
   - assets/images/shows/2005-07-national_train_show/photos/patronus_by_the_lake_2005.webp
@@ -387,7 +464,6 @@ harry-potter:
   - assets/images/shows/2004-12-midwest_lego_train/photos/motorized_dementors_2004.webp
   - assets/images/shows/2004-12-midwest_lego_train/photos/hogsmeade_railway_2004.webp
   - assets/images/shows/2005-02-geneva/photos/wizard_figure_by_railway_2005.webp
-  - assets/images/shows/2007-06-brickworld/photos/patronus_in_the_forest_2007.webp
   - assets/images/shows/2006-12-cantigny/photos/castle_classrooms_2006.webp
 disney:
   images:

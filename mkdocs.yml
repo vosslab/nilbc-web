@@ -48,6 +48,8 @@ nav:
       - Worlds we build: builds/index.md
       - Brick table: builds/brick-table.md
       - Stations and rail yards: builds/stations-and-rail-yards.md
+      - Bridges and tunnels: builds/bridges-and-tunnels.md
+      - Factories and industry: builds/industries.md
       - Landscapes and gardens: builds/landscapes.md
       - Castles: builds/castles.md
       - Minifigure stories: builds/vignettes.md
@@ -76,6 +78,8 @@ nav:
   - Press & coverage: news/index.md
   - About:
       - About: about/index.md
+      - Group photos: about/group-photos.md
+      - Setting up a show: about/show-setup.md
       - Meet Matchstick: matchstick/index.md
       - Frequently asked questions: faq.md
 

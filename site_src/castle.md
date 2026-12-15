@@ -1,10 +1,9 @@
 # Collaborative castle display
 
 Build a medieval or fantasy scene that joins other members' modules into one display. The shared
-road and terrain let members add their modules in different combinations from show to show. At
-club shows, Castle Collab occupies its own island of tables. It can travel to Nebraska Brick Days and
-BrickFair Virginia, or appear at a virtual Brickworld show. To browse castle scenes as a theme,
-visit [Castles](builds/castles.md); this page is the compatibility guide for the shared collab.
+road and terrain let members add their modules in different combinations. Documented club layouts
+place Castle Collab on its own island of tables. To browse castle scenes as a theme, visit
+[Castles](builds/castles.md); this page is the compatibility guide for the shared collab.
 
 ## Castle Collab at past shows
 

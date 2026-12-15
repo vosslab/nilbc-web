@@ -75,8 +75,6 @@ Detroit, MI
 
 <!-- END GENERATED: show-calendar -->
 
-The club contributed to the joint LEGO display at the National Train Show.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

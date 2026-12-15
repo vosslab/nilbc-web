@@ -39,11 +39,6 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-photo-gallery -->
 
-## Inside the Cantigny display
-
-Trains wound past Dale Klein's medieval village and a model of Hogwarts. The Daily Herald
-described flickering torches inside the castle and a moving Whomping Willow.
-
 ## Show video
 
 <figure class="show-photo">

@@ -26,7 +26,7 @@ to browse them by theme.
 
 <time datetime="2022-01-10">January 10, 2022</time>
 
-Matt shared the inspiration for Chateau Guillard and how its LEGO trees became a test for a future forest scene. Explore [other castle builds](../castles.md).
+Matt's interview discusses Château Guillard, its trees, and a future forest scene.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid0tyCoMmxZ2T5fZg57673kCPRRLVbgFuLWqe3t2sFsa8DrQzNEAmoqVyDqTqrL2QAtl">Read the original Facebook post</a>
 
@@ -43,7 +43,7 @@ Matt shared the inspiration for Chateau Guillard and how its LEGO trees became a
 
 <time datetime="2022-03-13">March 13, 2022</time>
 
-Roger explained how he built the NeotroN Off World Mining Camp with climbing trains and black lights, and described then-planned revisions to his Sears / Willis Tower. See the [skyscraper display guide](../../standards/skyscrapers.md).
+Roger's interview discusses the NeotroN Off World Mining Camp and plans for revisions to his Sears / Willis Tower.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid037YWSFyBMFBgcs9HXxGydBu6uHDWrMrZk9zyAUFjvZgJhqj3XXQMRqcud8Y1JGbhjl">Read the original Facebook post</a>
 
@@ -60,7 +60,7 @@ Roger explained how he built the NeotroN Off World Mining Camp with climbing tra
 
 <time datetime="2022-10-26">October 26, 2022</time>
 
-JIM shared how the Eiffel Tower, Chicago's Prudential Building, and Illinois cornfields inspired his LEGO builds. See his [Eiffel Tower at Brickworld Chicago 2016](../../shows/2016-06-brickworld/index.md).
+JIM's interview discusses LEGO versions of the Eiffel Tower, Chicago's Prudential Building, Illinois cornfields, and modular buildings.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid05tQUL4p19EqD2uw7oJYebdiMfMsNeqHUMRPciqJQGCtT8SApd99aVPuFTZSpyiLRl">Read the original Facebook post</a>
 
@@ -77,7 +77,7 @@ JIM shared how the Eiffel Tower, Chicago's Prudential Building, and Illinois cor
 
 <time datetime="2023-02-24">February 24, 2023</time>
 
-Kevin shared original Prairie-style architecture and recognizable roadside landmarks, including a Culver's visitors called out by name. Explore [cities and skyscrapers](../cities.md).
+Kevin's interview discusses original Prairie-style architecture and recognizable roadside landmarks.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid0T9AmRnFzafCaDcvxJrPEEqRuoabQ38gqvfzRUTZc3tCr2GfRbNjEQvYdWCKKCyJWl">Read the original Facebook post</a>
 
@@ -94,7 +94,7 @@ Kevin shared original Prairie-style architecture and recognizable roadside landm
 
 <time datetime="2023-03-24">March 24, 2023</time>
 
-Chris talked about getting curves and small details right, from a car fender to a LEGO guitar, and previewed his narrow-gauge train layout then in progress. See [Battle of Heartlake at Brickworld 2016](../../shows/2016-06-brickworld/index.md#show-photos). The [club archive](../../about/index.md#photos-from-the-club-archive) also keeps this guitar photograph.
+Chris's interview discusses small details in cars and guitars and a planned narrow-gauge train layout. His white Flying V appears in the [2019 Schaumburg group photo](../../shows/2019-09-schaumburg/index.md).
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid0cKnbNC6rEg6qV3xnraQbswmKpM4aKJFT5Fg6oXubQ4mKJsRmA7dh9T6zkfHD5u9nl">Read the original Facebook post</a>
 
@@ -106,7 +106,7 @@ Chris talked about getting curves and small details right, from a car fender to 
 
 <time datetime="2021-11-05">November 5, 2021</time>
 
-As club president at the time, Jamie opened the series with his minifig-scale Krupp P-1000 and the LEGO sets that inspired him. Read the [club's shared history](../../about/index.md#a-shared-history).
+Jamie's Builder of the Month interview discusses his minifigure-scale Krupp P-1000 and favorite LEGO sets.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid025kS1v3pHwaTKJJ3PjU8UKLbFxJhk9i9F3j8mA6dMEQLvKKokBfc9Pofd399prDXXl">Read the original Facebook post</a>
 
@@ -118,7 +118,7 @@ As club president at the time, Jamie opened the series with his minifig-scale Kr
 
 <time datetime="2021-12-16">December 16, 2021</time>
 
-Eric recalled joining NILTC in 2002, traced the club's evolving train displays, and shared a favorite monorail set and rare minifigure. Explore the [club's early shows](../../about/index.md#a-shared-history).
+Eric's interview discusses joining NILTC in 2002, the club's display tables, and his favorite LEGO sets.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid02RnyRsSyCS8by9U2Z5Ng9cYgnUPbcrkdfWNi2pN7v9yzQAUDfdEWHu8xdRnoGtwXJl">Read the original Facebook post</a>
 
@@ -130,7 +130,7 @@ Eric recalled joining NILTC in 2002, traced the club's evolving train displays, 
 
 <time datetime="2022-04-30">April 30, 2022</time>
 
-Sarah described the challenges of a Ninjago-inspired dragon train and a LEGO recreation of the Sanctuary from The Walking Dead. Explore [creatures and characters](../creatures.md).
+Sarah's interview discusses a Ninjago-inspired dragon train and a LEGO recreation of the Sanctuary from The Walking Dead.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid02tZPtSNXXD9cctL5jFcrJTPRDPRxR6krx2MC1mkEHYEDcxgLys35JgG1T7zVo9Mgdl">Read the original Facebook post</a>
 
@@ -142,7 +142,7 @@ Sarah described the challenges of a Ninjago-inspired dragon train and a LEGO rec
 
 <time datetime="2022-05-17">May 17, 2022</time>
 
-Adam discussed recognizable minifig-scale trains and his then-planned rail yard, pirate ships, and Polish Army builds. Read the [train specifications](../../standards/train-specifications.md).
+Adam's interview discusses minifigure-scale trains and plans for a rail yard, pirate ships, and Polish Army builds.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid02P5PCUztQo92SJbxihZTzRiFmeid7YfYShMke84pqfNgR3QsCJBqXH3KQnxmnrgczl">Read the original Facebook post</a>
 
@@ -154,7 +154,7 @@ Adam discussed recognizable minifig-scale trains and his then-planned rail yard,
 
 <time datetime="2022-07-03">July 3, 2022</time>
 
-Dave shared how he built Arkham Asylum villain scenes and learned to make displays easier to transport and reassemble. See [portable table features](../../standards/tables.md#add-handles-and-hinge-blocks).
+Dave's interview discusses Arkham Asylum scenes and building displays for transport and reassembly.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid02eyfQGXd8sqn5SNFN1JnuQWhgbxZuJCf2ERWWKKWAJhQR8HSGkwu23BkEtS7ocLoEl">Read the original Facebook post</a>
 
@@ -166,7 +166,7 @@ Dave shared how he built Arkham Asylum villain scenes and learned to make displa
 
 <time datetime="2022-11-15">November 15, 2022</time>
 
-Scott explained how he balances detail and durability in LEGO trains and shared his then-planned corner-module reshape. Read the [train specifications](../../standards/train-specifications.md).
+Scott's interview discusses detail and durability in LEGO train builds and plans for a corner module.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid0thhLzznZCK1bRWhJf2wA9RKaKG5dJ2poPq1N46YEu559ytXvkSz3X3YmbCebGJvxl">Read the original Facebook post</a>
 
@@ -178,7 +178,7 @@ Scott explained how he balances detail and durability in LEGO trains and shared 
 
 <time datetime="2023-01-31">January 31, 2023</time>
 
-Rob described how walking around Chicago skyscrapers helps him capture their details when recreating them at Micropolis scale. See the [skyscraper display guide](../../standards/skyscrapers.md).
+Rob's interview discusses Chicago skyscrapers and recreating their details at Micropolis scale.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid02e43KK23o3mG3PdefnY8fS4U9NaBfJYCiATvh6Dr5snvB5dSXm5mNHJqqW5cGp7bgl">Read the original Facebook post</a>
 

@@ -55,7 +55,8 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2009-03-geneva/photos/townhouses_and_railway_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/townhouses_and_railway_2009.webp" alt="Railway tracks and roadways surrounded by colorful townhouses." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/white_stairway_and_brown_entrance_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/white_stairway_and_brown_entrance_2009.webp" alt="A white stairway leading to a brown brick-built entrance." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/santa_fe_locomotive_at_tunnel_portal_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/santa_fe_locomotive_at_tunnel_portal_2009.webp" alt="A red and yellow Santa Fe locomotive emerges from a gray tunnel portal onto elevated track." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A Santa Fe locomotive at the tunnel portal.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-03-geneva/photos/downtown_corner_shop_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/downtown_corner_shop_2009.webp" alt="A tan and red corner shop with a striped awning overlooks a city intersection." width="1600" height="1200" loading="lazy"></a>

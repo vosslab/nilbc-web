@@ -74,8 +74,6 @@ St. Charles
 
 <!-- END GENERATED: show-calendar -->
 
-This was the club's first show at St. Charles Public Library, according to Matt DeLanoy's album.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

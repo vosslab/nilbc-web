@@ -24,11 +24,6 @@ Wheaton, IL, 60187
 </div>
 </div>
 
-## Trains at the museum
-
-The cityscape filled the museum's second floor. The Daily Herald described Superman circling a
-9&frac12;-foot Willis Tower and a police pileup at street level.
-
 ## External links
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=xDLWG0yC_KI)

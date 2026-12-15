@@ -117,7 +117,6 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-calendar -->
 
-Matt DeLanoy included his Mos Pepa layout in the club display for the first time.
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

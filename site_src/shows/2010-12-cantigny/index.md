@@ -26,12 +26,9 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Two loops through a brick city
+## Display
 
-Trains ran through villages and city blocks on dual loops. The Daily Herald's preview described
-a Willis Tower model more than 12 feet tall and a doughnut-truck crash down on the street.
-
-This was the club's ninth annual holiday show at Cantigny.
+The club archive records dual loops for this layout.
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

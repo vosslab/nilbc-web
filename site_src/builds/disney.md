@@ -6,7 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Disney and Pixar
 
-See Pixar’s *Cars* at Schaumburg and Kenn’s *Winnie the Pooh* train from 2003.
+Disney and Pixar scenes from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

@@ -80,9 +80,6 @@ Cantigny
 
 <!-- END GENERATED: show-calendar -->
 
-Dated photographs of the sixth annual Christmas show capture an Indiana Jones display and a
-miniature harbor.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

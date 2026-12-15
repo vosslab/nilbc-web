@@ -6,8 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Harry Potter
 
-Kenn displayed Hogwarts and Quidditch in the 2000s. Susan brought her Quidditch pitch to Downers
-Grove in 2026.
+Hogwarts, Quidditch, and other Harry Potter scenes from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 
@@ -169,13 +168,27 @@ Grove in 2026.
 
 <section markdown="1">
 
+## [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md)
+
+<figure markdown="1">
+
+[![Four striped Hogwarts towers surround flying Quidditch players and three golden hoops.](../assets/images/shows/2025-10-oswego/photos/quidditch_spectator_towers_2025.webp){ width="1200" height="1600" loading="lazy" }](../shows/2025-10-oswego/index.md)
+
+<figcaption><em>The four Hogwarts house towers at the Quidditch pitch. Credit: NILTC archive.</em></figcaption>
+
+</figure>
+
+</section>
+
+<section markdown="1">
+
 ## [Downers Grove Public Library, November 2026](../shows/2026-11-downers_grove/index.md)
 
 <figure markdown="1">
 
-[![Tall striped towers overlook a playing field at the base of a rocky hillside beside the railway.](../assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch_2026.webp){ width="1600" height="822" loading="lazy" }](../shows/2026-11-downers_grove/index.md)
+[![Striped Hogwarts towers rise behind a Quidditch pitch bordered by rocky cliffs and a forest beside the railway.](../assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch_2026.webp){ width="1600" height="822" loading="lazy" }](../shows/2026-11-downers_grove/index.md)
 
-<figcaption><em>Quidditch pitch. Credit: NILTC archive.</em></figcaption>
+<figcaption><em>Quidditch pitch with its cliff and forest scenery. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
@@ -484,20 +497,6 @@ Grove in 2026.
 [![A large brick-built wizard beside a railway scene.](../assets/images/shows/2005-02-geneva/photos/wizard_figure_by_railway_2005.webp){ width="890" height="668" loading="lazy" }](../shows/2005-02-geneva/index.md)
 
 <figcaption><em>A brick-built wizard beside the railway. Credit: Brickshelf (Kenn).</em></figcaption>
-
-</figure>
-
-</section>
-
-<section markdown="1">
-
-## [Brickworld, June 2007](../shows/2007-06-brickworld/index.md)
-
-<figure markdown="1">
-
-[![A transparent stag Patronus beside a brick-built forest.](../assets/images/shows/2007-06-brickworld/photos/patronus_in_the_forest_2007.webp){ width="800" height="600" loading="lazy" }](../shows/2007-06-brickworld/index.md)
-
-<figcaption><em>A Patronus in the forest. Credit: Brickshelf (Kenn).</em></figcaption>
 
 </figure>
 

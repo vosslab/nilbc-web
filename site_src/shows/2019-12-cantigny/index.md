@@ -26,11 +26,6 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 </div>
 </div>
 
-## Christmas at Cantigny
-
-The display mixed winter scenes, cityscapes, and a train yard with a model of Mister Rogers'
-Neighborhood.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

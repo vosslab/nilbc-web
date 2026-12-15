@@ -133,8 +133,8 @@ Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott H., Scott R., Sta
 <figcaption>Storefronts along the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch_2026.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch_2026.webp" alt="Tall striped towers overlook a playing field at the base of a rocky hillside beside the railway." width="1600" height="822" loading="lazy"></a>
-<figcaption>Quidditch pitch.</figcaption>
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch_2026.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch_2026.webp" alt="Striped Hogwarts towers rise behind a Quidditch pitch bordered by rocky cliffs and a forest beside the railway." width="1600" height="822" loading="lazy"></a>
+<figcaption>Quidditch pitch with its cliff and forest scenery.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp" alt="A barn, fenced livestock pen, and rows of crops stand in front of gray castle walls along the track." width="1600" height="672" loading="lazy"></a>

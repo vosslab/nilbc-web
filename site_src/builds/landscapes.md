@@ -6,8 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Landscapes and gardens
 
-The ground changes as much as the buildings from one end of a layout to the other. Look for
-rows of crops, paths leading into the woods, and gardens tucked between the tracks and the street.
+Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

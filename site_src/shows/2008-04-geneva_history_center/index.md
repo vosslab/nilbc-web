@@ -74,10 +74,6 @@ Geneva, IL
 
 <!-- END GENERATED: show-calendar -->
 
-For the club's second show at the history center, Matt DeLanoy built a model of a historic
-Geneva house. It was also his last show with his Mos Pepa layout. Dated photographs document the
-display on both days.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
@@ -116,8 +112,8 @@ display on both days.
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_by_railway_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_by_railway_2008.webp" alt="A clock tower and orange building beside the railway." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/red_column_railway_tunnel_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/red_column_railway_tunnel_2008.webp" alt="Curved railway tracks wind around rows of red columns inside a brick-built tunnel." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A track-level view through the red columns. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp" alt="Minifigures watch a brick-built band on a blue stage." width="1600" height="1200" loading="lazy"></a>

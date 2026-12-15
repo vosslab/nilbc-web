@@ -72,8 +72,6 @@ Geneva, IL
 
 <!-- END GENERATED: show-calendar -->
 
-Club members recreated historic Geneva buildings for the show. Matt DeLanoy worked his model of
-the Fabyan Windmill into his Star Wars layout.
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

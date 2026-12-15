@@ -26,9 +26,6 @@ Fontana, WI
 </div>
 </div>
 
-The club displayed during the resort's All-Star LEGO Weekend, a family program with building
-workshops and other activities.
-
 ## External links
 
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20230324182716/https://www.pirzyk.org/zenphoto/index.php?album=lego/all-star-lego-show-2016)

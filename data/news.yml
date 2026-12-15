@@ -19,8 +19,6 @@
   title: LEGO Train Show at Cantigny (includes Cantigny's December events announcement)
   url: https://abc7chicago.com/archive/9361234/
   date: '2013-12-15'
-  summary: >-
-    ABC7 went live from the club-produced 12th annual Cantigny show.
   show: 2013-12-cantigny
 
 - kind: article
@@ -35,8 +33,6 @@
   title: Mount Prospect Public Library unveils its colossal, magical Lego City
   url: https://www.dailyherald.com/20240227/submitted-content/mount-prospect-public-library-unveils-its-colossal-magical-lego-city-march-9/
   date: '2024-02-27'
-  summary: >-
-    The Friends of Mount Prospect Public Library sponsored the free March 9-10 display in Meeting Room A.
   show: 2024-03-mount_prospect
 
 - kind: article
@@ -114,8 +110,6 @@
   title: Annual Lego Train Club show draws thousands to Cantigny
   url: https://www.dailyherald.com/20161210/news/annual-lego-train-club-show-draws-thousands-to-cantigny/
   date: '2016-12-10'
-  summary: >-
-    The Herald reported from the Cantigny show, with the club's displays including a Back to the Future clock tower.
   show: 2016-12-cantigny
 
 - kind: article
@@ -123,8 +117,6 @@
   title: Cantigny's Lego Train Show a surefire holiday hit
   url: https://www.dailyherald.com/20161204/lifestyle/cantignys-lego-train-show-a-surefire-holiday-hit/
   date: '2016-12-04'
-  summary: >-
-    In the preview, Jamie LeBlanc describes a Hill Valley town square and a model of Chicago's Prudential Building.
   show: 2016-12-cantigny
 
 - kind: article
@@ -146,8 +138,6 @@
   title: Lego train display coming to DuPage museum
   url: https://www.dailyherald.com/20160218/news/lego-train-display-coming-to-dupage-museum/
   date: '2016-02-18'
-  summary: >-
-    The museum connected the club's train layout to its railroad and historic-toy exhibits.
   show: 2016-02-dupage_history_museum
 
 - kind: article
@@ -155,8 +145,6 @@
   title: Lego fans flock to Cantigny's annual show
   url: https://www.dailyherald.com/20151213/news/lego-fans-flock-to-cantignys-annual-show/
   date: '2015-12-13'
-  summary: >-
-    The Cantigny display included a 26-foot model of the USS Missouri and a scene of the 1945 Japanese surrender.
   show: 2015-12-cantigny
 
 - kind: article
@@ -164,8 +152,6 @@
   title: Cantigny's Lego display brings out the kid in everyone
   url: https://www.dailyherald.com/20151210/news/cantignys-lego-display-brings-out-the-kid-in-everyone/
   date: '2015-12-10'
-  summary: >-
-    Jamie LeBlanc describes a new 25-foot amusement park with working lights in the club's 2015 display.
   show: 2015-12-cantigny
 
 - kind: article
@@ -180,9 +166,6 @@
   title: Meet the Bartlett man who builds Lego replicas of suburban landmarks
   url: https://www.dailyherald.com/20150601/news/meet-the-bartlett-man-who-builds-lego-replicas-of-suburban-landmarks-2/
   date: '2015-06-01'
-  summary: >-
-    The profile follows Roger Snow's LEGO landmarks, including the Kane County Courthouse and the
-    former Geneva train station.
   related:
     path: "builds/builder-profiles/index.md#roger-snow"
     label: "Meet builder Roger Snow"
@@ -222,9 +205,6 @@
   title: DuPage museum displays Lego replica
   url: https://www.dailyherald.com/20140818/submitted-content/dupage-museum-displays-lego-replica/
   date: '2014-08-18'
-  summary: >-
-    Matt DeLanoy built a detailed LEGO model of the DuPage County Historical Museum, including its
-    interior and exterior landscaping.
   related:
     path: "builds/builder-profiles/index.md#matt-delanoy"
     label: "Meet builder Matt DeLanoy"
@@ -241,8 +221,6 @@
   title: Exhibit impresses Lego show visitors in Wheaton
   url: https://www.dailyherald.com/20130216/news/exhibit-impresses-lego-show-visitors-in-wheaton/
   date: '2013-02-16'
-  summary: >-
-    The museum show paired moving trains with member-built city, medieval, music, and science-fiction scenes.
   show: 2013-02-dupage_history_museum
 
 - kind: article
@@ -250,8 +228,6 @@
   title: Lego fans flock to Cantigny show
   url: https://www.dailyherald.com/20121209/news/lego-fans-flock-to-cantigny-show/
   date: '2012-12-09'
-  summary: >-
-    The 11th Cantigny show linked member-built scenes with moving trains, including a Harry Potter display.
   show: 2012-12-cantigny
 
 - kind: article
@@ -266,8 +242,6 @@
   title: Record crowd expected for annual Lego Train Show
   url: https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/
   date: '2011-12-10'
-  summary: >-
-    The Herald counted 18 club exhibitors and photographed a nine-foot Willis Tower at the 2011 show.
   show: 2011-12-cantigny
 
 - kind: article
@@ -275,8 +249,6 @@
   title: Cantigny hosts annual Lego Train Show
   url: https://www.dailyherald.com/20111205/news/cantigny-hosts-annual-lego-train-show/
   date: '2011-12-05'
-  summary: >-
-    Jamie LeBlanc explains how members worked jokes into their displays, including Batman on a bicycle.
   show: 2011-12-cantigny
 
 - kind: article
@@ -298,8 +270,6 @@
   title: Trains roll through land of Legos at Cantigny
   url: https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/
   date: '2010-12-08'
-  summary: >-
-    In the preview, Jamie LeBlanc describes a collision between two doughnut trucks hidden in the display.
   show: 2010-12-cantigny
 
 - kind: article

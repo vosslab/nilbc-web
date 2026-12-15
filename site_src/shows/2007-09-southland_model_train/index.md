@@ -78,9 +78,6 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-calendar -->
 
-The club exhibited at Harold L. Richards High School. Matt DeLanoy had his Samus Aran figure
-ready for this display.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

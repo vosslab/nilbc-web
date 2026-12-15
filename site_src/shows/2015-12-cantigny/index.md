@@ -26,11 +26,6 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## A battleship and city scenes
-
-The holiday show featured a 26-foot model of the USS Missouri and small jokes tucked into the
-city, including SpongeBob in a rooftop hot tub and Superman circling the Willis Tower.
-
 ## Setup video
 
 <figure class="show-photo show-photo--lead">

@@ -24,12 +24,6 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 </div>
 </div>
 
-## Three steam locomotives in the yard
-
-The train layout with yard gave guest builders room to run three models of the S160 steam
-locomotive together. Cale Leiphart reported that the models hauled freight and ran together on
-Saturday evening.
-
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">

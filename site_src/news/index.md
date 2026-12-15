@@ -5,8 +5,8 @@ description: Newspaper stories, television segments, and local guides about the 
 
 # Press & coverage
 
-Explore the shows and builds behind the club's newspaper stories, TV segments, and local guides.
-Older coverage uses the club's former name, Northern Illinois LEGO Train Club (NILTC).
+This collection links to newspaper stories, television segments, and local guides. Older coverage
+uses the club's former name, Northern Illinois LEGO Train Club (NILTC).
 
 [Television](#television) &middot; [Articles](#articles) &middot; [Local guides](#local-guides)
 &middot; [Media contact](../about/index.md#media-inquiries)
@@ -36,7 +36,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h3>LEGO Train Show at Cantigny (includes Cantigny&#x27;s December events announcement)</h3>
 <p class="press-card__byline">ABC7 Chicago &middot; <time datetime="2013-12-15">December 15, 2013</time></p>
-<p>ABC7 went live from the club-produced 12th annual Cantigny show.</p>
+<p>Club show listing: Cantigny, Wheaton · December 14 - 15, 2013.</p>
 <footer class="press-card__links">
 <a href="../shows/2013-12-cantigny/">Explore Cantigny Christmas Show (December 2013)</a>
 <a href="https://abc7chicago.com/archive/9361234/" aria-label="Open the original: LEGO Train Show at Cantigny (includes Cantigny&#x27;s December events announcement)">Open the original</a>
@@ -61,7 +61,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Mount Prospect Public Library unveils its colossal, magical Lego City</h4>
 <p class="press-card__byline">Daily Herald (community submission) &middot; <time datetime="2024-02-27">February 27, 2024</time></p>
-<p>The Friends of Mount Prospect Public Library sponsored the free March 9-10 display in Meeting Room A.</p>
+<p>Club show listing: Mount Prospect Public Library, Mount Prospect · March 9 - 10, 2024.</p>
 <footer class="press-card__links">
 <a href="../shows/2024-03-mount_prospect/">Explore Mount Prospect Public Library (March 2024)</a>
 <a href="https://www.dailyherald.com/20240227/submitted-content/mount-prospect-public-library-unveils-its-colossal-magical-lego-city-march-9/" aria-label="Open the original: Mount Prospect Public Library unveils its colossal, magical Lego City">Open the original</a>
@@ -165,7 +165,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Annual Lego Train Club show draws thousands to Cantigny</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2016-12-10">December 10, 2016</time></p>
-<p>The Herald reported from the Cantigny show, with the club&#x27;s displays including a Back to the Future clock tower.</p>
+<p>Club show listing: Cantigny, Wheaton · December 10 - 11, 2016.</p>
 <footer class="press-card__links">
 <a href="../shows/2016-12-cantigny/">Explore Cantigny Christmas Show (December 2016)</a>
 <a href="https://www.dailyherald.com/20161210/news/annual-lego-train-club-show-draws-thousands-to-cantigny/" aria-label="Open the original: Annual Lego Train Club show draws thousands to Cantigny">Open the original</a>
@@ -174,7 +174,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Cantigny&#x27;s Lego Train Show a surefire holiday hit</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2016-12-04">December 4, 2016</time></p>
-<p>In the preview, Jamie LeBlanc describes a Hill Valley town square and a model of Chicago&#x27;s Prudential Building.</p>
+<p>Club show listing: Cantigny, Wheaton · December 10 - 11, 2016.</p>
 <footer class="press-card__links">
 <a href="../shows/2016-12-cantigny/">Explore Cantigny Christmas Show (December 2016)</a>
 <a href="https://www.dailyherald.com/20161204/lifestyle/cantignys-lego-train-show-a-surefire-holiday-hit/" aria-label="Open the original: Cantigny&#x27;s Lego Train Show a surefire holiday hit">Open the original</a>
@@ -201,7 +201,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego train display coming to DuPage museum</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2016-02-18">February 18, 2016</time></p>
-<p>The museum connected the club&#x27;s train layout to its railroad and historic-toy exhibits.</p>
+<p>Club show listing: DuPage County Historical Museum, Wheaton · February 20 - 21, 2016.</p>
 <footer class="press-card__links">
 <a href="../shows/2016-02-dupage_history_museum/">Explore DuPage County Historical Museum (February 2016)</a>
 <a href="https://www.dailyherald.com/20160218/news/lego-train-display-coming-to-dupage-museum/" aria-label="Open the original: Lego train display coming to DuPage museum">Open the original</a>
@@ -210,7 +210,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego fans flock to Cantigny&#x27;s annual show</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2015-12-13">December 13, 2015</time></p>
-<p>The Cantigny display included a 26-foot model of the USS Missouri and a scene of the 1945 Japanese surrender.</p>
+<p>Club show listing: Cantigny, Wheaton · December 12 - 13, 2015.</p>
 <footer class="press-card__links">
 <a href="../shows/2015-12-cantigny/">Explore Cantigny Christmas Show (December 2015)</a>
 <a href="https://www.dailyherald.com/20151213/news/lego-fans-flock-to-cantignys-annual-show/" aria-label="Open the original: Lego fans flock to Cantigny&#x27;s annual show">Open the original</a>
@@ -219,7 +219,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Cantigny&#x27;s Lego display brings out the kid in everyone</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2015-12-10">December 10, 2015</time></p>
-<p>Jamie LeBlanc describes a new 25-foot amusement park with working lights in the club&#x27;s 2015 display.</p>
+<p>Club show listing: Cantigny, Wheaton · December 12 - 13, 2015.</p>
 <footer class="press-card__links">
 <a href="../shows/2015-12-cantigny/">Explore Cantigny Christmas Show (December 2015)</a>
 <a href="https://www.dailyherald.com/20151210/news/cantignys-lego-display-brings-out-the-kid-in-everyone/" aria-label="Open the original: Cantigny&#x27;s Lego display brings out the kid in everyone">Open the original</a>
@@ -237,7 +237,6 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Meet the Bartlett man who builds Lego replicas of suburban landmarks</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2015-06-01">June 1, 2015</time></p>
-<p>The profile follows Roger Snow&#x27;s LEGO landmarks, including the Kane County Courthouse and the former Geneva train station.</p>
 <footer class="press-card__links">
 <a href="../builds/builder-profiles/#roger-snow">Meet builder Roger Snow</a>
 <a href="https://www.dailyherald.com/20150601/news/meet-the-bartlett-man-who-builds-lego-replicas-of-suburban-landmarks-2/" aria-label="Open the original: Meet the Bartlett man who builds Lego replicas of suburban landmarks">Open the original</a>
@@ -281,7 +280,6 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>DuPage museum displays Lego replica</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2014-08-18">August 18, 2014</time></p>
-<p>Matt DeLanoy built a detailed LEGO model of the DuPage County Historical Museum, including its interior and exterior landscaping.</p>
 <footer class="press-card__links">
 <a href="../builds/builder-profiles/#matt-delanoy">Meet builder Matt DeLanoy</a>
 <a href="https://www.dailyherald.com/20140818/submitted-content/dupage-museum-displays-lego-replica/" aria-label="Open the original: DuPage museum displays Lego replica">Open the original</a>
@@ -299,7 +297,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Exhibit impresses Lego show visitors in Wheaton</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2013-02-16">February 16, 2013</time></p>
-<p>The museum show paired moving trains with member-built city, medieval, music, and science-fiction scenes.</p>
+<p>Club show listing: DuPage County Historical Museum, Wheaton · February 16 - 17, 2013.</p>
 <footer class="press-card__links">
 <a href="../shows/2013-02-dupage_history_museum/">Explore DuPage County Historical Museum (February 2013)</a>
 <a href="https://www.dailyherald.com/20130216/news/exhibit-impresses-lego-show-visitors-in-wheaton/" aria-label="Open the original: Exhibit impresses Lego show visitors in Wheaton">Open the original</a>
@@ -308,7 +306,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Lego fans flock to Cantigny show</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2012-12-09">December 9, 2012</time></p>
-<p>The 11th Cantigny show linked member-built scenes with moving trains, including a Harry Potter display.</p>
+<p>Club show listing: Cantigny, Wheaton · December 8 - 9, 2012.</p>
 <footer class="press-card__links">
 <a href="../shows/2012-12-cantigny/">Explore Cantigny Christmas Show (December 2012)</a>
 <a href="https://www.dailyherald.com/20121209/news/lego-fans-flock-to-cantigny-show/" aria-label="Open the original: Lego fans flock to Cantigny show">Open the original</a>
@@ -326,7 +324,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Record crowd expected for annual Lego Train Show</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2011-12-10">December 10, 2011</time></p>
-<p>The Herald counted 18 club exhibitors and photographed a nine-foot Willis Tower at the 2011 show.</p>
+<p>Club show listing: Cantigny, Wheaton · December 10 - 11, 2011.</p>
 <footer class="press-card__links">
 <a href="../shows/2011-12-cantigny/">Explore Cantigny Christmas Show (December 2011)</a>
 <a href="https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/" aria-label="Open the original: Record crowd expected for annual Lego Train Show">Open the original</a>
@@ -335,7 +333,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Cantigny hosts annual Lego Train Show</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2011-12-05">December 5, 2011</time></p>
-<p>Jamie LeBlanc explains how members worked jokes into their displays, including Batman on a bicycle.</p>
+<p>Club show listing: Cantigny, Wheaton · December 10 - 11, 2011.</p>
 <footer class="press-card__links">
 <a href="../shows/2011-12-cantigny/">Explore Cantigny Christmas Show (December 2011)</a>
 <a href="https://www.dailyherald.com/20111205/news/cantigny-hosts-annual-lego-train-show/" aria-label="Open the original: Cantigny hosts annual Lego Train Show">Open the original</a>
@@ -362,7 +360,7 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 <article class="press-card">
 <h4>Trains roll through land of Legos at Cantigny</h4>
 <p class="press-card__byline">Daily Herald &middot; <time datetime="2010-12-08">December 8, 2010</time></p>
-<p>In the preview, Jamie LeBlanc describes a collision between two doughnut trucks hidden in the display.</p>
+<p>Club show listing: Cantigny, Wheaton · December 11 - 12, 2010.</p>
 <footer class="press-card__links">
 <a href="../shows/2010-12-cantigny/">Explore Cantigny Christmas Show (December 2010)</a>
 <a href="https://www.dailyherald.com/20101208/news/trains-roll-through-land-of-legos-at-cantigny/" aria-label="Open the original: Trains roll through land of Legos at Cantigny">Open the original</a>
@@ -415,10 +413,6 @@ Older coverage uses the club's former name, Northern Illinois LEGO Train Club (N
 
 <!-- END GENERATED: press-coverage -->
 
-The club's original press list also recorded a November 26, 2013 Chicago Tribune notice,
-"LEGO Fans Invited to Cantigny Park for December Events." ABC7 Chicago's report above includes
-Cantigny's announcement for the [2013 holiday train show](../shows/2013-12-cantigny/index.md).
-
 <figure markdown="1">
 
 [![Club members behind a train display beneath the Northern Illinois LEGO Train Club banner.](../assets/images/shows/2016-12-cantigny/photos/cantigny_group_2016.webp){ .editorial-photo width="1600" height="1050" loading="lazy" }](../assets/images/shows/2016-12-cantigny/photos/cantigny_group_2016.webp)
@@ -428,10 +422,8 @@ From the club archive: [Cantigny, December 2016](../shows/2016-12-cantigny/index
 </figcaption>
 </figure>
 
-Read about the [club's history](../about/index.md), browse [upcoming shows](../shows/index.md),
-or find more displays in the [show gallery](../shows/gallery.md) and [builds](../builds/index.md).
-The [library show map](../shows/library-map.md) and [library show directory](../shows/library-directory.md)
-help trace coverage stories back to their Chicagoland hosts.
+Browse [upcoming shows](../shows/index.md), the [show gallery](../shows/gallery.md), and
+[past shows](../shows/past-shows.md).
 
 <!-- BEGIN GENERATED: social-links -->
 

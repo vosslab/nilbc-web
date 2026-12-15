@@ -25,10 +25,6 @@ East Dundee
 </div>
 </div>
 
-## In the news
-
-The Chicago Tribune highlighted the detailed scenes that trains traveled through at the library.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

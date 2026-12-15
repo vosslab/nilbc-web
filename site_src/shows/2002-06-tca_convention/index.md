@@ -82,10 +82,6 @@ The map marks the former resort site. The resort closed in 2020.
 
 <!-- END GENERATED: show-calendar -->
 
-## Display
-
-The club report describes member modules, including a Swiss module with a working cog railway.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

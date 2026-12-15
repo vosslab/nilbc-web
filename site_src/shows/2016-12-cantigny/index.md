@@ -49,19 +49,9 @@ breadcrumb_parent: shows/index.md
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-[Original club photos](https://niltc.org/about)
 
 <!-- END GENERATED: show-photo-credit -->
-
-## The clock tower and other details
-
-The Daily Herald spotted a clock tower from *Back to the Future*, Batman on a rooftop, and a
-melting snowman at the Cantigny Visitors Center display.
-
-Explore the [2017 Warrenville Christmas Show](../2017-12-warrenville_lego_christmas/index.md)
-and [holiday builds](../../builds/holiday.md).
 
 ## Setup video
 

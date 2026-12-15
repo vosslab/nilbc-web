@@ -66,8 +66,8 @@
     width: 1600
     height: 850
   - path: assets/images/shows/2026-11-downers_grove/photos/quidditch_pitch_2026.webp
-    alt: Tall striped towers overlook a playing field at the base of a rocky hillside beside the railway.
-    caption: Quidditch pitch.
+    alt: Striped Hogwarts towers rise behind a Quidditch pitch bordered by rocky cliffs and a forest beside the railway.
+    caption: Quidditch pitch with its cliff and forest scenery.
     credit: NILTC archive  # Archive uploader: Yash
     width: 1600
     height: 822
@@ -571,6 +571,12 @@
     credit: NILTC archive  # Archive uploader: Andertoons
     width: 1200
     height: 1600
+  - path: assets/images/shows/2025-10-oswego/photos/quidditch_spectator_towers_2025.webp
+    alt: Four striped Hogwarts towers surround flying Quidditch players and three golden hoops.
+    caption: The four Hogwarts house towers at the Quidditch pitch.
+    credit: NILTC archive  # Archive uploader: Andertoons
+    width: 1200
+    height: 1600
   - path: assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp
     alt: An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains.
     caption: Heavy lift.
@@ -597,11 +603,6 @@
     credit: NILTC archive
     width: 1600
     height: 1200
-  - path: assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards_2025.webp
-    alt: A hooded minifigure drives a wooden LEGO cargo wagon past two helmeted guards.
-    credit: NILTC archive
-    width: 1200
-    height: 1600
   - path: assets/images/shows/2025-10-oswego/photos/skateboarder_and_delivery_van_2025.webp
     alt: A skateboarder rides in a blue bike lane beside a white delivery van, a black sedan and a red pickup.
     caption: Skateboarder on the model street.
@@ -615,6 +616,11 @@
     width: 1200
     height: 1600
   archive_images:
+  - path: assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards_2025.webp
+    alt: A hooded minifigure drives a wooden LEGO cargo wagon past two helmeted guards.
+    credit: NILTC archive
+    width: 1200
+    height: 1600
   - path: assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles_2025.webp
     alt: Brick-built jets and propeller planes stand on a gray airfield beside white and yellow ground vehicles.
     caption: Jets and service vehicles on the airfield.
@@ -1139,6 +1145,12 @@
     credit: "NILTC Discord post"
     width: 1600
     height: 1200
+  - path: assets/images/shows/2026-02-schaumburg/photos/trains_and_characters_on_show_whiteboard_2026.webp
+    alt: Marker drawings of trains, Batman, and green monsters fill a whiteboard.
+    caption: Drawings on the whiteboard during the show.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1132
 2026-04-brick_days:
   title: Brick Days Omaha
   images:
@@ -2275,6 +2287,12 @@
     height: 1066
     gallery: false
   archive_images:
+  - path: assets/images/shows/2011-12-cantigny/photos/timber_hoist_at_castle_harbor_2011.webp
+    alt: A brown timber hoist lifts a crate beside a blue-roofed building and a moored sailing ship.
+    caption: A timber cargo hoist at a castle harbor.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1067
   - path: assets/images/shows/2011-12-cantigny/photos/lamplit_station_platform_2011.webp
     alt: Lamps light the waiting passengers beneath the long dark roof of a model railway station.
     caption: Lights under the station canopy.
@@ -3936,6 +3954,12 @@
     width: 824
     height: 700
   archive_images:
+  - path: assets/images/shows/2024-06-brickworld/photos/marked_floor_before_brickworld_setup_2024.webp
+    alt: A strip of tape marks the floor of the empty convention hall.
+    caption: The exhibition hall before tables went in.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2024-06-brickworld/photos/iridescent_night_tower_2024.webp
     alt: A close upward view shows iridescent panels and illuminated windows on a model tower after dark.
     credit: NILTC Instagram post
@@ -5091,6 +5115,12 @@
     credit: "Brickshelf"
     width: 720
     height: 540
+  - path: assets/images/shows/2006-03-high_wheeler/photos/brown_railway_viaduct_over_water_2006.webp
+    alt: A brown railway viaduct with rounded arches stands above blue water.
+    caption: Four arches on a railway viaduct.
+    credit: Brickshelf (Matt DeLanoy)
+    width: 720
+    height: 312
 2006-03-all_american_railroad:
   title: All American Railroad Show
   source_url: https://www.brickshelf.com/cgi-bin/gallery.php?f=175337
@@ -6335,11 +6365,12 @@
     credit: Brickshelf (Matt DeLanoy)
     width: 864
     height: 648
-  - path: assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_by_railway_2008.webp
-    alt: A clock tower and orange building beside the railway.
-    credit: Brickshelf (Matt DeLanoy)
-    width: 864
-    height: 648
+  - path: assets/images/shows/2008-04-geneva_history_center/photos/red_column_railway_tunnel_2008.webp
+    alt: Curved railway tracks wind around rows of red columns inside a brick-built tunnel.
+    caption: A track-level view through the red columns.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp
     alt: Minifigures watch a brick-built band on a blue stage.
     caption: A performance at the blue bandshell.
@@ -6518,6 +6549,12 @@
     width: 1600
     height: 1200
   archive_images:
+  - path: assets/images/shows/2008-07-barrington/photos/construction_below_elevated_track_2008.webp
+    alt: A yellow excavator and mobile crane work beside a gray foundation below elevated track.
+    caption: A construction site below an elevated railway.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1200
   - path: "assets/images/shows/2008-07-barrington/photos/barrington_2008_layout_plan.webp"
     alt: "Revision D plan with two main routes, a long rail yard, named builder areas, and a small detached railway display."
     caption: "Original planning drawing for the club display."
@@ -6930,8 +6967,9 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
-  - path: assets/images/shows/2009-03-geneva/photos/white_stairway_and_brown_entrance_2009.webp
-    alt: A white stairway leading to a brown brick-built entrance.
+  - path: assets/images/shows/2009-03-geneva/photos/santa_fe_locomotive_at_tunnel_portal_2009.webp
+    alt: A red and yellow Santa Fe locomotive emerges from a gray tunnel portal onto elevated track.
+    caption: A Santa Fe locomotive at the tunnel portal.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
@@ -6970,6 +7008,13 @@
     width: 1600
     height: 1067
     caption: Show banner at the entrance.
+  - path: assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp
+    alt: A brick-built Fabyan Windmill stands beside rows of trains, including Thomas the Tank Engine.
+    caption: The Fabyan Windmill beside the rail yard.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 814
+    preserve_aspect_ratio: true
   - path: assets/images/shows/2009-04-geneva_history_center/photos/open_backed_furnished_building_2009.webp
     alt: An open-backed building with furniture and minifigures.
     credit: Brickshelf (Kevin K.)
@@ -6990,19 +7035,15 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
-  - path: assets/images/shows/2009-04-geneva_history_center/photos/brown_tracked_vehicle_2009.webp
-    alt: A brown tracked vehicle on a tan base.
+  - path: assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp
+    alt: A brick-built Prairie-style house has layered gray roofs, red window sills, and flowers along its walls.
+    caption: A model of Geneva’s August Wilson House.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
   - path: assets/images/shows/2009-04-geneva_history_center/photos/rebel_crew_beside_falcon_2009.webp
     alt: A group of Star Wars minifigures stands beside the Millennium Falcon in a white brick-built hangar.
     caption: Rebel crew members beside the Millennium Falcon.
-    credit: Brickshelf (Kevin K.)
-    width: 1600
-    height: 1067
-  - path: assets/images/shows/2009-04-geneva_history_center/photos/passenger_trains_on_curves_2009.webp
-    alt: Passenger trains standing on parallel curves.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
@@ -7460,6 +7501,12 @@
     width: 1600
     height: 1067
   archive_images:
+  - path: assets/images/shows/2009-12-cantigny/photos/excavation_beside_the_railway_2009.webp
+    alt: Red drilling equipment and a gray utility vehicle stand beside a rocky pit and curving tracks.
+    caption: Excavation equipment beside the railway.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1067
   - path: assets/images/shows/2009-12-cantigny/photos/landspeeder_and_stormtroopers_2009.webp
     alt: "Minifigures ride a red landspeeder near stormtroopers."
     caption: "Landspeeder and stormtroopers"
@@ -7809,6 +7856,12 @@
     width: 1600
     height: 1067
   archive_images:
+  - path: assets/images/shows/2010-07-barrington/photos/club_logo_water_tower_2010.webp
+    alt: A white water tower with the club logo stands behind blue and red brick buildings.
+    caption: A water tower with the Northern Illinois LEGO Train Club logo.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1379
   - path: assets/images/shows/2010-07-barrington/photos/lit_altar_and_skeletons_2010.webp
     alt: A ring of skeletal figures sits around a glowing amber altar in a red brick chamber.
     caption: An amber light at the center of the chamber.
@@ -8292,11 +8345,12 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
-  - path: assets/images/shows/2014-06-brickworld/photos/black_vintage_car_with_equipment_2014.webp
-    alt: A black vintage car carrying red equipment on its roof.
+  - path: assets/images/shows/2014-06-brickworld/photos/adjusting_the_club_city_layout_2014.webp
+    alt: A builder works under a lamp beside the model railway while a person holding a camera watches.
+    caption: Working on the club’s city layout.
     credit: Brickshelf (Kevin K.)
     width: 1600
-    height: 1067
+    height: 1305
   - path: assets/images/shows/2014-06-brickworld/photos/tall_red_apartment_building_2014.webp
     alt: A tall red apartment building surrounded by model streets.
     credit: Brickshelf (Kevin K.)
@@ -8834,6 +8888,14 @@
     credit: NILTC Discord post
     width: 1284
     height: 918
+2025-04-villa_park:
+  images:
+  - path: assets/images/shows/2025-04-villa_park/photos/boxes_and_hand_truck_during_setup_2025.webp
+    alt: Two people work beside cardboard boxes and a hand truck in the library meeting room.
+    caption: Boxes and a hand truck during Friday setup.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1045
 2025-05-joliet:
   images:
   - path: assets/images/shows/2025-05-joliet/photos/winter_watermill_2025.webp
@@ -9931,7 +9993,6 @@
     caption: Original flyer for the fourteenth annual Christmas LEGO Train Show, December 12-13, 2015.
     credit: NILTC
 2016-12-cantigny:
-  source_url: https://niltc.org/about
   images:
   - path: assets/images/shows/2016-12-cantigny/photos/cantigny_group_2016.webp
     alt: Club members pose behind LEGO trains and beneath the Northern Illinois LEGO Train Club banner.
@@ -10124,9 +10185,9 @@
     credit: "NILTC Facebook post"
     width: 960
     height: 720
-  - path: assets/images/shows/2019-06-brickworld/photos/convention_railway_2019.webp
-    alt: "Model trains round a curve along a long table with wooded scenery."
-    caption: "A model railway on the convention floor."
+  - path: assets/images/shows/2019-06-brickworld/photos/club_railway_beside_woodland_2019.webp
+    alt: "Model trains round a curve on the club’s layout beside a brick-built woodland."
+    caption: "The club’s railway during setup."
     credit: "NILTC Facebook post"
     width: 960
     height: 720

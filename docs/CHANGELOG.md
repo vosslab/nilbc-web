@@ -2,6 +2,25 @@
 
 ### Additions and New Features
 
+- Give posed club portraits and candid show setup their own pages, and refocus About on
+  documented club history. Keep exact dates compact and use month and year for general dates.
+- Add the first Villa Park April 2025 gallery photo from Friday setup and share it on Setting
+  up a show.
+- Soften the highlights in the April 2025 Nebraska Brick Days group portrait.
+- Add Factories and industry to What We Build with 36 photographs of mills, machinery, and freight.
+- Remove unsupported show recaps and promotional wording, and ground builder and club
+  information in retained sources.
+- Add the on-site whiteboard drawings to the Schaumburg February 2026 gallery.
+- Add Bridges and tunnels to What We Build with 36 photos, including three newly selected
+  photographs from the High Wheeler and Geneva archives.
+- Feature the four Quidditch spectator towers in Harry Potter and the 2025 Oswego show gallery.
+  Identify the cliffs and forest in the later Downers Grove exhibit photo.
+- Feature the Fabyan Windmill and the August Wilson House in the 2009 Geneva History Center
+  gallery. Share the house photo with Cities.
+- Identify the club’s railway in the 2019 Brickworld gallery using the companion photograph
+  of the trackside club sign.
+- Add a candid photo of work on the club layout at Brickworld 2014 to the show gallery and About.
+
 - Link credited show photos from Cantigny in 2013 and 2015, Oak Lawn in 2014, Arlington
   Heights in 2020, and the club's mosaics at Brickworld 2013.
 - Link Brickworld 2017 to Chris Rozek's two dated, credited Flickr photographs of his models.

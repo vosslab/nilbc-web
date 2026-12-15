@@ -24,16 +24,6 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Ten years at Cantigny
-
-Roger Snow built a nine-foot Willis Tower for the tenth annual show. The Daily Herald also
-described the model of Cantigny's visitor center and a bright blue Rickenbacker bass. The
-[club history](../../about/index.md#a-shared-history) records more than 10,800 visitors.
-
-## Display
-
-A total of 18 club members brought builds to Cantigny.
-
 ## Show video
 
 <figure class="show-photo">
@@ -51,6 +41,10 @@ A total of 18 club members brought builds to Cantigny.
 </figure>
 
 <!-- END GENERATED: show-photos -->
+
+## Display
+
+The Daily Herald counted 18 club exhibitors.
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

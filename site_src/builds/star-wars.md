@@ -6,8 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Star Wars
 
-Star Wars turns up in the archive as a theater queue, a convention-hall scene, and a display-table
-ship.
+Star Wars models and scenes from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

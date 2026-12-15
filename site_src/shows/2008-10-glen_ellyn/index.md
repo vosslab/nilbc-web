@@ -75,8 +75,6 @@ Glen Ellyn
 
 <!-- END GENERATED: show-calendar -->
 
-The dates come from photographs taken at the display on both days.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

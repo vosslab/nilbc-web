@@ -5,7 +5,7 @@ description: Explore the trains, cities, castles, spacecraft, and characters tha
 
 # Worlds we build
 
-Trains run through many of our displays. Members also bring cities, castles, spacecraft, and character builds. Each public show combines work from different builders.
+Explore club displays by subject, from trains and city blocks to castles and spacecraft.
 
 <!-- build-theme-ribbon -->
 
@@ -34,6 +34,28 @@ a changing landscape. Explore [trains](trains.md) and
 [Lake Zurich locomotive](../shows/2026-09-lake_zurich/index.md) in its full display.
 [Scott Hoffmeyer](builder-profiles/index.md#scott-hoffmeyer) shares how he balances train detail
 and durability.
+
+</section>
+
+<section markdown="1">
+
+## Bridges and tunnels
+
+![A purple passenger train crosses a red truss bridge above several railway tracks.](../assets/images/shows/2014-06-brickworld/photos/purple_train_on_red_truss_bridge_2014.webp){ .editorial-photo width="1600" height="1067" loading="lazy" }
+
+Follow the tracks across [bridges and tunnels](bridges-and-tunnels.md), from towering trestles to
+the passages hidden beneath a city street.
+
+</section>
+
+<section markdown="1">
+
+## Factories and industry
+
+![A brick-built factory cutaway with glowing green machinery, yellow railings, and pipes.](../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
+
+[Factories and industry](industries.md) brings together docks, refineries, mills,
+cranes, and the machinery inside.
 
 </section>
 
@@ -81,8 +103,8 @@ Builders contributing a compatible shared module can use the separate [Castle Co
 
 ![Colorful brick-built animals in a woodland display.](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp){ .editorial-photo width="1600" height="1188" loading="lazy" }
 
-Animals and characters give builders another way to tell a story in a display. See more in the
-[creatures and characters photo trail](creatures.md). The [castle theme](castles.md)
+See [creatures and characters](creatures.md) for animals, dragons, and figures.
+The [castle theme](castles.md)
 has more fantasy scenes; the [Castle Collab figures guidance](../castle.md#figures-and-scenes) is for
 modules that will join that shared display.
 
@@ -105,8 +127,7 @@ shark. Explore [Minifigure stories](vignettes.md) for close-ups from across the 
 
 ![Warm lights illuminate a brick-built jail with a barred cell, chairs, and a black stove.](../assets/images/shows/2017-10-elk_grove_village/photos/lamplit_western_jail_2017.webp){ .editorial-photo width="1600" height="900" loading="lazy" }
 
-Look [inside the models](interiors.md) for furnished apartments, shop counters, and fully
-detailed rooms built to be seen from the open side.
+Look [inside the models](interiors.md) for furnished apartments, shop counters, and cutaway rooms.
 
 </section>
 
@@ -127,9 +148,8 @@ its flicker, and make a railway shine under blacklight.
 
 ![White, red, and black brick-built spacecraft on display stands.](../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp){ .editorial-photo width="1200" height="1600" loading="lazy" }
 
-Members also bring starships and models based on favorite stories. Explore [space](space.md),
-[Star Wars](star-wars.md), [Harry Potter](harry-potter.md), and [Disney &amp; Pixar](disney.md)
-photo trails, then meet the people and projects behind the displays in the
+Explore [space](space.md), [Star Wars](star-wars.md), [Harry Potter](harry-potter.md), and
+[Disney &amp; Pixar](disney.md), or meet the builders in the
 [Builder profiles](builder-profiles/index.md). The archive also has a
 [Star Wars diorama](../shows/2007-07-national_train_show/index.md) and
 [Mater and Lightning McQueen](../shows/2026-02-schaumburg/index.md).
@@ -154,9 +174,8 @@ Explore [Halloween scenes](halloween.md) for a different season, or visit the
 
 ![A minifigure boating party beside a tan LEGO boat.](../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
 
-Harbors, rivers, cars, trucks, and construction equipment bring movement to a display.
 Follow [boats and water](boats.md) from shore to ship, or browse [roads and vehicles](vehicles.md)
-for rolling builds of every scale.
+for cars, trucks, and construction vehicles.
 
 </section>
 

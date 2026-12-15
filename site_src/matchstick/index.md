@@ -80,6 +80,3 @@ for your next show.
 ![Blue Northern Illinois Brick Club banner with Matchstick and white NILBC lettering.](../assets/images/brand/matchstick_banner.webp){ width="900" height="281" loading="lazy" }
 
 </div>
-
-The NILBC logo, Matchstick, and the Matchstick figure are trademarks of the Northern Illinois
-Brick Club.

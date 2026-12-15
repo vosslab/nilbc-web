@@ -11,8 +11,6 @@ breadcrumb_parent: shows/index.md
 
 Cary
 
-The track layout used dual loops.
-
 </div>
 <div class="show-intro__media">
 
@@ -26,6 +24,10 @@ The track layout used dual loops.
 
 </div>
 </div>
+
+## Display
+
+The club archive records dual loops for this layout.
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

@@ -1,6 +1,6 @@
 ---
 title: Join the club
-description: Learn how to start a membership inquiry, what members build together, and what to expect next.
+description: Membership eligibility, inquiry details, and display standards for adult builders.
 ---
 
 # Join the club
@@ -8,17 +8,15 @@ description: Learn how to start a membership inquiry, what members build togethe
 **Membership is open to builders age 18 or older.** Families and young builders are welcome at
 our public shows. [Find a public show](../shows/index.md).
 
-We welcome builders with all kinds of brick projects.
-Explore [what members build](../builds/index.md) and the [show gallery](../shows/gallery.md) for
-a look at the displays we make together. If shared worlds appeal to you, see how a
-[Castle Collab module](../castle.md) joins the larger landscape.
+Explore [what members build](../builds/index.md) and the [show gallery](../shows/gallery.md).
+The [Castle Collab](../castle.md) shows one shared-build format.
 
 ## What members do
 
-- Bring builds to public shows and help assemble shared displays.
-- Build rail, city, and castle layouts together.
-- Trade ideas about building techniques, lighting, parts, and stories.
-- Meet other adult builders from northern Illinois, southern Wisconsin, and northwestern Indiana.
+- Bring builds to public shows.
+- Help assemble shared displays.
+- Plan a train-layout connection with the show coordinator.
+- Attend the quarterly general membership meetings described in the bylaws.
 
 ## Start a membership inquiry
 
@@ -27,7 +25,7 @@ a look at the displays we make together. If shared worlds appeal to you, see how
 ## What happens next
 
 Email the club to ask about the current membership process and meeting details. The bylaws require
-an application process and Board approval for membership. You can also meet members at a
+an application process and Board approval for membership. You can meet members at a
 [public show](../shows/index.md).
 
 ## Bringing a build to the shared train layout

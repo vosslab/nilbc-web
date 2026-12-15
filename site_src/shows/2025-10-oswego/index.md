@@ -62,6 +62,10 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 <figcaption>Hippogriff encounter. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
+<a href="../../assets/images/shows/2025-10-oswego/photos/quidditch_spectator_towers_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/quidditch_spectator_towers_2025.webp" alt="Four striped Hogwarts towers surround flying Quidditch players and three golden hoops." width="1200" height="1600" loading="lazy"></a>
+<figcaption>The four Hogwarts house towers at the Quidditch pitch. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
 <a href="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp" alt="An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains." width="1600" height="1600" loading="lazy"></a>
 <figcaption>Heavy lift. Credit: NILTC Facebook post.</figcaption>
 </figure>
@@ -79,10 +83,6 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp" alt="A black propeller plane and an orange LEGO biplane appear to fly above a railway curve on clear stands." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: NILTC archive.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards_2025.webp" alt="A hooded minifigure drives a wooden LEGO cargo wagon past two helmeted guards." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">

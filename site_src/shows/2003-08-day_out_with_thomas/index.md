@@ -27,11 +27,6 @@ Union, IL
 </div>
 </div>
 
-## The display
-
-Members displayed a 30-by-30-foot layout in a 40-by-40-foot tent. The
-[club history](../../about/index.md#a-shared-history) records 48,000 guests over both Day Out
-with Thomas weekends.
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

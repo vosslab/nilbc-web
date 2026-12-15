@@ -6,8 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Lights and glow
 
-A lamp can bring your eye to a single room. Blacklight can make a whole railway glow. See how
-club builders light everything from a miniature stage to a city skyline.
+Lit scenes, blacklight displays, and illuminated models from club shows.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

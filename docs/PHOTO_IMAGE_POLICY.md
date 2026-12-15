@@ -77,6 +77,12 @@ This hypothetical record describes one canonical image exported from a larger so
 
 - Use concise, descriptive alt text and captions. On a show page, describe the scene and leave
   the show name and dates in the page heading and introductory details.
+- Use month and year in captions when the day is irrelevant. When the exact day matters,
+  use a compact date such as `Dec 15, 2023`.
+- On [Group photos](../site_src/about/group-photos.md), present dated, posed photographs in
+  chronological order. Select frames with at least six recognizable faces and documented
+  club membership. File candid photographs of on-site setup under
+  [Setting up a show](../site_src/about/show-setup.md).
 - Use short, accurate public source credits such as "NILTC Facebook post" or "NILTC archive."
   Preserve required photographer and license credits. Record archive uploaders in the photo
   catalog's source comments. Keep original post links and private identifiers in local media records.

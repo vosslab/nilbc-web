@@ -477,13 +477,13 @@ For shared-city dimensions and street connections, see the
 
 <section markdown="1">
 
-## [Palatine Public Library, March 2018](../shows/2018-03-palatine/index.md)
+## [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md)
 
 <figure markdown="1">
 
-[![Model skyscrapers, street traffic, and striped storefront awnings meet at a city intersection beside the railway.](../assets/images/shows/2018-03-palatine/photos/city_intersection_2018.webp){ width="1600" height="1066" loading="lazy" }](../shows/2018-03-palatine/index.md)
+[![A brick-built Prairie-style house has layered gray roofs, red window sills, and flowers along its walls.](../assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp){ width="1600" height="1067" loading="lazy" }](../shows/2009-04-geneva_history_center/index.md)
 
-<figcaption><em>Downtown intersection. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption><em>A model of Geneva’s August Wilson House. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

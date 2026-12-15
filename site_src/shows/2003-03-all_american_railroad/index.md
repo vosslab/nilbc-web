@@ -83,10 +83,6 @@ La Grange, IL
 </div>
 </div>
 
-## The display
-
-The club brought a reduced layout to the railroad show.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

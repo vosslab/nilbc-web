@@ -79,8 +79,6 @@ Wheeling, IL
 
 <!-- END GENERATED: show-calendar -->
 
-The club exhibited at the first Brickworld convention in Wheeling.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

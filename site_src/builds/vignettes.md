@@ -6,8 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Minifigure stories
 
-The smallest scenes reward a closer look. Club members use minifigures to stage jokes, jobs,
-celebrations, and everyday moments that make each town, landscape, or fantasy world feel lived in.
+Small brick-built scenes with minifigures from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

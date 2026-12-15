@@ -25,8 +25,6 @@ Addison
 </div>
 </div>
 
-This was the club's first show at Addison Public Library, according to Kevin K.'s album.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

@@ -76,7 +76,9 @@ Johnsburg, IL
 
 <!-- END GENERATED: show-calendar -->
 
-The Brickshelf album credits 2 club members, Chris Rozek and Kevin Koehler, with the display.
+## Display
+
+The show album credits 2 builders, Chris Rozek and Kevin Koehler.
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

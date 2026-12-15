@@ -78,9 +78,6 @@ breadcrumb_parent: shows/index.md
 
 <!-- END GENERATED: show-calendar -->
 
-Matt DeLanoy debuted models of Planet Express and the Geneva Public Library. Dated photographs
-document the display on both days.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

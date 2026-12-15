@@ -6,8 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Stations and rail yards
 
-Passengers cross footbridges to catch their trains, and cranes lift containers onto freight cars.
-Look inside an engine shed or follow the switches where several tracks meet.
+Brick-built depots, platforms, engine sheds, freight yards, and railway equipment from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

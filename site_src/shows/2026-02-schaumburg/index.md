@@ -73,6 +73,10 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/forest_cave_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/forest_cave_2026.webp" alt="Tall brick-built trees and flowers surround a hillside cave with a pink-robed minifigure." width="1600" height="1200" loading="lazy"></a>
 <figcaption>A cave below the forest. Credit: NILTC Discord post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/trains_and_characters_on_show_whiteboard_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/trains_and_characters_on_show_whiteboard_2026.webp" alt="Marker drawings of trains, Batman, and green monsters fill a whiteboard." width="1600" height="1132" loading="lazy"></a>
+<figcaption>Drawings on the whiteboard during the show. Credit: NILTC Discord post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

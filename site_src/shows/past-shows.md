@@ -12,9 +12,9 @@ Open a show page to follow its earlier and later appearances, venue history, and
 The [show gallery](gallery.md) offers another path through the same archive by image.
 Every show listed here includes a club display. We organize Library Shows and Club Shows with a
 host venue. At Conventions and Community Events, we set up our displays at another group's event.
-Member counts come from show records or the people credited on the layout plan.
-All track lengths are approximate. We measure the main tracks on each layout plan, including
-bridges. For shows without a plan, we use estimates from show records when available.
+Exhibitor counts come from show records when available. Otherwise the table counts unique names
+credited on the public layout plan. Track lengths are approximate. The table uses the rounded
+main-track length from the plan, including bridges, or a recorded estimate if there is no plan.
 A dash means the detail is unknown.
 Curious how the shared railway fits together? The [track specifications](../standards/track-specifications.md)
 show the double-straight placement and curve sizes behind those layouts.

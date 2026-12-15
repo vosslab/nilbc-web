@@ -83,11 +83,6 @@ Saturday 9 a.m. to 5 p.m. and Sunday 11 a.m. to 5 p.m.
 
 <!-- END GENERATED: show-calendar -->
 
-## The display
-
-Visitors explored a LEGO city with a running train through city scenes. The library reported that
-more than 1,860 people visited over the weekend.
-
 ## Show layout {#display-plan}
 
 Two tracks circled the LEGO city, bending around the staggered tables at one end.

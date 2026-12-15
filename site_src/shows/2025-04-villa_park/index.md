@@ -16,7 +16,10 @@ Villa Park
 
 <!-- BEGIN GENERATED: show-photos -->
 
-
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2025-04-villa_park/photos/boxes_and_hand_truck_during_setup_2025.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/boxes_and_hand_truck_during_setup_2025.webp" alt="Two people work beside cardboard boxes and a hand truck in the library meeting room." width="1600" height="1045" fetchpriority="high"></a>
+<figcaption>Boxes and a hand truck during Friday setup.</figcaption>
+</figure>
 
 <!-- END GENERATED: show-photos -->
 
@@ -50,6 +53,8 @@ Anna, Celeste, Derek, DT, Jason, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, 
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
+### Photo credit
 
+NILTC Discord post.
 
 <!-- END GENERATED: show-photo-credit -->

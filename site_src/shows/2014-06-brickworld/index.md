@@ -71,8 +71,8 @@ Schaumburg, IL, 60173
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/black_vintage_car_with_equipment_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/black_vintage_car_with_equipment_2014.webp" alt="A black vintage car carrying red equipment on its roof." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/adjusting_the_club_city_layout_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/adjusting_the_club_city_layout_2014.webp" alt="A builder works under a lamp beside the model railway while a person holding a camera watches." width="1600" height="1305" loading="lazy"></a>
+<figcaption>Working on the club’s city layout. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2014-06-brickworld/photos/tall_red_apartment_building_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/tall_red_apartment_building_2014.webp" alt="A tall red apartment building surrounded by model streets." width="1067" height="1600" loading="lazy"></a>

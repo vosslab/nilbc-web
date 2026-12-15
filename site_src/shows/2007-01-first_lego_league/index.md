@@ -79,8 +79,6 @@ The map pin marks the educational center campus. -->
 
 <!-- END GENERATED: show-calendar -->
 
-The club brought a small display to the state robotics tournament.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

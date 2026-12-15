@@ -25,8 +25,6 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-This was the club's eighth annual holiday show at Cantigny.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

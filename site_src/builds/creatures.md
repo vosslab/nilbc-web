@@ -6,7 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Creatures and characters
 
-Animals, dragons, and other characters give a layout its own cast.
+Brick-built animals, dragons, and characters from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

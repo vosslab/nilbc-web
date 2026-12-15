@@ -48,8 +48,8 @@ Schaumburg, IL, 60173
 <figcaption>The exhibition floor during setup.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-06-brickworld/photos/convention_railway_2019.webp"><img src="../../assets/images/shows/2019-06-brickworld/photos/convention_railway_2019.webp" alt="Model trains round a curve along a long table with wooded scenery." width="960" height="720" loading="lazy"></a>
-<figcaption>A model railway on the convention floor.</figcaption>
+<a href="../../assets/images/shows/2019-06-brickworld/photos/club_railway_beside_woodland_2019.webp"><img src="../../assets/images/shows/2019-06-brickworld/photos/club_railway_beside_woodland_2019.webp" alt="Model trains round a curve on the club’s layout beside a brick-built woodland." width="960" height="720" loading="lazy"></a>
+<figcaption>The club’s railway during setup.</figcaption>
 </figure>
 </div>
 

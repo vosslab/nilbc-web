@@ -82,9 +82,8 @@ Palatine, IL
 
 ## Display
 
-The club's first public display brought together builds from 5 members and measured 17 by 22 feet. The
-[club history](../../about/index.md#a-shared-history) records that three people joined after
-seeing the exhibit.
+The club’s first public display measured 17 by 22 feet and included work from 5 members.
+[Club history](../../about/index.md#a-shared-history)
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

@@ -6,8 +6,7 @@ breadcrumb_parent: builds/index.md
 
 # Inside the models
 
-An open wall lets you see what the minifigures are up to. Look inside a lamplit jail, peek
-into a passenger car with its roof off, and see how builders furnish a room a few studs at a time.
+Model interiors, cutaway rooms, and open-roof scenes from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

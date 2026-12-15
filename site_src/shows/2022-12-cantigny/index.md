@@ -26,9 +26,9 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 </div>
 </div>
 
-## Christmas at Cantigny
+## Display
 
-The track layout used dual loops.
+The club archive records dual loops for this layout.
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

@@ -26,9 +26,6 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-At the club's first show at Arlington Heights Memorial Library, Matt DeLanoy showed Samus Aran
-in her armor and Zero Suit.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

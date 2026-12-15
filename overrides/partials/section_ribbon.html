@@ -9,6 +9,13 @@
     ("shows/library-map/", "Library map", "map-location-dot"),
     ("shows/library-directory/", "Library directory", "book-open")
   ] %}
+{% elif page.url.startswith("about/") %}
+  {% set title = "Club history and photos" %}
+  {% set items = [
+    ("about/", "Club history"),
+    ("about/group-photos/", "Group photos"),
+    ("about/show-setup/", "Setting up a show")
+  ] %}
 {% elif page.url.startswith("standards/") or page.url == "castle/" %}
   {% set title = "Display standards" %}
   {% set items = [
@@ -24,6 +31,8 @@
   {% set items = [
     ("builds/trains/", "Trains"),
     ("builds/stations-and-rail-yards/", "Stations & rail yards"),
+    ("builds/bridges-and-tunnels/", "Bridges & tunnels"),
+    ("builds/industries/", "Factories & industry"),
     ("builds/cities/", "Cities & skyscrapers"),
     ("builds/landscapes/", "Landscapes & gardens"),
     ("builds/castles/", "Castles"),

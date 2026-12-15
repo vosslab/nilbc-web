@@ -5,8 +5,7 @@ description: Explore brick-built castles, medieval harbors, and fantasy scenes f
 
 # Castles
 
-Castles can be a whole world of their own. Look for towers, gardens, drawbridges, dragons,
-ships, and the small stories happening around them.
+Brick-built castles, medieval harbors, gardens, and fantasy scenes from club displays.
 
 <!-- BEGIN GENERATED: build-gallery -->
 

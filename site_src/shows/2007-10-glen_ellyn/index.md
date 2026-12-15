@@ -74,9 +74,6 @@ Glen Ellyn
 
 <!-- END GENERATED: show-calendar -->
 
-At the club's first Glen Ellyn library show, Matt DeLanoy used a blacklight to show details in
-his Millennium Falcon build.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos

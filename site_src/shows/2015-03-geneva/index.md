@@ -26,12 +26,6 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Geneva landmarks and cartoon towns
-
-Roger Snow's model of the historic Kane County Courthouse included the two owls that live in the
-tree outside. Matt De Lanoy brought Springfield from *The Simpsons* and scenes from *Calvin and
-Hobbes*.
-
 ## External links
 
 - [Daily Herald show report](https://www.dailyherald.com/20150308/news/lego-fans-piece-together-a-good-time-in-geneva/)

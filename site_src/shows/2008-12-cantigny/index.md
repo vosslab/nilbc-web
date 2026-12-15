@@ -76,9 +76,6 @@ Cantigny
 
 <!-- END GENERATED: show-calendar -->
 
-At the seventh annual Christmas show, Matt DeLanoy displayed his Echo Base hangar scene for the
-first time.
-
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
