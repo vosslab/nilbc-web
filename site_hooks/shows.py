@@ -23,6 +23,7 @@ if __package__ != "site_hooks":
 import show_layouts.footage
 import show_layouts.model
 import show_layouts.track
+from site_hooks.region_palette import ARCHIVE_REGION_COLORS, NEUTRAL_REGION_COLORS
 
 CATALOG_PATH = ROOT / "data" / "shows.yml"
 LAYOUTS = ROOT / "data" / "show_layouts"
@@ -543,17 +544,27 @@ def venue_address(venue: dict, location: dict | None) -> str | None:
 def _archive_html(shows: list[Show]) -> str:
 	"""Render the complete past-show table with a keyboard-scrollable container."""
 	headings = (
-		("year", "Year"), ("date", "Date"), ("name", "Show"), ("village", "Village"),
-		("region", "Region"), ("type", "Event type"),
-		("members", "Members with a display"), ("track", "Track length"), ("layout", "Track layout"),
+		("year", "Year", "number", ""),
+		("date", "Date", "number", ""),
+		("name", "Show", "text", ""),
+		("village", "Village", "text", ""),
+		("region", "Region", "text", ""),
+		("type", "Event type", "text", ""),
+		("members", "Members with a display", "number", "show-archive__number"),
+		("track", "Track length", "number", "show-archive__number"),
+		("layout", "Track layout", "text", ""),
 	)
 	today = _today()
 	assets = show_layouts.track.load_planner_assets(PLANNER_ASSETS_PATH)
 	rows = [_archive_row(show, assets) for show in shows if show.is_past(today)]
 	headers = []
-	for key, label in headings:
+	for key, label, sort_type, class_name in headings:
 		order = ' aria-sort="descending"' if key == "year" else ""
-		headers.append(f'<th scope="col" data-sort="{key}"{order}>{label}</th>')
+		class_attribute = f' class="{class_name}"' if class_name else ""
+		headers.append(
+			f'<th scope="col" data-sort="{key}" data-sort-type="{sort_type}"'
+			f"{class_attribute}{order}>{label}</th>"
+		)
 	html = (
 		'<div class="show-table-wrap" tabindex="0" role="region" aria-labelledby="show-archive-caption">'
 		'<table class="show-archive"><caption class="visually-hidden" id="show-archive-caption">'
@@ -595,16 +606,28 @@ def _archive_row(show: Show, assets: show_layouts.track.PlannerAssets) -> str:
 		village = f"{village}, {state}"
 	layout_path = LAYOUTS / f"{show.id}.yml"
 	layout = show_layouts.model.load_layout(layout_path) if layout_path.is_file() else None
-	cells = (village, show.venue.get("region"), show.event_type, _archive_member_count(show, layout))
+	region = show.venue.get("region")
+	if region:
+		region_color = ARCHIVE_REGION_COLORS.get(region, NEUTRAL_REGION_COLORS[0])
+		region_cell = (
+			f'<td class="show-archive__region" style="--archive-region-color: {region_color}">'
+			f"{escape(region)}</td>"
+		)
+	else:
+		region_cell = _archive_cell(region)
+	member_cell = _archive_cell(_archive_member_count(show, layout), "show-archive__number")
 	if layout is None:
 		track = show.data.get("track_feet")
 	else:
 		track = show_layouts.footage.rounded_main_track_feet(layout, assets)
 	if track is not None:
 		track_value = escape(str(track))
-		track_cell = f'<td data-sort-value="{track_value}">&asymp;{track_value}&nbsp;ft</td>'
+		track_cell = (
+			f'<td class="show-archive__number" data-sort-value="{track_value}">'
+			f"&asymp;{track_value}&nbsp;ft</td>"
+		)
 	else:
-		track_cell = _archive_cell(track)
+		track_cell = _archive_cell(track, "show-archive__number")
 	year = show.start.year
 	year_label = str(year) if year == show.end.year else f"{year}\N{EN DASH}{show.end.year}"
 	year_color = ARCHIVE_YEAR_COLORS[(year - ARCHIVE_FIRST_YEAR) % len(ARCHIVE_YEAR_COLORS)]
@@ -615,16 +638,22 @@ def _archive_row(show: Show, assets: show_layouts.track.PlannerAssets) -> str:
 		f'<td data-sort-value="{date_key}"><time datetime="{show.start.isoformat()}">'
 		f"{escape(_archive_date_label(show))}</time></td>"
 		f"{_archive_title_cell(show)}"
-		f"{''.join(_archive_cell(value) for value in cells)}{track_cell}"
+		f"{_archive_cell(village)}{region_cell}{_archive_cell(show.event_type)}{member_cell}{track_cell}"
 		f"{_archive_cell(show.data.get('layout_style'))}</tr>"
 	)
 	return row
 
 
-def _archive_cell(value: object) -> str:
+def _archive_cell(value: object, class_name: str = "") -> str:
+	"""Render one archive data cell, retaining classes for absent numeric values."""
+	class_attribute = f' class="{class_name}"' if class_name else ""
 	if value is None or value == "":
-		return '<td class="show-archive__unknown" data-sort-value="">&#8212;</td>'
-	cell = f"<td>{escape(str(value))}</td>"
+		unknown_class = "show-archive__unknown"
+		if class_name:
+			unknown_class += f" {class_name}"
+		cell = f'<td class="{unknown_class}" data-sort-value="">&#8212;</td>'
+		return cell
+	cell = f"<td{class_attribute}>{escape(str(value))}</td>"
 	return cell
 
 

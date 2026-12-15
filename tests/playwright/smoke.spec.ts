@@ -245,11 +245,15 @@ test("visitors can find a show, its history, and booking details", async ({ page
 });
 
 test("the show archive remains useful without its sorting enhancement", async ({ browser }) => {
-  const context = await browser.newContext({ javaScriptEnabled: false });
+  const context = await browser.newContext({
+    javaScriptEnabled: false,
+    viewport: { width: 390, height: 844 },
+  });
   const page = await context.newPage();
   await page.goto("/shows/past-shows/");
   await expect(page.getByRole("table", { name: /Past club shows/ })).toBeVisible();
   await expect(page.getByRole("button", { name: "Village", exact: true })).toHaveCount(0);
+  await expect(page.locator("#show-archive-scroll-hint")).toBeVisible();
   await expect(page.locator("tbody th a").first()).toHaveAttribute("href", /\.\.\/.+\//);
   await expect(page.getByRole("columnheader", { name: "Members with a display" })).toBeVisible();
   await context.close();
@@ -479,6 +483,8 @@ test("Past shows scrolls inside the table without overflowing the page on a phon
   }));
   expect(layout.tableScrolls).toBe(true);
   expect(layout.pageScrolls).toBe(false);
+  await expect(region).toHaveAttribute("aria-describedby", "show-archive-scroll-hint");
+  await expect(page.locator("#show-archive-scroll-hint")).toBeVisible();
 });
 
 test("an archived show opens a gallery photo from the keyboard without JavaScript", async ({

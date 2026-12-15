@@ -31,6 +31,13 @@ Barrington
 Two tracks circled the main group of tables.
 More builds stood in a separate row alongside the railway.
 
+### Layout at a glance
+
+[![A simplified overview shows two main tracks around the large central display, plus a separate row of display tables.](../../assets/images/standards/barrington_layout_overview.svg){ width="720" height="310" loading="lazy" }](../../assets/images/standards/barrington_layout_overview.svg)
+
+The marked ACME depot appears in the [railway depot photo](../../assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp),
+and the plan is simplified from Roger Snow's revision B drawing.
+
 <!-- BEGIN GENERATED: show-layout -->
 
 The layout plan shows about 210 feet of main track.

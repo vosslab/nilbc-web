@@ -185,13 +185,16 @@
 }
 
 .show-table-wrap {
+  max-inline-size: 100%;
   overflow-x: auto;
+  overscroll-behavior-inline: contain;
   border: 1px solid var(--nilbc-rule);
   border-radius: var(--nilbc-radius);
 }
 .show-table-wrap:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: 2px; }
 .md-typeset .show-archive {
   inline-size: 100%;
+  min-inline-size: 54rem;
   border-collapse: collapse;
   font-family: "IBM Plex Sans Condensed", "Atkinson Hyperlegible Next", sans-serif;
   font-size: .8rem;
@@ -208,25 +211,35 @@
   font-weight: 400;
 }
 .show-archive th { font-weight: 600; }
+.show-archive .show-archive__number {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
 .show-archive tbody tr:last-child > * { border-block-end: 0; }
 .show-archive tbody th { min-inline-size: 10rem; overflow-wrap: normal; }
 .show-archive tbody th a:not(:has(.show-archive__subtitle)),
 .show-archive__title { text-decoration: underline; text-underline-offset: .15em; }
 .show-archive__subtitle { display: block; color: var(--nilbc-muted); font-size: .9em; }
 .show-archive tbody td:nth-child(4) { min-inline-size: 6rem; overflow-wrap: normal; }
-.show-archive td.show-archive__year {
-  background-color: var(--archive-year-color);
+.show-archive td:is(.show-archive__year, .show-archive__region) {
   color: #000;
   font-weight: 600;
+}
+.show-archive td.show-archive__region { background-color: var(--archive-region-color); }
+.show-archive td.show-archive__year {
+  background-color: var(--archive-year-color);
   white-space: nowrap;
 }
 .show-archive__unknown { color: var(--nilbc-muted); }
 .show-archive :is(thead, time) { white-space: nowrap; }
-.show-archive__scroll-hint { display: none; }
+.show-archive__scroll-hint {
+  color: var(--nilbc-muted);
+  font-size: .9rem;
+}
+.show-archive__scroll-hint[hidden] { display: none; }
 @media (width < 48rem) {
   .show-archive time { white-space: normal; }
   .show-archive tbody td:nth-child(2) { min-inline-size: 5rem; }
-  .show-archive__scroll-hint { display: block; }
 }
 .show-archive th:has(> button) { padding: 0; }
 .show-archive button {
@@ -242,6 +255,7 @@
   text-decoration: underline;
   cursor: pointer;
 }
+.show-archive th.show-archive__number button { justify-content: end; text-align: end; }
 .show-archive button:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
 .show-archive th[aria-sort="ascending"] button::after { content: " \2191" / ""; }
 .show-archive th[aria-sort="descending"] button::after { content: " \2193" / ""; }

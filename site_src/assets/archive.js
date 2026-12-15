@@ -3,9 +3,19 @@ const archive = document.querySelector(".show-archive");
 if (archive) {
   const body = archive.tBodies[0];
   const status = document.querySelector("[data-sort-status]");
+  const wrapper = archive.closest(".show-table-wrap");
+  const scrollHint = document.querySelector("#show-archive-scroll-hint");
   const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
   let direction = -1;
   let activeColumn = 0;
+
+  function updateScrollHint() {
+    if (!wrapper || !scrollHint) return;
+    const scrollable = wrapper.scrollWidth > wrapper.clientWidth;
+    scrollHint.hidden = !scrollable;
+    if (scrollable) wrapper.setAttribute("aria-describedby", scrollHint.id);
+    else wrapper.removeAttribute("aria-describedby");
+  }
 
   function value(row, column) {
     const cell = row.cells[column];
@@ -31,8 +41,9 @@ if (archive) {
 
   archive.querySelectorAll("th[data-sort]").forEach((header, column) => {
     const button = document.createElement("button");
-    const numeric = ["year", "date", "members", "track"].includes(header.dataset.sort);
+    const numeric = header.dataset.sortType === "number";
     button.type = "button";
+    button.setAttribute("aria-description", "Sortable");
     button.textContent = header.textContent;
     header.replaceChildren(button);
     button.addEventListener("click", () => {
@@ -49,4 +60,8 @@ if (archive) {
       }
     });
   });
+
+  updateScrollHint();
+  if (wrapper) new ResizeObserver(updateScrollHint).observe(wrapper);
+  void document.fonts.ready.then(updateScrollHint);
 }

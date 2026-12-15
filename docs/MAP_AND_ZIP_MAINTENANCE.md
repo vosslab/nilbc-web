@@ -36,8 +36,9 @@ place points in [municipalities.yml](../data/locations/municipalities.yml). Libr
 determine the pins and highlighted districts.
 [Census place coordinates](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html)
 
-The Library Map and local venue maps share region colors in
-[library_map.py](../site_hooks/library_map.py). When changing the palette, compare the visible
+The Library Map, venue maps, and Past Shows table share region colors in
+[region_palette.py](../site_hooks/region_palette.py). The archive uses the light fills in both
+themes and adds colors for regions outside the map. When changing the palette, compare the visible
 tints along shared borders in both themes. The current county and suburb fills that share a
 border differ by about 60 degrees or more in OKLCH hue after blending with the map background.
 Chicago uses a slate fill and a heavier city-limit outline.

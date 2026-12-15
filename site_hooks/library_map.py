@@ -30,6 +30,7 @@ from site_hooks.compact_maps import midwest_map_svg, venue_map_svg
 from site_hooks.library_directory import (
 	render_library_directory, render_map_pin_list, town_anchor, venue_anchor, venue_name,
 )
+from site_hooks.region_palette import NEUTRAL_REGION_COLORS, REGION_COLORS
 from site_hooks.show_record import show_record_markdown
 from site_hooks.shows import venue_address
 from site_hooks.upcoming_cards import UpcomingVenue, render_upcoming_cards
@@ -48,7 +49,6 @@ SHOW_PAGE_PATTERN = re.compile(r"shows/([a-z0-9][a-z0-9_-]*)/index\.md")
 VENUE_MAP_ASSET = "assets/maps/chicagoland.svg"
 MIDWEST_MAP_ASSET = "assets/maps/midwest.svg"
 UPCOMING_CARDS_MARKER = "<!-- upcoming-show-cards -->"
-NEUTRAL_REGION_COLORS = ("#d6cbb8", "#595449")
 
 # MkDocs calls on_files before rendering pages. It creates this complete card mapping once.
 SHOW_VENUE_CARDS: dict[str, str] = {}
@@ -86,19 +86,6 @@ ROAD_LABEL_LOCATIONS = {
 	"I-55": (-88.163, 41.600), "I-88": (-88.495, 41.843), "I-90": (-88.546, 42.154),
 	"I-94": (-87.724, 41.948), "I-294": (-87.83104, 41.74199),
 	"I-290": (-87.85985, 41.87047), "I-355": (-88.01398, 41.64781), "IL-53": (-88.02901, 42.1615),
-}
-# Archive region names determine the fills. Colors are paired for paper and slate.
-REGION_COLORS = {
-	"McHenry County": ("#bde7c5", "#3c593e"),
-	"North Suburbs": ("#b7ddd8", "#277877"),
-	"Northwest Suburbs": ("#f0d493", "#876824"),
-	"Kane County": ("#d9cce9", "#594574"),
-	"Near West Suburbs": ("#eea4a1", "#974337"),
-	"Far West Suburbs": ("#8ac69f", "#317452"),
-	"Kendall County": ("#faedbd", "#82772a"),
-	"Southwest Suburbs": ("#a4cfe6", "#346d92"),
-	"South Suburbs": ("#bba4df", "#8054a1"),
-	"Chicago": ("#a5b0ba", "#303947"),
 }
 
 

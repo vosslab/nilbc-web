@@ -151,6 +151,7 @@ def pov_vector(point: tuple[float, float, float]) -> str:
 def write_scene(
 	scene: pathlib.Path,
 	triangles: dict[int, list[tuple[tuple[float, float, float], ...]]],
+	camera: str = 'camera { orthographic location <30, 1200, -310> right x*736 up y*720 look_at <0, 8, 0> }',
 ) -> None:
 	"""Write a softly lit product-render scene."""
 	colors = colour_map()
@@ -158,7 +159,7 @@ def write_scene(
 		'#version 3.7;',
 		'global_settings { assumed_gamma 1.0 ambient_light rgb 1 }',
 		'background { color srgb <0.96, 0.945, 0.91> }',
-		'camera { orthographic location <30, 1200, -310> right x*736 up y*720 look_at <0, 8, 0> }',
+		camera,
 		'light_source { <350, 1500, -450> color rgb <0.62, 0.60, 0.57> '
 		'area_light <900, 0, 0>, <0, 0, 900>, 7, 7 adaptive 1 }',
 		'light_source { <-650, 900, -240> color rgb <0.44, 0.46, 0.48> shadowless }',

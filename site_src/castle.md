@@ -40,6 +40,17 @@ To experiment with a small tower first, use the [2&times;4 brick table](builds/b
   (plates 7 through 9 above the baseplate), spanning studs 2 and 3, 24 and 25, and 46 and 47.
 - Set the terrain surface 16 plates above the baseplate and the road surface 15 plates above it.
 
+<figure markdown="1">
+
+![Two cutaway road submodules with the tan road aligned across the gap and red axles at both ends and in the middle](assets/images/standards/castle_road_join.webp){ width="1600" height="931" loading="lazy" }
+
+<figcaption>Cutaway of the road connection between two neighboring submodules. The 16-stud road
+meets across the seam, and three axles fit into the third brick course.</figcaption>
+</figure>
+
+[Open the full-size render](assets/images/standards/castle_road_join.webp) or
+[download the editable LDraw model](assets/models/castle_road_join.ldr) to inspect the join in Studio.
+
 ![Edge detail with the dark tan road one plate below the green terrain and a red axle visible in the black wall](assets/images/standards/castle_terrain_and_road.webp)
 
 ## Figures and scenes

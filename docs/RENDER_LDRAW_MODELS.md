@@ -94,6 +94,18 @@ throughout the rotation. The alpha channel passes through separately from the co
 source source_me.sh && python3 devel/render_matchstick_model.py
 ```
 
+## Render the Castle Collab road join
+
+Open the [editable LDraw model](../site_src/assets/models/castle_road_join.ldr) in Studio to
+inspect the road and axle alignment across the seam. The
+[Castle Collab guide](../site_src/castle.md) publishes the WebP from this model.
+
+```bash
+source source_me.sh && python3 devel/render_castle_road_join.py
+```
+
+The renderer uses the same Studio parts library, POV-Ray, and WebP encoder as the track render.
+
 ## Render the falling bricks
 
 Run on the Studio render Mac with Pillow, Helvetica, FFmpeg, POV-Ray, and ImageMagick installed.

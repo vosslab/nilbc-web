@@ -29,8 +29,9 @@ tiny dog driving a truck.
 
 </aside>
 
-Scroll the table sideways to see more columns.
-{ .show-archive__scroll-hint }
+<p id="show-archive-scroll-hint" class="show-archive__scroll-hint">
+Scroll sideways if some columns are out of view.
+</p>
 
 </div>
 
