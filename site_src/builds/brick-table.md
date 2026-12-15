@@ -15,8 +15,9 @@ How high can you stack them? Save a spot at the top for my tail!
 
 </aside>
 
-<span class="drag-hint" hidden>Drag bricks from the pile or move bricks you've stacked.</span>
-You can also pick a number and choose **Place brick**.
+<span class="drag-hint" hidden>Drag bricks from the pile.</span>
+You can also pick a number and choose **Place brick**. After you build, open **Move a stacked brick**
+to choose a brick and a new position.
 
 <p class="brick-keys">Use Tab (Option+Tab in Safari) to move between controls, arrow keys to aim and Space to place or undo.</p>
 

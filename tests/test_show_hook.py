@@ -527,21 +527,25 @@ def test_show_page_sets_chronological_and_venue_navigation(monkeypatch: object) 
 	assert middle_page.meta["show_sequence"] == {
 		"previous_at_venue": {
 			"url": "shows/2026-11-oldest/", "label": "Previous at Elmwood: November 2026",
+			"action": "Previous at this venue:",
 			"destination": "Elmwood", "date": "November 2026", "short_date": "Nov 2026", "month": "2026-11",
 			"brief_date": "Nov '26",
 		},
 		"previous": {
 			"url": "shows/2026-11-oldest/", "label": "Previous show: Elmwood, November 2026",
+			"action": "Previous show:",
 			"destination": "Elmwood", "date": "November 2026", "short_date": "Nov 2026", "month": "2026-11",
 			"brief_date": "Nov '26",
 		},
 		"next": {
 			"url": "shows/2027-01-newest/", "label": "Next show: Elmwood, January 2027",
+			"action": "Next show:",
 			"destination": "Elmwood", "date": "January 2027", "short_date": "Jan 2027", "month": "2027-01",
 			"brief_date": "Jan '27",
 		},
 		"next_at_venue": {
 			"url": "shows/2027-01-newest/", "label": "Next at Elmwood: January 2027",
+			"action": "Next at this venue:",
 			"destination": "Elmwood", "date": "January 2027", "short_date": "Jan 2027", "month": "2027-01",
 			"brief_date": "Jan '27",
 		},

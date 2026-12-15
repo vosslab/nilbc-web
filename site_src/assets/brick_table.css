@@ -82,6 +82,7 @@
   margin-inline: auto;
   color: var(--nilbc-ink);
 }
+.brick-table .brick-sidebar { display: grid; align-content: start; gap: .8rem; }
 
 .md-typeset .brick-intro h1 {
   margin: 0;
@@ -308,8 +309,8 @@
   margin: 0;
   font-weight: 700;
 }
-.brick-table label { position: relative; display: grid; }
-.brick-table label input {
+.brick-table :where(.aim label, .placement) { position: relative; display: grid; }
+.brick-table :where(.aim label, .placement) input {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -318,7 +319,7 @@
   opacity: 0;
   cursor: pointer;
 }
-.brick-table label > span,
+.brick-table :where(.aim label, .placement) > span,
 .brick-table button {
   display: grid;
   place-items: center;
@@ -357,11 +358,57 @@
   text-decoration: underline;
   text-underline-offset: .15em;
 }
-.brick-table label:hover span,
+.brick-table :where(.aim label, .placement):hover span,
 .brick-table button:enabled:hover { border-color: white; }
-.brick-table label:has(:focus-visible) span,
+.brick-table :where(.aim label, .placement):has(:focus-visible) span,
 .brick-table button:focus-visible {
   outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+.brick-table .brick-move {
+  align-self: start;
+  border: 1px solid var(--nilbc-rule);
+  border-radius: var(--nilbc-radius);
+  background: var(--nilbc-paper);
+  color: var(--nilbc-ink);
+}
+.brick-table .brick-move > summary {
+  min-block-size: 44px;
+  padding: .7rem .8rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+.brick-table .brick-move__controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .35rem;
+  padding: 0 .8rem .8rem;
+}
+.brick-table .brick-move__controls label { font-size: .78rem; font-weight: 700; }
+.brick-table .brick-move__status {
+  min-height: 1.2em;
+  margin: 0;
+  font-size: .78rem;
+}
+.brick-table .brick-move__controls select,
+.brick-table .brick-move__controls button {
+  min-block-size: 44px;
+  padding: .35rem .5rem;
+  border: 1px solid var(--nilbc-rule);
+  border-radius: var(--nilbc-radius);
+  font: inherit;
+}
+.brick-table .brick-move__controls select {
+  background: var(--nilbc-paper);
+  color: var(--nilbc-ink);
+}
+.brick-table .brick-move__controls button {
+  background: var(--nilbc-blue-deep);
+  color: var(--nilbc-paper);
+}
+.brick-table .brick-move > summary:focus-visible,
+.brick-table .brick-move__controls :is(select, button):focus-visible {
+  outline: 2px solid var(--nilbc-blue-deep);
   outline-offset: 2px;
 }
 .brick-table .brick-fallback { display: none; }

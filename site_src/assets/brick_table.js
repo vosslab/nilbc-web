@@ -9,6 +9,13 @@ const turns = Array.from(table.querySelectorAll(".brick-turn"), (element) => ({
 }));
 const moves = [];
 let cancelDrag;
+const moveControls = {
+  element: table.querySelector(".brick-move"),
+  source: table.querySelector("[data-move-brick]"),
+  destination: table.querySelector("[data-move-position]"),
+  button: table.querySelector("[data-move-brick-button]"),
+  status: table.querySelector("[data-move-status]"),
+};
 
 table.classList.add("can-drag");
 table.querySelector(".drag-hint").hidden = false;
@@ -19,6 +26,48 @@ function setPositions(positions) {
   });
 }
 
+function placedPositions() {
+  return turns
+    .filter(({ place }) => place.checked)
+    .map(({ positions }) => positions.findIndex((position) => position.checked));
+}
+
+function syncMoveControls() {
+  const positions = placedPositions();
+  const placedCount = positions.length;
+  moveControls.element.hidden = placedCount === 0;
+  for (const option of moveControls.source.options) {
+    const sourceIndex = Number(option.value) - 1;
+    option.disabled = sourceIndex >= placedCount;
+    if (!option.disabled) {
+      option.textContent = `Brick ${option.value} (currently at position ${positions[sourceIndex] + 1})`;
+    }
+  }
+  if (Number(moveControls.source.value) > placedCount) {
+    moveControls.source.value = String(placedCount);
+  }
+}
+
+function moveStackedBrick(sourceIndex, position) {
+  const previous = placedPositions();
+  const previousPosition = previous[sourceIndex];
+  const updated = previous.filter((_, index) => index !== sourceIndex);
+  updated.push(position);
+  if (updated.every((value, index) => value === previous[index])) return false;
+  moves.push(previous);
+  setPositions(updated);
+  syncMoveControls();
+  moveControls.status.textContent = `Moved the selected brick from position ${previousPosition + 1} to position ${position + 1}.`;
+  return true;
+}
+
+moveControls.button.addEventListener("click", () => {
+  moveStackedBrick(
+    Number(moveControls.source.value) - 1,
+    Number(moveControls.destination.value) - 1,
+  );
+});
+
 table.addEventListener("click", (event) => {
   if (!event.target.matches(".placement input")) return;
   cancelDrag?.();
@@ -27,12 +76,18 @@ table.addEventListener("click", (event) => {
     // Cancel the native uncheck so Undo restores a move without returning a brick to the pile.
     event.preventDefault();
     setPositions(moves.pop());
+    syncMoveControls();
+    moveControls.status.textContent = "Restored the previous brick positions.";
   }
 });
 
 table.addEventListener("reset", () => {
   cancelDrag?.();
   moves.length = 0;
+  queueMicrotask(() => {
+    syncMoveControls();
+    moveControls.status.textContent = "";
+  });
 });
 
 table.addEventListener("pointerdown", (start) => {
@@ -104,15 +159,7 @@ table.addEventListener("pointerdown", (start) => {
 
     if (source) {
       // Let the remaining bricks settle in their existing order, then land the moved brick.
-      const previous = turns
-        .slice(0, placedCount)
-        .map(({ positions }) => positions.findIndex((position) => position.checked));
-      const updated = previous.filter((_, index) => index !== sourceIndex);
-      updated.push(slot);
-      if (updated.some((position, index) => position !== previous[index])) {
-        moves.push(previous);
-        setPositions(updated);
-      }
+      moveStackedBrick(sourceIndex, slot);
     } else {
       destination.positions[slot].checked = true;
       destination.place.click();
@@ -134,3 +181,6 @@ table.addEventListener("pointerdown", (start) => {
   table.addEventListener("pointerup", finish);
   table.addEventListener("lostpointercapture", finish);
 });
+
+table.addEventListener("change", syncMoveControls);
+syncMoveControls();

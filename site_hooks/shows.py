@@ -647,16 +647,19 @@ def _navigation_location(show: Show) -> str:
 
 
 def _sequence_link(show: Show, *, direction: str, at_venue: str | None = None) -> dict[str, str]:
-	"""Build one navigation target and its descriptive accessible label."""
+	"""Build one navigation target with its action, dates and tooltip."""
 	month = show.start.strftime("%B %Y")
 	destination = show.archive_name if show.event_type in ("Convention", "Community Event") else _navigation_location(show)
 	if at_venue:
 		label = f"{direction} at {at_venue}: {month}"
+		action = f"{direction} at this venue:"
 	else:
 		label = f"{direction} show: {destination}, {month}"
+		action = f"{direction} show:"
 	return {
 		"url": f"shows/{show.id}/",
 		"label": label,
+		"action": action,
 		"destination": destination,
 		"date": month,
 		"short_date": show.start.strftime("%b %Y"),

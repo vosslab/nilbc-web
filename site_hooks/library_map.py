@@ -27,7 +27,9 @@ else:
 
 from site_hooks.calendar_exports import CalendarExport, register_calendar_exports
 from site_hooks.compact_maps import midwest_map_svg, venue_map_svg
-from site_hooks.library_directory import render_library_directory, town_anchor, venue_anchor, venue_name
+from site_hooks.library_directory import (
+	render_library_directory, render_map_pin_list, town_anchor, venue_anchor, venue_name,
+)
 from site_hooks.show_record import show_record_markdown
 from site_hooks.shows import venue_address
 from site_hooks.upcoming_cards import UpcomingVenue, render_upcoming_cards
@@ -190,7 +192,9 @@ def render_library_map(shows: list[Show], today: date) -> str:
 	district_svg = _district_svg(venue_regions, projection)
 	county_svg = _county_svg(counties, projection)
 	context_svg = _context_svg(context, projection)
-	marker_svg = _markers_svg(towns, municipalities, locations, projection, frame)
+	pins = _library_map_pins(towns, municipalities, locations, projection, frame)
+	marker_svg = _markers_svg(pins)
+	pin_list_html = render_map_pin_list((anchor, label) for _, anchor, label, _ in pins)
 	label_svg = _orientation_labels_svg(municipalities, projection)
 	place_count = len(towns)
 	show_count = sum(len(show_list) for venues in towns.values() for show_list in venues.values())
@@ -207,7 +211,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'<desc id="library-map-svg-description">Stronger colors mark library districts represented by a show record. '
 		"Pale colors show the surrounding regions. A heavier line marks Chicago's city limits. "
 		"Interstate and state route signs help orient the map. "
-		"Pins open library or town entries in the library show directory.</desc>"
+		"Use the pins or the list below the map to open a library or town entry.</desc>"
 		'<g aria-hidden="true">'
 		f'<rect class="library-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
 		f"{region_svg}{district_svg}{county_svg}{context_svg}</g>{marker_svg}"
@@ -226,7 +230,7 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'Generalized district boundaries from the '
 		'<a href="https://www.arcgis.com/home/item.html?id=675906ae06b5460296154760b7fb1367">'
 		"Illinois Broadband Office and Connected Nation</a>.</p></figcaption>"
-		'</figure><script src="../../assets/library_map_tooltip.js" defer></script></section>'
+		f'</figure>{pin_list_html}<script src="../../assets/library_map_tooltip.js" defer></script></section>'
 	)
 	return html
 
@@ -244,10 +248,10 @@ def _show_venue_html(
 	address = venue_address(venue, location)
 	town = venue.get("city")
 	state = venue.get("state")
-	map_html, midwest_map = _venue_map_html(
+	map_html, midwest_town = _venue_map_html(
 		location, town, state, municipalities, local_bounds, asset_prefix="../../", pin_radius=13,
 	)
-	card_class = "show-venue show-venue--midwest" if midwest_map else "show-venue"
+	card_class = "show-venue show-venue--midwest" if midwest_town else "show-venue"
 	parts = [
 		f'<aside class="{card_class}" {_region_attributes(_show_region(show))} aria-label="Show venue">',
 		f'<p class="show-venue__name">{escape(name)}</p>',
@@ -278,7 +282,7 @@ def _upcoming_venue_html(
 	address = venue_address(venue, location)
 	town = venue.get("city")
 	state = venue.get("state")
-	map_html, midwest_map = _venue_map_html(
+	map_html, midwest_town = _venue_map_html(
 		location, town, state, municipalities, local_bounds, asset_prefix=asset_prefix, pin_radius=20,
 	)
 	link = _venue_map_link(address, town, state, address_link=True)
@@ -286,7 +290,7 @@ def _upcoming_venue_html(
 	if map_html and location is None:
 		details += f'<p class="upcoming-show__map-note">Approximate pin: {escape(town)} town center.</p>'
 	map_note = "Use the address for directions." if link else "Venue map to be announced."
-	return UpcomingVenue(_region_attributes(_show_region(show)), details, map_html, midwest_map, map_note)
+	return UpcomingVenue(_region_attributes(_show_region(show)), details, map_html, midwest_town, map_note)
 
 
 def _is_in_map(coordinate: list[float] | tuple[float, float], bounds: tuple[float, ...]) -> bool:
@@ -314,20 +318,20 @@ def _venue_map_html(
 	location: dict | None, town: str | None, state: str | None,
 	municipalities: dict[str, tuple[float, float]], local_bounds: tuple[float, ...], *, asset_prefix: str,
 	pin_radius: int,
-) -> tuple[str, bool]:
-	"""Use the exact venue or town center and return whether it needs the wider map."""
+) -> tuple[str, str | None]:
+	"""Use the exact venue or town center and return the wider map's visible label."""
 	coordinate = location["coordinates"] if location else municipalities.get(town) if town and state == "IL" else None
 	if coordinate is None:
-		return "", False
+		return "", None
 	midwest = not _is_in_map(coordinate, local_bounds)
 	if midwest and not _is_in_map(coordinate, MIDWEST_MAP_BOUNDS):
-		return "", False
+		return "", None
 	label = (town or state or "the Midwest") if midwest else None
 	map_html = _venue_pin_svg(
 		coordinate, local_bounds, location is not None, midwest_town=label, asset_prefix=asset_prefix,
 		pin_radius=pin_radius,
 	)
-	return map_html, midwest
+	return map_html, label
 
 
 def _venue_pin_svg(
@@ -770,14 +774,14 @@ def _context_svg(context: dict, projection: dict[str, float]) -> str:
 	return svg
 
 
-def _markers_svg(
+def _library_map_pins(
 	towns: dict[str, dict[str, list[Show]]],
 	municipalities: dict[str, tuple[float, float]],
 	locations: dict[str, dict],
 	projection: dict[str, float],
 	frame: tuple[float, float, float, float],
-) -> str:
-	"""Link building points or town centers, sharing a pin for Geneva's two addresses."""
+) -> list[tuple[tuple[float, float], str, str, bool]]:
+	"""Collect visible building and town-center links, sharing Geneva's addresses."""
 	pins: list[tuple[tuple[float, float], str, str, bool]] = []
 	for town, venues in towns.items():
 		shared_geneva = {GENEVA_CURRENT_LIBRARY, GENEVA_FORMER_LIBRARY}.issubset(venues.keys() & locations.keys())
@@ -798,13 +802,19 @@ def _markers_svg(
 
 	left, top, right, bottom = frame
 	pins = [pin for pin in pins if left <= pin[0][0] <= right and top <= pin[0][1] <= bottom]
+	return pins
+
+
+def _markers_svg(pins: list[tuple[tuple[float, float], str, str, bool]]) -> str:
+	"""Render the map links from the shared visible pin collection."""
 	parts = []
 	for point, anchor, label, approximate in pins:
 		distances = [math.dist(point, other) for other, _, _, _ in pins if point != other]
 		# Keep the hit circle clear of nearby pin centers, including after SVG rounding.
 		radius = min(15, max(1, min(distances, default=16) - 1))
 		parts.append(_marker_link(*point, anchor, label, radius=radius, approximate=approximate))
-	return "".join(parts)
+	markers = "".join(parts)
+	return markers
 
 
 def _marker_link(x: float, y: float, anchor: str, label: str, *, radius: float, approximate: bool) -> str:

@@ -38,6 +38,9 @@
   font-size: .85rem;
   font-weight: 700;
 }
+[data-md-color-scheme="slate"] .md-typeset:has(.matchstick-instructions) .md-button {
+  color: var(--nilbc-blue-deep);
+}
 @media (width >= 50rem) {
   .matchstick-instructions { max-inline-size: 42rem; }
 }

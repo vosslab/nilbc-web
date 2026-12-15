@@ -11,7 +11,7 @@
   <div class="show-sequence__item" data-show-tooltip>
     {% if target %}
       <a class="show-sequence__control{% if is_archive %} show-sequence__control--archive{% endif %}"
-        data-show-step="{{ step }}" aria-label="{{ label | e }}"
+        data-show-step="{{ step }}"{% if is_archive %} aria-label="{{ label | e }}"{% endif %}
         href="{{ target.url | url }}"{% if relation %} rel="{{ relation }}"{% endif %}>
     {% else %}
       <button class="show-sequence__control" data-show-step="{{ step }}" aria-label="{{ label | e }}"
@@ -22,6 +22,7 @@
         <path d="{{ paths[step] }}"/>
       </svg>
       {% if target and not is_archive %}
+        <span class="visually-hidden">{{ target.action | e }}</span>
         <span class="show-sequence__destination">
           <strong class="show-sequence__name">{{ target.destination | e }}</strong>
           <time class="show-sequence__date" datetime="{{ target.month | e }}">

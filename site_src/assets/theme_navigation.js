@@ -43,6 +43,7 @@ if (drawerToggle && drawerLabel && sidebar) {
   drawer.id = "site-navigation";
   drawer.className = "site-navigation";
   drawer.setAttribute("aria-label", "Site navigation");
+  drawer.setAttribute("closedby", "any");
   sidebar.before(drawer);
   drawer.append(sidebar);
   sidebar.querySelector(".site-drawer-fallback-close")?.remove();
@@ -64,16 +65,25 @@ if (drawerToggle && drawerLabel && sidebar) {
   close.addEventListener("click", () => drawer.close());
   sidebar.prepend(close);
 
-  drawer.addEventListener("click", (event) => {
-    const bounds = drawer.getBoundingClientRect();
-    if (
-      event.clientX < bounds.left ||
-      event.clientX > bounds.right ||
-      event.clientY < bounds.top ||
-      event.clientY > bounds.bottom
-    )
-      drawer.close();
-  });
+  if (!("closedBy" in HTMLDialogElement.prototype)) {
+    const isOutsideDrawer = (event) => {
+      const bounds = drawer.getBoundingClientRect();
+      return (
+        event.clientX < bounds.left ||
+        event.clientX > bounds.right ||
+        event.clientY < bounds.top ||
+        event.clientY > bounds.bottom
+      );
+    };
+    let pressedOutside = false;
+    drawer.addEventListener("pointerdown", (event) => {
+      pressedOutside = isOutsideDrawer(event);
+    });
+    drawer.addEventListener("pointerup", (event) => {
+      if (pressedOutside && isOutsideDrawer(event)) drawer.close();
+      pressedOutside = false;
+    });
+  }
   drawer.addEventListener("close", () => {
     trigger.setAttribute("aria-expanded", "false");
     trigger.focus({ preventScroll: true });

@@ -18,7 +18,7 @@ class UpcomingVenue:
 	attributes: str
 	details_html: str
 	map_html: str
-	midwest_map: bool = False
+	midwest_town: str | None = None
 	map_note: str = "Venue map to be announced."
 
 
@@ -121,12 +121,15 @@ def _calendar_action(show: site_hooks.shows.Show, export: CalendarExport | None,
 def _map_panel(show: site_hooks.shows.Show, venue: UpcomingVenue, prefix: str) -> str:
 	"""Link the map to the show, using a text panel when coordinates are unavailable."""
 	classes = "show-venue show-venue--upcoming"
-	if venue.midwest_map:
+	if venue.midwest_town:
 		classes += " show-venue--midwest"
 	if venue.map_html:
+		link_label = f"View show details for {show.name}"
+		if venue.midwest_town:
+			link_label += f" in {venue.midwest_town}"
 		content = (
 			f'<a class="upcoming-show__map-link" href="{escape(prefix + show.id)}/" '
-			f'aria-label="View show details for {escape(show.name)}">{venue.map_html}</a>'
+			f'aria-label="{escape(link_label)}">{venue.map_html}</a>'
 		)
 	else:
 		content = f'<div class="show-venue__map show-venue__map--unavailable">{escape(venue.map_note)}</div>'

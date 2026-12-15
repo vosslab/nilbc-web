@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from datetime import date
 from html import escape
 import re
@@ -12,6 +12,18 @@ from site_hooks.shows import Show, _ranges_label, venue_address
 
 
 RECENT_SHOWS = 4
+
+
+def render_map_pin_list(destinations: Iterable[tuple[str, str]]) -> str:
+	"""Offer the map's exact directory destinations as standard-sized text links."""
+	list_items = "".join(
+		f'<li><a href="../library-directory/#{anchor}">{escape(label)}</a></li>'
+		for anchor, label in sorted(destinations, key=lambda destination: destination[1].casefold())
+	)
+	return (
+		'<details class="library-map__pin-list"><summary>Browse map pins as a list</summary>'
+		f'<ul aria-label="Library map pins">{list_items}</ul></details>'
+	)
 
 
 def render_library_directory(

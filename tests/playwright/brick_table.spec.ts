@@ -93,6 +93,48 @@ test.describe("dragging bricks", () => {
   });
 });
 
+test.describe("compact move controls", () => {
+  test.use({ javaScriptEnabled: true });
+
+  test("stacked bricks can move without dragging", async ({ page }) => {
+    await page.goto("/builds/brick-table/");
+    const table = page.getByRole("form", { name: "Brick table" });
+    const place = table.getByRole("checkbox", { name: "Place brick" });
+
+    await table.getByRole("radio", { name: "11", exact: true }).check();
+    await place.click();
+    await table.getByRole("radio", { name: "11", exact: true }).check();
+    await place.click();
+
+    const move = table.locator("summary").filter({ hasText: "Move a stacked brick" });
+    await expect(move).toBeVisible();
+    await move.click();
+    const source = table.locator("[data-move-brick]");
+    expect(
+      await source
+        .locator("option:not(:disabled)")
+        .evaluateAll((options) => options.map((option) => option.getAttribute("value"))),
+    ).toEqual(["1", "2"]);
+    await source.selectOption("1");
+    await table.locator("[data-move-position]").selectOption("21");
+    await table.getByRole("button", { name: "Move brick" }).click();
+    expect(
+      await source
+        .locator("option:not(:disabled)")
+        .evaluateAll((options) => options.map((option) => option.getAttribute("value"))),
+    ).toEqual(["1", "2"]);
+    await expect(table.locator("#aim-1-11")).toBeChecked();
+    await expect(table.locator("#aim-2-21")).toBeChecked();
+    await expect(table.locator("[data-move-status]")).toHaveText(
+      "Moved the selected brick from position 11 to position 21.",
+    );
+
+    await table.getByRole("checkbox", { name: "Undo" }).click();
+    await expect(table.locator("#aim-1-11")).toBeChecked();
+    await expect(table.locator("#aim-2-11")).toBeChecked();
+  });
+});
+
 test("the brick table supports six- and two-stud overlaps", async ({ page }) => {
   await page.goto("/builds/");
   await page.getByRole("link", { name: /build me a tower at the brick table/i }).click();

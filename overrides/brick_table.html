@@ -87,6 +87,7 @@
   {% set intro, more_builds = super().split("<!-- brick-table-more-builds -->", 1) %}
   <form class="brick-table" aria-label="Brick table" autocomplete="off">
     <div class="brick-intro">{{ intro }}</div>
+    <div class="brick-sidebar">
     <div class="supply">
       <div class="pile" aria-hidden="true">
         {% for n in range(supply) %}
@@ -96,6 +97,22 @@
       <div class="remaining" role="status">
         Bricks left {% for n in range(supply, -1, -1) %}<span>{{ n }}</span>{% endfor %}
       </div>
+    </div>
+    <details class="brick-move" hidden>
+      <summary>Move a stacked brick</summary>
+      <div class="brick-move__controls">
+        <label for="move-brick">Brick to move</label>
+        <select id="move-brick" data-move-brick>
+          {% for n in range(1, supply + 1) %}<option value="{{ n }}">Brick {{ n }}</option>{% endfor %}
+        </select>
+        <label for="move-position">New position</label>
+        <select id="move-position" data-move-position>
+          {% for pos in range(1, positions + 1) %}<option value="{{ pos }}"{% if pos == (positions + 1) // 2 %} selected{% endif %}>Position {{ pos }}</option>{% endfor %}
+        </select>
+        <button type="button" data-move-brick-button>Move brick</button>
+        <p class="brick-move__status" role="status" data-move-status></p>
+      </div>
+    </details>
     </div>
     <div class="bench">
       <div class="tabletop" aria-hidden="true"></div>

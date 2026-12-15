@@ -187,7 +187,11 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   background: var(--md-default-bg-color);
   overscroll-behavior: contain;
 }
-.site-navigation::backdrop { background: rgb(0 0 0 / .55); }
+.site-navigation::backdrop {
+  overflow: hidden;
+  background: rgb(0 0 0 / .55);
+  overscroll-behavior: contain;
+}
 .site-navigation .md-sidebar--primary {
   /* Material sets an inline top offset for the page sidebar. */
   position: static;
@@ -235,7 +239,15 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 .club-breadcrumbs .md-path__list { flex-wrap: wrap; }
 .club-breadcrumbs .md-path__item { min-inline-size: 0; white-space: normal; }
 .club-breadcrumbs .md-path__item::before { flex-shrink: 0; }
-.club-breadcrumbs .md-path__link { color: var(--nilbc-muted); overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .15em; }
+.club-breadcrumbs .md-path__link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 24px;
+  color: var(--nilbc-muted);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
 .club-breadcrumbs .md-path__link:is(:hover, :focus-visible) { color: var(--nilbc-blue-deep); }
 .club-breadcrumbs .md-path__link:focus-visible { outline: 2px solid var(--nilbc-blue); outline-offset: 2px; }
 .club-breadcrumbs .md-path__link[aria-current="page"] { color: var(--nilbc-ink); font-weight: 750; }
@@ -485,6 +497,12 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 .membership-inquiry :is(input, textarea):user-invalid { border-color: var(--nilbc-red); }
 .membership-inquiry p > span:not([aria-hidden]) { color: var(--nilbc-muted); font-size: .82rem; }
 .membership-inquiry__status { min-block-size: 1.5rem; margin-block: .6rem 0; }
+.membership-inquiry__actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.md-typeset .membership-inquiry__actions .md-button { min-block-size: 44px; }
+.md-typeset .membership-inquiry__actions [data-copy-inquiry]:not(:is(:hover, :focus-visible)) {
+  color: var(--nilbc-blue-deep);
+}
+.md-typeset .membership-inquiry__actions .md-button[hidden] { display: none; }
 
 .home-next-show { min-inline-size: 0; }
 .home-next-show > * { margin: 0; }

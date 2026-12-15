@@ -485,10 +485,28 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await page.goto("/shows/library-map/");
   const marker = page.locator('.library-map__marker[href*="#library-venue-"]').first();
   const branchUrl = new URL((await marker.getAttribute("href"))!, page.url());
+  const pinList = page.locator(".library-map__pin-list");
   await expect(page.locator(".library-map__legend-note")).toContainText("Pale color");
   const routeShields = await page.locator(".library-map__road-shield > title").allTextContents();
   expect(routeShields).toEqual(expect.arrayContaining(["I-290", "I-355", "IL-53"]));
   await expect(page.locator(".library-map__district--host").first()).toBeVisible();
+  await pinList.locator("summary").click();
+  const markerDestinations = await page
+    .locator(".library-map__marker")
+    .evaluateAll((markers) => markers.map((marker) => marker.getAttribute("href")));
+  const pinListDestinations = await pinList
+    .locator("a")
+    .evaluateAll((links) => links.map((link) => link.getAttribute("href")));
+  const compareDestinations = (left: string | null, right: string | null): number =>
+    (left ?? "").localeCompare(right ?? "");
+  expect([...pinListDestinations].sort(compareDestinations)).toEqual(
+    [...markerDestinations].sort(compareDestinations),
+  );
+  for (const link of await pinList.locator("a").all()) {
+    const box = await link.boundingBox();
+    expect(box?.height).toBeGreaterThanOrEqual(44);
+  }
+  await pinList.locator("summary").click();
   const regionalLegend = page.getByRole("list", { name: "Library show regions" });
   await expect(regionalLegend).toContainText("Northwest Suburbs");
   await expect(regionalLegend).toContainText("Near West Suburbs");
@@ -510,7 +528,9 @@ test("the library map leads to a branch, directions, and its show", async ({ bro
   await page.mouse.move(0, 0);
   await expect(tooltip).toBeHidden();
 
-  await marker.focus();
+  await page.getByRole("link", { name: "Open the library show directory" }).focus();
+  await page.keyboard.press("Tab");
+  await expect(marker).toBeFocused();
   await expect(tooltip).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(tooltip).toBeHidden();
@@ -713,12 +733,16 @@ test("show pages keep compact chronological navigation in a fixed, repeatable ro
     [
       "previous_at_venue",
       "/shows/2017-10-elk_grove_village/",
-      "Previous at Elk Grove Village: October 2017",
+      "Previous at this venue: Elk Grove Village October 2017",
     ],
-    ["previous", "/shows/2022-09-cary/", "Previous show: Cary, September 2022"],
+    ["previous", "/shows/2022-09-cary/", "Previous show: Cary September 2022"],
     ["archive", "/shows/past-shows/", "Browse all past shows"],
-    ["next", "/shows/2022-12-cantigny/", "Next show: Cantigny, December 2022"],
-    ["next_at_venue", "/shows/2027-05-elk_grove_village/", "Next at Elk Grove Village: May 2027"],
+    ["next", "/shows/2022-12-cantigny/", "Next show: Cantigny December 2022"],
+    [
+      "next_at_venue",
+      "/shows/2027-05-elk_grove_village/",
+      "Next at this venue: Elk Grove Village May 2027",
+    ],
   ] as const;
   for (const [step, expectedPath, expectedLabel] of expectedLinks) {
     const control = topSequence.locator(`[data-show-step="${step}"]`);
@@ -820,6 +844,7 @@ test("show pages keep compact chronological navigation in a fixed, repeatable ro
   await expect(mobilePrevious.locator(".show-sequence__short-date")).toBeVisible();
   await page.setViewportSize({ width: 320, height: 844 });
   await expect(mobilePrevious.locator(".show-sequence__brief-date")).toBeVisible();
+  await expect(mobilePrevious).toHaveAccessibleName("Previous show: Elk Grove Village Oct '22");
   const visibleDatesFit = await mobileSequence
     .locator(".show-sequence__date")
     .evaluateAll((dates) => dates.every((date) => date.scrollWidth <= date.clientWidth + 1));

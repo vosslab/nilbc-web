@@ -19,6 +19,10 @@
 
 ### Fixes and Maintenance
 
+- Improve keyboard, touch, and speech access with native navigation drawer dismissal, spoken
+  show labels that include the visible text, larger breadcrumb links, and a text list for map pins.
+- Move a placed brick without dragging and copy a membership inquiry for webmail without
+  retyping the form. Restore readable dark-mode links on the Matchstick instructions page.
 - Separate neighboring regions by hue in both map themes. Use violet for South Suburbs
   beside coral Near West Suburbs, and give Chicago a darker fill and a distinct city-limit outline.
 - Remove the Naperville orientation label from the map.
