@@ -19,6 +19,10 @@
 
 ### Fixes and Maintenance
 
+- Document northern municipalities' regional names and the map shading, and use Northwest
+  Suburbs for Niles venues.
+- Extend Northwest Suburbs to Wisconsin and use the US 45, Lake Cook Road, and I-294
+  landmarks to divide the North and Northwest map fills.
 - Draw suburban map regions from reference towns so the North and Northwest fills reflect local
   geography even where the club has few show records.
 - Give Near West and Far West suburbs distinct colors on maps and show cards.

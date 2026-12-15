@@ -64,11 +64,13 @@ dates for conventions.
 
 Start by finding an event with a similar venue and length. Add or update the venue under
 `venues:` before referring to it from `events:`. A venue normally includes its public name, city,
-state, type, region, and verified public website or address when available. Match the region used
-by nearby venues and use the [map guide](MAP_AND_ZIP_MAINTENANCE.md) for Near and Far West.
+state, type, region, and verified public website or address when available. Use the
+[MAP_AND_ZIP_MAINTENANCE.md](MAP_AND_ZIP_MAINTENANCE.md#north-and-northwest-municipalities)
+inventory to check local wording for North and Northwest and the guide to distinguish Near and
+Far West. For towns outside those groups, match the region used by nearby venues.
 The labels combine directional suburbs with McHenry, Kane, and Kendall counties.
 Use Chicago for city venues, Northern Illinois for Rockford,
-and Northwest Suburbs for Wheeling. For a venue outside Illinois, set `state` to its postal
+and Northwest Suburbs for Niles and Wheeling. For a venue outside Illinois, set `state` to its postal
 abbreviation and default `region` to its full state name. Keep documented exceptions for border
 towns. Use Nebraska for Council Bluffs and record its state as `IA`. Past shows appends the
 state abbreviation in the Village column.

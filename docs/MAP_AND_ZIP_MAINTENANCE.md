@@ -30,16 +30,74 @@ which requires attribution and disclosure of the derived change. The Nov. 28, 20
 keeps shapes intersecting the original map frame, simplified at 0.001 degrees in WGS84.
 The coverage map draws districts represented by library show records over paler regional fills.
 McHenry, Kane, and Kendall follow the county outlines. Chicago follows the city outline.
-The suburban fills follow the nearest reference towns listed in
+Most suburban fills follow the nearest reference towns listed in
 [region_anchors.yml](../data/locations/region_anchors.yml). Their coordinates come from the Census
 place points in [municipalities.yml](../data/locations/municipalities.yml). Library show records
 determine the pins and highlighted districts.
 [Census place coordinates](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html)
 
-For the northern suburbs, use Wheeling, Palatine, and Arlington Heights as Northwest examples.
-Deerfield, Northbrook, Vernon Hills, and Libertyville are North examples. Use the town groups
-to guide the approximate shading around the Des Plaines River and Milwaukee Avenue.
-[North and Northwest reference map](https://www.spudart.org/blog/images/2005/chicago_suburb_map.jpg)
+The [North and Northwest divider](../data/locations/northern_suburbs_divide.json) connects
+US 45 at the Wisconsin line, Milwaukee Avenue at Lake Cook Road, and the central O'Hare
+terminal latitude on I-294. West of the line is Northwest and east is North across Lake County
+and the North and Northwest areas of Cook County above the I-294 endpoint. Des Plaines,
+Wheeling, Vernon Hills, Mundelein, Round Lake, Grayslake, and Gages Lake are Northwest
+examples. Deerfield, Gurnee, and Lake Bluff are North examples. I-94 in Lake County falls on
+the North side.
+[Lake County street centerlines](https://hub.arcgis.com/datasets/lakecountyil%3A%3Astreet-centerlines)
+&middot; [Illinois Tollway system map](https://agency.illinoistollway.com/travel-information/maps)
+&middot; [Des Plaines downtown strategy](https://www.desplainesil.gov/files/assets/city/v/1/ced/re-ddp/reddp-final-2025-_-optimized.pdf#page=5)
+
+## North and Northwest municipalities
+
+Use **Northwest Suburbs** for Niles venue records, following the village's own description.
+The broad background shades Niles's Census town point North. Venue labels and highlighted
+host districts use the catalog region. When a municipality describes itself as North Shore,
+use **North Suburbs** for its venues in this two-region area.
+
+This inventory covers the municipalities on the Libertyville-to-Park Ridge reference map,
+including Arlington Heights and Elk Grove Village at the cropped edges. Long Grove is
+included as a nearby west-edge reference. Techny is covered under Northbrook.
+[Northbrook comprehensive plan](https://www.northbrook.il.us/DocumentCenter/View/1390/Element-9B---Future-Land-Use-Classifications-PDF#page=21)
+
+The wording column distinguishes municipal descriptions from tourism or council affiliations
+and other local usage. The fill column records the result at each Census representative
+point using the US 45, Lake Cook Road, and I-294 divider. Update the fill column when the
+divider changes.
+
+| Municipality | Published regional wording | Map fill at town point | Source |
+| --- | --- | --- | --- |
+| Arlington Heights | Northwest suburb in a village recruiting notice. | Northwest | [Village recruiting notice](https://static1.squarespace.com/static/5786e26a29687f5ef7b06742/t/6440791f4b99f84c91574b02/1681946911788/Arlington%2BHeights_Intern.pdf#page=1) |
+| Buffalo Grove | Northwest suburbs in the village overview. | Northwest | [Village overview](https://vbg.org/Archive/ViewFile/Item/125#page=26) |
+| Deerfield | Northern suburb. | North | [Village profile](https://www.deerfield.il.us/DocumentCenter/View/3928/FOIA---Brief-Description-of-Village-of-Deerfieldpdf#page=1) |
+| Des Plaines | Northwest suburb. | Northwest | [City downtown strategy, agenda copy](https://play.champds.com/ATT/desplainesil/2025-02/c67d12ae4e522de36d0c06dba5ca355dacdd15e9.pdf#page=10) |
+| Elk Grove Village | Northwest suburb in village and park district materials. | Northwest | [Park district recruiting notice](https://jobs.ilipra.org/jobs/14344-parks-planning-administrative-assistant.pdf#page=1) |
+| Glencoe | North Shore. | North | [Village budget profile](https://cms6.revize.com/revize/glencoe/Documents/%20Government/Transparency%20Portal/Financial%20Documents/Budgets/Calendar%20Year%202022%20Annual%20Budget%20V3.pdf#page=18) |
+| Glenview | North Shore. | North | [Village welcome guide](https://www.glenview.il.us/622/New-to-Town) |
+| Highland Park | North Shore in city and chamber materials. | North | [Chamber community profile](https://www.chamberhp.com/welcome/) |
+| Lake Bluff | North Shore. | North | [Village community profile](https://www.lakebluff.org/businesses/why-lake-bluff) |
+| Lake Forest | North Shore lakefront community. | North | [City Council packet](https://cityoflakeforest.com/Document_center/Agendas%20and%20Minutes/City%20Council/2019/Agendas/CC_2019_12_02.pdf#page=85) |
+| Libertyville | Northern suburb. | Northwest | [Village social profile](https://linktr.ee/libertyville_il) |
+| Lincolnshire | Northern suburb. | North | [Village news release](https://www.lincolnshireil.gov/sitemedia/documents/departments-services/Administration/Press_Releases/2021/2021_07_29_36-Year%20Career%20Comes%20to%20a%20Close%20for%20Lincolnshire%27s%20Treasurer%20Finance%20Director.pdf#page=2) |
+| Long Grove | Northwest suburb in public television coverage. | Northwest | [PBS Wisconsin profile](https://pbswisconsin.org/watch/john-mcgiverns-main-streets/long-grove-illinois-b1zslp/) |
+| Morton Grove | Western part of the North Shore. | North | [Village comprehensive plan](https://www.mortongroveil.org/wp-content/uploads/Pages_from_Village_of_Morton_Grove_Comprehensive_Plan_Update_P1.pdf#page=9) |
+| Mount Prospect | Northwest suburb. | Northwest | [Village history](https://www.mountprospect.org/community/about_mount_prospect/history.php) |
+| Niles | Northwest suburb. | North | [Village annual report](https://vniles.com/DocumentCenter/View/17205/Niles-Annual-Report-2025-for-Web-PDF#page=2) |
+| Northbrook | North Shore. | North | [Village visitor guide](https://www.northbrook.il.us/547/Enjoy-Northbrook) |
+| Northfield | North Shore. | North | [Village community page](https://northfieldil.org/31/Community) |
+| Park Ridge | North suburb in its county plan annex. Northwest Council of Mayors member. | North | [County plan annex](https://www.cookcountyemergencymanagement.org/sites/g/files/ywwepo281/files/document/file/2024-12/Park%20Ridge%20Volume%202%20%20Cook%20County%20MJ-HMP%20Annex.pdf#page=1), [Mayors council](https://www.nwmc-cog.org/transportation/northwest-council-of-mayors/) |
+| Prospect Heights | Northwest suburbs. | Northwest | [City request for proposals](https://www.prospect-heights.il.us/DocumentCenter/View/225#page=4) |
+| Riverwoods | The village emphasizes its woodland setting. A mirrored village profile uses North Shore area. | North | [Village community page](https://www.riverwoods.gov/1313/Residents-Community), [Mirrored village profile](https://www.govserv.org/US/Riverwoods/1199236553439212/Village-of-Riverwoods) |
+| Skokie | North Shore and north suburban in the village's strategy. | North | [Village economic strategy](https://www.skokie.org/DocumentCenter/View/12321/Skokie-Economic-Vitality-Strategy-2025pdf#page=5) |
+| Vernon Hills | Northern suburb in local business usage. | Northwest | [Mellody Farm visitor guide](https://www.mellodyfarm.com/visit/) |
+| Wheeling | Northwest suburb in village economic development material. North Shore tourism bureau member. | Northwest | [Village economic development](https://choosewheeling.com/why-choose-wheeling/location), [Tourism bureau listing](https://www.choosechicago.com/listing/chicagos-north-shore-convention-and-visitors-bureau/) |
+| Wilmette | North Shore. | North | [Village community page](https://www.wilmette.gov/31/Community) |
+| Winnetka | North Shore. | North | [Village overview](https://www.villageofwinnetka.org/307/About-Winnetka) |
+
+The Des Plaines River runs along the west side of Park Ridge, with Niles farther east.
+That explains why a river-based dividing line would also group their town points together.
+[Park Ridge land-use map](https://parkridge.granicus.com/MetaViewer.php?clip_id=1703&meta_id=76526&view_id=1#page=8)
+
+## Regional geometry and coverage
 
 Use I-355 as a guide when assigning western venues in Cook and DuPage counties to a region.
 Near West covers locations east of the tollway, including Oak Park, Villa Park, and Lombard.

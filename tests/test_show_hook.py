@@ -4,7 +4,7 @@ import re
 from types import SimpleNamespace
 
 import pytest
-from shapely import Point
+from shapely import LineString, Point, union_all
 
 from site_hooks import library_map, show_record, shows, upcoming_cards
 
@@ -159,15 +159,49 @@ def test_library_map_only_draws_route_53_between_i90_and_lake_cook_road() -> Non
 	assert all(line[-1][1] <= latitude <= line[0][1] for _, latitude in line)
 
 
-def test_library_map_uses_geographic_anchors_for_northern_suburban_regions() -> None:
-	"""Keep northern map colors based on geography instead of show-count density."""
+def test_library_map_splits_northern_suburbs_by_the_regional_divide() -> None:
+	"""Keep northern suburban shading on the intended side of the divide."""
+	counties = library_map._load_counties()
 	municipalities = library_map._load_municipalities()
-	projection = library_map._projection(library_map._library_map_bounds(library_map._load_counties()))
-	anchors = library_map._suburban_anchors(municipalities, projection)
+	projection = library_map._projection(library_map._library_map_bounds(counties))
+	regions = library_map._regional_backgrounds(counties, municipalities, projection)
 
-	for town, region in (("Deerfield", "North Suburbs"), ("Wheeling", "Northwest Suburbs")):
+	for town, region in (
+		("Des Plaines", "Northwest Suburbs"),
+		("Wheeling", "Northwest Suburbs"),
+		("Vernon Hills", "Northwest Suburbs"),
+		("Mundelein", "Northwest Suburbs"),
+		("Round Lake", "Northwest Suburbs"),
+		("Grayslake", "Northwest Suburbs"),
+		("Gages Lake", "Northwest Suburbs"),
+		("Deerfield", "North Suburbs"),
+		("Gurnee", "North Suburbs"),
+		("Lake Bluff", "North Suburbs"),
+	):
 		latitude, longitude = municipalities[town]
-		assert (region, library_map._point(longitude, latitude, projection)) in anchors
+		point = Point(library_map._point(longitude, latitude, projection))
+		assert regions[region].covers(point)
+
+	# Northwest reaches the Wisconsin edge west of US 45.
+	border_point = Point(library_map._point(-88.05, 42.49, projection))
+	assert regions["Northwest Suburbs"].covers(border_point)
+
+	# The divider continues into Cook County above its I-294 endpoint.
+	west_of_divide = Point(library_map._point(-87.880, 41.985, projection))
+	east_of_divide = Point(library_map._point(-87.860, 41.985, projection))
+	assert regions["Northwest Suburbs"].covers(west_of_divide)
+	assert regions["North Suburbs"].covers(east_of_divide)
+
+	lake_county = union_all([
+		library_map._projected_polygon(ring, projection)
+		for county in counties if county["name"] == "Lake" for ring in county["polygons"]
+	])
+	i94 = union_all([
+		LineString([library_map._point(longitude, latitude, projection) for longitude, latitude in line])
+		for line in library_map._load_context()["roads"]["I-94"]
+	])
+	lake_i94 = i94.intersection(lake_county)
+	assert lake_i94.difference(regions["North Suburbs"]).length < 1e-9
 
 
 def test_past_show_spotlight_rotates_one_gallery_show_each_monday(monkeypatch: object) -> None:

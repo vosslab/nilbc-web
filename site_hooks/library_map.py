@@ -15,13 +15,14 @@ from mkdocs.structure.files import File, Files
 from mkdocs.structure.pages import Page
 from shapely import get_parts, union_all
 from shapely.geometry import Polygon
+from shapely.geometry.base import BaseGeometry
 
 if __package__ == "site_hooks":
-	from site_hooks.coverage_regions import SUBURBAN_REGIONS, coverage_background
+	from site_hooks.coverage_regions import coverage_background, load_northern_divide, load_suburban_anchors
 	from site_hooks.shows import Show, _today, catalog, show_calendar_html, venue_locations
 else:
 	# MkDocs adds the hook directory to the import path while loading it.
-	from coverage_regions import SUBURBAN_REGIONS, coverage_background
+	from coverage_regions import coverage_background, load_northern_divide, load_suburban_anchors
 	from shows import Show, _today, catalog, show_calendar_html, venue_locations
 
 from site_hooks.calendar_exports import CalendarExport, register_calendar_exports
@@ -36,7 +37,6 @@ ROOT = Path(__file__).resolve().parent.parent
 LOCATION_DIRECTORY = ROOT / "data" / "locations"
 COUNTIES_PATH = LOCATION_DIRECTORY / "chicagoland_counties.json"
 MUNICIPALITIES_PATH = LOCATION_DIRECTORY / "municipalities.yml"
-REGION_ANCHORS_PATH = LOCATION_DIRECTORY / "region_anchors.yml"
 LIBRARY_DISTRICTS_PATH = LOCATION_DIRECTORY / "library_service_areas.json"
 CONTEXT_PATH = LOCATION_DIRECTORY / "chicagoland_context.json"
 MIDWEST_STATES_PATH = LOCATION_DIRECTORY / "midwest_states.json"
@@ -611,40 +611,27 @@ def _region_legend(host_regions: set[str], background_regions: set[str]) -> str:
 	return legend
 
 
-def _suburban_anchors(
-	municipalities: dict[str, tuple[float, float]], projection: dict[str, float],
-) -> list[tuple[str, tuple[float, float]]]:
-	"""Project the reference towns that define the shared suburban basemap."""
-	with REGION_ANCHORS_PATH.open() as handle:
-		regions = yaml.safe_load(handle)
-	if not isinstance(regions, dict) or regions.keys() != SUBURBAN_REGIONS:
-		raise ValueError("region_anchors.yml needs a town list for each suburban region")
-	anchors = []
-	used_towns = set()
-	for region, towns in regions.items():
-		if not isinstance(towns, list) or not towns:
-			raise ValueError(f"{region}: add at least one reference town")
-		for town in towns:
-			if not isinstance(town, str) or town not in municipalities:
-				raise ValueError(f"{region}: unknown reference town {town!r}")
-			if town in used_towns:
-				raise ValueError(f"{region}: duplicate reference town {town!r}")
-			used_towns.add(town)
-			latitude, longitude = municipalities[town]
-			anchors.append((region, _point(longitude, latitude, projection)))
-	return anchors
+def _regional_backgrounds(
+	counties: list[dict], municipalities: dict[str, tuple[float, float]], projection: dict[str, float],
+) -> dict[str, BaseGeometry]:
+	"""Build the colors shared by the library and compact maps."""
+	county_shapes = {
+		county["name"]: union_all([_projected_polygon(ring, projection) for ring in county["polygons"]])
+		for county in counties
+	}
+	anchors = [
+		(region, _point(longitude, latitude, projection))
+		for region, (latitude, longitude) in load_suburban_anchors(municipalities)
+	]
+	divide = [_point(longitude, latitude, projection) for longitude, latitude in load_northern_divide()]
+	return coverage_background(county_shapes, anchors, divide)
 
 
 def _regional_background_svg(
 	counties: list[dict], context: dict, municipalities: dict[str, tuple[float, float]], projection: dict[str, float],
 ) -> tuple[str, set[str]]:
 	"""Draw the regional tints shared by the library map and venue maps."""
-	county_shapes = {
-		county["name"]: union_all([_projected_polygon(ring, projection) for ring in county["polygons"]])
-		for county in counties
-	}
-	anchors = _suburban_anchors(municipalities, projection)
-	background = coverage_background(county_shapes, anchors)
+	background = _regional_backgrounds(counties, municipalities, projection)
 	if chicago := context["places"].get("Chicago"):
 		background["Chicago"] = union_all([_projected_polygon(ring, projection) for ring in chicago])
 	paths = []
