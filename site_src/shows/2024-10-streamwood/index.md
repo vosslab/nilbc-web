@@ -18,7 +18,7 @@ Streamwood
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp" alt="A green LEGO monster between brown and yellow high-rises, with miniature street figures, vehicles, and a black-and-red steam locomotive in front." width="1230" height="1030" fetchpriority="high"></a>
-<figcaption>Monster and city detail.</figcaption>
+<figcaption>Monster and city detail. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -99,7 +99,16 @@ Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-10-streamwood/photos/monster_and_corn_minifigure.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/monster_and_corn_minifigure.webp" alt="A corn-costumed minifigure hangs upside down between sections of a large green LEGO monster." width="1021" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-10-streamwood/photos/monster_and_corn_minifigure_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/monster_and_corn_minifigure_2024.webp" alt="A corn-costumed minifigure hangs upside down between sections of a large green LEGO monster." width="1021" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/ferris_wheel_by_club_banner_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/ferris_wheel_by_club_banner_2024.webp" alt="A white LEGO Ferris wheel stands beside brick skyscrapers and the NILTC banner." width="1600" height="1600" loading="lazy"></a>
+<figcaption>The Ferris wheel and the club&#x27;s skyline. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/spider_man_on_city_facade_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/spider_man_on_city_facade_2024.webp" alt="A Spider-Man minifigure swings on a white web in front of a tan brick facade with a green roof." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Spider-Man swings past the rooftops. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 
@@ -111,8 +120,6 @@ Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

@@ -29,3 +29,4 @@ breadcrumb_parent: shows/index.md
 - [Watch on YouTube](https://www.youtube.com/watch?v=LQ6Njg6NeAY)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Daily Herald covered visitors at Cantigny's holiday train show](https://www.dailyherald.com/2013/12/15/lego-fans-flock-to-cantigny-for-holiday-train-show/)
+- [2013 Cantigny show photos by Railroad Kids](https://railroadkids.blogspot.com/2013/12/wheaton-lego-train-club-christmas-show.html)

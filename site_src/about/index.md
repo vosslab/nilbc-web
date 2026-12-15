@@ -8,7 +8,7 @@ description: Northern Illinois Brick Club is the new name of Northern Illinois L
 Northern Illinois Brick Club is an independent, self-supporting group of adult brick builders.
 We give members a place to explore the LEGO hobby together and share what they make at public shows.
 
-![Club members behind a brick train display and the original club banner.](../assets/images/club/cantigny_group_2016.webp){ .editorial-photo width="1280" height="658" loading="lazy" }
+![Club members behind a brick train display and the original club banner.](../assets/images/shows/2016-12-cantigny/photos/cantigny_group_2016.webp){ .editorial-photo width="1600" height="1050" loading="lazy" }
 *[Cantigny, December 2016](../shows/2016-12-cantigny/index.md).*
 
 ## One club, a new name
@@ -28,6 +28,9 @@ Under our original name, we were a Recognized LEGO User Group in the former LEGO
 
 **January 9, 2023 club post** · Set draft of LEGO Classic sets 11011 and 11022.
 [Club post](https://www.facebook.com/NILTC/posts/6048552608542862).
+
+![Club members gather around tables lined with trays of sorted LEGO pieces.](../assets/images/club/club_members_sorting_bricks_at_a_set_draft_2023.webp){ .editorial-photo width="924" height="777" loading="lazy" }
+*Sorting pieces at the club set draft, January 2023. Source: NILTC Facebook post.*
 
 ![Club members gather around a brick-built train poster at a meeting.](../assets/images/club/niltc_meeting_2004.webp){ .editorial-photo width="755" height="566" loading="lazy" }
 *[NILTC meeting, January 10, 2004](https://www.brickshelf.com/cgi-bin/gallery.php?f=68841). Source: Brickshelf uploader niltc.*
@@ -66,14 +69,74 @@ Find libraries on the [show map](../shows/library-map.md) or look up their show 
 
 ### Photos from the club archive
 
+![Club members gather around the railway as one lifts a gray freight car.](../assets/images/shows/2003-08-day_out_with_thomas/photos/club_members_working_on_the_railway_2003.webp){ .editorial-photo width="640" height="480" loading="lazy" }
+*[Day Out with Thomas, August 2003](../shows/2003-08-day_out_with_thomas/index.md). Source: Brickshelf (Kenn).*
+
+![Club members assemble wooden display tables beneath the Cantigny sign.](../assets/images/shows/2003-12-midwest_lego_train/photos/club_members_assembling_show_tables_2003.webp){ .editorial-photo width="640" height="480" loading="lazy" }
+*Setting up the [first Midwest LEGO Train Show](../shows/2003-12-midwest_lego_train/index.md) at Cantigny, December 5, 2003. Source: Brickshelf (Kenn).*
+
+![A club member sets up a railway display with brick-built skyscrapers and a blue locomotive.](../assets/images/shows/2005-12-cantigny/photos/setting_up_city_layout_2005.webp){ .editorial-photo width="720" height="540" loading="lazy" }
+*[Cantigny, December 2005](../shows/2005-12-cantigny/index.md). Source: Brickshelf (Matt DeLanoy).*
+
+![Two club members lean over a worktable beside the model railway.](../assets/images/shows/2006-12-cantigny/photos/club_members_building_at_the_show_2006.webp){ .editorial-photo width="734" height="558" loading="lazy" }
+*[Cantigny, December 2006](../shows/2006-12-cantigny/index.md). Source: Brickshelf (Kenn).*
+
+![Club members stand before the Northern Illinois LEGO Train Club banner between brick-built city displays.](../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp){ .editorial-photo width="864" height="648" loading="lazy" }
+*[Brickworld, June 2007](../shows/2007-06-brickworld/index.md). Source: Brickshelf (Matt DeLanoy).*
+
+![Club members pose before a Brickworld display and the Northern Illinois LEGO Train Club banner.](../assets/images/club/brickworld_group_2009.webp){ .editorial-photo width="1600" height="1067" loading="lazy" }
+*[Brickworld, June 2009](../shows/2009-06-brickworld/index.md). Source: Brickshelf (Kevin K.).*
+
+![One club member steadies the top of a tall model tower while another holds a brick-built section.](../assets/images/shows/2009-11-addison/photos/assembling_the_skyscraper_2009.webp){ .editorial-photo width="1339" height="1600" loading="lazy" }
+*[Addison Public Library, November 2009](../shows/2009-11-addison/index.md). Source: Brickshelf (Kevin K.).*
+
 ![Club members pose in front of a decorated Christmas tree.](../assets/images/club/cantigny_group_2010.webp){ .editorial-photo width="400" height="369" loading="lazy" }
 *[Cantigny, December 2010](../shows/2010-12-cantigny/index.md).*
 
-![Club members pose with an award.](../assets/images/club/nebraska_brick_days_award.webp){ .editorial-photo width="550" height="338" loading="lazy" }
-*Brick Days in Nebraska.*
+![Two members in club shirts sit beside a brick-built sailing ship with tall masts and rigging.](../assets/images/shows/2011-12-cantigny/photos/club_members_beside_the_sailing_ship_2011.webp){ .editorial-photo width="1330" height="755" loading="lazy" }
+*At the sailing ship display at [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Source: Brickshelf (Kevin K.).*
 
-![Club builders pose with three brick-built guitars.](../assets/images/club/brick_guitar_exhibit.webp){ .editorial-photo width="958" height="701" loading="lazy" }
-*Brick guitars on display, including [Chris Rozek's white Flying V](../builds/builder-profiles/index.md#chris-rozek).*
+![Two members in club shirts check a brick-built model at a green-covered table.](../assets/images/club/club_members_checking_a_model_2017.webp){ .editorial-photo width="465" height="365" loading="lazy" }
+*[LEGO Christmas Show, Warrenville, December 2017](../shows/2017-12-warrenville_lego_christmas/index.md). Source: NILTC Facebook post.*
+
+![Northern Illinois LEGO Train Club members pose beside their display at Nebraska Brick Days in 2018.](../assets/images/shows/2018-03-brick_days/photos/nebraska_brick_days_group_2018.webp){ .editorial-photo width="1080" height="1080" loading="lazy" }
+*[Nebraska Brick Days, March 2018](../shows/2018-03-brick_days/index.md). Source: NILTC Facebook post.*
+
+![Six club members pose beside a brick-built award at Nebraska Brick Days.](../assets/images/club/nebraska_brick_days_award_group_2019.webp){ .editorial-photo width="1024" height="683" loading="lazy" }
+*[Nebraska Brick Days, March 2019](../shows/2019-03-brick_days/index.md). Source: NILTC Facebook post.*
+
+![Four people play cornhole with club-branded boards and a blue beanbag in midair.](../assets/images/club/cornhole_at_the_club_picnic_2019.webp){ .editorial-photo width="1350" height="860" loading="lazy" }
+*Annual club picnic, July 2019. Source: NILTC Facebook post.*
+
+![A group poses behind three brick-built guitars and beneath the Northern Illinois LEGO Train Club banner.](../assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp){ .editorial-photo width="958" height="701" loading="lazy" }
+*[Schaumburg Township District Library, September 2019](../shows/2019-09-schaumburg/index.md), with [Chris Rozek's white Flying V](../builds/builder-profiles/index.md#chris-rozek). Source: NILTC website.*
+
+![Club members stand behind a Brick Days award, with the club banner and display behind them.](../assets/images/club/brick_days_group_2022.webp){ .editorial-photo width="1600" height="1228" loading="lazy" }
+*[Brick Days Omaha, April 2022](../shows/2022-04-brick_days/index.md). Source: NILTC Facebook post.*
+
+![Club members pose outside the Cary library beneath the Thomas C. Decker Library sign.](../assets/images/club/cary_library_club_group_2022.webp){ .editorial-photo width="1284" height="947" loading="lazy" }
+*[Cary Area Public Library, September 2022](../shows/2022-09-cary/index.md). Source: NILTC Facebook post.*
+
+![Two club members set up a brick-built beachfront with a pink tower, a blue pool, and palm trees.](../assets/images/shows/2023-12-brickworld_holiday_joy/photos/club_members_setting_up_the_beachfront_2023.webp){ .editorial-photo width="1440" height="823" loading="lazy" }
+*Setting up the beachfront display at [Brickworld Holiday Joy, December 2023](../shows/2023-12-brickworld_holiday_joy/index.md). Source: NILTC Instagram post.*
+
+![Club members and fellow exhibitors pose beside a brick-built trophy in front of the Nebraska Brick Days backdrop.](../assets/images/shows/2024-03-brick_days/photos/nebraska_brick_days_group_portrait_2024.webp){ .editorial-photo width="1600" height="650" loading="lazy" }
+*[Nebraska Brick Days, March 2024](../shows/2024-03-brick_days/index.md). Source: NILTC Discord post.*
+
+![Two club members in white jackets high-five in front of the Northern Illinois LEGO Train Club banner.](../assets/images/shows/2024-05-palatine/photos/palatine_club_members_high_five_2024.webp){ .editorial-photo width="1600" height="980" loading="lazy" }
+*[Palatine Public Library, May 2024](../shows/2024-05-palatine/index.md). Source: NILTC Discord post.*
+
+![Three club members pose beneath the Northern Illinois LEGO Train Club banner.](../assets/images/shows/2024-06-brickworld/photos/club_members_at_the_display_2024.webp){ .editorial-photo width="730" height="470" loading="lazy" }
+*[Brickworld, June 2024](../shows/2024-06-brickworld/index.md). Source: NILTC Facebook post.*
+
+![Club members pose around an award in front of the Nebraska Brick Days backdrop.](../assets/images/shows/2025-04-brick_days/photos/nebraska_brick_days_club_group_2025.webp){ .editorial-photo width="1284" height="918" loading="lazy" }
+*[Nebraska Brick Days, April 2025](../shows/2025-04-brick_days/index.md). Source: NILTC Discord post.*
+
+![Club members pose behind a display of LEGO creations in Aurora.](../assets/images/club/aurora_group_2026.webp){ .editorial-photo width="1600" height="747" loading="lazy" }
+*[Aurora Public Library, March 2026](../shows/2026-03-aurora/index.md). Source: NILTC Discord post.*
+
+![Eight people pose around a brick-built award in front of the Nebraska Brick Days backdrop.](../assets/images/shows/2026-04-brick_days/photos/nebraska_brick_days_club_with_award_2026.webp){ .editorial-photo width="1127" height="843" loading="lazy" }
+*[Nebraska Brick Days, April 2026](../shows/2026-04-brick_days/index.md). Source: NILTC Discord post.*
 
 ## Media inquiries
 

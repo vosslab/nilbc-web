@@ -14,6 +14,15 @@ Crystal Lake
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2014-10-crystal_lake/photos/red_jet_display_2014.webp"><img src="../../assets/images/shows/2014-10-crystal_lake/photos/red_jet_display_2014.webp" alt="A brick-built red jet with a long black-and-silver engine sits above a LEGO layout." width="1088" height="444" fetchpriority="high"></a>
+<figcaption>Red jet at the Crystal Lake Public Library show.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -66,6 +75,20 @@ Crystal Lake
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+Northern Illinois LEGO Train Club archive.
+
+<!-- END GENERATED: show-photo-credit -->
 
 ## External links
 

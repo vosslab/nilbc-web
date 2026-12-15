@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/elevated_city_loop.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/elevated_city_loop.webp" alt="An elevated railway loops around tall city buildings above ground-level tracks." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/elevated_city_loop_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/elevated_city_loop_2010.webp" alt="An elevated railway loops around tall city buildings above ground-level tracks." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -31,38 +31,41 @@ breadcrumb_parent: shows/index.md
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/roadside_billboard.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/roadside_billboard.webp" alt="A brick-built billboard and pink flowers stand above the road beside a railway." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/roadside_billboard_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/roadside_billboard_2010.webp" alt="A brick-built billboard and pink flowers stand above the road beside a railway." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4663913.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4663913.webp" alt="A view over the city layout and its parallel railway lines." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/city_and_parallel_railway_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/city_and_parallel_railway_2010.webp" alt="A view over the city layout and its parallel railway lines." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4663929.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4663929.webp" alt="Two purple-lit windows on a building next to the tracks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/white_castle_restaurant_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/white_castle_restaurant_2010.webp" alt="A white brick-built White Castle restaurant with blue awnings and tiny rats gathered around a figure on the roof." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The Pied Piper visits White Castle.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664023.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664023.webp" alt="A black vintage car at a model street crossing." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/vintage_car_at_crossing_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/vintage_car_at_crossing_2010.webp" alt="A black vintage car at a model street crossing." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664043.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664043.webp" alt="A dark tower with a green-faced clock above the city scene." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/green_clock_tower_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/green_clock_tower_2010.webp" alt="A dark tower with a green-faced clock above the city scene." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664149.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664149.webp" alt="A tall black brick-built skyscraper next to the railway." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/art_deco_tower_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/art_deco_tower_2010.webp" alt="A tall yellow Art Deco tower rises above a white building and minifigures gathered along its stepped facade." width="1067" height="1600" loading="lazy"></a>
+<figcaption>An Art Deco tower on the city layout.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664162.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664162.webp" alt="An open train carrying rows of minifigures." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/canal_cargo_ship_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/canal_cargo_ship_2010.webp" alt="A brown brick-built cargo ship with lime stripes and black cranes sits in a blue canal." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A cargo ship in the canal.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664280.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664280.webp" alt="Boats in a long blue canal beside elevated tracks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/canal_boats_and_elevated_track_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/canal_boats_and_elevated_track_2010.webp" alt="Boats in a long blue canal beside elevated tracks." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664300.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/brickshelf_445518_4664300.webp" alt="An overhead view of model traffic at a city intersection." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/city_intersection_overview_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/city_intersection_overview_2010.webp" alt="An overhead view of model traffic at a city intersection." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/greenhouse_and_sunflowers.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/greenhouse_and_sunflowers.webp" alt="A black-framed greenhouse and sunflower garden sit beside a small brick-built shed." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/greenhouse_and_sunflowers_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/greenhouse_and_sunflowers_2010.webp" alt="A black-framed greenhouse and sunflower garden sit beside a small brick-built shed." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A greenhouse and flower beds.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-09-arlington_heights/photos/wide_view_of_club_layout.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/wide_view_of_club_layout.webp" alt="A rectangular black-skirted display of model buildings and trains fills the viewing room." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-09-arlington_heights/photos/wide_view_of_club_layout_2010.webp"><img src="../../assets/images/shows/2010-09-arlington_heights/photos/wide_view_of_club_layout_2010.webp" alt="A rectangular black-skirted display of model buildings and trains fills the viewing room." width="1600" height="1067" loading="lazy"></a>
 <figcaption>The full display in the viewing room.</figcaption>
 </figure>
 </div>

@@ -19,7 +19,7 @@ Council Bluffs, IA
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape.webp" alt="Parallel tracks run past a green field and toward a dark model tower in a hall." width="800" height="600" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape_2018.webp" alt="Parallel tracks run past a green field and toward a dark model tower in a hall." width="800" height="600" fetchpriority="high"></a>
 <figcaption>Tracks through the exhibit.</figcaption>
 </figure>
 
@@ -85,36 +85,44 @@ Council Bluffs, IA
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/dragons_beside_the_railway.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/dragons_beside_the_railway.webp" alt="Red and gray brick-built dragons stand in a green trackside landscape." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/dragons_beside_the_railway_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/dragons_beside_the_railway_2018.webp" alt="Red and gray brick-built dragons stand in a green trackside landscape." width="640" height="480" loading="lazy"></a>
 <figcaption>Dragons beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/yard_view_from_the_curve.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/yard_view_from_the_curve.webp" alt="Long rows of freight and passenger cars line a sweeping curve in the rail yard." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/yard_view_from_the_curve_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/yard_view_from_the_curve_2018.webp" alt="Long rows of freight and passenger cars line a sweeping curve in the rail yard." width="640" height="480" loading="lazy"></a>
 <figcaption>Railway yard from the curve.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/large_gray_tank.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/large_gray_tank.webp" alt="A large gray tank model stands next to parallel railway tracks and smaller military models." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/large_gray_tank_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/large_gray_tank_2018.webp" alt="A large gray tank model stands next to parallel railway tracks and smaller military models." width="800" height="600" loading="lazy"></a>
 <figcaption>Gray tank model.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/black_locomotive_on_the_yard_track.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/black_locomotive_on_the_yard_track.webp" alt="A black locomotive and red rail cars sit beside a white freight car on parallel tracks." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/black_locomotive_on_the_yard_track_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/black_locomotive_on_the_yard_track_2018.webp" alt="A black locomotive and red rail cars sit beside a white freight car on parallel tracks." width="800" height="600" loading="lazy"></a>
 <figcaption>Black locomotive on the yard track.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/silver_passenger_cars.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/silver_passenger_cars.webp" alt="A silver passenger train rests beside a black and red locomotive and several freight cars." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/silver_passenger_cars_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/silver_passenger_cars_2018.webp" alt="A silver passenger train rests beside a black and red locomotive and several freight cars." width="640" height="480" loading="lazy"></a>
 <figcaption>Silver passenger cars.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/town_square_and_crossing.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/town_square_and_crossing.webp" alt="Vehicles approach a road crossing next to a crowded town square." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/metra_bilevel_cars_and_freight_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/metra_bilevel_cars_and_freight_2018.webp" alt="Silver Metra bilevel cars sit on parallel tracks beside containers and a passing green-and-yellow freight train." width="800" height="600" loading="lazy"></a>
+<figcaption>Freight rolls past the Metra cars.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/town_square_and_crossing_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/town_square_and_crossing_2018.webp" alt="Vehicles approach a road crossing next to a crowded town square." width="800" height="600" loading="lazy"></a>
 <figcaption>Town square and rail crossing.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/train_passing_the_city_block.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/train_passing_the_city_block.webp" alt="An orange and brown train passes a row of brick-built shops." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/train_passing_the_city_block_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/train_passing_the_city_block_2018.webp" alt="An orange and brown train passes a row of brick-built shops." width="800" height="600" loading="lazy"></a>
 <figcaption>Train passing the city block.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/dark_tower_and_streets.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/dark_tower_and_streets.webp" alt="A dark tower overlooks shops, streets, and parallel railway tracks." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/dark_tower_and_streets_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/dark_tower_and_streets_2018.webp" alt="A dark tower overlooks shops, streets, and parallel railway tracks." width="800" height="600" loading="lazy"></a>
 <figcaption>Dark tower beside the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2018-03-brick_days/photos/nebraska_brick_days_group_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/nebraska_brick_days_group_2018.webp" alt="Nine club members pose in front of their display and Northern Illinois LEGO Train Club banner." width="1080" height="1080" loading="lazy"></a>
+<figcaption>Club members at Nebraska Brick Days.</figcaption>
 </figure>
 </div>
 
@@ -123,6 +131,8 @@ Council Bluffs, IA
 ## External links
 
 - [Brick Days newsletter](https://www.lolugclub.org/wp-content/uploads/2018/01/Nebraska-Brick-Days-Newsletter.pdf)
+- [Adam Stasiek’s photo of the club’s Union Pacific SD70](https://www.flickr.com/photos/stash2sixx/26890853918/)
+- [Adam Stasiek’s convention photos from multiple exhibitors](https://www.flickr.com/photos/stash2sixx/albums/72157664595927747/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

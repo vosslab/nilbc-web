@@ -83,15 +83,15 @@ Derek, DT, Eric, Jason, Joellen, Kerry, Mark, Matt, Neil, Roger (White Castle), 
 <figcaption>Santa takes the high road. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-12-arlington_heights/photos/holiday_reindeer.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/holiday_reindeer.webp" alt="A brown brick-built reindeer stands beside a green figure in a red Santa outfit." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/holiday_reindeer_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/holiday_reindeer_2025.webp" alt="A brown brick-built reindeer stands beside a green figure in a red Santa outfit." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Holiday characters. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool.webp" alt="A blue brick-built pond is bordered by woods and a sandy shore." width="810" height="1013" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp" alt="A blue brick-built pond is bordered by woods and a sandy shore." width="810" height="1013" loading="lazy"></a>
 <figcaption>Woodland pool. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform.webp" alt="A green Yoshi figure stands on a red round platform with gold stars." width="1080" height="1350" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform_2025.webp" alt="A green Yoshi figure stands on a red round platform with gold stars." width="1080" height="1350" loading="lazy"></a>
 <figcaption>Yoshi on a star platform. Credit: NILTC Facebook post.</figcaption>
 </figure>
 </div>

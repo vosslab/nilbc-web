@@ -8,40 +8,72 @@ from urllib.parse import urlparse
 from site_hooks.shows import Show, show_media
 
 
+OPAQUE_WEBP_STEM = re.compile(
+	r"(?:^|[_-])(?:img|dsc[fn]?|dcp|pict|pxl|mvimg|received|snap|untitled)[_-]?\d+(?=[_-]|$)"
+	r"|^(?:(?:brickshelf|bricklink|facebook|fb|discord|flickr|instagram|image|photo|picture|screenshot|step)[_-]?)?"
+	r"\d+(?:[_-]\d+)*$"
+	r"|(?:^|[_-])[0-9a-f]{12,}(?=[_-]|$)",
+	re.IGNORECASE,
+)
+
+
+def has_opaque_webp_name(path: pathlib.PurePath) -> bool:
+	"""Recognize camera numbers, source IDs, and hashes in a public WebP filename."""
+	return path.suffix.casefold() == ".webp" and OPAQUE_WEBP_STEM.search(path.stem) is not None
+
+
+def _check_capture_year(path: pathlib.PurePath, image: dict, event_year: int | None) -> None:
+	"""Check the filename against the source year or the gallery's single event year."""
+	year = image.get("capture_year", event_year)
+	if "capture_year" in image and (type(year) is not int or not 1000 <= year <= 9999):
+		raise ValueError(f"Use a four-digit integer capture year for {path}")
+	if year is not None and not path.stem.endswith(f"_{year}"):
+		raise ValueError(f"Add the capture year {year} to the filename for {path}")
+
+
 def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 	"""Read the photo catalog and validate its public assets before generation."""
 	media = show_media(root)
 	image_root = root / "site_src" / "assets" / "images"
-	valid_ids = {show.id for show in shows}
+	shows_by_id = {show.id: show for show in shows}
 	venue_ids = {show.venue_id for show in shows}
 	if image_root.exists():
 		for asset in image_root.rglob("*"):
 			if not asset.is_file():
 				continue
+			if has_opaque_webp_name(asset):
+				raise ValueError(f"Use a subject-based WebP name for assets/images/{asset.relative_to(image_root)}")
 			relative = asset.relative_to(image_root).parts
 			valid_shared_image = len(relative) == 2 and relative[0] in {"brand", "builders", "club", "standards"}
 			valid_layout = (
 				len(relative) == 3
 				and relative[0] == "shows"
-				and relative[1] in valid_ids
+				and relative[1] in shows_by_id
 				and relative[2] == "layout.svg"
 			)
-			valid_photo = len(relative) == 4 and relative[0] == "shows" and relative[1] in valid_ids and relative[2] == "photos"
+			valid_photo = (
+				len(relative) == 4 and relative[0] == "shows"
+				and relative[1] in shows_by_id and relative[2] == "photos"
+			)
+			venue_stem = pathlib.PurePath(relative[-1]).stem
+			venue_id, separator, venue_year = venue_stem.rpartition("_")
 			valid_venue_photo = (
 				len(relative) == 2
 				and relative[0] == "venues"
 				and relative[1].endswith(".webp")
-				and relative[1].removesuffix(".webp") in venue_ids
+				and separator == "_"
+				and venue_id in venue_ids
+			and re.fullmatch(r"[1-9][0-9]{3}", venue_year) is not None
 			)
 			valid_matchstick_instruction = (
 				len(relative) == 3
 				and relative[:2] == ("matchstick", "instructions")
-				and re.fullmatch(r"step-[0-9]{2}\.webp", relative[2]) is not None
+				and re.fullmatch(r"step_[0-9]{2}_[a-z][a-z0-9]*(?:_[a-z0-9]+)*\.webp", relative[2]) is not None
 			)
 			if not (valid_shared_image or valid_layout or valid_photo or valid_venue_photo or valid_matchstick_instruction):
 				raise ValueError(f"public image has an invalid location: assets/images/{asset.relative_to(image_root)}")
 	for show_id, entry in media.items():
-		if show_id not in valid_ids:
+		if show_id not in shows_by_id:
 			raise ValueError(f"show media names unknown show `{show_id}`")
 		if not isinstance(entry, dict):
 			raise ValueError(f"show media for {show_id} must be a mapping")
@@ -49,10 +81,11 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 		if source_url and (not isinstance(source_url, str) or urlparse(source_url).scheme not in {"http", "https"}):
 			raise ValueError(f"{show_id}: photo source needs an HTTP(S) URL")
 		expected = f"assets/images/shows/{show_id}/photos"
+		show = shows_by_id[show_id]
+		event_year = show.start.year if show.start.year == show.end.year else None
 		images = entry.get("images", [])
-		if "flyer" in entry:
-			images = [*images, entry["flyer"]]
-		for image in images:
+		flyers = [entry["flyer"]] if "flyer" in entry else []
+		for index, image in enumerate([*images, *flyers, *entry.get("archive_images", [])]):
 			if not isinstance(image, dict):
 				raise ValueError(f"{show_id}: show image needs a mapping")
 			if "full_path" in image:
@@ -64,12 +97,15 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 				raise ValueError(f"{show_id}: missing show image `{path}`")
 			if not isinstance(image.get("alt"), str) or not image["alt"].strip():
 				raise ValueError(f"{show_id}: describe what {image['path']} shows")
+			if not isinstance(image.get("preserve_aspect_ratio", False), bool):
+				raise ValueError(f"{show_id}: preserve_aspect_ratio must be true or false")
 			for dimension in ("width", "height"):
 				value = image.get(dimension)
 				if not isinstance(value, int) or value <= 0:
 					raise ValueError(f"{show_id}: show image needs a positive `{dimension}`")
 				if value > 1600:
 					raise ValueError(f"{show_id}: show image `{dimension}` exceeds the 1600-pixel cap")
+			_check_capture_year(pathlib.PurePosixPath(path), image, event_year if index < len(images) else None)
 	return media
 
 
@@ -151,6 +187,8 @@ def _show_photo(photo: dict, lead: bool, common_credit: str | None, flyer: bool 
 		priority = 'fetchpriority="high"'
 	if flyer:
 		classes += " show-photo--flyer"
+	if photo.get("preserve_aspect_ratio"):
+		classes += " show-photo--preserve-aspect"
 	caption = photo.get("caption", "")
 	if photo.get("credit") and photo["credit"] != common_credit:
 		credit = f"Credit: {photo['credit']}."

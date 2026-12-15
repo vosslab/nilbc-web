@@ -849,12 +849,22 @@ events:
   venue: ahml
   start_date: '2023-09-09'
   end_date: '2023-09-10'
+  pictures:
+  - url: https://www.ahml.info/sites/default/files/2023-10/DONE%20-%20October%202023%20Director%27s%20Report.pdf#page=11
+    title: Show photos in the library's October 2023 report
+    credit: Arlington Heights Memorial Library
+    gallery: true
 - id: 2023-06-brickworld
   name: Brickworld - Chicago
   archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2023-06-17'
   end_date: '2023-06-18'
+  pictures:
+  - url: https://brickworld.com/awards-winners?eventid=23
+    title: Photos of Roger Snow's and Chris Rozek's nominated builds
+    credit: Brickworld
+    gallery: true
 - id: 2023-04-brick_days
   name: Nebraska Brick Days
   archive_name: Brick Days Omaha
@@ -936,6 +946,10 @@ events:
   venue: ahml
   start_date: '2020-02-15'
   end_date: '2020-02-16'
+  pictures:
+  - url: https://www.reddit.com/r/Culvers/comments/f4xa5j/culvers_at_northern_illinois_lego_train_club_at/
+    title: LEGO Culver's at the 2020 show
+    credit: Lost_In_MI
 - id: 2019-12-cantigny
   name: 18th Annual LEGO Christmas Show - Cantigny
   archive_name: Cantigny Christmas Show
@@ -972,6 +986,9 @@ events:
   pictures:
   - url: https://web.archive.org/web/20231204204224/https://www.pirzyk.org/zenphoto/index.php?album=lego/nebraska-brick-days-2019
     title: Archived photo album on Pirzyk.org
+  - url: https://brickmodelrailroader.com/index.php/2019/04/30/nebraska-brick-days-2019-event-report/
+    title: Event report with Jim Pirzyk’s cornfield module
+    credit: Brick Model Railroader
 - id: 2019-02-bloomingdale
   venue: bloomingdale_public_library
   start_date: '2019-02-23'
@@ -1027,6 +1044,16 @@ events:
   venue: mid_america_center
   start_date: '2018-03-10'
   end_date: '2018-03-11'
+  pictures:
+  - url: https://www.flickr.com/photos/stash2sixx/26890853918/
+    title: The club’s Union Pacific SD70 at Brick Days
+    credit: Adam Stasiek
+    gallery: true
+  - url: https://www.flickr.com/photos/stash2sixx/albums/72157664595927747/
+    title: Brick Days convention photos
+    credit: Adam Stasiek
+    gallery: true
+    description: Covers displays from multiple exhibitors.
 - id: 2018-02-choral_fundraiser
   name: Chicago Choral Artists Fundraiser Show - River Forest, IL
   archive_name: Chicago Choral Artists Fundraiser
@@ -1049,12 +1076,28 @@ events:
   venue: elk_grove_village_public_library
   start_date: '2017-10-07'
   end_date: '2017-10-08'
+  notes: '[Library fall newsletter](https://web.archive.org/web/20170909012807id_/http://www.egvpl.org/pdf/newsletter.pdf#page=6)'
 - id: 2017-06-brickworld
   name: Brickworld
   archive_name: Brickworld Chicago
   venue: renaissance_schaumburg_convention_center
   start_date: '2017-06-17'
   end_date: '2017-06-18'
+  pictures:
+  - url: https://brickmodelrailroader.com/index.php/2017/06/27/brickworld-2017-event-report/
+    title: Brickworld 2017 report with the NILTC layout
+    credit: Cale Leiphart
+    gallery: true
+  - url: https://www.flickr.com/photos/steampoweredbricks/34749962623/
+    title: Locomotives in the club’s Brickworld rail yard
+    credit: Cale Leiphart
+    gallery: true
+  - url: https://www.flickr.com/photos/51480565@N03/34627241533/
+    title: LEGO City Airport at Brickworld 2017
+    credit: Chris Rozek
+  - url: https://www.flickr.com/photos/51480565@N03/35228707872/
+    title: Derek Zoolander Center for Kids Who Can't Read Good at Brickworld 2017
+    credit: Chris Rozek
 - id: 2017-04-lake_zurich
   venue: ela_area_public_library
   start_date: '2017-04-22'
@@ -1066,6 +1109,11 @@ events:
   pictures:
   - url: https://web.archive.org/web/20230324180853/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-geneva-library-2017
     title: Archived photo album on Pirzyk.org
+  - url: https://www.eurobricks.com/forum/forums/topic/148336-new-moc-union-pacific-4017-big-boy/
+    title: Photos of Union Pacific Big Boy 4017 at its first show
+    credit: American Brick Locomotive Works
+    description: The builder photographed the locomotive on the Geneva club layout.
+    gallery: true
 - id: 2017-02-arlington_heights
   venue: ahml
   start_date: '2017-02-11'
@@ -1073,6 +1121,10 @@ events:
   pictures:
   - url: https://web.archive.org/web/20240304191414/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-arlington-heights-library-2017
     title: Archived photo album on Pirzyk.org
+  - url: https://www.ahml.info/sites/default/files/2018-08/February%202017%20Board%20Packet.pdf#page=139
+    title: Show photos in the library's February 2017 report
+    credit: Arlington Heights Memorial Library
+    gallery: true
 - id: 2017-02-abbey_resort
   venue: abbey_resort
   start_date: '2017-02-04'
@@ -1101,7 +1153,13 @@ events:
   end_date: '2016-06-19'
   pictures:
   - url: https://web.archive.org/web/20230324180423/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2016
-    title: Archived photo album on Pirzyk.org
+    title: Brickworld convention photos on Pirzyk.org
+  - url: https://www.terryerickson.com/lego/bw_2016_nitc12.jpg
+    title: Kevin Koehler's KLX Towers at the NILTC exhibit
+    credit: Terry Erickson
+  - url: https://forum.brickstuff.com/t/63l4hx/eiffel-tower-10181#m2lvmx
+    title: Jim Pirzyk’s illuminated Eiffel Tower at World of Lights
+    credit: Rob Klingberg
 - id: 2016-05-choral_fundraiser
   name: Chicago Choral Artists Fundraiser - River Forest
   archive_name: Chicago Choral Artists Fundraiser
@@ -1139,6 +1197,10 @@ events:
   pictures:
   - url: https://web.archive.org/web/20240304191034/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2015
     title: Archived photo album on Pirzyk.org
+  - url: https://blog.jakeparrillo.com/2015/12/lego-train-show-at-cantigny.html
+    title: 2015 Cantigny show photos
+    credit: Jake Parrillo
+    gallery: true
 - id: 2015-10-southland_model_train
   venue: southland_model_train_show
   start_date: '2015-10-10'
@@ -1210,6 +1272,10 @@ events:
   pictures:
   - url: https://web.archive.org/web/20231204201418/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-oak-lawn-public-library
     title: Archived photo album on Pirzyk.org
+  - url: https://patch.com/illinois/beverly-mtgreenwood/lego-train-show-chugs-oak-lawn-0
+    title: 2014 Oak Lawn show photos
+    credit: Oak Lawn Public Library, via Patch
+    gallery: true
 - id: 2014-03-geneva_history_center
   venue: geneva_history_center
   start_date: '2014-03-08'
@@ -1218,12 +1284,21 @@ events:
   venue: dupage_county_historical_museum
   start_date: '2014-02-08'
   end_date: '2014-02-09'
+  pictures:
+  - url: https://wheatonparkdistrict.com/wp-content/uploads/MUSEUM-ANNUAL-REPORT-2014.pdf#page=34
+    title: 2014 LEGO Train Show flyer
+    credit: DuPage County Historical Museum
 - id: 2013-12-cantigny
   archive_name: Cantigny Christmas Show
   holiday_builds: true
   venue: cantigny
   start_date: '2013-12-14'
   end_date: '2013-12-15'
+  pictures:
+  - url: https://railroadkids.blogspot.com/2013/12/wheaton-lego-train-club-christmas-show.html
+    title: 2013 Cantigny show photos
+    credit: Railroad Kids
+    gallery: true
 - id: 2013-10-addison
   venue: addison_public_library
   start_date: '2013-10-26'
@@ -1244,6 +1319,10 @@ events:
   venue: renaissance_schaumburg_convention_center
   start_date: '2013-06-15'
   end_date: '2013-06-16'
+  pictures:
+  - url: https://mosaicbricks.blogspot.com/2013/06/brickworld-2013-mosaic-round-up.html
+    title: NILTC mosaics in the Brickworld 2013 roundup
+    credit: Casey McCoy, MosaicBricks
 - id: 2013-04-lombard
   archive_name: Helen Plum Library
   venue: helen_plum_library_lombard
@@ -1257,6 +1336,11 @@ events:
   venue: dupage_county_historical_museum
   start_date: '2013-02-16'
   end_date: '2013-02-17'
+  pictures:
+  - url: https://wheatonparkdistrict.com/wp-content/uploads/DCHM_AnnualReportFinal2013.pdf#page=5
+    title: 2013 DuPage LEGO Train Show photos
+    credit: Nellie Hertenstein / DuPage County Historical Museum
+    gallery: true
 - id: 2013-02-abbey_resort
   venue: abbey_resort
   start_date: '2013-02-16'

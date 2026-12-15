@@ -17,7 +17,7 @@ Wheaton, IL, 60187
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway.webp"><img src="../../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway.webp" alt="A blue-lit Eiffel Tower rises over a brick-built town at a railway curve." width="560" height="405" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway_2016.webp"><img src="../../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway_2016.webp" alt="A blue-lit Eiffel Tower rises over a brick-built town at a railway curve." width="560" height="405" fetchpriority="high"></a>
 <figcaption>Illuminated tower by the railway.</figcaption>
 </figure>
 

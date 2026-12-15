@@ -18,7 +18,7 @@ Mount Prospect
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp" alt="A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature city of red, cream and gray towers and tree-lined streets." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Spacecraft above the model city.</figcaption>
+<figcaption>Spacecraft above the model city. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -104,11 +104,31 @@ Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp" alt="A gray toy shark through open white doors in a red-and-tan LEGO building, beside a ladder, hat-wearing minifigures, a brown fence and a small cream-colored animal." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Shark at the doorway.</figcaption>
+<figcaption>Shark at the doorway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp" alt="A gray toy shark beside three teal LEGO booths and a mechanical-limbed figure, with a purple building, green baseplates and parallel railway tracks behind them." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Shark and teal booths beside the railway.</figcaption>
+<figcaption>Shark and teal booths beside the railway. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/tower_and_ferris_wheel_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/tower_and_ferris_wheel_2026.webp" alt="A tall gray model skyscraper stands in front of a white Ferris wheel." width="1348" height="1600" loading="lazy"></a>
+<figcaption>Skyscraper and Ferris wheel. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp" alt="A gray brick-built shark rears over the blue water beside an angler minifigure." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A shark surprises an angler. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/shark_by_japanese_storefronts_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/shark_by_japanese_storefronts_2026.webp" alt="A brick-built shark with blue feet stands by Japanese-style storefronts and a flower stall." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Shark among the storefronts. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/shark_crossing_city_street_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/shark_crossing_city_street_2026.webp" alt="A gray shark figure with blue feet crosses a brick-built street between a red car and minifigures." width="1600" height="918" loading="lazy"></a>
+<figcaption>Shark crossing the street. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/green_dinosaur_and_shark_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/green_dinosaur_and_shark_2026.webp" alt="Two brick-built animals, a lime-green dinosaur and a shark on blue feet, face one another." width="1600" height="1202" loading="lazy"></a>
+<figcaption>Dinosaur meets shark. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 
@@ -118,8 +138,6 @@ Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

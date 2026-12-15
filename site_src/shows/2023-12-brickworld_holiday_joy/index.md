@@ -19,8 +19,8 @@ Schaumburg, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/illuminated_gift_car.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/illuminated_gift_car.webp" alt="An illuminated train car carries wrapped gifts and two lit Christmas trees." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/dinosaur_and_gingerbread_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/dinosaur_and_gingerbread_2023.webp" alt="A dinosaur looms over a gingerbread house decorated with candy canes." width="1440" height="1541" fetchpriority="high"></a>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -34,47 +34,47 @@ Schaumburg, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_car.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_car.webp" alt="Santa-hatted minifigures ride a red car through an intersection in the model city." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_car_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_car_2023.webp" alt="Santa-hatted minifigures ride a red car through an intersection in the model city." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_and_fireplace.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_and_fireplace.webp" alt="A Santa minifigure sits beside a Christmas tree and fireplace as two figures approach." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_and_fireplace_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_and_fireplace_2023.webp" alt="A Santa minifigure sits beside a Christmas tree and fireplace as two figures approach." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/skating_rink.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/skating_rink.webp" alt="An overhead view of a brick-built skating rink shows figures on the ice." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/skating_rink_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/skating_rink_2023.webp" alt="An overhead view of a brick-built skating rink shows figures on the ice." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/snowy_evergreens.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/snowy_evergreens.webp" alt="Snow-covered evergreen trees stand beside a gray building." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/snowy_evergreens_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/snowy_evergreens_2023.webp" alt="Snow-covered evergreen trees stand beside a gray building." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/dinosaur_and_gingerbread.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/dinosaur_and_gingerbread.webp" alt="A dinosaur looms over a gingerbread house decorated with candy canes." width="1440" height="1541" loading="lazy"></a>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/bat_sleigh_and_costumed_team_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/bat_sleigh_and_costumed_team_2023.webp" alt="A team of costumed minifigures pulls a black sleigh with a bat emblem beside the tracks." width="1280" height="1600" loading="lazy"></a>
+<figcaption>A bat-themed holiday sleigh. Credit: NILTC Instagram post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh_2023.webp" alt="A brown horse pulls a black sleigh with a driver and two passengers across the snow." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_and_gold_sleigh_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_and_gold_sleigh_2023.webp" alt="An ornate red-and-gold sleigh carries gifts past a blue pond." width="1281" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh.webp" alt="A brown horse pulls a black sleigh with a driver and two passengers across the snow." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_and_gold_sleigh.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_and_gold_sleigh.webp" alt="An ornate red-and-gold sleigh carries gifts past a blue pond." width="1281" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_hat_sphere_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_hat_sphere_2023.webp" alt="A red Santa hat sits on a hollow sphere of red, green, and blue LEGO bricks." width="1280" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_hat_sphere.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/santa_hat_sphere.webp" alt="A red Santa hat sits on a hollow sphere of red, green, and blue LEGO bricks." width="1280" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/yellow_sports_car_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/yellow_sports_car_2023.webp" alt="A yellow brick-built sports car sits on a model road alongside the railway." width="1440" height="1080" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/yellow_sports_car.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/yellow_sports_car.webp" alt="A yellow brick-built sports car sits on a model road alongside the railway." width="1440" height="1080" loading="lazy"></a>
-<figcaption>Credit: NILTC Instagram post.</figcaption>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/club_members_setting_up_the_beachfront_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/club_members_setting_up_the_beachfront_2023.webp" alt="Two club members set up a brick-built beachfront with a pink tower, a blue pool, and palm trees." width="1440" height="823" loading="lazy"></a>
+<figcaption>Setting up the beachfront display before the show. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_sleigh_and_reindeer.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_sleigh_and_reindeer.webp" alt="A brick-built reindeer pulls a red sleigh with gifts on a snowy base." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Red sleigh and reindeer. Credit: NILTC Facebook post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/costumed_model_horses.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/costumed_model_horses.webp" alt="Rows of brick-built horses wear colorful costumes on a white display floor." width="1280" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/costumed_model_horses_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/costumed_model_horses_2023.webp" alt="Rows of brick-built horses wear colorful costumes on a white display floor." width="1280" height="1600" loading="lazy"></a>
 <figcaption>Costumed model horses. Credit: NILTC Instagram post.</figcaption>
 </figure>
 </div>

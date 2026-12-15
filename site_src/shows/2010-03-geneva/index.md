@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2010-03-geneva/photos/elevated_track_and_city.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/elevated_track_and_city.webp" alt="An elevated railway curves past red and blue city buildings and wooded scenery." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/elevated_track_and_city_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/elevated_track_and_city_2010.webp" alt="An elevated railway curves past red and blue city buildings and wooded scenery." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -79,38 +79,38 @@ breadcrumb_parent: shows/index.md
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/black_sailed_ship.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/black_sailed_ship.webp" alt="A ship with black sails floats in a blue brick-built harbor." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/black_sailed_ship_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/black_sailed_ship_2010.webp" alt="A ship with black sails floats in a blue brick-built harbor." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401669.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401669.webp" alt="Wide view of trains on a green layout below the club banner." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/club_banner_and_green_layout_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/club_banner_and_green_layout_2010.webp" alt="Wide view of trains on a green layout below the club banner." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401689.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401689.webp" alt="An overhead view of a city block with shops and parking spaces." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/city_block_and_parking_lot_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/city_block_and_parking_lot_2010.webp" alt="An overhead view of a city block with shops and parking spaces." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401695.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401695.webp" alt="Figures and small vehicles around a large gray spacecraft." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/gray_spacecraft_and_minifigures_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/gray_spacecraft_and_minifigures_2010.webp" alt="Figures and small vehicles around a large gray spacecraft." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401910.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401910.webp" alt="A tall blue building above a yellow van and parallel tracks." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/blue_building_and_yellow_van_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/blue_building_and_yellow_van_2010.webp" alt="A tall blue building above a yellow van and parallel tracks." width="1067" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401916.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401916.webp" alt="Minifigures and vehicles meet at a model street crossing." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/city_street_crossing_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/city_street_crossing_2010.webp" alt="Minifigures and vehicles meet at a model street crossing." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401938.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4401938.webp" alt="A brown-roofed building on a green base beside the curve." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/brown_roofed_trackside_building_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brown_roofed_trackside_building_2010.webp" alt="A brown-roofed building on a green base beside the curve." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4402080.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4402080.webp" alt="A silver train curves past a dark cylindrical tower." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/silver_train_and_cylindrical_tower_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/silver_train_and_cylindrical_tower_2010.webp" alt="A silver train curves past a dark cylindrical tower." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4402114.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/brickshelf_425390_4402114.webp" alt="A white locomotive framed by a blue and white arch." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/white_locomotive_through_blue_arch_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/white_locomotive_through_blue_arch_2010.webp" alt="A white locomotive framed by a blue and white arch." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/corner_building_and_crosswalks.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/corner_building_and_crosswalks.webp" alt="A corner building with balconies overlooks a model intersection marked with crosswalks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/corner_building_and_crosswalks_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/corner_building_and_crosswalks_2010.webp" alt="A corner building with balconies overlooks a model intersection marked with crosswalks." width="1600" height="1067" loading="lazy"></a>
 <figcaption>The city at a model intersection.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-03-geneva/photos/yellow_station_building.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/yellow_station_building.webp" alt="A yellow railway station and several minifigures sit on a platform beside model tracks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-03-geneva/photos/yellow_station_building_2010.webp"><img src="../../assets/images/shows/2010-03-geneva/photos/yellow_station_building_2010.webp" alt="A yellow railway station and several minifigures sit on a platform beside model tracks." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A yellow railway station.</figcaption>
 </figure>
 </div>

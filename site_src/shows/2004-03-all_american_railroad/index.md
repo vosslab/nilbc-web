@@ -19,7 +19,7 @@ La Grange, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/city_blocks.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/city_blocks.webp" alt="Brick-built city blocks with tall storefronts and streets on the train layout." width="640" height="480" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/city_blocks_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/city_blocks_2004.webp" alt="Brick-built city blocks with tall storefronts and streets on the train layout." width="640" height="480" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -81,38 +81,38 @@ La Grange, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/railside_workers.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/railside_workers.webp" alt="Minifigure workers in hard hats stand between a railway and a wooden shed." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/railside_workers_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/railside_workers_2004.webp" alt="Minifigure workers in hard hats stand between a railway and a wooden shed." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690507.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690507.webp" alt="A brick-built crest beneath the Lyons Township lion." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/lyons_township_lion_crest_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/lyons_township_lion_crest_2004.webp" alt="A brick-built crest beneath the Lyons Township lion." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690515.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690515.webp" alt="A minifigure cyclist beside a passing train." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/cyclist_by_train_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/cyclist_by_train_2004.webp" alt="A minifigure cyclist beside a passing train." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690518.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690518.webp" alt="A brick-built city building with a gray roof and arched windows." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/arched_city_building_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/arched_city_building_2004.webp" alt="A brick-built city building with a gray roof and arched windows." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690527.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690527.webp" alt="A minifigure climbing toward a gray building on a red line." width="556" height="373" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/minifigure_on_red_line_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/minifigure_on_red_line_2004.webp" alt="A minifigure climbing toward a gray building on a red line." width="556" height="373" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690556.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690556.webp" alt="A long white limousine on a model road." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/white_limousine_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/white_limousine_2004.webp" alt="A long white limousine on a model road." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690558.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690558.webp" alt="A model Metra locomotive viewed from rail level." width="480" height="640" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/metra_locomotive_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/metra_locomotive_2004.webp" alt="A model Metra locomotive viewed from rail level." width="480" height="640" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690563.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690563.webp" alt="A red pickup towing a small blue race car." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/red_pickup_and_race_car_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/red_pickup_and_race_car_2004.webp" alt="A red pickup towing a small blue race car." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690569.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brickshelf_75673_690569.webp" alt="A street intersection at the foot of brick-built towers." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/towers_and_street_intersection_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/towers_and_street_intersection_2004.webp" alt="A street intersection at the foot of brick-built towers." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brick_built_fire_escape.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brick_built_fire_escape.webp" alt="A black switchback fire escape climbs the tan wall of a model building." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/brick_built_fire_escape_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/brick_built_fire_escape_2004.webp" alt="A black switchback fire escape climbs the tan wall of a model building." width="640" height="480" loading="lazy"></a>
 <figcaption>A brick-built fire escape.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods.webp" alt="A giant black spider faces minifigures among trees and webs in the railway display." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods_2004.webp"><img src="../../assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods_2004.webp" alt="A giant black spider faces minifigures among trees and webs in the railway display." width="640" height="480" loading="lazy"></a>
 <figcaption>A spider encounter in the woods.</figcaption>
 </figure>
 </div>

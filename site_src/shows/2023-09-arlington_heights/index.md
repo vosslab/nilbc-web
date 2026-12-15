@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/ahml.webp"><img src="../../assets/images/venues/ahml.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/ahml_2020.webp"><img src="../../assets/images/venues/ahml_2020.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Arlington Heights Memorial Library, 2020.</figcaption>
 </figure>
 
@@ -29,6 +29,7 @@ breadcrumb_parent: shows/index.md
 ## External links
 
 - [Arlington Heights Memorial Library](https://www.ahml.info/)
+- [Show photos in the library’s October 2023 report](https://www.ahml.info/sites/default/files/2023-10/DONE%20-%20October%202023%20Director%27s%20Report.pdf#page=11)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

@@ -245,7 +245,7 @@ site_src/assets/
         photos/                    canonical WebP photographs
         layout.svg                 final display diagram
     venues/
-      <venue-id>.webp              reusable exterior view of that exact venue
+      <venue-id>_<year>.webp       reusable exterior view of that exact venue
     standards/                     display standards photos and technical diagrams
 ```
 
@@ -255,13 +255,38 @@ for the grid, show-page or lead image, and native direct-image viewing; do not a
 `full_path` rendition. Existing legacy pairs require a separate consolidation, not a documentation edit.
 
 Add ordered photos to [show_media.yml](../data/show_media.yml), keyed by the catalog event ID.
-Put a wide photo of the actual display first. Include one `path` relative to `site_src/`, concise
+Put a wide photo of the actual display first. Name each photo for its subject and confirmed capture
+year, such as `station_scene_2019.webp`. Include one `path` relative to `site_src/`, concise
 `alt` text, and that WebP's actual pixel `width` and `height`. Add a scene-specific `caption` and
 a short, verified `credit`. Record uploader details in YAML comments. Add an accessible public
 gallery as `source_url` when available and keep Facebook links in the private media records.
 Set `gallery: true` on one photo per show to feature it in the Show gallery.
 The homepage spotlight rotates among those photos from completed public shows. A new selection
 takes effect each Monday through the existing GitHub Pages builds.
+
+Keep a completed show's selected gallery in `images`: its first photo is the page lead and the
+rest fill its generated grid. Select up to twelve event photographs, including the lead, with a
+wide, clear display photo first. A dated flyer remains separate from this photo selection.
+Use `archive_images` for a reviewed public image that belongs to the event but not its individual
+gallery. It has the same metadata requirements as `images`, and can appear on a What We Build page.
+At conventions, select from the club's display and use convention-floor photos as labeled context.
+
+### Use photos on build pages
+
+[build_galleries.yml](../data/build_galleries.yml) selects the ordered photographs for each
+What We Build page. Its keys are the build-page filenames without `.md`; `images` contains paths
+from a show's `images` or `archive_images` catalog records. Use `club_images` for a reviewed
+`assets/images/club/` WebP from a member build outside the show catalog or a club photo with
+an unknown show. Each item supplies `path`, `alt`, `caption`, `credit`, `width`, and `height` and
+links directly to the image. Keep its source proof in `LOCAL_ONLY/catalog/`. The generator gets metadata
+and show links for catalog images from [show_media.yml](../data/show_media.yml).
+At a shared event like Brickworld or Brick Days, record evidence tying the pictured build to a
+club member or the club display before using it in What We Build.
+Add a `build-gallery` generated region to the corresponding
+`site_src/builds/<page-id>.md` page. Run the content generator after updating either data file.
+It rejects missing photo records and duplicated paths in a theme. Keep local caption results, OCR,
+source receipts, and selection notes in `LOCAL_ONLY/catalog/`. Use them to find and assess
+candidates, then retain only reviewed public metadata in the tracked catalog.
 
 For a photo shared through Flickr's Embed feature, use the provided image and link back to the
 original Flickr photo or album. Give it a caption, photo credit, descriptive alt text, and
@@ -370,8 +395,8 @@ from that page.
 Use a clear exterior of the building hosting the show. Check branch names, addresses, and
 relocation dates before reusing a photo across years. Source photos can have any aspect ratio.
 Crop the saved WebP to 16:10 while keeping the building visible. Store it as
-`site_src/assets/images/venues/<venue-id>.webp` and add the matching venue ID to
-[venue_photos.yml](../data/venue_photos.yml).
+`site_src/assets/images/venues/<venue-id>_<year>.webp` and add the matching venue ID and
+capture year to [venue_photos.yml](../data/venue_photos.yml).
 
 Search [Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:MediaSearch) first, then
 try [Openverse](https://openverse.org/) and [Flickr](https://www.flickr.com/creativecommons/).

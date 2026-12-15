@@ -19,7 +19,7 @@ Palatine, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/parallel_train_tracks.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/parallel_train_tracks.webp" alt="Several brick-built locomotives and train cars stand on parallel tracks." width="720" height="540" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/parallel_train_tracks_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/parallel_train_tracks_2006.webp" alt="Several brick-built locomotives and train cars stand on parallel tracks." width="720" height="540" fetchpriority="high"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
@@ -84,47 +84,47 @@ Palatine, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/minifigure_sports_field.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/minifigure_sports_field.webp" alt="Minifigures fill a green sports field with blue-and-white stands." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/minifigure_sports_field_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/minifigure_sports_field_2006.webp" alt="Minifigures fill a green sports field with blue-and-white stands." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171697_1660037.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171697_1660037.webp" alt="A red and yellow monorail on its elevated track." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/red_yellow_elevated_monorail_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/red_yellow_elevated_monorail_2006.webp" alt="A red and yellow monorail on its elevated track." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171697_1660043.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171697_1660043.webp" alt="A street running between tall brick-built buildings." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/street_between_tall_buildings_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/street_between_tall_buildings_2006.webp" alt="A street running between tall brick-built buildings." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1660323.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1660323.webp" alt="A railway curve wraps around a city intersection." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/railway_curve_by_city_intersection_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/railway_curve_by_city_intersection_2006.webp" alt="A railway curve wraps around a city intersection." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1660329.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1660329.webp" alt="A city skyline of blue, black, and tan towers beside the track." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/blue_black_tan_city_skyline_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/blue_black_tan_city_skyline_2006.webp" alt="A city skyline of blue, black, and tan towers beside the track." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1660349.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1660349.webp" alt="An elevated track passing above a miniature plaza." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/elevated_track_over_plaza_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/elevated_track_over_plaza_2006.webp" alt="An elevated track passing above a miniature plaza." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1662438.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1662438.webp" alt="An open-backed building with minifigures in each room." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/open_backed_building_rooms_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/open_backed_building_rooms_2006.webp" alt="An open-backed building with minifigures in each room." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1662473.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1662473.webp" alt="A brick-built black steam locomotive seen from the side." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/black_steam_locomotive_side_view_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/black_steam_locomotive_side_view_2006.webp" alt="A brick-built black steam locomotive seen from the side." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1662496.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/brickshelf_171730_1662496.webp" alt="A red locomotive and a club sign beside the rails." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/red_locomotive_by_club_sign_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/red_locomotive_by_club_sign_2006.webp" alt="A red locomotive and a club sign beside the rails." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/cathedral_and_city_towers.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/cathedral_and_city_towers.webp" alt="A white cathedral and city towers rise beside a double-track model railway." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/cathedral_and_city_towers_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/cathedral_and_city_towers_2006.webp" alt="A white cathedral and city towers rise beside a double-track model railway." width="890" height="668" loading="lazy"></a>
 <figcaption>City landmarks along the tracks. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-high_wheeler/photos/large_steam_engine.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/large_steam_engine.webp" alt="A long black model locomotive passes a set of track switches." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-high_wheeler/photos/large_steam_engine_2006.webp"><img src="../../assets/images/shows/2006-03-high_wheeler/photos/large_steam_engine_2006.webp" alt="A long black model locomotive passes a set of track switches." width="890" height="668" loading="lazy"></a>
 <figcaption>A locomotive at the switches. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 </div>

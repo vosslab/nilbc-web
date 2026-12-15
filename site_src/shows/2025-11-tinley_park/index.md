@@ -58,24 +58,28 @@ Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 <figcaption>Colorful plaza detail. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade.webp" alt="White LEGO columns and a balustrade frame a view along a black-tiled model gallery." width="679" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade_2025.webp" alt="White LEGO columns and a balustrade frame a view along a black-tiled model gallery." width="679" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks.webp" alt="A tall pink and gray LEGO building and a green brick-built Godzilla stand beside model railway tracks." width="1600" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks_2025.webp" alt="A tall pink and gray LEGO building and a green brick-built Godzilla stand beside model railway tracks." width="1600" height="668" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/technic_figure_and_officer.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/technic_figure_and_officer.webp" alt="A seated blue Technic figure and a minifigure in a blue cap and police uniform stand out against a tan LEGO plaza." width="1397" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/technic_figure_and_officer_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/technic_figure_and_officer_2025.webp" alt="A seated blue Technic figure and a minifigure in a blue cap and police uniform stand out against a tan LEGO plaza." width="1397" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/brewery_interior.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/brewery_interior.webp" alt="An overhead view into a LEGO brewery shows silver tanks, pipes, a bar and minifigure patrons." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/brewery_interior_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/brewery_interior_2025.webp" alt="An overhead view into a LEGO brewery shows silver tanks, pipes, a bar and minifigure patrons." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/horses_along_the_tracks.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/horses_along_the_tracks.webp" alt="A black model locomotive lies on its side beside two freight cars and a group of brightly colored brick-built horses." width="1080" height="1351" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/horses_along_the_tracks_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/horses_along_the_tracks_2025.webp" alt="A black model locomotive lies on its side beside two freight cars and a group of brightly colored brick-built horses." width="1080" height="1351" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/sandcastle_with_blue_creature_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/sandcastle_with_blue_creature_2025.webp" alt="A small blue creature peeks out of a brick-built sandcastle beside a minifigure." width="1271" height="1380" loading="lazy"></a>
+<figcaption>A tiny visitor in the sandcastle. Credit: NILTC Instagram post.</figcaption>
 </figure>
 </div>
 

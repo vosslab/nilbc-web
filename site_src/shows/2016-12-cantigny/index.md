@@ -26,6 +26,35 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2016-12-cantigny/photos/cantigny_group_2016.webp"><img src="../../assets/images/shows/2016-12-cantigny/photos/cantigny_group_2016.webp" alt="Club members pose behind LEGO trains and beneath the Northern Illinois LEGO Train Club banner." width="1600" height="1050" loading="lazy"></a>
+<figcaption>Club members at the Christmas train show. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2016-12-cantigny/photos/three_lit_city_towers_2016.webp"><img src="../../assets/images/shows/2016-12-cantigny/photos/three_lit_city_towers_2016.webp" alt="Three brick-built towers with illuminated windows line the railway at the Cantigny exhibit." width="847" height="251" loading="lazy"></a>
+<figcaption>Lit windows above the railway. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2016-12-cantigny/photos/new_haven_caboose_2016.webp"><img src="../../assets/images/shows/2016-12-cantigny/photos/new_haven_caboose_2016.webp" alt="A red brick-built New Haven caboose with yellow handrails stands on gray railway track." width="900" height="600" loading="lazy"></a>
+<figcaption>A New Haven caboose during show setup. Credit: NILTC website.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://niltc.org/about)
+
+<!-- END GENERATED: show-photo-credit -->
+
 ## The clock tower and other details
 
 The Daily Herald spotted a clock tower from *Back to the Future*, Batman on a rooftop, and a

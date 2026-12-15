@@ -76,35 +76,35 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Eric, Jason, Jim (City of
 <figcaption>Trackside building and holiday town. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/striped_model_helmet.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/striped_model_helmet.webp" alt="A snowy LEGO forest borders a city intersection and parallel tracks." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_forest_and_city_railway_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_forest_and_city_railway_2024.webp" alt="A snowy LEGO forest borders a city intersection and parallel tracks." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/skyscraper_antennas.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/skyscraper_antennas.webp" alt="Green lattice frames and antenna masts top LEGO skyscrapers in front of the club banner." width="1283" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/skyscraper_antennas_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/skyscraper_antennas_2024.webp" alt="Green lattice frames and antenna masts top LEGO skyscrapers in front of the club banner." width="1283" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/passenger_train_curve.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/passenger_train_curve.webp" alt="Rows of colorful propeller planes and jets fill the gray surface of a model airfield." width="1283" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/colorful_planes_on_the_airfield_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/colorful_planes_on_the_airfield_2024.webp" alt="Rows of colorful propeller planes and jets fill the gray surface of a model airfield." width="1283" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/model_airfield.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/model_airfield.webp" alt="A gray domed building with tall columns overlooks a street with an ambulance." width="1283" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/domed_building_and_ambulance_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/domed_building_and_ambulance_2024.webp" alt="A gray domed building with tall columns overlooks a street with an ambulance." width="1283" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/domed_building.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/domed_building.webp" alt="Red-striped market stalls and minifigures circle a large decorated tree on a snowy square." width="1283" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/christmas_tree_in_market_square_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/christmas_tree_in_market_square_2024.webp" alt="Red-striped market stalls and minifigures circle a large decorated tree on a snowy square." width="1283" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_market_square.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_market_square.webp" alt="A snowman and a minifigure stand outside a snow-covered house with a blue door beside the railway." width="1283" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowman_outside_the_blue_door_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowman_outside_the_blue_door_2024.webp" alt="A snowman and a minifigure stand outside a snow-covered house with a blue door beside the railway." width="1283" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/pastel_towers.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/pastel_towers.webp" alt="A close-up of an illuminated brick-built palace with teal roofs and purple turrets." width="655" height="706" loading="lazy"></a>
-<figcaption>Teal and purple palace detail. Credit: NILTC Instagram post.</figcaption>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_pines_on_rocky_slope_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/snowy_pines_on_rocky_slope_2024.webp" alt="Snow-dusted LEGO pines rise above a rocky slope and curving railway tracks." width="1600" height="1112" loading="lazy"></a>
+<figcaption>Snowy pines beside the railway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/dark_tower_and_winter_town.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/dark_tower_and_winter_town.webp" alt="A Christmas tree stands in a brick-built town beside railway tracks and the blue-lit base of a tower." width="1440" height="871" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/dark_tower_and_winter_town_2024.webp"><img src="../../assets/images/shows/2024-12-brickworld_holiday_joy/photos/dark_tower_and_winter_town_2024.webp" alt="A Christmas tree stands in a brick-built town beside railway tracks and the blue-lit base of a tower." width="1440" height="871" loading="lazy"></a>
 <figcaption>Winter town at the foot of the tower. Credit: NILTC Instagram post.</figcaption>
 </figure>
 </div>

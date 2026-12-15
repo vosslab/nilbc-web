@@ -19,7 +19,7 @@ La Grange, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/trackside_view.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/trackside_view.webp" alt="A trackside view of the brick-built railway and the display tables beside it." width="600" height="800" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/trackside_view_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/trackside_view_2007.webp" alt="A trackside view of the brick-built railway and the display tables beside it." width="600" height="800" fetchpriority="high"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 
@@ -85,56 +85,59 @@ La Grange, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models.webp" alt="Dark locomotives and small spacecraft stand beside a curve in the exhibit." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models_2007.webp" alt="Dark locomotives and small spacecraft stand beside a curve in the exhibit." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242766_2401094.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242766_2401094.webp" alt="A tall black model of the Sears Tower in the exhibit hall." width="600" height="800" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp" alt="A tall black model of the Sears Tower in the exhibit hall." width="600" height="800" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242766_2401096.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242766_2401096.webp" alt="A Spider-Man figure on the side of a tan skyscraper." width="600" height="800" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/spiderman_on_skyscraper_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/spiderman_on_skyscraper_2007.webp" alt="A Spider-Man figure on the side of a tan skyscraper." width="600" height="800" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398453.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398453.webp" alt="Parallel tracks turn around a wooded corner of the display." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/wooded_railway_corner_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/wooded_railway_corner_2007.webp" alt="Parallel tracks turn around a wooded corner of the display." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398461.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398461.webp" alt="City buildings and skyscrapers rise along the edge of the layout." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/tatooine_street_scene_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/tatooine_street_scene_2007.webp" alt="Small vehicles and minifigures gather among tan domed buildings in a LEGO Tatooine display." width="720" height="540" loading="lazy"></a>
+<figcaption>A close view of Tatooine’s domed buildings. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp" alt="A red and white starfighter on display above the layout." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398464.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398464.webp" alt="A red and white starfighter on display above the layout." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/tan_desert_minifigures_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/tan_desert_minifigures_2007.webp" alt="A group of minifigures gathered in a tan model scene." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398477.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398477.webp" alt="A group of minifigures gathered in a tan model scene." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/red_roadster_city_street_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/red_roadster_city_street_2007.webp" alt="A red roadster on a street lined with shops." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398491.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398491.webp" alt="A red roadster on a street lined with shops." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/tank_cars_and_vehicles_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/tank_cars_and_vehicles_2007.webp" alt="A row of silver tank cars beside a display of brick-built vehicles." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398497.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/brickshelf_242569_2398497.webp" alt="A row of silver tank cars beside a display of brick-built vehicles." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_on_curves.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_on_curves.webp" alt="Model locomotives and freight cars occupy curved tracks and sidings in a rail yard." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_on_curves_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_on_curves_2007.webp" alt="Model locomotives and freight cars occupy curved tracks and sidings in a rail yard." width="720" height="540" loading="lazy"></a>
 <figcaption>Curves and sidings at the yard. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard.webp" alt="A green brick-built house stands behind rows of white figures in its yard." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard_2007.webp" alt="A green brick-built house stands behind rows of white figures in its yard." width="800" height="600" loading="lazy"></a>
 <figcaption>The haunted house. Credit: Brickshelf (Kenn).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/all_american_railroad_layout_plan.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/all_american_railroad_layout_plan.webp" alt="Track plan with parallel yard tracks above and below an open yard-control area." width="531" height="746" loading="lazy"></a>
-<figcaption>Planned layout for the All American Railroad Show in La Grange. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+## Show layout
+
+<figure>
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/all_american_railroad_layout_plan_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/all_american_railroad_layout_plan_2007.webp" alt="Track plan with parallel yard tracks above and below an open yard-control area." width="531" height="746" loading="lazy"></a>
+<figcaption>Planned layout for the All American Railroad Show in La Grange. Credit: Kenn's Brickshelf archive.</figcaption>
+</figure>
 
 ## External links
 

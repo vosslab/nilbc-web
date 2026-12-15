@@ -7,10 +7,14 @@
 .md-typeset .show-photo { inline-size: 100%; margin: 0; text-align: start; }
 .md-typeset .show-photo--lead,
 .md-typeset .show-photo:has(> .show-video, > .show-video-player) { max-inline-size: min(100%, 23rem); }
-.md-typeset .show-photo > a { display: block; }
+.md-typeset .show-photo > a:not(.show-video) {
+  display: block;
+  inline-size: fit-content;
+}
 .show-photo img {
   display: block;
-  inline-size: 100%;
+  inline-size: auto;
+  max-inline-size: 100%;
   block-size: auto;
   border-radius: var(--nilbc-radius);
 }
@@ -21,6 +25,7 @@
 }
 .show-photo--flyer img { aspect-ratio: auto; object-fit: contain; }
 .show-photo-grid img { aspect-ratio: 4 / 3; object-fit: cover; }
+.show-photo--preserve-aspect img { aspect-ratio: auto; object-fit: contain; }
 .show-video {
   display: block;
   position: relative;
@@ -158,7 +163,7 @@
   display: block;
   inline-size: 100%;
   block-size: 100%;
-  object-fit: contain;
+  object-fit: scale-down;
 }
 
 .show-photo-viewer__previous,

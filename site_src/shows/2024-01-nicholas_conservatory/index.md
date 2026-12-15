@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building.webp" alt="A red corner building with black fire escapes stands beside a model street with parked vehicles." width="1600" height="1044" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building_2024.webp" alt="A red corner building with black fire escapes stands beside a model street with parked vehicles." width="1600" height="1044" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -56,33 +56,41 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore.webp" alt="A gray tower rises above a rocky green shoreline and blue model water dotted with orange plants." width="436" height="960" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore_2024.webp" alt="A gray tower rises above a rocky green shoreline and blue model water dotted with orange plants." width="436" height="960" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane.webp" alt="A dark blue propeller plane with bent wings and white star markings sits on a gray model airfield." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane_2024.webp" alt="A dark blue propeller plane with bent wings and white star markings sits on a gray model airfield." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/top_hat_snowman.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/top_hat_snowman.webp" alt="A white brick-built snowman with a tall black top hat stands next to a brown broom." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/top_hat_snowman_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/top_hat_snowman_2024.webp" alt="A white brick-built snowman with a tall black top hat stands next to a brown broom." width="1200" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/townhouses_and_umbrella.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/townhouses_and_umbrella.webp" alt="A pair of brick-built townhouses with dark sloped roofs overlooks a gray street and a yellow sidewalk umbrella." width="1371" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/townhouses_and_umbrella_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/townhouses_and_umbrella_2024.webp" alt="A pair of brick-built townhouses with dark sloped roofs overlooks a gray street and a yellow sidewalk umbrella." width="1371" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup.webp" alt="A pink-and-gray LEGO tower stands by a model pool as the club lays out green baseplates during setup." width="829" height="747" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_and_pool_setup_2024.webp" alt="A pink-and-gray LEGO tower stands by a model pool as the club lays out green baseplates during setup." width="829" height="747" loading="lazy"></a>
 <figcaption>On-site setup.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods.webp" alt="A brick-built grocery store labeled Hole Foods has a gray roof and red columns framing its entrance." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/whole_foods_2024.webp" alt="A brick-built grocery store labeled Hole Foods has a gray roof and red columns framing its entrance." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks.webp" alt="Doughnuts spill from a model truck onto the road beside police cars and minifigures." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks_2024.webp" alt="Doughnuts spill from a model truck onto the road beside police cars and minifigures." width="1200" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield.webp" alt="A red-and-white model aircraft sits on a gray airfield with several military aircraft behind it." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield_2024.webp" alt="A red-and-white model aircraft sits on a gray airfield with several military aircraft behind it." width="1200" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup.webp" alt="LEGO tracks run between a white house and farm plots as the club sets up the display." width="1333" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup_2024.webp" alt="LEGO tracks run between a white house and farm plots as the club sets up the display." width="1333" height="1600" loading="lazy"></a>
 <figcaption>On-site setup.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/navy_pier_ferris_wheel_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/navy_pier_ferris_wheel_2024.webp" alt="A large white brick-built Ferris wheel with black gondolas stands beside a pink building." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A brick-built Ferris wheel.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/setup_with_train_and_farm_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/setup_with_train_and_farm_2024.webp" alt="Club members arrange a LEGO railway, farm, and town scene on tables during setup." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Setting up the display.</figcaption>
 </figure>
 </div>
 

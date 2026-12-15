@@ -68,10 +68,28 @@ the preview dimensions, and the original decode error. The archive keeps the ori
 Images packed in ZIP or TAR files and
 images embedded in documents are outside the scan.
 
+## Select photos for the website
+
+Confirm the photo’s event, its photographer or source, and the basis for website reuse.
+For Brickworld, Brick Days, and other shared exhibitions, verify the featured model or
+display against a builder’s own description, an identifiable club exhibit, or another dated
+source that identifies the club’s work. Record that evidence in the private
+`photo_publication_decisions.jsonl`. Use a descriptive WebP filename and include the year
+when the capture date or exact event is known, as in `green_steam_locomotive_2024.webp`.
+Reuse the published file wherever the original appears on more than one page.
+
 ## Show photo coverage
 
-As of December 2, 2026, the catalog has **1,403 hosted show photographs across 128 of 173
-completed public shows**. **94 shows have at least 12 photographs**, and **45 have no hosted
+As of December 15, 2026, **141 of 174 completed public shows** have a hosted photo gallery, with
+**1,415 selected photographs** overall. **108 shows have twelve photos**, 33 have one to eleven,
+and 33 have no hosted show photographs. [Show photo selections](../data/show_media.yml).
+
+Each of the seventeen What We Build galleries has 36 photos. The build galleries can also draw
+from reviewed show photographs held outside the twelve-photo selections.
+[Build gallery selections](../data/build_galleries.yml).
+
+On December 2, 2026, the catalog had **1,403 hosted show photographs across 128 of 173
+completed public shows**. **94 shows had at least 12 photographs**, and **45 had no hosted
 show photographs**. Some of those pages have a venue image, display diagram, video, or external
 album. [shows.yml](../data/shows.yml),
 [show_media.yml](../data/show_media.yml), [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
@@ -82,7 +100,12 @@ verified Discord and Brickshelf originals. The private catalog keeps the evidenc
 selected photo and a coverage count for each show.
 
 Ten credited photographs from club member Matt De Lanoy's NILTC Flickr album give eight shows
-their first hosted show photos. The site uses these photographs with his permission.
+their first hosted show photos. His permission covers those ten photographs on the Past Shows
+pages. The show pages link directly to other verified Flickr originals.
+
+The [NILTC Flickr group pool](https://www.flickr.com/groups/niltc/pool/) is a separate
+members-only collection. An authorized export with photo credits and album dates could help
+identify originals for the remaining shows.
 
 ## Facebook show albums in the November snapshot
 
@@ -119,8 +142,7 @@ include advance announcements and reposts. Use the best archived copy of each se
 
 The show index also has manifest-backed Discord attachments for the events below. The counts
 combine copies with identical bytes per show. Screen the actual frames for finished displays,
-the exact event, and privacy. Start with the library shows. At conventions, check whether the
-models are part of the club's display before using a photograph to represent the club.
+the exact event, and privacy. Start with the library shows.
 
 | Show with no catalog photo at the time | Archived attachments |
 | --- | ---: |

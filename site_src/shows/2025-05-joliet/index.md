@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2025-05-joliet/photos/winter_watermill.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/winter_watermill.webp" alt="A LEGO railway curves past snow-covered evergreens, a watermill and a brown trestle, with passenger cars in the background." width="1600" height="969" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2025-05-joliet/photos/winter_watermill_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/winter_watermill_2025.webp" alt="A LEGO railway curves past snow-covered evergreens, a watermill and a brown trestle, with passenger cars in the background." width="1600" height="969" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->

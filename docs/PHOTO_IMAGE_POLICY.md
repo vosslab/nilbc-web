@@ -31,9 +31,15 @@ original-resolution collection; visitors who want the fine details can come to t
 - Use one ordinary canonical filename, such as `station_scene.webp`, without display-role or
   known resolution-rendition suffixes such as `_thumb`, `_grid`, `_lead`, or `_full`. A lone
   `_grid` file is not exempt. Grid is a display layout, not an asset type.
-- Preserve already compliant ordinary filenames. Remove only known rendition suffixes; keep
-  otherwise compliant public source IDs and event-year numbers, not treating a number alone as
-  evidence of a resolution variant.
+- Give every public WebP a concise name that describes the visible subject, such as
+  `green_steam_locomotive.webp`. Camera sequence names, opaque source identifiers, and hash
+  suffixes do not identify the image's subject. When the filename check reports one, inspect the
+  image, rename it, update its references and catalog records, then regenerate the affected page.
+- Add the capture year after the subject when the source establishes it, as in
+  `green_steam_locomotive_2019.webp`. Use the event year for photos verified at a show held
+  within one calendar year. Use a subject-only name when the capture year is unknown.
+- Record `capture_year` on the show-media entry when the source establishes a different year
+  for on-site setup or identifies the capture year for a show that spans two calendar years.
 
 ## Dimensions and encoding
 
@@ -55,13 +61,15 @@ original-resolution collection; visitors who want the fine details can come to t
 
 For show photographs, use one `path` relative to `site_src/` in
 [show_media.yml](../data/show_media.yml), with the actual encoded pixel `width` and `height`.
+Set `preserve_aspect_ratio: true` when the show page should display the entire frame at its
+native proportions, as with the surviving early club thumbnails.
 Do not add a paired `full_path` asset. Existing legacy `full_path` records are migration inputs,
 not a recommendation to keep two files.
 
 This hypothetical record describes one canonical image exported from a larger source:
 
 ```yaml
-- path: assets/images/shows/2027-10-exampleville/photos/station_scene.webp
+- path: assets/images/shows/2027-10-exampleville/photos/station_scene_2027.webp
   alt: A brick-built station beside a passenger train.
   width: 1600
   height: 1200
@@ -97,6 +105,12 @@ existing generated photo regions.
   Confirm the occurrence through a named on-site post, a dated event album, or a distinctive
   venue or layout match backed by capture-date evidence. Keep off-site preparation photos in
   the local archive.
+- At conventions with multiple exhibitors, center show galleries on the club's display. Label
+  wide photos of the convention floor as event context when they help document the club's visit.
+- Use convention photos in What We Build when a member identifies the model as their work, the
+  model is part of a documented club display, or an exhibit record credits the club or a member.
+  Record that evidence alongside the original. A club photographer or club social post establishes
+  the photo's source. Use a builder or display record to establish whose work it shows.
 - Publish only appropriate public source links and approved public credits. Keep private source
   identifiers, discussions, member requests, original private filenames, and local source URLs
   out of public documentation, metadata, and pages.

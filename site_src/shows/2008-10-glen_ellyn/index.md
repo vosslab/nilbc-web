@@ -17,7 +17,7 @@ Glen Ellyn
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/green_hillside_and_town.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/green_hillside_and_town.webp" alt="A railway crosses a green hillside beneath a red-roofed building and garden plots." width="1600" height="1200" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/green_hillside_and_town_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/green_hillside_and_town_2008.webp" alt="A railway crosses a green hillside beneath a red-roofed building and garden plots." width="1600" height="1200" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -83,38 +83,38 @@ The dates come from photographs taken at the display on both days.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/elevated_city_railway.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/elevated_city_railway.webp" alt="An elevated railway curves in front of brightly colored city buildings." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/elevated_city_railway_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/elevated_city_railway_2008.webp" alt="An elevated railway curves in front of brightly colored city buildings." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490008.webp" alt="A rocky island with a small brick building and trees." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/rocky_island_building_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/rocky_island_building_2008.webp" alt="A rocky island with a small brick building and trees." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490010.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490010.webp" alt="A row of narrow brick buildings overlooking a street." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/rowhouses_and_city_street_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/rowhouses_and_city_street_2008.webp" alt="A row of narrow brick buildings overlooking a street." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490031.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490031.webp" alt="Oversized minifigures beside a red club sign." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/large_minifigures_and_club_sign_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/large_minifigures_and_club_sign_2008.webp" alt="Oversized minifigures beside a red club sign." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490142.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490142.webp" alt="An overhead view of a busy town intersection." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/town_intersection_overview_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/town_intersection_overview_2008.webp" alt="An overhead view of a busy town intersection." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490236.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490236.webp" alt="A close view of a gray brick-built spacecraft." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/gray_spaceship_closeup_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/gray_spaceship_closeup_2008.webp" alt="A close view of a gray brick-built spacecraft." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490245.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490245.webp" alt="A wide view of skyscrapers and curved tracks." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/skyscrapers_and_curved_railway_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/skyscrapers_and_curved_railway_2008.webp" alt="A wide view of skyscrapers and curved tracks." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490443.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490443.webp" alt="A display of tall, colorful brick-built figures." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brick_built_figures_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brick_built_figures_2008.webp" alt="A display of tall, colorful brick-built figures." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490455.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/brickshelf_348363_3490455.webp" alt="Yellow construction equipment in a sandy work site." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/construction_equipment_worksite_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/construction_equipment_worksite_2008.webp" alt="Yellow construction equipment in a sandy work site." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/millennium_falcon_detail.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/millennium_falcon_detail.webp" alt="The round gray hull of a brick-built Millennium Falcon fills most of the frame." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/millennium_falcon_detail_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/millennium_falcon_detail_2008.webp" alt="The round gray hull of a brick-built Millennium Falcon fills most of the frame." width="1600" height="1200" loading="lazy"></a>
 <figcaption>The Millennium Falcon.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/oil_pumps_above_retaining_wall.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/oil_pumps_above_retaining_wall.webp" alt="Model oil pumps stand on a raised embankment beside an Octan building and railway tracks." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-10-glen_ellyn/photos/oil_pumps_above_retaining_wall_2008.webp"><img src="../../assets/images/shows/2008-10-glen_ellyn/photos/oil_pumps_above_retaining_wall_2008.webp" alt="Model oil pumps stand on a raised embankment beside an Octan building and railway tracks." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Oil pumps above the tracks.</figcaption>
 </figure>
 </div>

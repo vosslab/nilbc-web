@@ -17,7 +17,7 @@ Geneva, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4205112.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4205112.webp" alt="Trains curve around a white brick-built scene at the history center." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/white_scene_with_curving_trains_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/white_scene_with_curving_trains_2009.webp" alt="Trains curve around a white brick-built scene at the history center." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -80,39 +80,40 @@ Geneva, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner.webp" alt="A Northern Illinois LEGO Train Club show banner over the Geneva History Center entrance lists April 25 and 26." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner_2009.webp" alt="A Northern Illinois LEGO Train Club show banner over the Geneva History Center entrance lists April 25 and 26." width="1600" height="1067" loading="lazy"></a>
 <figcaption>Show banner at the entrance.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4203955.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4203955.webp" alt="An open-backed building with furniture and minifigures." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/open_backed_furnished_building_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/open_backed_furnished_building_2009.webp" alt="An open-backed building with furniture and minifigures." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204020.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204020.webp" alt="Red and orange vehicles in a model garage scene." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/red_vehicles_in_garage_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/red_vehicles_in_garage_2009.webp" alt="Red and orange vehicles in a model garage scene." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204132.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204132.webp" alt="A model of the Venice Public Library with white columns." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp" alt="A model of the Venice Public Library with white columns." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204945.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408945_4204945.webp" alt="A black steam locomotive seen from the front." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/black_steam_locomotive_front_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/black_steam_locomotive_front_2009.webp" alt="A black steam locomotive seen from the front." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205129.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205129.webp" alt="A brown tracked vehicle on a tan base." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brown_tracked_vehicle_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brown_tracked_vehicle_2009.webp" alt="A brown tracked vehicle on a tan base." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205215.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205215.webp" alt="A black and white truck works alongside other vehicles." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/rebel_crew_beside_falcon_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/rebel_crew_beside_falcon_2009.webp" alt="A group of Star Wars minifigures stands beside the Millennium Falcon in a white brick-built hangar." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Rebel crew members beside the Millennium Falcon.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205985.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408946_4205985.webp" alt="Passenger trains standing on parallel curves." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/passenger_trains_on_curves_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/passenger_trains_on_curves_2009.webp" alt="Passenger trains standing on parallel curves." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408947_4206407.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/brickshelf_408947_4206407.webp" alt="A red steam train next to a village with blue roofs." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/red_steam_train_by_blue_roof_village_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/red_steam_train_by_blue_roof_village_2009.webp" alt="A red steam train next to a village with blue roofs." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/blue_glass_front_building.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/blue_glass_front_building.webp" alt="A blue and gray model building has wide translucent wall panels." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/blue_glass_front_building_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/blue_glass_front_building_2009.webp" alt="A blue and gray model building has wide translucent wall panels." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A brick-built building with a blue facade.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection.webp" alt="A black-and-white truck and a yellow vehicle travel along a model city street." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection_2009.webp" alt="A black-and-white truck and a yellow vehicle travel along a model city street." width="1600" height="1067" loading="lazy"></a>
 <figcaption>Traffic on a model street.</figcaption>
 </figure>
 </div>

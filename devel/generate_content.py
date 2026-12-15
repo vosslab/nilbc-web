@@ -144,10 +144,12 @@ def generated_outputs(
 	import site_hooks.builder_profiles
 	import site_hooks.glossary
 	import site_hooks.news
+	import build_galleries
 	import show_photos
 	import venue_photos
 
 	media = show_photos.load_media(root, shows)
+	build_galleries_data = build_galleries.load_galleries(root, media)
 	venue_media = venue_photos.load_venue_photos(root, shows)
 	listed_shows = site_hooks.shows.catalog()
 	regions = (
@@ -164,8 +166,14 @@ def generated_outputs(
 		path = root / relative_path
 		markdown = outputs[path] if path in outputs else path.read_text(encoding="utf-8")
 		outputs[path] = replace_region(markdown, name, content)
-	photo_regions = show_photos.show_photo_regions(media)
 	shows_by_id = {show.id: show for show in shows}
+	for page_id, gallery in build_galleries_data.items():
+		path = root / "site_src" / "builds" / f"{page_id}.md"
+		if not path.exists():
+			raise ValueError(f"build gallery needs page `site_src/builds/{page_id}.md`")
+		markdown = outputs[path] if path in outputs else path.read_text(encoding="utf-8")
+		outputs[path] = replace_region(markdown, "build-gallery", build_galleries.gallery_markdown(gallery, shows_by_id))
+	photo_regions = show_photos.show_photo_regions(media)
 	for path in (root / "site_src" / "shows").glob("*/index.md"):
 		markdown = outputs[path] if path in outputs else path.read_text(encoding="utf-8")
 		show_id = path.parent.name

@@ -19,7 +19,7 @@ Cantigny
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/village_railway_curve.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/village_railway_curve.webp" alt="Rail tracks curve around blue-roofed village buildings and a wooded hillside." width="720" height="540" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/village_railway_curve_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/village_railway_curve_2006.webp" alt="Rail tracks curve around blue-roofed village buildings and a wooded hillside." width="720" height="540" fetchpriority="high"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
@@ -86,56 +86,59 @@ Cantigny
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/vehicles_on_the_rails.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/vehicles_on_the_rails.webp" alt="A light blue car and a red steam locomotive sit among several tracks." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/vehicles_on_the_rails_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/vehicles_on_the_rails_2006.webp" alt="A light blue car and a red steam locomotive sit among several tracks." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2165074.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2165074.webp" alt="A black steam locomotive on a pale stretch of track." width="974" height="553" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/black_steam_locomotive_on_pale_track_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/black_steam_locomotive_on_pale_track_2006.webp" alt="A black steam locomotive on a pale stretch of track." width="974" height="553" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169942.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169942.webp" alt="A red city building beneath a rooftop billboard." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/red_city_building_with_rooftop_billboard_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/red_city_building_with_rooftop_billboard_2006.webp" alt="A red city building beneath a rooftop billboard." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169949.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169949.webp" alt="A jeep and minifigures at a brick-built park entrance." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/jeep_at_park_entrance_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/jeep_at_park_entrance_2006.webp" alt="A jeep and minifigures at a brick-built park entrance." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169952.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_218774_2169952.webp" alt="A wide view of the train layout in Cantigny&#x27;s exhibition room." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/cantigny_exhibition_room_layout_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/cantigny_exhibition_room_layout_2006.webp" alt="A wide view of the train layout in Cantigny&#x27;s exhibition room." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170127.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170127.webp" alt="Brick-built skyscrapers rising above the display." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/skyscrapers_above_display_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/skyscrapers_above_display_2006.webp" alt="Brick-built skyscrapers rising above the display." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170197.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170197.webp" alt="Model trains below a blue elevated structure." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/trains_below_blue_elevated_structure_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/trains_below_blue_elevated_structure_2006.webp" alt="Model trains below a blue elevated structure." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170223.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170223.webp" alt="A sand-colored village populated by minifigures." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/sand_colored_minifigure_village_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/sand_colored_minifigure_village_2006.webp" alt="A sand-colored village populated by minifigures." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170251.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/brickshelf_219373_2170251.webp" alt="A view from above of a city block and model roads." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/club_members_building_at_the_show_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/club_members_building_at_the_show_2006.webp" alt="Two club members lean over a worktable beside the model railway." width="734" height="558" loading="lazy"></a>
+<figcaption>Building at the Cantigny Christmas Show. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane.webp" alt="A blue gantry crane spans the loading lanes beside a row of model containers." width="955" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane_2006.webp" alt="A blue gantry crane spans the loading lanes beside a row of model containers." width="955" height="668" loading="lazy"></a>
 <figcaption>A cargo crane spans the loading area. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/white_easter_train.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/white_easter_train.webp" alt="A white model steam locomotive pulls an open wagon of brightly colored pieces." width="974" height="603" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/white_easter_train_2006.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/white_easter_train_2006.webp" alt="A white model steam locomotive pulls an open wagon of brightly colored pieces." width="974" height="603" loading="lazy"></a>
 <figcaption>A white locomotive and a colorful load. Credit: Brickshelf (Kenn).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2006-12-cantigny/photos/cantigny_glass_floor_plan.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/cantigny_glass_floor_plan.webp" alt="Colored layout plan with the NILTC yard running along an area marked Glass Floor." width="960" height="449" loading="lazy"></a>
-<figcaption>Original plan for the Cantigny Christmas Show display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+## Show layout
+
+<figure>
+<a href="../../assets/images/shows/2006-12-cantigny/photos/cantigny_glass_floor_plan.webp"><img src="../../assets/images/shows/2006-12-cantigny/photos/cantigny_glass_floor_plan.webp" alt="Colored layout plan with the NILTC yard running along an area marked Glass Floor." width="960" height="449" loading="lazy"></a>
+<figcaption>Original plan for the Cantigny Christmas Show display. Credit: Kenn's Brickshelf archive.</figcaption>
+</figure>
 
 ## External links
 

@@ -59,40 +59,40 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 <figcaption>Towers beside the railway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/snowy_watermill.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/snowy_watermill.webp" alt="A gray LEGO watermill with a red wheel sits beside dark water and snow-covered trees." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/snowy_watermill_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/snowy_watermill_2026.webp" alt="A gray LEGO watermill with a red wheel sits beside dark water and snow-covered trees." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Snowy watermill. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars.webp" alt="Minifigures with doughnuts and coffee stand behind two white model police cars with red and blue lights." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars_2026.webp" alt="Minifigures with doughnuts and coffee stand behind two white model police cars with red and blue lights." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Doughnuts and police cars. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/candles_and_a_cake.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/candles_and_a_cake.webp" alt="A white-hatted minifigure stands behind rows of candles while an armored figure holds a cake." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/candles_and_a_cake_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/candles_and_a_cake_2026.webp" alt="A white-hatted minifigure stands behind rows of candles while an armored figure holds a cake." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Candles and a cake. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements.webp" alt="A red LEGO dragon stands above knights and shields on the walls of a gray castle." width="1385" height="1395" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements_2026.webp" alt="A red LEGO dragon stands above knights and shields on the walls of a gray castle." width="1385" height="1395" loading="lazy"></a>
 <figcaption>Dragon on the battlements. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/window_side_tower.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/window_side_tower.webp" alt="A tall gray LEGO tower rises over a crowd of minifigures beside the library windows." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp" alt="A tall gray LEGO tower rises over a crowd of minifigures beside the library windows." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Tower beside the windows. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/mario_and_peach.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/mario_and_peach.webp" alt="LEGO Mario and Princess Peach stand on a red carpet in a gray stone room with arched alcoves and a patterned floor." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/mario_and_peach_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/mario_and_peach_2026.webp" alt="LEGO Mario and Princess Peach stand on a red carpet in a gray stone room with arched alcoves and a patterned floor." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Mario and Princess Peach. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup.webp" alt="Colorful LEGO sports cars stand in two rows along a gray tiled lane." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup_2026.webp" alt="Colorful LEGO sports cars stand in two rows along a gray tiled lane." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Sports car lineup. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/white_model_aircraft.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/white_model_aircraft.webp" alt="Two white and blue futuristic aircraft rest on gray baseplates." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp" alt="Two white and blue futuristic aircraft rest on gray baseplates." width="1440" height="1440" loading="lazy"></a>
 <figcaption>White and blue model aircraft. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/figures_on_checkerboard_floor.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/figures_on_checkerboard_floor.webp" alt="Brick-built figures and furniture stand on a black-and-white tiled floor." width="1440" height="1440" loading="lazy"></a>
-<figcaption>Checkerboard floor scene. Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2026-03-aurora/photos/interstellar_spaceship_variations_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/interstellar_spaceship_variations_2026.webp" alt="Three rows of colorful spacecraft reinterpret one LEGO Interstellar Spaceship design." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Interstellar Spaceship variations inspired by different LEGO themes. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

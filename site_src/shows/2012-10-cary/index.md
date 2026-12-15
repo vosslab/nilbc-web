@@ -17,7 +17,7 @@ Cary
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2012-10-cary/photos/two_haunted_houses.webp"><img src="../../assets/images/shows/2012-10-cary/photos/two_haunted_houses.webp" alt="Two brick-built haunted houses with dark roofs and green siding stand side by side." width="1152" height="864" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2012-10-cary/photos/two_haunted_houses_2012.webp"><img src="../../assets/images/shows/2012-10-cary/photos/two_haunted_houses_2012.webp" alt="Two brick-built haunted houses with dark roofs and green siding stand side by side." width="1152" height="864" fetchpriority="high"></a>
 <figcaption>Two takes on a haunted house.</figcaption>
 </figure>
 
@@ -73,6 +73,12 @@ Cary
 </div>
 
 <!-- END GENERATED: show-calendar -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 

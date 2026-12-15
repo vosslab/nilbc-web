@@ -17,7 +17,7 @@ Tinley Park
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/tinley_park_public_library.webp"><img src="../../assets/images/venues/tinley_park_public_library.webp" alt="Brick-and-glass front entrance of Tinley Park Public Library." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/tinley_park_public_library_2017.webp"><img src="../../assets/images/venues/tinley_park_public_library_2017.webp" alt="Brick-and-glass front entrance of Tinley Park Public Library." width="1200" height="750" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Tinley Park Public Library, 2017.</figcaption>
 </figure>
 

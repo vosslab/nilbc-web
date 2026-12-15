@@ -19,7 +19,7 @@ La Grange, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/skyscrapers_and_track.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/skyscrapers_and_track.webp" alt="A row of blue, green, and tan skyscrapers stands behind the railway." width="720" height="540" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/skyscrapers_and_track_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/skyscrapers_and_track_2006.webp" alt="A row of blue, green, and tan skyscrapers stands behind the railway." width="720" height="540" fetchpriority="high"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
@@ -83,56 +83,59 @@ La Grange, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/long_city_block.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/long_city_block.webp" alt="Model trains and city streets run past a long row of brick-built towers." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/long_city_block_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/long_city_block_2006.webp" alt="Model trains and city streets run past a long row of brick-built towers." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1693999.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1693999.webp" alt="A train seen through a black truss bridge." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/train_through_black_truss_bridge_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/train_through_black_truss_bridge_2006.webp" alt="A train seen through a black truss bridge." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1694011.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1694011.webp" alt="A red steam train beside a blue-roofed village building." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/red_steam_train_by_blue_roof_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/red_steam_train_by_blue_roof_2006.webp" alt="A red steam train beside a blue-roofed village building." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1694019.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175333_1694019.webp" alt="A black cat figure in a brick-built doorway." width="668" height="890" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/black_cat_in_doorway_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/black_cat_in_doorway_2006.webp" alt="A black cat figure in a brick-built doorway." width="668" height="890" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694058.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694058.webp" alt="A silver and black spacecraft-shaped model at track level." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/silver_black_spacecraft_at_track_level_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/silver_black_spacecraft_at_track_level_2006.webp" alt="A silver and black spacecraft-shaped model at track level." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694069.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694069.webp" alt="Several passenger trains lined up across parallel tracks." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/passenger_trains_on_parallel_tracks_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/passenger_trains_on_parallel_tracks_2006.webp" alt="Several passenger trains lined up across parallel tracks." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694087.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694087.webp" alt="A red brick-built dragon near a blue vehicle." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/red_dragon_by_blue_vehicle_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/red_dragon_by_blue_vehicle_2006.webp" alt="A red brick-built dragon near a blue vehicle." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694091.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694091.webp" alt="A gray domed museum lined with columns." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/gray_domed_museum_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/gray_domed_museum_2006.webp" alt="A gray domed museum lined with columns." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694099.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/brickshelf_175337_1694099.webp" alt="A red passenger trolley on the display railway." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/red_passenger_trolley_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/red_passenger_trolley_2006.webp" alt="A red passenger trolley on the display railway." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/pizzeria_and_delivery_vans.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/pizzeria_and_delivery_vans.webp" alt="Two model vehicles stand in front of a white pizzeria with a red roof and awning." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/pizzeria_and_delivery_vans_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/pizzeria_and_delivery_vans_2006.webp" alt="Two model vehicles stand in front of a white pizzeria with a red roof and awning." width="890" height="668" loading="lazy"></a>
 <figcaption>A street scene outside the pizzeria. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/yellow_track_speeder.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/yellow_track_speeder.webp" alt="A small yellow railway speeder stands on track beside minifigures and a brown shed." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/yellow_track_speeder_2006.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/yellow_track_speeder_2006.webp" alt="A small yellow railway speeder stands on track beside minifigures and a brown shed." width="890" height="668" loading="lazy"></a>
 <figcaption>A speeder by the track shed. Credit: Brickshelf (Kenn).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/all_american_railroad_2006_layout_plan.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/all_american_railroad_2006_layout_plan.webp" alt="Railway plan with an open center, a detached table, and groups of parallel tracks on two sides." width="780" height="722" loading="lazy"></a>
-<figcaption>Original planning drawing for the club display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+## Show layout
+
+<figure>
+<a href="../../assets/images/shows/2006-03-all_american_railroad/photos/all_american_railroad_2006_layout_plan.webp"><img src="../../assets/images/shows/2006-03-all_american_railroad/photos/all_american_railroad_2006_layout_plan.webp" alt="Railway plan with an open center, a detached table, and groups of parallel tracks on two sides." width="780" height="722" loading="lazy"></a>
+<figcaption>Original planning drawing for the club display. Credit: Kenn's Brickshelf archive.</figcaption>
+</figure>
 
 ## External links
 

@@ -26,7 +26,7 @@ the [library show directory](library-directory.md).
 
 ## [Downers Grove Public Library, November 2026](2026-11-downers_grove/index.md)
 
-[![Orange brick-built creatures stand inside a double-track curve, with dragons and a stone castle behind them.](../assets/images/shows/2026-11-downers_grove/photos/creatures_by_the_railway.webp){ width="1600" height="1200" }](2026-11-downers_grove/index.md)
+[![Orange brick-built creatures stand inside a double-track curve, with dragons and a stone castle behind them.](../assets/images/shows/2026-11-downers_grove/photos/creatures_by_the_railway_2026.webp){ width="1600" height="1200" }](2026-11-downers_grove/index.md)
 
 </section>
 
@@ -34,7 +34,7 @@ the [library show directory](library-directory.md).
 
 ## [Northbrook Public Library, October 2026](2026-10-northbrook/index.md)
 
-[![A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp){ width="1600" height="1200" loading="lazy" }](2026-10-northbrook/index.md)
+[![A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp){ width="1600" height="1200" loading="lazy" }](2026-10-northbrook/index.md)
 
 </section>
 
@@ -58,7 +58,7 @@ the [library show directory](library-directory.md).
 
 ## [Brickworld - Chicago, June 2026](2026-06-brickworld/index.md)
 
-[![Wabash, Yuengling, and Miller freight cars stand on parallel LEGO tracks in front of blue locomotives.](../assets/images/shows/2026-06-brickworld/photos/freight_yard.webp){ width="1440" height="820" loading="lazy" }](2026-06-brickworld/index.md)
+[![Wabash, Yuengling, and Miller freight cars stand on parallel LEGO tracks in front of blue locomotives.](../assets/images/shows/2026-06-brickworld/photos/freight_yard_2026.webp){ width="1440" height="820" loading="lazy" }](2026-06-brickworld/index.md)
 
 </section>
 
@@ -154,7 +154,7 @@ the [library show directory](library-directory.md).
 
 ## [Joliet Public Library - Ottawa Street Branch, May 2025](2025-05-joliet/index.md)
 
-[![A LEGO railway curves past snow-covered evergreens, a watermill and a brown trestle, with passenger cars in the background.](../assets/images/shows/2025-05-joliet/photos/winter_watermill.webp){ width="1600" height="969" loading="lazy" }](2025-05-joliet/index.md)
+[![A LEGO railway curves past snow-covered evergreens, a watermill and a brown trestle, with passenger cars in the background.](../assets/images/shows/2025-05-joliet/photos/winter_watermill_2025.webp){ width="1600" height="969" loading="lazy" }](2025-05-joliet/index.md)
 
 </section>
 
@@ -162,7 +162,7 @@ the [library show directory](library-directory.md).
 
 ## [Brick Days Omaha, April 2025](2025-04-brick_days/index.md)
 
-[![A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge.](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle.webp){ width="1600" height="819" loading="lazy" }](2025-04-brick_days/index.md)
+[![A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge.](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp){ width="1600" height="819" loading="lazy" }](2025-04-brick_days/index.md)
 
 </section>
 
@@ -202,7 +202,7 @@ the [library show directory](library-directory.md).
 
 ## [Geneva Public Library - Seventh Street, September 2024](2024-09-geneva/index.md)
 
-[![A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands beside the railway.](../assets/images/shows/2024-09-geneva/photos/geneva_library_model.webp){ width="1440" height="1440" loading="lazy" }](2024-09-geneva/index.md)
+[![A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands beside the railway.](../assets/images/shows/2024-09-geneva/photos/geneva_library_model_2024.webp){ width="1440" height="1440" loading="lazy" }](2024-09-geneva/index.md)
 
 </section>
 
@@ -210,7 +210,7 @@ the [library show directory](library-directory.md).
 
 ## [Brickworld - Chicago, June 2024](2024-06-brickworld/index.md)
 
-[![Rows of glowing windows show through the green brick-built skyscraper frames against the dark convention hall.](../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers.webp){ width="672" height="841" loading="lazy" }](2024-06-brickworld/index.md)
+[![Rows of glowing windows show through the green brick-built skyscraper frames against the dark convention hall.](../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp){ width="672" height="841" loading="lazy" }](2024-06-brickworld/index.md)
 
 </section>
 
@@ -218,7 +218,7 @@ the [library show directory](library-directory.md).
 
 ## [Palatine Public Library, May 2024](2024-05-palatine/index.md)
 
-[![A blue LEGO truck carries a load of pigs past a police motorcycle on the model street.](../assets/images/shows/2024-05-palatine/photos/pig_truck.webp){ width="1080" height="1351" loading="lazy" }](2024-05-palatine/index.md)
+[![A blue LEGO truck carries a load of pigs past a police motorcycle on the model street.](../assets/images/shows/2024-05-palatine/photos/pig_truck_2024.webp){ width="1080" height="1351" loading="lazy" }](2024-05-palatine/index.md)
 
 </section>
 
@@ -226,7 +226,7 @@ the [library show directory](library-directory.md).
 
 ## [Huntley Area Public Library, April 2024](2024-04-huntley/index.md)
 
-[![Three-story LEGO buildings line a city block with a red car, fire escapes and a pale green mansard roof.](../assets/images/shows/2024-04-huntley/photos/city_street.webp){ width="972" height="554" loading="lazy" }](2024-04-huntley/index.md)
+[![Three-story LEGO buildings line a city block with a red car, fire escapes and a pale green mansard roof.](../assets/images/shows/2024-04-huntley/photos/city_street_2024.webp){ width="972" height="554" loading="lazy" }](2024-04-huntley/index.md)
 
 </section>
 
@@ -234,7 +234,7 @@ the [library show directory](library-directory.md).
 
 ## [Brick Days Omaha, March 2024](2024-03-brick_days/index.md)
 
-[![A brick-built wheelchair basketball game takes place on a tan court with white lines and a clear backboard.](../assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball.webp){ width="1080" height="1081" loading="lazy" }](2024-03-brick_days/index.md)
+[![A brick-built wheelchair basketball game takes place on a tan court with white lines and a clear backboard.](../assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball_2024.webp){ width="1080" height="1081" loading="lazy" }](2024-03-brick_days/index.md)
 
 </section>
 
@@ -242,7 +242,7 @@ the [library show directory](library-directory.md).
 
 ## [Mount Prospect Public Library, March 2024](2024-03-mount_prospect/index.md)
 
-[![Model locomotives and tank cars line parallel tracks, with a blue smiling steam engine at the right.](../assets/images/shows/2024-03-mount_prospect/photos/locomotives_on_parallel_tracks.webp){ width="1440" height="1440" loading="lazy" }](2024-03-mount_prospect/index.md)
+[![Model locomotives and tank cars line parallel tracks, with a blue smiling steam engine at the right.](../assets/images/shows/2024-03-mount_prospect/photos/locomotives_on_parallel_tracks_2024.webp){ width="1440" height="1440" loading="lazy" }](2024-03-mount_prospect/index.md)
 
 </section>
 
@@ -258,7 +258,7 @@ the [library show directory](library-directory.md).
 
 ## [Nicholas Conservatory & Gardens, January 2024](2024-01-nicholas_conservatory/index.md)
 
-[![A red corner building with black fire escapes stands beside a model street with parked vehicles.](../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building.webp){ width="1600" height="1044" loading="lazy" }](2024-01-nicholas_conservatory/index.md)
+[![A red corner building with black fire escapes stands beside a model street with parked vehicles.](../assets/images/shows/2024-01-nicholas_conservatory/photos/red_corner_building_2024.webp){ width="1600" height="1044" loading="lazy" }](2024-01-nicholas_conservatory/index.md)
 
 </section>
 
@@ -266,7 +266,7 @@ the [library show directory](library-directory.md).
 
 ## [Brickworld Holiday Joy, December 2023](2023-12-brickworld_holiday_joy/index.md)
 
-[![An illuminated train car carries wrapped gifts and two lit Christmas trees.](../assets/images/shows/2023-12-brickworld_holiday_joy/photos/illuminated_gift_car.webp){ width="1600" height="1200" loading="lazy" }](2023-12-brickworld_holiday_joy/index.md)
+[![A dinosaur looms over a gingerbread house decorated with candy canes.](../assets/images/shows/2023-12-brickworld_holiday_joy/photos/dinosaur_and_gingerbread_2023.webp){ width="1440" height="1541" loading="lazy" }](2023-12-brickworld_holiday_joy/index.md)
 
 </section>
 
@@ -274,7 +274,7 @@ the [library show directory](library-directory.md).
 
 ## [Fox River Valley Public Library - Dundee, April 2023](2023-04-east_dundee/index.md)
 
-[![An overhead view of a lighted rooftop patio shows striped umbrellas above the city street.](../assets/images/shows/2023-04-east_dundee/photos/rooftop_patio.webp){ width="732" height="960" loading="lazy" }](2023-04-east_dundee/index.md)
+[![An overhead view of a lighted rooftop patio shows striped umbrellas above the city street.](../assets/images/shows/2023-04-east_dundee/photos/rooftop_patio_2023.webp){ width="732" height="960" loading="lazy" }](2023-04-east_dundee/index.md)
 
 </section>
 
@@ -282,7 +282,7 @@ the [library show directory](library-directory.md).
 
 ## [Villa Park Public Library, March 2023](2023-03-villa_park/index.md)
 
-[![A red station building carries a blue Metra sign for Villa Park.](../assets/images/shows/2023-03-villa_park/photos/villa_park_station.webp){ width="1286" height="1600" loading="lazy" }](2023-03-villa_park/index.md)
+[![A red station building carries a blue Metra sign for Villa Park.](../assets/images/shows/2023-03-villa_park/photos/villa_park_station_2023.webp){ width="1286" height="1600" loading="lazy" }](2023-03-villa_park/index.md)
 
 </section>
 
@@ -290,7 +290,7 @@ the [library show directory](library-directory.md).
 
 ## [Bartlett Public Library District, February 2023](2023-02-bartlett/index.md)
 
-[![Parallel railway tracks pass thick stands of orange, yellow, and green trees.](../assets/images/shows/2023-02-bartlett/photos/woodland_tracks.webp){ width="960" height="658" loading="lazy" }](2023-02-bartlett/index.md)
+[![Parallel railway tracks pass thick stands of orange, yellow, and green trees.](../assets/images/shows/2023-02-bartlett/photos/woodland_tracks_2023.webp){ width="960" height="658" loading="lazy" }](2023-02-bartlett/index.md)
 
 </section>
 
@@ -298,7 +298,7 @@ the [library show directory](library-directory.md).
 
 ## [Nicholas Conservatory & Gardens, January 2023](2023-01-nicholas_conservatory/index.md)
 
-[![Model streets, rail lines, and town buildings spread out beneath the club banner.](../assets/images/shows/2023-01-nicholas_conservatory/photos/railway_display.webp){ width="1284" height="853" loading="lazy" }](2023-01-nicholas_conservatory/index.md)
+[![Model streets, rail lines, and town buildings spread out beneath the club banner.](../assets/images/shows/2023-01-nicholas_conservatory/photos/railway_town_below_club_banner_2023.webp){ width="1284" height="853" loading="lazy" }](2023-01-nicholas_conservatory/index.md)
 
 </section>
 
@@ -306,7 +306,7 @@ the [library show directory](library-directory.md).
 
 ## [20th Annual LEGO Christmas Show - Cantigny, December 2022](2022-12-cantigny/index.md)
 
-[![A Christmas market with red-and-white striped stalls, gifts, and a tall brick-built tree.](../assets/images/shows/2022-12-cantigny/photos/christmas_market.webp){ width="960" height="720" loading="lazy" }](2022-12-cantigny/index.md)
+[![A Christmas market with red-and-white striped stalls, gifts, and a tall brick-built tree.](../assets/images/shows/2022-12-cantigny/photos/christmas_market_2022.webp){ width="960" height="720" loading="lazy" }](2022-12-cantigny/index.md)
 
 </section>
 
@@ -314,7 +314,7 @@ the [library show directory](library-directory.md).
 
 ## [Elk Grove Village Public Library, October 2022](2022-10-elk_grove_village/index.md)
 
-[![Several rows of model trains beneath the Northern Illinois LEGO Train Club banner.](../assets/images/shows/2022-10-elk_grove_village/photos/railway_yard.webp){ width="1600" height="1553" loading="lazy" }](2022-10-elk_grove_village/index.md)
+[![Several rows of model trains beneath the Northern Illinois LEGO Train Club banner.](../assets/images/shows/2022-10-elk_grove_village/photos/railway_yard_2022.webp){ width="1600" height="1553" loading="lazy" }](2022-10-elk_grove_village/index.md)
 
 </section>
 
@@ -322,7 +322,7 @@ the [library show directory](library-directory.md).
 
 ## [Cary Area Public Library, September 2022](2022-09-cary/index.md)
 
-[![A row of brick-built skyscrapers and a white church behind parallel railway tracks.](../assets/images/shows/2022-09-cary/photos/skyscrapers_and_church.webp){ width="960" height="656" loading="lazy" }](2022-09-cary/index.md)
+[![A row of brick-built skyscrapers and a white church behind parallel railway tracks.](../assets/images/shows/2022-09-cary/photos/skyscrapers_and_church_2022.webp){ width="960" height="656" loading="lazy" }](2022-09-cary/index.md)
 
 </section>
 
@@ -330,7 +330,7 @@ the [library show directory](library-directory.md).
 
 ## [Brickworld, June 2022](2022-06-brickworld/index.md)
 
-[![A wide view of the club layout with a blue-roofed castle, curving tracks, and tall green towers.](../assets/images/shows/2022-06-brickworld/photos/castle_layout.webp){ width="1127" height="692" loading="lazy" }](2022-06-brickworld/index.md)
+[![A wide view of the club layout with a blue-roofed castle, curving tracks, and tall green towers.](../assets/images/shows/2022-06-brickworld/photos/castle_layout_2022.webp){ width="1127" height="692" loading="lazy" }](2022-06-brickworld/index.md)
 
 </section>
 
@@ -338,7 +338,7 @@ the [library show directory](library-directory.md).
 
 ## [Brick Days Omaha, April 2022](2022-04-brick_days/index.md)
 
-[![A brown timber coaling tower above a black locomotive near the club banner.](../assets/images/shows/2022-04-brick_days/photos/coaling_tower.webp){ width="1166" height="1600" loading="lazy" }](2022-04-brick_days/index.md)
+[![A brown timber coaling tower above a black locomotive near the club banner.](../assets/images/shows/2022-04-brick_days/photos/coaling_tower_2022.webp){ width="1166" height="1600" loading="lazy" }](2022-04-brick_days/index.md)
 
 </section>
 
@@ -346,7 +346,7 @@ the [library show directory](library-directory.md).
 
 ## [Poplar Creek Public Library, March 2022](2022-03-streamwood/index.md)
 
-[![A gray castle with blue roofs and a round tower above two curving tracks.](../assets/images/shows/2022-03-streamwood/photos/castle_rail_curve.webp){ width="1387" height="1600" loading="lazy" }](2022-03-streamwood/index.md)
+[![A gray castle with blue roofs and a round tower above two curving tracks.](../assets/images/shows/2022-03-streamwood/photos/castle_rail_curve_2022.webp){ width="1387" height="1600" loading="lazy" }](2022-03-streamwood/index.md)
 
 </section>
 
@@ -354,7 +354,7 @@ the [library show directory](library-directory.md).
 
 ## [Geneva Public Library - Seventh Street, February 2022](2022-02-geneva/index.md)
 
-[![A blue-roofed castle beside a brick-built tree and a blue moat.](../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle.webp){ width="960" height="710" loading="lazy" }](2022-02-geneva/index.md)
+[![A blue-roofed castle beside a brick-built tree and a blue moat.](../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle_2022.webp){ width="960" height="710" loading="lazy" }](2022-02-geneva/index.md)
 
 </section>
 
@@ -362,7 +362,7 @@ the [library show directory](library-directory.md).
 
 ## [19th Annual LEGO Christmas Show - Cantigny, December 2021](2021-12-cantigny/index.md)
 
-[![A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers.](../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird.webp){ width="1200" height="1600" loading="lazy" }](2021-12-cantigny/index.md)
+[![A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers.](../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird_2021.webp){ width="1200" height="1600" loading="lazy" }](2021-12-cantigny/index.md)
 
 </section>
 
@@ -370,7 +370,7 @@ the [library show directory](library-directory.md).
 
 ## [Nebraska Brick Days, July 2021](2021-07-brick_days/index.md)
 
-[![Tracks curve around a castle with blue roofs and orange trees in a convention hall lit in blue and green.](../assets/images/shows/2021-07-brick_days/photos/railway_display_under_blue_lights.webp){ width="828" height="475" loading="lazy" }](2021-07-brick_days/index.md)
+[![Tracks curve around a castle with blue roofs and orange trees in a convention hall lit in blue and green.](../assets/images/shows/2021-07-brick_days/photos/railway_display_under_blue_lights_2021.webp){ width="828" height="475" loading="lazy" }](2021-07-brick_days/index.md)
 
 </section>
 
@@ -378,7 +378,7 @@ the [library show directory](library-directory.md).
 
 ## [18th Annual LEGO Christmas Show - Cantigny, December 2019](2019-12-cantigny/index.md)
 
-[![A winding brick-built town and railway fill an island display in front of a fireplace and club banner.](../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview.webp){ width="1600" height="1066" loading="lazy" }](2019-12-cantigny/index.md)
+[![A winding brick-built town and railway fill an island display in front of a fireplace and club banner.](../assets/images/shows/2019-12-cantigny/photos/cantigny_layout_overview_2019.webp){ width="1600" height="1066" loading="lazy" }](2019-12-cantigny/index.md)
 
 </section>
 
@@ -386,7 +386,7 @@ the [library show directory](library-directory.md).
 
 ## [Schaumburg Township District Library - Central Library, September 2019](2019-09-schaumburg/index.md)
 
-[![Red and white model buildings, street vehicles, and minifigures sit inside a curve in the railway.](../assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve.webp){ width="1600" height="1066" loading="lazy" }](2019-09-schaumburg/index.md)
+[![Red and white model buildings, street vehicles, and minifigures sit inside a curve in the railway.](../assets/images/shows/2019-09-schaumburg/photos/buildings_inside_the_curve_2019.webp){ width="1600" height="1066" loading="lazy" }](2019-09-schaumburg/index.md)
 
 </section>
 
@@ -394,7 +394,7 @@ the [library show directory](library-directory.md).
 
 ## [Brick Days Omaha, March 2019](2019-03-brick_days/index.md)
 
-[![Railway tracks curve between a red-roofed building and long rows of yellow crops.](../assets/images/shows/2019-03-brick_days/photos/railway_curve_and_cornfield.webp){ width="960" height="772" loading="lazy" }](2019-03-brick_days/index.md)
+[![Railway tracks curve between a red-roofed building and long rows of yellow crops.](../assets/images/shows/2019-03-brick_days/photos/railway_curve_and_cornfield_2019.webp){ width="960" height="772" loading="lazy" }](2019-03-brick_days/index.md)
 
 </section>
 
@@ -402,7 +402,7 @@ the [library show directory](library-directory.md).
 
 ## [Bloomingdale Public Library, February 2019](2019-02-bloomingdale/index.md)
 
-[![A red-and-silver locomotive sits beside matching cars in an open-sided brick-built rail shed.](../assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed.webp){ width="1600" height="1066" loading="lazy" }](2019-02-bloomingdale/index.md)
+[![A red-and-silver locomotive sits beside matching cars in an open-sided brick-built rail shed.](../assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed_2019.webp){ width="1600" height="1066" loading="lazy" }](2019-02-bloomingdale/index.md)
 
 </section>
 
@@ -410,7 +410,7 @@ the [library show directory](library-directory.md).
 
 ## [17th Annual LEGO Christmas Show - Cantigny, December 2018](2018-12-cantigny/index.md)
 
-[![A wide view of the central brick-built city layout beneath the ceiling beams and holiday fireplace at Cantigny.](../assets/images/shows/2018-12-cantigny/photos/cantigny_layout_overview.webp){ width="1600" height="1066" loading="lazy" }](2018-12-cantigny/index.md)
+[![A wide view of the central brick-built city layout beneath the ceiling beams and holiday fireplace at Cantigny.](../assets/images/shows/2018-12-cantigny/photos/cantigny_layout_overview_2018.webp){ width="1600" height="1066" loading="lazy" }](2018-12-cantigny/index.md)
 
 </section>
 
@@ -418,7 +418,7 @@ the [library show directory](library-directory.md).
 
 ## [Gail Borden Public Library, November 2018](2018-11-elgin/index.md)
 
-[![A wide view of the brick-built city layout shows tall tan and green towers and tracks beside the display edge.](../assets/images/shows/2018-11-elgin/photos/exhibit_overview.webp){ width="1600" height="1066" loading="lazy" }](2018-11-elgin/index.md)
+[![A wide view of the brick-built city layout shows tall tan and green towers and tracks beside the display edge.](../assets/images/shows/2018-11-elgin/photos/skyscrapers_over_the_railway_2018.webp){ width="1600" height="1066" loading="lazy" }](2018-11-elgin/index.md)
 
 </section>
 
@@ -426,7 +426,7 @@ the [library show directory](library-directory.md).
 
 ## [Tinley Park Public Library, October 2018](2018-10-tinley_park/index.md)
 
-[![Twin green towers stand above a bridge and model harbor, with a club banner behind the display.](../assets/images/shows/2018-10-tinley_park/photos/waterfront_towers.webp){ width="1600" height="1066" loading="lazy" }](2018-10-tinley_park/index.md)
+[![Twin green towers stand above a bridge and model harbor, with a club banner behind the display.](../assets/images/shows/2018-10-tinley_park/photos/waterfront_towers_2018.webp){ width="1600" height="1066" loading="lazy" }](2018-10-tinley_park/index.md)
 
 </section>
 
@@ -434,7 +434,7 @@ the [library show directory](library-directory.md).
 
 ## [Brickworld, June 2018](2018-06-brickworld/index.md)
 
-[![Tall tan and green towers rise above a large brick-built city display in the convention hall.](../assets/images/shows/2018-06-brickworld/photos/convention_city_layout.webp){ width="1600" height="1066" loading="lazy" }](2018-06-brickworld/index.md)
+[![Tall tan and green towers rise above a large brick-built city display in the convention hall.](../assets/images/shows/2018-06-brickworld/photos/convention_city_layout_2018.webp){ width="1600" height="1066" loading="lazy" }](2018-06-brickworld/index.md)
 
 </section>
 
@@ -442,7 +442,7 @@ the [library show directory](library-directory.md).
 
 ## [Oak Lawn Public Library, April 2018](2018-04-oak_lawn/index.md)
 
-[![Red, white, and dark brick-built skyscrapers rise behind a model street and two parallel tracks.](../assets/images/shows/2018-04-oak_lawn/photos/skyline_along_the_tracks.webp){ width="1600" height="1066" loading="lazy" }](2018-04-oak_lawn/index.md)
+[![Red, white, and dark brick-built skyscrapers rise behind a model street and two parallel tracks.](../assets/images/shows/2018-04-oak_lawn/photos/skyline_along_the_tracks_2018.webp){ width="1600" height="1066" loading="lazy" }](2018-04-oak_lawn/index.md)
 
 </section>
 
@@ -450,7 +450,7 @@ the [library show directory](library-directory.md).
 
 ## [Palatine Public Library, March 2018](2018-03-palatine/index.md)
 
-[![Parallel tracks curve around a brick-built city with a tan skyscraper and a tall green tower.](../assets/images/shows/2018-03-palatine/photos/city_layout.webp){ width="1600" height="1066" loading="lazy" }](2018-03-palatine/index.md)
+[![Parallel tracks curve around a brick-built city with a tan skyscraper and a tall green tower.](../assets/images/shows/2018-03-palatine/photos/city_layout_2018.webp){ width="1600" height="1066" loading="lazy" }](2018-03-palatine/index.md)
 
 </section>
 
@@ -458,7 +458,7 @@ the [library show directory](library-directory.md).
 
 ## [Brick Days Omaha, March 2018](2018-03-brick_days/index.md)
 
-[![Parallel tracks run past a green field and toward a dark model tower in a hall.](../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape.webp){ width="800" height="600" loading="lazy" }](2018-03-brick_days/index.md)
+[![Parallel tracks run past a green field and toward a dark model tower in a hall.](../assets/images/shows/2018-03-brick_days/photos/twin_tracks_and_landscape_2018.webp){ width="800" height="600" loading="lazy" }](2018-03-brick_days/index.md)
 
 </section>
 
@@ -466,7 +466,7 @@ the [library show directory](library-directory.md).
 
 ## [Chicago Choral Artists Fundraiser Show - River Forest, IL, February 2018](2018-02-choral_fundraiser/index.md)
 
-[![Orange locomotives and containers line parallel tracks beside a white brick-built freight building.](../assets/images/shows/2018-02-choral_fundraiser/photos/freight_building.webp){ width="1600" height="1066" loading="lazy" }](2018-02-choral_fundraiser/index.md)
+[![Orange locomotives and containers line parallel tracks beside a white brick-built freight building.](../assets/images/shows/2018-02-choral_fundraiser/photos/freight_building_2018.webp){ width="1600" height="1066" loading="lazy" }](2018-02-choral_fundraiser/index.md)
 
 </section>
 
@@ -474,7 +474,15 @@ the [library show directory](library-directory.md).
 
 ## [16th Annual LEGO Christmas Show - Warrenville, IL, December 2017](2017-12-warrenville_lego_christmas/index.md)
 
-[![Long display tables in the gym hold a model railway loop, a skyline, a medieval landscape and an airport.](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/warrenville_gym_display.webp){ width="1600" height="1066" loading="lazy" }](2017-12-warrenville_lego_christmas/index.md)
+[![Long display tables in the gym hold a model railway loop, a skyline, a medieval landscape and an airport.](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/warrenville_gym_display_2017.webp){ width="1600" height="1066" loading="lazy" }](2017-12-warrenville_lego_christmas/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Elk Grove Village Public Library, October 2017](2017-10-elk_grove_village/index.md)
+
+[![Kevin Koehler’s green KLX Towers rise above the display in front of the club banner.](../assets/images/shows/2017-10-elk_grove_village/photos/klx_towers_and_club_banner_2017.webp){ width="1600" height="900" loading="lazy" }](2017-10-elk_grove_village/index.md)
 
 </section>
 
@@ -482,7 +490,7 @@ the [library show directory](library-directory.md).
 
 ## [Brickworld Chicago, June 2016](2016-06-brickworld/index.md)
 
-[![A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night.](../assets/images/shows/2016-06-brickworld/photos/paris_night.webp){ width="900" height="600" loading="lazy" }](2016-06-brickworld/index.md)
+[![A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night.](../assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp){ width="900" height="600" loading="lazy" }](2016-06-brickworld/index.md)
 
 </section>
 
@@ -490,7 +498,7 @@ the [library show directory](library-directory.md).
 
 ## [Chicago Choral Artists Fundraiser - River Forest, May 2016](2016-05-choral_fundraiser/index.md)
 
-[![Tall green towers, a white train and brick-built city streets fill display tables under a gym's basketball hoops.](../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout.webp){ width="1138" height="720" loading="lazy" }](2016-05-choral_fundraiser/index.md)
+[![Tall green towers, a white train and brick-built city streets fill display tables under a gym's basketball hoops.](../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp){ width="1138" height="720" loading="lazy" }](2016-05-choral_fundraiser/index.md)
 
 </section>
 
@@ -498,7 +506,7 @@ the [library show directory](library-directory.md).
 
 ## [Oak Lawn Public Library, April 2016](2016-04-oak_lawn/index.md)
 
-[![Model cars and trucks pass a row of storefronts alongside parallel railway tracks, with a white train in the distance.](../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts.webp){ width="1075" height="697" loading="lazy" }](2016-04-oak_lawn/index.md)
+[![Model cars and trucks pass a row of storefronts alongside parallel railway tracks, with a white train in the distance.](../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp){ width="1075" height="697" loading="lazy" }](2016-04-oak_lawn/index.md)
 
 </section>
 
@@ -506,7 +514,7 @@ the [library show directory](library-directory.md).
 
 ## [Geneva History Center, March 2016](2016-03-geneva_history_center/index.md)
 
-[![Parallel tracks pass brick-built storefronts, a red barn and a white wind turbine.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm.webp){ width="980" height="510" loading="lazy" }](2016-03-geneva_history_center/index.md)
+[![Parallel tracks pass brick-built storefronts, a red barn and a white wind turbine.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp){ width="980" height="510" loading="lazy" }](2016-03-geneva_history_center/index.md)
 
 </section>
 
@@ -514,7 +522,7 @@ the [library show directory](library-directory.md).
 
 ## [DuPage County Historical Museum, February 2016](2016-02-dupage_history_museum/index.md)
 
-[![A blue-lit Eiffel Tower rises over a brick-built town at a railway curve.](../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway.webp){ width="560" height="405" loading="lazy" }](2016-02-dupage_history_museum/index.md)
+[![A blue-lit Eiffel Tower rises over a brick-built town at a railway curve.](../assets/images/shows/2016-02-dupage_history_museum/photos/illuminated_tower_by_railway_2016.webp){ width="560" height="405" loading="lazy" }](2016-02-dupage_history_museum/index.md)
 
 </section>
 
@@ -522,7 +530,15 @@ the [library show directory](library-directory.md).
 
 ## [Addison Public Library, October 2013](2013-10-addison/index.md)
 
-[![Tracks curve past a brick factory, a tall gray tower, and storefronts beside bright library windows.](../assets/images/shows/2013-10-addison/photos/addison_library_layout.webp){ width="1152" height="864" loading="lazy" }](2013-10-addison/index.md)
+[![Tracks curve past a brick factory, a tall gray tower, and storefronts beside bright library windows.](../assets/images/shows/2013-10-addison/photos/addison_library_layout_2013.webp){ width="1152" height="864" loading="lazy" }](2013-10-addison/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Crystal Lake Public Library, September 2013](2013-09-crystal_lake/index.md)
+
+[![Railway tracks curve around an Area 51 scene and a gray brick-built castle with red roofs.](../assets/images/shows/2013-09-crystal_lake/photos/castle_and_area_51_layout_2013.webp){ width="1600" height="828" loading="lazy" }](2013-09-crystal_lake/index.md)
 
 </section>
 
@@ -530,7 +546,7 @@ the [library show directory](library-directory.md).
 
 ## [Wizard World Chicago, August 2013](2013-08-wizard_world/index.md)
 
-[![Large brick mosaics and miniature buildings stand beneath the club banner.](../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics.webp){ width="1152" height="864" loading="lazy" }](2013-08-wizard_world/index.md)
+[![Large brick mosaics and miniature buildings stand beneath the club banner.](../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics_2013.webp){ width="1152" height="864" loading="lazy" }](2013-08-wizard_world/index.md)
 
 </section>
 
@@ -538,7 +554,7 @@ the [library show directory](library-directory.md).
 
 ## [Brickworld, June 2013](2013-06-brickworld/index.md)
 
-[![Trains and city buildings line a long convention display behind a low metal railing.](../assets/images/shows/2013-06-brickworld/photos/brickworld_club_layout.webp){ width="1152" height="864" loading="lazy" }](2013-06-brickworld/index.md)
+[![Trains and city buildings line a long convention display behind a low metal railing.](../assets/images/shows/2013-06-brickworld/photos/brickworld_club_layout_2013.webp){ width="1152" height="864" loading="lazy" }](2013-06-brickworld/index.md)
 
 </section>
 
@@ -546,7 +562,7 @@ the [library show directory](library-directory.md).
 
 ## [Geneva Public Library - James Street, March 2013](2013-03-geneva/index.md)
 
-[![Parallel tracks pass miniature storefronts and towers beneath the club banner.](../assets/images/shows/2013-03-geneva/photos/geneva_layout.webp){ width="1152" height="864" loading="lazy" }](2013-03-geneva/index.md)
+[![Parallel tracks pass miniature storefronts and towers beneath the club banner.](../assets/images/shows/2013-03-geneva/photos/geneva_layout_2013.webp){ width="1152" height="864" loading="lazy" }](2013-03-geneva/index.md)
 
 </section>
 
@@ -554,7 +570,7 @@ the [library show directory](library-directory.md).
 
 ## [Cantigny, December 2012](2012-12-cantigny/index.md)
 
-[![Tracks curve around a model street and a broad red building, with wreaths hanging in the windows behind the display.](../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner.webp){ width="864" height="648" loading="lazy" }](2012-12-cantigny/index.md)
+[![Tracks curve around a model street and a broad red building, with wreaths hanging in the windows behind the display.](../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner_2012.webp){ width="864" height="648" loading="lazy" }](2012-12-cantigny/index.md)
 
 </section>
 
@@ -562,7 +578,7 @@ the [library show directory](library-directory.md).
 
 ## [Cary Area Public Library, October 2012](2012-10-cary/index.md)
 
-[![Two brick-built haunted houses with dark roofs and green siding stand side by side.](../assets/images/shows/2012-10-cary/photos/two_haunted_houses.webp){ width="1152" height="864" loading="lazy" }](2012-10-cary/index.md)
+[![Two brick-built haunted houses with dark roofs and green siding stand side by side.](../assets/images/shows/2012-10-cary/photos/two_haunted_houses_2012.webp){ width="1152" height="864" loading="lazy" }](2012-10-cary/index.md)
 
 </section>
 
@@ -570,7 +586,7 @@ the [library show directory](library-directory.md).
 
 ## [Cantigny, December 2011](2011-12-cantigny/index.md)
 
-[![A broad brick-built railway and city display on black-skirted tables beneath a wooden ceiling.](../assets/images/shows/2011-12-cantigny/photos/cantigny_491127_img_0043.webp){ width="1600" height="1066" loading="lazy" }](2011-12-cantigny/index.md)
+[![A broad brick-built railway and city display on black-skirted tables beneath a wooden ceiling.](../assets/images/shows/2011-12-cantigny/photos/broad_display_overview_2011.webp){ width="1600" height="1066" loading="lazy" }](2011-12-cantigny/index.md)
 
 </section>
 
@@ -578,7 +594,7 @@ the [library show directory](library-directory.md).
 
 ## [Crystal Lake Public Library, September 2011](2011-09-crystal_lake/index.md)
 
-[![A LEGO fantasy landscape combines timber-framed houses, a hilltop castle, wooded slopes, waterways and an arched railway viaduct.](../assets/images/shows/2011-09-crystal_lake/photos/brickshelf_483816_5185909.webp){ width="1600" height="1067" loading="lazy" }](2011-09-crystal_lake/index.md)
+[![A LEGO fantasy landscape combines timber-framed houses, a hilltop castle, wooded slopes, waterways and an arched railway viaduct.](../assets/images/shows/2011-09-crystal_lake/photos/fantasy_landscape_and_railway_viaduct_2011.webp){ width="1600" height="1067" loading="lazy" }](2011-09-crystal_lake/index.md)
 
 </section>
 
@@ -586,7 +602,7 @@ the [library show directory](library-directory.md).
 
 ## [Brickworld, June 2011](2011-06-brickworld/index.md)
 
-[![A large brick-built city skyline and waterfront beneath a Northern Illinois LEGO Train Club website banner.](../assets/images/shows/2011-06-brickworld/photos/brickworld_2011_city_waterfront.webp){ width="1600" height="1067" loading="lazy" }](2011-06-brickworld/index.md)
+[![A large brick-built city skyline and waterfront beneath a Northern Illinois LEGO Train Club website banner.](../assets/images/shows/2011-06-brickworld/photos/brickworld_city_waterfront_2011.webp){ width="1600" height="1067" loading="lazy" }](2011-06-brickworld/index.md)
 
 </section>
 
@@ -594,7 +610,7 @@ the [library show directory](library-directory.md).
 
 ## [Geneva History Center, April 2011](2011-04-geneva_history_center/index.md)
 
-[![A LEGO city and railway section has curved tracks, passenger trains, an elevated line, multistory buildings and street vehicles.](../assets/images/shows/2011-04-geneva_history_center/photos/brickshelf_471573_5010375.webp){ width="1600" height="1067" loading="lazy" }](2011-04-geneva_history_center/index.md)
+[![A LEGO city and railway section has curved tracks, passenger trains, an elevated line, multistory buildings and street vehicles.](../assets/images/shows/2011-04-geneva_history_center/photos/city_and_railway_section_2011.webp){ width="1600" height="1067" loading="lazy" }](2011-04-geneva_history_center/index.md)
 
 </section>
 
@@ -602,7 +618,7 @@ the [library show directory](library-directory.md).
 
 ## [Geneva Public Library - James Street, March 2011](2011-03-geneva/index.md)
 
-[![An elevated railway curves around a LEGO city with red and brown towers, a blue-and-white building, and trees.](../assets/images/shows/2011-03-geneva/photos/geneva_2011_img_0169.webp){ width="1600" height="1067" loading="lazy" }](2011-03-geneva/index.md)
+[![An elevated railway curves around a LEGO city with red and brown towers, a blue-and-white building, and trees.](../assets/images/shows/2011-03-geneva/photos/elevated_city_railway_2011.webp){ width="1600" height="1067" loading="lazy" }](2011-03-geneva/index.md)
 
 </section>
 
@@ -610,7 +626,7 @@ the [library show directory](library-directory.md).
 
 ## [LEGO® Kidsfest - Chicago, October 2010](2010-10-lego_kidsfest/index.md)
 
-[![An L-shaped LEGO train display stretches across blue carpet in a convention hall.](../assets/images/shows/2010-10-lego_kidsfest/photos/kidsfest_layout_from_above.webp){ width="1600" height="1200" loading="lazy" }](2010-10-lego_kidsfest/index.md)
+[![An L-shaped LEGO train display stretches across blue carpet in a convention hall.](../assets/images/shows/2010-10-lego_kidsfest/photos/kidsfest_layout_from_above_2010.webp){ width="1600" height="1200" loading="lazy" }](2010-10-lego_kidsfest/index.md)
 
 </section>
 
@@ -618,7 +634,15 @@ the [library show directory](library-directory.md).
 
 ## [St. Charles Scarecrow Fest, October 2010](2010-10-st_charles_scarecrow_fest/index.md)
 
-[![Brick-built towers and trains fill a display beneath the club banner.](../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout.webp){ width="1152" height="864" loading="lazy" }](2010-10-st_charles_scarecrow_fest/index.md)
+[![Brick-built towers and trains fill a display beneath the club banner.](../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout_2010.webp){ width="1152" height="864" loading="lazy" }](2010-10-st_charles_scarecrow_fest/index.md)
+
+</section>
+
+<section markdown="1">
+
+## [Oak Lawn Public Library, February 2010](2010-02-oak_lawn/index.md)
+
+[![A wide view of the brick-built city, with railways, streets, and towers.](../assets/images/shows/2010-02-oak_lawn/photos/city_layout_overview_2010.webp){ width="1600" height="1067" loading="lazy" }](2010-02-oak_lawn/index.md)
 
 </section>
 
@@ -626,7 +650,7 @@ the [library show directory](library-directory.md).
 
 ## [1st Midwest LEGO Train Show, December 2003](2003-12-midwest_lego_train/index.md)
 
-[![Parallel LEGO railway tracks pass a dense town of multistory buildings, a narrow tower, trees and a vertical LEGO sign.](../assets/images/shows/2003-12-midwest_lego_train/photos/brickshelf_65252_593798.webp){ width="640" height="480" loading="lazy" }](2003-12-midwest_lego_train/index.md)
+[![Parallel LEGO railway tracks pass a dense town of multistory buildings, a narrow tower, trees and a vertical LEGO sign.](../assets/images/shows/2003-12-midwest_lego_train/photos/town_and_railway_overview_2003.webp){ width="640" height="480" loading="lazy" }](2003-12-midwest_lego_train/index.md)
 
 </section>
 
@@ -634,7 +658,7 @@ the [library show directory](library-directory.md).
 
 ## [Train Collectors Association National Convention, June 2002](2002-06-tca_convention/index.md)
 
-[![A red LEGO station and platform border railway tracks, with trees, town streets and a white police building behind.](../assets/images/shows/2002-06-tca_convention/photos/brickshelf_20798_203706.webp){ width="800" height="600" loading="lazy" }](2002-06-tca_convention/index.md)
+[![A red LEGO station and platform border railway tracks, with trees, town streets and a white police building behind.](../assets/images/shows/2002-06-tca_convention/photos/station_and_town_section_2002.webp){ width="800" height="600" loading="lazy" }](2002-06-tca_convention/index.md)
 
 </section>
 
@@ -642,8 +666,20 @@ the [library show directory](library-directory.md).
 
 ## Historic public albums
 
+- [Arlington Heights Memorial Library, 2023](2023-09-arlington_heights/index.md) &middot; [Show photos in the library's October 2023 report](https://www.ahml.info/sites/default/files/2023-10/DONE%20-%20October%202023%20Director%27s%20Report.pdf#page=11) by Arlington Heights Memorial Library.
+- [Brickworld - Chicago, 2023](2023-06-brickworld/index.md) &middot; [Photos of Roger Snow's and Chris Rozek's nominated builds](https://brickworld.com/awards-winners?eventid=23) by Brickworld.
 - [18th Annual LEGO Christmas Show - Cantigny, 2019](2019-12-cantigny/index.md) &middot; [2019 Cantigny show album](https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/) by Cale Leiphart.
 - [17th Annual LEGO Christmas Show - Cantigny, 2018](2018-12-cantigny/index.md) &middot; [2018 Cantigny show album](https://www.flickr.com/photos/steampoweredbricks/albums/72157676650475428/) by Cale Leiphart.
+- [Brick Days Omaha, 2018](2018-03-brick_days/index.md) &middot; [The club’s Union Pacific SD70 at Brick Days](https://www.flickr.com/photos/stash2sixx/26890853918/) by Adam Stasiek.
+- [Brick Days Omaha, 2018](2018-03-brick_days/index.md) &middot; [Brick Days convention photos](https://www.flickr.com/photos/stash2sixx/albums/72157664595927747/) by Adam Stasiek. Covers displays from multiple exhibitors.
+- [Brickworld, 2017](2017-06-brickworld/index.md) &middot; [Brickworld 2017 report with the NILTC layout](https://brickmodelrailroader.com/index.php/2017/06/27/brickworld-2017-event-report/) by Cale Leiphart.
+- [Brickworld, 2017](2017-06-brickworld/index.md) &middot; [Locomotives in the club’s Brickworld rail yard](https://www.flickr.com/photos/steampoweredbricks/34749962623/) by Cale Leiphart.
+- [Geneva Public Library - James Street, 2017](2017-03-geneva/index.md) &middot; [Photos of Union Pacific Big Boy 4017 at its first show](https://www.eurobricks.com/forum/forums/topic/148336-new-moc-union-pacific-4017-big-boy/) by American Brick Locomotive Works. The builder photographed the locomotive on the Geneva club layout.
+- [Arlington Heights Memorial Library, 2017](2017-02-arlington_heights/index.md) &middot; [Show photos in the library's February 2017 report](https://www.ahml.info/sites/default/files/2018-08/February%202017%20Board%20Packet.pdf#page=139) by Arlington Heights Memorial Library.
+- [Cantigny, 2015](2015-12-cantigny/index.md) &middot; [2015 Cantigny show photos](https://blog.jakeparrillo.com/2015/12/lego-train-show-at-cantigny.html) by Jake Parrillo.
+- [Oak Lawn Public Library, 2014](2014-04-oak_lawn/index.md) &middot; [2014 Oak Lawn show photos](https://patch.com/illinois/beverly-mtgreenwood/lego-train-show-chugs-oak-lawn-0) by Oak Lawn Public Library, via Patch.
+- [Cantigny, 2013](2013-12-cantigny/index.md) &middot; [2013 Cantigny show photos](https://railroadkids.blogspot.com/2013/12/wheaton-lego-train-club-christmas-show.html) by Railroad Kids.
+- [DuPage County Historical Museum, 2013](2013-02-dupage_history_museum/index.md) &middot; [2013 DuPage LEGO Train Show photos](https://wheatonparkdistrict.com/wp-content/uploads/DCHM_AnnualReportFinal2013.pdf#page=5) by Nellie Hertenstein / DuPage County Historical Museum.
 - [Cantigny, 2011](2011-12-cantigny/index.md) &middot; [Cantigny show album](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126) by ErasureMode.
 - [Crystal Lake Public Library, 2011](2011-09-crystal_lake/index.md) &middot; [Crystal Lake library show album](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=483816) by ErasureMode.
 - [Brickworld, 2011](2011-06-brickworld/index.md) &middot; [Brickworld show album](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164) by ErasureMode.

@@ -18,6 +18,15 @@ La Grange, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2003-03-all_american_railroad/photos/railroad_show_layout_overview_2003.webp"><img src="../../assets/images/shows/2003-03-all_american_railroad/photos/railroad_show_layout_overview_2003.webp" alt="A LEGO railway layout with a red brick-built building in a gym full of model train displays." width="500" height="375" fetchpriority="high"></a>
+<figcaption>The club layout at the 2003 All American Railroad Show.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -77,6 +86,27 @@ La Grange, IL
 ## The display
 
 The club brought a reduced layout to the railroad show.
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2003-03-all_american_railroad/photos/club_layout_visitors_2003.webp"><img src="../../assets/images/shows/2003-03-all_american_railroad/photos/club_layout_visitors_2003.webp" alt="Visitors look across the green tracks, raised railway, and buildings on the club display." width="150" height="113" loading="lazy"></a>
+<figcaption>Visitors beside the club’s railway. The club archive preserves this view as a thumbnail.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://web.archive.org/web/20030410210342/http://www.niltc.org/events/shows/2003-03-lagrange/) &middot; Brian Williams / NILTC archive.
+
+<!-- END GENERATED: show-photo-credit -->
 
 ## External links
 

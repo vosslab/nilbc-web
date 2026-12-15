@@ -18,7 +18,7 @@ if (typeof viewer?.showModal === "function") {
   const next = viewer.querySelector("[data-photo-viewer-next]");
   const photos = [
     ...document.querySelectorAll(
-      "main .show-record figure.show-photo > a[href]:not(.show-video) > img",
+      "main .show-record .show-photo:not(.show-photo--flyer, .show-photo--venue) > a[href]:not(.show-video) > img",
     ),
   ].flatMap((image) => {
     const link = image.parentElement;

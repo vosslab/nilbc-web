@@ -17,7 +17,7 @@ Westin North Shore Hotel, Wheeling, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/airport_and_railway.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/airport_and_railway.webp" alt="Curving railway tracks surround a brick-built airfield, control towers, and harbor." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/airport_and_railway_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/airport_and_railway_2009.webp" alt="Curving railway tracks surround a brick-built airfield, control towers, and harbor." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -78,38 +78,38 @@ Westin North Shore Hotel, Wheeling, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building.webp" alt="A blue modern building has a glowing purple wall beside its railway siding." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building_2009.webp" alt="A blue modern building has a glowing purple wall beside its railway siding." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185708.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185708.webp" alt="Brick-built city buildings between a road and an elevated railway." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/city_buildings_and_elevated_railway_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/city_buildings_and_elevated_railway_2009.webp" alt="Brick-built city buildings between a road and an elevated railway." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185928.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185928.webp" alt="A close view of people and equipment inside an open-backed brick model." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/open_backed_model_interior_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/open_backed_model_interior_2009.webp" alt="A close view of people and equipment inside an open-backed brick model." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185932.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4185932.webp" alt="A small red warehouse beside the railway." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/red_warehouse_by_railway_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/red_warehouse_by_railway_2009.webp" alt="A small red warehouse beside the railway." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186248.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186248.webp" alt="A storefront with a dark awning near the railway layout." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/storefront_with_dark_awning_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/storefront_with_dark_awning_2009.webp" alt="A storefront with a dark awning near the railway layout." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186318.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186318.webp" alt="Ships and figures in a blue model harbor." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/blue_harbor_with_ships_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/blue_harbor_with_ships_2009.webp" alt="Ships and figures in a blue model harbor." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186352.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389165_4186352.webp" alt="A green railway station with a pale roof." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/green_railway_station_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/green_railway_station_2009.webp" alt="A green railway station with a pale roof." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194448.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194448.webp" alt="The club&#x27;s city and railway viewed across the convention ballroom." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/club_layout_in_convention_ballroom_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/club_layout_in_convention_ballroom_2009.webp" alt="The club&#x27;s city and railway viewed across the convention ballroom." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194483.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickshelf_389170_4194483.webp" alt="A city layout with aircraft on the roofs." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/rooftop_aircraft_city_layout_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/rooftop_aircraft_city_layout_2009.webp" alt="A city layout with aircraft on the roofs." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/green_train_under_overpass.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/green_train_under_overpass.webp" alt="Green model locomotives sit below an elevated railway and beside a gray road." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/green_train_under_overpass_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/green_train_under_overpass_2009.webp" alt="Green model locomotives sit below an elevated railway and beside a gray road." width="1600" height="1067" loading="lazy"></a>
 <figcaption>Green locomotives below the elevated track.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/blue_canal_through_city.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/blue_canal_through_city.webp" alt="City streets and railway tracks border a blue model canal beside a red-and-gray arch." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/blue_canal_through_city_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/blue_canal_through_city_2009.webp" alt="City streets and railway tracks border a blue model canal beside a red-and-gray arch." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A canal through the brick-built city.</figcaption>
 </figure>
 </div>

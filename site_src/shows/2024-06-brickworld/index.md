@@ -17,8 +17,8 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers.webp" alt="Rows of glowing windows show through the green brick-built skyscraper frames against the dark convention hall." width="672" height="841" fetchpriority="high"></a>
-<figcaption>Green towers after dark. Credit: NILTC Instagram post.</figcaption>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp" alt="Rows of glowing windows show through the green brick-built skyscraper frames against the dark convention hall." width="672" height="841" fetchpriority="high"></a>
+<figcaption>Kevin Koehler’s KLX Towers after dark. Credit: NILTC Instagram post.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -49,7 +49,7 @@ Anna, Celeste, DT, Kerry, Kevin K., Mark, Matt, Michael, Mike, Neil, Roger, Stas
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=UwC5JZBkxX4">
-<img src="../../assets/images/shows/2024-06-brickworld/photos/brickworld_video_2024_poster.webp" alt="A LEGO city with green lattice towers, skyscrapers, streets, and trains along the front." width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2024-06-brickworld/photos/club_city_train_layout_2024_poster.webp" alt="A LEGO city with green lattice towers, skyscrapers, streets, and trains along the front." width="1280" height="720" loading="lazy">
 <span>Watch 2024 layout</span></a>
 <figcaption>LEGO City And Train Layout By Northern Illinois LEGO Train Club - Brickworld Chicago 2024. Video from <a href="https://www.youtube.com/@AdamsBrickJunction">Adam's Brick Junction</a>.</figcaption>
 </figure>
@@ -58,7 +58,7 @@ Anna, Celeste, DT, Kerry, Kevin K., Mark, Matt, Michael, Mike, Neil, Roger, Stas
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=f8gJEiB_Z0Q">
-<img src="../../assets/images/shows/2024-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2024-06-brickworld/photos/brickworld_chicago_tour_2024_poster.webp" alt="" width="1280" height="720" loading="lazy">
 <span>Watch 2024 tour</span></a>
 <figcaption>Complete Tour of Brickworld Chicago 2024! World's Largest LEGO Convention. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
 </figure>
@@ -71,40 +71,48 @@ Anna, Celeste, DT, Kerry, Kevin K., Mark, Matt, Michael, Mike, Neil, Roger, Stas
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/cicada_on_roof.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/cicada_on_roof.webp" alt="A large black LEGO cicada with red eyes stands on a blue rooftop beside a Culver&#x27;s sign." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/cicada_on_roof_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/cicada_on_roof_2024.webp" alt="A large black LEGO cicada with red eyes stands on a blue rooftop beside a Culver&#x27;s sign." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/small_orange_winged_cicada.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/small_orange_winged_cicada.webp" alt="A small brick-built cicada with translucent orange wings and red eyes stands on a white baseplate." width="622" height="622" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/small_orange_winged_cicada_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/small_orange_winged_cicada_2024.webp" alt="A small brick-built cicada with translucent orange wings and red eyes stands on a white baseplate." width="622" height="622" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/cicadas_on_model_road.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/cicadas_on_model_road.webp" alt="A giant cicada and a cluster of smaller orange-winged cicadas take over a road beside the model airfield." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/builder_adjusting_the_illuminated_tower_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/builder_adjusting_the_illuminated_tower_2024.webp" alt="A builder adjusts the tall white brick tower capped with a purple dome." width="880" height="1600" loading="lazy"></a>
+<figcaption>Adjusting the tower on the club layout before the lights go down. Credit: NILTC Discord.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-06-brickworld/photos/purple_lit_corner_building_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/purple_lit_corner_building_2024.webp" alt="White and purple lights shine through the windows of a corner building in a dark LEGO city." width="672" height="841" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/iridescent_night_tower.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/iridescent_night_tower.webp" alt="A close upward view shows iridescent panels and illuminated windows on a model tower after dark." width="672" height="841" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/glowing_spires_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/glowing_spires_2024.webp" alt="Two glowing towers with spires rise above a brick-built building lit in pink, teal and yellow." width="672" height="841" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/purple_lit_corner_building.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/purple_lit_corner_building.webp" alt="White and purple lights shine through the windows of a corner building in a dark LEGO city." width="672" height="841" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/night_tower_windows_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/night_tower_windows_2024.webp" alt="A tall, dark LEGO building has a bright vertical band of windows and a glowing entrance." width="672" height="841" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/glowing_spires.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/glowing_spires.webp" alt="Two glowing towers with spires rise above a brick-built building lit in pink, teal and yellow." width="672" height="841" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/illuminated_campfire_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/illuminated_campfire_2024.webp" alt="Translucent orange flames light a brick-built bonfire with minifigures gathered nearby." width="538" height="672" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/night_tower_windows.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/night_tower_windows.webp" alt="A tall, dark LEGO building has a bright vertical band of windows and a glowing entrance." width="672" height="841" loading="lazy"></a>
-<figcaption>Credit: NILTC Instagram post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/illuminated_campfire.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/illuminated_campfire.webp" alt="Translucent orange flames light a brick-built bonfire with minifigures gathered nearby." width="538" height="672" loading="lazy"></a>
-<figcaption>Credit: NILTC Instagram post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies.webp" alt="A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies." width="1440" height="1080" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp" alt="A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies." width="1440" height="1080" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-06-brickworld/photos/cicadas_on_model_road_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/cicadas_on_model_road_2024.webp" alt="A giant cicada and a cluster of smaller orange-winged cicadas take over a road beside the model airfield." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-06-brickworld/photos/club_members_at_the_display_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/club_members_at_the_display_2024.webp" alt="Three club members pose beneath the Northern Illinois LEGO Train Club banner." width="730" height="470" loading="lazy"></a>
+<figcaption>Club members at their Brickworld exhibit. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-06-brickworld/photos/track_modules_and_city_towers_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/track_modules_and_city_towers_2024.webp" alt="Green LEGO track modules sit on worktables beside a brick-built skyscraper and the club banner." width="824" height="700" loading="lazy"></a>
+<figcaption>Track modules on the worktables at Brickworld. Credit: NILTC Instagram post.</figcaption>
 </figure>
 </div>
 

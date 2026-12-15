@@ -52,7 +52,7 @@ Roger explained how he built the NeotroN Off World Mining Camp with climbing tra
 <article class="builder-profile" markdown="1">
 
 <figure class="builder-profile__photo">
-<img src="../../assets/images/shows/2016-06-brickworld/photos/paris_night.webp" width="900" height="600" alt="White lights outline a LEGO Eiffel Tower above a dark Paris street scene." loading="lazy">
+<img src="../../assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp" width="900" height="600" alt="White lights outline a LEGO Eiffel Tower above a dark Paris street scene." loading="lazy">
 <figcaption>The LEGO Eiffel Tower, lit by JIM at Brickworld Chicago 2016. <span class="builder-profile__credit">Photo credit &middot; NILTC</span></figcaption>
 </figure>
 
@@ -69,15 +69,32 @@ JIM shared how the Eiffel Tower, Chicago's Prudential Building, and Illinois cor
 <article class="builder-profile" markdown="1">
 
 <figure class="builder-profile__photo">
-<img src="../../assets/images/club/brick_guitar_exhibit.webp" width="958" height="701" alt="Three builders pose with brick-built guitars, with a white V-shaped guitar in the center." loading="lazy">
-<figcaption>Chris Rozek&#x27;s white Gibson Flying V is the center guitar. <span class="builder-profile__credit">Photo credit &middot; NILTC archive</span></figcaption>
+<img src="../../assets/images/club/prairie_style_houses_2014.webp" width="900" height="600" alt="Two tan brick-built houses have broad, low roofs and front gardens. One has a stairway to its porch." loading="lazy">
+<figcaption>Kevin Koehler’s Prairie-style houses, photographed in 2014. <span class="builder-profile__credit">Photo credit &middot; NILTC website</span></figcaption>
+</figure>
+
+## Kevin Koehler { #kevin-koehler }
+
+<time datetime="2023-02-24">February 24, 2023</time>
+
+Kevin shared original Prairie-style architecture and recognizable roadside landmarks, including a Culver's visitors called out by name. Explore [cities and skyscrapers](../cities.md).
+
+<a href="https://www.facebook.com/NILTC/posts/pfbid0T9AmRnFzafCaDcvxJrPEEqRuoabQ38gqvfzRUTZc3tCr2GfRbNjEQvYdWCKKCyJWl">Read the original Facebook post</a>
+
+</article>
+
+<article class="builder-profile" markdown="1">
+
+<figure class="builder-profile__photo">
+<img src="../../assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp" width="958" height="701" alt="A group poses behind three brick-built guitars, with a white V-shaped guitar in the center." loading="lazy">
+<figcaption>Chris Rozek&#x27;s white Gibson Flying V is the center guitar. <span class="builder-profile__credit">Photo credit &middot; NILTC website</span></figcaption>
 </figure>
 
 ## Chris Rozek { #chris-rozek }
 
 <time datetime="2023-03-24">March 24, 2023</time>
 
-Chris talked about getting curves and small details right, from a car fender to a LEGO guitar, and previewed his narrow-gauge train layout then in progress. The [club archive](../../about/index.md#photos-from-the-club-archive) also keeps this guitar photograph.
+Chris talked about getting curves and small details right, from a car fender to a LEGO guitar, and previewed his narrow-gauge train layout then in progress. See [Battle of Heartlake at Brickworld 2016](../../shows/2016-06-brickworld/index.md#show-photos). The [club archive](../../about/index.md#photos-from-the-club-archive) also keeps this guitar photograph.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid0cKnbNC6rEg6qV3xnraQbswmKpM4aKJFT5Fg6oXubQ4mKJsRmA7dh9T6zkfHD5u9nl">Read the original Facebook post</a>
 
@@ -164,18 +181,6 @@ Scott explained how he balances detail and durability in LEGO trains and shared 
 Rob described how walking around Chicago skyscrapers helps him capture their details when recreating them at Micropolis scale. See the [skyscraper display guide](../../standards/skyscrapers.md).
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid02e43KK23o3mG3PdefnY8fS4U9NaBfJYCiATvh6Dr5snvB5dSXm5mNHJqqW5cGp7bgl">Read the original Facebook post</a>
-
-</article>
-
-<article class="builder-profile" markdown="1">
-
-## Kevin Koehler { #kevin-koehler }
-
-<time datetime="2023-02-24">February 24, 2023</time>
-
-Kevin shared original Prairie-style architecture and recognizable roadside landmarks, including a Culver's visitors called out by name. Explore [cities and skyscrapers](../cities.md).
-
-<a href="https://www.facebook.com/NILTC/posts/pfbid0T9AmRnFzafCaDcvxJrPEEqRuoabQ38gqvfzRUTZc3tCr2GfRbNjEQvYdWCKKCyJWl">Read the original Facebook post</a>
 
 </article>
 

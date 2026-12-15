@@ -17,7 +17,7 @@ Glen Ellyn
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/freight_yard.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/freight_yard.webp" alt="Locomotives, colorful loads, and freight cars crowd a miniature yard." width="720" height="540" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/freight_yard_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/freight_yard_2007.webp" alt="Locomotives, colorful loads, and freight cars crowd a miniature yard." width="720" height="540" fetchpriority="high"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
@@ -83,56 +83,59 @@ his Millennium Falcon build.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/colorful_diesel_locomotives.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/colorful_diesel_locomotives.webp" alt="Blue, red, and orange freight locomotives stand side by side." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/colorful_diesel_locomotives_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/colorful_diesel_locomotives_2007.webp" alt="Blue, red, and orange freight locomotives stand side by side." width="800" height="600" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778781.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778781.webp" alt="A white Brickworld freight car on the rails." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickworld_freight_car_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickworld_freight_car_2007.webp" alt="A white Brickworld freight car on the rails." width="800" height="600" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778823.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778823.webp" alt="Parallel tracks passing brick-built houses and gardens." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/railway_houses_gardens_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/railway_houses_gardens_2007.webp" alt="Parallel tracks passing brick-built houses and gardens." width="800" height="600" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778850.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778850.webp" alt="A model restaurant with a large red EAT sign." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/eat_sign_restaurant_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/eat_sign_restaurant_2007.webp" alt="A model restaurant with a large red EAT sign." width="800" height="600" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778870.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_281049_2778870.webp" alt="A cream-colored brick house with a brown roof." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/cream_house_brown_roof_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/cream_house_brown_roof_2007.webp" alt="A cream-colored brick house with a brown roof." width="800" height="600" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802358.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802358.webp" alt="Minifigures on the roof of a building beside the railway." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/railway_rooftop_minifigures_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/railway_rooftop_minifigures_2007.webp" alt="Minifigures on the roof of a building beside the railway." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802363.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802363.webp" alt="A gray exhibit enclosure surrounded by palm trees." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/palm_tree_exhibit_enclosure_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/palm_tree_exhibit_enclosure_2007.webp" alt="A gray exhibit enclosure surrounded by palm trees." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802383.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802383.webp" alt="A green garden crowded with tiny figures." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/garden_tiny_figures_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/garden_tiny_figures_2007.webp" alt="A green garden crowded with tiny figures." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802418.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/brickshelf_283255_2802418.webp" alt="A gray spacecraft with illuminated blue windows." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/gray_spacecraft_with_blue_windows_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/gray_spacecraft_with_blue_windows_2007.webp" alt="A gray spacecraft with illuminated blue windows." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene.webp" alt="A white Ghostbusters car and minifigures stand outside a tan brick-built building." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene_2007.webp" alt="A white Ghostbusters car and minifigures stand outside a tan brick-built building." width="800" height="600" loading="lazy"></a>
 <figcaption>The Ghostbusters arrive. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/pineapple_underwater_town.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/pineapple_underwater_town.webp" alt="An orange pineapple house and other brick-built buildings stand on a blue underwater display." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/pineapple_underwater_town_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/pineapple_underwater_town_2007.webp" alt="An orange pineapple house and other brick-built buildings stand on a blue underwater display." width="800" height="600" loading="lazy"></a>
 <figcaption>A brick-built Bikini Bottom. Credit: Brickshelf (Kenn).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/glen_ellyn_layout_plan.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/glen_ellyn_layout_plan.webp" alt="Glen Ellyn layout with two rail yards and a town display around a long open center." width="1196" height="776" loading="lazy"></a>
-<figcaption>Planned layout for the Glen Ellyn Public Library show. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+## Show layout
+
+<figure>
+<a href="../../assets/images/shows/2007-10-glen_ellyn/photos/glen_ellyn_layout_plan_2007.webp"><img src="../../assets/images/shows/2007-10-glen_ellyn/photos/glen_ellyn_layout_plan_2007.webp" alt="Glen Ellyn layout with two rail yards and a town display around a long open center." width="1196" height="776" loading="lazy"></a>
+<figcaption>Planned layout for the Glen Ellyn Public Library show. Credit: Kenn's Brickshelf archive.</figcaption>
+</figure>
 
 ## External links
 

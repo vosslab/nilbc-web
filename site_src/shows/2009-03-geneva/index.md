@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2009-03-geneva/photos/downtown_railway_curve.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/downtown_railway_curve.webp" alt="Tracks curve around a dense row of brick-built storefronts on the library show layout." width="1600" height="1200" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/downtown_railway_curve_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/downtown_railway_curve_2009.webp" alt="Tracks curve around a dense row of brick-built storefronts on the library show layout." width="1600" height="1200" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -31,38 +31,38 @@ breadcrumb_parent: shows/index.md
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/club_railway_sign.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/club_railway_sign.webp" alt="A Northern Illinois LEGO Train Club sign stands above the railway display." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/club_railway_sign_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/club_railway_sign_2009.webp" alt="A Northern Illinois LEGO Train Club sign stands above the railway display." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773678.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773678.webp" alt="A landscape of gray towers, rockwork, and miniature railway tracks." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/rockwork_towers_and_railway_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/rockwork_towers_and_railway_2009.webp" alt="A landscape of gray towers, rockwork, and miniature railway tracks." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773805.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773805.webp" alt="An ornate cutaway building next to a dark green locomotive." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/ornate_cutaway_and_green_locomotive_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/ornate_cutaway_and_green_locomotive_2009.webp" alt="An ornate cutaway building next to a dark green locomotive." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773812.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3773812.webp" alt="Minifigures below a glowing window inside a brick-built library." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/library_stained_glass_window_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/library_stained_glass_window_2009.webp" alt="Minifigures below a glowing window inside a brick-built library." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776517.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776517.webp" alt="A long brown building with a gray pitched roof beside the track." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/brown_railway_building_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brown_railway_building_2009.webp" alt="A long brown building with a gray pitched roof beside the track." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776524.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776524.webp" alt="Vehicles and minifigures fill a city intersection." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/city_intersection_with_vehicles_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/city_intersection_with_vehicles_2009.webp" alt="Vehicles and minifigures fill a city intersection." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776841.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373952_3776841.webp" alt="An overhead view into a building with brightly colored rooms." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/colorful_rooms_interior_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/colorful_rooms_interior_2009.webp" alt="An overhead view into a building with brightly colored rooms." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3778503.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3778503.webp" alt="Railway tracks and roadways surrounded by colorful townhouses." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/townhouses_and_railway_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/townhouses_and_railway_2009.webp" alt="Railway tracks and roadways surrounded by colorful townhouses." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3779981.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/brickshelf_373953_3779981.webp" alt="A white stairway leading to a brown brick-built entrance." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/white_stairway_and_brown_entrance_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/white_stairway_and_brown_entrance_2009.webp" alt="A white stairway leading to a brown brick-built entrance." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/downtown_corner_shop.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/downtown_corner_shop.webp" alt="A tan and red corner shop with a striped awning overlooks a city intersection." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/downtown_corner_shop_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/downtown_corner_shop_2009.webp" alt="A tan and red corner shop with a striped awning overlooks a city intersection." width="1600" height="1200" loading="lazy"></a>
 <figcaption>The shop at the corner.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-03-geneva/photos/covered_railside_platform.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/covered_railside_platform.webp" alt="A wide striped canopy stands beside the railway, with white skeleton figures on the neighboring street." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-03-geneva/photos/covered_railside_platform_2009.webp"><img src="../../assets/images/shows/2009-03-geneva/photos/covered_railside_platform_2009.webp" alt="A wide striped canopy stands beside the railway, with white skeleton figures on the neighboring street." width="1600" height="1200" loading="lazy"></a>
 <figcaption>A street scene beside the railway.</figcaption>
 </figure>
 </div>

@@ -46,3 +46,4 @@ city, including SpongeBob in a rooftop hot tub and Superman circling the Willis 
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Daily Herald show report](https://www.dailyherald.com/20151213/news/lego-fans-flock-to-cantignys-annual-show/)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304191034/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2015)
+- [2015 Cantigny show photos by Jake Parrillo](https://blog.jakeparrillo.com/2015/12/lego-train-show-at-cantigny.html)

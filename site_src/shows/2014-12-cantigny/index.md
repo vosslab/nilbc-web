@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/cantigny.webp"><img src="../../assets/images/venues/cantigny.webp" alt="Cantigny&#x27;s brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers." width="1120" height="700" fetchpriority="high"></a>
+<a href="../../assets/images/venues/cantigny_2023.webp"><img src="../../assets/images/venues/cantigny_2023.webp" alt="Cantigny&#x27;s brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers." width="1120" height="700" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Cantigny, 2023.</figcaption>
 </figure>
 

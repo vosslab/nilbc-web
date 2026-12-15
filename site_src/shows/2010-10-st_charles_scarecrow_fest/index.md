@@ -21,7 +21,7 @@ St. Charles, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout.webp"><img src="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout.webp" alt="Brick-built towers and trains fill a display beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout_2010.webp"><img src="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout_2010.webp" alt="Brick-built towers and trains fill a display beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
 <figcaption>The club layout at Scarecrow Fest.</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ St. Charles, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train.webp"><img src="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train.webp" alt="A yellow passenger train passes a white hotel with red roofs and a scene under an open roof." width="864" height="648" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train_2010.webp"><img src="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train_2010.webp" alt="A yellow passenger train passes a white hotel with red roofs and a scene under an open roof." width="864" height="648" loading="lazy"></a>
 <figcaption>The hotel and rail loop.</figcaption>
 </figure>
 </div>
@@ -97,6 +97,7 @@ St. Charles, IL
 
 ## External links
 
+- [Palace Hotel courtyard, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/5070025493/)
 - [Lincoln Park, St. Charles Park District](https://www.stcparks.org/location/lincoln-park/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

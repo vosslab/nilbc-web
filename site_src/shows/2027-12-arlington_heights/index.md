@@ -20,7 +20,7 @@ Sat: Morning and afternoon · Sun: Morning and afternoon
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/ahml.webp"><img src="../../assets/images/venues/ahml.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/ahml_2020.webp"><img src="../../assets/images/venues/ahml_2020.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Arlington Heights Memorial Library, 2020.</figcaption>
 </figure>
 

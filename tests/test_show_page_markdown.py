@@ -3,6 +3,7 @@
 import re
 import runpy
 import pathlib
+import subprocess
 
 import yaml
 import markdown_it
@@ -29,6 +30,37 @@ def prose(node: markdown_it.tree.SyntaxTreeNode) -> str:
 def test_show_directories_match_the_catalog() -> None:
 	pages = {page.parent.name for page in SHOWS_DIR.glob("*/index.md")}
 	assert pages == {show.id for show in CATALOG}, "Keep one individual page per catalog entry"
+
+
+def test_tracked_webp_filenames_describe_the_image_subject() -> None:
+	"""Keep public image URLs understandable for maintainers and source review."""
+	repo_root = pathlib.Path(file_utils.get_repo_root())
+	is_opaque = runpy.run_path(str(repo_root / "devel" / "show_photos.py"))["has_opaque_webp_name"]
+	tracked = subprocess.check_output(
+		["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z", "--", "*.webp"], cwd=repo_root,
+	).decode().split("\0")
+	violations = [
+		relative for relative in sorted(set(tracked))
+		if is_opaque(pathlib.PurePosixPath(relative)) and (repo_root / relative).is_file()
+	]
+	assert not violations, "Rename these WebPs for their visible subjects and update their references\n" + (
+		"\n".join(violations)
+	)
+
+
+@pytest.mark.parametrize(("filename", "opaque"), [
+	("img_0098.webp", True),
+	("geneva_2011_img_0169.webp", True),
+	("brickshelf_20798_203688.webp", True),
+	("graveyard_9a188ce6c357_1.webp", True),
+	("green_steam_locomotive.webp", False),
+	("r2_d2_model.webp", False),
+	("ela_2017_table_plan.webp", False),
+])
+def test_opaque_webp_name_detection(filename: str, opaque: bool) -> None:
+	"""Accept meaningful model numbers and event years alongside words."""
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	assert photo_module["has_opaque_webp_name"](pathlib.PurePosixPath(filename)) is opaque
 
 
 @pytest.mark.parametrize(("old_text", "visitor_text"), [
@@ -88,34 +120,39 @@ def test_flyer_leads_while_first_show_photo_remains_in_gallery() -> None:
 	assert 'display.webp' in gallery and 'flyer.webp' not in gallery
 
 
-@pytest.mark.parametrize("invalid", [
-	{"full_path": "alternate.webp"}, {"width": 1601}, {"height": 1601},
+@pytest.mark.parametrize(("invalid", "message"), [
+	({"full_path": "alternate.webp"}, "one WebP"),
+	({"width": 1601}, "1600"),
+	({"height": 1601}, "1600"),
+	({"path": "display.webp"}, "capture year"),
+	({"capture_year": "2019"}, "integer capture year"),
 ])
-def test_show_photo_catalog_rejects_extra_renditions_and_oversized_exports(
-	tmp_path: pathlib.Path, invalid: dict,
+def test_show_photo_catalog_enforces_export_contract(
+	tmp_path: pathlib.Path, invalid: dict, message: str,
 ) -> None:
-	"""Fix rejected records by exporting one bounded WebP and recording its dimensions."""
+	"""Require a single bounded WebP with the verified capture year in its filename."""
 	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
 	show = CATALOG[0]
 	folder = f"assets/images/shows/{show.id}/photos"
-	photo = {"path": f"{folder}/display.webp", "alt": "LEGO display", "width": 1600, "height": 1200}
+	photo = {"path": f"display_{show.start.year}.webp", "alt": "LEGO display", "width": 1600, "height": 1200}
 	photo.update(invalid)
+	photo["path"] = f"{folder}/{photo['path']}"
 	if "full_path" in photo:
 		photo["full_path"] = f"{folder}/{photo['full_path']}"
-	for name in ("display.webp", "alternate.webp"):
-		asset = tmp_path / "site_src" / folder / name
-		asset.parent.mkdir(parents=True, exist_ok=True)
-		asset.touch()
+	asset = tmp_path / "site_src" / photo["path"]
+	asset.parent.mkdir(parents=True)
+	asset.touch()
 	data = tmp_path / "data/show_media.yml"
 	data.parent.mkdir()
 	data.write_text(yaml.safe_dump({show.id: {"images": [photo]}}), encoding="utf-8")
 
-	with pytest.raises(ValueError, match=r"one|1600"):
+	with pytest.raises(ValueError, match=message):
 		photo_module["load_media"](tmp_path, [show])
 
 
 @pytest.mark.parametrize(("filename", "valid"), [
-	("step-01.webp", True),
+	("step_01_tail_base.webp", True),
+	("step-01.webp", False),
 	("step-1.webp", False),
 	("overview.webp", False),
 ])
@@ -134,7 +171,7 @@ def test_public_matchstick_instruction_image_paths_are_explicitly_validated(
 	if valid:
 		assert photo_module["load_media"](tmp_path, [CATALOG[0]]) == {}
 	else:
-		with pytest.raises(ValueError, match="invalid location"):
+		with pytest.raises(ValueError, match="subject-based|invalid location"):
 			photo_module["load_media"](tmp_path, [CATALOG[0]])
 
 

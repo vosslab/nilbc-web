@@ -17,7 +17,7 @@ Fontana, WI
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/abbey_resort.webp"><img src="../../assets/images/venues/abbey_resort.webp" alt="The steep, glass-fronted A-frame at The Abbey Resort at sunset in Fontana, Wisconsin." width="1072" height="670" fetchpriority="high"></a>
+<a href="../../assets/images/venues/abbey_resort_2023.webp"><img src="../../assets/images/venues/abbey_resort_2023.webp" alt="The steep, glass-fronted A-frame at The Abbey Resort at sunset in Fontana, Wisconsin." width="1072" height="670" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Abbey Resort, 2023.</figcaption>
 </figure>
 

@@ -17,7 +17,7 @@ Northbrook, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp" alt="A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track." width="1600" height="1200" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp" alt="A dark red brick-built Japanese bookshop beside a white shop, with flower stands, minifigures, and a white car beneath elevated track." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Japanese bookshop.</figcaption>
 </figure>
 
@@ -78,7 +78,7 @@ Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 <figcaption>Club corner.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-10-northbrook/photos/purple_train.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/purple_train.webp" alt="A purple piano-shaped railcar bearing the words Purple Rain, with a musician minifigure standing on its raised keyboard." width="1600" height="1173" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-10-northbrook/photos/purple_train_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/purple_train_2026.webp" alt="A purple piano-shaped railcar bearing the words Purple Rain, with a musician minifigure standing on its raised keyboard." width="1600" height="1173" loading="lazy"></a>
 <figcaption>Prince&#x27;s Purple Rain railcar.</figcaption>
 </figure>
 <figure class="show-photo">
@@ -86,11 +86,11 @@ Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 <figcaption>1999 celebration railcar.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-10-northbrook/photos/haunted_facade.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/haunted_facade.webp" alt="Costumed minifigures and a white cobweb decorate three balconies on a purple haunted house." width="1416" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-10-northbrook/photos/haunted_facade_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/haunted_facade_2026.webp" alt="Costumed minifigures and a white cobweb decorate three balconies on a purple haunted house." width="1416" height="1600" loading="lazy"></a>
 <figcaption>Halloween on the balconies.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-10-northbrook/photos/brick_horses.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/brick_horses.webp" alt="Brick-built black and gray horses stand side by side on a white floor." width="1600" height="1148" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-10-northbrook/photos/brick_horses_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/brick_horses_2026.webp" alt="Brick-built black and gray horses stand side by side on a white floor." width="1600" height="1148" loading="lazy"></a>
 <figcaption>Brick-built horses.</figcaption>
 </figure>
 </div>

@@ -17,7 +17,7 @@ Mid-America Center, Council Bluffs, IA
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/railway_display_under_blue_lights.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/railway_display_under_blue_lights.webp" alt="Tracks curve around a castle with blue roofs and orange trees in a convention hall lit in blue and green." width="828" height="475" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/railway_display_under_blue_lights_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/railway_display_under_blue_lights_2021.webp" alt="Tracks curve around a castle with blue roofs and orange trees in a convention hall lit in blue and green." width="828" height="475" fetchpriority="high"></a>
 <figcaption>Railway display under blue and green lights.</figcaption>
 </figure>
 
@@ -83,47 +83,47 @@ Mid-America Center, Council Bluffs, IA
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/street_with_vehicles.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/street_with_vehicles.webp" alt="Emergency vehicles and cars line a long model street." width="828" height="1104" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/street_with_vehicles_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/street_with_vehicles_2021.webp" alt="Emergency vehicles and cars line a long model street." width="828" height="1104" loading="lazy"></a>
 <figcaption>Traffic on a model street.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/treehouse_and_roller_coaster.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/treehouse_and_roller_coaster.webp" alt="A red roller-coaster car follows a curved track past a treehouse with green foliage." width="828" height="702" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/treehouse_and_roller_coaster_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/treehouse_and_roller_coaster_2021.webp" alt="A red roller-coaster car follows a curved track past a treehouse with green foliage." width="828" height="702" loading="lazy"></a>
 <figcaption>Roller coaster beside the treehouse.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/steam_locomotive_and_cab.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/steam_locomotive_and_cab.webp" alt="A black and gray steam locomotive with a red-trimmed cab stands among several yard tracks." width="828" height="621" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/steam_locomotive_and_cab_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/steam_locomotive_and_cab_2021.webp" alt="A black and gray steam locomotive with a red-trimmed cab stands among several yard tracks." width="828" height="621" loading="lazy"></a>
 <figcaption>Steam locomotive in the yard.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/cars_at_the_drive_in.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/cars_at_the_drive_in.webp" alt="Cars fill the parking spaces of a drive-in restaurant with a black roof and yellow trim." width="828" height="621" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/cars_at_the_drive_in_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/cars_at_the_drive_in_2021.webp" alt="Cars fill the parking spaces of a drive-in restaurant with a black roof and yellow trim." width="828" height="621" loading="lazy"></a>
 <figcaption>Cars at the drive-in.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/brick_built_concert_audience.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/brick_built_concert_audience.webp" alt="Minifigures fill the seats of a brick-built concert hall around a raised stage." width="828" height="522" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/brick_built_concert_audience_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/brick_built_concert_audience_2021.webp" alt="Minifigures fill the seats of a brick-built concert hall around a raised stage." width="828" height="522" loading="lazy"></a>
 <figcaption>Brick-built concert hall.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/footbridge_over_the_pond.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/footbridge_over_the_pond.webp" alt="A brown footbridge arcs over a blue pond bordered by flowers and trees." width="828" height="621" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/footbridge_over_the_pond_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/footbridge_over_the_pond_2021.webp" alt="A brown footbridge arcs over a blue pond bordered by flowers and trees." width="828" height="621" loading="lazy"></a>
 <figcaption>Footbridge over the pond.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/acme_loading_bays.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/acme_loading_bays.webp" alt="Trucks and minifigures occupy loading bays beneath a model building." width="828" height="828" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/acme_loading_bays_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/acme_loading_bays_2021.webp" alt="Trucks and minifigures occupy loading bays beneath a model building." width="828" height="828" loading="lazy"></a>
 <figcaption>Trucks by the loading bays.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/swimmers_and_spectators.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/swimmers_and_spectators.webp" alt="Minifigure spectators watch a dolphin jump through a hoop above a blue pool." width="827" height="881" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/swimmers_and_spectators_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/swimmers_and_spectators_2021.webp" alt="Minifigure spectators watch a dolphin jump through a hoop above a blue pool." width="827" height="881" loading="lazy"></a>
 <figcaption>Dolphin show and its minifigure audience.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/club_boxcar_and_yellow_caboose.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/club_boxcar_and_yellow_caboose.webp" alt="A yellow caboose with a green roof stands in front of a brown boxcar with the club logo." width="828" height="621" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/club_boxcar_and_yellow_caboose_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/club_boxcar_and_yellow_caboose_2021.webp" alt="A yellow caboose with a green roof stands in front of a brown boxcar with the club logo." width="828" height="621" loading="lazy"></a>
 <figcaption>Club boxcar behind a yellow caboose.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/ice_and_snow_diorama.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/ice_and_snow_diorama.webp" alt="Penguins perch on white ice above blue water inside a glass-fronted model habitat." width="828" height="621" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/ice_and_snow_diorama_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/ice_and_snow_diorama_2021.webp" alt="Penguins perch on white ice above blue water inside a glass-fronted model habitat." width="828" height="621" loading="lazy"></a>
 <figcaption>Penguins in a model habitat.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-07-brick_days/photos/four_legged_walkers_on_the_railway.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/four_legged_walkers_on_the_railway.webp" alt="Three gray four-legged models travel on tan platforms on a flatcar." width="828" height="492" loading="lazy"></a>
+<a href="../../assets/images/shows/2021-07-brick_days/photos/four_legged_walkers_on_the_railway_2021.webp"><img src="../../assets/images/shows/2021-07-brick_days/photos/four_legged_walkers_on_the_railway_2021.webp" alt="Three gray four-legged models travel on tan platforms on a flatcar." width="828" height="492" loading="lazy"></a>
 <figcaption>Model walkers on a flatcar.</figcaption>
 </figure>
 </div>

@@ -22,7 +22,7 @@ The map pin marks the educational center campus. -->
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/train_display.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/train_display.webp" alt="Rows of brick-built locomotives and passenger cars at the state tournament display." width="720" height="540" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/train_display_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/train_display_2007.webp" alt="Rows of brick-built locomotives and passenger cars at the state tournament display." width="720" height="540" fetchpriority="high"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 
@@ -87,47 +87,47 @@ The club brought a small display to the state robotics tournament.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/club_display_sign.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/club_display_sign.webp" alt="A Northern Illinois LEGO Train Club sign on the display table beside brick-built models." width="668" height="890" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/club_display_sign_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/club_display_sign_2007.webp" alt="A Northern Illinois LEGO Train Club sign on the display table beside brick-built models." width="668" height="890" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251584.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251584.webp" alt="Brick-built passenger cars lined up along the display track." width="577" height="974" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/passenger_cars_on_display_track_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/passenger_cars_on_display_track_2007.webp" alt="Brick-built passenger cars lined up along the display track." width="577" height="974" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251589.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251589.webp" alt="A large blue and white R2-D2 model on the exhibit table." width="668" height="890" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/large_r2_d2_model_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/large_r2_d2_model_2007.webp" alt="A large blue and white R2-D2 model on the exhibit table." width="668" height="890" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227226_2251404.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227226_2251404.webp" alt="A black and red tower on a tournament challenge table." width="507" height="974" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/black_red_tower_on_challenge_table_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/black_red_tower_on_challenge_table_2007.webp" alt="A black and red tower on a tournament challenge table." width="507" height="974" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249344.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249344.webp" alt="A row of yellow brick-built trophies on a dark table." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/yellow_brick_built_trophies_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/yellow_brick_built_trophies_2007.webp" alt="A row of yellow brick-built trophies on a dark table." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249352.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249352.webp" alt="A red creature beside a brick-built spaceship." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/red_creature_by_spaceship_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/red_creature_by_spaceship_2007.webp" alt="A red creature beside a brick-built spaceship." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249365.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249365.webp" alt="A tabletop display of gray spacecraft on a blue cloth." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/gray_spacecraft_on_blue_cloth_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/gray_spacecraft_on_blue_cloth_2007.webp" alt="A tabletop display of gray spacecraft on a blue cloth." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249372.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227106_2249372.webp" alt="Three uniformed minifigures stand side by side." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/three_uniformed_minifigures_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/three_uniformed_minifigures_2007.webp" alt="Three uniformed minifigures stand side by side." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251567.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/brickshelf_227219_2251567.webp" alt="An overhead view of the tournament hall and exhibit area." width="974" height="562" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/tournament_hall_overview_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/tournament_hall_overview_2007.webp" alt="An overhead view of the tournament hall and exhibit area." width="974" height="562" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/quidditch_stands.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/quidditch_stands.webp" alt="Colorful model towers surround a brick-built Quidditch field." width="958" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/quidditch_stands_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/quidditch_stands_2007.webp" alt="Colorful model towers surround a brick-built Quidditch field." width="958" height="668" loading="lazy"></a>
 <figcaption>Stands at the Quidditch field. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-01-first_lego_league/photos/spaceship_cockpit.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/spaceship_cockpit.webp" alt="Two minifigures sit in the clear cockpit of a gray model spacecraft." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-01-first_lego_league/photos/spaceship_cockpit_2007.webp"><img src="../../assets/images/shows/2007-01-first_lego_league/photos/spaceship_cockpit_2007.webp" alt="Two minifigures sit in the clear cockpit of a gray model spacecraft." width="890" height="668" loading="lazy"></a>
 <figcaption>A close look at the spacecraft cockpit. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 </div>

@@ -59,9 +59,79 @@ Oak Lawn
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/city_layout_overview_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/city_layout_overview_2010.webp" alt="A wide view of the brick-built city, with railways, streets, and towers." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>City layout overview.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 </div>
 </div>
 
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=436480)
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/passenger_trains_at_city_junction_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/passenger_trains_at_city_junction_2010.webp" alt="Passenger trains pass a railway junction beside colorful city buildings." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Passenger trains at a city junction.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/elevated_railway_and_blue_building_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/elevated_railway_and_blue_building_2010.webp" alt="An elevated railway curves past a blue-and-white brick-built city building." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Elevated railway beside a blue city building.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/flower_garden_by_railway_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/flower_garden_by_railway_2010.webp" alt="A flower-filled garden and fountain sit beside parallel railway tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Flower garden beside the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/illuminated_crystal_fountain_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/illuminated_crystal_fountain_2010.webp" alt="Colored lights illuminate a translucent fountain in front of city buildings." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Illuminated crystal fountain.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/waterfront_district_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/waterfront_district_2010.webp" alt="A waterfront district has colorful shops, a drawbridge, boats, and minifigures." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Waterfront district with a drawbridge.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/rural_cottage_and_garden_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/rural_cottage_and_garden_2010.webp" alt="A rural cottage, garden, and bridge sit beside a small pond." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Rural cottage and garden.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/gothic_manor_and_graveyard_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/gothic_manor_and_graveyard_2010.webp" alt="A gothic manor and graveyard stand beside a railway line." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Gothic manor and graveyard.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/winged_motorhome_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/winged_motorhome_2010.webp" alt="A white brick-built motorhome with wings turns a corner on a miniature city street." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A winged motorhome on the city street.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/black_and_red_tower_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/black_and_red_tower_2010.webp" alt="A tall black-and-red brick-built tower rises over the city." width="1067" height="1600" loading="lazy"></a>
+<figcaption>Black-and-red city tower.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/city_street_perspective_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/city_street_perspective_2010.webp" alt="A low view along a brick-built city street with a black car and storefronts." width="1600" height="1067" loading="lazy"></a>
+<figcaption>City street perspective.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-02-oak_lawn/photos/vintage_delivery_truck_2010.webp"><img src="../../assets/images/shows/2010-02-oak_lawn/photos/vintage_delivery_truck_2010.webp" alt="A black-and-tan vintage delivery truck carries a large wooden barrel." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Vintage delivery truck.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=436480) &middot; Brickshelf (Kevin K. / ErasureMode).
+
+<!-- END GENERATED: show-photo-credit -->

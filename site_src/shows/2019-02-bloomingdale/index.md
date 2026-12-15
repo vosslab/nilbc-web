@@ -27,7 +27,7 @@ Bloomingdale
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed.webp" alt="A red-and-silver locomotive sits beside matching cars in an open-sided brick-built rail shed." width="1600" height="1066" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed_2019.webp" alt="A red-and-silver locomotive sits beside matching cars in an open-sided brick-built rail shed." width="1600" height="1066" fetchpriority="high"></a>
 <figcaption>A locomotive inside the shed.</figcaption>
 </figure>
 
@@ -39,47 +39,47 @@ Bloomingdale
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/house_and_bicycle_shelter.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/house_and_bicycle_shelter.webp" alt="A tan brick-built house with layered roofs stands beside a blue-roofed bicycle shelter and the model railway." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/house_and_bicycle_shelter_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/house_and_bicycle_shelter_2019.webp" alt="A tan brick-built house with layered roofs stands beside a blue-roofed bicycle shelter and the model railway." width="1600" height="1066" loading="lazy"></a>
 <figcaption>House and bicycle shelter.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/trackside_boardwalk.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/trackside_boardwalk.webp" alt="A red kayak stands at a brick-built building on a boardwalk beside the model railway." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/trackside_boardwalk_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/trackside_boardwalk_2019.webp" alt="A red kayak stands at a brick-built building on a boardwalk beside the model railway." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Boardwalk beside the tracks.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/red_tower_and_skyline.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/red_tower_and_skyline.webp" alt="A red high-rise stands among several other skyscrapers in a model skyline." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/red_tower_and_skyline_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/red_tower_and_skyline_2019.webp" alt="A red high-rise stands among several other skyscrapers in a model skyline." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Red tower and skyline.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/neighborhood_and_rail_crossing.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/neighborhood_and_rail_crossing.webp" alt="Houses and tiny trees line a street ending at parallel railway tracks." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/neighborhood_and_rail_crossing_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/neighborhood_and_rail_crossing_2019.webp" alt="Houses and tiny trees line a street ending at parallel railway tracks." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Neighborhood rail crossing.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/concert_by_the_harbor.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/concert_by_the_harbor.webp" alt="Minifigures gather before a dark stage with a blue surround." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/concert_by_the_harbor_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/concert_by_the_harbor_2019.webp" alt="Minifigures gather before a dark stage with a blue surround." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Minifigure concert.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/sandy_town_round_the_tracks.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/sandy_town_round_the_tracks.webp" alt="A sandy town sits beside curved rails and a patch of colorful brick-built trees." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/sandy_town_round_the_tracks_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/sandy_town_round_the_tracks_2019.webp" alt="A sandy town sits beside curved rails and a patch of colorful brick-built trees." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Sandy town around the tracks.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/service_station_and_railway.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/service_station_and_railway.webp" alt="Vehicles gather under a black and yellow service station canopy beside the railway." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/service_station_and_railway_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/service_station_and_railway_2019.webp" alt="Vehicles gather under a black and yellow service station canopy beside the railway." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Service station beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/civic_building_by_the_railway.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/civic_building_by_the_railway.webp" alt="A red brick building with white columns and broad steps stands beside parallel railway tracks." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/civic_building_by_the_railway_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/civic_building_by_the_railway_2019.webp" alt="A red brick building with white columns and broad steps stands beside parallel railway tracks." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Civic building by the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/icy_cavern.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/icy_cavern.webp" alt="White brick formations and blue ice sit beside trees and a railway crossing." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/icy_cavern_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/icy_cavern_2019.webp" alt="White brick formations and blue ice sit beside trees and a railway crossing." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Brick-built icy cavern.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/shops_along_the_tracks.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/shops_along_the_tracks.webp" alt="Cars occupy parking spaces in front of a row of shops next to the railway." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/shops_along_the_tracks_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/shops_along_the_tracks_2019.webp" alt="Cars occupy parking spaces in front of a row of shops next to the railway." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Shops along the tracks.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/curve_past_the_cornfield.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/curve_past_the_cornfield.webp" alt="A red-roofed building stands inside a track curve bordering a cornfield." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/curve_past_the_cornfield_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/curve_past_the_cornfield_2019.webp" alt="A red-roofed building stands inside a track curve bordering a cornfield." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Railway curve by the cornfield.</figcaption>
 </figure>
 </div>

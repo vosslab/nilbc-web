@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/ahml.webp"><img src="../../assets/images/venues/ahml.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/ahml_2020.webp"><img src="../../assets/images/venues/ahml_2020.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Arlington Heights Memorial Library, 2020.</figcaption>
 </figure>
 
@@ -31,6 +31,7 @@ breadcrumb_parent: shows/index.md
 - [Arlington Heights Memorial Library](https://www.ahml.info/)
 - [Daily Herald covered the Arlington Heights show](https://www.dailyherald.com/2017/02/10/lego-train-exhibit-in-arlington-heights-draws-thousands/)
 - [Archived club photo album on Pirzyk.org](https://web.archive.org/web/20240304191414/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-arlington-heights-library-2017)
+- [Show photos in the library’s February 2017 report](https://www.ahml.info/sites/default/files/2018-08/February%202017%20Board%20Packet.pdf#page=139)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

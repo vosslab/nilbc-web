@@ -24,16 +24,20 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
-## Show photos
-
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner.webp"><img src="../../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner.webp" alt="Tracks curve around a model street and a broad red building, with wreaths hanging in the windows behind the display." width="864" height="648" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner_2012.webp"><img src="../../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner_2012.webp" alt="Tracks curve around a model street and a broad red building, with wreaths hanging in the windows behind the display." width="864" height="648" fetchpriority="high"></a>
 <figcaption>A corner of Matt&#x27;s layout.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## Inside the Cantigny display
 
@@ -44,21 +48,21 @@ described flickering torches inside the castle and a moving Whomping Willow.
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=_HlR_iq5Y4I">
-<img src="../../assets/images/shows/2012-12-cantigny/photos/landing_ship_video_poster.webp" alt="A gray LEGO structure with towers, platforms, minifigures, and blue water pieces." width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2012-12-cantigny/photos/wwii_landing_ship_2012_poster.webp" alt="A gray LEGO structure with towers, platforms, minifigures, and blue water pieces." width="1280" height="720" loading="lazy">
 <span>Watch landing ship</span></a>
 <figcaption>LEGO WWII Landing Ship Tank - Brickmania - NILTC Show 2012. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
 </figure>
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=uuLhlfdnL8Q">
-<img src="../../assets/images/shows/2012-12-cantigny/photos/indiana_jones_video_poster.webp" alt="LEGO figures beside a pedestal in a gray stone-patterned chamber." width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2012-12-cantigny/photos/indiana_jones_display_2012_poster.webp" alt="LEGO figures beside a pedestal in a gray stone-patterned chamber." width="1280" height="720" loading="lazy">
 <span>Play Indiana Jones</span></a>
 <figcaption>LEGO Indiana Jones Display - NILTC Show 2012. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
 </figure>
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=WoahADDZ_mQ">
-<img src="../../assets/images/shows/2012-12-cantigny/photos/fifth_element_video_poster.webp" alt="A LEGO ballroom with minifigures, a turquoise fountain, a balcony, and decorative arches." width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2012-12-cantigny/photos/fifth_element_ballroom_2012_poster.webp" alt="A LEGO ballroom with minifigures, a turquoise fountain, a balcony, and decorative arches." width="1280" height="720" loading="lazy">
 <span>Watch Fifth Element</span></a>
 <figcaption>LEGO The Fifth Element Ballroom Scene - NILTC Show 2012. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
 </figure>
@@ -66,6 +70,8 @@ described flickering torches inside the castle and a moving Whomping Willow.
 ## External links
 
 - [Builder interviews and display tour](https://www.youtube.com/watch?v=EHqW6MXctMo)
+- [The club's harbor and railway displays, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/10766246973/)
+- [Ray in the Fifth Element ballroom, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/8267888618/)
 - [Brickmania's World War II landing ship](https://www.youtube.com/watch?v=_HlR_iq5Y4I)
 - [Indiana Jones display](https://www.youtube.com/watch?v=uuLhlfdnL8Q)
 - [*The Fifth Element* ballroom scene](https://www.youtube.com/watch?v=WoahADDZ_mQ)

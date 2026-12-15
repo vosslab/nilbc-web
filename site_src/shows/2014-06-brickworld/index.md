@@ -29,7 +29,7 @@ Schaumburg, IL, 60173
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=dmu6uiovP_Q">
-<img src="../../assets/images/shows/2014-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2014-06-brickworld/photos/brickworld_chicago_tour_2014_poster.webp" alt="" width="1280" height="720" loading="lazy">
 <span>Watch 2014 tour</span></a>
 <figcaption>Brickworld Chicago 2014 LEGO convention complete guided tour. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
 </figure>
@@ -39,7 +39,8 @@ Schaumburg, IL, 60173
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/superheroes_over_city_streets.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/superheroes_over_city_streets.webp" alt="Brick-built superheroes appear above red-roofed buildings, a yellow bus, and passing taxis." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/superheroes_over_city_streets_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/superheroes_over_city_streets_2014.webp" alt="Brick-built superheroes appear above red-roofed buildings, a yellow bus, and passing taxis." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -49,40 +50,49 @@ Schaumburg, IL, 60173
 ## Show photos
 
 <div class="show-photo-grid">
-<figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct.webp" alt="A blue passenger train crosses a stone viaduct above steam locomotives and flower beds." width="1600" height="1067" loading="lazy"></a>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2014-06-brickworld/photos/springfield_town_panorama_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/springfield_town_panorama_2014.webp" alt="A panoramic brick-built Springfield includes the Kwik-E-Mart, Krusty Burger, and a railway." width="1600" height="446" loading="lazy"></a>
+<figcaption>Matt De Lanoy’s Springfield on the NILTC layout. Credit: Matt De Lanoy / NILTC website.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110865.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110865.webp" alt="Trains pass wooded hills on a long stretch of track." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct_2014.webp" alt="A blue passenger train crosses a stone viaduct above steam locomotives and flower beds." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110870.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110870.webp" alt="A large black steam locomotive beside green trees." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/tracks_through_wooded_hills_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/tracks_through_wooded_hills_2014.webp" alt="Trains pass wooded hills on a long stretch of track." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110876.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545127_6110876.webp" alt="A purple train crossing a red truss bridge." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/black_steam_locomotive_by_trees_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/black_steam_locomotive_by_trees_2014.webp" alt="A large black steam locomotive beside green trees." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111184.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111184.webp" alt="A black vintage car carrying red equipment on its roof." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/purple_train_on_red_truss_bridge_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/purple_train_on_red_truss_bridge_2014.webp" alt="A purple train crossing a red truss bridge." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111203.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111203.webp" alt="A tall red apartment building surrounded by model streets." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/black_vintage_car_with_equipment_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/black_vintage_car_with_equipment_2014.webp" alt="A black vintage car carrying red equipment on its roof." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111212.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111212.webp" alt="A footbridge and paths through a pink-flowered garden." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/tall_red_apartment_building_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/tall_red_apartment_building_2014.webp" alt="A tall red apartment building surrounded by model streets." width="1067" height="1600" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111328.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111328.webp" alt="A group of minifigures in a green town square." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/footbridge_in_pink_flower_garden_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/footbridge_in_pink_flower_garden_2014.webp" alt="A footbridge and paths through a pink-flowered garden." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111355.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/brickshelf_545138_6111355.webp" alt="A silver and yellow locomotive beside a red building with a green roof." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/minifigures_in_green_town_square_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/minifigures_in_green_town_square_2014.webp" alt="A group of minifigures in a green town square." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/passenger_train_by_shops.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/passenger_train_by_shops.webp" alt="A red-and-silver locomotive passes a row of colorful model stores and delivery trucks." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A train passes the storefronts.</figcaption>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/silver_yellow_locomotive_by_red_building_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/silver_yellow_locomotive_by_red_building_2014.webp" alt="A silver and yellow locomotive beside a red building with a green roof." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2014-06-brickworld/photos/row_of_tall_storefronts.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/row_of_tall_storefronts.webp" alt="Model trucks and cars pass tall brick-built storefronts with detailed facades." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Tall storefronts on the city display.</figcaption>
+<a href="../../assets/images/shows/2014-06-brickworld/photos/fake_moon_landing_stage_2014.webp"><img src="../../assets/images/shows/2014-06-brickworld/photos/fake_moon_landing_stage_2014.webp" alt="A brick-built film stage contains astronauts, a blue Earth backdrop, and a camera rig." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Brian Williams’s Fake Moon Landing Stage. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 </div>
 
@@ -98,6 +108,6 @@ Schaumburg, IL, 60173
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=545070) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=545070)
 
 <!-- END GENERATED: show-photo-credit -->

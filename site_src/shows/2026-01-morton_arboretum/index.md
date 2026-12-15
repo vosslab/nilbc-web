@@ -67,6 +67,14 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2026-01-morton_arboretum/photos/morton_illuminated_knights_2026.webp"><img src="../../assets/images/shows/2026-01-morton_arboretum/photos/morton_illuminated_knights_2026.webp" alt="LEGO knights on horses with red-and-blue lion-emblem coverings beside a half-timbered building with glowing amber wall lamps." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Mounted knights in warm model lighting. Credit: NILTC Facebook post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-01-morton_arboretum/photos/illuminated_tudor_house_2026.webp"><img src="../../assets/images/shows/2026-01-morton_arboretum/photos/illuminated_tudor_house_2026.webp" alt="An illuminated LEGO half-timbered house stands beside livestock, a waterwheel, and a horse-drawn cart." width="1440" height="1080" loading="lazy"></a>
+<figcaption>Half-timbered village house. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-01-morton_arboretum/photos/turquoise_castle_spire_2026.webp"><img src="../../assets/images/shows/2026-01-morton_arboretum/photos/turquoise_castle_spire_2026.webp" alt="A turquoise LEGO spire with gold patterns rises above a lavender tower and gold-trimmed windows." width="1056" height="1600" loading="lazy"></a>
+<figcaption>Turquoise spire with patterned brickwork. Credit: NILTC archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

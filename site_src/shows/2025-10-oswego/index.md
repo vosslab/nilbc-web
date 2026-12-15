@@ -66,32 +66,32 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 <figcaption>Heavy lift. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks.webp" alt="Freight cars, a red caboose and blue locomotives line parallel LEGO tracks beside a gray industrial building." width="1600" height="1575" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp" alt="Freight cars, a red caboose and blue locomotives line parallel LEGO tracks beside a gray industrial building." width="1600" height="1575" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge.webp" alt="A mounted LEGO knight with a yellow shield crosses a drawbridge above blue water." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge_2025.webp" alt="A mounted LEGO knight with a yellow shield crosses a drawbridge above blue water." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/toot_motel.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/toot_motel.webp" alt="A sign reading Toot Motel rises over a blue-and-white LEGO motel beside minifigures and vehicles." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/toot_motel_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/toot_motel_2025.webp" alt="A sign reading Toot Motel rises over a blue-and-white LEGO motel beside minifigures and vehicles." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway.webp" alt="A black propeller plane and an orange LEGO biplane appear to fly above a railway curve on clear stands." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp" alt="A black propeller plane and an orange LEGO biplane appear to fly above a railway curve on clear stands." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards.webp" alt="A hooded minifigure drives a wooden LEGO cargo wagon past two helmeted guards." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/cargo_wagon_and_guards_2025.webp" alt="A hooded minifigure drives a wooden LEGO cargo wagon past two helmeted guards." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/skateboarder_and_delivery_van.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/skateboarder_and_delivery_van.webp" alt="A skateboarder rides in a blue bike lane beside a white delivery van, a black sedan and a red pickup." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-10-oswego/photos/skateboarder_and_delivery_van_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/skateboarder_and_delivery_van_2025.webp" alt="A skateboarder rides in a blue bike lane beside a white delivery van, a black sedan and a red pickup." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Skateboarder on the model street. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles.webp" alt="Brick-built jets and propeller planes stand on a gray airfield beside white and yellow ground vehicles." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Jets and service vehicles on the airfield. Credit: NILTC archive.</figcaption>
+<a href="../../assets/images/shows/2025-10-oswego/photos/black_and_lime_spacecraft_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/black_and_lime_spacecraft_2025.webp" alt="A black spacecraft with angular wings and lime details is mounted against a gray brick wall." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Black-and-lime spacecraft. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

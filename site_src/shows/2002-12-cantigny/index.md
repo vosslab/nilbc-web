@@ -16,27 +16,33 @@ Cantigny
 </div>
 <div class="show-intro__media">
 
-<!-- BEGIN GENERATED: venue-photo -->
+<!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/cantigny.webp"><img src="../../assets/images/venues/cantigny.webp" alt="Cantigny&#x27;s brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers." width="1120" height="700" fetchpriority="high"></a>
-<figcaption><strong>Venue photo.</strong> Cantigny, 2023.</figcaption>
+<figure class="show-photo show-photo--lead show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2002-12-cantigny/photos/brick_built_city_facades_2002.webp"><img src="../../assets/images/shows/2002-12-cantigny/photos/brick_built_city_facades_2002.webp" alt="Brick-built city facades surround a yellow corner building." width="113" height="84" fetchpriority="high"></a>
+<figcaption>Brick-built city facades.</figcaption>
 </figure>
 
-<!-- END GENERATED: venue-photo -->
+<!-- END GENERATED: show-photos -->
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://web.archive.org/web/20030212034820/http://www.niltc.org/events/shows/2002-12-cantigny/) &middot; Brian Williams / NILTC archive.
+
+<!-- END GENERATED: show-photo-credit -->
 
 ## External links
 
 - [Club announcement](https://news.lugnet.com/announce/?n=1877)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
-
-<!-- BEGIN GENERATED: venue-photo-credit -->
-
-### Photo credit
-
-<p><a href="https://commons.wikimedia.org/wiki/File:Fountain_garden_WIKI.jpg">Fountain garden WIKI</a> by Gusolie. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Cropped to 16:10 and converted to WebP.</p>
-
-<!-- END GENERATED: venue-photo-credit -->

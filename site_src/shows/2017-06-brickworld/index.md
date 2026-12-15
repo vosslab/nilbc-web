@@ -18,7 +18,7 @@ Schaumburg, IL, 60173
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
+<a href="../../assets/images/venues/renaissance_schaumburg_convention_center_2008.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center_2008.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
 </figure>
 
@@ -31,7 +31,7 @@ Schaumburg, IL, 60173
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=q3cFyeuGDoE">
-<img src="../../assets/images/shows/2017-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2017-06-brickworld/photos/brickworld_chicago_tour_2017_poster.webp" alt="" width="1280" height="720" loading="lazy">
 <span>Watch 2017 tour</span></a>
 <figcaption>Complete Guided Tour of Brickworld Chicago 2017 LEGO Convention. Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
 </figure>
@@ -39,6 +39,11 @@ Schaumburg, IL, 60173
 [Watch 2017 tour on YouTube](https://www.youtube.com/watch?v=q3cFyeuGDoE)
 
 ## External links
+
+- [Locomotives in the club’s rail yard, photo by Cale Leiphart](https://www.flickr.com/photos/steampoweredbricks/34749962623/)
+- [Cale Leiphart’s report on the NILTC layout and other train displays](https://brickmodelrailroader.com/index.php/2017/06/27/brickworld-2017-event-report/)
+- [LEGO City Airport at Brickworld 2017, photo by Chris Rozek](https://www.flickr.com/photos/51480565@N03/34627241533/)
+- [Derek Zoolander Center for Kids Who Can't Read Good at Brickworld 2017, photo by Chris Rozek](https://www.flickr.com/photos/51480565@N03/35228707872/)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

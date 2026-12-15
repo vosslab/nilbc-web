@@ -34,7 +34,7 @@ confirmed 2018 fundraiser. The club's 2016 listing records the dates and River F
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout.webp"><img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout.webp" alt="Tall green towers, a white train and brick-built city streets fill display tables under a gym&#x27;s basketball hoops." width="1138" height="720" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp"><img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp" alt="Tall green towers, a white train and brick-built city streets fill display tables under a gym&#x27;s basketball hoops." width="1138" height="720" fetchpriority="high"></a>
 <figcaption>City layout ready before the show opened.</figcaption>
 </figure>
 
@@ -44,7 +44,7 @@ confirmed 2018 fundraiser. The club's 2016 listing records the dates and River F
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=ifHQSbRlGxY">
-<img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/long_train_other_angle_video_poster.webp" alt="A LEGO town street with storefronts, a yellow vehicle, and a railway crossing." width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/long_lego_train_2016_poster.webp" alt="A LEGO town street with storefronts, a yellow vehicle, and a railway crossing." width="1280" height="720" loading="lazy">
 <span>Watch train angle</span></a>
 <figcaption>Long LEGO Train - NILTC Show 05/15/2016 - Different Angle. Video from <a href="https://www.youtube.com/@DHCP1121">DHCP1121</a>.</figcaption>
 </figure>

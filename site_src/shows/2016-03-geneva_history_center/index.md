@@ -17,7 +17,7 @@ Geneva, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm.webp"><img src="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm.webp" alt="Parallel tracks pass brick-built storefronts, a red barn and a white wind turbine." width="980" height="510" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp"><img src="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp" alt="Parallel tracks pass brick-built storefronts, a red barn and a white wind turbine." width="980" height="510" fetchpriority="high"></a>
 <figcaption>Railway beside town and farm displays.</figcaption>
 </figure>
 
@@ -25,6 +25,19 @@ Geneva, IL
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2016-03-geneva_history_center/photos/creatures_on_city_rooftops_2016.webp"><img src="../../assets/images/shows/2016-03-geneva_history_center/photos/creatures_on_city_rooftops_2016.webp" alt="Red and green brick-built creatures stand on model skyscraper roofs beside a building topped with an ear of corn." width="225" height="272" loading="lazy"></a>
+<figcaption>Rooftop creatures in the model city.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 <!-- BEGIN GENERATED: show-calendar -->
 

@@ -19,7 +19,7 @@ Wheeling, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/city_railway_and_towers.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/city_railway_and_towers.webp" alt="Rail lines and rocky gray viaducts wind past brick-built skyscrapers and a cable car." width="1600" height="1200" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/city_railway_and_towers_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/city_railway_and_towers_2008.webp" alt="Rail lines and rocky gray viaducts wind past brick-built skyscrapers and a cable car." width="1600" height="1200" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -79,38 +79,38 @@ Wheeling, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/railway_curve_and_stores.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/railway_curve_and_stores.webp" alt="Curving tracks wrap around a tan building and a red-roofed store." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/railway_curve_and_stores_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/railway_curve_and_stores_2008.webp" alt="Curving tracks wrap around a tan building and a red-roofed store." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513867.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513867.webp" alt="A wide view of the layout beneath the Northern Illinois LEGO Train Club banner." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/layout_under_club_banner_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/layout_under_club_banner_2008.webp" alt="A wide view of the layout beneath the Northern Illinois LEGO Train Club banner." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513297.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513297.webp" alt="A city street corner with minifigures and a yellow truck." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/city_corner_with_yellow_truck_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/city_corner_with_yellow_truck_2008.webp" alt="A city street corner with minifigures and a yellow truck." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513357.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513357.webp" alt="A black steam locomotive with red wheels on a curve." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/black_steam_locomotive_with_red_wheels_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/black_steam_locomotive_with_red_wheels_2008.webp" alt="A black steam locomotive with red wheels on a curve." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513858.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513858.webp" alt="A blue and black building with machinery on its roof." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/blue_black_building_with_roof_machinery_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/blue_black_building_with_roof_machinery_2008.webp" alt="A blue and black building with machinery on its roof." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513887.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349915_3513887.webp" alt="A long gray train beside blue water and sailing ships." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/gray_train_by_blue_water_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/gray_train_by_blue_water_2008.webp" alt="A long gray train beside blue water and sailing ships." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349916_3515678.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349916_3515678.webp" alt="A yellow vehicle next to a black street intersection." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/yellow_vehicle_at_street_intersection_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/yellow_vehicle_at_street_intersection_2008.webp" alt="A yellow vehicle next to a black street intersection." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3518999.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3518999.webp" alt="Trains on an elevated curve beside model buildings." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/elevated_railway_curve_by_buildings_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/elevated_railway_curve_by_buildings_2008.webp" alt="Trains on an elevated curve beside model buildings." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3519069.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/brickshelf_349917_3519069.webp" alt="Elevated tracks between red and tan skyscrapers." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/elevated_tracks_between_skyscrapers_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/elevated_tracks_between_skyscrapers_2008.webp" alt="Elevated tracks between red and tan skyscrapers." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/arched_city_building.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/arched_city_building.webp" alt="Stepped gray arches frame a brick-built city building beside the tracks." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/arched_city_building_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/arched_city_building_2008.webp" alt="Stepped gray arches frame a brick-built city building beside the tracks." width="1600" height="1200" loading="lazy"></a>
 <figcaption>A city building with stepped arches.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/black_batmobile_model.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/black_batmobile_model.webp" alt="A low, angular black Batmobile sits on a raised gray model roadway." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/black_batmobile_model_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/black_batmobile_model_2008.webp" alt="A low, angular black Batmobile sits on a raised gray model roadway." width="1600" height="1200" loading="lazy"></a>
 <figcaption>A Batmobile on the elevated road.</figcaption>
 </figure>
 </div>

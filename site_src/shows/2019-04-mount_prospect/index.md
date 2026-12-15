@@ -61,5 +61,71 @@ Mount Prospect
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/club_layout_overview_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/club_layout_overview_2019.webp" alt="A long brick-built railway layout fills a bright library room beneath the Northern Illinois LEGO Train Club banner." width="1200" height="1600" fetchpriority="high"></a>
+<figcaption>The club layout at the library.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/niltc_boxcar_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/niltc_boxcar_2019.webp" alt="A black brick-built boxcar lettered for the Northern Illinois LEGO Train Club rests on the layout track." width="1600" height="1200" loading="lazy"></a>
+<figcaption>NILTC boxcar on the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/burlington_caboose_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/burlington_caboose_2019.webp" alt="A green brick-built Burlington Northern caboose stands on a model railway track." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Burlington Northern caboose.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/city_church_and_railway_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/city_church_and_railway_2019.webp" alt="A white brick-built church rises beside a city railway with skyscrapers, cars, and trees." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Church and city railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/utility_truck_scene_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/utility_truck_scene_2019.webp" alt="A brick-built utility truck and workers occupy a detailed model street scene." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Utility truck on a city street.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/red_roof_house_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/red_roof_house_2019.webp" alt="A white brick-built house with a red roof stands beside parked cars and a fenced yard." width="1600" height="1200" loading="lazy"></a>
+<figcaption>House beside the layout street.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/domed_temple_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/domed_temple_2019.webp" alt="A domed brick-built temple stands among flowers and a curved railway line." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Domed temple beside the railway.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/garden_house_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/garden_house_2019.webp" alt="A cream brick-built house with a red roof overlooks a garden with flowers, a convertible, and a scooter." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Garden house scene.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/red_yellow_dragon_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/red_yellow_dragon_2019.webp" alt="A red and yellow brick-built dragon stretches across a green landscape display." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Red and yellow dragon.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/zoo_enclosure_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/zoo_enclosure_2019.webp" alt="A brick-built zoo enclosure with zebras, trees, a viewing platform, and nearby railway tracks." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Zoo enclosure on the layout.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2019-04-mount_prospect/photos/church_and_county_courthouse_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/church_and_county_courthouse_2019.webp" alt="A white church and the brick-built Kane County Courthouse stand beside a street with model vehicles." width="1600" height="1363" loading="lazy"></a>
+<figcaption>Church and county courthouse.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC Facebook post.
+
+<!-- END GENERATED: show-photo-credit -->

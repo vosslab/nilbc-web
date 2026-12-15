@@ -19,7 +19,7 @@ Admission details to be announced.
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/morton_arboretum.webp"><img src="../../assets/images/venues/morton_arboretum.webp" alt="The stone-and-brick entrance of the Morton Arboretum Visitor Center and its covered breezeway in Lisle, Illinois." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/morton_arboretum_2022.webp"><img src="../../assets/images/venues/morton_arboretum_2022.webp" alt="The stone-and-brick entrance of the Morton Arboretum Visitor Center and its covered breezeway in Lisle, Illinois." width="1200" height="750" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Morton Arboretum, 2022.</figcaption>
 </figure>
 

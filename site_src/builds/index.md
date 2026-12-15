@@ -28,9 +28,10 @@ I'll need a slightly grander one for my tail.
 ![A red brick-built Canadian Pacific locomotive on display track.](../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp){ .editorial-photo width="1600" height="1200" }
 
 Shared track lets locomotives and [rolling stock](../glossary/index.md#rolling-stock) travel through
-a changing landscape. Follow the [train photo trail](trains.md), see how the club's
-[track specifications](../standards/track-specifications.md) help the pieces meet, then
-follow the [Lake Zurich locomotive](../shows/2026-09-lake_zurich/index.md) into its full display.
+a changing landscape. Explore [trains](trains.md) and
+[stations and rail yards](stations-and-rail-yards.md). The club’s
+[track specifications](../standards/track-specifications.md) help the pieces meet. See the
+[Lake Zurich locomotive](../shows/2026-09-lake_zurich/index.md) in its full display.
 [Scott Hoffmeyer](builder-profiles/index.md#scott-hoffmeyer) shares how he balances train detail
 and durability.
 
@@ -40,7 +41,7 @@ and durability.
 
 ## Cities and landmarks { #cities }
 
-![A brick-built Japanese bookshop beside flower stands and an elevated railway.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
+![A brick-built Japanese bookshop beside flower stands and an elevated railway.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
 
 Builders create city blocks, familiar local places, and street scenes. Browse
 [city and skyscraper photos](cities.md), start with the
@@ -52,9 +53,21 @@ track at [Northbrook Public Library](../shows/2026-10-northbrook/index.md).
 
 <section markdown="1">
 
+## Landscapes and gardens
+
+![Railway tracks curve around a brick-built cornfield beside a farmhouse and rows of sunflowers.](../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp){ .editorial-photo width="1600" height="779" loading="lazy" }
+
+The scenery changes as the trains pass farms, woods, and flower beds. Explore
+[landscapes and gardens](landscapes.md), including Jim Pirzyk’s cornfield from
+[Nebraska Brick Days 2019](../shows/2019-03-brick_days/index.md).
+
+</section>
+
+<section markdown="1">
+
 ## Castles { #castles }
 
-![A blue-roofed hall beside gray castle battlements and a livestock yard.](../assets/images/shows/2026-09-lake_zurich/photos/ela_castle.webp){ .editorial-photo width="1193" height="1600" loading="lazy" }
+![A blue-roofed hall beside gray castle battlements and a livestock yard.](../assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026.webp){ .editorial-photo width="1193" height="1600" loading="lazy" }
 
 Castles, animals, and characters appear alongside the trains. Browse the [castle theme](castles.md)
 for more scenes and stories, then see a [castle courtyard at Lake Zurich](../shows/2026-09-lake_zurich/index.md).
@@ -72,6 +85,39 @@ Animals and characters give builders another way to tell a story in a display. S
 [creatures and characters photo trail](creatures.md). The [castle theme](castles.md)
 has more fantasy scenes; the [Castle Collab figures guidance](../castle.md#figures-and-scenes) is for
 modules that will join that shared display.
+
+</section>
+
+<section markdown="1">
+
+## Minifigure stories
+
+![Wedding minifigures gather beneath a leafy arch surrounded by flowers.](../assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp){ .editorial-photo width="640" height="480" loading="lazy" }
+
+Look between the buildings and beside the tracks for weddings, street musicians, and the occasional
+shark. Explore [Minifigure stories](vignettes.md) for close-ups from across the club’s shows.
+
+</section>
+
+<section markdown="1">
+
+## Inside the models
+
+![Warm lights illuminate a brick-built jail with a barred cell, chairs, and a black stove.](../assets/images/shows/2017-10-elk_grove_village/photos/lamplit_western_jail_2017.webp){ .editorial-photo width="1600" height="900" loading="lazy" }
+
+Look [inside the models](interiors.md) for furnished apartments, shop counters, and fully
+detailed rooms built to be seen from the open side.
+
+</section>
+
+<section markdown="1">
+
+## Lights and glow
+
+![Rows of lights glow through the green frames of Kevin Koehler's brick-built KLX Towers.](../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp){ .editorial-photo width="672" height="841" loading="lazy" }
+
+See how club builders use [lights and glow](lights.md) to light station platforms, give a campfire
+its flicker, and make a railway shine under blacklight.
 
 </section>
 
@@ -99,6 +145,18 @@ photo trails, then meet the people and projects behind the displays in the
 Snowy streets, lights, and market stalls change the scenery at [holiday displays](holiday.md).
 Explore [Halloween scenes](halloween.md) for a different season, or visit the
 [2025 Arlington Heights show](../shows/2025-12-arlington_heights/index.md) to see the winter fair.
+
+</section>
+
+<section markdown="1">
+
+## Boats and wheels
+
+![A minifigure boating party beside a tan LEGO boat.](../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
+
+Harbors, rivers, cars, trucks, and construction equipment bring movement to a display.
+Follow [boats and water](boats.md) from shore to ship, or browse [roads and vehicles](vehicles.md)
+for rolling builds of every scale.
 
 </section>
 

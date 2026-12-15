@@ -17,7 +17,7 @@ Johnsburg, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/johnsburg_city_layout.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/johnsburg_city_layout.webp" alt="City streets run between buildings and railway tracks on the Johnsburg library display." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/johnsburg_city_layout_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/johnsburg_city_layout_2011.webp" alt="City streets run between buildings and railway tracks on the Johnsburg library display." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -84,38 +84,38 @@ The Brickshelf album credits 2 club members, Chris Rozek and Kevin Koehler, with
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/towers_and_raised_track.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/towers_and_raised_track.webp" alt="A brown pagoda and a tall red building stand within a curve of elevated track." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/towers_and_raised_track_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/towers_and_raised_track_2011.webp" alt="A brown pagoda and a tall red building stand within a curve of elevated track." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/library_display_overview.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/library_display_overview.webp" alt="The complete tabletop train display stands in front of three arched library windows." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/library_display_overview_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/library_display_overview_2011.webp" alt="The complete tabletop train display stands in front of three arched library windows." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986367.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986367.webp" alt="An overhead view of the model city and surrounding railway." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/overhead_city_and_railway_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/overhead_city_and_railway_2011.webp" alt="An overhead view of the model city and surrounding railway." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986373.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986373.webp" alt="Houses and storefronts on streets with small cars." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/houses_storefronts_and_cars_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/houses_storefronts_and_cars_2011.webp" alt="Houses and storefronts on streets with small cars." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986376.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986376.webp" alt="A crowd waiting on a black-roofed railway platform." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/crowded_railway_platform_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/crowded_railway_platform_2011.webp" alt="A crowd waiting on a black-roofed railway platform." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986383.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986383.webp" alt="Red and green houses along a model street." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/red_green_houses_on_street_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/red_green_houses_on_street_2011.webp" alt="Red and green houses along a model street." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986391.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986391.webp" alt="A minifigure inside a rooftop skylight." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/minifigure_in_rooftop_skylight_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/minifigure_in_rooftop_skylight_2011.webp" alt="A minifigure inside a rooftop skylight." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986404.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986404.webp" alt="A corner view of the complete tabletop railway and city." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/tabletop_city_railway_overview_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/tabletop_city_railway_overview_2011.webp" alt="A corner view of the complete tabletop railway and city." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986411.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/brickshelf_469689_4986411.webp" alt="An open room with minifigures between blue and white walls." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/toy_story_figures_on_balcony_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/toy_story_figures_on_balcony_2011.webp" alt="Woody, Jessie, and Rex stand on a blue-and-white model balcony." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/two_santa_fe_locomotives.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/two_santa_fe_locomotives.webp" alt="Two red-and-silver locomotives lead passenger cars past another train." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/two_santa_fe_locomotives_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/two_santa_fe_locomotives_2011.webp" alt="Two red-and-silver locomotives lead passenger cars past another train." width="1600" height="1067" loading="lazy"></a>
 <figcaption>Santa Fe locomotives.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard.webp" alt="Trees and pink flower beds run down the middle of a broad brick-built boulevard." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard_2011.webp"><img src="../../assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard_2011.webp" alt="Trees and pink flower beds run down the middle of a broad brick-built boulevard." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A planted median on the city boulevard.</figcaption>
 </figure>
 </div>

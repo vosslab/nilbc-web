@@ -17,7 +17,7 @@ Elgin
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2018-11-elgin/photos/exhibit_overview.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/exhibit_overview.webp" alt="A wide view of the brick-built city layout shows tall tan and green towers and tracks beside the display edge." width="1600" height="1066" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/skyscrapers_over_the_railway_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/skyscrapers_over_the_railway_2018.webp" alt="A wide view of the brick-built city layout shows tall tan and green towers and tracks beside the display edge." width="1600" height="1066" fetchpriority="high"></a>
 <figcaption>City display.</figcaption>
 </figure>
 
@@ -36,47 +36,47 @@ The library reported about 180 feet of track and displays from 13 club members.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/tower_at_the_curve.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/tower_at_the_curve.webp" alt="A tall tan tower rises behind a white building and the railway curves around both." width="1066" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/tower_at_the_curve_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/tower_at_the_curve_2018.webp" alt="A tall tan tower rises behind a white building and the railway curves around both." width="1066" height="1600" loading="lazy"></a>
 <figcaption>Tower at the curve.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/trackside_homes.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/trackside_homes.webp" alt="Colorful townhouses line the tracks at the base of tall green towers, with minifigures walking past." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/trackside_homes_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/trackside_homes_2018.webp" alt="Colorful townhouses line the tracks at the base of tall green towers, with minifigures walking past." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Homes beneath the towers.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/locomotive_display_shelf.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/locomotive_display_shelf.webp" alt="Two orange and black trains are displayed on shelves beside the layout." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/locomotive_display_shelf_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/locomotive_display_shelf_2018.webp" alt="Two orange and black trains are displayed on shelves beside the layout." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Orange and black trains.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/sandy_town.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/sandy_town.webp" alt="Dirt-colored streets run between buildings in a sandy town beside the railway." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/sandy_town_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/sandy_town_2018.webp" alt="Dirt-colored streets run between buildings in a sandy town beside the railway." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Sandy town beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/pasture_in_autumn.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/pasture_in_autumn.webp" alt="Brick-built animals stand in a fenced pasture dotted with red-leaved trees." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/pasture_in_autumn_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/pasture_in_autumn_2018.webp" alt="Brick-built animals stand in a fenced pasture dotted with red-leaved trees." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Pasture with autumn trees.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/railway_curve_by_low_houses.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/railway_curve_by_low_houses.webp" alt="Parallel rails bend past tan houses and taller city buildings." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/railway_curve_by_low_houses_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/railway_curve_by_low_houses_2018.webp" alt="Parallel rails bend past tan houses and taller city buildings." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Track curve outside the city.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/pool_beside_the_railway.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/pool_beside_the_railway.webp" alt="Minifigures swim in a blue rectangular pool beside a double-track railway." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/pool_beside_the_railway_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/pool_beside_the_railway_2018.webp" alt="Minifigures swim in a blue rectangular pool beside a double-track railway." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Pool beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/crowd_in_the_square.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/crowd_in_the_square.webp" alt="Minifigures fill a pale city square with storefronts and model trains along its edges." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/crowd_in_the_square_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/crowd_in_the_square_2018.webp" alt="Minifigures fill a pale city square with storefronts and model trains along its edges." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Crowd in the city square.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/steam_train_in_the_yard.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/steam_train_in_the_yard.webp" alt="A black steam locomotive and silver passenger cars stand on parallel tracks." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/steam_train_in_the_yard_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/steam_train_in_the_yard_2018.webp" alt="A black steam locomotive and silver passenger cars stand on parallel tracks." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Steam locomotive in the rail yard.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/tiered_roof_station.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/tiered_roof_station.webp" alt="A yellow trackside building has a layered red roof and an exterior ladder." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/tiered_roof_station_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/tiered_roof_station_2018.webp" alt="A yellow trackside building has a layered red roof and an exterior ladder." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Trackside building with a tiered roof.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/yellow_train_crosses_bridge.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/yellow_train_crosses_bridge.webp" alt="A yellow train crosses a green bridge with blue water below." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-11-elgin/photos/yellow_train_crosses_bridge_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/yellow_train_crosses_bridge_2018.webp" alt="A yellow train crosses a green bridge with blue water below." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Yellow train on the green bridge.</figcaption>
 </figure>
 </div>

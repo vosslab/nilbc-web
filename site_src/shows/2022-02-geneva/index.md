@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle.webp" alt="A blue-roofed castle beside a brick-built tree and a blue moat." width="960" height="710" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/blue_roofed_castle_2022.webp" alt="A blue-roofed castle beside a brick-built tree and a blue moat." width="960" height="710" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -31,38 +31,38 @@ breadcrumb_parent: shows/index.md
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/former_geneva_library.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/former_geneva_library.webp" alt="A brick-built model of the former Geneva Public Library with two minifigures beside the tracks." width="960" height="720" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/former_geneva_library_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/former_geneva_library_2022.webp" alt="A brick-built model of the former Geneva Public Library with two minifigures beside the tracks." width="960" height="720" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/trackside_vehicles.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/trackside_vehicles.webp" alt="A lime-green sports car, a yellow off-road truck, and brick-built vans beside a railway." width="960" height="720" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/trackside_vehicles_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/trackside_vehicles_2022.webp" alt="A lime-green sports car, a yellow off-road truck, and brick-built vans beside a railway." width="960" height="720" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine.webp" alt="A fox minifigure using a coin machine beside a red collection box." width="960" height="728" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine_2022.webp" alt="A fox minifigure using a coin machine beside a red collection box." width="960" height="728" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/conrail_caboose.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/conrail_caboose.webp" alt="A blue Conrail caboose in front of yellow, blue, and red rolling stock." width="858" height="960" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/conrail_caboose_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/conrail_caboose_2022.webp" alt="A blue Conrail caboose in front of yellow, blue, and red rolling stock." width="858" height="960" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/dairy_queen.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/dairy_queen.webp" alt="A postal truck next to a Dairy Queen and a bed of yellow brick flowers." width="960" height="720" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/dairy_queen_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/dairy_queen_2022.webp" alt="A postal truck next to a Dairy Queen and a bed of yellow brick flowers." width="960" height="720" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/serpent_by_railway.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/serpent_by_railway.webp" alt="A long blue-and-yellow brick-built serpent winding between trees beside the railway." width="960" height="720" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/serpent_by_railway_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/serpent_by_railway_2022.webp" alt="A long blue-and-yellow brick-built serpent winding between trees beside the railway." width="960" height="720" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/gabled_storefronts.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/gabled_storefronts.webp" alt="Cars and a delivery truck outside a brick-built row of gabled storefronts." width="960" height="704" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/gabled_storefronts_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/gabled_storefronts_2022.webp" alt="Cars and a delivery truck outside a brick-built row of gabled storefronts." width="960" height="704" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/flamingo_pond.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/flamingo_pond.webp" alt="A flamingo pond under a flowering tree in a miniature zoo beside the tracks." width="720" height="960" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/flamingo_pond_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/flamingo_pond_2022.webp" alt="A flamingo pond under a flowering tree in a miniature zoo beside the tracks." width="720" height="960" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive.webp" alt="A red Hogwarts Castle steam locomotive in front of colorful freight cars." width="960" height="720" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive_2022.webp" alt="A red Hogwarts Castle steam locomotive in front of colorful freight cars." width="960" height="720" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/blue_volkswagen.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/blue_volkswagen.webp" alt="A blue brick-built Volkswagen Beetle sits among models of other cars." width="960" height="558" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/blue_volkswagen_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/blue_volkswagen_2022.webp" alt="A blue brick-built Volkswagen Beetle sits among models of other cars." width="960" height="558" loading="lazy"></a>
 <figcaption>Blue Volkswagen Beetle.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2022-02-geneva/photos/lumber_loading.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/lumber_loading.webp" alt="A red truck and a minifigure stand near a stack of tan lumber at a loading bay." width="960" height="720" loading="lazy"></a>
+<a href="../../assets/images/shows/2022-02-geneva/photos/lumber_loading_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/lumber_loading_2022.webp" alt="A red truck and a minifigure stand near a stack of tan lumber at a loading bay." width="960" height="720" loading="lazy"></a>
 <figcaption>Loading lumber.</figcaption>
 </figure>
 </div>

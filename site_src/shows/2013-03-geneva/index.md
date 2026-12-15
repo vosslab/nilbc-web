@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2013-03-geneva/photos/geneva_layout.webp"><img src="../../assets/images/shows/2013-03-geneva/photos/geneva_layout.webp" alt="Parallel tracks pass miniature storefronts and towers beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2013-03-geneva/photos/geneva_layout_2013.webp"><img src="../../assets/images/shows/2013-03-geneva/photos/geneva_layout_2013.webp" alt="Parallel tracks pass miniature storefronts and towers beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
 <figcaption>The club&#x27;s railway layout.</figcaption>
 </figure>
 

@@ -39,41 +39,41 @@ This was the club's ninth annual holiday show at Cantigny.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792851.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792851.webp" alt="A wide view along the club&#x27;s railway and model city." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/railway_and_city_overview_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/railway_and_city_overview_2010.webp" alt="A wide view along the club&#x27;s railway and model city." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792589.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792589.webp" alt="A red brick-built tower overlooking a city block." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/red_tower_over_city_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/red_tower_over_city_2010.webp" alt="A red brick-built tower overlooking a city block." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792606.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792606.webp" alt="Elevated railway tracks pass over a model road and buildings." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/elevated_railway_over_road_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/elevated_railway_over_road_2010.webp" alt="Elevated railway tracks pass over a model road and buildings." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792646.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792646.webp" alt="A view over a snow-covered brick-built village." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/snowy_village_overview_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/snowy_village_overview_2010.webp" alt="A view over a snow-covered brick-built village." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792681.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792681.webp" alt="An open-backed brick building with several furnished floors." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/furnished_open_backed_building_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/furnished_open_backed_building_2010.webp" alt="An open-backed brick building with several furnished floors." width="1067" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792825.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792825.webp" alt="A StarCraft scene surrounded by tracks on the display." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/starcraft_battle_scene_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/starcraft_battle_scene_2010.webp" alt="A StarCraft scene surrounded by tracks on the display." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792830.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792830.webp" alt="A row of tall black skyscrapers at the window." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/black_skyscrapers_at_window_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/black_skyscrapers_at_window_2010.webp" alt="A row of tall black skyscrapers at the window." width="1067" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792848.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792848.webp" alt="A wide view of the model city and trains in the exhibition room." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/city_and_trains_exhibition_overview_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/city_and_trains_exhibition_overview_2010.webp" alt="A wide view of the model city and trains in the exhibition room." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792911.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792911.webp" alt="Model spacecraft above blue water beside the tracks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/spacecraft_over_blue_water_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/spacecraft_over_blue_water_2010.webp" alt="Model spacecraft above blue water beside the tracks." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792925.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/brickshelf_454680_4792925.webp" alt="A white brick-built scene within a curve of tracks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/white_scenery_inside_railway_curve_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/white_scenery_inside_railway_curve_2010.webp" alt="A white brick-built scene within a curve of tracks." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom.webp" alt="A model bedroom with blue walls contains a desk, shelves, and a green brick-built tree." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom_2010.webp" alt="A model bedroom with blue walls contains a desk, shelves, and a green brick-built tree." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A cutaway model bedroom.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-12-cantigny/photos/rocky_railway_module.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/rocky_railway_module.webp" alt="Track curves beside a rocky gorge and stone-colored buildings." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-12-cantigny/photos/rocky_railway_module_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/rocky_railway_module_2010.webp" alt="Track curves beside a rocky gorge and stone-colored buildings." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A rocky gorge inside the railway loop.</figcaption>
 </figure>
 </div>

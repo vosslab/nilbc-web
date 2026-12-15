@@ -16,6 +16,15 @@ Palatine, IL
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2003-03-high_wheeler/photos/thomas_the_tank_engine_2003.webp"><img src="../../assets/images/shows/2003-03-high_wheeler/photos/thomas_the_tank_engine_2003.webp" alt="A blue brick-built Thomas the Tank Engine pulls brown coaches along a railway." width="150" height="113" fetchpriority="high"></a>
+<figcaption>Thomas the Tank Engine. Credit: Brian Williams / NILTC archive.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -71,6 +80,31 @@ Palatine, IL
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2003-03-high_wheeler/photos/brick_engine_shed_2003.webp"><img src="../../assets/images/shows/2003-03-high_wheeler/photos/brick_engine_shed_2003.webp" alt="Railway tracks run into a brick-built red engine shed with three arched doors." width="150" height="113" loading="lazy"></a>
+<figcaption>Engine shed by the railway. Credit: Brian Williams / NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2003-03-high_wheeler/photos/steamship_on_the_harbor_2003.webp"><img src="../../assets/images/shows/2003-03-high_wheeler/photos/steamship_on_the_harbor_2003.webp" alt="A white and brown brick-built steamship sits on blue water among smaller boats." width="150" height="113" loading="lazy"></a>
+<figcaption>Steamship in the harbor. Credit: Remy Evard / NILTC archive.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+[Original club photos](https://web.archive.org/web/20030410213101/http://www.niltc.org/events/shows/2003-03-harper/)
+
+<!-- END GENERATED: show-photo-credit -->
 
 ## External links
 

@@ -17,7 +17,7 @@ Harold L. Richards High School, 10601 S Central Avenue, Oak Lawn, IL, 60453
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/southland_show_layout.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/southland_show_layout.webp" alt="A wide view of the city layout and parallel railway tracks at the Southland show." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/southland_show_layout_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/southland_show_layout_2009.webp" alt="A wide view of the city layout and parallel railway tracks at the Southland show." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -79,38 +79,38 @@ Harold L. Richards High School, 10601 S Central Avenue, Oak Lawn, IL, 60453
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/packed_stadium.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/packed_stadium.webp" alt="A green playing field is surrounded by stands full of minifigures." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/packed_stadium_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/packed_stadium_2009.webp" alt="A green playing field is surrounded by stands full of minifigures." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200108.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200108.webp" alt="A blue and white building near an elevated railway and a red tower." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/blue_building_and_elevated_railway_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/blue_building_and_elevated_railway_2009.webp" alt="A blue and white building near an elevated railway and a red tower." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200142.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200142.webp" alt="A wide view of the blue harbor and adjoining town layout." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/harbor_and_town_overview_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/harbor_and_town_overview_2009.webp" alt="A wide view of the blue harbor and adjoining town layout." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200154.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200154.webp" alt="Parallel tracks pass a wooded section of the layout." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/wooded_railway_section_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/wooded_railway_section_2009.webp" alt="Parallel tracks pass a wooded section of the layout." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200195.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200195.webp" alt="Cars and minifigures on a city street." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/city_street_with_cars_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/city_street_with_cars_2009.webp" alt="Cars and minifigures on a city street." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200303.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200303.webp" alt="A gray bridge structure rising between city buildings." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/gray_bridge_between_buildings_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/gray_bridge_between_buildings_2009.webp" alt="A gray bridge structure rising between city buildings." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200308.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4200308.webp" alt="Small brick-built cars on a white display surface." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/custom_cars_on_display_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/custom_cars_on_display_2009.webp" alt="Small brick-built cars on a white display surface." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202709.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202709.webp" alt="A brown windmill above the town display." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/windmill_overlooking_town_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/windmill_overlooking_town_2009.webp" alt="A brown windmill above the town display." width="1067" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202804.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/brickshelf_408688_4202804.webp" alt="A white tractor-trailer outside a brick-built garage." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/tractor_trailer_at_garage_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/tractor_trailer_at_garage_2009.webp" alt="A white tractor-trailer outside a brick-built garage." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/blue_roofed_roadside_restaurant.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/blue_roofed_roadside_restaurant.webp" alt="A blue-roofed model restaurant stands beside a street and the railway." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/blue_roofed_roadside_restaurant_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/blue_roofed_roadside_restaurant_2009.webp" alt="A blue-roofed model restaurant stands beside a street and the railway." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A roadside restaurant.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-southland_model_train/photos/figures_below_elevated_track.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/figures_below_elevated_track.webp" alt="A gray brick-built creature stands among minifigures in a green grove beneath the elevated rail line." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-southland_model_train/photos/figures_below_elevated_track_2009.webp"><img src="../../assets/images/shows/2009-09-southland_model_train/photos/figures_below_elevated_track_2009.webp" alt="A gray brick-built creature stands among minifigures in a green grove beneath the elevated rail line." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A scene in the woods beneath the railway.</figcaption>
 </figure>
 </div>

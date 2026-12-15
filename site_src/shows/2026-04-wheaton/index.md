@@ -67,12 +67,32 @@ Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 <figcaption>Blue engine at the station. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers.webp" alt="Sonic pushes a green cart full of bananas past other shoppers and a brick-built supermarket window." width="1302" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers_2026.webp" alt="Sonic pushes a green cart full of bananas past other shoppers and a brick-built supermarket window." width="1302" height="1600" loading="lazy"></a>
 <figcaption>Grocery run. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-wheaton/photos/barn_raising.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/barn_raising.webp" alt="Minifigures work around a red LEGO barn with an exposed tan roof frame." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-04-wheaton/photos/barn_raising_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/barn_raising_2026.webp" alt="Minifigures work around a red LEGO barn with an exposed tan roof frame." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Barn raising. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_starfighter_display_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_starfighter_display_2026.webp" alt="White and tan brick-built starfighters stand on a gray display base." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Starfighters on display. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_gothic_castle_balcony_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_gothic_castle_balcony_2026.webp" alt="Minifigures stand below a round stained-glass window on a gray and purple castle." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Minifigures on the Gothic castle balcony. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_house_and_greenhouses_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_house_and_greenhouses_2026.webp" alt="Two greenhouse tunnels and a white brick-built house stand beside a blue stream." width="1600" height="1210" loading="lazy"></a>
+<figcaption>House and greenhouses beside the stream. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_downtown_street_scene_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_downtown_street_scene_2026.webp" alt="Minifigures, a police vehicle, and a doughnut shop line a reflective model street." width="1328" height="1600" loading="lazy"></a>
+<figcaption>Downtown street scene. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_bears_fishing_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_bears_fishing_2026.webp" alt="Two brown LEGO bears catch fish beside a rocky bank and blue water." width="1600" height="1306" loading="lazy"></a>
+<figcaption>Bears fishing along the rocky bank. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

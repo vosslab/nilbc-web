@@ -32,7 +32,7 @@ Lake Zurich
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_castle.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_castle.webp" alt="A blue-roofed timbered hall beside gray castle battlements, with a horse cart, townspeople, and cattle in a fenced yard." width="1193" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026.webp" alt="A blue-roofed timbered hall beside gray castle battlements, with a horse cart, townspeople, and cattle in a fenced yard." width="1193" height="1600" loading="lazy"></a>
 <figcaption>Castle courtyard.</figcaption>
 </figure>
 <figure class="show-photo">
@@ -68,11 +68,11 @@ Lake Zurich
 <figcaption>Space fleet.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_beluga_pool.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_beluga_pool.webp" alt="White beluga models swim and surface in a blue pool watched by minifigures." width="1375" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_beluga_pool_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_beluga_pool_2026.webp" alt="White beluga models swim and surface in a blue pool watched by minifigures." width="1375" height="1600" loading="lazy"></a>
 <figcaption>Belugas at the aquarium.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_yellow_car.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_yellow_car.webp" alt="A minifigure stands by a yellow car and a row of parked vehicles." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-09-lake_zurich/photos/ela_yellow_car_2026.webp"><img src="../../assets/images/shows/2026-09-lake_zurich/photos/ela_yellow_car_2026.webp" alt="A minifigure stands by a yellow car and a row of parked vehicles." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Cars at the curb.</figcaption>
 </figure>
 </div>

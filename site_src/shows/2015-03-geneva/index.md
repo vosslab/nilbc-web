@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/geneva_public_library.webp"><img src="../../assets/images/venues/geneva_public_library.webp" alt="The former Geneva Public Library entrance on James Street, under dark wood trim beside ivy-covered stone." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/geneva_public_library_2018.webp"><img src="../../assets/images/venues/geneva_public_library_2018.webp" alt="The former Geneva Public Library entrance on James Street, under dark wood trim beside ivy-covered stone." width="1200" height="750" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Geneva Public Library - James Street, 2018.</figcaption>
 </figure>
 

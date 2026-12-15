@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2008-03-geneva/photos/city_blocks_and_parallel_tracks.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/city_blocks_and_parallel_tracks.webp" alt="Parallel railway tracks run through dense city blocks and past a row of red buildings." width="720" height="540" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/city_blocks_and_parallel_tracks_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/city_blocks_and_parallel_tracks_2008.webp" alt="Parallel railway tracks run through dense city blocks and past a row of red buildings." width="720" height="540" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -87,38 +87,38 @@ document the display on both days.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof.webp" alt="A railway curve passes a large building with a brown roof and flowering gardens." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof_2008.webp" alt="A railway curve passes a large building with a brown roof and flowering gardens." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046722.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046722.webp" alt="A colorful brick-built hangar and tower beside the track." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/colorful_hangar_and_control_tower_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/colorful_hangar_and_control_tower_2008.webp" alt="A colorful brick-built hangar and tower beside the track." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046733.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046733.webp" alt="An illuminated underwater scene below the exhibit table." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/illuminated_underwater_scene_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/illuminated_underwater_scene_2008.webp" alt="An illuminated underwater scene below the exhibit table." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046742.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046742.webp" alt="Tan and red buildings in a brick-built desert settlement." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/desert_settlement_buildings_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/desert_settlement_buildings_2008.webp" alt="Tan and red buildings in a brick-built desert settlement." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046751.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046751.webp" alt="A large black-caped figure behind a small orange craft." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/black_caped_figure_and_orange_craft_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/black_caped_figure_and_orange_craft_2008.webp" alt="A large black-caped figure behind a small orange craft." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046757.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046757.webp" alt="A silver train passing rows of narrow city homes." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/silver_train_by_city_homes_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/silver_train_by_city_homes_2008.webp" alt="A silver train passing rows of narrow city homes." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046779.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046779.webp" alt="A yellow vehicle at the edge of a wooded hillside." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/yellow_vehicle_by_wooded_hillside_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/yellow_vehicle_by_wooded_hillside_2008.webp" alt="A yellow vehicle at the edge of a wooded hillside." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046784.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046784.webp" alt="Boats and structures fill a crowded blue harbor." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/crowded_blue_harbor_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/crowded_blue_harbor_2008.webp" alt="Boats and structures fill a crowded blue harbor." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046798.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/brickshelf_306958_3046798.webp" alt="A gray car passing a patch of pink flowers." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/gray_car_by_pink_flowers_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/gray_car_by_pink_flowers_2008.webp" alt="A gray car passing a patch of pink flowers." width="720" height="540" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging.webp" alt="Minifigure sailors stand by ladders and ropes aboard a brick-built ship." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp" alt="Minifigure sailors stand by ladders and ropes aboard a brick-built ship." width="720" height="540" loading="lazy"></a>
 <figcaption>On deck aboard the model ship.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails.webp" alt="Tree models flank the entrance to a model park beside the tracks." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails_2008.webp" alt="Tree models flank the entrance to a model park beside the tracks." width="720" height="540" loading="lazy"></a>
 <figcaption>The entrance to the park.</figcaption>
 </figure>
 </div>

@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/ahml.webp"><img src="../../assets/images/venues/ahml.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/ahml_2020.webp"><img src="../../assets/images/venues/ahml_2020.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1200" height="750" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Arlington Heights Memorial Library, 2020.</figcaption>
 </figure>
 
@@ -29,6 +29,7 @@ breadcrumb_parent: shows/index.md
 ## External links
 
 - [Arlington Heights Memorial Library](https://www.ahml.info/)
+- [LEGO Culver's at the 2020 show, shared by Lost_In_MI](https://www.reddit.com/r/Culvers/comments/f4xa5j/culvers_at_northern_illinois_lego_train_club_at/)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

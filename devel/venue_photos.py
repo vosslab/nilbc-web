@@ -16,6 +16,13 @@ REQUIRED_FIELDS = (
 LICENSE_PATTERN = re.compile(r"CC(?: BY(?:-SA)?|0) [0-9]+(?:\.[0-9]+)?(?: [A-Za-z]+)*")
 
 
+def venue_photo_asset_path(venue_id: str, photo: dict) -> pathlib.PurePosixPath:
+	"""Build the public venue-photo path from its venue identifier and capture year."""
+	filename = f"{venue_id}_{photo['year']}.webp"
+	path = pathlib.PurePosixPath("assets", "images", "venues", filename)
+	return path
+
+
 def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 	"""Read venue-photo credits and validate their checked-in assets."""
 	path = root / "data" / "venue_photos.yml"
@@ -35,8 +42,8 @@ def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 		for field in ("title", "alt", "credit"):
 			if not isinstance(photo[field], str) or not photo[field].strip():
 				raise ValueError(f"{venue_id}: venue photo needs a non-empty `{field}`")
-		if type(photo["year"]) is not int or photo["year"] <= 0:
-			raise ValueError(f"{venue_id}: venue photo needs a positive integer `year`")
+		if type(photo["year"]) is not int or not 1000 <= photo["year"] <= 9999:
+			raise ValueError(f"{venue_id}: venue photo needs a four-digit integer `year`")
 		for dimension in ("width", "height"):
 			if type(photo[dimension]) is not int or photo[dimension] <= 0:
 				raise ValueError(f"{venue_id}: venue photo needs a positive `{dimension}`")
@@ -48,7 +55,8 @@ def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 		license_name = photo["license"]
 		if not isinstance(license_name, str) or not LICENSE_PATTERN.fullmatch(license_name):
 			raise ValueError(f"{venue_id}: venue photo license needs CC BY, CC BY-SA, or CC0 with a version")
-		asset = root / "site_src" / "assets" / "images" / "venues" / f"{venue_id}.webp"
+		asset_path = venue_photo_asset_path(venue_id, photo)
+		asset = root / "site_src" / asset_path
 		if not asset.is_file():
 			raise ValueError(f"{venue_id}: missing venue photo `{asset.relative_to(root / 'site_src')}`")
 	return photos
@@ -56,7 +64,8 @@ def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 
 def venue_photo_markdown(show: Show, photo: dict) -> str:
 	"""Render the linked venue photo and identify the building in the caption."""
-	path = escape(f"../../assets/images/venues/{show.venue_id}.webp")
+	asset_path = venue_photo_asset_path(show.venue_id, photo)
+	path = escape(f"../../{asset_path}")
 	return (
 		'<figure class="show-photo show-photo--lead show-photo--venue">\n'
 		f'<a href="{path}"><img src="{path}" alt="{escape(photo["alt"])}" '

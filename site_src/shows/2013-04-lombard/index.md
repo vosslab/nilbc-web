@@ -28,7 +28,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=YV_KSkDLD9w">
-<img src="../../assets/images/shows/2013-04-lombard/photos/lombard_video_3_poster.webp" alt="A black LEGO locomotive behind a clear protective panel beside tracks and model buildings." width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2013-04-lombard/photos/lombard_library_layout_2013_poster.webp" alt="A black LEGO locomotive behind a clear protective panel beside tracks and model buildings." width="1280" height="720" loading="lazy">
 <span>Watch Lombard 3</span></a>
 <figcaption>NILTC At The Helen Plum Public Library - Lombard Il. - Video 3. Video from <a href="https://www.youtube.com/@ErasureMode">Kevin K. (@ErasureMode)</a>.</figcaption>
 </figure>

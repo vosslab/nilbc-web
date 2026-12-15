@@ -14,6 +14,15 @@ Crystal Lake
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2013-09-crystal_lake/photos/castle_and_area_51_layout_2013.webp"><img src="../../assets/images/shows/2013-09-crystal_lake/photos/castle_and_area_51_layout_2013.webp" alt="Railway tracks curve around an Area 51 scene and a gray brick-built castle with red roofs." width="1600" height="828" fetchpriority="high"></a>
+<figcaption>Area 51 and a castle share a corner of the railway.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -62,3 +71,21 @@ Crystal Lake
 
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+
+
+<!-- END GENERATED: show-photo-gallery -->
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC Discord post.
+
+<!-- END GENERATED: show-photo-credit -->
+
+## External links
+
+- [The club exhibit at Crystal Lake Public Library, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/10765966173/)

@@ -80,60 +80,63 @@ the Fabyan Windmill into his Star Wars layout.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers.webp" alt="A tall black skyscraper and a red-roofed building stand inside a curve of track." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers_2007.webp" alt="A tall black skyscraper and a red-roofed building stand inside a curve of track." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance.webp" alt="The brick-built Jurassic Park gate stands amid dense greenery and curving track." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance_2007.webp" alt="The brick-built Jurassic Park gate stands amid dense greenery and curving track." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461271.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461271.webp" alt="A black tractor-trailer on the model road." width="800" height="600" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/colored_stage_lights_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/colored_stage_lights_2007.webp" alt="A brick-built band performs under colored stage lights and a dark teal canopy." width="800" height="600" loading="lazy"></a>
+<figcaption>Stage lights over the band. Credit: Brickshelf (Kenn).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/monkey_below_rooftop_helicopter_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/monkey_below_rooftop_helicopter_2007.webp" alt="A black brick-built helicopter with red-tipped rotors sits on a tower where a monkey is climbing." width="720" height="540" loading="lazy"></a>
+<figcaption>A monkey climbs toward the rooftop helicopter. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/camper_van_campsite_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/camper_van_campsite_2007.webp" alt="A white camper van alongside a miniature campsite." width="800" height="600" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461356.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461356.webp" alt="A yellow LEGO delivery truck between city buildings." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp" alt="Brown blades spin on a LEGO model of the Fabyan Windmill beside a desert streetscape." width="720" height="540" loading="lazy"></a>
+<figcaption>Matt DeLanoy’s model of Geneva’s Fabyan Windmill. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461486.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249047_2461486.webp" alt="A white camper van alongside a miniature campsite." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464809.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464809.webp" alt="A brick-built model of the Fabyan Windmill." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_towers_overview_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_towers_overview_2007.webp" alt="A view over several brick-built towers across the display." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464823.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464823.webp" alt="A view over several brick-built towers across the display." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/red_black_skyscraper_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/red_black_skyscraper_2007.webp" alt="A tall red and black brick-built tower." width="720" height="960" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464834.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464834.webp" alt="A tall red and black brick-built tower." width="720" height="960" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/domed_museum_blue_tower_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/domed_museum_blue_tower_2007.webp" alt="A city block with a domed gray museum and blue skyscraper." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464847.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464847.webp" alt="A city block with a domed gray museum and blue skyscraper." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_street_cutaway_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_street_cutaway_2007.webp" alt="A cutaway street scene with stacked rooms and display windows." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464869.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/brickshelf_249356_2464869.webp" alt="A cutaway street scene with stacked rooms and display windows." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/rail_stock_along_wall.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/rail_stock_along_wall.webp" alt="A line of locomotives and goods wagons stands alongside silver passenger cars." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/rail_stock_along_wall_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/rail_stock_along_wall_2007.webp" alt="A line of locomotives and goods wagons stands alongside silver passenger cars." width="720" height="540" loading="lazy"></a>
 <figcaption>Model trains lined up for the show. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through.webp" alt="A red-roofed model restaurant stands beside a narrow street and miniature signs." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through_2007.webp" alt="A red-roofed model restaurant stands beside a narrow street and miniature signs." width="720" height="540" loading="lazy"></a>
 <figcaption>A restaurant along the model street. Credit: Brickshelf (Matt DeLanoy).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_layout_plan.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_layout_plan.webp" alt="Color-coded plan with a perimeter railway, a small enclosed oval, and several sidings." width="788" height="647" loading="lazy"></a>
-<figcaption>Original planning drawing for the club display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+## Show layout
+
+<figure>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_layout_plan.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_layout_plan.webp" alt="Color-coded plan with a perimeter railway, a small enclosed oval, and several sidings." width="788" height="647" loading="lazy"></a>
+<figcaption>Original planning drawing for the club display. Credit: Kenn's Brickshelf archive.</figcaption>
+</figure>
 
 ## External links
 

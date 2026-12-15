@@ -78,7 +78,8 @@ Westin North Shore Hotel, Wheeling, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/camper_vans_beside_the_railway.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/camper_vans_beside_the_railway.webp" alt="Camper vans, cyclists, and flower beds sit alongside tracks below an elevated railway." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/camper_vans_beside_the_railway_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/camper_vans_beside_the_railway_2012.webp" alt="Camper vans, cyclists, and flower beds sit alongside tracks below an elevated railway." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -89,39 +90,48 @@ Westin North Shore Hotel, Wheeling, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout.webp" alt="Several railway lines run between brick-built trees and across an elevated track." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout_2012.webp" alt="Several railway lines run between brick-built trees and across an elevated track." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/club_railway_and_brick_guitar_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/club_railway_and_brick_guitar_2012.webp" alt="A blue brick-built guitar rises over a panoramic display of trains, streets, and buildings." width="1600" height="380" loading="lazy"></a>
+<figcaption>The club’s railway layout with a brick-built guitar. Credit: NILTC website.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879080.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879080.webp" alt="A wide view of the club&#x27;s railway layout with trees and town buildings." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp" alt="A glowing green curved track curls around a round brick-built tower under blacklight." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Roger Snow’s NeotroN Off World Mining Camp. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877024.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877024.webp" alt="A fenced rectangular court in a wooded section." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/storefront_street_with_minifigures_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/storefront_street_with_minifigures_2012.webp" alt="Minifigures on a street lined with brick-built storefronts." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877026.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877026.webp" alt="Minifigures on a street lined with brick-built storefronts." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/blue_swimming_pool_between_buildings_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/blue_swimming_pool_between_buildings_2012.webp" alt="A small blue swimming pool surrounded by model buildings." width="1067" height="1600" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877036.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877036.webp" alt="A small blue swimming pool surrounded by model buildings." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/long_street_beside_tracks_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/long_street_beside_tracks_2012.webp" alt="A long model street bordered by parallel tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877042.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530083_5877042.webp" alt="A long model street bordered by parallel tracks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/raised_railway_bridges_and_trains_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/raised_railway_bridges_and_trains_2012.webp" alt="Trains and bridges on a raised section of the railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879085.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879085.webp" alt="Trains and bridges on a raised section of the railway." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brickwater_canyon_park_lodge_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickwater_canyon_park_lodge_2012.webp" alt="A model park lodge labeled Brickwater Canyon State Park." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879099.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879099.webp" alt="A model park lodge labeled Brickwater Canyon State Park." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/brown_roof_building_by_railway_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brown_roof_building_by_railway_2012.webp" alt="A brown-roofed building beside the railway and wooded hillside." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879107.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brickshelf_530172_5879107.webp" alt="A brown-roofed building beside the railway and wooded hillside." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/minifigures_below_blue_roof_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/minifigures_below_blue_roof_2012.webp" alt="Minifigures cluster by a blue-roofed building and tall brown tower beside the railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>At the trackside gathering. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/minifigures_below_blue_roof.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/minifigures_below_blue_roof.webp" alt="Minifigures cluster by a blue-roofed building and tall brown tower beside the railway." width="1600" height="1067" loading="lazy"></a>
-<figcaption>At the trackside gathering.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/model_road_between_trees.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/model_road_between_trees.webp" alt="A line of model cars and trucks runs along a road between rows of trees." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Traffic on a tree-lined road.</figcaption>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/model_road_between_trees_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/model_road_between_trees_2012.webp" alt="A line of model cars and trucks runs along a road between rows of trees." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Traffic on a tree-lined road. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 </div>
 
@@ -136,6 +146,6 @@ Westin North Shore Hotel, Wheeling, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=530082) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=530082)
 
 <!-- END GENERATED: show-photo-credit -->

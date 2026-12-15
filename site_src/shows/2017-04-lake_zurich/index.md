@@ -68,14 +68,13 @@ Lake Zurich
 
 </div>
 </div>
-## Show gallery
 
-<div class="show-photo-grid">
-<figure class="show-photo">
+## Show layout
+
+<figure>
 <a href="../../assets/images/shows/2017-04-lake_zurich/photos/ela_2017_table_plan.webp"><img src="../../assets/images/shows/2017-04-lake_zurich/photos/ela_2017_table_plan.webp" alt="Library floor plan showing tables around an open center and a detached row of five tables." width="523" height="560" loading="lazy"></a>
 <figcaption>Archived table plan for the 2017 Ela Area Public Library show. Credit: NILTC archive, shared by Roger Snow.</figcaption>
 </figure>
-</div>
 
 Explore [Roger Snow's builder profile](../../builds/builder-profiles/index.md#roger-snow)
 and the current [display standards](../../standards/index.md).

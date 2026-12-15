@@ -33,3 +33,4 @@ The cityscape filled the museum's second floor. The Daily Herald described Super
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=xDLWG0yC_KI)
 - [Daily Herald's show report](https://www.dailyherald.com/20130216/news/exhibit-impresses-lego-show-visitors-in-wheaton/)
+- [2013 DuPage LEGO Train Show photos in the Museum annual report](https://wheatonparkdistrict.com/wp-content/uploads/DCHM_AnnualReportFinal2013.pdf#page=5)

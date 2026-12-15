@@ -19,7 +19,7 @@ Cantigny
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room.webp" alt="A room-wide view of the Cantigny Christmas show layout with city blocks and multiple rail lines." width="1600" height="1200" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room_2008.webp" alt="A room-wide view of the Cantigny Christmas show layout with city blocks and multiple rail lines." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 
@@ -85,47 +85,47 @@ first time.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house.webp" alt="A yellow house with a red roof stands by a garden and a white freight car." width="864" height="648" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house_2008.webp" alt="A yellow house with a red roof stands by a garden and a white freight car." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken.webp" alt="Dark tentacles rise beside a ship in a brick-built harbor." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken_2008.webp" alt="Dark tentacles rise beside a ship in a brick-built harbor." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3585982.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3585982.webp" alt="A view down the exhibition room with rail lines alongside a blue harbor." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/harbor_and_railway_overview_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/harbor_and_railway_overview_2008.webp" alt="A view down the exhibition room with rail lines alongside a blue harbor." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3586168.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3586168.webp" alt="A long brick-built building with a row of barred windows." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp" alt="A green delivery ship flies above the red Planet Express headquarters in a LEGO city." width="864" height="648" loading="lazy"></a>
+<figcaption>Matt DeLanoy’s Planet Express headquarters and delivery ship. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2008-12-cantigny/photos/industrial_railway_crossing_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/industrial_railway_crossing_2008.webp" alt="Crossing train tracks around a brick-built industrial scene." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3587286.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3587286.webp" alt="Crossing train tracks around a brick-built industrial scene." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp" alt="A minifigure boat crew aboard a blue and black ship." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3587612.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_356218_3587612.webp" alt="A minifigure boat crew aboard a blue and black ship." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp" alt="A tall brown LEGO Jawa Sandcrawler stands on a tan desert layout with Star Wars minifigures." width="864" height="648" loading="lazy"></a>
+<figcaption>Matt DeLanoy’s Jawa Sandcrawler. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578074.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578074.webp" alt="A gray industrial building with three arched bays." width="864" height="648" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/venice_public_library_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/venice_public_library_2008.webp" alt="A model library with white columns and an illuminated window." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578163.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578163.webp" alt="A model library with white columns and an illuminated window." width="864" height="648" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/twin_skyscrapers_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/twin_skyscrapers_2008.webp" alt="Two tall brick-built skyscrapers beneath the exhibition room windows." width="864" height="1152" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578189.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/brickshelf_355699_3578189.webp" alt="Two tall brick-built skyscrapers beneath the exhibition room windows." width="864" height="1152" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station.webp" alt="A red and yellow model building stands on gray supports beside elevated track." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station_2008.webp" alt="A red and yellow model building stands on gray supports beside elevated track." width="1600" height="1200" loading="lazy"></a>
 <figcaption>A colorful building by the elevated track. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street.webp" alt="A white Ghostbusters car loaded with gear stands on a glossy black model road." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street_2008.webp" alt="A white Ghostbusters car loaded with gear stands on a glossy black model road." width="1600" height="1200" loading="lazy"></a>
 <figcaption>The Ghostbusters car. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 </div>

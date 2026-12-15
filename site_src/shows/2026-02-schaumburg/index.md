@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_freight_railway_2026.webp" alt="LEGO freight cars on parallel tracks, including a brown coal hopper and a red wagon carrying a yellow backhoe beside a pink-dressed minifigure." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Freight railway detail.</figcaption>
+<figcaption>Freight railway detail. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -51,15 +51,27 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026.webp" alt="Brick-built Mater tow truck and red Lightning McQueen on a gray tiled street, with a pink-dressed minifigure between them and buildings behind." width="1600" height="1228" loading="lazy"></a>
-<figcaption>Mater and Lightning McQueen.</figcaption>
+<figcaption>Mater and Lightning McQueen. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_pixel_flower_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_pixel_flower_2026.webp" alt="A black-outlined LEGO pixel flower with red petals, a yellow center, and green leaves in a reddish-brown pot, with a pink-dressed minifigure and curved railway tracks." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Pixel flower beside the railway.</figcaption>
+<figcaption>Pixel flower beside the railway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_medieval_forge_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_medieval_forge_2026.webp" alt="Medieval-style LEGO forge with a tan roof, gray-and-white masonry, a covered hearth, tool-filled crates, and minifigures on green baseplates." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Medieval forge detail.</figcaption>
+<figcaption>Medieval forge detail. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/tea_table_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/tea_table_2026.webp" alt="A pink-robed minifigure stands beside a tea table in a green landscape." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A tea table in the wooded landscape. Credit: NILTC Discord.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/costumed_figures_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/costumed_figures_2026.webp" alt="Five costumed minifigures stand in a row on the display." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Costumed figures on the display. Credit: NILTC Discord.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/forest_cave_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/forest_cave_2026.webp" alt="Tall brick-built trees and flowers surround a hillside cave with a pink-robed minifigure." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A cave below the forest. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 
@@ -72,8 +84,6 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC archive.
 
 <!-- END GENERATED: show-photo-credit -->

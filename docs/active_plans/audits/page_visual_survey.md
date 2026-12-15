@@ -153,7 +153,7 @@ embedded image or verified reuse permission. The 2018 page links a host newslett
   [Barrington yard photograph](../../../site_src/assets/images/shows/2025-09-barrington/photos/barrington_yard_2025.webp).
   [site_src/assets/images/shows/2025-09-barrington/photos/barrington_yard_2025.webp](../../../site_src/assets/images/shows/2025-09-barrington/photos/barrington_yard_2025.webp).
   A clearly dated archive example is
-  [site_src/assets/images/shows/2016-06-brickworld/photos/paris_night.webp](../../../site_src/assets/images/shows/2016-06-brickworld/photos/paris_night.webp).
+  [site_src/assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp](../../../site_src/assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp).
   Preserve their current credits, captions, and show attribution. No new external asset or
   publication permission was established in this inventory.
 

@@ -17,7 +17,7 @@ Donald E. Stephens Convention Center, Rosemont, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics.webp"><img src="../../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics.webp" alt="Large brick mosaics and miniature buildings stand beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics_2013.webp"><img src="../../assets/images/shows/2013-08-wizard_world/photos/brick_mosaics_2013.webp" alt="Large brick mosaics and miniature buildings stand beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
 <figcaption>Brick mosaics at the club table.</figcaption>
 </figure>
 
@@ -26,7 +26,15 @@ Donald E. Stephens Convention Center, Rosemont, IL
 </div>
 </div>
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
+
+- [Ruby Rhod in the Fifth Element display, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/9524952022/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

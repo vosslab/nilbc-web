@@ -124,60 +124,63 @@ Matt DeLanoy included his Mos Pepa layout in the club display for the first time
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/city_above_rail_bridge.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/city_above_rail_bridge.webp" alt="A brick-built city stands above a rocky railway bridge and blue water." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/city_above_rail_bridge_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/city_above_rail_bridge_2006.webp" alt="A brick-built city stands above a rocky railway bridge and blue water." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/texaco_tank_car.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/texaco_tank_car.webp" alt="A white Texaco tank car sits behind a black railway tanker." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/texaco_tank_car_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/texaco_tank_car_2006.webp" alt="A white Texaco tank car sits behind a black railway tanker." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_205768_2055854.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_205768_2055854.webp" alt="A long city street between gray brick-built towers." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/city_street_between_gray_towers_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/city_street_between_gray_towers_2006.webp" alt="A long city street between gray brick-built towers." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_205768_2051024.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_205768_2051024.webp" alt="A Northern Illinois LEGO Train Club billboard overlooking the tracks." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/niltc_billboard_over_tracks_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/niltc_billboard_over_tracks_2006.webp" alt="A Northern Illinois LEGO Train Club billboard overlooking the tracks." width="890" height="668" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053795.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053795.webp" alt="A yellow and white train rounds a curve beneath buildings." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/yellow_white_train_around_curve_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/yellow_white_train_around_curve_2006.webp" alt="A yellow and white train rounds a curve beneath buildings." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053807.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053807.webp" alt="Railway tracks encircle a tan desert layout." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/tracks_around_desert_layout_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/tracks_around_desert_layout_2006.webp" alt="Railway tracks encircle a tan desert layout." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053843.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053843.webp" alt="A red brick-built landspeeder in a desert scene." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/red_landspeeder_in_desert_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/red_landspeeder_in_desert_2006.webp" alt="A red brick-built landspeeder in a desert scene." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053906.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053906.webp" alt="A black and red steam locomotive beside trees." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/black_red_steam_locomotive_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/black_red_steam_locomotive_2006.webp" alt="A black and red steam locomotive beside trees." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053921.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053921.webp" alt="Two levels of an open-backed building filled with minifigures." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/two_story_open_backed_building_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/two_story_open_backed_building_2006.webp" alt="Two levels of an open-backed building filled with minifigures." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053930.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/brickshelf_208300_2053930.webp" alt="A brick-built pizza shop beside a street crossing and the railway." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/pizza_shop_by_railway_crossing_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/pizza_shop_by_railway_crossing_2006.webp" alt="A brick-built pizza shop beside a street crossing and the railway." width="720" height="540" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/city_billboard.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/city_billboard.webp" alt="A bright billboard stands on a red brick-built city building beside a tower." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/city_billboard_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/city_billboard_2006.webp" alt="A bright billboard stands on a red brick-built city building beside a tower." width="890" height="668" loading="lazy"></a>
 <figcaption>A rooftop billboard. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/cantina_cutaway.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/cantina_cutaway.webp" alt="White-armored figures and other minifigures crowd a tan model cantina." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/cantina_cutaway_2006.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/cantina_cutaway_2006.webp" alt="White-armored figures and other minifigures crowd a tan model cantina." width="890" height="668" loading="lazy"></a>
 <figcaption>Inside the cantina. Credit: Brickshelf (Kenn).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2006-09-southland_model_train/photos/southland_2006_layout_plan.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/southland_2006_layout_plan.webp" alt="Rectangular railway plan with a bridge and parallel tracks fanning into a long triangular yard." width="1107" height="641" loading="lazy"></a>
-<figcaption>Original planning drawing for the club display. Credit: Kenn&#x27;s Brickshelf archive.</figcaption>
 </figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+## Show layout
+
+<figure>
+<a href="../../assets/images/shows/2006-09-southland_model_train/photos/southland_2006_layout_plan.webp"><img src="../../assets/images/shows/2006-09-southland_model_train/photos/southland_2006_layout_plan.webp" alt="Rectangular railway plan with a bridge and parallel tracks fanning into a long triangular yard." width="1107" height="641" loading="lazy"></a>
+<figcaption>Original planning drawing for the club display. Credit: Kenn's Brickshelf archive.</figcaption>
+</figure>
 
 ## External links
 

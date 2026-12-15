@@ -65,7 +65,7 @@
   summary: JIM shared how the Eiffel Tower, Chicago's Prudential Building, and Illinois
     cornfields inspired his LEGO builds. See his [Eiffel Tower at Brickworld Chicago 2016](../../shows/2016-06-brickworld/index.md).
   photo:
-    path: assets/images/shows/2016-06-brickworld/photos/paris_night.webp
+    path: assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp
     width: 900
     height: 600
     alt: White lights outline a LEGO Eiffel Tower above a dark Paris street scene.
@@ -89,16 +89,25 @@
   source_url: https://www.facebook.com/NILTC/posts/pfbid0T9AmRnFzafCaDcvxJrPEEqRuoabQ38gqvfzRUTZc3tCr2GfRbNjEQvYdWCKKCyJWl
   summary: Kevin shared original Prairie-style architecture and recognizable roadside
     landmarks, including a Culver's visitors called out by name. Explore [cities and skyscrapers](../cities.md).
+  photo:
+    path: assets/images/club/prairie_style_houses_2014.webp
+    width: 900
+    height: 600
+    alt: Two tan brick-built houses have broad, low roofs and front gardens. One has a stairway to its porch.
+    caption: Kevin Koehler’s Prairie-style houses, photographed in 2014.
+    credit: NILTC website
 - id: chris-rozek
   name: Chris Rozek
   published: '2023-03-24'
   source_url: https://www.facebook.com/NILTC/posts/pfbid0cKnbNC6rEg6qV3xnraQbswmKpM4aKJFT5Fg6oXubQ4mKJsRmA7dh9T6zkfHD5u9nl
   summary: Chris talked about getting curves and small details right, from a car fender
-    to a LEGO guitar, and previewed his narrow-gauge train layout then in progress. The [club archive](../../about/index.md#photos-from-the-club-archive) also keeps this guitar photograph.
+    to a LEGO guitar, and previewed his narrow-gauge train layout then in progress.
+    See [Battle of Heartlake at Brickworld 2016](../../shows/2016-06-brickworld/index.md#show-photos).
+    The [club archive](../../about/index.md#photos-from-the-club-archive) also keeps this guitar photograph.
   photo:
-    path: assets/images/club/brick_guitar_exhibit.webp
+    path: assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp
     width: 958
     height: 701
-    alt: Three builders pose with brick-built guitars, with a white V-shaped guitar in the center.
+    alt: A group poses behind three brick-built guitars, with a white V-shaped guitar in the center.
     caption: Chris Rozek's white Gibson Flying V is the center guitar.
-    credit: NILTC archive
+    credit: NILTC website

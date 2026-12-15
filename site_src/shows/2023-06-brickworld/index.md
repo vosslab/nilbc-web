@@ -17,7 +17,7 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
+<a href="../../assets/images/venues/renaissance_schaumburg_convention_center_2008.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center_2008.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
 </figure>
 
@@ -30,7 +30,7 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=xtEIftUlR78">
-<img src="../../assets/images/shows/2023-06-brickworld/photos/brickworld_video_2023_poster.webp" alt="LEGO storefronts, a delivery truck, a passenger train, and large orange and green trees." width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2023-06-brickworld/photos/club_city_train_layout_2023_poster.webp" alt="LEGO storefronts, a delivery truck, a passenger train, and large orange and green trees." width="1280" height="720" loading="lazy">
 <span>Watch 2023 layout</span></a>
 <figcaption>LEGO City And Train Layout By Northern Illinois LEGO Train Club - Brickworld Chicago 2023. Video from <a href="https://www.youtube.com/@AdamsBrickJunction">Adam's Brick Junction</a>.</figcaption>
 </figure>
@@ -39,7 +39,7 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 <figure class="show-photo">
 <a class="show-video" href="https://www.youtube.com/watch?v=NpwmyNRcYdI">
-<img src="../../assets/images/shows/2023-06-brickworld/photos/brickworld_chicago_tour_video_poster.webp" alt="" width="1280" height="720" loading="lazy">
+<img src="../../assets/images/shows/2023-06-brickworld/photos/brickworld_chicago_tour_2023_poster.webp" alt="" width="1280" height="720" loading="lazy">
 <span>Watch 2023 tour</span></a>
 <figcaption>Tour of Brickworld Chicago 2023 LEGO Convention! Video from <a href="https://www.youtube.com/@BeyondtheBrick">Beyond the Brick</a>.</figcaption>
 </figure>
@@ -48,6 +48,9 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 ## External links
 
+- [Conjunction Junction by Roger Snow](https://brickworld.com/bwassets/awardimg/23/2hApQ6xapUYW1189.jpg)
+- [RWB Porsche “REIWA” by Chris Rozek](https://brickworld.com/bwassets/awardimg/23/4QaZJGy7MHYN1238.jpg)
+- [Brickworld Chicago 2023 nominations and awards](https://brickworld.com/awards-winners?eventid=23)
 - [Watch on YouTube](https://www.youtube.com/watch?v=xtEIftUlR78)
 
 - [Brickworld - Chicago](https://brickworld.com/chicago)

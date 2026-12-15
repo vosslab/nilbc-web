@@ -421,7 +421,7 @@ Cantigny's announcement for the [2013 holiday train show](../shows/2013-12-canti
 
 <figure markdown="1">
 
-[![Club members behind a train display beneath the Northern Illinois LEGO Train Club banner.](../assets/images/club/cantigny_group_2016.webp){ .editorial-photo width="1280" height="658" loading="lazy" }](../assets/images/club/cantigny_group_2016.webp)
+[![Club members behind a train display beneath the Northern Illinois LEGO Train Club banner.](../assets/images/shows/2016-12-cantigny/photos/cantigny_group_2016.webp){ .editorial-photo width="1600" height="1050" loading="lazy" }](../assets/images/shows/2016-12-cantigny/photos/cantigny_group_2016.webp)
 
 <figcaption markdown="1">
 From the club archive: [Cantigny, December 2016](../shows/2016-12-cantigny/index.md).

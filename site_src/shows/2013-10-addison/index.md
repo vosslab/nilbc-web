@@ -17,7 +17,7 @@ Addison
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2013-10-addison/photos/addison_library_layout.webp"><img src="../../assets/images/shows/2013-10-addison/photos/addison_library_layout.webp" alt="Tracks curve past a brick factory, a tall gray tower, and storefronts beside bright library windows." width="1152" height="864" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2013-10-addison/photos/addison_library_layout_2013.webp"><img src="../../assets/images/shows/2013-10-addison/photos/addison_library_layout_2013.webp" alt="Tracks curve past a brick factory, a tall gray tower, and storefronts beside bright library windows." width="1152" height="864" fetchpriority="high"></a>
 <figcaption>The train layout in the library.</figcaption>
 </figure>
 

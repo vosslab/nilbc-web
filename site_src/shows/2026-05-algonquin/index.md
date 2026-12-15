@@ -82,8 +82,16 @@ Jason, Kerry, Mark, Neil, Roger, Stash, Susan, Tyler.
 <figcaption>Freight loading. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge.webp" alt="An orange LEGO car tilts above a brown bridge beside a cyclist on a tan path." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge_2026.webp" alt="An orange LEGO car tilts above a brown bridge beside a cyclist on a tan path." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Orange car by the bridge. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_red_dog_rider_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_red_dog_rider_2026.webp" alt="A minifigure rides a large red brick-built dog." width="1600" height="1405" loading="lazy"></a>
+<figcaption>Red brick-built dog and its rider. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-05-algonquin/photos/algonquin_spider_cave_2026.webp"><img src="../../assets/images/shows/2026-05-algonquin/photos/algonquin_spider_cave_2026.webp" alt="A pink-clad minifigure hangs upside down over a cave full of LEGO spiders." width="1600" height="1188" loading="lazy"></a>
+<figcaption>A minifigure caught in the spider cave. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

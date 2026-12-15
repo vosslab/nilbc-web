@@ -68,3 +68,5 @@ Oak Lawn
 ## External links
 
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204201418/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-oak-lawn-public-library)
+- [2014 Oak Lawn show photos supplied by the library to Patch](https://patch.com/illinois/beverly-mtgreenwood/lego-train-show-chugs-oak-lawn-0)
+- [LEGO ships at the club's display, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/13912314085/)

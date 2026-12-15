@@ -17,8 +17,8 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2024-09-geneva/photos/geneva_library_model.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/geneva_library_model.webp" alt="A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands beside the railway." width="1440" height="1440" fetchpriority="high"></a>
-<figcaption>Geneva Public Library in bricks.</figcaption>
+<a href="../../assets/images/shows/2024-09-geneva/photos/geneva_library_model_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/geneva_library_model_2024.webp" alt="A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands beside the railway." width="1440" height="1440" fetchpriority="high"></a>
+<figcaption>Geneva Public Library in bricks. Credit: NILTC Instagram post.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -96,35 +96,48 @@ Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, 
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/red_mech.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/red_mech.webp" alt="A red-and-yellow robot model has a clear domed cockpit and gray tools on its arms." width="1440" height="1440" loading="lazy"></a>
-<figcaption>Red mech.</figcaption>
+<a href="../../assets/images/shows/2024-09-geneva/photos/red_mech_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/red_mech_2024.webp" alt="A red-and-yellow robot model has a clear domed cockpit and gray tools on its arms." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Red mech. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/green_roof_market_stall.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/green_roof_market_stall.webp" alt="A minifigure stands at a market stall with a roof made of green leaf-shaped pieces." width="1440" height="1440" loading="lazy"></a>
-<figcaption>Under a green canopy.</figcaption>
+<a href="../../assets/images/shows/2024-09-geneva/photos/green_roof_market_stall_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/green_roof_market_stall_2024.webp" alt="A minifigure stands at a market stall with a roof made of green leaf-shaped pieces." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Under a green canopy. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/yellow_model_plane.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/yellow_model_plane.webp" alt="A gray model plane with yellow wings and a blue tail sits on a runway near other brick-built aircraft." width="1440" height="1440" loading="lazy"></a>
-<figcaption>Yellow wings on the runway.</figcaption>
+<a href="../../assets/images/shows/2024-09-geneva/photos/yellow_model_plane_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/yellow_model_plane_2024.webp" alt="A gray model plane with yellow wings and a blue tail sits on a runway near other brick-built aircraft." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Yellow wings on the runway. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid.webp" alt="A rounded blue-and-white brick-built droid stands on two wide feet." width="1440" height="1440" loading="lazy"></a>
-<figcaption>Blue and white droid.</figcaption>
+<a href="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid_2024.webp" alt="A blue-and-white brick-built R2-D2 stands on two wide feet." width="1440" height="1440" loading="lazy"></a>
+<figcaption>R2-D2. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/sports_car_on_track.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/sports_car_on_track.webp" alt="A smiling white sailor figure holds a bone beside gray brick-built creatures with horns." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-09-geneva/photos/stay_puft_with_terror_dogs_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/stay_puft_with_terror_dogs_2024.webp" alt="A smiling white sailor figure holds a bone beside gray brick-built creatures with horns." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/armored_minifigure.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/armored_minifigure.webp" alt="An overhead view shows a small dog-washing station with hoses and a menu of washes on the wall." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-09-geneva/photos/dog_wash_station_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/dog_wash_station_2024.webp" alt="An overhead view shows a small dog-washing station with hoses and a menu of washes on the wall." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/open_roof_room.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/open_roof_room.webp" alt="Small astronaut figures explore a purple LEGO landscape with rocky slopes and scattered crystals." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-09-geneva/photos/wolverine_beside_robot_head_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/wolverine_beside_robot_head_2024.webp" alt="A clawed minifigure stands amid white LEGO heads in front of a large gray robot head with red stripes." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/purple_crystal_landscape.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/purple_crystal_landscape.webp" alt="A brown eagle spreads its wings atop an ornate gray LEGO tower." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-09-geneva/photos/astronauts_on_purple_landscape_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/astronauts_on_purple_landscape_2024.webp" alt="Astronaut minifigures explore a purple landscape beside a rocky ridge and a space station." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Astronauts on a purple landscape. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/eagle_on_tower.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/eagle_on_tower.webp" alt="A clawed minifigure stands amid white LEGO heads in front of a large gray robot head with red stripes." width="1440" height="1440" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-09-geneva/photos/eagle_on_stone_tower_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/eagle_on_stone_tower_2024.webp" alt="A brown eagle spreads its wings atop a gray model tower with arched windows." width="1440" height="1440" loading="lazy"></a>
+<figcaption>Eagle on a stone tower. Credit: NILTC Instagram post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/godzilla_visits_top_banana_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/godzilla_visits_top_banana_2024.webp" alt="A green brick-built Godzilla towers over the street beside a yellow building marked Top Banana." width="1600" height="1495" loading="lazy"></a>
+<figcaption>Godzilla pays a visit to Top Banana. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-09-geneva/photos/monkey_business_tower_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/monkey_business_tower_2024.webp" alt="Brick-built monkeys climb the brown Monkey Business tower beneath an ape on the roof." width="1410" height="1600" loading="lazy"></a>
+<figcaption>Monkey Business on the city layout. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 
@@ -134,8 +147,6 @@ Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, 
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC Instagram post.
 
 <!-- END GENERATED: show-photo-credit -->

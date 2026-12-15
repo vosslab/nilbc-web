@@ -66,11 +66,81 @@ Sat: Morning and afternoon · Sun: Afternoon
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/city_street_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/city_street_2026.webp" alt="A brick-built city street with shops, a taxi, and a yellow delivery van." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>A city street with shops and traffic.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
 </div>
 </div>
+
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/purple_roof_tower_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/purple_roof_tower_2026.webp" alt="A tan brick building with a purple-roofed tower and colorful figures." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A colorful tower and tiled roof.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/sports_car_collection_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/sports_car_collection_2026.webp" alt="Rows of colorful brick-built sports cars parked together." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A collection of colorful sports cars.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/castle_battle_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/castle_battle_2026.webp" alt="A castle battle scene with a large spider and many minifigures." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A busy castle battle.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/giant_spider_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/giant_spider_2026.webp" alt="A large brick-built spider on the roof of a small building." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A giant spider on a rooftop.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/santa_over_city_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/santa_over_city_2026.webp" alt="Santa and reindeer fly above a group of brick-built city buildings." width="1142" height="1600" loading="lazy"></a>
+<figcaption>Santa flies over the city.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/winter_village_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/winter_village_2026.webp" alt="A snowy village with a small train, decorated buildings, and holiday figures." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A snowy holiday village.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/canoe_figures_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/canoe_figures_2026.webp" alt="Three minifigures stand together in a red canoe." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A trio in a red canoe.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/motorcycle_shop_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/motorcycle_shop_2026.webp" alt="Minifigures and helmets inside a brick-built motorcycle shop." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Inside the motorcycle shop.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/pink_brick_animal_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/pink_brick_animal_2026.webp" alt="A pink brick-built animal with large eyes stands beside a basket." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A colorful brick-built animal.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/dinosaur_meeting_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/dinosaur_meeting_2026.webp" alt="Brick-built dinosaurs gather in a city street beneath illustrated signs." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Dinosaurs gather in the city.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/holiday_street_stand_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/holiday_street_stand_2026.webp" alt="Two minifigures sit at a holiday-decorated stand beside a city street." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A holiday street stand.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
 
 ## External links
 
 - [Glenside Library](https://glensidepld.org/)
 - [Saturday event information from the host](https://glenside.librarycalendar.com/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69347)
 - [Sunday event information from the host](https://glenside.librarycalendar.com/index.php/event/lego-exhibit-northern-illinois-lego-train-club-holiday-display-69348)
+
+<!-- BEGIN GENERATED: show-photo-credit -->
+
+### Photo credit
+
+NILTC archive.
+
+<!-- END GENERATED: show-photo-credit -->

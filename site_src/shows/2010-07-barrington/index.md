@@ -17,7 +17,7 @@ Barrington
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2010-07-barrington/photos/elevated_railway_and_buildings.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/elevated_railway_and_buildings.webp" alt="An elevated railway crosses in front of shops and a round brick-built tower." width="1600" height="1067" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/elevated_railway_and_buildings_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/elevated_railway_and_buildings_2010.webp" alt="An elevated railway crosses in front of shops and a round brick-built tower." width="1600" height="1067" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -82,38 +82,38 @@ Barrington
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/red_passenger_train.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/red_passenger_train.webp" alt="A red-and-white passenger train passes buildings along parallel tracks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/red_passenger_train_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/red_passenger_train_2010.webp" alt="A red-and-white passenger train passes buildings along parallel tracks." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592933.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592933.webp" alt="A wide view of the curved railway, buildings, and model trains." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/curving_railway_overview_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/curving_railway_overview_2010.webp" alt="A wide view of the curved railway, buildings, and model trains." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592952.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592952.webp" alt="A tall red building beside the rails." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/red_tower_by_railway_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/red_tower_by_railway_2010.webp" alt="A tall red building beside the rails." width="1067" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592961.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592961.webp" alt="Elevated tracks and a covered bridge over wooded brick terrain." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/covered_bridge_and_elevated_track_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/covered_bridge_and_elevated_track_2010.webp" alt="Elevated tracks and a covered bridge over wooded brick terrain." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592969.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4592969.webp" alt="Model storefronts including a restaurant with a red EAT sign." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/eat_sign_storefronts_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/eat_sign_storefronts_2010.webp" alt="Model storefronts including a restaurant with a red EAT sign." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593028.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593028.webp" alt="An open-backed building full of rooms and brick-built furniture." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/open_backed_building_rooms_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/open_backed_building_rooms_2010.webp" alt="An open-backed building full of rooms and brick-built furniture." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593042.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593042.webp" alt="A red and white model airplane on a tan base." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/red_and_white_airplane_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/red_and_white_airplane_2010.webp" alt="A red and white model airplane on a tan base." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593067.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593067.webp" alt="A green stretch of railway with buildings and figures." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/green_railway_landscape_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/green_railway_landscape_2010.webp" alt="A green stretch of railway with buildings and figures." width="1600" height="1067" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593452.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/brickshelf_440226_4593452.webp" alt="A view down the track alongside multistory brick buildings." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/trackside_multistory_buildings_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/trackside_multistory_buildings_2010.webp" alt="A view down the track alongside multistory brick buildings." width="1067" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/garage_and_flower_beds.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/garage_and_flower_beds.webp" alt="A tan model garage sits behind a small red tractor and beds of flowers." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/garage_and_flower_beds_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/garage_and_flower_beds_2010.webp" alt="A tan model garage sits behind a small red tractor and beds of flowers." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A tractor beside the flower garden.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/glowing_archway.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/glowing_archway.webp" alt="A small glowing light sits beyond a brick-built arch and checkered floor." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/glowing_archway_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/glowing_archway_2010.webp" alt="A small glowing light sits beyond a brick-built arch and checkered floor." width="1600" height="1067" loading="lazy"></a>
 <figcaption>A light at the end of the archway.</figcaption>
 </figure>
 </div>

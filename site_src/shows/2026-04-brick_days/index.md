@@ -102,35 +102,47 @@ Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp" alt="A gray LEGO industrial cutaway with a glowing green column, yellow-railed platforms, pipes, minifigures, and a raised grated walkway." width="1600" height="887" loading="lazy"></a>
-<figcaption>Illuminated industrial cutaway. Credit: NILTC archive.</figcaption>
+<figcaption>The club’s illuminated industrial cutaway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp" alt="A long gray LEGO spacecraft with four rounded tanks, a yellow truss frame, dense pipework, and smaller models displayed behind it." width="1600" height="897" loading="lazy"></a>
-<figcaption>Space tanker with four rounded tanks. Credit: NILTC archive.</figcaption>
+<figcaption>Derek Rhodes’s Hyperion Starfuel Tanker. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp" alt="Spacecraft models on raised stands beside curving model railway track and ribbed hoops, illuminated in blue-violet light with bright green and orange details." width="1251" height="1600" loading="lazy"></a>
-<figcaption>Space-themed tabletop display under blue-violet lighting, Brick Days Omaha, April 2026. Credit: NILTC archive.</figcaption>
+<figcaption>Roger Snow’s space railway under blacklight. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-brick_days/photos/rear_window_diorama.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/rear_window_diorama.webp" alt="An open-backed LEGO apartment with a checkerboard floor faces a tan building in a Rear Window diorama." width="1198" height="1320" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-04-brick_days/photos/rear_window_diorama_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/rear_window_diorama_2026.webp" alt="An open-backed LEGO apartment with a checkerboard floor faces a tan building in a Rear Window diorama." width="1198" height="1320" loading="lazy"></a>
 <figcaption>Rear Window diorama. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-brick_days/photos/battle_by_the_river.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/battle_by_the_river.webp" alt="Rows of LEGO figures, some on horseback and others in the water, crowd the banks of a blue river." width="900" height="1080" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-04-brick_days/photos/battle_by_the_river_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/battle_by_the_river_2026.webp" alt="Rows of LEGO figures, some on horseback and others in the water, crowd the banks of a blue river." width="900" height="1080" loading="lazy"></a>
 <figcaption>Battle by the river. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-brick_days/photos/cab_forward_locomotive.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/cab_forward_locomotive.webp" alt="A black LEGO Cab Forward AC-12 locomotive sits on display tracks beside its nomination placard." width="1046" height="1261" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-04-brick_days/photos/cab_forward_locomotive_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/cab_forward_locomotive_2026.webp" alt="A black LEGO Cab Forward AC-12 locomotive sits on display tracks beside its nomination placard." width="1046" height="1261" loading="lazy"></a>
 <figcaption>Cab Forward AC-12 locomotive. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-brick_days/photos/science_lab_drop_building.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/science_lab_drop_building.webp" alt="A gray LEGO science module with yellow panels and bins sits above a purple display surface." width="1079" height="1191" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-04-brick_days/photos/science_lab_drop_building_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/science_lab_drop_building_2026.webp" alt="A gray LEGO science module with yellow panels and bins sits above a purple display surface." width="1079" height="1191" loading="lazy"></a>
 <figcaption>Science lab module. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-brick_days/photos/blacklight_train.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/blacklight_train.webp" alt="A bright green model train blurs past a ribbed tunnel beneath blue and violet lights, with spacecraft overhead." width="1320" height="938" loading="lazy"></a>
-<figcaption>Train under blacklight. Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2026-04-brick_days/photos/illuminated_townhouse_gathering_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/illuminated_townhouse_gathering_2026.webp" alt="Minifigures gather at a table beside warmly lit windows and a dark awning." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A gathering by the lighted townhouse windows. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/golden_gate_bridge_and_cars_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/golden_gate_bridge_and_cars_2026.webp" alt="A red LEGO suspension bridge crosses blue water behind a display of model cars." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Bridge and model cars. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/space_tanker_and_builder_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/space_tanker_and_builder_2026.webp" alt="Derek Rhodes stands beside his tanker and its Best Spaceship trophy." width="1204" height="1440" loading="lazy"></a>
+<figcaption>Derek Rhodes with the Hyperion Starfuel Tanker and its Best Spaceship trophy. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-04-brick_days/photos/nebraska_brick_days_club_with_award_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/nebraska_brick_days_club_with_award_2026.webp" alt="Eight people pose around a brick-built award in front of the Nebraska Brick Days backdrop." width="1127" height="843" loading="lazy"></a>
+<figcaption>Club members with their Brick Days award. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

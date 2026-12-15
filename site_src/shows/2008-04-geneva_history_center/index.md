@@ -17,7 +17,7 @@ Geneva, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/street_and_rail_lines.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/street_and_rail_lines.webp" alt="Railway lines and a miniature street run between city buildings on the exhibition table." width="1600" height="1200" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/street_and_rail_lines_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/street_and_rail_lines_2008.webp" alt="Railway lines and a miniature street run between city buildings on the exhibition table." width="1600" height="1200" fetchpriority="high"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 
@@ -84,47 +84,47 @@ display on both days.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_and_plaza.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_and_plaza.webp" alt="A pale clock tower overlooks a small plaza with a blue fountain." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_and_plaza_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_and_plaza_2008.webp" alt="A pale clock tower overlooks a small plaza with a blue fountain." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market.webp" alt="A tan building with open arches is crowded with minifigures in a desert market scene." width="864" height="648" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market_2008.webp" alt="A tan building with open arches is crowded with minifigures in a desert market scene." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3136654.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3136654.webp" alt="A large brown brick-built ship next to the railway." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brown_ship_by_railway_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brown_ship_by_railway_2008.webp" alt="A large brown brick-built ship next to the railway." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3137165.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3137165.webp" alt="A red diesel locomotive beside a black display base." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/red_diesel_locomotive_display_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/red_diesel_locomotive_display_2008.webp" alt="A red diesel locomotive beside a black display base." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3137186.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3137186.webp" alt="A wide brown-roofed brick building on a green base." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brown_roof_building_on_green_base_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brown_roof_building_on_green_base_2008.webp" alt="A wide brown-roofed brick building on a green base." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3139272.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3139272.webp" alt="Brick buildings and minifigures rise behind a densely wooded section of the layout." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/wooded_layout_with_town_buildings_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/wooded_layout_with_town_buildings_2008.webp" alt="Brick buildings and minifigures rise behind a densely wooded section of the layout." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3140784.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_315792_3140784.webp" alt="An open storefront with a yellow and red awning." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/storefront_with_yellow_red_awning_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/storefront_with_yellow_red_awning_2008.webp" alt="An open storefront with a yellow and red awning." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380699.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380699.webp" alt="A wide view of trains curving through the town layout." width="864" height="648" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/railway_curve_through_town_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/railway_curve_through_town_2008.webp" alt="A wide view of trains curving through the town layout." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380711.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brickshelf_339135_3380711.webp" alt="A clock tower and orange building beside the railway." width="864" height="648" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_by_railway_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_by_railway_2008.webp" alt="A clock tower and orange building beside the railway." width="864" height="648" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience.webp" alt="Minifigures watch a brick-built band on a blue stage." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp" alt="Minifigures watch a brick-built band on a blue stage." width="1600" height="1200" loading="lazy"></a>
 <figcaption>A performance at the blue bandshell. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/rope_ladder_to_a_pool.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/rope_ladder_to_a_pool.webp" alt="Minifigures fish from a dock below a wooden stairway on a gray model cliff." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/wooden_stairs_and_fishing_dock_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/wooden_stairs_and_fishing_dock_2008.webp" alt="Minifigures fish from a dock below a wooden stairway on a gray model cliff." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Fishing at the foot of the cliff. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 </div>
