@@ -62,7 +62,10 @@ publish the full catalog. Use `--inventory-only` to scan paths and hashes withou
 `--export-only` to refresh the JSON Lines file from saved progress.
 
 The scan covers loose images and links to files within the archive. It renders SVGs and
-describes the first frame of animated images. Images packed in ZIP or TAR files and
+describes the first frame of animated images. If a JPEG fails to decode, both models and OCR
+can use its embedded camera preview. These records carry `analysis_source: exif_thumbnail`,
+the preview dimensions, and the original decode error. The archive keeps the original file.
+Images packed in ZIP or TAR files and
 images embedded in documents are outside the scan.
 
 ## Show photo coverage

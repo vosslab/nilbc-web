@@ -1,5 +1,6 @@
 """Inventory loose images under LOCAL_ONLY and describe them with local caption models."""
 
+import io
 import os
 import sys
 import json
@@ -16,6 +17,7 @@ import itertools
 from collections.abc import Iterator
 
 import PIL.Image
+import PIL.ExifTags
 import PIL.ImageOps
 
 
@@ -152,6 +154,26 @@ def save_description(catalog: pathlib.Path, digest: str, complete: bool, result:
 
 
 #============================================
+def embedded_preview(image: PIL.Image.Image) -> PIL.Image.Image | None:
+	"""Read the camera's JPEG preview when the full-size JPEG cannot be decoded."""
+	if image.format != 'JPEG' or 'exif' not in image.info:
+		return None
+	thumbnail = image.getexif().get_ifd(PIL.ExifTags.IFD.IFD1)
+	offset = thumbnail.get(PIL.ExifTags.Base.JpegIFOffset)
+	length = thumbnail.get(PIL.ExifTags.Base.JpegIFByteCount)
+	# EXIF offsets start at the TIFF header after the six-byte EXIF identifier.
+	data = image.info['exif'].removeprefix(b'Exif\x00\x00')
+	if not isinstance(offset, int) or not isinstance(length, int):
+		return None
+	if offset < 0 or length <= 0 or offset + length > len(data):
+		return None
+	with PIL.Image.open(io.BytesIO(data[offset:offset + length]), formats=('JPEG',)) as preview:
+		orientation = PIL.ExifTags.Base.Orientation
+		preview.getexif()[orientation] = thumbnail.get(orientation, image.getexif().get(orientation, 1))
+		return PIL.ImageOps.exif_transpose(preview).convert('RGBA')
+
+
+#============================================
 def prepare_frame(source: pathlib.Path, frame: pathlib.Path) -> dict:
 	"""Normalize orientation and transparency before OCR and inference."""
 	is_svg = source.suffix.lower() == '.svg'
@@ -162,8 +184,17 @@ def prepare_frame(source: pathlib.Path, frame: pathlib.Path) -> dict:
 		)
 	with PIL.Image.open(frame if is_svg else source) as image:
 		metadata = {'format': 'SVG' if is_svg else image.format, 'frames': getattr(image, 'n_frames', 1)}
-		pixels = PIL.ImageOps.exif_transpose(image).convert('RGBA')
-		metadata['width'], metadata['height'] = pixels.size
+		try:
+			pixels = PIL.ImageOps.exif_transpose(image).convert('RGBA')
+			metadata['width'], metadata['height'] = pixels.size
+		except OSError as error:
+			pixels = embedded_preview(image)
+			if pixels is None:
+				raise
+			metadata['width'], metadata['height'] = image.size
+			metadata['analysis_source'] = 'exif_thumbnail'
+			metadata['preview_width'], metadata['preview_height'] = pixels.size
+			metadata['decode_error'] = str(error)
 		pixels.thumbnail((2400, 2400))
 		background = PIL.Image.new('RGB', pixels.size, 'white')
 		background.paste(pixels, mask=pixels.getchannel('A'))

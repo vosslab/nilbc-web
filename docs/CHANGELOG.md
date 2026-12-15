@@ -5,7 +5,6 @@
 - Color the Region column in Past Shows using the map palette and distinct fills for shows
   outside Chicagoland.
 - Illustrate the Castle Collab road and axle connections with a render of an editable LDraw model.
-- Add a labeled overview of the two main tracks and separate display tables at Barrington.
 - Open show photos in a full-browser viewer with looping photo navigation and a download link.
 - Add calendar downloads to upcoming show cards and iCalendar and Google Calendar links to show details.
 - Add matching five-button navigation rows above and below show pages for browsing by date or venue.
@@ -23,6 +22,9 @@
 
 ### Fixes and Maintenance
 
+- Keep Roger Snow's layout plan as the single diagram for the September 2025 Barrington show.
+- Use the embedded preview of a damaged JPEG for both captions and OCR when available.
+  Record the preview size and decoding error in the image catalog.
 - Make sideways scrolling easier to discover in the Past Shows table and align the counts and
   track lengths for comparison.
 - Improve keyboard, touch, and speech access with native navigation drawer dismissal, spoken
