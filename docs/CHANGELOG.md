@@ -19,6 +19,11 @@
 
 ### Fixes and Maintenance
 
+- Separate neighboring regions by hue in both map themes. Use violet for South Suburbs
+  beside coral Near West Suburbs, and give Chicago a darker fill and a distinct city-limit outline.
+- Remove the Naperville orientation label from the map.
+- Follow I-294 and the Niles and Park Ridge boundaries in Cook County to place both towns
+  in Northwest Suburbs on the Library Map and venue maps.
 - Document northern municipalities' regional names and the map shading, and use Northwest
   Suburbs for Niles venues.
 - Extend Northwest Suburbs to Wisconsin and use the US 45, Lake Cook Road, and I-294

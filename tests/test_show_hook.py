@@ -168,6 +168,8 @@ def test_library_map_splits_northern_suburbs_by_the_regional_divide() -> None:
 
 	for town, region in (
 		("Des Plaines", "Northwest Suburbs"),
+		("Niles", "Northwest Suburbs"),
+		("Park Ridge", "Northwest Suburbs"),
 		("Wheeling", "Northwest Suburbs"),
 		("Vernon Hills", "Northwest Suburbs"),
 		("Mundelein", "Northwest Suburbs"),
@@ -175,6 +177,8 @@ def test_library_map_splits_northern_suburbs_by_the_regional_divide() -> None:
 		("Grayslake", "Northwest Suburbs"),
 		("Gages Lake", "Northwest Suburbs"),
 		("Deerfield", "North Suburbs"),
+		("Morton Grove", "North Suburbs"),
+		("Glenview", "North Suburbs"),
 		("Gurnee", "North Suburbs"),
 		("Lake Bluff", "North Suburbs"),
 	):
@@ -185,12 +189,6 @@ def test_library_map_splits_northern_suburbs_by_the_regional_divide() -> None:
 	# Northwest reaches the Wisconsin edge west of US 45.
 	border_point = Point(library_map._point(-88.05, 42.49, projection))
 	assert regions["Northwest Suburbs"].covers(border_point)
-
-	# The divider continues into Cook County above its I-294 endpoint.
-	west_of_divide = Point(library_map._point(-87.880, 41.985, projection))
-	east_of_divide = Point(library_map._point(-87.860, 41.985, projection))
-	assert regions["Northwest Suburbs"].covers(west_of_divide)
-	assert regions["North Suburbs"].covers(east_of_divide)
 
 	lake_county = union_all([
 		library_map._projected_polygon(ring, projection)

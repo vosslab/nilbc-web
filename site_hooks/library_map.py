@@ -18,11 +18,11 @@ from shapely.geometry import Polygon
 from shapely.geometry.base import BaseGeometry
 
 if __package__ == "site_hooks":
-	from site_hooks.coverage_regions import coverage_background, load_northern_divide, load_suburban_anchors
+	from site_hooks.coverage_regions import coverage_background, load_northern_divides, load_suburban_anchors
 	from site_hooks.shows import Show, _today, catalog, show_calendar_html, venue_locations
 else:
 	# MkDocs adds the hook directory to the import path while loading it.
-	from coverage_regions import coverage_background, load_northern_divide, load_suburban_anchors
+	from coverage_regions import coverage_background, load_northern_divides, load_suburban_anchors
 	from shows import Show, _today, catalog, show_calendar_html, venue_locations
 
 from site_hooks.calendar_exports import CalendarExport, register_calendar_exports
@@ -79,7 +79,6 @@ CITY_LABEL_OFFSETS = {
 	"Elgin": (-15, 7),
 	"Evanston": (13, 3),
 	"Joliet": (12, 18),
-	"Naperville": (0, 22),
 }
 ROAD_LABEL_LOCATIONS = {
 	"I-55": (-88.163, 41.600), "I-88": (-88.495, 41.843), "I-90": (-88.546, 42.154),
@@ -88,16 +87,16 @@ ROAD_LABEL_LOCATIONS = {
 }
 # Archive region names determine the fills. Colors are paired for paper and slate.
 REGION_COLORS = {
-	"McHenry County": ("#d4e1bd", "#3c593e"),
-	"North Suburbs": ("#b7ddd8", "#265d5c"),
-	"Northwest Suburbs": ("#f1d193", "#72542e"),
+	"McHenry County": ("#bde7c5", "#3c593e"),
+	"North Suburbs": ("#b7ddd8", "#277877"),
+	"Northwest Suburbs": ("#f0d493", "#876824"),
 	"Kane County": ("#d9cce9", "#594574"),
-	"Near West Suburbs": ("#efbfb1", "#754a49"),
-	"Far West Suburbs": ("#8ac69f", "#387154"),
-	"Kendall County": ("#e9ed9e", "#596129"),
-	"Southwest Suburbs": ("#b9d4eb", "#385975"),
-	"South Suburbs": ("#ecd4e4", "#694a63"),
-	"Chicago": ("#c1c6cf", "#4b5065"),
+	"Near West Suburbs": ("#eea4a1", "#974337"),
+	"Far West Suburbs": ("#8ac69f", "#317452"),
+	"Kendall County": ("#faedbd", "#82772a"),
+	"Southwest Suburbs": ("#a4cfe6", "#346d92"),
+	"South Suburbs": ("#bba4df", "#8054a1"),
+	"Chicago": ("#a5b0ba", "#303947"),
 }
 
 
@@ -206,7 +205,8 @@ def render_library_map(shows: list[Show], today: date) -> str:
 		'aria-labelledby="library-map-svg-title" aria-describedby="library-map-svg-description">'
 		'<title id="library-map-svg-title">Map of library show records in Chicagoland</title>'
 		'<desc id="library-map-svg-description">Stronger colors mark library districts represented by a show record. '
-		"Pale colors show the surrounding regions. Interstate and state route signs help orient the map. "
+		"Pale colors show the surrounding regions. A heavier line marks Chicago's city limits. "
+		"Interstate and state route signs help orient the map. "
 		"Pins open library or town entries in the library show directory.</desc>"
 		'<g aria-hidden="true">'
 		f'<rect class="library-map__land" width="{MAP_WIDTH}" height="{MAP_HEIGHT}" />'
@@ -623,8 +623,11 @@ def _regional_backgrounds(
 		(region, _point(longitude, latitude, projection))
 		for region, (latitude, longitude) in load_suburban_anchors(municipalities)
 	]
-	divide = [_point(longitude, latitude, projection) for longitude, latitude in load_northern_divide()]
-	return coverage_background(county_shapes, anchors, divide)
+	divides = {
+		county: [_point(longitude, latitude, projection) for longitude, latitude in points]
+		for county, points in load_northern_divides().items()
+	}
+	return coverage_background(county_shapes, anchors, divides)
 
 
 def _regional_background_svg(

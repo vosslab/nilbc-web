@@ -71,16 +71,19 @@ def venue_map_svg(
 	)
 	labels = _venue_map_labels(county_positions, projection, point)
 	style = (
-		":root{--land:#e1e5e8;--region-base:#f8f8f5;--line:#a3adb4;--label:#2b4352;"
+		":root{--land:#e1e5e8;--region-base:#f8f8f5;--line:#a3adb4;--city-outline:#465263;--label:#2b4352;"
 		"--road:#2559a4;--road-case:#fff8e7;--state-road:#a66c2d;--water-shore:#d6ece8;"
 		"--water-middle:#a6d3de;--water-deep:#71afcc;--ripple:#fff;--shoreline:#82aeb6}"
 		"@media(prefers-color-scheme:dark){:root{--land:#283740;--region-base:#1b242d;--line:#63777e;"
+		"--city-outline:#bec8d2;"
 		"--label:#e4f0f5;--road:#9ebeff;--road-case:#162c45;--state-road:#d9aa61;--water-shore:#34687a;"
 		"--water-middle:#25546b;--water-deep:#173853;--ripple:#b0d9e7;--shoreline:#53828b}}"
 		".venue-map__land{fill:var(--land)}"
-		".venue-map__region-tint{fill:color-mix(in srgb,var(--region-light) 42%,var(--region-base))}"
-		"@media(prefers-color-scheme:dark){.venue-map__region-tint{fill:color-mix(in srgb,"
-		"var(--region-dark) 42%,var(--region-base))}}"
+		".venue-map__region-tint{--region-fill:var(--region-light);"
+		"fill:color-mix(in srgb,var(--region-fill) var(--region-tint-strength,58%),var(--region-base))}"
+		"@media(prefers-color-scheme:dark){.venue-map__region-tint{--region-fill:var(--region-dark)}}"
+		'.venue-map__region-tint[data-region="Chicago"]{--region-tint-strength:78%;'
+		"stroke:var(--city-outline);stroke-width:3.2;stroke-linejoin:round}"
 		".venue-map__water{fill:url(#venue-map-lake);stroke:var(--shoreline);stroke-width:1}"
 		".venue-map__water-texture{fill:url(#venue-map-ripples)}"
 		".venue-map__ripple{fill:none;stroke:var(--ripple);stroke-linecap:round;stroke-width:1.3;opacity:.39}"

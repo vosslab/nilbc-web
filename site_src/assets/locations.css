@@ -95,6 +95,7 @@
   --map-land: #e1e5e8;
   --map-region-base: #f8f8f5;
   --map-line: #a3adb4;
+  --map-city-outline: #465263;
   --map-label: #2b4352;
   --map-road: #2559a4;
   --map-road-case: #fff8e7;
@@ -116,6 +117,7 @@
   --map-land: #283740;
   --map-region-base: #1b242d;
   --map-line: #63777e;
+  --map-city-outline: #bec8d2;
   --map-label: #e4f0f5;
   --map-road: #9ebeff;
   --map-road-case: #162c45;
@@ -192,10 +194,16 @@
 
 .library-map [data-region] {
   --region-fill: var(--region-light);
-  --region-tint: color-mix(in srgb, var(--region-fill) 42%, var(--map-region-base));
+  --region-tint: color-mix(in srgb, var(--region-fill) var(--region-tint-strength, 58%), var(--map-region-base));
 }
+.library-map [data-region="Chicago"] { --region-tint-strength: 78%; }
 [data-md-color-scheme="slate"] .library-map [data-region] { --region-fill: var(--region-dark); }
 .library-map__region-tint { fill: var(--region-tint); }
+.library-map__region-tint[data-region="Chicago"] {
+  stroke: var(--map-city-outline);
+  stroke-width: 3.2;
+  stroke-linejoin: round;
+}
 .library-map__district--host {
   fill: var(--region-fill, var(--map-district-host));
   stroke: var(--map-district-host-outline);
@@ -281,6 +289,7 @@
   border-color: var(--map-district-host-outline);
 }
 .library-map__region-key--tint { background: var(--region-tint); }
+.library-map__region-key[data-region="Chicago"] { border: 2px solid var(--map-city-outline); }
 .library-map__key--branch { inline-size: .75rem; block-size: .75rem; border-radius: 50%; background: var(--map-branch); border: 2px solid var(--nilbc-paper); }
 .library-map__key--approximate { inline-size: .75rem; block-size: .75rem; border-radius: 50%; background: var(--map-land); border: 2px solid var(--map-branch); }
 .library-map__key--road { block-size: .25rem; border: 0; background: var(--map-road); }

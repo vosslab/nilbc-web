@@ -69,11 +69,11 @@ state, type, region, and verified public website or address when available. Use 
 inventory to check local wording for North and Northwest and the guide to distinguish Near and
 Far West. For towns outside those groups, match the region used by nearby venues.
 The labels combine directional suburbs with McHenry, Kane, and Kendall counties.
-Use Chicago for city venues, Northern Illinois for Rockford,
-and Northwest Suburbs for Niles and Wheeling. For a venue outside Illinois, set `state` to its postal
-abbreviation and default `region` to its full state name. Keep documented exceptions for border
-towns. Use Nebraska for Council Bluffs and record its state as `IA`. Past shows appends the
-state abbreviation in the Village column.
+Use Chicago for city venues, Northern Illinois for Rockford, and Northwest Suburbs for Niles,
+Park Ridge, and Wheeling. For a venue outside Illinois, set `state` to its postal abbreviation
+and default `region` to its full state name. Keep documented exceptions for border towns.
+Use Nebraska for Council Bluffs and record its state as `IA`. Past shows appends the state
+abbreviation in the Village column.
 
 Create or edit `site_src/shows/<event-id>/index.md` for that event's public page. Use another show
 page as a starting point and tailor its headings, photos, practical details, and story to the show.

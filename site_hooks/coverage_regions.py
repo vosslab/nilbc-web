@@ -32,6 +32,8 @@ LOCATION_DIRECTORY = Path(__file__).resolve().parent.parent / "data" / "location
 NORTHERN_DIVIDE_PATH = LOCATION_DIRECTORY / "northern_suburbs_divide.json"
 REGION_ANCHORS_PATH = LOCATION_DIRECTORY / "region_anchors.yml"
 
+type Divide = list[tuple[float, float]]
+
 
 def load_suburban_anchors(municipalities: dict[str, tuple[float, float]]) -> list[tuple[str, tuple[float, float]]]:
 	"""Resolve reference towns to their Census latitude and longitude."""
@@ -54,17 +56,24 @@ def load_suburban_anchors(municipalities: dict[str, tuple[float, float]]) -> lis
 	return anchors
 
 
-def load_northern_divide() -> list[tuple[float, float]]:
-	"""Load the North and Northwest divider in longitude and latitude, south to north."""
-	coordinates = json.loads(NORTHERN_DIVIDE_PATH.read_text(encoding="utf-8"))
+def load_northern_divides() -> dict[str, Divide]:
+	"""Load each county's divide in longitude and latitude, south to north."""
+	counties = json.loads(NORTHERN_DIVIDE_PATH.read_text(encoding="utf-8"))
+	if not isinstance(counties, dict) or counties.keys() != {"Cook", "Lake"}:
+		raise ValueError("northern_suburbs_divide.json needs Cook and Lake divides")
+	return {county: _divide_points(county, coordinates) for county, coordinates in counties.items()}
+
+
+def _divide_points(county: str, coordinates: object) -> Divide:
+	"""Validate the coordinate pairs of one county's divide."""
 	if not isinstance(coordinates, list) or len(coordinates) < 2:
-		raise ValueError("northern_suburbs_divide.json needs at least two points")
+		raise ValueError(f"{county}: northern divide needs at least two points")
 	points = []
 	for point in coordinates:
 		if not isinstance(point, list) or len(point) != 2 or not all(
 			isinstance(value, int | float) and math.isfinite(value) for value in point
 		):
-			raise ValueError("Northern divide points need finite longitude and latitude")
+			raise ValueError(f"{county}: northern divide points need finite longitude and latitude")
 		points.append((point[0], point[1]))
 	return points
 
@@ -72,7 +81,7 @@ def load_northern_divide() -> list[tuple[float, float]]:
 def coverage_background(
 	counties: dict[str, shapely.geometry.base.BaseGeometry],
 	anchors: list[tuple[str, tuple[float, float]]],
-	northern_divide: list[tuple[float, float]],
+	northern_divides: dict[str, Divide],
 ) -> dict[str, shapely.geometry.base.BaseGeometry]:
 	"""Return polygon-only regional backgrounds in the supplied projection.
 
@@ -83,7 +92,7 @@ def coverage_background(
 	suburban_land = _county_union(counties, ANCHOR_COUNTIES)
 	if suburban_land is not None:
 		backgrounds.update(_anchor_backgrounds(suburban_land, anchors))
-	_apply_northern_divide(backgrounds, counties, northern_divide)
+	_apply_northern_divides(backgrounds, counties, northern_divides)
 	return backgrounds
 
 
@@ -110,28 +119,52 @@ def _anchor_backgrounds(
 	return backgrounds
 
 
-def _apply_northern_divide(
+def _apply_northern_divides(
 	backgrounds: dict[str, shapely.geometry.base.BaseGeometry],
 	counties: dict[str, shapely.geometry.base.BaseGeometry],
-	divide: list[tuple[float, float]],
+	divides: dict[str, Divide],
 ) -> None:
-	"""Split Lake County and the existing northern Cook coverage up to the airport."""
+	"""Split Lake County and the existing northern Cook coverage at their own lines."""
 	northwest_label = "Northwest Suburbs"
 	north_label = "North Suburbs"
 	northwest = backgrounds.get(northwest_label)
 	north = backgrounds.get(north_label)
-	lake = counties.get("Lake")
-	cook = counties.get("Cook")
-	south_edge = divide[0][1]
-	parts = [lake]
-	if cook is not None:
-		west, top, east, _ = cook.bounds
-		northern_cook = shapely.union_all([north, northwest]).intersection(cook)
-		parts.append(northern_cook.intersection(shapely.geometry.box(west, top, east, south_edge)))
-	territory = shapely.union_all(parts)
-	if territory.is_empty:
+	territories = []
+	northwest_areas = []
+	north_areas = []
+	for county, divide in divides.items():
+		territory = counties.get(county)
+		if territory is None or territory.is_empty:
+			continue
+		if county == "Cook":
+			west, top, east, _ = territory.bounds
+			northern_cook = shapely.union_all([north, northwest]).intersection(territory)
+			territory = northern_cook.intersection(shapely.geometry.box(west, top, east, divide[0][1]))
+		if territory.is_empty:
+			continue
+		west_side, east_side = _split_northern_territory(territory, divide)
+		territories.append(territory)
+		northwest_areas.append(west_side)
+		north_areas.append(east_side)
+	if not territories:
 		return
+
+	reassigned = shapely.union_all(territories)
+	for label, existing, areas in (
+		(northwest_label, northwest, northwest_areas),
+		(north_label, north, north_areas),
+	):
+		if existing is not None:
+			areas.append(existing.difference(reassigned))
+		backgrounds[label] = shapely.union_all(areas)
+
+
+def _split_northern_territory(
+	territory: shapely.geometry.base.BaseGeometry, divide: Divide,
+) -> tuple[shapely.geometry.base.BaseGeometry, shapely.geometry.base.BaseGeometry]:
+	"""Return the west and east sides of a county's coverage."""
 	west, north_edge, _, _ = territory.bounds
+	south_edge = divide[0][1]
 	west = min(west, min(x for x, _ in divide)) - 1
 	north_edge = min(north_edge, divide[-1][1]) - 1
 	west_mask = shapely.geometry.Polygon([
@@ -143,11 +176,7 @@ def _apply_northern_divide(
 	east_side = _polygonal_part(territory.difference(west_mask))
 	if west_side is None or east_side is None:
 		raise ValueError("Northern divide must leave an area on both sides")
-	for label, existing, area in (
-		(northwest_label, northwest, west_side),
-		(north_label, north, east_side),
-	):
-		backgrounds[label] = area.union(existing.difference(territory)) if existing is not None else area
+	return west_side, east_side
 
 
 def _county_backgrounds(
