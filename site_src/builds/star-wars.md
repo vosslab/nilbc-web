@@ -102,9 +102,9 @@ Star Wars models and scenes from club displays.
 
 <figure markdown="1">
 
-[![Minifigures work beneath the Millennium Falcon on a raised platform.](../assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp)
+[![Minifigures on a service gantry work beside the Millennium Falcon above a white hangar floor.](../assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Falcon maintenance scene Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). The maintenance crew in Matt De Lanoy&#x27;s Echo Base hangar. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
 
 </figure>
 

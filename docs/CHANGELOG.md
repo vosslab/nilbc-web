@@ -2,6 +2,8 @@
 
 ### Additions and New Features
 
+- Feature Chris Rozek's Nyan Cat mosaic and Heartlake City diorama and a view of the
+  club's harbor in the 2012 Brickworld gallery.
 - Feature the club banner, a raised flight deck, and Matt De Lanoy's Echo Base hangar
   in the 2008 Cantigny gallery.
 - Link to Matt De Lanoy's dated photograph of his 2014 Cantigny display.
@@ -183,6 +185,7 @@
 
 ### Fixes and Maintenance
 
+- Align group photos and their captions with the section headings at every screen width.
 - Link the glossary's yard definition to the Barrington freight yard photo.
 - Remove a different club's 2014 Brickworld setup photo and feature Brian Williams's
   verified barracks diorama in the show gallery.

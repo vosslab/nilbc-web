@@ -98,6 +98,10 @@ Westin North Shore Hotel, Wheeling, IL
 <figcaption>The club&#x27;s railway layout with a brick-built guitar. Credit: NILTC website.</figcaption>
 </figure>
 <figure class="show-photo">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/nyan_cat_mosaic_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/nyan_cat_mosaic_2012.webp" alt="A pixel-art cat with a pink pastry body trails a rainbow across a dark blue mosaic." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Chris Rozek&#x27;s Nyan Cat mosaic. Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
+<figure class="show-photo">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp" alt="A glowing green curved track curls around a round brick-built tower under blacklight." width="1600" height="1067" loading="lazy"></a>
 <figcaption>Roger Snow&#x27;s NeotroN Off World Mining Camp. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
@@ -105,8 +109,12 @@ Westin North Shore Hotel, Wheeling, IL
 <a href="../../assets/images/shows/2012-06-brickworld/photos/storefront_street_with_minifigures_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/storefront_street_with_minifigures_2012.webp" alt="Minifigures on a street lined with brick-built storefronts." width="1600" height="1067" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2012-06-brickworld/photos/heartlake_city_2013_diorama_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/heartlake_city_2013_diorama_2012.webp" alt="A pink water slide, a raised turquoise pipeline, and vehicles sit behind railway tracks." width="1600" height="821" loading="lazy"></a>
+<figcaption>Chris Rozek&#x27;s &quot;Heartlake City 2013&quot; diorama. Credit: Brickshelf (Kevin K.).</figcaption>
+</figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/blue_swimming_pool_between_buildings_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/blue_swimming_pool_between_buildings_2012.webp" alt="A small blue swimming pool surrounded by model buildings." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/harbor_boats_and_waterfront_pavilion_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/harbor_boats_and_waterfront_pavilion_2012.webp" alt="Small boats cross a brick-built harbor beside waterfront shops and a white-and-yellow pavilion." width="1600" height="955" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
@@ -122,16 +130,8 @@ Westin North Shore Hotel, Wheeling, IL
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/brown_roof_building_by_railway_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/brown_roof_building_by_railway_2012.webp" alt="A brown-roofed building beside the railway and wooded hillside." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
-</figure>
-<figure class="show-photo">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/minifigures_below_blue_roof_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/minifigures_below_blue_roof_2012.webp" alt="Minifigures cluster by a blue-roofed building and tall brown tower beside the railway." width="1600" height="1067" loading="lazy"></a>
 <figcaption>At the trackside gathering. Credit: Brickshelf (Kevin K.).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/model_road_between_trees_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/model_road_between_trees_2012.webp" alt="A line of model cars and trucks runs along a road between rows of trees." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Traffic on a tree-lined road. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 </div>
 

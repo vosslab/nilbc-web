@@ -82,16 +82,16 @@ Cantigny
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/yellow_village_house_2008.webp" alt="A yellow house with a red roof stands by a garden and a white freight car." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp" alt="Minifigures on a service gantry work beside the Millennium Falcon above a white hangar floor." width="864" height="648" loading="lazy"></a>
+<figcaption>The maintenance crew in Matt De Lanoy&#x27;s Echo Base hangar. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken_2008.webp" alt="Dark tentacles rise beside a ship in a brick-built harbor." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/harbor_and_railway_overview_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/harbor_and_railway_overview_2008.webp" alt="A view down the exhibition room with rail lines alongside a blue harbor." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/club_banner_above_the_display_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/club_banner_above_the_display_2008.webp" alt="The Northern Illinois LEGO Train Club banner hangs above model buildings, a railway, and a blue airliner." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The club banner above the model railway. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp" alt="A green delivery ship flies above the red Planet Express headquarters in a LEGO city." width="864" height="648" loading="lazy"></a>
@@ -102,8 +102,8 @@ Cantigny
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp" alt="A minifigure boat crew aboard a blue and black ship." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/flight_deck_above_the_city_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/flight_deck_above_the_city_2008.webp" alt="An exhibitor stands behind a raised aircraft platform above brick-built city rooftops." width="864" height="648" loading="lazy"></a>
+<figcaption>A raised flight deck over the city. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp" alt="A tall brown LEGO Jawa Sandcrawler stands on a tan desert layout with Star Wars minifigures." width="864" height="648" loading="lazy"></a>

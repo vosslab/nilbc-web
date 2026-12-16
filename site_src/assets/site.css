@@ -636,6 +636,7 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   text-align: start;
 }
 .md-typeset .editorial-figure + .editorial-figure { margin-block-start: 1rem; }
+.md-typeset :is(.show-gallery, .editorial-figure) img { margin-inline: 0; }
 .md-typeset :is(.show-gallery, .editorial-figure) a:has(> img) {
   display: block;
   inline-size: fit-content;
@@ -643,6 +644,7 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
 }
 .md-typeset :is(.show-gallery > figure, .editorial-figure) figcaption {
   margin-block-start: .35rem;
+  margin-inline: 0;
   color: var(--nilbc-muted);
   font-size: .78rem;
   line-height: 1.35;
