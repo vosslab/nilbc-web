@@ -88,7 +88,7 @@ Model interiors, cutaway rooms, and open-roof scenes from club displays.
 
 [![An open-front LEGO bedroom has blue star-decorated walls, a brown bed, yellow desk, white dresser, scattered toys and rows of green soldiers.](../assets/images/shows/2011-04-geneva_history_center/photos/open_front_bedroom_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-04-geneva_history_center/photos/open_front_bedroom_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). Bedroom display. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). Matt De Lanoy&#x27;s Andy&#x27;s Room from Toy Story 2. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

@@ -67,7 +67,7 @@ The club archive records dual loops for this layout.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom_2010.webp" alt="A model bedroom with blue walls contains a desk, shelves, and a green brick-built tree." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A cutaway model bedroom.</figcaption>
+<figcaption>Matt De Lanoy&#x27;s Andy&#x27;s Room from Toy Story 2.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-12-cantigny/photos/rocky_railway_module_2010.webp"><img src="../../assets/images/shows/2010-12-cantigny/photos/rocky_railway_module_2010.webp" alt="Track curves beside a rocky gorge and stone-colored buildings." width="1600" height="1067" loading="lazy"></a>

@@ -53,8 +53,8 @@ Cantigny
 <figcaption>City skyline.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/tan_corner_building_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/tan_corner_building_2003.webp" alt="A tan-framed LEGO corner building has dark wall panels, red-and-white windows and minifigures beside curved streetlamps." width="640" height="480" loading="lazy"></a>
-<figcaption>Corner building.</figcaption>
+<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/star_wars_theater_queue_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/star_wars_theater_queue_2003.webp" alt="LEGO stormtroopers queue beneath a theater marquee advertising Attack of the Clones." width="640" height="480" loading="lazy"></a>
+<figcaption>Stormtroopers at the movies.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/curved_window_building_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/curved_window_building_2003.webp" alt="A LEGO building with curved translucent-blue upper windows and exterior stairs stands beside town roads and railway tracks." width="640" height="480" loading="lazy"></a>

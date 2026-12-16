@@ -2,6 +2,13 @@
 
 ### Additions and New Features
 
+- Feature the stormtrooper theater queue at Cantigny in 2003, Matt De Lanoy's Andy's Room
+  at Geneva Public Library in 2011, and the lit Indiana Jones Map Room at Geneva History Center.
+- Show the Triwizard dragon arena in the 2007 Brickworld gallery.
+- Identify Matt De Lanoy's Madison Cube Garden in Cities and skyscrapers and document WIRED's
+  2010 coverage in the club history.
+- Link the Geneva History Center's announcement of its 2012 Third Street model display.
+- Add a command that audits the pixel dimensions of every site image and reports SVG view box sizes.
 - Show Geneva's underwater display beneath the tables on Setting up a show.
 - Document the 2018 Chicago Choral Artists benefit in the club history.
 - Link Matt De Lanoy's Wizard World photo of Brian Williams's Hogan's Heroes diorama and
@@ -218,7 +225,11 @@
 
 - Replace the small December 2010 Cantigny group portrait with a 1600 × 1200 WebP from
   Kevin K.'s original Brickshelf photograph.
-
+- Re-export ten Cantigny, Wheaton, Barrington, and Brickworld show photos at a 1600-pixel longest
+  edge from larger copies in the club archive.
+- Re-export venue photographs from larger licensed sources while preserving the existing
+  framing and attribution.
+- Correct the 2018 Nebraska Brick Days group photo's alt text.
 - Align group photos and their captions with the section headings at every screen width.
 - Link the glossary's yard definition to the Barrington freight yard photo.
 - Remove a different club's 2014 Brickworld setup photo and feature Brian Williams's

@@ -47,7 +47,7 @@ Explore [stations and rail yards](stations-and-rail-yards.md) for the buildings 
 
 <figure markdown="1">
 
-[![A blue Thomas-style steam engine numbered 1 with a smiling gray face, red buffer beam, and coal tender beside a station canopy.](../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp){ width="540" height="720" loading="lazy" }](../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp)
+[![A blue Thomas-style steam engine numbered 1 with a smiling gray face, red buffer beam, and coal tender beside a station canopy.](../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp)
 
 <figcaption markdown="1"><em>From [Wheaton Public Library, April 2026](../shows/2026-04-wheaton/index.md). Blue engine at the station. Credit: NILTC archive.</em></figcaption>
 

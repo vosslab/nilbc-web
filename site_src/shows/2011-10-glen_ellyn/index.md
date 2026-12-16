@@ -17,7 +17,7 @@ Glen Ellyn
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/glen_ellyn_public_library_2026.webp"><img src="../../assets/images/venues/glen_ellyn_public_library_2026.webp" alt="A Glen Ellyn Public Library sign stands in front of the brick building and its stone entrance arches." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/glen_ellyn_public_library_2026.webp"><img src="../../assets/images/venues/glen_ellyn_public_library_2026.webp" alt="A Glen Ellyn Public Library sign stands in front of the brick building and its stone entrance arches." width="1600" height="1000" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Glen Ellyn Public Library, 2026.</figcaption>
 </figure>
 

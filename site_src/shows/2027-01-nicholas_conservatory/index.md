@@ -23,7 +23,7 @@ The display is included with regular admission.
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/nicholas_conservatory_gardens_2013.webp"><img src="../../assets/images/venues/nicholas_conservatory_gardens_2013.webp" alt="Nicholas Conservatory across Sinnissippi Lagoon in Rockford, Illinois." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/nicholas_conservatory_gardens_2013.webp"><img src="../../assets/images/venues/nicholas_conservatory_gardens_2013.webp" alt="Nicholas Conservatory across Sinnissippi Lagoon in Rockford, Illinois." width="1600" height="1000" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Nicholas Conservatory &amp; Gardens, 2013.</figcaption>
 </figure>
 

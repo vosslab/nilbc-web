@@ -59,6 +59,16 @@ original-resolution collection; visitors who want the fine details can come to t
   camera metadata from the public file. Preserve needed color information for accurate display;
   keep provenance and rights records separately rather than relying on embedded private metadata.
 
+Audit the assets in `site_src/assets/images/` from the checkout.
+
+```bash
+source source_me.sh && python3 devel/audit_image_sizes.py
+```
+
+The tab-separated report gives each image's dimensions and longest edge in pixels. Use
+`--json` for JSON output. SVG view box dimensions appear in their own columns because they
+describe drawing coordinates. An unreadable image gets an error row and a nonzero exit status.
+
 ## Catalog and accessible presentation
 
 For show photographs, use one `path` relative to `site_src/` in

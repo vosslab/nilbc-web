@@ -271,9 +271,9 @@ For shared-city dimensions and street connections, see the
 
 <figure markdown="1">
 
-[![A tall dark-red and black brick-built skyscraper with ornate gold panels and a Northern Illinois sign above streets filled with minifigures and vehicles.](../assets/images/shows/2026-10-northbrook/photos/northbrook_tower_2026.webp){ width="1017" height="1600" loading="lazy" }](../assets/images/shows/2026-10-northbrook/photos/northbrook_tower_2026.webp)
+[![A transparent cube tilts above the Madison Cube Garden sign and a tree-lined plaza.](../assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp)
 
-<figcaption markdown="1"><em>From [Northbrook Public Library, October 2026](../shows/2026-10-northbrook/index.md). Club corner. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Matt De Lanoy&#x27;s Madison Cube Garden from Futurama. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

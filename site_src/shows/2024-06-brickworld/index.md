@@ -99,8 +99,8 @@ Anna, Celeste, DT, Kerry, Kevin K., Mark, Matt, Michael, Mike, Neil, Roger, Stas
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp" alt="A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies." width="1440" height="1080" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp" alt="A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-06-brickworld/photos/cicadas_on_model_road_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/cicadas_on_model_road_2024.webp" alt="A giant cicada and a cluster of smaller orange-winged cicadas take over a road beside the model airfield." width="1440" height="1440" loading="lazy"></a>

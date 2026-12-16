@@ -148,7 +148,7 @@ cities:
   - assets/images/shows/2024-03-brick_days/photos/flor_hotel_pool_2024.webp
   - assets/images/shows/2011-09-crystal_lake/photos/diner_and_flower_gardens_2011.webp
   - assets/images/shows/2026-12-glendale_heights/photos/city_street_2026.webp
-  - assets/images/shows/2026-10-northbrook/photos/northbrook_tower_2026.webp
+  - assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp
   - assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp
   club_images:
   - path: assets/images/club/dupage_county_historical_museum_model_2014.webp
@@ -311,7 +311,7 @@ creatures:
   - assets/images/shows/2026-12-glendale_heights/photos/pink_brick_animal_2026.webp
   - assets/images/shows/2005-08-wonder_works/photos/small_brick_built_characters_2005.webp
   - assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp
-  - assets/images/shows/2007-06-brickworld/photos/hagrids_dragon_battle_2007.webp
+  - assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp
   - assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp
   - assets/images/shows/2011-04-geneva_history_center/photos/red_creature_over_town_2011.webp
   - assets/images/shows/2005-08-wonder_works/photos/giant_harry_potter_figure_2005.webp
@@ -449,7 +449,7 @@ harry-potter:
   - assets/images/shows/2005-09-southland_model_train/photos/patronus_spell_effect_2005.webp
   - assets/images/shows/2005-09-southland_model_train/photos/great_hall_feast_2005.webp
   - assets/images/shows/2006-12-cantigny/photos/hogwarts_great_hall_and_classrooms_2006.webp
-  - assets/images/shows/2007-06-brickworld/photos/hagrids_dragon_battle_2007.webp
+  - assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp
   - assets/images/shows/2007-09-southland_model_train/photos/forest_patronus_spell_2007.webp
   - assets/images/shows/2007-09-southland_model_train/photos/hippogriff_encounter_2007.webp
   - assets/images/shows/2023-02-bartlett/photos/purple_knight_bus_2023.webp

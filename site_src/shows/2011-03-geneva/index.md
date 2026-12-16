@@ -46,7 +46,8 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2011-03-geneva/photos/dinosaur_park_2011.webp"><img src="../../assets/images/shows/2011-03-geneva/photos/dinosaur_park_2011.webp" alt="A LEGO dinosaur park with a flame-topped entrance, feed kiosk, blue railings, plants, and minifigures." width="1600" height="1066" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-03-geneva/photos/historic_museum_building_2011.webp"><img src="../../assets/images/shows/2011-03-geneva/photos/historic_museum_building_2011.webp" alt="A large LEGO building with a transparent black-framed cube, a tree-lined entrance, minifigures, and a canal." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp"><img src="../../assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp" alt="A transparent cube tilts above the Madison Cube Garden sign and a tree-lined plaza." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s Madison Cube Garden from Futurama.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-03-geneva/photos/desert_courtyard_2011.webp"><img src="../../assets/images/shows/2011-03-geneva/photos/desert_courtyard_2011.webp" alt="A LEGO desert courtyard with tan towers, white arches, a reddish gateway, small vehicles, and minifigures." width="1600" height="1066" loading="lazy"></a>
@@ -58,7 +59,8 @@ breadcrumb_parent: shows/index.md
 <a href="../../assets/images/shows/2011-03-geneva/photos/black_cliff_fortress_2011.webp"><img src="../../assets/images/shows/2011-03-geneva/photos/black_cliff_fortress_2011.webp" alt="A black LEGO fortress in jagged gray cliffs with a central stairway, white spikes, skull shields, and orange flames." width="1600" height="1066" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-03-geneva/photos/red_roof_veranda_2011.webp"><img src="../../assets/images/shows/2011-03-geneva/photos/red_roof_veranda_2011.webp" alt="A red-and-white LEGO building with a brown roof, occupied veranda, and fenced garden with flowers and a pond." width="1600" height="1066" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-03-geneva/photos/toy_bedroom_2011.webp"><img src="../../assets/images/shows/2011-03-geneva/photos/toy_bedroom_2011.webp" alt="Green toy soldiers line up between a yellow desk and a bed with a Buzz Lightyear blanket." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s Andy&#x27;s Room from Toy Story 2.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-03-geneva/photos/railway_footbridge_2011.webp"><img src="../../assets/images/shows/2011-03-geneva/photos/railway_footbridge_2011.webp" alt="A LEGO footbridge with black railings and brown stairs over tracks beside a crowded platform and blue-roofed buildings." width="1600" height="1066" loading="lazy"></a>
@@ -70,6 +72,8 @@ breadcrumb_parent: shows/index.md
 ## External links
 
 - [Show photo album on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=467285)
+- [Matt De Lanoy's Madison Cube Garden](https://www.flickr.com/photos/pepa_quin/albums/72157624222832185/)
+- [Matt De Lanoy's Andy's Room](https://www.flickr.com/photos/pepa_quin/5247403038/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

@@ -206,9 +206,9 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 <figure markdown="1">
 
-[![A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies.](../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp){ width="1440" height="1080" loading="lazy" }](../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp)
+[![A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies.](../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp)
 
-<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2024](../shows/2024-06-brickworld/index.md). Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2024](../shows/2024-06-brickworld/index.md). Credit: NILTC archive.</em></figcaption>
 
 </figure>
 

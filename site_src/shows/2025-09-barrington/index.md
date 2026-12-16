@@ -63,23 +63,23 @@ Adam, Anna, Derek, Eric, Jason, Kerry, Mark, Matt, Neil, Rob, Roger.
 <figcaption>On the airfield. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp" alt="An orange BNSF gantry crane above container wagons, with Metra coaches and tank cars on parallel tracks." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp" alt="An orange BNSF gantry crane above container wagons, with Metra coaches and tank cars on parallel tracks." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Intermodal gantry crane. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_metra_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_metra_2025.webp" alt="Blue-and-orange Metra locomotive 162 with silver bilevel coaches beside stacked containers and blue freight wagons." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_metra_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_metra_2025.webp" alt="Blue-and-orange Metra locomotive 162 with silver bilevel coaches beside stacked containers and blue freight wagons." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Metra at the container terminal. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025.webp" alt="Curving railway tracks beside a waterfront city, with red-and-gold and black locomotives behind the buildings." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025.webp" alt="Curving railway tracks beside a waterfront city, with red-and-gold and black locomotives behind the buildings." width="1600" height="1200" loading="lazy"></a>
 <figcaption>City railway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_containers_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_containers_2025.webp" alt="Parallel tracks with blue Conrail and red Canadian Pacific locomotives, gray tank cars, lettered wagons, and stacked containers." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_containers_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_containers_2025.webp" alt="Parallel tracks with blue Conrail and red Canadian Pacific locomotives, gray tank cars, lettered wagons, and stacked containers." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Container and tank trains. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp" alt="Metra locomotive 162 and tank cars alongside an ACME loading depot, a control tower, forklifts, and delivery trucks." width="720" height="540" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp" alt="Metra locomotive 162 and tank cars alongside an ACME loading depot, a control tower, forklifts, and delivery trucks." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Railway depot. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">

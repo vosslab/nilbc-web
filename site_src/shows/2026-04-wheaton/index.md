@@ -63,7 +63,7 @@ Anna, Derek, Jason, Kerry, Mark, Matt, Neil, Roger.
 <figcaption>Carrot stall. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp" alt="A blue Thomas-style steam engine numbered 1 with a smiling gray face, red buffer beam, and coal tender beside a station canopy." width="540" height="720" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp"><img src="../../assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp" alt="A blue Thomas-style steam engine numbered 1 with a smiling gray face, red buffer beam, and coal tender beside a station canopy." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Blue engine at the station. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">

@@ -230,9 +230,9 @@ Lit scenes, blacklight displays, and illuminated models from club shows.
 
 <figure markdown="1">
 
-[![A tan LEGO facade with decorated vertical panels frames a dark curved chamber, illuminated central figure and stepped platform.](../assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp)
+[![A spotlight shines on a white-robed Indiana Jones and the red-tipped Staff of Ra inside a tan LEGO chamber.](../assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). Illuminated chamber. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). The Map Room from Raiders of the Lost Ark. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

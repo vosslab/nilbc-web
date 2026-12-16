@@ -144,7 +144,7 @@ Geneva, IL
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/open_front_bedroom_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/open_front_bedroom_2011.webp" alt="An open-front LEGO bedroom has blue star-decorated walls, a brown bed, yellow desk, white dresser, scattered toys and rows of green soldiers." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Bedroom display.</figcaption>
+<figcaption>Matt De Lanoy&#x27;s Andy&#x27;s Room from Toy Story 2.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/red_yellow_santa_fe_locomotive_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/red_yellow_santa_fe_locomotive_2011.webp" alt="A red, yellow and silver LEGO Santa Fe diesel locomotive numbered 27 stands on parallel tracks with railway equipment behind." width="1600" height="1066" loading="lazy"></a>
@@ -163,8 +163,8 @@ Geneva, IL
 <figcaption>Red creature detail.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/ice_cream_shop_and_gable_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/ice_cream_shop_and_gable_2011.webp" alt="A brick-red LEGO ice-cream shop with a striped awning, flower boxes and minifigures stands beside a tan-and-black gabled building." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Ice-cream shop.</figcaption>
+<a href="../../assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp" alt="A spotlight shines on a white-robed Indiana Jones and the red-tipped Staff of Ra inside a tan LEGO chamber." width="1600" height="1066" loading="lazy"></a>
+<figcaption>The Map Room from Raiders of the Lost Ark.</figcaption>
 </figure>
 </div>
 

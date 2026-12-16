@@ -337,8 +337,8 @@
     alt: A blue Thomas-style steam engine numbered 1 with a smiling gray face, red buffer beam, and coal tender beside a station canopy.
     caption: Blue engine at the station.
     credit: NILTC archive  # Archive uploader: Andertoons
-    width: 540
-    height: 720
+    width: 1200
+    height: 1600
   - path: assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers_2026.webp
     alt: Sonic pushes a green cart full of bananas past other shoppers and a brick-built supermarket window.
     caption: Grocery run.
@@ -665,32 +665,32 @@
     alt: An orange BNSF gantry crane above container wagons, with Metra coaches and tank cars on parallel tracks.
     caption: Intermodal gantry crane.
     credit: NILTC archive  # Archive uploader: Jason C
-    width: 720
-    height: 540
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2025-09-barrington/photos/barrington_metra_2025.webp
     alt: Blue-and-orange Metra locomotive 162 with silver bilevel coaches beside stacked containers and blue freight wagons.
     caption: Metra at the container terminal.
     credit: NILTC archive  # Archive uploader: Jason C
-    width: 720
-    height: 540
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2025-09-barrington/photos/barrington_city_rail_2025.webp
     alt: Curving railway tracks beside a waterfront city, with red-and-gold and black locomotives behind the buildings.
     caption: City railway.
     credit: NILTC archive  # Archive uploader: Jason C
-    width: 720
-    height: 540
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2025-09-barrington/photos/barrington_containers_2025.webp
     alt: Parallel tracks with blue Conrail and red Canadian Pacific locomotives, gray tank cars, lettered wagons, and stacked containers.
     caption: Container and tank trains.
     credit: NILTC archive  # Archive uploader: Jason C
-    width: 720
-    height: 540
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2025-09-barrington/photos/barrington_rail_depot_2025.webp
     alt: Metra locomotive 162 and tank cars alongside an ACME loading depot, a control tower, forklifts, and delivery trucks.
     caption: Railway depot.
     credit: NILTC archive  # Archive uploader: Jason C
-    width: 720
-    height: 540
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2025-09-barrington/photos/ferris_wheel_2025.webp
     alt: A LEGO model of the Navy Pier Centennial Wheel rises above a landscaped base beside city buildings and railway tracks.
     credit: NILTC archive
@@ -1310,14 +1310,14 @@
     height: 1089
   - path: assets/images/shows/2025-06-brickworld/photos/two_masted_ship_2025.webp
     alt: A brown two-masted LEGO ship sits in blue water beside a wooded bank.
-    credit: NILTC Facebook post
-    width: 1440
-    height: 1085
+    credit: NILTC archive
+    width: 1600
+    height: 1206
   - path: assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall_2025.webp
     alt: White flowering vines climb a gray LEGO castle wall with battlements and a bridge over its blue moat.
-    credit: NILTC Facebook post
-    width: 1440
-    height: 1085
+    credit: NILTC archive
+    width: 1600
+    height: 1206
   - path: assets/images/shows/2025-06-brickworld/photos/snowy_train_curve_2025.webp
     alt: Orange locomotives round a snowy LEGO railway curve through evergreen trees, below the club banner.
     credit: NILTC Facebook post
@@ -1490,9 +1490,9 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
-  - path: assets/images/shows/2011-03-geneva/photos/historic_museum_building_2011.webp
-    alt: A large LEGO building with a transparent black-framed cube, a tree-lined entrance, minifigures,
-      and a canal.
+  - path: assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp
+    alt: A transparent cube tilts above the Madison Cube Garden sign and a tree-lined plaza.
+    caption: Matt De Lanoy's Madison Cube Garden from Futurama.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -1514,9 +1514,9 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
-  - path: assets/images/shows/2011-03-geneva/photos/red_roof_veranda_2011.webp
-    alt: A red-and-white LEGO building with a brown roof, occupied veranda, and fenced garden with flowers
-      and a pond.
+  - path: assets/images/shows/2011-03-geneva/photos/toy_bedroom_2011.webp
+    alt: Green toy soldiers line up between a yellow desk and a bed with a Buzz Lightyear blanket.
+    caption: Matt De Lanoy's Andy's Room from Toy Story 2.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -1586,9 +1586,9 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
-  - path: assets/images/shows/2011-03-geneva/photos/toy_bedroom_2011.webp
-    alt: A LEGO toy bedroom with a blue bedspread, toy chest, yellow desk, bookshelves, and green soldiers
-      on a brown floor.
+  - path: assets/images/shows/2011-03-geneva/photos/red_roof_veranda_2011.webp
+    alt: A red-and-white LEGO building with a brown roof, occupied veranda, and fenced garden with flowers
+      and a pond.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -1753,10 +1753,9 @@
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
-  - path: assets/images/shows/2003-12-midwest_lego_train/photos/tan_corner_building_2003.webp
-    alt: A tan-framed LEGO corner building has dark wall panels, red-and-white windows and minifigures
-      beside curved streetlamps.
-    caption: Corner building.
+  - path: assets/images/shows/2003-12-midwest_lego_train/photos/star_wars_theater_queue_2003.webp
+    alt: LEGO stormtroopers queue beneath a theater marquee advertising Attack of the Clones.
+    caption: Stormtroopers at the movies.
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
@@ -1808,9 +1807,10 @@
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
-  - path: assets/images/shows/2003-12-midwest_lego_train/photos/star_wars_theater_queue_2003.webp
-    alt: White-armored LEGO minifigures queue beneath a Star Wars Attack of the Clones theater marquee.
-    caption: Theater queue.
+  - path: assets/images/shows/2003-12-midwest_lego_train/photos/tan_corner_building_2003.webp
+    alt: A tan-framed LEGO corner building has dark wall panels, red-and-white windows and minifigures
+      beside curved streetlamps.
+    caption: Corner building.
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
@@ -2079,7 +2079,7 @@
   - path: assets/images/shows/2011-04-geneva_history_center/photos/open_front_bedroom_2011.webp
     alt: An open-front LEGO bedroom has blue star-decorated walls, a brown bed, yellow desk, white dresser,
       scattered toys and rows of green soldiers.
-    caption: Bedroom display.
+    caption: Matt De Lanoy's Andy's Room from Toy Story 2.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -2111,10 +2111,9 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
-  - path: assets/images/shows/2011-04-geneva_history_center/photos/ice_cream_shop_and_gable_2011.webp
-    alt: A brick-red LEGO ice-cream shop with a striped awning, flower boxes and minifigures stands beside
-      a tan-and-black gabled building.
-    caption: Ice-cream shop.
+  - path: assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp
+    alt: A spotlight shines on a white-robed Indiana Jones and the red-tipped Staff of Ra inside a tan LEGO chamber.
+    caption: The Map Room from Raiders of the Lost Ark.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -2200,10 +2199,10 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
-  - path: assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp
-    alt: A tan LEGO facade with decorated vertical panels frames a dark curved chamber, illuminated central
-      figure and stepped platform.
-    caption: Illuminated chamber.
+  - path: assets/images/shows/2011-04-geneva_history_center/photos/ice_cream_shop_and_gable_2011.webp
+    alt: A brick-red LEGO ice-cream shop with a striped awning, flower boxes and minifigures stands beside
+      a tan-and-black gabled building.
+    caption: Ice-cream shop.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -2244,8 +2243,8 @@
     alt: Two members in club shirts sit beside a brick-built sailing ship with tall masts and rigging.
     caption: Club members at the sailing ship display.
     credit: Brickshelf (Kevin K.)
-    width: 1330
-    height: 755
+    width: 1600
+    height: 909
     preserve_aspect_ratio: true
     gallery: false
   - path: assets/images/shows/2011-12-cantigny/photos/railway_sidings_2011.webp
@@ -3991,9 +3990,9 @@
     height: 672
   - path: assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp
     alt: A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies.
-    credit: NILTC Facebook post
-    width: 1440
-    height: 1080
+    credit: NILTC archive
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2024-06-brickworld/photos/cicadas_on_model_road_2024.webp
     alt: A giant cicada and a cluster of smaller orange-winged cicadas take over a road beside the model airfield.
     credit: NILTC Instagram post
@@ -5846,8 +5845,9 @@
     credit: Brickshelf (Kenn)
     width: 800
     height: 600
-  - path: assets/images/shows/2007-06-brickworld/photos/office_cutaway_minifigures_2007.webp
-    alt: An open-backed office with desks and minifigures.
+  - path: assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp
+    alt: Brick-built Harry, Ron and Hermione tower over a dragon arena with spectator stands.
+    caption: The Triwizard dragon arena from Harry Potter and the Goblet of Fire.
     credit: Brickshelf (Kenn)
     width: 800
     height: 600
@@ -5892,10 +5892,9 @@
     credit: "Kenn's Brickshelf archive"
     width: 1298
     height: 822
-  - path: assets/images/shows/2007-06-brickworld/photos/hagrids_dragon_battle_2007.webp
-    alt: "Large LEGO Hagrid and Harry figures stand beside a dragon battle scene on a green hillside."
-    caption: "A dragon battle scene."
-    credit: "Brickshelf (Kenn)"
+  - path: assets/images/shows/2007-06-brickworld/photos/office_cutaway_minifigures_2007.webp
+    alt: An open-backed office with desks and minifigures.
+    credit: Brickshelf (Kenn)
     width: 800
     height: 600
   - path: assets/images/shows/2007-06-brickworld/photos/grim_reaper_at_riddle_grave_2007.webp
@@ -8153,7 +8152,7 @@
     height: 1067
   - path: assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom_2010.webp
     alt: A model bedroom with blue walls contains a desk, shelves, and a green brick-built tree.
-    caption: A cutaway model bedroom.
+    caption: Matt De Lanoy's Andy's Room from Toy Story 2.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
@@ -9842,7 +9841,7 @@
     width: 800
     height: 600
   - path: assets/images/shows/2018-03-brick_days/photos/nebraska_brick_days_group_2018.webp
-    alt: Nine club members pose in front of their display and Northern Illinois LEGO Train Club banner.
+    alt: Seven club members pose in front of their display and Northern Illinois LEGO Train Club banner.
     caption: Club members at Nebraska Brick Days.
     credit: NILTC Facebook post
     width: 1080

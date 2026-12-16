@@ -189,9 +189,9 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 <figure markdown="1">
 
-[![White flowering vines climb a gray LEGO castle wall with battlements and a bridge over its blue moat.](../assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall_2025.webp){ width="1440" height="1085" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall_2025.webp)
+[![White flowering vines climb a gray LEGO castle wall with battlements and a bridge over its blue moat.](../assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall_2025.webp){ width="1600" height="1206" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall_2025.webp)
 
-<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md). Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md). Credit: NILTC archive.</em></figcaption>
 
 </figure>
 

@@ -20,7 +20,7 @@ Sat: Morning and afternoon · Sun: Afternoon
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/elk_grove_village_public_library_2026.webp"><img src="../../assets/images/venues/elk_grove_village_public_library_2026.webp" alt="The entrance of Elk Grove Village Public Library in Elk Grove Village, Illinois." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/elk_grove_village_public_library_2026.webp"><img src="../../assets/images/venues/elk_grove_village_public_library_2026.webp" alt="The entrance of Elk Grove Village Public Library in Elk Grove Village, Illinois." width="1600" height="1000" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Elk Grove Village Public Library, 2026.</figcaption>
 </figure>
 

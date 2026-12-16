@@ -18,7 +18,7 @@ Schaumburg, IL, 60173
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/renaissance_schaumburg_convention_center_2008.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center_2008.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1152" height="720" fetchpriority="high"></a>
+<a href="../../assets/images/venues/renaissance_schaumburg_convention_center_2008.webp"><img src="../../assets/images/venues/renaissance_schaumburg_convention_center_2008.webp" alt="The convention center entrance beside its abstract sculpture in Schaumburg, Illinois." width="1600" height="1000" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Renaissance Schaumburg Convention Center, 2008.</figcaption>
 </figure>
 

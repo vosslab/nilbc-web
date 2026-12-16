@@ -17,7 +17,7 @@ Wheaton, IL, 60187
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/dupage_county_historical_museum_2011.webp"><img src="../../assets/images/venues/dupage_county_historical_museum_2011.webp" alt="The limestone facade and arched entrance of the DuPage County Historical Museum in Wheaton." width="1200" height="750" fetchpriority="high"></a>
+<a href="../../assets/images/venues/dupage_county_historical_museum_2011.webp"><img src="../../assets/images/venues/dupage_county_historical_museum_2011.webp" alt="The limestone facade and arched entrance of the DuPage County Historical Museum in Wheaton." width="1600" height="1000" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> DuPage County Historical Museum, 2011.</figcaption>
 </figure>
 

@@ -80,7 +80,7 @@ Disney and Pixar scenes from club displays.
 
 [![A model bedroom with blue walls contains a desk, shelves, and a green brick-built tree.](../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-12-cantigny/photos/cutaway_toy_story_bedroom_2010.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). A cutaway model bedroom. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). Matt De Lanoy&#x27;s Andy&#x27;s Room from Toy Story 2. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

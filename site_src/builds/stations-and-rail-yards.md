@@ -30,7 +30,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 <figure markdown="1">
 
-[![An orange BNSF gantry crane above container wagons, with Metra coaches and tank cars on parallel tracks.](../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp)
+[![An orange BNSF gantry crane above container wagons, with Metra coaches and tank cars on parallel tracks.](../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp)
 
 <figcaption markdown="1"><em>From [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md). Intermodal gantry crane. Credit: NILTC archive.</em></figcaption>
 

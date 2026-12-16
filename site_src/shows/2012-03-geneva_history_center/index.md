@@ -67,3 +67,7 @@ Geneva, IL
 
 </div>
 </div>
+
+## External links
+
+- [Geneva History Center's announcement of the show and its Third Street model](https://patch.com/illinois/geneva/ev--lego-show)

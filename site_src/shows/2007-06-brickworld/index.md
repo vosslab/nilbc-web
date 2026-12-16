@@ -101,8 +101,8 @@ Wheeling, IL
 <figcaption>Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-06-brickworld/photos/office_cutaway_minifigures_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/office_cutaway_minifigures_2007.webp" alt="An open-backed office with desks and minifigures." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<a href="../../assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp" alt="Brick-built Harry, Ron and Hermione tower over a dragon arena with spectator stands." width="800" height="600" loading="lazy"></a>
+<figcaption>The Triwizard dragon arena from Harry Potter and the Goblet of Fire. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-06-brickworld/photos/yellow_truck_city_crossing_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/yellow_truck_city_crossing_2007.webp" alt="A yellow truck approaching a city crossing." width="800" height="600" loading="lazy"></a>

@@ -174,9 +174,9 @@ Hogwarts, Quidditch, and other Harry Potter scenes from club displays.
 
 <figure markdown="1">
 
-[![Large LEGO Hagrid and Harry figures stand beside a dragon battle scene on a green hillside.](../assets/images/shows/2007-06-brickworld/photos/hagrids_dragon_battle_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-06-brickworld/photos/hagrids_dragon_battle_2007.webp)
+[![Brick-built Harry, Ron and Hermione tower over a dragon arena with spectator stands.](../assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2007](../shows/2007-06-brickworld/index.md). A dragon battle scene. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2007](../shows/2007-06-brickworld/index.md). The Triwizard dragon arena from Harry Potter and the Goblet of Fire. Credit: Brickshelf (Kenn).</em></figcaption>
 
 </figure>
 

@@ -52,7 +52,7 @@ The Daily Herald counted 18 club exhibitors.
 
 <div class="show-photo-grid">
 <figure class="show-photo show-photo--preserve-aspect">
-<a href="../../assets/images/shows/2011-12-cantigny/photos/club_members_beside_the_sailing_ship_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/club_members_beside_the_sailing_ship_2011.webp" alt="Two members in club shirts sit beside a brick-built sailing ship with tall masts and rigging." width="1330" height="755" loading="lazy"></a>
+<a href="../../assets/images/shows/2011-12-cantigny/photos/club_members_beside_the_sailing_ship_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/club_members_beside_the_sailing_ship_2011.webp" alt="Two members in club shirts sit beside a brick-built sailing ship with tall masts and rigging." width="1600" height="909" loading="lazy"></a>
 <figcaption>Club members at the sailing ship display.</figcaption>
 </figure>
 <figure class="show-photo">

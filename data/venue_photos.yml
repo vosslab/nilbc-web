@@ -6,8 +6,8 @@ abbey_resort:
   source_url: https://wordpress.org/photos/photo/64265b56c0/
   license: CC0 1.0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
-  width: 1072
-  height: 670
+  width: 1600
+  height: 1000
 
 addison_public_library:
   title: Addison Public Library exterior
@@ -17,8 +17,8 @@ addison_public_library:
   source_url: https://www.mapillary.com/app/?pKey=323123819168400
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 ahml:
   title: AHML
@@ -28,8 +28,8 @@ ahml:
   source_url: https://commons.wikimedia.org/wiki/File:AHML.jpg
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 aurora_public_library_santori_branch:
   title: Aurora Santori Public Library
@@ -39,8 +39,8 @@ aurora_public_library_santori_branch:
   source_url: https://commons.wikimedia.org/wiki/File:Aurora_Santori_Public_Library.jpg
   license: CC BY-SA 2.0
   license_url: https://creativecommons.org/licenses/by-sa/2.0/
-  width: 912
-  height: 570
+  width: 1600
+  height: 1000
 
 bartlett_public_library_district:
   title: Bartlett Public Library
@@ -50,8 +50,8 @@ bartlett_public_library_district:
   source_url: https://commons.wikimedia.org/wiki/File:Bartlett_Public_library_picture.jpg
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 cantigny:
   title: Fountain garden WIKI
@@ -61,8 +61,8 @@ cantigny:
   source_url: https://commons.wikimedia.org/wiki/File:Fountain_garden_WIKI.jpg
   license: CC0 1.0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
-  width: 1120
-  height: 700
+  width: 1345
+  height: 841
 
 cinergy_center:
   title: Duke Energy Convention Center, Cincinnati, OH
@@ -72,8 +72,8 @@ cinergy_center:
   source_url: https://commons.wikimedia.org/wiki/File:Duke_Energy_Convention_Center,_Cincinnati,_OH_(40255501013).jpg
   license: CC0 1.0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 donald_e_stephens_convention_center:
   title: Donald E. Stephens Convention Center
@@ -83,8 +83,8 @@ donald_e_stephens_convention_center:
   source_url: https://commons.wikimedia.org/wiki/File:Donald_E._Stephens_Convention_Center.jpg
   license: CC BY-SA 2.0
   license_url: https://creativecommons.org/licenses/by-sa/2.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 dupage_county_historical_museum:
   title: Adams Memorial Library
@@ -94,8 +94,8 @@ dupage_county_historical_museum:
   source_url: https://commons.wikimedia.org/wiki/File:AdamsMemorial.JPG
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 elk_grove_village_public_library:
   title: Elk Grove Village Public Library entrance
@@ -105,8 +105,8 @@ elk_grove_village_public_library:
   source_url: https://commons.wikimedia.org/wiki/File:Elk_Grove_Village_Public_Library_entrance_(Illinois,_US).jpg
   license: CC0 1.0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 gail_borden_public_library_elgin:
   title: Gail Borden Public Library, curve, night, Elgin, Illinois, USA
@@ -127,8 +127,8 @@ geneva_public_library:
   source_url: https://commons.wikimedia.org/wiki/File:Geneva_IL_Public_Library.jpg
   license: CC0 1.0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 glen_ellyn_public_library:
   title: Glen Ellyn Public Library in Illinois, U.S. 01
@@ -138,8 +138,8 @@ glen_ellyn_public_library:
   source_url: https://commons.wikimedia.org/wiki/File:Glen_Ellyn_Public_Library_in_Illinois%2C_U.S._01.jpg
   license: CC0 1.0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 helen_plum_library_lombard:
   title: Helen M. Plum Memorial Library
@@ -149,8 +149,8 @@ helen_plum_library_lombard:
   source_url: https://commons.wikimedia.org/wiki/File:Helen_M._Plum_Memorial_Library.jpg
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 illinois_railway_museum:
   title: Illinois Railway Museum August 2003 01
@@ -160,8 +160,8 @@ illinois_railway_museum:
   source_url: https://commons.wikimedia.org/wiki/File:Illinois_Railway_Museum_August_2003_01.jpg
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
-  width: 1200
-  height: 750
+  width: 1451
+  height: 907
 
 mccormick_place:
   title: McCormick Place Entrance Courtyard
@@ -171,8 +171,8 @@ mccormick_place:
   source_url: https://commons.wikimedia.org/wiki/File:McCormick_Place_Entrance_Courtyard_(5461305723).jpg
   license: CC BY-SA 2.0
   license_url: https://creativecommons.org/licenses/by-sa/2.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 morton_arboretum:
   title: Morton Arboretum Visitor Center in March 2022
@@ -182,8 +182,8 @@ morton_arboretum:
   source_url: https://commons.wikimedia.org/wiki/File:Mortonarbvisitorcenter2022.jpg
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 nicholas_conservatory_gardens:
   title: Nicholas Conservatory
@@ -193,8 +193,8 @@ nicholas_conservatory_gardens:
   source_url: https://commons.wikimedia.org/wiki/File:Nicholas_Conservatory.jpg
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 palatine_public_library:
   title: Palatine Public Library exterior in Illinois, US
@@ -204,8 +204,8 @@ palatine_public_library:
   source_url: https://commons.wikimedia.org/wiki/File:Palatine_Public_Library_exterior_in_Illinois,_US.jpg
   license: CC0 1.0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000
 
 renaissance_schaumburg_convention_center:
   title: Schaumburg Renaissance Hotel and Convention Center
@@ -215,8 +215,8 @@ renaissance_schaumburg_convention_center:
   source_url: https://commons.wikimedia.org/wiki/File:Schaumburg_Renaissance_Hotel_and_Convention_Center_(2388813462).jpg
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0/
-  width: 1152
-  height: 720
+  width: 1600
+  height: 1000
 
 schaumburg_public_library_central:
   title: Library
@@ -226,8 +226,8 @@ schaumburg_public_library_central:
   source_url: https://commons.wikimedia.org/wiki/File:Library_-_panoramio_(8).jpg
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0/
-  width: 1056
-  height: 660
+  width: 1600
+  height: 1000
 
 tinley_park_public_library:
   title: Tinley Park Public Library Main Entrance
@@ -237,5 +237,5 @@ tinley_park_public_library:
   source_url: https://commons.wikimedia.org/wiki/File:Tinley_Park_Public_Library_Main_Entrance.jpg
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
-  width: 1200
-  height: 750
+  width: 1600
+  height: 1000

@@ -104,6 +104,14 @@ for elementary school students on Chicago's West Side. The club helped fund the
 program's first season in 2009.
 [Karl Paulsen's account in BrickJournal](https://www.lego.brandls.info/ebooks/brickjournal11online.pdf#page=64).
 
+### 2010 &middot; Futurama in bricks
+
+In 2010, WIRED covered club member Matt De Lanoy's model of New New York from *Futurama*.
+He built it as part of the club layout. His Madison Cube Garden is visible in the
+[March 2011 Geneva gallery](../shows/2011-03-geneva/index.md#show-photos).
+[WIRED's article](https://www.wired.com/story/futurama-in-lego/),
+[Matt De Lanoy's build notes](https://www.flickr.com/photos/pepa_quin/collections/72157624217868063/).
+
 ### 2011 &middot; A decade at Cantigny
 
 Jamie LeBlanc, then the club's president, remembered a single display and about 700

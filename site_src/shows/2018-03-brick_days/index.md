@@ -121,7 +121,7 @@ Council Bluffs, IA
 <figcaption>Dark tower beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-brick_days/photos/nebraska_brick_days_group_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/nebraska_brick_days_group_2018.webp" alt="Nine club members pose in front of their display and Northern Illinois LEGO Train Club banner." width="1080" height="1080" loading="lazy"></a>
+<a href="../../assets/images/shows/2018-03-brick_days/photos/nebraska_brick_days_group_2018.webp"><img src="../../assets/images/shows/2018-03-brick_days/photos/nebraska_brick_days_group_2018.webp" alt="Seven club members pose in front of their display and Northern Illinois LEGO Train Club banner." width="1080" height="1080" loading="lazy"></a>
 <figcaption>Club members at Nebraska Brick Days.</figcaption>
 </figure>
 </div>
