@@ -87,12 +87,12 @@ Derek, DT, Eric, Jason, Joellen, Kerry, Mark, Matt, Neil, Roger (White Castle), 
 <figcaption>Holiday characters. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp" alt="A blue brick-built pond is bordered by woods and a sandy shore." width="810" height="1013" loading="lazy"></a>
-<figcaption>Woodland pool. Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/darwyn_cooke_blonde_portrait_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/darwyn_cooke_blonde_portrait_2025.webp" alt="A large brick-built portrait with yellow hair and black linework rises behind snow-covered trees and a curving railway." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Mark Anderson&#x27;s Comic Line Art Darwyn Cooke&#x27;s Blonde. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform_2025.webp" alt="A green Yoshi figure stands on a red round platform with gold stars." width="1080" height="1350" loading="lazy"></a>
-<figcaption>Yoshi on a star platform. Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform_2025.webp"><img src="../../assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform_2025.webp" alt="A green Yoshi figure stands on a red round platform with gold stars." width="1280" height="1600" loading="lazy"></a>
+<figcaption>Yoshi on a star platform. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

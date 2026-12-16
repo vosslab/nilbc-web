@@ -146,6 +146,10 @@ Andrew, Derek, Eric, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Stash, Steve
 <a href="../../assets/images/shows/2024-03-mount_prospect/photos/three_brick_skyscrapers_2024.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/three_brick_skyscrapers_2024.webp" alt="Three brick-built skyscrapers with orange bands, a dark spire and a red facade stand side by side." width="1600" height="1270" loading="lazy"></a>
 <figcaption>Three towers from the club&#x27;s city skyline. Credit: NILTC Discord post.</figcaption>
 </figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2024-03-mount_prospect/photos/folded_show_tables_in_meeting_room_2024.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/folded_show_tables_in_meeting_room_2024.webp" alt="Folded display tables lie beside the windows of an empty carpeted meeting room." width="1239" height="648" loading="lazy"></a>
+<figcaption>Folded show tables in Meeting Room A. Credit: NILTC Facebook post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

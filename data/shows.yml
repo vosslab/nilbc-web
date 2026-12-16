@@ -818,6 +818,11 @@ events:
   start_date: '2024-04-13'
   end_date: '2024-04-14'
   layout_style: Double-track rectangular loop
+  pictures:
+  - url: https://www.huntleylibrary.org/northern-illinois-train-club-april-2024-gallery/
+    title: Photos from the April 2024 show
+    credit: Huntley Area Public Library
+    gallery: true
 - id: 2024-03-brick_days
   name: Brick Days Omaha
   venue: mid_america_center
@@ -866,6 +871,10 @@ events:
   start_date: '2023-06-17'
   end_date: '2023-06-18'
   pictures:
+  - url: https://www.flickr.com/photos/thropots/53059430387/
+    title: Club train layout at Brickworld Chicago
+    credit: prrbrix on Flickr
+    gallery: true
   - url: https://brickworld.com/awards-winners?eventid=23
     title: Photos of Roger Snow's and Chris Rozek's nominated builds
     credit: Brickworld
@@ -992,8 +1001,8 @@ events:
   - url: https://web.archive.org/web/20231204204224/https://www.pirzyk.org/zenphoto/index.php?album=lego/nebraska-brick-days-2019
     title: Archived photo album on Pirzyk.org
   - url: https://brickmodelrailroader.com/index.php/2019/04/30/nebraska-brick-days-2019-event-report/
-    title: Event report with Jim Pirzyk's cornfield module
-    credit: Brick Model Railroader
+    title: Event report with Jim Pirzyk's cornfield and Brian Williams's railway
+    credit: Glenn Holland, Brick Model Railroader
 - id: 2019-02-bloomingdale
   venue: bloomingdale_public_library
   start_date: '2019-02-23'
@@ -1097,12 +1106,22 @@ events:
     title: Locomotives in the club's Brickworld rail yard
     credit: Cale Leiphart
     gallery: true
+  - url: https://www.flickr.com/photos/steampoweredbricks/34749975533/
+    title: Jamie LeBlanc's brick-built Ratte beside the club railway
+    credit: Cale Leiphart
+    gallery: true
+  - url: https://www.danjezek.com/visits6.html
+    title: A wide view of the club's city and railway at Brickworld 2017
+    credit: DanJezek.com
+    gallery: true
   - url: https://www.flickr.com/photos/51480565@N03/34627241533/
     title: LEGO City Airport at Brickworld 2017
     credit: Chris Rozek
+    gallery: true
   - url: https://www.flickr.com/photos/51480565@N03/35228707872/
     title: Derek Zoolander Center for Kids Who Can't Read Good at Brickworld 2017
     credit: Chris Rozek
+    gallery: true
 - id: 2017-04-lake_zurich
   venue: ela_area_public_library
   start_date: '2017-04-22'
@@ -1162,9 +1181,15 @@ events:
   - url: https://www.terryerickson.com/lego/bw_2016_nitc12.jpg
     title: Kevin Koehler's KLX Towers at the NILTC exhibit
     credit: Terry Erickson
+    gallery: true
   - url: https://forum.brickstuff.com/t/63l4hx/eiffel-tower-10181#m2lvmx
     title: Jim Pirzyk's illuminated Eiffel Tower at World of Lights
     credit: Rob Klingberg
+    gallery: true
+  - url: https://www.flickr.com/photos/91993389@N08/27914654986/
+    title: New Haven passenger train and City of New Orleans on the club layout
+    credit: Matt Csenge
+    gallery: true
 - id: 2016-05-choral_fundraiser
   name: Chicago Choral Artists Fundraiser - River Forest
   archive_name: Chicago Choral Artists Fundraiser
@@ -1180,10 +1205,19 @@ events:
   venue: geneva_history_center
   start_date: '2016-03-05'
   end_date: '2016-03-06'
+  pictures:
+  - url: https://www.flickr.com/photos/128636628@N08/25248305400/
+    title: Train running past storefronts at the Geneva History Center show
+    credit: ALCO Company
 - id: 2016-02-dupage_history_museum
   venue: dupage_county_historical_museum
   start_date: '2016-02-20'
   end_date: '2016-02-21'
+  pictures:
+  - url: https://wheatonparkdistrict.com/wp-content/uploads/DCHM-2016-Final-Annual-Report.pdf#page=9
+    title: LEGO Train Show photo in the museum's 2016 annual report
+    credit: Ron Szymczak / DuPage County Historical Museum
+    gallery: true
 - id: 2016-02-abbey_resort
   venue: abbey_resort
   event_type: Community Event
@@ -1198,12 +1232,19 @@ events:
   venue: cantigny
   start_date: '2015-12-12'
   end_date: '2015-12-13'
+  notes: >-
+    Club member Matt De Lanoy reported 11,509 visitors in his
+    [attendance graphic on Flickr](https://www.flickr.com/photos/pepa_quin/23721543446/).
   pictures:
   - url: https://web.archive.org/web/20240304191034/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2015
     title: Archived photo album on Pirzyk.org
   - url: https://blog.jakeparrillo.com/2015/12/lego-train-show-at-cantigny.html
     title: 2015 Cantigny show photos
     credit: Jake Parrillo
+    gallery: true
+  - url: https://www.flickr.com/photos/xwheelman/23132633474/
+    title: Model city and railway at Cantigny
+    credit: xWheelMan
     gallery: true
 - id: 2015-10-southland_model_train
   venue: southland_model_train_show
@@ -1246,6 +1287,10 @@ events:
   pictures:
   - url: https://web.archive.org/web/20231204193234/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2014
     title: Archived photo album on Pirzyk.org
+  - url: https://www.flickr.com/photos/jimfrazier/15989104696/
+    title: Ghostbusters firehouse at Cantigny
+    credit: Jim Frazier
+    gallery: true
 - id: 2014-10-crystal_lake
   venue: crystal_lake_public_library
   start_date: '2014-10-11'
@@ -1280,6 +1325,10 @@ events:
     title: 2014 Oak Lawn show photos
     credit: Oak Lawn Public Library, via Patch
     gallery: true
+  - url: https://www.flickr.com/photos/pepa_quin/13912314085/
+    title: LEGO ships at the club display
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2014-03-geneva_history_center
   venue: geneva_history_center
   start_date: '2014-03-08'
@@ -1303,6 +1352,10 @@ events:
     title: 2013 Cantigny show photos
     credit: Railroad Kids
     gallery: true
+  - url: https://www.flickr.com/photos/jimfrazier/tags/20131214legoshow/
+    title: 2013 Cantigny show photos
+    credit: Jim Frazier
+    gallery: true
 - id: 2013-10-addison
   venue: addison_public_library
   start_date: '2013-10-26'
@@ -1311,12 +1364,26 @@ events:
   venue: crystal_lake_public_library
   start_date: '2013-09-21'
   end_date: '2013-09-22'
+  pictures:
+  - url: https://www.flickr.com/photos/pepa_quin/10765966173/
+    title: The club exhibit at Crystal Lake Public Library
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2013-08-wizard_world
   name: Wizard World Chicago
   venue: donald_e_stephens_convention_center
   event_type: Convention
   start_date: '2013-08-10'
   end_date: '2013-08-11'
+  pictures:
+  - url: https://www.flickr.com/photos/pepa_quin/9524952022/
+    title: Ruby Rhod in the Fifth Element display
+    credit: Matt De Lanoy
+    gallery: true
+  - url: https://www.flickr.com/photos/pepa_quin/9492831095/
+    title: Brian Williams's Hogan's Heroes diorama
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2013-06-brickworld
   name: Brickworld
   archive_name: Brickworld Chicago
@@ -1327,6 +1394,10 @@ events:
   - url: https://mosaicbricks.blogspot.com/2013/06/brickworld-2013-mosaic-round-up.html
     title: NILTC mosaics in the Brickworld 2013 roundup
     credit: Casey McCoy, MosaicBricks
+  - url: https://www.flickr.com/photos/pepa_quin/9066303253/
+    title: Matt De Lanoy's Brickworld display
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2013-04-lombard
   archive_name: Helen Plum Library
   venue: helen_plum_library_lombard
@@ -1356,12 +1427,24 @@ events:
   start_date: '2012-12-08'
   end_date: '2012-12-09'
   notes: '[Watch the 2012 builder interview](https://www.youtube.com/watch?v=EHqW6MXctMo)'
+  pictures:
+  - url: https://www.flickr.com/photos/pepa_quin/10766246973/
+    title: The club's harbor and railway displays
+    credit: Matt De Lanoy
+    gallery: true
+  - url: https://www.flickr.com/photos/pepa_quin/8267888618/
+    title: Ray in the Fifth Element ballroom
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2012-10-cary
   venue: cary_area_library
   start_date: '2012-10-20'
   end_date: '2012-10-21'
   pictures:
   - url: https://www.flickr.com/photos/pepa_quin/8187475749/
+    title: The club's railway and town display at Cary
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2012-09-arlington_heights
   venue: ahml
   start_date: '2012-09-15'
@@ -1384,6 +1467,15 @@ events:
   venue: oak_lawn_public_library
   start_date: '2012-02-18'
   end_date: '2012-02-19'
+  pictures:
+  - url: https://www.flickr.com/photos/pepa_quin/6911838139/
+    title: Order of the Stick mosaics
+    credit: Matt De Lanoy
+    gallery: true
+  - url: https://www.flickr.com/photos/pepa_quin/6903716879/
+    title: Invader!
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2011-12-cantigny
   archive_name: Cantigny Christmas Show
   holiday_builds: true
@@ -1401,6 +1493,15 @@ events:
   venue: glen_ellyn_public_library
   start_date: '2011-10-15'
   end_date: '2011-10-16'
+  pictures:
+  - url: https://www.flickr.com/photos/pepa_quin/6254068352/
+    title: Occupy Andy's Room
+    credit: Matt De Lanoy
+    gallery: true
+  - url: https://www.flickr.com/photos/pepa_quin/6309484922/
+    title: Team Fortress 2 figures on display
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2011-09-crystal_lake
   venue: crystal_lake_public_library
   start_date: '2011-09-10'
@@ -1486,6 +1587,11 @@ events:
   event_type: Community Event
   start_date: '2010-10-08'
   end_date: '2010-10-10'
+  pictures:
+  - url: https://www.flickr.com/photos/pepa_quin/5070025493/
+    title: Palace Hotel courtyard
+    credit: Matt De Lanoy
+    gallery: true
 - id: 2010-09-arlington_heights
   venue: ahml
   start_date: '2010-09-11'
@@ -2019,7 +2125,8 @@ events:
     credit: Kenn
 - id: 2003-03-all_american_railroad
   name: All American Railroad Show
-  # Building inferred from the series venue and the 2003 report of a high-school gym.
+  # The March 2003 railroad group notice names the North Campus fieldhouse.
+  # https://groups.io/g/illinoiscentralmodel/topics?after=1048047527000000000&page=342
   venue: lyons_township_high_school_fieldhouse
   event_type: Convention
   start_date: '2003-03-15'

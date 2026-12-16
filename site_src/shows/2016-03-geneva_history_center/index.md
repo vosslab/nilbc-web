@@ -16,8 +16,8 @@ Geneva, IL
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp"><img src="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp" alt="Parallel tracks pass brick-built storefronts, a red barn and a white wind turbine." width="980" height="510" fetchpriority="high"></a>
+<figure class="show-photo show-photo--lead show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp"><img src="../../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp" alt="Railway tracks curve around a brick-built town with a red barn and a white wind turbine at one end." width="1600" height="687" fetchpriority="high"></a>
 <figcaption>Railway beside town and farm displays.</figcaption>
 </figure>
 
@@ -89,6 +89,8 @@ Geneva, IL
 <!-- END GENERATED: show-calendar -->
 
 ## Sources
+
+- [ALCO Company's photo of a train running past the storefronts on March 5](https://www.flickr.com/photos/128636628@N08/25248305400/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

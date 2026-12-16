@@ -64,6 +64,8 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Scott R.,
 
 <!-- END GENERATED: show-photo-gallery -->
 
+[More show photos from Huntley Area Public Library](https://www.huntleylibrary.org/northern-illinois-train-club-april-2024-gallery/).
+
 <!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit

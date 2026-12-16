@@ -14,6 +14,26 @@ Oak Lawn
 </div>
 <div class="show-intro__media">
 
+<!-- BEGIN GENERATED: show-photos -->
+
+<figure class="show-photo show-photo--lead show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2012-02-oak_lawn/photos/planet_express_headquarters_2012.webp"><img src="../../assets/images/shows/2012-02-oak_lawn/photos/planet_express_headquarters_2012.webp" alt="Two minifigures stand on a blue balcony around the red, brick-built Planet Express headquarters." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Matt De Lanoy&#x27;s Planet Express at Oak Lawn Public Library.</figcaption>
+</figure>
+
+<!-- END GENERATED: show-photos -->
+
+</div>
+</div>
+
+["Lego train show." by Sean T Evans](https://www.flickr.com/photos/morydd/6905848235/).
+Converted to WebP under [CC BY-NC-ND 2.0](https://creativecommons.org/licenses/by-nc-nd/2.0/).
+
+## More photos from this show
+
+- [Order of the Stick mosaics at Oak Lawn, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/6911838139/)
+- [Invader! at Oak Lawn, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/6903716879/)
+
 <!-- BEGIN GENERATED: show-calendar -->
 
 <div class="show-date-calendars">
@@ -61,6 +81,3 @@ Oak Lawn
 </div>
 
 <!-- END GENERATED: show-calendar -->
-
-</div>
-</div>

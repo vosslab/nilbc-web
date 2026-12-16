@@ -108,8 +108,8 @@ Anna, Derek, Eric, Jason, Joel, Kerry, Lisa, Mark, Matt, Michael, Roger, Stash, 
 <figcaption>Yellow wings on the runway. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid_2024.webp" alt="A blue-and-white brick-built R2-D2 stands on two wide feet." width="1440" height="1440" loading="lazy"></a>
-<figcaption>R2-D2. Credit: NILTC Instagram post.</figcaption>
+<a href="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/blue_and_white_droid_2024.webp" alt="A blue-and-white brick-built R2-D2 stands on two wide feet." width="1600" height="1600" loading="lazy"></a>
+<figcaption>R2-D2. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-09-geneva/photos/stay_puft_with_terror_dogs_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/stay_puft_with_terror_dogs_2024.webp" alt="A smiling white sailor figure holds a bone beside gray brick-built creatures with horns." width="1440" height="1440" loading="lazy"></a>

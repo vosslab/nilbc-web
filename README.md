@@ -64,4 +64,4 @@ Source code is licensed under the [GNU Affero General Public License 3.0](LICENS
 Documentation and other non-code materials are licensed under
 [Creative Commons Attribution 4.0](LICENSE.CC-BY-4.0).
 
-Third-party venue photographs use the license identified in each image caption.
+Third-party photographs use the licenses listed in their public photo credits.

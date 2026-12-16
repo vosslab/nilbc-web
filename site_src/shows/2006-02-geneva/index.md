@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2006-02-geneva/photos/city_intersection_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/city_intersection_2006.webp" alt="Minifigures gather around a marked intersection with emergency vehicles and city buildings." width="890" height="668" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613529">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -80,47 +80,47 @@ breadcrumb_parent: shows/index.md
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/red_brick_dragon_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/red_brick_dragon_2006.webp" alt="A red brick-built dragon head with curved whiskers and pointed teeth." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613786">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-02-geneva/photos/black_dragon_head_with_red_spikes_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/black_dragon_head_with_red_spikes_2006.webp" alt="A black brick-built dragon head with red spikes." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<a href="../../assets/images/shows/2006-02-geneva/photos/star_wars_models_on_blue_cloth_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/star_wars_models_on_blue_cloth_2006.webp" alt="A gray Millennium Falcon, a brown sandcrawler and smaller Star Wars models on a blue cloth." width="1600" height="817" loading="lazy"></a>
+<figcaption>Star Wars models on display. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613553">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2006-02-geneva/photos/minifigures_and_cows_by_red_barn_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/minifigures_and_cows_by_red_barn_2006.webp" alt="Minifigures and cows beside a red barn." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<a href="../../assets/images/shows/2006-02-geneva/photos/horses_and_riders_by_red_barn_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/horses_and_riders_by_red_barn_2006.webp" alt="Riders and horses in a fenced paddock beside a red barn." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613542">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/family_at_green_picnic_table_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/family_at_green_picnic_table_2006.webp" alt="A family of minifigures at a green picnic table." width="974" height="555" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613548">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/brickjournal_logo_trailer_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/brickjournal_logo_trailer_2006.webp" alt="A white trailer with a BrickJournal logo." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613552">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/trains_in_rail_yard_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/trains_in_rail_yard_2006.webp" alt="A close view down a rail yard full of trains." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1615736">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/red_roof_building_by_railway_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/red_roof_building_by_railway_2006.webp" alt="A two-story building with a red roof between the road and railway." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613810">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/white_and_yellow_tents_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/white_and_yellow_tents_2006.webp" alt="White and yellow tents among model trees." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1616061">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/white_building_with_blue_stripes_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/white_building_with_blue_stripes_2006.webp" alt="A white building with blue stripes and a yellow vehicle outside." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1616086">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/red_barn_and_paddock_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/red_barn_and_paddock_2006.webp" alt="A red brick-built barn with a black roof stands beside a white paddock fence." width="890" height="668" loading="lazy"></a>
-<figcaption>A red barn on the display. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>A red barn on the display. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613525">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2006-02-geneva/photos/underwater_rock_garden_2006.webp"><img src="../../assets/images/shows/2006-02-geneva/photos/underwater_rock_garden_2006.webp" alt="A gray fish model swims among bright plants on a brick-built seabed." width="1600" height="899" loading="lazy"></a>
-<figcaption>An underwater scene in bricks. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>An underwater scene in bricks. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613551">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 

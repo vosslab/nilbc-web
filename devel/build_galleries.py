@@ -5,6 +5,8 @@ import pathlib
 
 import yaml
 
+from site_hooks.photo_attribution import attribution_html, has_rich_attribution, validate_photo_attribution
+
 
 def load_galleries(root: pathlib.Path, media: dict) -> dict[str, list[dict]]:
 	"""Resolve each curated theme path to its one authoritative image record."""
@@ -55,6 +57,7 @@ def load_galleries(root: pathlib.Path, media: dict) -> dict[str, list[dict]]:
 				raise ValueError(f"{page_id}: club build image needs positive dimensions")
 			if image["width"] > 1600 or image["height"] > 1600:
 				raise ValueError(f"{page_id}: club build image exceeds the 1600-pixel cap")
+			validate_photo_attribution(image, f"{page_id}: club build image `{image_path}`")
 			resolved_gallery.append(image)
 		resolved[page_id] = resolved_gallery
 	return resolved
@@ -75,35 +78,36 @@ def gallery_markdown(gallery: list[dict], shows_by_id: dict) -> str:
 		if show_title is None:
 			show_title = show.name
 		title = f"{show_title}, {show.start.strftime('%B %Y')}"
-		caption_parts = [f"From [{escape(title)}]({show_path})."]
-		caption = image.get("caption", "")
-		if caption:
-			caption_parts.append(escape(caption))
-		credit = image.get("credit")
-		if credit:
-			caption_parts.append(f"Credit: {escape(credit)}.")
-		attributes = f'width="{image["width"]}" height="{image["height"]}"'
-		if index:
-			attributes += ' loading="lazy"'
-		figure = (
-			"<figure markdown=\"1\">\n\n"
-			f"[![{escape(image['alt'])}](../{escape(image['path'])}){{ {attributes} }}](../{escape(image['path'])})\n\n"
-			f"<figcaption markdown=\"1\"><em>{' '.join(caption_parts)}</em></figcaption>\n\n"
-			"</figure>"
-		)
-		figures.append(figure)
+		caption_parts = [f"From [{escape(title)}]({show_path}).", *_attribution_caption_parts(image)]
+		figures.append(_photo_figure(image, index, caption_parts))
 	return '<div class="show-gallery build-photo-gallery" markdown="1">\n\n' + "\n\n".join(figures) + "\n\n</div>\n"
 
 
 def _club_figure(image: dict, index: int) -> str:
 	"""Render a reviewed club build photo that belongs to the theme without a show link."""
+	return _photo_figure(image, index, _attribution_caption_parts(image))
+
+
+def _attribution_caption_parts(image: dict) -> list[str]:
+	"""Return escaped caption and attribution markup for any reviewed gallery photo."""
+	caption_parts = []
+	if caption := image.get("caption"):
+		caption_parts.append(escape(caption))
+	if has_rich_attribution(image):
+		caption_parts.append(attribution_html(image))
+	elif credit := image.get("credit"):
+		caption_parts.append(f"Credit: {escape(credit)}.")
+	return caption_parts
+
+
+def _photo_figure(image: dict, index: int, caption_parts: list[str]) -> str:
+	"""Render one responsive, full-photo-link gallery figure with its supplied caption."""
 	attributes = f'width="{image["width"]}" height="{image["height"]}"'
 	if index:
 		attributes += ' loading="lazy"'
-	caption = f"{image['caption']} Credit: {image['credit']}."
 	return (
 		'<figure markdown="1">\n\n'
 		f"[![{escape(image['alt'])}](../{escape(image['path'])}){{ {attributes} }}](../{escape(image['path'])})\n\n"
-		f"<figcaption markdown=\"1\"><em>{escape(caption)}</em></figcaption>\n\n"
+		f'<figcaption markdown="1"><em>{" ".join(caption_parts)}</em></figcaption>\n\n'
 		"</figure>"
 	)

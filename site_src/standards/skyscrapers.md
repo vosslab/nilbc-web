@@ -3,7 +3,17 @@
 Build a tower or a street-level scene that fits alongside other members' contributions in a
 shared LEGO city.
 
-![The club's city display with the black Sears Tower rising above other skyscrapers and trees](../assets/images/standards/skyscrapers_display.webp)
+<figure class="editorial-figure" markdown="1">
+
+[![The black Sears Tower model rises above the club's city and railway.](../assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp){ .editorial-photo width="1600" height="1067" }](../assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp)
+
+<figcaption markdown="1">
+
+*Roger Snow's Sears Tower in the club layout at [Brickworld, June 2009](../shows/2009-06-brickworld/index.md).
+Photo by [Brickshelf, Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4194567).*
+
+</figcaption>
+</figure>
 
 ## Height and supports
 

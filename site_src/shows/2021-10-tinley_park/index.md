@@ -28,6 +28,8 @@ Tinley Park
 
 ## External links
 
+- [Tinley Park Public Library's archived LEGO Train Exhibit listing](https://web.archive.org/web/20210920080454id_/https://www.tplibrary.org/events/lego-train-exhibit-5589474/)
+
 <!-- BEGIN GENERATED: venue-photo-credit -->
 
 ### Photo credit

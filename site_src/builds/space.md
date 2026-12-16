@@ -22,9 +22,9 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 <figure markdown="1">
 
-[![Orange-armored Samus Aran and a blue Zero Suit figure stand beneath blue Metroids in a brick-built display.](../assets/images/shows/2008-09-arlington_heights/photos/samus_aran_and_zero_suit_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-09-arlington_heights/photos/samus_aran_and_zero_suit_2008.webp)
+[![A black brick-built rover with six tires and a bright green windshield stands among rows of minifigures.](../assets/images/shows/2010-07-barrington/photos/six_wheeled_space_rover_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-07-barrington/photos/six_wheeled_space_rover_2010.webp)
 
-<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2008](../shows/2008-09-arlington_heights/index.md). Matt DeLanoy&#x27;s Metroid display with Samus in her armor and Zero Suit. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md). Six-wheeled rover on the space display. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4593433">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -32,7 +32,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A green delivery ship flies above the red Planet Express headquarters in a LEGO city.](../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Matt DeLanoy&#x27;s Planet Express headquarters and delivery ship. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Matt DeLanoy&#x27;s Planet Express headquarters and delivery ship. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3578091">Brickshelf (Matt DeLanoy)</a>.</em></figcaption>
 
 </figure>
 
@@ -40,7 +40,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A blue-and-white classic LEGO spaceship rides on a yellow railcar.](../assets/images/shows/2003-08-day_out_with_thomas/photos/classic_space_ship_on_railcar_2003.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2003-08-day_out_with_thomas/photos/classic_space_ship_on_railcar_2003.webp)
 
-<figcaption markdown="1"><em>From [Day Out with Thomas, August 2003](../shows/2003-08-day_out_with_thomas/index.md). Classic Space travels by rail. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Day Out with Thomas, August 2003](../shows/2003-08-day_out_with_thomas/index.md). Classic Space travels by rail. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=490483">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -48,7 +48,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A view into the cockpit of a gray spacecraft.](../assets/images/shows/2005-12-cantigny/photos/gray_spacecraft_cockpit_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-12-cantigny/photos/gray_spacecraft_cockpit_2005.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2005](../shows/2005-12-cantigny/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2005](../shows/2005-12-cantigny/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512254">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -56,7 +56,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A silver and black spacecraft-shaped model at track level.](../assets/images/shows/2006-03-all_american_railroad/photos/silver_black_spacecraft_at_track_level_2006.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2006-03-all_american_railroad/photos/silver_black_spacecraft_at_track_level_2006.webp)
 
-<figcaption markdown="1"><em>From [All American Railroad Show, March 2006](../shows/2006-03-all_american_railroad/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [All American Railroad Show, March 2006](../shows/2006-03-all_american_railroad/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1694058">Brickshelf (Matt DeLanoy)</a>.</em></figcaption>
 
 </figure>
 
@@ -64,7 +64,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![Two minifigures sit in the clear cockpit of a gray model spacecraft.](../assets/images/shows/2007-01-first_lego_league/photos/spaceship_cockpit_2007.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2007-01-first_lego_league/photos/spaceship_cockpit_2007.webp)
 
-<figcaption markdown="1"><em>From [Illinois FIRST LEGO League State Tournament, January 2007](../shows/2007-01-first_lego_league/index.md). A close look at the spacecraft cockpit. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Illinois FIRST LEGO League State Tournament, January 2007](../shows/2007-01-first_lego_league/index.md). A close look at the spacecraft cockpit. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2251590">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -72,7 +72,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A glowing green curved track curls around a round brick-built tower under blacklight.](../assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2012](../shows/2012-06-brickworld/index.md). Roger Snow&#x27;s NeotroN Off World Mining Camp. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2012](../shows/2012-06-brickworld/index.md). Roger Snow&#x27;s NeotroN Off World Mining Camp. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5879228">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -80,7 +80,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A close view of a gray brick-built spacecraft.](../assets/images/shows/2008-10-glen_ellyn/photos/gray_spaceship_closeup_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-10-glen_ellyn/photos/gray_spaceship_closeup_2008.webp)
 
-<figcaption markdown="1"><em>From [Glen Ellyn Public Library, October 2008](../shows/2008-10-glen_ellyn/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Glen Ellyn Public Library, October 2008](../shows/2008-10-glen_ellyn/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3490236">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -88,7 +88,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A red flying saucer with a clear dome and a green pilot hovers beside a monorail station.](../assets/images/shows/2005-12-cantigny/photos/red_flying_saucer_2005.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2005-12-cantigny/photos/red_flying_saucer_2005.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2005](../shows/2005-12-cantigny/index.md). A flying saucer visits the monorail. Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2005](../shows/2005-12-cantigny/index.md). A flying saucer visits the monorail. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512543">Brickshelf</a>.</em></figcaption>
 
 </figure>
 
@@ -110,9 +110,9 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 <figure markdown="1">
 
-[![A red and white starfighter joins other Star Wars models on a table.](../assets/images/shows/2007-01-first_lego_league/photos/star_wars_spacecraft_display_2007.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2007-01-first_lego_league/photos/star_wars_spacecraft_display_2007.webp)
+[![The Millennium Falcon and a brown Jawa Sandcrawler stand on a blue-covered display table.](../assets/images/shows/2007-01-first_lego_league/photos/falcon_and_sandcrawler_on_blue_cloth_2007.webp){ width="1522" height="874" loading="lazy" }](../assets/images/shows/2007-01-first_lego_league/photos/falcon_and_sandcrawler_on_blue_cloth_2007.webp)
 
-<figcaption markdown="1"><em>From [Illinois FIRST LEGO League State Tournament, January 2007](../shows/2007-01-first_lego_league/index.md). Star Wars spacecraft display Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Illinois FIRST LEGO League State Tournament, January 2007](../shows/2007-01-first_lego_league/index.md). The Millennium Falcon and Jawa Sandcrawler at the club table. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2251592">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -168,7 +168,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![Neon green spacecraft beside a model road crossing.](../assets/images/shows/2009-02-lombard/photos/neon_green_spaceship_at_crossing_2009.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2009-02-lombard/photos/neon_green_spaceship_at_crossing_2009.webp)
 
-<figcaption markdown="1"><em>From [Helen Plum Library - Lombard, February 2009](../shows/2009-02-lombard/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Helen Plum Library - Lombard, February 2009](../shows/2009-02-lombard/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3701875">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -176,7 +176,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A white and blue brick-built spacecraft sits beside a railway.](../assets/images/shows/2009-09-southland_model_train/photos/white_blue_spacecraft_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-09-southland_model_train/photos/white_blue_spacecraft_2009.webp)
 
-<figcaption markdown="1"><em>From [Southland Model Train Show, September 2009](../shows/2009-09-southland_model_train/index.md). Spacecraft beside the railway. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Southland Model Train Show, September 2009](../shows/2009-09-southland_model_train/index.md). Spacecraft beside the railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4200306">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -184,7 +184,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![Model spacecraft above blue water beside the tracks.](../assets/images/shows/2010-12-cantigny/photos/spacecraft_over_blue_water_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-12-cantigny/photos/spacecraft_over_blue_water_2010.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4792911">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -192,7 +192,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A brick-built film stage contains astronauts, a blue Earth backdrop, and a camera rig.](../assets/images/shows/2014-06-brickworld/photos/fake_moon_landing_stage_2014.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2014-06-brickworld/photos/fake_moon_landing_stage_2014.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2014](../shows/2014-06-brickworld/index.md). Brian Williams&#x27;s Fake Moon Landing Stage. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2014](../shows/2014-06-brickworld/index.md). Brian Williams&#x27;s Fake Moon Landing Stage. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=6111519">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -208,7 +208,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A tall gray-and-red Robot Arms Apts tower rises above nearby model buildings and a waterfront.](../assets/images/shows/2011-12-cantigny/photos/robot_arms_apartment_tower_2011.webp){ width="1066" height="1600" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/robot_arms_apartment_tower_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Apartment tower. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Apartment tower. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296714">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -216,7 +216,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A red and white starfighter on display above the layout.](../assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp)
 
-<figcaption markdown="1"><em>From [All American Railroad Show, March 2007](../shows/2007-03-all_american_railroad/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [All American Railroad Show, March 2007](../shows/2007-03-all_american_railroad/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2398464">Brickshelf (Matt DeLanoy)</a>.</em></figcaption>
 
 </figure>
 
@@ -224,7 +224,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A brick-built R2-D2 stands beside a town display.](../assets/images/shows/2007-03-geneva/photos/r2_d2_model_2007.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2007-03-geneva/photos/r2_d2_model_2007.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2007](../shows/2007-03-geneva/index.md). R2-D2 model Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2007](../shows/2007-03-geneva/index.md). R2-D2 model Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2372485">Brickshelf</a>.</em></figcaption>
 
 </figure>
 
@@ -232,15 +232,15 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A small brick-built Millennium Falcon escapes a toothy space creature against a black star field.](../assets/images/shows/2007-06-brickworld/photos/millennium_falcon_escapes_space_slug_2007.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2007-06-brickworld/photos/millennium_falcon_escapes_space_slug_2007.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2007](../shows/2007-06-brickworld/index.md). Matt DeLanoy&#x27;s glow-in-the-dark Falcon Escape vignette. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2007](../shows/2007-06-brickworld/index.md). Matt DeLanoy&#x27;s glow-in-the-dark Falcon Escape vignette. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2613886">Brickshelf (Matt De Lanoy)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![A tall brown LEGO Jawa Sandcrawler stands on a tan desert layout with Star Wars minifigures.](../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp)
+[![A brown Sandcrawler and several spacecraft stand in a sandy display beside the railway.](../assets/images/shows/2008-12-cantigny/photos/sandcrawler_and_spacecraft_by_the_railway_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/sandcrawler_and_spacecraft_by_the_railway_2008.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Matt DeLanoy&#x27;s Jawa Sandcrawler. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). The Sandcrawler and spacecraft beside the railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3585935">Kevin K. via Brickshelf</a>.</em></figcaption>
 
 </figure>
 
@@ -248,7 +248,7 @@ See Classic Space builds, futuristic railways, and characters from science ficti
 
 [![A tan spider droid stands on four long legs.](../assets/images/shows/2005-08-wonder_works/photos/spider_droid_2005.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2005-08-wonder_works/photos/spider_droid_2005.webp)
 
-<figcaption markdown="1"><em>From [LEGO Day at Wonder Works, August 2005](../shows/2005-08-wonder_works/index.md). Spider droid Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [LEGO Day at Wonder Works, August 2005](../shows/2005-08-wonder_works/index.md). Spider droid Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1542521">Brickshelf</a>.</em></figcaption>
 
 </figure>
 

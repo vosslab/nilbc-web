@@ -20,6 +20,7 @@ Palatine, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/red_and_silver_locomotive_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/red_and_silver_locomotive_2004.webp" alt="A red-and-silver Santa Fe locomotive on the exhibition tracks." width="640" height="480" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=684931">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -81,39 +82,47 @@ Palatine, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe_2004.webp" alt="Two minifigures sit at a blue cafe table beside a window." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=683564">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/black_steam_train_over_water_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/black_steam_train_over_water_2004.webp" alt="A black steam train crossing a bridge over blue water." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=684884">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/storefront_yellow_taxi_corner_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/storefront_yellow_taxi_corner_2004.webp" alt="A city storefront and a yellow taxi at the corner." width="640" height="346" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=688830">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/open_wall_classroom_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/open_wall_classroom_2004.webp" alt="A brick-built classroom viewed through its open wall." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=683565">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/yellow_green_locomotive_overhead_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/yellow_green_locomotive_overhead_2004.webp" alt="A yellow and green locomotive seen from above." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=684893">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/adjusting_the_raised_road_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/adjusting_the_raised_road_2004.webp" alt="A club member reaches beneath a raised model road above a black steam locomotive." width="640" height="480" loading="lazy"></a>
-<figcaption>Adjusting the road over the railway.</figcaption>
+<figcaption>Adjusting the road over the railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=684886">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/model_streets_and_rail_lines_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/model_streets_and_rail_lines_2004.webp" alt="Model streets and rail lines running through the display." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=684934">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/silver_passenger_cars_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/silver_passenger_cars_2004.webp" alt="Silver passenger cars on the display railway." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=684945">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/blue_boat_at_gray_dock_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/blue_boat_at_gray_dock_2004.webp" alt="A blue and white boat alongside a gray dock." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=683595">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/cathedral_windows_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/cathedral_windows_2004.webp" alt="The white model cathedral has colored windows and smaller buildings around it." width="640" height="480" loading="lazy"></a>
-<figcaption>The cathedral and its neighbors.</figcaption>
+<figcaption>The cathedral and its neighbors. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=688828">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/railside_excavators_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/railside_excavators_2004.webp" alt="Yellow construction vehicles work on a model site beside railway tracks." width="640" height="480" loading="lazy"></a>
-<figcaption>Construction beside the tracks.</figcaption>
+<figcaption>Construction beside the tracks. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=684890">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 
@@ -135,6 +144,6 @@ Palatine, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=74869) &middot; Brickshelf (Kenn).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=74869)
 
 <!-- END GENERATED: show-photo-credit -->

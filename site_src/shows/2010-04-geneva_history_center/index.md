@@ -18,6 +18,7 @@ Geneva, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/the_city_railway_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/the_city_railway_2010.webp" alt="Elevated tracks curve through city blocks on gray pillars at the museum show." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494690">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -82,38 +83,47 @@ Geneva, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/history_center_show_banner_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/history_center_show_banner_2010.webp" alt="A Northern Illinois LEGO Train Club banner over the museum windows lists the April 24 and 25 show dates." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494676">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/club_layout_in_exhibition_room_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/club_layout_in_exhibition_room_2010.webp" alt="A wide view of the club layout and exhibition room." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494680">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/passenger_trains_by_hillside_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/passenger_trains_by_hillside_2010.webp" alt="Passenger trains in front of a hillside and a windmill." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494707">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/windmill_by_exhibition_windows_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/windmill_by_exhibition_windows_2010.webp" alt="A brown brick-built windmill against the room&#x27;s windows." width="1067" height="1600" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494771">Brickshelf (Kevin K.)</a>.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/jedi_temple_by_the_railway_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/jedi_temple_by_the_railway_2010.webp" alt="A brick-built Jedi Temple rises above rows of white-armored minifigures and model railway tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The Jedi Temple beside the club railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494712">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/storefronts_and_rooftop_billboard_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/storefronts_and_rooftop_billboard_2010.webp" alt="The club&#x27;s model city with storefronts and a rooftop billboard." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494778">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/red_and_half_timbered_buildings_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/red_and_half_timbered_buildings_2010.webp" alt="A red building and a half-timbered building beside a busy street." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494786">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/narrow_city_buildings_by_railway_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/narrow_city_buildings_by_railway_2010.webp" alt="A row of narrow brick-built city buildings beside the railway." width="1600" height="1067" loading="lazy"></a>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2010-04-geneva_history_center/photos/blue_building_and_yellow_van_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/blue_building_and_yellow_van_2010.webp" alt="A blue building and a yellow van beside the track." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494791">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/green_and_red_locomotive_in_city_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/green_and_red_locomotive_in_city_2010.webp" alt="A green and red locomotive passing a crowded city block." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494809">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/city_at_rail_curve_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/city_at_rail_curve_2010.webp" alt="A curve in the tracks wraps around colorful model buildings and a busy intersection." width="1600" height="1067" loading="lazy"></a>
-<figcaption>The tracks enter a bend at the city display.</figcaption>
+<figcaption>The tracks enter a bend at the city display. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494781">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-04-geneva_history_center/photos/planted_city_rooftop_2010.webp"><img src="../../assets/images/shows/2010-04-geneva_history_center/photos/planted_city_rooftop_2010.webp" alt="Plants and minifigures line the rooftop of a red brick-built city building." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A planted rooftop.</figcaption>
+<figcaption>A planted rooftop. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4494691">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -127,6 +137,6 @@ Geneva, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=432738) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=432738)
 
 <!-- END GENERATED: show-photo-credit -->

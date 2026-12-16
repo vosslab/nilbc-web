@@ -26,6 +26,9 @@ breadcrumb_parent: shows/index.md
 </div>
 </div>
 
+Club member Matt De Lanoy reported 11,509 visitors at the 14th annual Christmas LEGO Train Show.
+[View his attendance graphic on Flickr](https://www.flickr.com/photos/pepa_quin/23721543446/).
+
 ## Setup video
 
 <figure class="show-photo show-photo--lead">
@@ -42,3 +45,4 @@ breadcrumb_parent: shows/index.md
 - [Daily Herald show report](https://www.dailyherald.com/20151213/news/lego-fans-flock-to-cantignys-annual-show/)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20240304191034/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2015)
 - [2015 Cantigny show photos by Jake Parrillo](https://blog.jakeparrillo.com/2015/12/lego-train-show-at-cantigny.html)
+- [Model city and railway photographed by xWheelMan](https://www.flickr.com/photos/xwheelman/23132633474/)

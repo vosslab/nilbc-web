@@ -18,7 +18,7 @@ Geneva, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/city_and_railway_section_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/city_and_railway_section_2011.webp" alt="A LEGO city and railway section has curved tracks, passenger trains, an elevated line, multistory buildings and street vehicles." width="1600" height="1067" fetchpriority="high"></a>
-<figcaption>City and railway section.</figcaption>
+<figcaption>City and railway section. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010375">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -124,47 +124,47 @@ Geneva, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/timber_framed_woodland_house_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/timber_framed_woodland_house_2011.webp" alt="A LEGO timber-framed house with a gray ground floor, black roof and patterned windows stands among paths and dense greenery." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Timber-framed house.</figcaption>
+<figcaption>Timber-framed house. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010363">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/red_and_green_corner_building_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/red_and_green_corner_building_2011.webp" alt="A red-and-green LEGO corner building has planted roofs, exterior stairs and street vehicles at its base." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Corner-building facade.</figcaption>
+<figcaption>Corner-building facade. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010373">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/arched_balcony_tower_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/arched_balcony_tower_2011.webp" alt="A tall brown LEGO building has rows of white arched balconies above railway tracks and planted greenery." width="1066" height="1600" loading="lazy"></a>
-<figcaption>Arched-balcony tower.</figcaption>
+<figcaption>Arched-balcony tower. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010382">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/railway_viaduct_in_woodland_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/railway_viaduct_in_woodland_2011.webp" alt="A long gray LEGO railway viaduct on masonry-style arches runs beside dense trees and a lower curving track." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Railway viaduct.</figcaption>
+<figcaption>Railway viaduct. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010392">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/red_roofed_station_and_clock_tower_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/red_roofed_station_and_clock_tower_2011.webp" alt="A red-roofed LEGO station with a clock tower faces town streets, a railway crossing, a green-and-white bus and small vehicles." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Town and station section.</figcaption>
+<figcaption>Town and station section. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010396">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/open_front_bedroom_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/open_front_bedroom_2011.webp" alt="An open-front LEGO bedroom has blue star-decorated walls, a brown bed, yellow desk, white dresser, scattered toys and rows of green soldiers." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Matt De Lanoy&#x27;s Andy&#x27;s Room from Toy Story 2.</figcaption>
+<figcaption>Matt De Lanoy&#x27;s Andy&#x27;s Room from Toy Story 2. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010405">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/red_yellow_santa_fe_locomotive_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/red_yellow_santa_fe_locomotive_2011.webp" alt="A red, yellow and silver LEGO Santa Fe diesel locomotive numbered 27 stands on parallel tracks with railway equipment behind." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Santa Fe locomotive.</figcaption>
+<figcaption>Santa Fe locomotive. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010415">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/medieval_village_inside_railway_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/medieval_village_inside_railway_2011.webp" alt="Blue-roofed LEGO timber-framed buildings surround a minifigure gathering among planted paths inside a curving railway." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Medieval village.</figcaption>
+<figcaption>Medieval village. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010418">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/desert_village_with_railway_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/desert_village_with_railway_2011.webp" alt="Tan LEGO desert buildings with a central inset screen, palms, camels and minifigures sit inside curving railway tracks carrying a steam train." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Desert railway display.</figcaption>
+<figcaption>Desert railway display. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010419">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/red_creature_over_town_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/red_creature_over_town_2011.webp" alt="A large red LEGO creature with yellow eyes, open jaws and white teeth looms above gray model equipment and town buildings." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Red creature detail.</figcaption>
+<figcaption>Red creature detail. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010423">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp"><img src="../../assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp" alt="A spotlight shines on a white-robed Indiana Jones and the red-tipped Staff of Ra inside a tan LEGO chamber." width="1600" height="1066" loading="lazy"></a>
-<figcaption>The Map Room from Raiders of the Lost Ark.</figcaption>
+<figcaption>The Map Room from Raiders of the Lost Ark. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010420">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -179,6 +179,6 @@ Geneva, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573)
 
 <!-- END GENERATED: show-photo-credit -->

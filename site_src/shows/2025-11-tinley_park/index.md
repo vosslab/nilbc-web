@@ -86,3 +86,5 @@ Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 <!-- END GENERATED: show-photo-gallery -->
 
 ## External links
+
+- [Tinley Park Public Library's show announcement](https://www.tplibrary.org/news/all-aboard-for-lego-trains/)

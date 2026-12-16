@@ -18,8 +18,8 @@ Schaumburg, IL, 60173
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp" alt="The brick-built Sears Tower and neighboring Chicago buildings glow in a dark exhibition hall." width="900" height="600" fetchpriority="high"></a>
-<figcaption>The club&#x27;s Chicago skyline with its lights on. Credit: NILTC archive.</figcaption>
+<a href="../../assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp" alt="Illuminated LEGO skyscrapers, including the Sears Tower and a striped tower with a sloping crown." width="900" height="600" fetchpriority="high"></a>
+<figcaption>Roger Snow&#x27;s Smurfit-Stone Building (center left) and the Sears Tower after dark. Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -40,13 +40,25 @@ Schaumburg, IL, 60173
 <a href="../../assets/images/shows/2015-06-brickworld/photos/city_of_new_orleans_exhibit_card_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/city_of_new_orleans_exhibit_card_2015.webp" alt="A Brickworld exhibit card in front of the brick-built Illinois Central locomotive names its creator, Jim Pirzyk." width="941" height="406" loading="lazy"></a>
 <figcaption>The City of New Orleans exhibit card and a side view of the locomotive. Credit: Shmuel Erens via Flickr (CC0).</figcaption>
 </figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2015-06-brickworld/photos/hatsune_miku_mosaic_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/hatsune_miku_mosaic_2015.webp" alt="A full view of the blue-haired Hatsune Miku brick mosaic mounted on an easel." width="1067" height="1600" loading="lazy"></a>
+<figcaption>Chris Rozek&#x27;s 60-by-40-inch Hatsune Miku mosaic. Credit: Pascal via Wikimedia Commons (CC0).</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp" alt="A LEGO Springfield street includes Krusty Burger, Kwik-E-Mart, the Android&#x27;s Dungeon, and Moe&#x27;s Tavern." width="1600" height="753" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s Springfield USA, with Krusty Burger and the Kwik-E-Mart. Credit: Pascal via Wikimedia Commons (CC0).</figcaption>
+</figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2015-06-brickworld/photos/hatsune_miku_mosaic_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/hatsune_miku_mosaic_2015.webp" alt="A brick mosaic depicts Hatsune Miku with blue hair, pink ribbons and a blue tie." width="800" height="1200" loading="lazy"></a>
-<figcaption>Chris Rozek&#x27;s Hatsune Miku mosaic. Credit: NILTC archive.</figcaption>
+<a href="../../assets/images/shows/2015-06-brickworld/photos/lard_lad_donuts_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/lard_lad_donuts_2015.webp" alt="A LEGO Lard Lad statue holds a giant donut beside a miniature Springfield railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s Lard Lad Donuts in his Springfield layout. Credit: Pascal via Wikimedia Commons (CC0).</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2015-06-brickworld/photos/bob_omb_battlefield_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/bob_omb_battlefield_2015.webp" alt="A LEGO Super Mario 64 Bob-omb Battlefield rises above railway tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s Super Mario 64 Bob-omb Battlefield. Credit: Pascal via Wikimedia Commons (CC0).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2015-06-brickworld/photos/brick_booty_coin_pusher_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/brick_booty_coin_pusher_2015.webp" alt="A blue and white Brick Booty sign tops a black LEGO coin pusher with a pirate fort visible through the glass." width="666" height="1180" loading="lazy"></a>
-<figcaption>Scott&#x27;s Brick Booty coin pusher. Credit: NILTC archive.</figcaption>
+<figcaption>Scott Rzepka&#x27;s Brick Booty coin pusher. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2015-06-brickworld/photos/illinois_central_roundhouse_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/illinois_central_roundhouse_2015.webp" alt="Brown Illinois Central passenger cars and a black locomotive sit beside a red brick-built roundhouse." width="1024" height="768" loading="lazy"></a>
@@ -90,3 +102,9 @@ Schaumburg, IL, 60173
   ([CC0 public domain dedication](https://creativecommons.org/publicdomain/zero/1.0/)).
 - [Shmuel Erens's photo of the City of New Orleans exhibit card](https://www.flickr.com/photos/wildchicken13/18816244359/).
 - [Jim Pirzyk's City of New Orleans build notes](https://www.eurobricks.com/forum/forums/topic/111207-city-of-new-orleans/).
+- [Pascal's original Hatsune Miku mosaic photo](https://commons.wikimedia.org/wiki/File:Brickworld_2015_%2819123099906%29.jpg).
+- [Pascal's Springfield USA photo](https://commons.wikimedia.org/wiki/File:Brickworld_2015_%2818961473290%29.jpg) and [Matt De Lanoy's model record](https://www.flickr.com/photos/pepa_quin/14496410744/).
+- [The Brothers Brick's 2015 coverage of Chris Rozek's Hatsune Miku mosaic](https://www.brothers-brick.com/2015/06/20/two-dimensional-personality/).
+- [Pascal's Lard Lad Donuts photo](https://commons.wikimedia.org/wiki/File:Brickworld_2015_%2819143458872%29.jpg) and [Matt De Lanoy's model record](https://www.flickr.com/photos/pepa_quin/17836340354/).
+- [Pascal's Bob-omb Battlefield photo](https://commons.wikimedia.org/wiki/File:Brickworld_2015_%2819149150725%29.jpg) and [Matt De Lanoy's model album](https://www.flickr.com/photos/pepa_quin/albums/72157638639794676/).
+- [Scott Rzepka's Brick Booty build notes](https://www.eurobricks.com/forum/forums/topic/122463-moc-brick-booty-lego-coin-pusher/).

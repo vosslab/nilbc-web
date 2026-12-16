@@ -21,7 +21,7 @@ Wonder Works Children's Museum, 6445 W. North Ave., Oak Park, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/harry_potter_train_layout_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/harry_potter_train_layout_2005.webp" alt="A red train passes a blue-roofed village and open-backed Hogwarts buildings at Wonder Works." width="800" height="600" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1542526">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -84,47 +84,47 @@ Wonder Works Children's Museum, 6445 W. North Ave., Oak Park, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/brick_built_town_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/brick_built_town_2005.webp" alt="Colorful brick-built houses, red and blue roofs, and a green town square sit on a wooden display ledge." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332434">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/striped_building_towers_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/striped_building_towers_2005.webp" alt="Tall striped towers and smaller LEGO models sit on a low display table." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332464">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/wonder_works_museum_entrance_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/wonder_works_museum_entrance_2005.webp" alt="The Wonder Works museum entrance and its red sign." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332440">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/wonder_works_balloon_sign_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/wonder_works_balloon_sign_2005.webp" alt="A sign with balloons outside Wonder Works." width="501" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332436">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/black_grand_piano_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/black_grand_piano_2005.webp" alt="A brick-built black grand piano." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332486">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_banquet_table_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_banquet_table_2005.webp" alt="A Hogwarts banquet table filled with minifigures." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332497">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/brown_footbridge_train_layout_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/brown_footbridge_train_layout_2005.webp" alt="A brown footbridge beside the train layout." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332496">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/purple_triple_decker_bus_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/purple_triple_decker_bus_2005.webp" alt="A purple triple-decker bus on a model street." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332492">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/small_brick_built_characters_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/small_brick_built_characters_2005.webp" alt="A tabletop collection of small brick-built characters." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1542523">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_potions_lesson_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_potions_lesson_2005.webp" alt="A teacher minifigure stands by a chalkboard in a room with shelves of colorful bottles." width="890" height="668" loading="lazy"></a>
-<figcaption>A potions lesson at Hogwarts. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>A potions lesson at Hogwarts. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332491">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_railway_overview_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_railway_overview_2005.webp" alt="Railway tracks curve around green grounds below a brick-built Hogwarts." width="890" height="668" loading="lazy"></a>
-<figcaption>The railway around Hogwarts. Credit: Brickshelf (Kenn).</figcaption>
+<a href="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_classrooms_2005.webp"><img src="../../assets/images/shows/2005-08-wonder_works/photos/hogwarts_classrooms_2005.webp" alt="An open-backed Hogwarts castle reveals a crowded hall and several furnished rooms." width="890" height="668" loading="lazy"></a>
+<figcaption>A look inside Hogwarts. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1332495">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 

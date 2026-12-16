@@ -18,9 +18,9 @@ Council Bluffs, IA
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2019-03-brick_days/photos/railway_curve_and_cornfield_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/railway_curve_and_cornfield_2019.webp" alt="Railway tracks curve between a red-roofed building and long rows of yellow crops." width="960" height="772" fetchpriority="high"></a>
-<figcaption>Railway curve and cornfield.</figcaption>
+<figure class="show-photo show-photo--lead show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/jim_pirzyk_cornfield_award_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/jim_pirzyk_cornfield_award_2019.webp" alt="Jim Pirzyk holds an award beside a yellow cornfield and a freight train rounding a curve." width="1600" height="1423" fetchpriority="high"></a>
+<figcaption>Jim Pirzyk with his cornfield and Brick Model Railroader&#x27;s Best Landscaping award. Photo by Brick Model Railroader, <a href="https://brickmodelrailroader.com/index.php/2019/04/30/nebraska-brick-days-2019-event-report/img_3368/">IMG_3368</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/2.5/">CC BY-NC-SA 2.5</a>). Cropped, resized, and converted to WebP.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -87,47 +87,47 @@ Council Bluffs, IA
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/red_dragon_in_a_field_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/red_dragon_in_a_field_2019.webp" alt="A red brick-built dragon stands on a green field beside the railway." width="732" height="960" loading="lazy"></a>
-<figcaption>Red brick-built dragon.</figcaption>
+<figcaption>Red brick-built dragon. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/red_locomotive_by_the_campers_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/red_locomotive_by_the_campers_2019.webp" alt="A red and black locomotive passes a row of camper trailers and trees." width="960" height="656" loading="lazy"></a>
-<figcaption>Locomotive by the campers.</figcaption>
+<figcaption>Locomotive by the campers. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-03-brick_days/photos/yard_tracks_with_rolling_stock_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/yard_tracks_with_rolling_stock_2019.webp" alt="Red, blue, orange, and white rolling stock fill a fan of parallel yard tracks." width="960" height="588" loading="lazy"></a>
-<figcaption>Rolling stock in the yard.</figcaption>
+<a href="../../assets/images/shows/2019-03-brick_days/photos/leveling_display_tables_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/leveling_display_tables_2019.webp" alt="Club members prepare bare plywood display tables beside a green step ladder and boxes in the convention hall." width="1600" height="900" loading="lazy"></a>
+<figcaption>Preparing display tables. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/trackside_town_and_flowers_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/trackside_town_and_flowers_2019.webp" alt="A red roof, yellow flowers, and model vehicles fill a garden corner beside the track." width="960" height="632" loading="lazy"></a>
-<figcaption>Town and flowers beside the tracks.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2019-03-brick_days/photos/church_and_city_block_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/church_and_city_block_2019.webp" alt="A white church and red civic building stand behind a row of dark rooftops." width="960" height="732" loading="lazy"></a>
-<figcaption>Church and city block.</figcaption>
+<figcaption>Town and flowers beside the tracks. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/dark_skyscraper_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/dark_skyscraper_2019.webp" alt="A tall black brick-built skyscraper rises toward an exhibition hall ceiling." width="900" height="1600" loading="lazy"></a>
-<figcaption>Dark brick-built skyscraper.</figcaption>
+<figcaption>Dark brick-built skyscraper. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/railway_layout_during_setup_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/railway_layout_during_setup_2019.webp" alt="A brick-built railway, cornfield, and rows of trains during layout setup." width="1600" height="1200" loading="lazy"></a>
-<figcaption>A brick-built railway, cornfield, and rows of trains during layout setup.</figcaption>
+<figcaption>A brick-built railway, cornfield, and rows of trains during layout setup. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/layout_bridge_church_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/layout_bridge_church_2019.webp" alt="A red truss bridge, white church, and brick-built city buildings beside railway tracks." width="1600" height="540" loading="lazy"></a>
+<figcaption>Bridge, church, and city layout. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2019-03-brick_days/photos/brian_williams_indiana_jones_display_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/brian_williams_indiana_jones_display_2019.webp" alt="Brian Williams sits beside his model railway and a tall LEGO Indiana Jones sign." width="1600" height="1282" loading="lazy"></a>
+<figcaption>Brian Williams beside his Indiana Jones display and Pancho Villa Raid train. Photo by Brick Model Railroader, <a href="https://brickmodelrailroader.com/index.php/2019/04/30/nebraska-brick-days-2019-event-report/img_3364/">IMG_3364</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/2.5/">CC BY-NC-SA 2.5</a>). Cropped, resized, and converted to WebP.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-03-brick_days/photos/layout_bridge_church_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/layout_bridge_church_2019.webp" alt="A red truss bridge, white church, and brick-built city buildings beside railway tracks." width="1117" height="621" loading="lazy"></a>
-<figcaption>Bridge, church, and city layout.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2019-03-brick_days/photos/city_skyline_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/city_skyline_2019.webp" alt="Tall brick-built skyscrapers rise above blue bricks representing water." width="566" height="760" loading="lazy"></a>
-<figcaption>Waterfront towers on the club layout.</figcaption>
+<a href="../../assets/images/shows/2019-03-brick_days/photos/nebraska_brick_days_award_group_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/nebraska_brick_days_award_group_2019.webp" alt="Six club members pose beside a brick-built award." width="1024" height="683" loading="lazy"></a>
+<figcaption>Club members with a brick-built award. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/white_dragon_runner_up_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/white_dragon_runner_up_2019.webp" alt="A white brick-built dragon stands among red flowers beside its Nebraska Brick Days 2019 runner-up award." width="1600" height="846" loading="lazy"></a>
-<figcaption>Sarah Kesteloot&#x27;s dragons earned a runner-up award.</figcaption>
+<figcaption>Sarah Kesteloot&#x27;s dragons earned a runner-up award. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp" alt="Railway tracks curve past a dense yellow brick-built cornfield, farm buildings, and a Best Landscaping award." width="1600" height="779" loading="lazy"></a>
-<figcaption>Jim Pirzyk&#x27;s cornfield, which won Brick Model Railroader&#x27;s Best Landscaping award.</figcaption>
+<figcaption>Jim Pirzyk&#x27;s cornfield, which won Brick Model Railroader&#x27;s Best Landscaping award. Credit: NILTC Facebook post.</figcaption>
 </figure>
 </div>
 
@@ -141,8 +141,6 @@ Council Bluffs, IA
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->

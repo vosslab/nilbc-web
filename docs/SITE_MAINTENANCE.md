@@ -394,9 +394,9 @@ from that page.
 
 Use a clear exterior of the building hosting the show. Check branch names, addresses, and
 relocation dates before reusing a photo across years. Source photos can have any aspect ratio.
-Crop the saved WebP to 16:10 while keeping the building visible. Store it as
-`site_src/assets/images/venues/<venue-id>_<year>.webp` and add the matching venue ID and
-capture year to [venue_photos.yml](../data/venue_photos.yml).
+Crop the WebP to 16:10 and keep the building visible. Save it in `site_src/assets/images/venues/`
+with a descriptive name ending in the capture year. Record its path relative to `site_src/` and
+the year under its venue ID in [venue_photos.yml](../data/venue_photos.yml).
 
 Search [Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:MediaSearch) first, then
 try [Openverse](https://openverse.org/) and [Flickr](https://www.flickr.com/creativecommons/).
@@ -406,6 +406,7 @@ photos and leads from earlier searches.
 
 ```yaml
 example_public_library:
+  path: assets/images/venues/example_public_library_2026.webp
   title: Example Public Library exterior
   alt: The brick-and-glass front entrance of Example Public Library in Exampleville, Illinois.
   year: 2026
@@ -417,10 +418,9 @@ example_public_library:
   height: 1000
 ```
 
-Use descriptive `alt` text and record the pixel dimensions of the saved WebP. The generated
-caption identifies the building and year. Put the photographer credit, original photo source,
-exact license, and crop or conversion details in the generated attribution under `## External
-links`. Keep source and license URLs with every photo, including contributor-submitted photos.
+Use descriptive `alt` text and record the saved WebP dimensions. The generated caption names the
+building and year. Keep the photographer credit, original photo link, license link, and crop or
+conversion details in the generated attribution under `## External links`.
 
 ```markdown
 <!-- BEGIN GENERATED: venue-photo -->

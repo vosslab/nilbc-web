@@ -99,6 +99,11 @@ This hypothetical record describes one canonical image exported from a larger so
   Link Brickshelf and Flickr credits for group portraits to the original photo when available.
   Preserve required photographer and license credits. Record archive uploaders in the photo
   catalog's source comments. Keep original post links and private identifiers in local media records.
+- For a show photograph with a public attribution, record its `credit` and `source_url` in
+  `show_media.yml`. If the photographer supplies a title, record it as `source_title`.
+  Add both `license` and `license_url` when a license applies, and use
+  `changes` to describe edits such as cropping or conversion. The linked credit follows the
+  photograph into What We Build and the photo viewer.
 - Keep the existing once-on-page-load photo-variety preference, not timed autoplay. This policy
   does not change gallery selection, the weekly homepage spotlight, or the presentation framework.
 - Preserve the prohibition on AI-authored event prose, show recaps, and awards narratives in

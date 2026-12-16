@@ -18,7 +18,7 @@ Geneva, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/street_and_rail_lines_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/street_and_rail_lines_2008.webp" alt="Railway lines and a miniature street run between city buildings on the exhibition table." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3138677">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -81,47 +81,47 @@ Geneva, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_and_plaza_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/clock_tower_and_plaza_2008.webp" alt="A pale clock tower overlooks a small plaza with a blue fountain." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3136650">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/desert_market_2008.webp" alt="A tan building with open arches is crowded with minifigures in a desert market scene." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/mos_pepa_cantina_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/mos_pepa_cantina_2008.webp" alt="Stormtrooper minifigures gather near white machinery under the tan arches of a cantina." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The cantina in Matt De Lanoy&#x27;s Mos Pepa layout. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3140671">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brown_ship_by_railway_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brown_ship_by_railway_2008.webp" alt="A large brown brick-built ship next to the railway." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3136654">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/red_diesel_locomotive_display_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/red_diesel_locomotive_display_2008.webp" alt="A red diesel locomotive beside a black display base." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3137165">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/brown_roof_building_on_green_base_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/brown_roof_building_on_green_base_2008.webp" alt="A wide brown-roofed brick building on a green base." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_and_white_r2_d2_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_and_white_r2_d2_2008.webp" alt="A blue-and-white brick-built R2-D2 stands in front of leafy plants." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A brick-built R2-D2. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3141002">Kevin K. via Brickshelf</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/wooded_layout_with_town_buildings_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/wooded_layout_with_town_buildings_2008.webp" alt="Brick buildings and minifigures rise behind a densely wooded section of the layout." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3139272">Brickshelf (Kevin K.)</a>.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/setting_tank_cars_on_the_track_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/setting_tank_cars_on_the_track_2008.webp" alt="Two hands set silver tank cars on the track beside a brick-built station." width="670" height="372" loading="lazy"></a>
+<figcaption>Positioning tank cars beside the station during the show. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3380726">Matt De Lanoy via Brickshelf</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/storefront_with_yellow_red_awning_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/storefront_with_yellow_red_awning_2008.webp" alt="An open storefront with a yellow and red awning." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/railway_curve_through_town_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/railway_curve_through_town_2008.webp" alt="A wide view of trains curving through the town layout." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-04-geneva_history_center/photos/railway_bridges_over_blue_water_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/railway_bridges_over_blue_water_2008.webp" alt="Two railway bridges cross blue water below gray cliffs and a small yellow boat." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Curved and straight railway spans over the same waterway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3141029">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/red_column_railway_tunnel_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/red_column_railway_tunnel_2008.webp" alt="Curved railway tracks wind around rows of red columns inside a brick-built tunnel." width="1600" height="1200" loading="lazy"></a>
-<figcaption>A track-level view through the red columns. Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>A track-level view through the red columns. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3137863">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp" alt="Minifigures watch a brick-built band on a blue stage." width="1600" height="1200" loading="lazy"></a>
-<figcaption>A performance at the blue bandshell. Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>A performance at the blue bandshell. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3142175">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-04-geneva_history_center/photos/wooden_stairs_and_fishing_dock_2008.webp"><img src="../../assets/images/shows/2008-04-geneva_history_center/photos/wooden_stairs_and_fishing_dock_2008.webp" alt="Minifigures fish from a dock below a wooden stairway on a gray model cliff." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Fishing at the foot of the cliff. Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Fishing at the foot of the cliff. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3141807">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 

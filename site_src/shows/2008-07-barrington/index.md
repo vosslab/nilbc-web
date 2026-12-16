@@ -18,6 +18,7 @@ Barrington
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2008-07-barrington/photos/village_and_railway_loop_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/village_and_railway_loop_2008.webp" alt="A railway loops around a blue-roofed house, a garden, and village buildings." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3428225">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -80,39 +81,47 @@ Barrington
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/sports_field_by_the_railway_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/sports_field_by_the_railway_2008.webp" alt="Minifigures play on a green sports field beside a track and packed stands." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429613">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/skyscrapers_by_elevated_railway_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/skyscrapers_by_elevated_railway_2008.webp" alt="A row of brick-built skyscrapers alongside an elevated railway." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3428074">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/round_tower_above_street_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/round_tower_above_street_2008.webp" alt="A tall round tower above a model street." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3428221">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-07-barrington/photos/red_white_building_by_railway_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/red_white_building_by_railway_2008.webp" alt="A red and white building beside the railway." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-07-barrington/photos/sandcrawler_rear_machinery_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/sandcrawler_rear_machinery_2008.webp" alt="Corrugated hoses and gray machinery fill the rear of a brown Sandcrawler beside a small droid." width="1273" height="1600" loading="lazy"></a>
+<figcaption>The Sandcrawler&#x27;s rear machinery. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429497">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/brick_windmill_with_brown_sails_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/brick_windmill_with_brown_sails_2008.webp" alt="A brick-built windmill with brown sails." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429484">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/red_dragon_by_blue_shoreline_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/red_dragon_by_blue_shoreline_2008.webp" alt="A red brick-built dragon on a stretch of blue shoreline." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429500">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/city_towers_with_trains_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/city_towers_with_trains_2008.webp" alt="Trains running between dense rows of city towers." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429531">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/shops_traffic_at_intersection_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/shops_traffic_at_intersection_2008.webp" alt="A close view of shops and traffic at a model intersection." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429596">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp" alt="A yellow-striped passenger plane with gray wings sits inside a curved model railway track." width="1600" height="1200" loading="lazy"></a>
-<figcaption>A twin-prop passenger plane inside the track curve.</figcaption>
+<figcaption>A twin-prop passenger plane inside the track curve. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429438">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/two_level_rail_yard_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/two_level_rail_yard_2008.webp" alt="Model trains occupy tracks at ground level and along an elevated route." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Trains at two levels.</figcaption>
+<figcaption>Trains at two levels. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429539">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-07-barrington/photos/striped_storefront_2008.webp"><img src="../../assets/images/shows/2008-07-barrington/photos/striped_storefront_2008.webp" alt="A blue model storefront has a striped awning and minifigures outside." width="1600" height="1200" loading="lazy"></a>
-<figcaption>A blue shop with a striped awning.</figcaption>
+<figcaption>A blue shop with a striped awning. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3428217">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -137,6 +146,6 @@ and the current [display standards](../../standards/index.md).
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=343109) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=343109)
 
 <!-- END GENERATED: show-photo-credit -->

@@ -18,7 +18,6 @@ Mid-America Center, Council Bluffs, IA
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp" alt="A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge." width="1600" height="819" fetchpriority="high"></a>
-<figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -50,15 +49,13 @@ Mark, Neil, Roger, Scott.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-04-brick_days/photos/snowy_trestle_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/snowy_trestle_2025.webp" alt="A curved brown LEGO trestle crosses a snowy slope among snow-covered evergreen trees." width="1600" height="914" loading="lazy"></a>
-<figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-04-brick_days/photos/green_godzilla_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/green_godzilla_2025.webp" alt="A green brick-built Godzilla has white teeth and a multicolored decoration on its chest." width="803" height="1600" loading="lazy"></a>
-<figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-04-brick_days/photos/nebraska_brick_days_club_group_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/nebraska_brick_days_club_group_2025.webp" alt="Club members pose with an award in front of the Nebraska Brick Days backdrop." width="1284" height="918" loading="lazy"></a>
-<figcaption>The club with its Brick Days award. Credit: NILTC Discord post.</figcaption>
+<figcaption>The club with its Brick Days award.</figcaption>
 </figure>
 </div>
 
@@ -70,6 +67,8 @@ Mark, Neil, Roger, Scott.
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
+### Photo credit
 
+NILTC Discord post.
 
 <!-- END GENERATED: show-photo-credit -->

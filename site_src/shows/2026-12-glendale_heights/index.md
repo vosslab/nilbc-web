@@ -92,16 +92,16 @@ Sat: Morning and afternoon · Sun: Afternoon
 <figcaption>Unpacking models on Dec 11. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/blue_roof_platform_during_setup_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/blue_roof_platform_during_setup_2026.webp" alt="Parallel tracks run past a blue-roofed platform, with a member visible behind the buildings." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The model platform and tracks during Friday evening setup. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
 <a href="../../assets/images/shows/2026-12-glendale_heights/photos/yellow_station_on_the_completed_layout_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/yellow_station_on_the_completed_layout_2026.webp" alt="A yellow station with a black roof stands beside the tracks in the finished city layout." width="1600" height="1200" loading="lazy"></a>
 <figcaption>The station and finished railway on Dec 12. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-12-glendale_heights/photos/purple_roof_tower_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/purple_roof_tower_2026.webp" alt="A tan brick building with a purple-roofed tower and colorful figures." width="1200" height="1600" loading="lazy"></a>
 <figcaption>A colorful tower and tiled roof. Credit: NILTC archive.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2026-12-glendale_heights/photos/sports_car_collection_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/sports_car_collection_2026.webp" alt="Rows of colorful brick-built sports cars parked together." width="1600" height="1200" loading="lazy"></a>
-<figcaption>A collection of colorful sports cars. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-12-glendale_heights/photos/castle_battle_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/castle_battle_2026.webp" alt="A castle battle scene with a large spider and many minifigures." width="1200" height="1600" loading="lazy"></a>
@@ -120,8 +120,8 @@ Sat: Morning and afternoon · Sun: Afternoon
 <figcaption>Inside the motorcycle shop. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-12-glendale_heights/photos/pink_brick_animal_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/pink_brick_animal_2026.webp" alt="A pink brick-built animal with large eyes stands beside a basket." width="1600" height="1200" loading="lazy"></a>
-<figcaption>A colorful brick-built animal. Credit: NILTC archive.</figcaption>
+<a href="../../assets/images/shows/2026-12-glendale_heights/photos/gryffindor_tower_with_holiday_wreath_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/gryffindor_tower_with_holiday_wreath_2026.webp" alt="A wreath and a brick-built lion in a Santa hat decorate a red-and-yellow Gryffindor tower." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Holiday decorations on the Gryffindor tower. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-12-glendale_heights/photos/dinosaur_meeting_2026.webp"><img src="../../assets/images/shows/2026-12-glendale_heights/photos/dinosaur_meeting_2026.webp" alt="Brick-built dinosaurs gather in a city street beneath illustrated signs." width="1600" height="1200" loading="lazy"></a>
@@ -130,6 +130,8 @@ Sat: Morning and afternoon · Sun: Afternoon
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+[See the photos from setup to the finished railway](../../about/show-setup.md#from-tables-to-trains-at-glenside).
 
 ## External links
 

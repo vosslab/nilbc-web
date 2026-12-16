@@ -30,9 +30,9 @@ Grace Lutheran School gymnasium
 
 <!-- BEGIN GENERATED: show-photos -->
 
-<figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp"><img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp" alt="Tall green towers, a white train and brick-built city streets fill display tables under a gym&#x27;s basketball hoops." width="1138" height="720" fetchpriority="high"></a>
-<figcaption>City layout ready before the show opened.</figcaption>
+<figure class="show-photo show-photo--lead show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp"><img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp" alt="Beneath the club banner and basketball hoops, model railway tracks circle a city with tall green towers." width="1600" height="762" fetchpriority="high"></a>
+<figcaption>The club&#x27;s city and railway display in the gym.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -49,6 +49,7 @@ Grace Lutheran School gymnasium
 ## External links
 
 - [Chicago Choral Artists' original 2016 show flyer](https://web.archive.org/web/20160324100628/http://chicagochoralartists.org/wp-content/uploads/2016/03/CCA_lego2016-1.png)
+- [The original River Forest show announcement in the Chicago Tribune](https://web.archive.org/web/20160503110157/http://www.chicagotribune.com/suburbs/elmhurst/community/chi-ugc-article-northern-illinois-lego-train-club-display-com-2016-05-02-story.html)
 - [Train run on YouTube](https://www.youtube.com/watch?v=fecOJ1u_Nfo)
 - [The train run from another angle](https://www.youtube.com/watch?v=ifHQSbRlGxY)
 

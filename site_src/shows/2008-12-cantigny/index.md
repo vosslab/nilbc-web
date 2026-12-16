@@ -20,7 +20,7 @@ Cantigny
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/christmas_show_room_2008.webp" alt="A room-wide view of the Cantigny Christmas show layout with city blocks and multiple rail lines." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3589153">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -82,48 +82,48 @@ Cantigny
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp" alt="Minifigures on a service gantry work beside the Millennium Falcon above a white hangar floor." width="864" height="648" loading="lazy"></a>
-<figcaption>The maintenance crew in Matt De Lanoy&#x27;s Echo Base hangar. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/matt_delanoy_echo_base_hangar_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/matt_delanoy_echo_base_hangar_2008.webp" alt="Rebel pilots and a maintenance gantry stand in front of the Millennium Falcon on a white hangar floor." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s Echo Base hangar. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3587268">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/harbor_kraken_2008.webp" alt="Dark tentacles rise beside a ship in a brick-built harbor." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3585994">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/club_banner_above_the_display_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/club_banner_above_the_display_2008.webp" alt="The Northern Illinois LEGO Train Club banner hangs above model buildings, a railway, and a blue airliner." width="1600" height="1200" loading="lazy"></a>
-<figcaption>The club banner above the model railway. Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/hogsmeade_station_platform_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/hogsmeade_station_platform_2008.webp" alt="Minifigures wait on a platform below a footbridge and a sign that reads Hogsmeade." width="1600" height="1141" loading="lazy"></a>
+<figcaption>Waiting at Hogsmeade station. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3588243">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp" alt="A green delivery ship flies above the red Planet Express headquarters in a LEGO city." width="864" height="648" loading="lazy"></a>
-<figcaption>Matt DeLanoy&#x27;s Planet Express headquarters and delivery ship. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Matt DeLanoy&#x27;s Planet Express headquarters and delivery ship. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3578091">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/industrial_railway_crossing_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/industrial_railway_crossing_2008.webp" alt="Crossing train tracks around a brick-built industrial scene." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/jurassic_park_gate_and_tour_vehicle_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/jurassic_park_gate_and_tour_vehicle_2008.webp" alt="A red and yellow tour vehicle approaches the brick-built Jurassic Park gate." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A tour vehicle at the Jurassic Park entrance. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3586176">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/flight_deck_above_the_city_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/flight_deck_above_the_city_2008.webp" alt="An exhibitor stands behind a raised aircraft platform above brick-built city rooftops." width="864" height="648" loading="lazy"></a>
-<figcaption>A raised flight deck over the city. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/rotorcraft_above_city_rooftops_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/rotorcraft_above_city_rooftops_2008.webp" alt="A model aircraft on clear supports spins its rotors above brick-built city rooftops." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Spinning rotors above the city. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3586211">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp" alt="A tall brown LEGO Jawa Sandcrawler stands on a tan desert layout with Star Wars minifigures." width="864" height="648" loading="lazy"></a>
-<figcaption>Matt DeLanoy&#x27;s Jawa Sandcrawler. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/sandcrawler_and_spacecraft_by_the_railway_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/sandcrawler_and_spacecraft_by_the_railway_2008.webp" alt="A brown Sandcrawler and several spacecraft stand in a sandy display beside the railway." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The Sandcrawler and spacecraft beside the railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3585935">Kevin K. via Brickshelf</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/venice_public_library_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/venice_public_library_2008.webp" alt="A model library with white columns and an illuminated window." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/venice_public_library_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/venice_public_library_2008.webp" alt="White columns and a Venice Public Library sign frame shelves of books and a glowing stained-glass window." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The Venice library from Indiana Jones and the Last Crusade. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3586206">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/twin_skyscrapers_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/twin_skyscrapers_2008.webp" alt="Two tall brick-built skyscrapers beneath the exhibition room windows." width="864" height="1152" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/skyscrapers_and_elevated_railway_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/skyscrapers_and_elevated_railway_2008.webp" alt="Brick-built skyscrapers tower over a blue gantry and trains on an elevated railway." width="1600" height="1200" loading="lazy"></a>
+<figcaption>The city skyline above the elevated railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3589149">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station_2008.webp" alt="A red and yellow model building stands on gray supports beside elevated track." width="1600" height="1200" loading="lazy"></a>
-<figcaption>A colorful building by the elevated track. Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2008-12-cantigny/photos/illuminated_hogwarts_library_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/illuminated_hogwarts_library_2008.webp" alt="A stained-glass window lights LEGO minifigures, stacks of books, and two tiers of library shelves." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A lighted library in the Harry Potter display. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3587501">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street_2008.webp" alt="A white Ghostbusters car loaded with gear stands on a glossy black model road." width="1600" height="1200" loading="lazy"></a>
-<figcaption>The Ghostbusters car. Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>The Ghostbusters car. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3587523">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 

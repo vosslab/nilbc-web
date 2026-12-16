@@ -17,7 +17,7 @@ breadcrumb_parent: shows/index.md
 <!-- BEGIN GENERATED: venue-photo -->
 
 <figure class="show-photo show-photo--lead show-photo--venue">
-<a href="../../assets/images/venues/ahml_2020.webp"><img src="../../assets/images/venues/ahml_2020.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1600" height="1000" fetchpriority="high"></a>
+<a href="../../assets/images/venues/arlington_heights_memorial_library_2020.webp"><img src="../../assets/images/venues/arlington_heights_memorial_library_2020.webp" alt="Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens." width="1600" height="1000" fetchpriority="high"></a>
 <figcaption><strong>Venue photo.</strong> Arlington Heights Memorial Library, 2020.</figcaption>
 </figure>
 
@@ -25,6 +25,9 @@ breadcrumb_parent: shows/index.md
 
 </div>
 </div>
+
+Arlington Heights Memorial Library counted 6,325 visitors over the two days.
+[February 2017 library report](https://www.ahml.info/sites/default/files/2018-08/February%202017%20Board%20Packet.pdf#page=138).
 
 ## External links
 

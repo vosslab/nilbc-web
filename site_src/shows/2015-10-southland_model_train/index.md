@@ -68,3 +68,7 @@ The Southland Model Train Show took place at Harold L. Richards High School,
 
 </div>
 </div>
+
+## External links
+
+- [The 2015 show announcement listing NILTC among the exhibitors](https://patch.com/illinois/oaklawn/southland-model-railroad-show-richards-weekend)

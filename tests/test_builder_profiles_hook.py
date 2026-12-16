@@ -65,7 +65,7 @@ def test_builder_profiles_render_credited_local_photos(tmp_path: Path, monkeypat
 	markdown = builder_profiles.profiles_markdown()
 
 	assert markdown.index("#brick-maker") < markdown.index("#first-builder")
-	assert f'src="../../{photo_path}"' in markdown
+	assert f'<a href="../../{photo_path}" data-photo-viewer-link><img src="../../{photo_path}"' in markdown
 	assert 'alt="A castle &amp; trees"' in markdown
 	assert "The builder&#x27;s castle." in markdown
 	assert 'href="https://example.org/album?photo=2&amp;page=1">Photographer &amp; Club</a>' in markdown

@@ -9,7 +9,7 @@ trains:
   - assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp
   - assets/images/shows/2015-06-brickworld/photos/illinois_central_4026_2015.webp
   - assets/images/shows/2012-06-brickworld/photos/wild_wild_west_steam_locomotive_2012.webp
-  - assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp
+  - assets/images/shows/2009-10-glen_ellyn/photos/pancho_villa_raid_locomotive_2009.webp
   - assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp
   - assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp
   - assets/images/shows/2025-09-barrington/photos/barrington_yard_2025.webp
@@ -29,11 +29,11 @@ trains:
   - assets/images/shows/2005-03-all_american_railroad/photos/shay_at_the_yard_2005.webp
   - assets/images/shows/2005-07-national_train_show/photos/union_pacific_4373_on_trestle_2005.webp
   - assets/images/shows/2008-06-brickworld/photos/dunn_and_duffy_circus_train_2008.webp
-  - assets/images/shows/2006-03-all_american_railroad/photos/passenger_trains_on_parallel_tracks_2006.webp
+  - assets/images/shows/2006-03-high_wheeler/photos/open_roof_santa_fe_train_2006.webp
   - assets/images/shows/2007-03-geneva/photos/northern_illinois_train_at_station_2007.webp
   - assets/images/shows/2007-06-brickworld/photos/red_passenger_car_steam_locomotive_2007.webp
   - assets/images/shows/2007-09-southland_model_train/photos/red_locomotive_blue_roof_village_2007.webp
-  - assets/images/shows/2011-03-geneva/photos/coal_wagons_and_green_locomotive_2011.webp
+  - assets/images/shows/2016-06-brickworld/photos/metra_locomotive_2016.webp
   - assets/images/shows/2010-07-barrington/photos/red_passenger_train_2010.webp
   - assets/images/shows/2025-12-arlington_heights/photos/arlington_cnrail_8744_2025.webp
   - assets/images/shows/2022-04-brick_days/photos/red_steam_locomotive_2022.webp
@@ -48,6 +48,7 @@ stations-and-rail-yards:
   - assets/images/shows/2018-11-elgin/photos/tiered_roof_station_2018.webp
   - assets/images/shows/2018-12-cantigny/photos/angled_station_and_crossing_2018.webp
   - assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp
+  - assets/images/shows/2026-12-glendale_heights/photos/blue_roof_platform_during_setup_2026.webp
   - assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_platform_detail_2024.webp
   - assets/images/shows/2023-04-east_dundee/photos/conjunction_junction_2023.webp
   - assets/images/shows/2022-03-streamwood/photos/terracotta_station_2022.webp
@@ -59,23 +60,22 @@ stations-and-rail-yards:
   - assets/images/shows/2002-06-tca_convention/photos/station_and_town_section_2002.webp
   - assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp
   - assets/images/shows/2005-02-geneva/photos/train_inside_subway_2005.webp
-  - assets/images/shows/2003-03-high_wheeler/photos/brick_engine_shed_2003.webp
+  - assets/images/shows/2026-12-glendale_heights/photos/yellow_station_on_the_completed_layout_2026.webp
   - assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane_2006.webp
-  - assets/images/shows/2007-03-geneva/photos/blue_roof_village_water_tower_2007.webp
   - assets/images/shows/2008-07-barrington/photos/two_level_rail_yard_2008.webp
   - assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station_2008.webp
   - assets/images/shows/2009-02-lombard/photos/dark_roofed_railway_station_2009.webp
   - assets/images/shows/2010-03-geneva/photos/yellow_station_building_2010.webp
   - assets/images/shows/2011-12-cantigny/photos/railway_station_platform_2011.webp
   - assets/images/shows/2018-04-oak_lawn/photos/freight_yard_and_factory_2018.webp
-  - assets/images/shows/2018-10-tinley_park/photos/long_freight_yard_2018.webp
+  - assets/images/shows/2017-06-brickworld/photos/locomotives_in_rail_yard_2017.webp
   - assets/images/shows/2019-02-bloomingdale/photos/locomotive_inside_the_shed_2019.webp
   - assets/images/shows/2019-12-cantigny/photos/yard_full_of_trains_2019.webp
   - assets/images/shows/2021-12-cantigny/photos/grain_elevator_and_freight_yard_2021.webp
   - assets/images/shows/2022-03-streamwood/photos/industrial_freight_yard_2022.webp
   - assets/images/shows/2017-12-warrenville_lego_christmas/photos/freight_yard_curve_2017.webp
   - assets/images/shows/2017-12-warrenville_lego_christmas/photos/gabled_passenger_station_2017.webp
-  - assets/images/shows/2017-10-elk_grove_village/photos/rail_junction_through_city_2017.webp
+  - assets/images/shows/2010-02-oak_lawn/photos/pink_roof_station_and_elevated_railway_2010.webp
 bridges-and-tunnels:
   images:
   - assets/images/shows/2014-06-brickworld/photos/purple_train_on_red_truss_bridge_2014.webp
@@ -94,7 +94,7 @@ bridges-and-tunnels:
   - assets/images/shows/2005-09-southland_model_train/photos/red_locomotive_railway_tunnel_2005.webp
   - assets/images/shows/2006-03-all_american_railroad/photos/train_through_black_truss_bridge_2006.webp
   - assets/images/shows/2012-06-brickworld/photos/raised_railway_bridges_and_trains_2012.webp
-  - assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp
+  - assets/images/shows/2008-04-geneva_history_center/photos/railway_bridges_over_blue_water_2008.webp
   - assets/images/shows/2014-06-brickworld/photos/locomotives_and_wooded_viaduct_2014.webp
   - assets/images/shows/2009-09-southland_model_train/photos/gray_bridge_between_buildings_2009.webp
   - assets/images/shows/2010-07-barrington/photos/covered_bridge_and_elevated_track_2010.webp
@@ -105,7 +105,7 @@ bridges-and-tunnels:
   - assets/images/shows/2017-12-warrenville_lego_christmas/photos/express_beneath_viaduct_2017.webp
   - assets/images/shows/2018-03-palatine/photos/passenger_train_on_the_bridge_2018.webp
   - assets/images/shows/2018-10-tinley_park/photos/harbor_bridge_2018.webp
-  - assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge_2026.webp
+  - assets/images/shows/2018-11-elgin/photos/yellow_train_crosses_bridge_2018.webp
   - assets/images/shows/2019-03-brick_days/photos/layout_bridge_church_2019.webp
   - assets/images/shows/2021-07-brick_days/photos/footbridge_over_the_pond_2021.webp
   - assets/images/shows/2022-03-streamwood/photos/arched_city_bridge_2022.webp
@@ -113,7 +113,7 @@ bridges-and-tunnels:
   - assets/images/shows/2025-06-brickworld/photos/knights_on_bridge_2025.webp
   - assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge_2025.webp
   - assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp
-  - assets/images/shows/2011-03-geneva/photos/railway_footbridge_2011.webp
+  - assets/images/shows/2009-06-brickworld/photos/covered_bridge_between_display_sections_2009.webp
 cities:
   images:
   - assets/images/shows/2022-02-geneva/photos/former_geneva_library_2022.webp
@@ -121,40 +121,42 @@ cities:
   - assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp
   - assets/images/shows/2026-01-morton_arboretum/photos/morton_railway_town_2026.webp
   - assets/images/shows/2019-04-mount_prospect/photos/church_and_county_courthouse_2019.webp
-  - assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp
   - assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp
+  - assets/images/shows/2007-04-geneva_history_center/photos/old_unitarian_church_model_2007.webp
+  - assets/images/shows/2007-04-geneva_history_center/photos/geneva_dairy_queen_model_2007.webp
+  - assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp
   - assets/images/shows/2003-12-midwest_lego_train/photos/city_skyline_and_tracks_2003.webp
-  - assets/images/shows/2004-03-all_american_railroad/photos/towers_and_street_intersection_2004.webp
   - assets/images/shows/2024-03-mount_prospect/photos/three_brick_skyscrapers_2024.webp
-  - assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp
+  - assets/images/shows/2011-12-cantigny/photos/roger_snow_sears_tower_2011.webp
+  - assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp
+  - assets/images/shows/2025-09-barrington/photos/ferris_wheel_2025.webp
   - assets/images/shows/2026-09-lake_zurich/photos/ela_aquarium_2026.webp
   - assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp
   - assets/images/shows/2024-02-morton_arboretum/photos/purple_shop_awnings_2024.webp
   - assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp
   - assets/images/shows/2025-11-tinley_park/photos/tinley_open_top_brewery_2025.webp
-  - assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp
   - assets/images/shows/2022-09-cary/photos/mccormick_museum_2022.webp
   - assets/images/shows/2006-09-southland_model_train/photos/city_billboard_2006.webp
   - assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp
-  - assets/images/shows/2007-06-brickworld/photos/downtown_railway_corner_2007.webp
-  - assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp
   - assets/images/shows/2008-06-brickworld/photos/elevated_tracks_between_skyscrapers_2008.webp
   - assets/images/shows/2002-06-tca_convention/photos/dark_town_tower_2002.webp
   - assets/images/shows/2011-06-brickworld/photos/brickworld_palace_hotel_2011.webp
-  - assets/images/shows/2018-03-palatine/photos/temple_beside_the_water_2018.webp
+  - assets/images/shows/2018-03-palatine/photos/derek_zoolander_center_2018.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp
   - assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp
-  - assets/images/shows/2026-11-downers_grove/photos/flowering_neighborhood_2026.webp
-  - assets/images/shows/2018-11-elgin/photos/trackside_homes_2018.webp
+  - assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp
   - assets/images/shows/2024-03-brick_days/photos/flor_hotel_pool_2024.webp
   - assets/images/shows/2011-09-crystal_lake/photos/diner_and_flower_gardens_2011.webp
-  - assets/images/shows/2026-12-glendale_heights/photos/city_street_2026.webp
   - assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp
   - assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp
   club_images:
   - path: assets/images/club/dupage_county_historical_museum_model_2014.webp
     alt: A brick-built museum with steep red roofs, a round corner tower, and ivy along one wall.
     caption: Matt De Lanoy's model of the DuPage County Historical Museum in Wheaton.
-    credit: Matt De Lanoy / NILTC website
+    credit: Matt De Lanoy
+    source_url: https://www.flickr.com/photos/pepa_quin/14619643672/
+    source_title: DuPage County Historical Museum
     width: 900
     height: 675
   - path: assets/images/club/prairie_style_houses_2014.webp
@@ -220,7 +222,7 @@ landscapes:
   - assets/images/shows/2025-01-morton_arboretum/photos/colorful_woodland_2025.webp
   - assets/images/shows/2025-01-morton_arboretum/photos/snowy_watermill_2025.webp
   - assets/images/shows/2025-01-morton_arboretum/photos/woodland_village_2025.webp
-  - assets/images/shows/2005-02-geneva/photos/garden_hut_2005.webp
+  - assets/images/shows/2018-10-tinley_park/photos/medieval_village_and_fields_2018.webp
   - assets/images/shows/2022-10-elk_grove_village/photos/autumn_barn_2022.webp
   - assets/images/shows/2022-03-streamwood/photos/sunflower_garden_2022.webp
   - assets/images/shows/2022-02-geneva/photos/flamingo_pond_2022.webp
@@ -254,7 +256,7 @@ castles:
   - assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp
   - assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp
   - assets/images/shows/2011-03-geneva/photos/moat_castle_2011.webp
-  - assets/images/shows/2011-04-geneva_history_center/photos/red_creature_over_town_2011.webp
+  - assets/images/shows/2021-12-cantigny/photos/blue_roofed_castle_2021.webp
   - assets/images/shows/2010-07-barrington/photos/glowing_archway_2010.webp
   - assets/images/shows/2026-12-glendale_heights/photos/purple_roof_tower_2026.webp
   - assets/images/shows/2009-12-cantigny/photos/tan_tower_by_railway_2009.webp
@@ -264,7 +266,7 @@ castles:
   - assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026.webp
   - assets/images/shows/2025-10-oswego/photos/knight_on_drawbridge_2025.webp
   - assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall_2025.webp
-  - assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements_2026.webp
+  - assets/images/shows/2026-03-aurora/photos/dragons_above_castle_village_2026.webp
   - assets/images/shows/2011-09-crystal_lake/photos/fantasy_landscape_and_railway_viaduct_2011.webp
   - assets/images/shows/2011-12-cantigny/photos/pale_castle_and_hall_2011.webp
   - assets/images/shows/2011-12-cantigny/photos/castle_rooms_2011.webp
@@ -273,7 +275,7 @@ castles:
   - assets/images/shows/2011-06-brickworld/photos/brickworld_modulex_castle_2011.webp
   - assets/images/shows/2019-09-schaumburg/photos/blue_roofed_castle_2019.webp
   - assets/images/shows/2022-03-streamwood/photos/castle_rail_curve_2022.webp
-  - assets/images/shows/2022-06-brickworld/photos/castle_layout_2022.webp
+  - assets/images/shows/2026-04-wheaton/photos/wheaton_gothic_castle_balcony_2026.webp
   - assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp
   - assets/images/shows/2017-12-warrenville_lego_christmas/photos/castle_harbor_2017.webp
   - assets/images/shows/2026-12-glendale_heights/photos/castle_battle_2026.webp
@@ -284,7 +286,7 @@ creatures:
   - assets/images/shows/2025-01-morton_arboretum/photos/red_dragon_2025.webp
   - assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp
   - assets/images/shows/2025-10-oswego/photos/oswego_spider_2025.webp
-  - assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird_2021.webp
+  - assets/images/shows/2021-12-cantigny/photos/purple_winged_dragon_2021.webp
   - assets/images/shows/2025-09-barrington/photos/gray_and_green_monsters_2025.webp
   - assets/images/shows/2024-10-streamwood/photos/streamwood_monster_city_2024.webp
   - assets/images/shows/2026-09-lake_zurich/photos/ela_dog_2026.webp
@@ -301,24 +303,24 @@ creatures:
   - assets/images/shows/2005-02-geneva/photos/three_headed_dog_room_2005.webp
   - assets/images/shows/2024-02-morton_arboretum/photos/mr_ed_2024.webp
   - assets/images/shows/2023-02-bartlett/photos/dragons_on_the_green_2023.webp
+  - assets/images/shows/2016-06-brickworld/photos/battle_of_heartlake_2016.webp
   - assets/images/shows/2026-12-glendale_heights/photos/giant_spider_2026.webp
   - assets/images/shows/2022-06-brickworld/photos/palace_courtyard_2022.webp
   - assets/images/shows/2005-07-national_train_show/photos/wizarding_bank_goblins_2005.webp
   - assets/images/shows/2005-09-southland_model_train/photos/sea_monster_canals_2005.webp
   - assets/images/shows/2003-12-midwest_lego_train/photos/dinosaur_on_town_street_2003.webp
-  - assets/images/shows/2008-09-arlington_heights/photos/samus_aran_and_zero_suit_2008.webp
+  - assets/images/shows/2019-02-bloomingdale/photos/camels_in_a_zoo_enclosure_2019.webp
   - assets/images/shows/2005-09-southland_model_train/photos/four_skeletons_in_a_row_2005.webp
-  - assets/images/shows/2026-12-glendale_heights/photos/pink_brick_animal_2026.webp
+  - assets/images/shows/2008-09-arlington_heights/photos/club_sign_with_brick_characters_2008.webp
   - assets/images/shows/2005-08-wonder_works/photos/small_brick_built_characters_2005.webp
   - assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp
   - assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp
   - assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp
   - assets/images/shows/2011-04-geneva_history_center/photos/red_creature_over_town_2011.webp
-  - assets/images/shows/2005-08-wonder_works/photos/giant_harry_potter_figure_2005.webp
 space:
   images:
   - assets/images/shows/2026-05-algonquin/photos/algonquin_classic_space_2026.webp
-  - assets/images/shows/2008-09-arlington_heights/photos/samus_aran_and_zero_suit_2008.webp
+  - assets/images/shows/2010-07-barrington/photos/six_wheeled_space_rover_2010.webp
   - assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp
   - assets/images/shows/2003-08-day_out_with_thomas/photos/classic_space_ship_on_railcar_2003.webp
   - assets/images/shows/2005-12-cantigny/photos/gray_spacecraft_cockpit_2005.webp
@@ -329,7 +331,7 @@ space:
   - assets/images/shows/2005-12-cantigny/photos/red_flying_saucer_2005.webp
   - assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp
   - assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp
-  - assets/images/shows/2007-01-first_lego_league/photos/star_wars_spacecraft_display_2007.webp
+  - assets/images/shows/2007-01-first_lego_league/photos/falcon_and_sandcrawler_on_blue_cloth_2007.webp
   - assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp
   - assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp
   - assets/images/shows/2026-04-brick_days/photos/space_cargo_loader_2026.webp
@@ -345,7 +347,7 @@ space:
   - assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp
   - assets/images/shows/2007-03-geneva/photos/r2_d2_model_2007.webp
   - assets/images/shows/2007-06-brickworld/photos/millennium_falcon_escapes_space_slug_2007.webp
-  - assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp
+  - assets/images/shows/2008-12-cantigny/photos/sandcrawler_and_spacecraft_by_the_railway_2008.webp
   - assets/images/shows/2005-08-wonder_works/photos/spider_droid_2005.webp
   - assets/images/shows/2026-03-aurora/photos/interstellar_spaceship_variations_2026.webp
   - assets/images/shows/2025-10-oswego/photos/black_and_lime_spacecraft_2025.webp
@@ -380,26 +382,27 @@ space:
     height: 1066
 star-wars:
   images:
-  - assets/images/shows/2007-03-geneva/photos/r2_d2_model_2007.webp
+  - assets/images/shows/2008-04-geneva_history_center/photos/blue_and_white_r2_d2_2008.webp
+  - assets/images/shows/2010-04-geneva_history_center/photos/jedi_temple_by_the_railway_2010.webp
   - assets/images/shows/2018-02-choral_fundraiser/photos/starfighter_on_the_grass_2018.webp
-  - assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp
+  - assets/images/shows/2008-12-cantigny/photos/sandcrawler_and_spacecraft_by_the_railway_2008.webp
   - assets/images/shows/2007-03-all_american_railroad/photos/tatooine_street_scene_2007.webp
   - assets/images/shows/2009-04-geneva_history_center/photos/rebel_crew_beside_falcon_2009.webp
-  - assets/images/shows/2005-09-southland_model_train/photos/stormtroopers_at_the_caf_2005.webp
+  - assets/images/shows/2008-04-geneva_history_center/photos/stormtroopers_at_the_trackside_cafe_2008.webp
   - assets/images/shows/2008-07-barrington/photos/millennium_falcon_2008.webp
-  - assets/images/shows/2006-09-southland_model_train/photos/stormtroopers_in_the_desert_2006.webp
-  - assets/images/shows/2008-04-geneva_history_center/photos/mos_eisley_cantina_2008.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/rebel_snowspeeder_maintenance_2009.webp
+  - assets/images/shows/2008-04-geneva_history_center/photos/mos_pepa_cantina_2008.webp
   - assets/images/shows/2024-09-geneva/photos/blue_and_white_droid_2024.webp
   - assets/images/shows/2005-08-wonder_works/photos/spider_droid_2005.webp
-  - assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp
+  - assets/images/shows/2008-12-cantigny/photos/matt_delanoy_echo_base_hangar_2008.webp
   - assets/images/shows/2007-03-geneva/photos/millennium_falcon_on_display_2007.webp
   - assets/images/shows/2007-10-glen_ellyn/photos/millennium_falcon_and_r2_d2_2007.webp
   - assets/images/shows/2004-12-midwest_lego_train/photos/stormtroopers_at_the_movies_2004.webp
   - assets/images/shows/2007-04-geneva_history_center/photos/millennium_falcon_cockpit_2007.webp
   - assets/images/shows/2009-12-cantigny/photos/landspeeder_and_stormtroopers_2009.webp
   - assets/images/shows/2006-03-high_wheeler/photos/stormtrooper_formation_2006.webp
-  - assets/images/shows/2007-01-first_lego_league/photos/star_wars_spacecraft_display_2007.webp
-  - assets/images/shows/2003-08-day_out_with_thomas/photos/stormtroopers_above_the_coffee_shop_2003.webp
+  - assets/images/shows/2007-01-first_lego_league/photos/falcon_and_sandcrawler_on_blue_cloth_2007.webp
+  - assets/images/shows/2026-04-wheaton/photos/wheaton_starfighter_display_2026.webp
   - assets/images/shows/2007-09-southland_model_train/photos/snow_battle_display_2007.webp
   - assets/images/shows/2004-12-midwest_lego_train/photos/stormtroopers_and_a_landspeeder_2004.webp
   - assets/images/shows/2003-08-day_out_with_thomas/photos/darth_vader_and_stormtroopers_2003.webp
@@ -407,11 +410,10 @@ star-wars:
   - assets/images/shows/2007-01-first_lego_league/photos/large_r2_d2_model_2007.webp
   - assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp
   - assets/images/shows/2005-09-southland_model_train/photos/stormtrooper_theater_line_2005.webp
-  - assets/images/shows/2007-10-glen_ellyn/photos/gray_spacecraft_with_blue_windows_2007.webp
   - assets/images/shows/2005-12-cantigny/photos/millennium_falcon_display_2005.webp
-  - assets/images/shows/2005-12-cantigny/photos/stormtroopers_at_city_intersection_2005.webp
+  - assets/images/shows/2018-12-cantigny/photos/darth_vader_on_horseback_2018.webp
   - assets/images/shows/2007-07-national_train_show/photos/star_wars_desert_diorama_2007.webp
-  - assets/images/shows/2008-10-glen_ellyn/photos/millennium_falcon_detail_2008.webp
+  - assets/images/shows/2008-07-barrington/photos/sandcrawler_rear_machinery_2008.webp
   - assets/images/shows/2007-06-brickworld/photos/millennium_falcon_escapes_space_slug_2007.webp
   - assets/images/shows/2007-06-brickworld/photos/ucs_millennium_falcon_2007.webp
   club_images:
@@ -429,12 +431,13 @@ star-wars:
     height: 864
 harry-potter:
   images:
-  - assets/images/shows/2005-07-national_train_show/photos/brick_built_library_books_2005.webp
+  - assets/images/shows/2008-12-cantigny/photos/illuminated_hogwarts_library_2008.webp
+  - assets/images/shows/2008-12-cantigny/photos/hogsmeade_station_platform_2008.webp
   - assets/images/shows/2005-07-national_train_show/photos/potion_bottle_classroom_2005.webp
-  - assets/images/shows/2005-07-national_train_show/photos/quidditch_pitch_color_towers_2005.webp
+  - assets/images/shows/2009-10-glen_ellyn/photos/flying_car_caught_in_a_tree_2009.webp
   - assets/images/shows/2005-07-national_train_show/photos/honeydukes_sweets_shop_2005.webp
-  - assets/images/shows/2005-08-wonder_works/photos/hogwarts_banquet_table_2005.webp
-  - assets/images/shows/2005-08-wonder_works/photos/brown_footbridge_train_layout_2005.webp
+  - assets/images/shows/2018-12-cantigny/photos/hogwarts_feast_beneath_tall_windows_2018.webp
+  - assets/images/shows/2008-09-arlington_heights/photos/hogwarts_castle_beside_the_railway_2008.webp
   - assets/images/shows/2005-08-wonder_works/photos/purple_triple_decker_bus_2005.webp
   - assets/images/shows/2005-08-wonder_works/photos/hogwarts_potions_lesson_2005.webp
   - assets/images/shows/2005-09-southland_model_train/photos/red_storefront_garden_2005.webp
@@ -445,26 +448,25 @@ harry-potter:
   - assets/images/shows/2005-07-national_train_show/photos/wizarding_bank_goblins_2005.webp
   - assets/images/shows/2005-07-national_train_show/photos/patronus_by_the_lake_2005.webp
   - assets/images/shows/2005-07-national_train_show/photos/dementors_attack_2005.webp
-  - assets/images/shows/2005-08-wonder_works/photos/giant_harry_potter_figure_2005.webp
-  - assets/images/shows/2005-09-southland_model_train/photos/patronus_spell_effect_2005.webp
+  - assets/images/shows/2009-09-crystal_lake/photos/brick_built_harry_ron_and_hermione_2009.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_lake_giant_squid_2009.webp
   - assets/images/shows/2005-09-southland_model_train/photos/great_hall_feast_2005.webp
   - assets/images/shows/2006-12-cantigny/photos/hogwarts_great_hall_and_classrooms_2006.webp
   - assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp
   - assets/images/shows/2007-09-southland_model_train/photos/forest_patronus_spell_2007.webp
   - assets/images/shows/2007-09-southland_model_train/photos/hippogriff_encounter_2007.webp
   - assets/images/shows/2023-02-bartlett/photos/purple_knight_bus_2023.webp
-  - assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_cutaway_castle_2009.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_great_hall_and_classroom_cutaway_2009.webp
   - assets/images/shows/2005-08-wonder_works/photos/hogwarts_railway_overview_2005.webp
   - assets/images/shows/2005-07-national_train_show/photos/hogwarts_landscape_2005.webp
-  - assets/images/shows/2005-08-wonder_works/photos/hogwarts_classrooms_2005.webp
+  - assets/images/shows/2026-12-glendale_heights/photos/gryffindor_tower_with_holiday_wreath_2026.webp
   - assets/images/shows/2007-06-brickworld/photos/grim_reaper_at_riddle_grave_2007.webp
   - assets/images/shows/2005-07-national_train_show/photos/hogwarts_great_hall_2005.webp
-  - assets/images/shows/2005-07-national_train_show/photos/hogsmeade_station_2005.webp
   - assets/images/shows/2022-02-geneva/photos/hogwarts_castle_locomotive_2022.webp
   - assets/images/shows/2004-12-midwest_lego_train/photos/motorized_dementors_2004.webp
   - assets/images/shows/2004-12-midwest_lego_train/photos/hogsmeade_railway_2004.webp
   - assets/images/shows/2005-02-geneva/photos/wizard_figure_by_railway_2005.webp
-  - assets/images/shows/2006-12-cantigny/photos/castle_classrooms_2006.webp
+  - assets/images/shows/2009-11-addison/photos/hogwarts_great_hall_and_library_2009.webp
 disney:
   images:
   - assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026.webp
@@ -483,6 +485,10 @@ disney:
   - assets/images/shows/2023-03-villa_park/photos/bear_rug_and_fireplace_2023.webp
   - assets/images/shows/2026-03-aurora/photos/cars_scene_with_mater_and_lightning_mcqueen_2026.webp
   - assets/images/shows/2010-07-barrington/photos/disney_character_train_layout_2010.webp
+  - assets/images/shows/2017-12-warrenville_lego_christmas/photos/toy_story_minifigure_game_2017.webp
+  - assets/images/shows/2018-03-palatine/photos/a_goofy_movie_minifigures_2018.webp
+  - assets/images/shows/2022-04-brick_days/photos/elsa_in_frozen_village_2022.webp
+  - assets/images/shows/2022-04-brick_days/photos/genies_in_desert_2022.webp
   club_images:
   - path: assets/images/club/disney_elsa_snowy_forest.webp
     alt: A LEGO Elsa figure stands beside snow-covered trees and a train track.
@@ -502,18 +508,6 @@ disney:
     credit: NILTC Instagram post
     width: 1440
     height: 1152
-  - path: assets/images/club/disney_character_minifigures.webp
-    alt: Roxanne in a teal shirt and Max Goof in a red shirt stand on a black display base.
-    caption: A Goofy Movie's Roxanne and Max Goof
-    credit: NILTC Facebook archive
-    width: 1600
-    height: 1066
-  - path: assets/images/club/disney_toy_story_frozen.webp
-    alt: Toy Story and Frozen characters are arranged in a LEGO display scene.
-    caption: Toy Story and Frozen character display
-    credit: NILTC Facebook archive
-    width: 1600
-    height: 1066
   - path: assets/images/club/disney_mickey_minnie_layout.webp
     alt: Mickey, Minnie, Lumiere, and balloons appear beside a LEGO train layout.
     caption: Mickey and Minnie on the layout
@@ -526,12 +520,6 @@ disney:
     credit: NILTC Facebook archive
     width: 508
     height: 960
-  - path: assets/images/club/disney_elsa_frozen_village.webp
-    alt: A LEGO Elsa figure stands by a snowy tree and the club's train layout.
-    caption: Elsa at the Frozen village
-    credit: NILTC Facebook archive
-    width: 1600
-    height: 1059
   - path: assets/images/club/disney_elsa_winter_landscape.webp
     alt: A LEGO Elsa figure stands among snow-covered evergreen trees.
     caption: Elsa by a LEGO winter landscape
@@ -562,12 +550,6 @@ disney:
     credit: NILTC Facebook post
     width: 960
     height: 720
-  - path: assets/images/club/disney_genie_desert_scene.webp
-    alt: Two blue genie minifigures stand beneath palm fronds on tan bricks.
-    caption: Genie minifigures in a desert scene.
-    credit: NILTC Facebook post
-    width: 1600
-    height: 1200
   - path: assets/images/club/hundred_acre_express_train_2003.webp
     alt: A LEGO red train carries Winnie the Pooh, Tigger, Eeyore, Piglet, and honey-themed
       cars on a display track.
@@ -612,22 +594,22 @@ halloween:
   - assets/images/shows/2008-12-cantigny/photos/ghost_in_pumpkin_patch_2008.webp
   - assets/images/shows/2007-09-southland_model_train/photos/skeleton_and_black_dog_with_bone_2007.webp
   - assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard_2007.webp
-  - assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins_2008.webp
+  - assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp
   - assets/images/shows/2009-02-lombard/photos/graveyard_overview_2009.webp
   - assets/images/shows/2006-09-southland_model_train/photos/haunted_house_and_ghosts_2006.webp
   - assets/images/shows/2006-03-all_american_railroad/photos/haunted_mansion_with_skeletons_2006.webp
   - assets/images/shows/2026-11-downers_grove/photos/purple_haunted_house_2026.webp
   - assets/images/shows/2007-10-glen_ellyn/photos/skeleton_and_zombie_in_graveyard_2007.webp
   - assets/images/shows/2008-01-st_charles/photos/undead_minifigures_graveyard_2008.webp
-  - assets/images/shows/2005-09-southland_model_train/photos/haunted_mansion_with_ghosts_2005.webp
+  - assets/images/shows/2010-02-oak_lawn/photos/gothic_manor_and_graveyard_2010.webp
   - assets/images/shows/2026-10-northbrook/photos/northbrook_cottage_2026.webp
   - assets/images/shows/2011-09-crystal_lake/photos/waterfalls_lava_and_hillside_village_2011.webp
   - assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street_2008.webp
   - assets/images/shows/2018-10-tinley_park/photos/ghostbusters_car_2018.webp
   - assets/images/shows/2005-03-all_american_railroad/photos/orange_pumpkin_patch_2005.webp
-  - assets/images/shows/2005-09-southland_model_train/photos/white_armored_figures_hillside_2005.webp
+  - assets/images/shows/2026-12-glendale_heights/photos/giant_spider_2026.webp
   - assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene_2007.webp
-  - assets/images/shows/2005-09-southland_model_train/photos/four_skeletons_in_a_row_2005.webp
+  - assets/images/shows/2010-07-barrington/photos/lit_altar_and_skeletons_2010.webp
   - assets/images/shows/2026-05-algonquin/photos/algonquin_spider_cave_2026.webp
   - assets/images/shows/2025-10-oswego/photos/oswego_purple_castle_2025.webp
   - assets/images/shows/2007-06-brickworld/photos/grim_reaper_at_riddle_grave_2007.webp
@@ -658,7 +640,7 @@ holiday:
   - assets/images/shows/2026-03-aurora/photos/snowy_watermill_2026.webp
   - assets/images/shows/2010-12-cantigny/photos/christmas_tree_lot_2010.webp
   - assets/images/shows/2018-12-cantigny/photos/glowing_christmas_tree_2018.webp
-  - assets/images/shows/2010-12-cantigny/photos/winter_village_tree_2010.webp
+  - assets/images/shows/2010-12-cantigny/photos/peanuts_winter_village_2010.webp
   - assets/images/shows/2004-12-midwest_lego_train/photos/snow_roof_brick_shop_2004.webp
   - assets/images/shows/2006-12-cantigny/photos/white_easter_train_2006.webp
   - assets/images/shows/2009-12-cantigny/photos/snowy_village_on_tracks_2009.webp
@@ -697,7 +679,7 @@ planes:
   - assets/images/shows/2008-07-barrington/photos/seaplane_on_the_water_2008.webp
   - assets/images/shows/2008-12-cantigny/photos/floatplane_at_the_harbor_2008.webp
   - assets/images/shows/2008-12-cantigny/photos/harbor_planes_and_lighthouse_2008.webp
-  - assets/images/shows/2009-03-geneva/photos/red_and_yellow_biplane_2009.webp
+  - assets/images/shows/2008-12-cantigny/photos/rotorcraft_above_city_rooftops_2008.webp
   - assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles_2025.webp
   - assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp
   - assets/images/shows/2011-03-geneva/photos/air_force_hangar_2011.webp
@@ -726,14 +708,14 @@ boats:
   - assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp
   - assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp
   - assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp
-  - assets/images/shows/2008-09-arlington_heights/photos/town_harbor_2008.webp
+  - assets/images/shows/2008-09-arlington_heights/photos/town_harbor_during_setup_2008.webp
   - assets/images/shows/2010-09-arlington_heights/photos/canal_boats_and_elevated_track_2010.webp
   - assets/images/shows/2011-06-brickworld/photos/brickworld_white_sail_ship_2011.webp
   - assets/images/shows/2011-12-cantigny/photos/waterfront_rocky_structure_2011.webp
   - assets/images/shows/2017-12-warrenville_lego_christmas/photos/castle_harbor_2017.webp
   - assets/images/shows/2018-02-choral_fundraiser/photos/red_kayak_2018.webp
   - assets/images/shows/2018-10-tinley_park/photos/boardwalk_and_kayak_2018.webp
-  - assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge_2018.webp
+  - assets/images/shows/2018-10-tinley_park/photos/red_boat_beneath_green_bridge_2018.webp
   - assets/images/shows/2018-12-cantigny/photos/ship_under_the_rail_bridge_2018.webp
   - assets/images/shows/2019-12-cantigny/photos/garden_pools_2019.webp
   - assets/images/shows/2021-07-brick_days/photos/ice_and_snow_diorama_2021.webp
@@ -743,7 +725,7 @@ boats:
   - assets/images/shows/2022-09-cary/photos/white_arch_bridge_2022.webp
   - assets/images/shows/2023-01-nicholas_conservatory/photos/boats_and_autumn_trees_2023.webp
   - assets/images/shows/2023-02-bartlett/photos/lakeside_sailboat_2023.webp
-  - assets/images/shows/2023-03-villa_park/photos/brick_built_hot_tub_2023.webp
+  - assets/images/shows/2022-04-brick_days/photos/rowboat_and_footbridge_2022.webp
   - assets/images/shows/2024-02-morton_arboretum/photos/snowy_watermill_and_stream_2024.webp
   - assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp
   - assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp
@@ -766,16 +748,16 @@ vehicles:
   - assets/images/shows/2006-02-geneva/photos/brickjournal_logo_trailer_2006.webp
   - assets/images/shows/2007-04-geneva_history_center/photos/yellow_delivery_truck_2007.webp
   - assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins_2008.webp
-  - assets/images/shows/2026-03-aurora/photos/sports_car_lineup_2026.webp
+  - assets/images/shows/2026-12-glendale_heights/photos/service_station_and_sports_cars_2026.webp
   - assets/images/shows/2026-05-algonquin/photos/algonquin_cars_2026.webp
   - assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection_2009.webp
   - assets/images/shows/2009-09-southland_model_train/photos/tractor_trailer_at_garage_2009.webp
-  - assets/images/shows/2011-12-cantigny/photos/red_hot_rod_2011.webp
+  - assets/images/shows/2011-12-cantigny/photos/veilside_mazda_rx7_2011.webp
   - assets/images/shows/2011-02-lombard/photos/red_roadster_at_garage_2011.webp
   - assets/images/shows/2011-03-geneva/photos/culvers_restaurant_2011.webp
-  - assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard_2011.webp
+  - assets/images/shows/2014-06-brickworld/photos/dharma_initiative_van_2014.webp
   - assets/images/shows/2021-12-cantigny/photos/red_barn_and_yellow_truck_2021.webp
-  - assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge_2026.webp
+  - assets/images/shows/2018-12-cantigny/photos/delorean_time_machine_2018.webp
   - assets/images/shows/2024-03-mount_prospect/photos/silver_sports_car_by_steam_locomotive_2024.webp
   - assets/images/shows/2018-10-tinley_park/photos/ghostbusters_car_2018.webp
   - assets/images/shows/2019-09-schaumburg/photos/moving_truck_and_cyclist_2019.webp
@@ -791,7 +773,7 @@ vehicles:
   - assets/images/shows/2024-02-morton_arboretum/photos/off_road_buggy_2024.webp
   - assets/images/shows/2019-04-mount_prospect/photos/utility_truck_scene_2019.webp
   - assets/images/shows/2024-05-palatine/photos/pig_truck_2024.webp
-  - assets/images/shows/2024-06-brickworld/photos/cicada_on_roof_2024.webp
+  - assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars_2026.webp
   - assets/images/shows/2025-10-oswego/photos/skateboarder_and_delivery_van_2025.webp
   - assets/images/shows/2026-02-schaumburg/photos/schaumburg_character_cars_2026.webp
   - assets/images/shows/2026-09-lake_zurich/photos/ela_yellow_car_2026.webp
@@ -800,7 +782,7 @@ vehicles:
 vignettes:
   images:
   - assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp
-  - assets/images/shows/2025-12-arlington_heights/photos/arlington_dinosaurs_2025.webp
+  - assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers_2026.webp
   - assets/images/shows/2026-08-mount_prospect/photos/shark_crossing_city_street_2026.webp
   - assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp
   - assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine_2022.webp
@@ -820,7 +802,7 @@ vignettes:
   - assets/images/shows/2007-04-geneva_history_center/photos/millennium_falcon_cockpit_2007.webp
   - assets/images/shows/2007-09-southland_model_train/photos/skeleton_and_black_dog_with_bone_2007.webp
   - assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene_2007.webp
-  - assets/images/shows/2008-01-st_charles/photos/brick_built_tollbooth_2008.webp
+  - assets/images/shows/2018-06-brickworld/photos/hill_valley_clock_tower_2018.webp
   - assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp
   - assets/images/shows/2008-04-geneva_history_center/photos/wooden_stairs_and_fishing_dock_2008.webp
   - assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_cutaway_castle_2009.webp
@@ -841,6 +823,7 @@ interiors:
   - assets/images/shows/2017-10-elk_grove_village/photos/lamplit_western_jail_2017.webp
   - assets/images/shows/2012-06-brickworld/photos/wild_wild_west_lab_car_interior_2012.webp
   - assets/images/shows/2024-04-huntley/photos/illuminated_cutaway_rooms_2024.webp
+  - assets/images/shows/2009-10-glen_ellyn/photos/venice_public_library_interior_2009.webp
   - assets/images/shows/2005-02-geneva/photos/train_inside_subway_2005.webp
   - assets/images/shows/2023-03-villa_park/photos/playroom_interior_2023.webp
   - assets/images/shows/2026-12-glendale_heights/photos/motorcycle_shop_2026.webp
@@ -861,7 +844,6 @@ interiors:
   - assets/images/shows/2003-12-midwest_lego_train/photos/motorcycle_shop_interior_2003.webp
   - assets/images/shows/2026-09-lake_zurich/photos/ela_interior_2026.webp
   - assets/images/shows/2002-06-tca_convention/photos/station_building_interior_2002.webp
-  - assets/images/shows/2009-10-glen_ellyn/photos/furnished_building_cutaway_2009.webp
   - assets/images/shows/2009-02-lombard/photos/open_backed_room_interior_2009.webp
   - assets/images/shows/2010-07-barrington/photos/open_backed_building_rooms_2010.webp
   - assets/images/shows/2005-03-all_american_railroad/photos/sitting_room_large_fireplace_2005.webp
@@ -884,32 +866,109 @@ lights:
   - assets/images/shows/2007-04-geneva_history_center/photos/colored_stage_lights_2007.webp
   - assets/images/shows/2024-06-brickworld/photos/glowing_spires_2024.webp
   - assets/images/shows/2022-12-cantigny/photos/illuminated_winter_house_2022.webp
-  - assets/images/shows/2026-04-brick_days/photos/space_cargo_loader_2026.webp
+  - assets/images/shows/2024-06-brickworld/photos/purple_lit_space_scene_2024.webp
   - assets/images/shows/2010-02-oak_lawn/photos/illuminated_crystal_fountain_2010.webp
   - assets/images/shows/2011-12-cantigny/photos/lamplit_station_platform_2011.webp
   - assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp
   - assets/images/shows/2024-05-palatine/photos/blue_lit_cutaway_building_2024.webp
-  - assets/images/shows/2011-12-cantigny/photos/lit_sewer_village_2011.webp
+  - assets/images/shows/2011-12-cantigny/photos/new_new_york_sewers_2011.webp
   - assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp
   - assets/images/shows/2018-12-cantigny/photos/glowing_christmas_tree_2018.webp
-  - assets/images/shows/2016-12-cantigny/photos/three_lit_city_towers_2016.webp
+  - assets/images/shows/2014-06-brickworld/photos/stargate_portal_2014.webp
   - assets/images/shows/2024-03-mount_prospect/photos/blue_headlight_2024.webp
-  - assets/images/shows/2007-09-southland_model_train/photos/glowing_fireplace_visitor_2007.webp
+  - assets/images/shows/2019-12-cantigny/photos/illuminated_aquarium_2019.webp
   - assets/images/shows/2022-06-brickworld/photos/lit_red_station_2022.webp
   - assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp
   - assets/images/shows/2010-07-barrington/photos/lit_altar_and_skeletons_2010.webp
   - assets/images/shows/2023-02-bartlett/photos/glowing_bonfire_with_flames_2023.webp
   - assets/images/shows/2026-01-morton_arboretum/photos/morton_illuminated_knights_2026.webp
-  - assets/images/shows/2007-10-glen_ellyn/photos/gray_spacecraft_with_blue_windows_2007.webp
+  - assets/images/shows/2017-06-brickworld/photos/area_51_atomic_test_tanks_2017.webp
   - assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp
   - assets/images/shows/2024-04-huntley/photos/illuminated_cutaway_rooms_2024.webp
   - assets/images/shows/2007-12-cantigny/photos/lit_tomb_and_adventurer_2007.webp
   - assets/images/shows/2011-04-geneva_history_center/photos/illuminated_tan_chamber_2011.webp
-  - assets/images/shows/2017-12-warrenville_lego_christmas/photos/holiday_street_2017.webp
+  - assets/images/shows/2017-06-brickworld/photos/area_51_robotics_laboratory_2017.webp
   - assets/images/shows/2007-09-southland_model_train/photos/forest_patronus_spell_2007.webp
   - assets/images/shows/2008-03-geneva/photos/illuminated_underwater_scene_2008.webp
   - assets/images/shows/2009-03-geneva/photos/library_stained_glass_window_2009.webp
-  - assets/images/shows/2010-07-barrington/photos/glowing_archway_2010.webp
-  - assets/images/shows/2010-12-cantigny/photos/lit_treasure_tunnel_2010.webp
+  - assets/images/shows/2009-10-glen_ellyn/photos/blue_and_purple_glass_facade_2009.webp
+  - assets/images/shows/2010-06-brickworld/photos/illuminated_madison_cube_garden_2010.webp
   - assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp
   - assets/images/shows/2007-09-southland_model_train/photos/lantern_in_the_library_2007.webp
+farms-and-countryside:
+  images:
+  - assets/images/shows/2026-04-wheaton/photos/barn_raising_2026.webp
+  - assets/images/shows/2019-12-cantigny/photos/grain_elevator_and_freight_siding_2019.webp
+  - assets/images/shows/2008-12-cantigny/photos/rows_of_yellow_corn_2008.webp
+  - assets/images/shows/2023-03-villa_park/photos/horses_and_green_tractor_2023.webp
+  - assets/images/shows/2009-10-glen_ellyn/photos/cottage_by_vegetable_garden_2009.webp
+  - assets/images/shows/2019-02-bloomingdale/photos/blue_and_red_tractors_2019.webp
+  - assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/brown_windmill_2009.webp
+  - assets/images/shows/2018-11-elgin/photos/pasture_in_autumn_2018.webp
+  - assets/images/shows/2026-09-lake_zurich/photos/ela_market_2026.webp
+  - assets/images/shows/2008-09-arlington_heights/photos/log_cabin_on_planted_hillside_2008.webp
+  - assets/images/shows/2009-09-crystal_lake/photos/pig_pen_and_horse_cart_2009.webp
+  - assets/images/shows/2019-09-schaumburg/photos/farm_overview_barn_silo_gardens_2019.webp
+  - assets/images/shows/2018-12-cantigny/photos/red_and_white_tractor_2018.webp
+  - assets/images/shows/2025-01-morton_arboretum/photos/snowy_watermill_2025.webp
+  - assets/images/shows/2008-12-cantigny/photos/tractor_pulling_hay_wagon_2008.webp
+  - assets/images/shows/2018-10-tinley_park/photos/medieval_village_and_fields_2018.webp
+  - assets/images/shows/2006-02-geneva/photos/horses_and_riders_by_red_barn_2006.webp
+  - assets/images/shows/2026-04-wheaton/photos/wheaton_carrots_2026.webp
+  - assets/images/shows/2009-03-geneva/photos/crop_rows_and_tractor_2009.webp
+  - assets/images/shows/2008-09-arlington_heights/photos/wind_turbine_beside_fields_2008.webp
+  - assets/images/shows/2025-01-morton_arboretum/photos/woodland_village_2025.webp
+  - assets/images/shows/2018-10-tinley_park/photos/rancher_with_cattle_2018.webp
+  - assets/images/shows/2021-12-cantigny/photos/red_barn_and_yellow_truck_2021.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/evergreen_tree_haul_2009.webp
+  - assets/images/shows/2008-10-glen_ellyn/photos/red_barn_and_wind_turbine_2008.webp
+  - assets/images/shows/2026-10-northbrook/photos/brick_horses_2026.webp
+  - assets/images/shows/2005-03-all_american_railroad/photos/orange_pumpkin_patch_2005.webp
+  - assets/images/shows/2008-12-cantigny/photos/bull_and_holstein_by_cornfield_2008.webp
+  - assets/images/shows/2018-12-cantigny/photos/working_at_the_pig_pen_2018.webp
+  - assets/images/shows/2008-09-arlington_heights/photos/yellow_farmhouse_and_tractor_2008.webp
+  - assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp
+  - assets/images/shows/2006-02-geneva/photos/driver_on_green_tractor_2006.webp
+  - assets/images/shows/2008-10-glen_ellyn/photos/green_hillside_and_town_2008.webp
+  - assets/images/shows/2023-03-villa_park/photos/farmers_market_2023.webp
+  - assets/images/shows/2010-02-oak_lawn/photos/rural_cottage_and_garden_2010.webp
+
+pop-culture:
+  images:
+  - assets/images/shows/2011-06-brickworld/photos/brickworld_palace_hotel_2011.webp
+  - assets/images/shows/2010-06-brickworld/photos/futurama_new_new_york_display_2010.webp
+  - assets/images/shows/2010-12-cantigny/photos/starcraft_battle_scene_2010.webp
+  - assets/images/shows/2018-06-brickworld/photos/hill_valley_clock_tower_2018.webp
+  - assets/images/shows/2022-03-streamwood/photos/snoopy_and_woodstock_2022.webp
+  - assets/images/shows/2025-12-arlington_heights/photos/darwyn_cooke_blonde_portrait_2025.webp
+  - assets/images/shows/2011-12-cantigny/photos/blue_electric_guitar_2011.webp
+  - assets/images/shows/2014-06-brickworld/photos/hogans_heroes_barracks_cutaway_2014.webp
+  - assets/images/shows/2015-06-brickworld/photos/bob_omb_battlefield_2015.webp
+  - assets/images/shows/2014-06-brickworld/photos/stargate_portal_2014.webp
+  - assets/images/shows/2008-06-brickworld/photos/black_batmobile_model_2008.webp
+  - assets/images/shows/2011-12-cantigny/photos/bluth_company_stair_car_2011.webp
+  - assets/images/shows/2008-06-brickworld/photos/indiana_jones_mine_cart_2008.webp
+  - assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp
+  - assets/images/shows/2024-09-geneva/photos/godzilla_visits_top_banana_2024.webp
+  - assets/images/shows/2018-06-brickworld/photos/samus_aran_and_ivy_valentine_2018.webp
+  - assets/images/shows/2008-12-cantigny/photos/jurassic_park_gate_and_tour_vehicle_2008.webp
+  - assets/images/shows/2018-03-palatine/photos/derek_zoolander_center_2018.webp
+  - assets/images/shows/2008-12-cantigny/photos/ghostbusters_car_on_street_2008.webp
+  - assets/images/shows/2012-06-brickworld/photos/wild_wild_west_steam_locomotive_2012.webp
+  - assets/images/shows/2009-10-glen_ellyn/photos/venice_public_library_interior_2009.webp
+  - assets/images/shows/2025-12-arlington_heights/photos/yoshi_on_star_platform_2025.webp
+  - assets/images/shows/2010-07-barrington/photos/arkham_asylum_over_the_ravine_2010.webp
+  - assets/images/shows/2017-10-elk_grove_village/photos/spaceballs_eagle_5_and_figures_2017.webp
+  - assets/images/shows/2009-04-geneva_history_center/photos/indiana_jones_temple_golden_idol_2009.webp
+  - assets/images/shows/2015-06-brickworld/photos/hatsune_miku_mosaic_2015.webp
+  - assets/images/shows/2011-03-geneva/photos/quick_stop_and_video_2011.webp
+  - assets/images/shows/2011-03-geneva/photos/soylent_red_display_2011.webp
+  - assets/images/shows/2011-12-cantigny/photos/veilside_mazda_rx7_2011.webp
+  - assets/images/shows/2018-12-cantigny/photos/delorean_time_machine_2018.webp
+  - assets/images/shows/2014-06-brickworld/photos/knight_rider_kitt_2014.webp
+  - assets/images/shows/2010-12-cantigny/photos/peanuts_winter_village_2010.webp
+  - assets/images/shows/2024-10-streamwood/photos/spider_man_on_city_facade_2024.webp
+  - assets/images/shows/2017-06-brickworld/photos/donkey_kong_at_area_51_2017.webp
+  - assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp
+  - assets/images/shows/2017-12-warrenville_lego_christmas/photos/rock_ridge_bank_2017.webp

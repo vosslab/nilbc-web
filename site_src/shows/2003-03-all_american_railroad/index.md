@@ -9,11 +9,9 @@ breadcrumb_parent: shows/index.md
 
 **March 15, 2003**
 
-Lyons Township High School Fieldhouse
+Lyons Township High School Fieldhouse (North Campus)
 
-La Grange, IL
-
-<!-- Venue research: The fieldhouse is inferred from later editions of the show. -->
+100 S. Brainard Ave., La Grange, IL 60525
 
 </div>
 <div class="show-intro__media">
@@ -83,6 +81,12 @@ La Grange, IL
 </div>
 </div>
 
+## Display
+
+> We used the modules that we had, and covered the remaining 1/3 or so with monorail.
+
+[From the club's 2003 show report](https://web.archive.org/web/20030410210342/http://www.niltc.org/events/shows/2003-03-lagrange/).
+
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
 ## Show photos
@@ -107,4 +111,5 @@ La Grange, IL
 ## External links
 
 - [Club report](https://news.lugnet.com/announce/?n=2014)
+- [March 2003 show notice in the Illinois Central modelers' archive](https://groups.io/g/illinoiscentralmodel/topics?after=1048047527000000000&page=342)
 - [Show organizer and series history](https://www.mwr-nmra.org/divisions/dupage/dupage.aarrs.html)

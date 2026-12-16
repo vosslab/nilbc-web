@@ -31,6 +31,7 @@ breadcrumb_parent: shows/index.md
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Daily Herald covered the holiday train show](https://www.dailyherald.com/2014/12/12/lego-train-show-continues-sunday-at-cantigny-park/)
 - [Matt De Lanoy's photograph of his Cantigny display](https://www.flickr.com/photos/pepa_quin/16147577335/)
+- [Jim Frazier's photograph of the Ghostbusters firehouse](https://www.flickr.com/photos/jimfrazier/15989104696/)
 - [Archived club photo album on Pirzyk.org](https://web.archive.org/web/20231204193234/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-cantigny-2014)
 - [Brickmania's announcement of the concurrent First Division Museum display with NILTC members](https://brickmaniatoys.com/events-2014/)
 

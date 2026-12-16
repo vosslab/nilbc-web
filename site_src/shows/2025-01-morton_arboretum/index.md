@@ -76,7 +76,7 @@ Adam (Castle Collab), Anna, Derek (Castle Collab), DT, Jason, Jim, Kerry (Castle
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-01-morton_arboretum/photos/ferris_wheel_2025.webp"><img src="../../assets/images/shows/2025-01-morton_arboretum/photos/ferris_wheel_2025.webp" alt="A white Ferris wheel rises behind model railway tracks." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Ferris wheel by the railway.</figcaption>
+<figcaption>The Navy Pier Centennial Wheel by the railway.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-01-morton_arboretum/photos/red_dragon_2025.webp"><img src="../../assets/images/shows/2025-01-morton_arboretum/photos/red_dragon_2025.webp" alt="A large red brick-built dragon spreads its wings above a castle scene." width="1600" height="1200" loading="lazy"></a>

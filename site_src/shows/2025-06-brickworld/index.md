@@ -91,12 +91,12 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/knights_on_bridge_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/knights_on_bridge_2025.webp" alt="Knights with white eagles on black shields stand on a gray LEGO bridge over blue water." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2025-06-brickworld/photos/knights_on_bridge_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/knights_on_bridge_2025.webp" alt="Knights with white eagles on black shields stand on a gray LEGO bridge over blue water." width="1600" height="1210" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/village_market_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/village_market_2025.webp" alt="Striped market stalls and minifigure shoppers fill a wooded LEGO village square." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2025-06-brickworld/photos/village_market_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/village_market_2025.webp" alt="Striped market stalls and minifigure shoppers fill a wooded LEGO village square." width="1600" height="1210" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/two_masted_ship_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/two_masted_ship_2025.webp" alt="A brown two-masted LEGO ship sits in blue water beside a wooded bank." width="1600" height="1206" loading="lazy"></a>
@@ -107,12 +107,12 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/snowy_train_curve_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/snowy_train_curve_2025.webp" alt="Orange locomotives round a snowy LEGO railway curve through evergreen trees, below the club banner." width="1440" height="1440" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2025-06-brickworld/photos/snowy_train_curve_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/snowy_train_curve_2025.webp" alt="Orange locomotives round a snowy LEGO railway curve through evergreen trees, below the club banner." width="1600" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp" alt="A green-faced minifigure with a sword rides a large black spider in a brick-built forest." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Spider-riding swordsman. Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp" alt="A green-faced minifigure with a sword rides a large black spider in a brick-built forest." width="1600" height="1210" loading="lazy"></a>
+<figcaption>Spider-riding swordsman. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

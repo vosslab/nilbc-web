@@ -18,6 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2008-03-geneva/photos/city_blocks_and_parallel_tracks_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/city_blocks_and_parallel_tracks_2008.webp" alt="Parallel railway tracks run through dense city blocks and past a row of red buildings." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046792">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -85,38 +86,47 @@ breadcrumb_parent: shows/index.md
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/railway_and_brown_roof_2008.webp" alt="A railway curve passes a large building with a brown roof and flowering gardens." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046723">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/colorful_hangar_and_control_tower_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/colorful_hangar_and_control_tower_2008.webp" alt="A colorful brick-built hangar and tower beside the track." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046722">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/illuminated_underwater_scene_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/illuminated_underwater_scene_2008.webp" alt="An illuminated underwater scene below the exhibit table." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046733">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/desert_settlement_buildings_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/desert_settlement_buildings_2008.webp" alt="Tan and red buildings in a brick-built desert settlement." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046742">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/black_caped_figure_and_orange_craft_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/black_caped_figure_and_orange_craft_2008.webp" alt="A large black-caped figure behind a small orange craft." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046751">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/silver_train_by_city_homes_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/silver_train_by_city_homes_2008.webp" alt="A silver train passing rows of narrow city homes." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046757">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/yellow_vehicle_by_wooded_hillside_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/yellow_vehicle_by_wooded_hillside_2008.webp" alt="A yellow vehicle at the edge of a wooded hillside." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046779">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/crowded_blue_harbor_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/crowded_blue_harbor_2008.webp" alt="Boats and structures fill a crowded blue harbor." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046784">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/gray_car_by_pink_flowers_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/gray_car_by_pink_flowers_2008.webp" alt="A gray car passing a patch of pink flowers." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046798">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp" alt="Minifigure sailors stand by ladders and ropes aboard a brick-built ship." width="720" height="540" loading="lazy"></a>
-<figcaption>On deck aboard the model ship.</figcaption>
+<figcaption>On deck aboard the model ship. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046785">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails_2008.webp"><img src="../../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails_2008.webp" alt="Tree models flank the entrance to a model park beside the tracks." width="720" height="540" loading="lazy"></a>
-<figcaption>The entrance to the park.</figcaption>
+<figcaption>The entrance to the park. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046780">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 </div>
 
@@ -130,6 +140,6 @@ breadcrumb_parent: shows/index.md
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=306958) &middot; Brickshelf (Matt DeLanoy).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=306958)
 
 <!-- END GENERATED: show-photo-credit -->

@@ -53,7 +53,7 @@ The show took place at the Warrenville Park District Recreation Center,
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/rock_ridge_bank_2017.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/rock_ridge_bank_2017.webp" alt="Horse-drawn wagons pass the Rock Ridge bank and lumber yard along a tan street." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Rock Ridge bank and lumber yard.</figcaption>
+<figcaption>The bank and lumber yard in Rock Ridge from Blazing Saddles.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/holiday_street_2017.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/holiday_street_2017.webp" alt="Lit shopfronts and holiday wreaths line a curving street behind a small red building, with a yellow LEGO truck in the foreground." width="1600" height="1066" loading="lazy"></a>
@@ -76,16 +76,16 @@ The show took place at the Warrenville Park District Recreation Center,
 <figcaption>Model airport and runway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/eiffel_tower_rail_curve_2017.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/eiffel_tower_rail_curve_2017.webp" alt="Two tracks sweep around a brick-built Eiffel Tower and streets lined with holiday decorations." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Rail curve around the Eiffel Tower.</figcaption>
+<a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/david_bowie_thin_white_duke_mosaic_2017.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/david_bowie_thin_white_duke_mosaic_2017.webp" alt="A black-and-white brick portrait of David Bowie stands in front of the club banner." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Adam Myers&#x27;s mosaic of David Bowie as the Thin White Duke.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/blue_bass_and_white_flying_v_2017.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/blue_bass_and_white_flying_v_2017.webp" alt="A blue electric bass and a white V-shaped guitar, both built from bricks, rest on stands." width="1066" height="1600" loading="lazy"></a>
+<figcaption>Brick-built bass and Flying V guitar.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/castle_harbor_2017.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/castle_harbor_2017.webp" alt="Brown sailing ships moor beside the gray walls and blue-roofed towers of a brick-built castle." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Sailing ships at the castle harbor.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/skyscrapers_beside_tracks_2017.webp"><img src="../../assets/images/shows/2017-12-warrenville_lego_christmas/photos/skyscrapers_beside_tracks_2017.webp" alt="A row of skyscrapers surrounds a domed building, with a pair of railway tracks along the edge of the city." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Skyscrapers beside the railway.</figcaption>
 </figure>
 </div>
 
@@ -104,6 +104,6 @@ Explore [castle builds](../../builds/castles.md),
 
 ### Photo credit
 
-NILTC Facebook post.
+[Original club photos](https://www.facebook.com/media/set/?l=7e404cd1f0&set=a.1675567022508131&type=1) &middot; NILTC Facebook post.
 
 <!-- END GENERATED: show-photo-credit -->

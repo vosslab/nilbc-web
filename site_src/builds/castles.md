@@ -93,17 +93,17 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 <figure markdown="1">
 
-[![A close-up of a medieval LEGO cottage with a reddish-brown tiled roof, timber framing, and gray stonework.](../assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp){ width="1440" height="1089" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp)
+[![A close-up of a medieval LEGO cottage with a reddish-brown tiled roof, timber framing, and gray stonework.](../assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp){ width="1600" height="1211" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp)
 
-<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md). Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md). Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![A tall gray LEGO tower rises over a crowd of minifigures beside the library windows.](../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp)
+[![A tall gray LEGO tower rises over a crowd of minifigures beside the library windows.](../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp){ width="1600" height="1600" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp)
 
-<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). Tower beside the windows. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). Tower beside the windows. Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
@@ -111,15 +111,15 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A tan LEGO castle with crenellated towers, red flags, courtyards, a blue moat, and a landscaped green base.](../assets/images/shows/2011-03-geneva/photos/moat_castle_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/moat_castle_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4952612">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![A large red LEGO creature with yellow eyes, open jaws and white teeth looms above gray model equipment and town buildings.](../assets/images/shows/2011-04-geneva_history_center/photos/red_creature_over_town_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-04-geneva_history_center/photos/red_creature_over_town_2011.webp)
+[![Blue roofs top the towers of a gray castle with an arched gateway.](../assets/images/shows/2021-12-cantigny/photos/blue_roofed_castle_2021.webp){ width="1600" height="1147" loading="lazy" }](../assets/images/shows/2021-12-cantigny/photos/blue_roofed_castle_2021.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). Red creature detail. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [19th Annual LEGO Christmas Show - Cantigny, December 2021](../shows/2021-12-cantigny/index.md). Blue-roofed castle. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
@@ -127,7 +127,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A small glowing light sits beyond a brick-built arch and checkered floor.](../assets/images/shows/2010-07-barrington/photos/glowing_archway_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-07-barrington/photos/glowing_archway_2010.webp)
 
-<figcaption markdown="1"><em>From [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md). A light at the end of the archway. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md). A light at the end of the archway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4593060">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -143,7 +143,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A tan brick-built tower next to the railway.](../assets/images/shows/2009-12-cantigny/photos/tan_tower_by_railway_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-12-cantigny/photos/tan_tower_by_railway_2009.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2009](../shows/2009-12-cantigny/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2009](../shows/2009-12-cantigny/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4238210">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -151,7 +151,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A tan castle with towers and arched windows stands beside railway tracks.](../assets/images/shows/2010-12-cantigny/photos/castle_by_railway_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-12-cantigny/photos/castle_by_railway_2010.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). A tan castle with towers and arched windows stands beside railway tracks. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). A tan castle with towers and arched windows stands beside railway tracks. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4792678">NILTC archive</a>.</em></figcaption>
 
 </figure>
 
@@ -159,7 +159,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A black LEGO fortress in jagged gray cliffs with a central stairway, white spikes, skull shields, and orange flames.](../assets/images/shows/2011-03-geneva/photos/black_cliff_fortress_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/black_cliff_fortress_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4952615">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -167,7 +167,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A gray castle gatehouse and crenellated towers rise above rocky foundations, green plants and a small brown-roofed building.](../assets/images/shows/2011-12-cantigny/photos/castle_gatehouse_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/castle_gatehouse_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Castle exterior and entrance. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Castle exterior and entrance. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5295930">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -197,9 +197,9 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 <figure markdown="1">
 
-[![A red LEGO dragon stands above knights and shields on the walls of a gray castle.](../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements_2026.webp){ width="1385" height="1395" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements_2026.webp)
+[![Two red dragons perch on gray castle towers above cottages and a market street.](../assets/images/shows/2026-03-aurora/photos/dragons_above_castle_village_2026.webp){ width="970" height="1600" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/dragons_above_castle_village_2026.webp)
 
-<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). Dragon on the battlements. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). Dragons above the castle village. Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
@@ -207,7 +207,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A LEGO fantasy landscape combines timber-framed houses, a hilltop castle, wooded slopes, waterways and an arched railway viaduct.](../assets/images/shows/2011-09-crystal_lake/photos/fantasy_landscape_and_railway_viaduct_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-09-crystal_lake/photos/fantasy_landscape_and_railway_viaduct_2011.webp)
 
-<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2011](../shows/2011-09-crystal_lake/index.md). Fantasy landscape and railway viaduct. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2011](../shows/2011-09-crystal_lake/index.md). Fantasy landscape and railway viaduct. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185909">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -215,7 +215,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A large pale castle-like complex has blue pointed roofs, an arched entrance and a long dark-roofed hall beside railway tracks.](../assets/images/shows/2011-12-cantigny/photos/pale_castle_and_hall_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/pale_castle_and_hall_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Pale towers and hall. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Pale towers and hall. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5295246">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -223,7 +223,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![Open-backed castle rooms contain minifigures and furnishings beneath battlements and a pointed green turret.](../assets/images/shows/2011-12-cantigny/photos/castle_rooms_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/castle_rooms_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Castle rooms. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Castle rooms. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5295230">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -231,7 +231,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A pale gold-roofed building and formal planted garden stand below tall gray castle walls and towers.](../assets/images/shows/2011-12-cantigny/photos/castle_garden_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/castle_garden_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Building and formal garden. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Building and formal garden. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5295927">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -239,7 +239,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A gray LEGO castle with blue roofs rises above timber-framed houses and dense woodland inside curving railway tracks.](../assets/images/shows/2011-04-geneva_history_center/photos/castle_and_woodland_railway_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-04-geneva_history_center/photos/castle_and_woodland_railway_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). Castle and woodland section. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). Castle and woodland section. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010362">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -247,7 +247,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A tan Modulex castle with round towers, landscaped green grounds and a pale-blue moat beside the railway display.](../assets/images/shows/2011-06-brickworld/photos/brickworld_modulex_castle_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-06-brickworld/photos/brickworld_modulex_castle_2011.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Modulex castle. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Modulex castle. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071738">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -269,9 +269,9 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 <figure markdown="1">
 
-[![A wide view of the club layout with a blue-roofed castle, curving tracks, and tall green towers.](../assets/images/shows/2022-06-brickworld/photos/castle_layout_2022.webp){ width="1127" height="692" loading="lazy" }](../assets/images/shows/2022-06-brickworld/photos/castle_layout_2022.webp)
+[![Minifigures stand below a round stained-glass window on a gray and purple castle.](../assets/images/shows/2026-04-wheaton/photos/wheaton_gothic_castle_balcony_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-04-wheaton/photos/wheaton_gothic_castle_balcony_2026.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2022](../shows/2022-06-brickworld/index.md). Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Wheaton Public Library, April 2026](../shows/2026-04-wheaton/index.md). Minifigures on the Gothic castle balcony. Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
@@ -279,7 +279,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 [![A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge.](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp){ width="1600" height="819" loading="lazy" }](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp)
 
-<figcaption markdown="1"><em>From [Brick Days Omaha, April 2025](../shows/2025-04-brick_days/index.md). Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Brick Days Omaha, April 2025](../shows/2025-04-brick_days/index.md). Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 

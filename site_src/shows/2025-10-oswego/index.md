@@ -66,8 +66,8 @@ Anna, Celeste, Derek, Jason, Mark, Stash, Susan, Tyler.
 <figcaption>The four Hogwarts house towers at the Quidditch pitch. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp" alt="An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains." width="1600" height="1600" loading="lazy"></a>
-<figcaption>Heavy lift. Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp" alt="An orange brick-built helicopter carries a pumpkin-faced load on a platform hanging from chains." width="1600" height="1600" loading="lazy"></a>
+<figcaption>A jack-o&#x27;-lantern airlift. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp"><img src="../../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp" alt="Freight cars, a red caboose and blue locomotives line parallel LEGO tracks beside a gray industrial building." width="1600" height="1575" loading="lazy"></a>

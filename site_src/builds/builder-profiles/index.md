@@ -18,7 +18,7 @@ to browse them by theme.
 <article class="builder-profile" markdown="1">
 
 <figure class="builder-profile__photo">
-<img src="../../assets/images/builders/matt-delanoy.jpg" width="1024" height="662" alt="A gray LEGO castle with blue roofs and orange trees beside a moat." fetchpriority="high">
+<a href="../../assets/images/builders/matt-delanoy.jpg" data-photo-viewer-link><img src="../../assets/images/builders/matt-delanoy.jpg" width="1024" height="662" alt="A gray LEGO castle with blue roofs and orange trees beside a moat." fetchpriority="high"></a>
 <figcaption>Chateau Guillard - South side <span class="builder-profile__credit">Photo credit &middot; <a href="https://www.flickr.com/photos/pepa_quin/51699768576/">Matt De Lanoy</a> &middot; <a href="https://creativecommons.org/licenses/by-nd/2.0/">CC BY-ND 2.0</a></span></figcaption>
 </figure>
 
@@ -35,8 +35,8 @@ Matt's interview discusses Chateau Guillard, its trees, and a future forest scen
 <article class="builder-profile" markdown="1">
 
 <figure class="builder-profile__photo">
-<img src="../../assets/images/standards/skyscrapers_display.webp" width="600" height="381" alt="A black LEGO skyscraper with twin antennas rises above a city display.">
-<figcaption>Roger Snow&#x27;s nine-foot Sears Tower in the club skyline. <span class="builder-profile__credit">Photo credit &middot; NILTC archive</span></figcaption>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp" data-photo-viewer-link><img src="../../assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp" width="1600" height="1067" alt="The black Sears Tower model rises above the club&#x27;s city and railway."></a>
+<figcaption>Roger Snow&#x27;s Sears Tower and the club railway at Brickworld in June 2009. <span class="builder-profile__credit">Photo credit &middot; <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4194567">Brickshelf (Kevin K.)</a></span></figcaption>
 </figure>
 
 ## Roger Snow { #roger-snow }
@@ -52,7 +52,7 @@ Roger's interview discusses the NeotroN Off World Mining Camp and plans for revi
 <article class="builder-profile" markdown="1">
 
 <figure class="builder-profile__photo">
-<img src="../../assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp" width="900" height="600" alt="White lights outline a LEGO Eiffel Tower above a dark Paris street scene." loading="lazy">
+<a href="../../assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp" data-photo-viewer-link><img src="../../assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp" width="900" height="600" alt="White lights outline a LEGO Eiffel Tower above a dark Paris street scene." loading="lazy"></a>
 <figcaption>The LEGO Eiffel Tower, lit by JIM at Brickworld Chicago 2016. <span class="builder-profile__credit">Photo credit &middot; NILTC</span></figcaption>
 </figure>
 
@@ -69,7 +69,7 @@ JIM's interview discusses LEGO versions of the Eiffel Tower, Chicago's Prudentia
 <article class="builder-profile" markdown="1">
 
 <figure class="builder-profile__photo">
-<img src="../../assets/images/club/prairie_style_houses_2014.webp" width="900" height="600" alt="Two tan brick-built houses have broad, low roofs and front gardens. One has a stairway to its porch." loading="lazy">
+<a href="../../assets/images/club/prairie_style_houses_2014.webp" data-photo-viewer-link><img src="../../assets/images/club/prairie_style_houses_2014.webp" width="900" height="600" alt="Two tan brick-built houses have broad, low roofs and front gardens. One has a stairway to its porch." loading="lazy"></a>
 <figcaption>Kevin Koehler&#x27;s Prairie-style houses, photographed in 2014. <span class="builder-profile__credit">Photo credit &middot; NILTC website</span></figcaption>
 </figure>
 
@@ -86,7 +86,7 @@ Kevin's interview discusses original Prairie-style architecture and recognizable
 <article class="builder-profile" markdown="1">
 
 <figure class="builder-profile__photo">
-<img src="../../assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp" width="958" height="701" alt="A group poses behind three brick-built guitars, with a white V-shaped guitar in the center." loading="lazy">
+<a href="../../assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp" data-photo-viewer-link><img src="../../assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp" width="958" height="701" alt="A group poses behind three brick-built guitars, with a white V-shaped guitar in the center." loading="lazy"></a>
 <figcaption>Chris Rozek&#x27;s white Gibson Flying V is the center guitar. <span class="builder-profile__credit">Photo credit &middot; NILTC website</span></figcaption>
 </figure>
 

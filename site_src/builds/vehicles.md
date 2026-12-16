@@ -16,7 +16,7 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![A red-walled LEGO motorcycle shop contains colorful motorcycles, helmet displays, a sales desk and minifigures.](../assets/images/shows/2003-12-midwest_lego_train/photos/motorcycle_shop_interior_2003.webp){ width="640" height="480" }](../assets/images/shows/2003-12-midwest_lego_train/photos/motorcycle_shop_interior_2003.webp)
 
-<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Motorcycle shop. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Motorcycle shop. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592963">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -24,7 +24,7 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![A black hot rod on the model street.](../assets/images/shows/2005-02-geneva/photos/black_hot_rod_model_street_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-02-geneva/photos/black_hot_rod_model_street_2005.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1104014">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -32,7 +32,7 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![Tan brick-built utility vehicles ride on model flatcars.](../assets/images/shows/2005-03-all_american_railroad/photos/military_vehicles_by_rail_2005.webp){ width="1600" height="891" loading="lazy" }](../assets/images/shows/2005-03-all_american_railroad/photos/military_vehicles_by_rail_2005.webp)
 
-<figcaption markdown="1"><em>From [All American Railroad Show, March 2005](../shows/2005-03-all_american_railroad/index.md). Vehicles on flatcars. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [All American Railroad Show, March 2005](../shows/2005-03-all_american_railroad/index.md). Vehicles on flatcars. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1142671">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -40,7 +40,7 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![A white trailer with a BrickJournal logo.](../assets/images/shows/2006-02-geneva/photos/brickjournal_logo_trailer_2006.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2006-02-geneva/photos/brickjournal_logo_trailer_2006.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2006](../shows/2006-02-geneva/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2006](../shows/2006-02-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613552">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -48,7 +48,7 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![A yellow LEGO delivery truck between city buildings.](../assets/images/shows/2007-04-geneva_history_center/photos/yellow_delivery_truck_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/yellow_delivery_truck_2007.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461356">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -56,15 +56,15 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![An orange-and-white truck stands beside minifigures and pumpkins on the layout.](../assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins_2008.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins_2008.webp)
 
-<figcaption markdown="1"><em>From [St. Charles Public Library, January 2008](../shows/2008-01-st_charles/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [St. Charles Public Library, January 2008](../shows/2008-01-st_charles/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919847">Brickshelf (Matt DeLanoy)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Colorful LEGO sports cars stand in two rows along a gray tiled lane.](../assets/images/shows/2026-03-aurora/photos/sports_car_lineup_2026.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/sports_car_lineup_2026.webp)
+[![Colorful sports cars line up beside a model Octan service station and city street.](../assets/images/shows/2026-12-glendale_heights/photos/service_station_and_sports_cars_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-12-glendale_heights/photos/service_station_and_sports_cars_2026.webp)
 
-<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). Sports car lineup. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Glenside Library, December 2026](../shows/2026-12-glendale_heights/index.md). Sports cars at the service station. Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
@@ -80,7 +80,7 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![A black-and-white truck and a yellow vehicle travel along a model city street.](../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection_2009.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md). Traffic on a model street. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md). Traffic on a model street. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4205753">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -88,15 +88,15 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![A white tractor-trailer outside a brick-built garage.](../assets/images/shows/2009-09-southland_model_train/photos/tractor_trailer_at_garage_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-09-southland_model_train/photos/tractor_trailer_at_garage_2009.webp)
 
-<figcaption markdown="1"><em>From [Southland Model Train Show, September 2009](../shows/2009-09-southland_model_train/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Southland Model Train Show, September 2009](../shows/2009-09-southland_model_train/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4202804">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![A red model car with white wheels has exposed engine components in its front compartment.](../assets/images/shows/2011-12-cantigny/photos/red_hot_rod_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/red_hot_rod_2011.webp)
+[![An orange and black Mazda RX-7 model sits outside a corner shop with a red awning.](../assets/images/shows/2011-12-cantigny/photos/veilside_mazda_rx7_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/veilside_mazda_rx7_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Red car. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Chris Rozek&#x27;s VeilSide Mazda RX-7 from Tokyo Drift. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5295843">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -104,7 +104,7 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![A red model car passes a house with an open garage and planted garden.](../assets/images/shows/2011-02-lombard/photos/red_roadster_at_garage_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-02-lombard/photos/red_roadster_at_garage_2011.webp)
 
-<figcaption markdown="1"><em>From [Helen Plum Library - Lombard, February 2011](../shows/2011-02-lombard/index.md). A roadster in front of the garage. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Helen Plum Library - Lombard, February 2011](../shows/2011-02-lombard/index.md). A roadster in front of the garage. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4904876">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -112,15 +112,15 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 [![A blue-and-white LEGO Culver&#x27;s restaurant, roadside sign, trucks, and motorcycles beside curved railway tracks.](../assets/images/shows/2011-03-geneva/photos/culvers_restaurant_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/culvers_restaurant_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4952527">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Trees and pink flower beds run down the middle of a broad brick-built boulevard.](../assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-04-johnsburg/photos/flowers_in_model_boulevard_2011.webp)
+[![A blue brick-built Volkswagen van with a white roof sits behind its exhibit placard.](../assets/images/shows/2014-06-brickworld/photos/dharma_initiative_van_2014.webp){ width="1600" height="1288" loading="lazy" }](../assets/images/shows/2014-06-brickworld/photos/dharma_initiative_van_2014.webp)
 
-<figcaption markdown="1"><em>From [Johnsburg Public Library, April 2011](../shows/2011-04-johnsburg/index.md). A planted median on the city boulevard. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2014](../shows/2014-06-brickworld/index.md). Brian Williams&#x27;s Dharma Initiative van from Lost. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=6111360">Kevin K. via Brickshelf</a>.</em></figcaption>
 
 </figure>
 
@@ -134,9 +134,9 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 <figure markdown="1">
 
-[![An orange LEGO car tilts above a brown bridge beside a cyclist on a tan path.](../assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge_2026.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2026-05-algonquin/photos/orange_car_by_the_bridge_2026.webp)
+[![A gray brick-built DeLorean time machine with exposed cables and a lightning rod sits on a city street.](../assets/images/shows/2018-12-cantigny/photos/delorean_time_machine_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-12-cantigny/photos/delorean_time_machine_2018.webp)
 
-<figcaption markdown="1"><em>From [Algonquin Area Public Library, May 2026](../shows/2026-05-algonquin/index.md). Orange car by the bridge. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [17th Annual LEGO Christmas Show - Cantigny, December 2018](../shows/2018-12-cantigny/index.md). DeLorean time machine. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
@@ -262,9 +262,9 @@ Cars, trucks, construction equipment, and other rolling creations from club disp
 
 <figure markdown="1">
 
-[![A large black LEGO cicada with red eyes stands on a blue rooftop beside a Culver&#x27;s sign.](../assets/images/shows/2024-06-brickworld/photos/cicada_on_roof_2024.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2024-06-brickworld/photos/cicada_on_roof_2024.webp)
+[![Minifigures with doughnuts and coffee stand behind two white model police cars with red and blue lights.](../assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars_2026.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/donuts_and_police_cars_2026.webp)
 
-<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2024](../shows/2024-06-brickworld/index.md). Credit: NILTC Instagram post.</em></figcaption>
+<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). Doughnuts and police cars. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 

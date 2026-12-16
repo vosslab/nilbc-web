@@ -19,8 +19,8 @@ Wheeling, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2007-06-brickworld/photos/inaugural_brickworld_train_car_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/inaugural_brickworld_train_car_2007.webp" alt="A white and black freight car carries the Brickworld logo." width="800" height="600" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<a href="../../assets/images/shows/2007-06-brickworld/photos/club_banner_over_the_finished_layout_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/club_banner_over_the_finished_layout_2007.webp" alt="The club banner hangs above a city layout with a tall black skyscraper and a riverfront." width="864" height="648" fetchpriority="high"></a>
+<figcaption>The club&#x27;s finished layout at the first Brickworld. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2595377">Brickshelf (Matt De Lanoy)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -85,48 +85,48 @@ Wheeling, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-06-brickworld/photos/convention_train_layout_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/convention_train_layout_2007.webp" alt="A broad view of the railway models on display in a Brickworld ballroom." width="864" height="648" loading="lazy"></a>
-<figcaption>Train displays at the first Brickworld. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp" alt="Eight club members pose beneath their Northern Illinois LEGO Train Club banner between two model displays." width="864" height="648" loading="lazy"></a>
+<figcaption>Club members beside their layout at the first Brickworld. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2627573">Brickshelf (Matt De Lanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-06-brickworld/photos/club_skyscrapers_railway_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/club_skyscrapers_railway_2007.webp" alt="A wide view of the club&#x27;s skyscrapers and railway." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2595363">Brickshelf (Matt De Lanoy)</a>.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2007-06-brickworld/photos/inaugural_brickworld_train_car_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/inaugural_brickworld_train_car_2007.webp" alt="A white and black freight car carries the Brickworld logo." width="800" height="600" loading="lazy"></a>
+<figcaption>The event freight car. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2758242">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-06-brickworld/photos/red_passenger_car_steam_locomotive_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/red_passenger_car_steam_locomotive_2007.webp" alt="A red passenger car beside a black steam locomotive." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2759119">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-06-brickworld/photos/black_red_model_train_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/black_red_model_train_2007.webp" alt="A black and red model train on a curved track." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2759354">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/triwizard_dragon_arena_2007.webp" alt="Brick-built Harry, Ron and Hermione tower over a dragon arena with spectator stands." width="800" height="600" loading="lazy"></a>
-<figcaption>The Triwizard dragon arena from Harry Potter and the Goblet of Fire. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>The Triwizard dragon arena from Harry Potter and the Goblet of Fire. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2759123">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-06-brickworld/photos/yellow_truck_city_crossing_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/yellow_truck_city_crossing_2007.webp" alt="A yellow truck approaching a city crossing." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<a href="../../assets/images/shows/2007-06-brickworld/photos/star_wars_docking_bay_and_market_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/star_wars_docking_bay_and_market_2007.webp" alt="The Millennium Falcon sits in a round docking bay beside tan buildings and minifigures." width="864" height="648" loading="lazy"></a>
+<figcaption>A Star Wars display beside the club railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2595419">Brickshelf (Matt De Lanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-06-brickworld/photos/yellow_figure_skyscraper_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/yellow_figure_skyscraper_2007.webp" alt="A yellow figure hanging from the face of a skyscraper." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp" alt="Eight club members pose beneath their Northern Illinois LEGO Train Club banner between two model displays." width="864" height="648" loading="lazy"></a>
-<figcaption>Club members beside their layout at the first Brickworld. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2007-06-brickworld/photos/best_layout_trophy_on_skyscraper_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/best_layout_trophy_on_skyscraper_2007.webp" alt="A yellow figure on a black skyscraper stands on a plaque marked Best Layout Brickworld 2007." width="864" height="648" loading="lazy"></a>
+<figcaption>The Best Layout trophy on the skyscraper model. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2595378">Brickshelf (Matt De Lanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-06-brickworld/photos/downtown_railway_corner_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/downtown_railway_corner_2007.webp" alt="The tracks curve below a gray corner building and a row of brick-built skyscrapers." width="864" height="648" loading="lazy"></a>
-<figcaption>The railway rounds a downtown corner. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>The railway rounds a downtown corner. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2595380">Brickshelf (Matt De Lanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-06-brickworld/photos/flowers_by_the_tracks_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/flowers_by_the_tracks_2007.webp" alt="Beds of pink flowers and a white building sit beside several tracks." width="864" height="648" loading="lazy"></a>
-<figcaption>Flower beds beside the railway. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Flower beds beside the railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2595438">Brickshelf (Matt De Lanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-06-brickworld/photos/millennium_falcon_escapes_space_slug_2007.webp"><img src="../../assets/images/shows/2007-06-brickworld/photos/millennium_falcon_escapes_space_slug_2007.webp" alt="A small brick-built Millennium Falcon escapes a toothy space creature against a black star field." width="864" height="648" loading="lazy"></a>
-<figcaption>Matt DeLanoy&#x27;s glow-in-the-dark Falcon Escape vignette. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Matt DeLanoy&#x27;s glow-in-the-dark Falcon Escape vignette. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2613886">Brickshelf (Matt De Lanoy)</a>.</figcaption>
 </figure>
 </div>
 
@@ -151,6 +151,6 @@ Wheeling, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=279020)
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=262758)
 
 <!-- END GENERATED: show-photo-credit -->

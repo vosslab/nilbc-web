@@ -94,8 +94,8 @@ Oak Lawn
 <figcaption>Shops and parking lot.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp" alt="A red-roofed courtyard opens onto a sandy street beside railway tracks." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Desert town courtyard.</figcaption>
+<a href="../../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp" alt="Balcony railings and an audience are visible inside a roofless Western saloon along the railway." width="1600" height="1066" loading="lazy"></a>
+<figcaption>The saloon in Matt De Lanoy&#x27;s Rock Ridge layout from Blazing Saddles.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-04-oak_lawn/photos/freight_yard_and_factory_2018.webp"><img src="../../assets/images/shows/2018-04-oak_lawn/photos/freight_yard_and_factory_2018.webp" alt="Passenger and freight trains line parallel tracks beside a gray and orange factory." width="1600" height="1066" loading="lazy"></a>

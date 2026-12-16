@@ -21,6 +21,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/elevated_city_railway_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/elevated_city_railway_2005.webp" alt="An elevated railway curves between tall city buildings at the train show." width="890" height="668" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1403243">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -87,38 +88,47 @@ and the public hours.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/cinema_and_park_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/cinema_and_park_2005.webp" alt="A red cinema sign faces a green park filled with minifigures." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1403269">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/gray_cathedral_railway_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/gray_cathedral_railway_2005.webp" alt="A gray cathedral beside the railway." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1403239">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/colorful_minifigures_stands_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/colorful_minifigures_stands_2005.webp" alt="A colorful group of minifigures in the stands." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1405135">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/black_steam_locomotive_red_rods_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/black_steam_locomotive_red_rods_2005.webp" alt="A black steam locomotive with red driving rods." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1405140">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2005-09-southland_model_train/photos/white_armored_figures_hillside_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/white_armored_figures_hillside_2005.webp" alt="White-armored figures marching around a green hillside." width="668" height="890" loading="lazy"></a>
+<a href="../../assets/images/shows/2005-09-southland_model_train/photos/skeletons_on_a_hillside_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/skeletons_on_a_hillside_2005.webp" alt="Skeletons follow a white-hooded figure around a green hillside." width="668" height="890" loading="lazy"></a>
+<figcaption>A skeleton parade. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1405144">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/white_ship_harbor_cranes_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/white_ship_harbor_cranes_2005.webp" alt="A white ship with cranes in blue brick-built water." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1403266">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/tall_red_roof_house_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/tall_red_roof_house_2005.webp" alt="A tall brick-built house with a red roof." width="668" height="890" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1405149">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/red_storefront_garden_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/red_storefront_garden_2005.webp" alt="Minifigures outside a red storefront and garden." width="668" height="890" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1405150">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/red_locomotive_railway_tunnel_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/red_locomotive_railway_tunnel_2005.webp" alt="A red locomotive seen through a railway tunnel." width="668" height="890" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1405152">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/stormtrooper_theater_line_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/stormtrooper_theater_line_2005.webp" alt="White-armored minifigures line up under a red theater marquee." width="890" height="668" loading="lazy"></a>
-<figcaption>A theater queue of stormtroopers.</figcaption>
+<figcaption>A theater queue of stormtroopers. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1403245">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-09-southland_model_train/photos/sea_monster_canals_2005.webp"><img src="../../assets/images/shows/2005-09-southland_model_train/photos/sea_monster_canals_2005.webp" alt="A dark brick-built sea creature rises beside a small boat and a waterfront building." width="890" height="668" loading="lazy"></a>
-<figcaption>A sea creature beside the boat.</figcaption>
+<figcaption>A sea creature beside the boat. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1405147">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 
@@ -139,6 +149,6 @@ and the public hours.
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=146780) &middot; Brickshelf (Kenn).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=146780)
 
 <!-- END GENERATED: show-photo-credit -->

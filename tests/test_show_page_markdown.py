@@ -109,6 +109,70 @@ def test_shared_photo_credit_preserves_uploader_without_claiming_photography() -
 	assert linked_images and all(target == source for target, source in linked_images)
 
 
+def test_linked_photo_attribution_stays_with_each_show_figure() -> None:
+	"""Keep reusable licensed photos credited without a duplicate gallery footer."""
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	photo = {
+		"path": "photos/display.webp", "alt": "LEGO display", "width": 800, "height": 600,
+		"caption": "Display overview.", "credit": "Example photographer",
+		"source_url": "https://example.org/photo", "license": "CC BY-SA 2.0",
+		"license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+		"changes": "Resized and converted to WebP.",
+	}
+	regions = photo_module["show_photo_regions"]({"show": {"images": [photo]}})["show"]
+	figure = regions["show-photos"]
+	assert 'Photo by <a href="https://example.org/photo">Example photographer</a>' in figure
+	assert '(<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>).' in figure
+	assert "Resized and converted to WebP." in figure
+	assert "show-photo-credit" not in regions
+
+
+def test_cross_show_gallery_keeps_linked_photo_attribution() -> None:
+	"""The archive gallery keeps the license record when it reuses a marked photo."""
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	show = type("Show", (), {
+		"id": "sample", "name": "Sample Library", "start": __import__("datetime").date(2026, 1, 1), "data": {},
+	})
+	image = {
+		"path": "assets/images/shows/sample/photos/display.webp", "alt": "LEGO display",
+		"width": 800, "height": 600, "gallery": True, "credit": "A & B <Photos>",
+		"source_url": "https://example.org/photo?a=1&b=2", "license": "CC BY-SA 2.0",
+		"source_title": "Display <overview>",
+		"license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+		"changes": "Resized and converted to WebP.",
+	}
+	markdown = photo_module["gallery_markdown"]([show], {"sample": {"images": [image]}})
+	assert 'href="https://example.org/photo?a=1&amp;b=2"' in markdown
+	assert "A &amp; B &lt;Photos&gt;" in markdown
+	assert ">Display &lt;overview&gt;</a>" in markdown
+	assert "CC BY-SA 2.0" in markdown and "Resized and converted to WebP." in markdown
+
+
+@pytest.mark.parametrize(("attribution", "message"), [
+	({"credit": "Example photographer", "source_url": "file:///tmp/photo"}, "HTTP\\(S\\) URL"),
+	({"credit": "Example photographer", "license": "CC BY-SA 2.0"}, "license and license_url"),
+	({"credit": "Example photographer", "changes": "Resized."}, "linked attribution needs a source_url"),
+	({"changes": "<em>resized</em>"}, "linked attribution needs a non-empty credit"),
+])
+def test_show_photo_linked_attribution_requires_safe_complete_fields(
+	tmp_path: pathlib.Path, attribution: dict[str, str], message: str,
+) -> None:
+	"""Reject unsafe links and incomplete public photo license records."""
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	show = CATALOG[0]
+	path = f"assets/images/shows/{show.id}/photos/display_{show.start.year}.webp"
+	asset = tmp_path / "site_src" / path
+	asset.parent.mkdir(parents=True)
+	asset.touch()
+	data = tmp_path / "data" / "show_media.yml"
+	data.parent.mkdir()
+	photo = {"path": path, "alt": "LEGO display", "width": 800, "height": 600, **attribution}
+	data.write_text(yaml.safe_dump({show.id: {"images": [photo]}}), encoding="utf-8")
+
+	with pytest.raises(ValueError, match=message):
+		photo_module["load_media"](tmp_path, [show])
+
+
 def test_flyer_leads_while_first_show_photo_remains_in_gallery() -> None:
 	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
 	image = {"path": "display.webp", "alt": "LEGO display", "width": 800, "height": 600}
@@ -150,6 +214,34 @@ def test_show_photo_catalog_enforces_export_contract(
 		photo_module["load_media"](tmp_path, [show])
 
 
+@pytest.mark.parametrize(("stems", "message"), [
+	(("first", "first"), "repeats the registered public photo path"),
+	(("first", "second"), "duplicates the public photo bytes"),
+])
+def test_show_photo_catalog_rejects_duplicate_public_photos(
+	tmp_path: pathlib.Path, stems: tuple[str, str], message: str,
+) -> None:
+	"""Register each public show photograph once, including retained archive photos."""
+	photo_module = runpy.run_path(str(shows.ROOT / "devel" / "show_photos.py"))
+	show = CATALOG[0]
+	folder = f"assets/images/shows/{show.id}/photos"
+	photos = []
+	filenames = tuple(f"{stem}_{show.start.year}.webp" for stem in stems)
+	for filename in filenames:
+		path = f"{folder}/{filename}"
+		photos.append({"path": path, "alt": "LEGO display", "width": 1600, "height": 1200})
+		asset = tmp_path / "site_src" / path
+		asset.parent.mkdir(parents=True, exist_ok=True)
+		asset.write_bytes(b"same public photo")
+	data = tmp_path / "data/show_media.yml"
+	data.parent.mkdir()
+	data.write_text(yaml.safe_dump({show.id: {"images": [photos[0]], "archive_images": [photos[1]]}}), encoding="utf-8")
+
+	with pytest.raises(ValueError, match=message) as error:
+		photo_module["load_media"](tmp_path, [show])
+	assert all(filename in str(error.value) for filename in filenames)
+
+
 @pytest.mark.parametrize(("filename", "valid"), [
 	("step_01_tail_base.webp", True),
 	("step-01.webp", False),
@@ -173,6 +265,28 @@ def test_public_matchstick_instruction_image_paths_are_explicitly_validated(
 	else:
 		with pytest.raises(ValueError, match="subject-based|invalid location"):
 			photo_module["load_media"](tmp_path, [CATALOG[0]])
+
+
+def test_venue_photo_uses_configured_subject_filename(tmp_path: pathlib.Path) -> None:
+	"""Use the configured photo even when its filename differs from the venue identifier."""
+	venue_photos = runpy.run_path(str(shows.ROOT / "devel" / "venue_photos.py"))
+	show = next(show for show in CATALOG if show.venue_id == "ahml")
+	path = "assets/images/venues/arlington_heights_memorial_library_2020.webp"
+	photo = {
+		"path": path, "title": "Arlington Heights Memorial Library", "alt": "Library exterior",
+		"year": 2020, "credit": "Example photographer", "source_url": "https://example.org/photo",
+		"license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/",
+		"width": 1600, "height": 1000,
+	}
+	asset = tmp_path / "site_src" / path
+	asset.parent.mkdir(parents=True)
+	asset.touch()
+	catalog_path = tmp_path / "data" / "venue_photos.yml"
+	catalog_path.parent.mkdir()
+	catalog_path.write_text(yaml.safe_dump({show.venue_id: photo}), encoding="utf-8")
+	selected = venue_photos["load_venue_photos"](tmp_path, [show])[show.venue_id]
+	markup = venue_photos["venue_photo_markdown"](show, selected)
+	assert f'href="../../{path}"' in markup and f'src="../../{path}"' in markup
 
 
 @pytest.mark.parametrize("show", CATALOG, ids=lambda show: show.id)

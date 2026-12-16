@@ -487,6 +487,30 @@ test("Past shows scrolls inside the table without overflowing the page on a phon
   await expect(page.locator("#show-archive-scroll-hint")).toBeVisible();
 });
 
+test("a builder profile opens its credited photo in the keyboard-accessible viewer", async ({
+  page,
+}) => {
+  await page.goto("/builds/builder-profiles/");
+  const profile = page.locator(".builder-profile").filter({
+    has: page.getByRole("heading", { name: "Roger Snow", exact: true }),
+  });
+  const photo = profile.locator("a[data-photo-viewer-link]");
+  const imageUrl = await photo.getAttribute("href");
+
+  await photo.focus();
+  await page.keyboard.press("Enter");
+  const viewer = page.getByRole("dialog", { name: "Photo viewer", exact: true });
+  await expect(viewer).toBeVisible();
+  const download = viewer.getByRole("link", { name: "Download photo" });
+  const currentPhoto = await download.evaluate((link: HTMLAnchorElement) => link.href);
+  expect(currentPhoto).toBe(new URL(imageUrl!, page.url()).href);
+  await expect(viewer.getByRole("link", { name: "Brickshelf (Kevin K.)" })).toBeVisible();
+
+  await page.keyboard.press("Escape");
+  await expect(viewer).toBeHidden();
+  await expect(photo).toBeFocused();
+});
+
 test("an archived show opens a gallery photo from the keyboard without JavaScript", async ({
   browser,
 }) => {

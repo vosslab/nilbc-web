@@ -28,7 +28,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner_2012.webp"><img src="../../assets/images/shows/2012-12-cantigny/photos/cantigny_layout_corner_2012.webp" alt="Tracks curve around a model street and a broad red building, with wreaths hanging in the windows behind the display." width="864" height="648" fetchpriority="high"></a>
-<figcaption>A corner of Matt&#x27;s layout.</figcaption>
+<figcaption>A corner of Matt&#x27;s layout. Photo by Matt De Lanoy, <a href="https://www.flickr.com/photos/pepa_quin/8266821999/">Last Layout of 2012</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -67,6 +67,7 @@ breadcrumb_parent: shows/index.md
 - [Builder interviews and display tour](https://www.youtube.com/watch?v=EHqW6MXctMo)
 - [The club's harbor and railway displays, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/10766246973/)
 - [Ray in the Fifth Element ballroom, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/8267888618/)
+- [Matt De Lanoy's pre-show preview of Fhloston Paradise](https://www.flickr.com/photos/pepa_quin/8246599327/)
 - [Brickmania's World War II landing ship](https://www.youtube.com/watch?v=_HlR_iq5Y4I)
 - [Brickmania's photograph of its landing ship at Cantigny](https://brickmaniatoys.com/2013/01/01/2012-year-in-review/cantigny2012/)
 - [Indiana Jones display](https://www.youtube.com/watch?v=uuLhlfdnL8Q)
@@ -76,8 +77,6 @@ breadcrumb_parent: shows/index.md
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-Matt De Lanoy.
 
 <!-- END GENERATED: show-photo-credit -->

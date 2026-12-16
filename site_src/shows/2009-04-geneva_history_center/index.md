@@ -18,6 +18,7 @@ Geneva, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/white_scene_with_curving_trains_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/white_scene_with_curving_trains_2009.webp" alt="Trains curve around a white brick-built scene at the history center." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4205112">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -81,42 +82,47 @@ Geneva, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_history_center_club_group_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_history_center_club_group_2009.webp" alt="Club members pose in two rows under a Northern Illinois LEGO Train Club show banner." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Club members outside the Geneva History Center.</figcaption>
+<figcaption>Club members outside the Geneva History Center. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4203741">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp" alt="A brick-built Fabyan Windmill stands beside rows of trains, including Thomas the Tank Engine." width="1600" height="814" loading="lazy"></a>
-<figcaption>The Fabyan Windmill beside the rail yard.</figcaption>
+<figcaption>The Fabyan Windmill beside the rail yard. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4206405">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/open_backed_furnished_building_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/open_backed_furnished_building_2009.webp" alt="An open-backed building with furniture and minifigures." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4203955">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/red_vehicles_in_garage_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/red_vehicles_in_garage_2009.webp" alt="Red and orange vehicles in a model garage scene." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/indiana_jones_temple_golden_idol_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/indiana_jones_temple_golden_idol_2009.webp" alt="A golden idol sits on a pedestal inside a brick-built temple with gray walls and vines." width="1600" height="1473" loading="lazy"></a>
+<figcaption>The golden idol from Raiders of the Lost Ark. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4204133">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp" alt="A model of the Venice Public Library with white columns." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp" alt="White columns frame an open library model with a glowing stained-glass window and a minifigure at a floor hatch." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The Venice library from Indiana Jones and the Last Crusade. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4204132">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/black_steam_locomotive_front_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/black_steam_locomotive_front_2009.webp" alt="A black steam locomotive seen from the front." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4204945">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp" alt="A brick-built Prairie-style house has layered gray roofs, red window sills, and flowers along its walls." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A model of Geneva&#x27;s August Wilson House.</figcaption>
+<figcaption>A model of Geneva&#x27;s August Wilson House. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4206406">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/rebel_crew_beside_falcon_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/rebel_crew_beside_falcon_2009.webp" alt="A group of Star Wars minifigures stands beside the Millennium Falcon in a white brick-built hangar." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Rebel crew members beside the Millennium Falcon.</figcaption>
+<figcaption>Rebel crew members beside the Millennium Falcon. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4204041">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/red_steam_train_by_blue_roof_village_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/red_steam_train_by_blue_roof_village_2009.webp" alt="A red steam train next to a village with blue roofs." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4206407">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/blue_glass_front_building_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/blue_glass_front_building_2009.webp" alt="A blue and gray model building has wide translucent wall panels." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A brick-built building with a blue facade.</figcaption>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_great_hall_and_classroom_cutaway_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_great_hall_and_classroom_cutaway_2009.webp" alt="An open-backed Hogwarts model shows the Great Hall, a room with bookshelves, and classrooms across three sections." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Inside Hogwarts, from the Great Hall to the classrooms. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4204088">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/two_vehicles_at_intersection_2009.webp" alt="A black-and-white truck and a yellow vehicle travel along a model city street." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Traffic on a model street.</figcaption>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_lake_giant_squid_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_lake_giant_squid_2009.webp" alt="Black tentacles rise from a blue brick-built lake beside a brown boat and curved railway tracks." width="1600" height="993" loading="lazy"></a>
+<figcaption>The giant squid in the lake at Hogwarts. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4205954">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -130,6 +136,6 @@ Geneva, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=408944) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=408944)
 
 <!-- END GENERATED: show-photo-credit -->

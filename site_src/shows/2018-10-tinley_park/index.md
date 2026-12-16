@@ -55,8 +55,8 @@ Tinley Park
 <figcaption>Country scene beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge_2018.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge_2018.webp" alt="A brown sailing ship sits beneath a green bridge across blue water." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Sailing ship under the bridge.</figcaption>
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/red_boat_beneath_green_bridge_2018.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/red_boat_beneath_green_bridge_2018.webp" alt="A red brick-built boat with white mooring chains sits beneath a green bridge across blue water." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Boat beneath the railway bridge.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-10-tinley_park/photos/red_and_white_civic_building_2018.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/red_and_white_civic_building_2018.webp" alt="A red brick facade with white columns overlooks a busy model street." width="1600" height="1066" loading="lazy"></a>
@@ -79,8 +79,8 @@ Tinley Park
 <figcaption>Ghostbusters car.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-10-tinley_park/photos/gas_station_and_shops_2018.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/gas_station_and_shops_2018.webp" alt="A yellow service station canopy stands by a row of shops and a crossing." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Service station and shops.</figcaption>
+<a href="../../assets/images/shows/2018-10-tinley_park/photos/medieval_village_and_fields_2018.webp"><img src="../../assets/images/shows/2018-10-tinley_park/photos/medieval_village_and_fields_2018.webp" alt="Half-timbered buildings and thatched cottages surround a wheat field and a wooded path." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Medieval village and fields.</figcaption>
 </figure>
 </div>
 

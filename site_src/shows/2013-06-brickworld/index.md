@@ -29,7 +29,7 @@ Schaumburg, IL, 60173
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2013-06-brickworld/photos/brickworld_club_layout_2013.webp"><img src="../../assets/images/shows/2013-06-brickworld/photos/brickworld_club_layout_2013.webp" alt="Trains and city buildings line a long convention display behind a low metal railing." width="1152" height="864" fetchpriority="high"></a>
-<figcaption>The club layout on the convention floor.</figcaption>
+<figcaption>The club layout on the convention floor. Photo by Matt De Lanoy, <a href="https://www.flickr.com/photos/pepa_quin/10765769955/">NILTC at Brickworld 2013</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -54,13 +54,12 @@ Schaumburg, IL, 60173
 ## External links
 
 - [Matt De Lanoy's Brickworld display, photographed by the builder](https://www.flickr.com/photos/pepa_quin/9066303253/)
+- [Brian Williams's Area 51 display in The Brothers Brick's convention report](https://www.brothers-brick.com/2013/06/18/brickworld-2013-wrap-up/)
 - [Watch on YouTube](https://www.youtube.com/watch?v=yynelkYXKfc)
 - [NILTC mosaics in Casey McCoy's Brickworld 2013 roundup](https://mosaicbricks.blogspot.com/2013/06/brickworld-2013-mosaic-round-up.html)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-Matt De Lanoy.
 
 <!-- END GENERATED: show-photo-credit -->

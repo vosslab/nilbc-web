@@ -55,9 +55,9 @@ For shared-city dimensions and street connections, see the
 
 <figure markdown="1">
 
-[![Brown blades spin on a LEGO model of the Fabyan Windmill beside a desert streetscape.](../assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp)
+[![A brick-built Fabyan Windmill stands beside rows of trains, including Thomas the Tank Engine.](../assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp){ width="1600" height="814" loading="lazy" }](../assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Matt DeLanoy&#x27;s model of Geneva&#x27;s Fabyan Windmill. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md). The Fabyan Windmill beside the rail yard. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4206405">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -65,7 +65,31 @@ For shared-city dimensions and street connections, see the
 
 [![Two shops with black awnings share a tan brick facade with red roof trim.](../assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). The Little Owl and Flagstone Pub on Third Street in Geneva. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). The Little Owl and Flagstone Pub on State Street in Geneva. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461407">Brickshelf (Kenn)</a>.</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A white brick-built church with a square tower stands inside a curve of track.](../assets/images/shows/2007-04-geneva_history_center/photos/old_unitarian_church_model_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/old_unitarian_church_model_2007.webp)
+
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Geneva&#x27;s Old Unitarian Church. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461404">Brickshelf (Kenn)</a>.</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A red-and-white brick-built Dairy Queen stands beside a road.](../assets/images/shows/2007-04-geneva_history_center/photos/geneva_dairy_queen_model_2007.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/geneva_dairy_queen_model_2007.webp)
+
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Geneva&#x27;s Dairy Queen, built for the 2007 fundraiser. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464814">Brickshelf (Matt DeLanoy)</a>.</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A brick-built depot has two gables, a turret, and a long canopy over a crowded platform.](../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp)
+
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Roger Snow&#x27;s model of Geneva&#x27;s former Chicago and North Western depot. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461406">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -73,15 +97,7 @@ For shared-city dimensions and street connections, see the
 
 [![A dense LEGO city skyline with a tall greenish tower and blue building rises beside multiple railway tracks.](../assets/images/shows/2003-12-midwest_lego_train/photos/city_skyline_and_tracks_2003.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2003-12-midwest_lego_train/photos/city_skyline_and_tracks_2003.webp)
 
-<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). City skyline. Credit: Brickshelf (Kenn).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![A street intersection at the foot of brick-built towers.](../assets/images/shows/2004-03-all_american_railroad/photos/towers_and_street_intersection_2004.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2004-03-all_american_railroad/photos/towers_and_street_intersection_2004.webp)
-
-<figcaption markdown="1"><em>From [All American Railroad Show, March 2004](../shows/2004-03-all_american_railroad/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). City skyline. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592972">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -95,9 +111,25 @@ For shared-city dimensions and street connections, see the
 
 <figure markdown="1">
 
-[![A tall black model of the Sears Tower in the exhibit hall.](../assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp){ width="600" height="800" loading="lazy" }](../assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp)
+[![A tall black brick-built tower rises nearly to the ceiling above a waterfront street.](../assets/images/shows/2011-12-cantigny/photos/roger_snow_sears_tower_2011.webp){ width="661" height="1600" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/roger_snow_sears_tower_2011.webp)
 
-<figcaption markdown="1"><em>From [All American Railroad Show, March 2007](../shows/2007-03-all_american_railroad/index.md). Chicago&#x27;s Sears Tower. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Roger Snow&#x27;s model of Chicago&#x27;s Sears Tower. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296614">Brickshelf (Kevin K.)</a>.</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![Illuminated LEGO skyscrapers, including the Sears Tower and a striped tower with a sloping crown.](../assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp){ width="900" height="600" loading="lazy" }](../assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp)
+
+<figcaption markdown="1"><em>From [Brickworld, June 2015](../shows/2015-06-brickworld/index.md). Roger Snow&#x27;s Smurfit-Stone Building (center left) and the Sears Tower after dark. Credit: NILTC archive.</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A white brick-built Ferris wheel with dark gondolas stands between a glass tower and a turreted building.](../assets/images/shows/2025-09-barrington/photos/ferris_wheel_2025.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-09-barrington/photos/ferris_wheel_2025.webp)
+
+<figcaption markdown="1"><em>From [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md). Neil Voss&#x27;s model of the Navy Pier Centennial Wheel. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
@@ -143,14 +175,6 @@ For shared-city dimensions and street connections, see the
 
 <figure markdown="1">
 
-[![Illuminated LEGO shops line a street with snow-topped trees and a horse-drawn carriage, above an arched retaining wall and railway switches.](../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2024-12-brickworld_holiday_joy/photos/holiday_joy_illuminated_street_2024.webp)
-
-<figcaption markdown="1"><em>From [Brickworld Holiday Joy, December 2024](../shows/2024-12-brickworld_holiday_joy/index.md). Illuminated holiday street. Credit: NILTC archive.</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
 [![A brick-built model of the Robert R. McCormick Museum with a columned entrance.](../assets/images/shows/2022-09-cary/photos/mccormick_museum_2022.webp){ width="960" height="652" loading="lazy" }](../assets/images/shows/2022-09-cary/photos/mccormick_museum_2022.webp)
 
 <figcaption markdown="1"><em>From [Cary Area Public Library, September 2022](../shows/2022-09-cary/index.md). Robert R. McCormick Museum at Cantigny. Credit: NILTC Facebook post.</em></figcaption>
@@ -161,31 +185,15 @@ For shared-city dimensions and street connections, see the
 
 [![A bright billboard stands on a red brick-built city building beside a tower.](../assets/images/shows/2006-09-southland_model_train/photos/city_billboard_2006.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2006-09-southland_model_train/photos/city_billboard_2006.webp)
 
-<figcaption markdown="1"><em>From [Southland Model Train Show, September 2006](../shows/2006-09-southland_model_train/index.md). A rooftop billboard. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Southland Model Train Show, September 2006](../shows/2006-09-southland_model_train/index.md). A rooftop billboard. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2050996">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![A brick-built city beside a blue waterfront, with a tan tower, turquoise windows, streets, a fountain plaza, and curving railway tracks.](../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp){ width="1150" height="820" loading="lazy" }](../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp)
+[![A blue freight locomotive rounds the curve past a tan tower, a fountain, and a brick-built waterfront.](../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp){ width="1600" height="950" loading="lazy" }](../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp)
 
-<figcaption markdown="1"><em>From [St. Charles Public Library, March 2025](../shows/2025-03-st_charles/index.md). City, waterfront and railway detail. Credit: NILTC archive.</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![The tracks curve below a gray corner building and a row of brick-built skyscrapers.](../assets/images/shows/2007-06-brickworld/photos/downtown_railway_corner_2007.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2007-06-brickworld/photos/downtown_railway_corner_2007.webp)
-
-<figcaption markdown="1"><em>From [Brickworld, June 2007](../shows/2007-06-brickworld/index.md). The railway rounds a downtown corner. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![A tall gray LEGO tower rises over a crowd of minifigures beside the library windows.](../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp)
-
-<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). Tower beside the windows. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [St. Charles Public Library, March 2025](../shows/2025-03-st_charles/index.md). A freight train passes the city and waterfront. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
@@ -193,7 +201,7 @@ For shared-city dimensions and street connections, see the
 
 [![Elevated tracks between red and tan skyscrapers.](../assets/images/shows/2008-06-brickworld/photos/elevated_tracks_between_skyscrapers_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-06-brickworld/photos/elevated_tracks_between_skyscrapers_2008.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2008](../shows/2008-06-brickworld/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2008](../shows/2008-06-brickworld/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3519069">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -209,39 +217,39 @@ For shared-city dimensions and street connections, see the
 
 [![A cream-and-red Palace Hotel model with twin roof towers, lit entrances and white vehicles outside.](../assets/images/shows/2011-06-brickworld/photos/brickworld_palace_hotel_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-06-brickworld/photos/brickworld_palace_hotel_2011.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Palace Hotel. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Matt De Lanoy&#x27;s Palace Hotel from The Blues Brothers. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5072527">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![A tan temple with a tall gray roof sits amid bright blue tiles.](../assets/images/shows/2018-03-palatine/photos/temple_beside_the_water_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-03-palatine/photos/temple_beside_the_water_2018.webp)
+[![The brick-built Derek Zoolander Center has a roof shaped like an open book and a courtyard bordered by water.](../assets/images/shows/2018-03-palatine/photos/derek_zoolander_center_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-03-palatine/photos/derek_zoolander_center_2018.webp)
 
-<figcaption markdown="1"><em>From [Palatine Public Library, March 2018](../shows/2018-03-palatine/index.md). Temple on a blue-tiled base. Credit: NILTC Facebook album.</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![A red-roofed courtyard opens onto a sandy street beside railway tracks.](../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp)
-
-<figcaption markdown="1"><em>From [Oak Lawn Public Library, April 2018](../shows/2018-04-oak_lawn/index.md). Desert town courtyard. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [Palatine Public Library, March 2018](../shows/2018-03-palatine/index.md). The school from Zoolander, built by Chris Rozek and his partner. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Brick-built houses, pink flowering trees, and a corner store line a lit street beside the tracks.](../assets/images/shows/2026-11-downers_grove/photos/flowering_neighborhood_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-11-downers_grove/photos/flowering_neighborhood_2026.webp)
+[![White columns frame an open library model with a glowing stained-glass window and a minifigure at a floor hatch.](../assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-04-geneva_history_center/photos/venice_public_library_model_2009.webp)
 
-<figcaption markdown="1"><em>From [Downers Grove Public Library, November 2026](../shows/2026-11-downers_grove/index.md). A neighborhood in bloom. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md). The Venice library from Indiana Jones and the Last Crusade. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4204132">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Colorful townhouses line the tracks at the base of tall green towers, with minifigures walking past.](../assets/images/shows/2018-11-elgin/photos/trackside_homes_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-11-elgin/photos/trackside_homes_2018.webp)
+[![Balcony railings and an audience are visible inside a roofless Western saloon along the railway.](../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp)
 
-<figcaption markdown="1"><em>From [Gail Borden Public Library, November 2018](../shows/2018-11-elgin/index.md). Homes beneath the towers. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [Oak Lawn Public Library, April 2018](../shows/2018-04-oak_lawn/index.md). The saloon in Matt De Lanoy&#x27;s Rock Ridge layout from Blazing Saddles. Credit: NILTC Facebook album.</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![The Sears Tower rises from a miniature city with trains along the front and the club banner behind.](../assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp)
+
+<figcaption markdown="1"><em>From [Brickworld, June 2009](../shows/2009-06-brickworld/index.md). Roger Snow&#x27;s Sears Tower and the club railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4194567">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -257,15 +265,7 @@ For shared-city dimensions and street connections, see the
 
 [![A colorful LEGO town street includes an EAT diner, an ACME CLONING shop, small vehicles and flower-filled gardens.](../assets/images/shows/2011-09-crystal_lake/photos/diner_and_flower_gardens_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-09-crystal_lake/photos/diner_and_flower_gardens_2011.webp)
 
-<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2011](../shows/2011-09-crystal_lake/index.md). Shops and flower gardens. Credit: Brickshelf (Kevin K.).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![A brick-built city street with shops, a taxi, and a yellow delivery van.](../assets/images/shows/2026-12-glendale_heights/photos/city_street_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-12-glendale_heights/photos/city_street_2026.webp)
-
-<figcaption markdown="1"><em>From [Glenside Library, December 2026](../shows/2026-12-glendale_heights/index.md). A city street with shops and traffic. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2011](../shows/2011-09-crystal_lake/index.md). Shops and flower gardens. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185979">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -273,7 +273,7 @@ For shared-city dimensions and street connections, see the
 
 [![A transparent cube tilts above the Madison Cube Garden sign and a tree-lined plaza.](../assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/madison_cube_garden_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Matt De Lanoy&#x27;s Madison Cube Garden from Futurama. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Matt De Lanoy&#x27;s Madison Cube Garden from Futurama. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4952558">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -281,7 +281,7 @@ For shared-city dimensions and street connections, see the
 
 [![A brick-built Prairie-style house has layered gray roofs, red window sills, and flowers along its walls.](../assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md). A model of Geneva&#x27;s August Wilson House. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md). A model of Geneva&#x27;s August Wilson House. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4206406">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -289,7 +289,7 @@ For shared-city dimensions and street connections, see the
 
 [![A brick-built museum with steep red roofs, a round corner tower, and ivy along one wall.](../assets/images/club/dupage_county_historical_museum_model_2014.webp){ width="900" height="675" loading="lazy" }](../assets/images/club/dupage_county_historical_museum_model_2014.webp)
 
-<figcaption markdown="1"><em>Matt De Lanoy&#x27;s model of the DuPage County Historical Museum in Wheaton. Credit: Matt De Lanoy / NILTC website.</em></figcaption>
+<figcaption markdown="1"><em>Matt De Lanoy&#x27;s model of the DuPage County Historical Museum in Wheaton. Photo by Matt De Lanoy, <a href="https://www.flickr.com/photos/pepa_quin/14619643672/">DuPage County Historical Museum</a>.</em></figcaption>
 
 </figure>
 

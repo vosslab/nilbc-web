@@ -150,9 +150,9 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 <figure markdown="1">
 
-[![A small stone hut with a green roof sits beside a patch of pumpkins.](../assets/images/shows/2005-02-geneva/photos/garden_hut_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-02-geneva/photos/garden_hut_2005.webp)
+[![Half-timbered buildings and thatched cottages surround a wheat field and a wooded path.](../assets/images/shows/2018-10-tinley_park/photos/medieval_village_and_fields_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-10-tinley_park/photos/medieval_village_and_fields_2018.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Tinley Park Public Library, October 2018](../shows/2018-10-tinley_park/index.md). Medieval village and fields. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
@@ -192,7 +192,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![A pale brick-built fountain stands among paths in a model park.](../assets/images/shows/2005-12-cantigny/photos/park_fountain_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-12-cantigny/photos/park_fountain_2005.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2005](../shows/2005-12-cantigny/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2005](../shows/2005-12-cantigny/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512269">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -222,7 +222,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 <figure markdown="1">
 
-[![Parallel tracks pass brick-built storefronts, a red barn and a white wind turbine.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp){ width="980" height="510" loading="lazy" }](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp)
+[![Railway tracks curve around a brick-built town with a red barn and a white wind turbine at one end.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp){ width="1600" height="687" loading="lazy" }](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp)
 
 <figcaption markdown="1"><em>From [Geneva History Center, March 2016](../shows/2016-03-geneva_history_center/index.md). Railway beside town and farm displays. Credit: NILTC Facebook post.</em></figcaption>
 
@@ -232,7 +232,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![Elevated tracks and a covered bridge over wooded brick terrain.](../assets/images/shows/2010-07-barrington/photos/covered_bridge_and_elevated_track_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-07-barrington/photos/covered_bridge_and_elevated_track_2010.webp)
 
-<figcaption markdown="1"><em>From [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4592961">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -240,7 +240,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![A black-framed greenhouse and sunflower garden sit beside a small brick-built shed.](../assets/images/shows/2010-09-arlington_heights/photos/greenhouse_and_sunflowers_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-09-arlington_heights/photos/greenhouse_and_sunflowers_2010.webp)
 
-<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2010](../shows/2010-09-arlington_heights/index.md). A greenhouse and flower beds. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2010](../shows/2010-09-arlington_heights/index.md). A greenhouse and flower beds. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4663945">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -248,7 +248,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![A flower-filled garden and fountain sit beside parallel railway tracks.](../assets/images/shows/2010-02-oak_lawn/photos/flower_garden_by_railway_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-02-oak_lawn/photos/flower_garden_by_railway_2010.webp)
 
-<figcaption markdown="1"><em>From [Oak Lawn Public Library, February 2010](../shows/2010-02-oak_lawn/index.md). Flower garden beside the railway. Credit: Brickshelf (Kevin K. / ErasureMode).</em></figcaption>
+<figcaption markdown="1"><em>From [Oak Lawn Public Library, February 2010](../shows/2010-02-oak_lawn/index.md). Flower garden beside the railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4544177">Brickshelf (Kevin K. / ErasureMode)</a>.</em></figcaption>
 
 </figure>
 
@@ -256,7 +256,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![A rural cottage, garden, and bridge sit beside a small pond.](../assets/images/shows/2010-02-oak_lawn/photos/rural_cottage_and_garden_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-02-oak_lawn/photos/rural_cottage_and_garden_2010.webp)
 
-<figcaption markdown="1"><em>From [Oak Lawn Public Library, February 2010](../shows/2010-02-oak_lawn/index.md). Rural cottage and garden. Credit: Brickshelf (Kevin K. / ErasureMode).</em></figcaption>
+<figcaption markdown="1"><em>From [Oak Lawn Public Library, February 2010](../shows/2010-02-oak_lawn/index.md). Rural cottage and garden. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4544346">Brickshelf (Kevin K. / ErasureMode)</a>.</em></figcaption>
 
 </figure>
 
@@ -264,7 +264,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![A transparent brick-built greenhouse stands amid flowers beside the tracks.](../assets/images/shows/2009-11-addison/photos/glass_roof_greenhouse_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-11-addison/photos/glass_roof_greenhouse_2009.webp)
 
-<figcaption markdown="1"><em>From [Addison Public Library, November 2009](../shows/2009-11-addison/index.md). A greenhouse alongside the tracks. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Addison Public Library, November 2009](../shows/2009-11-addison/index.md). A greenhouse alongside the tracks. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4207072">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -280,7 +280,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![A brick-built garden with flowering trees.](../assets/images/shows/2009-09-crystal_lake/photos/flowering_garden_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-09-crystal_lake/photos/flowering_garden_2009.webp)
 
-<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2009](../shows/2009-09-crystal_lake/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2009](../shows/2009-09-crystal_lake/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197819">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -288,7 +288,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![A railway crosses a green hillside beneath a red-roofed building and garden plots.](../assets/images/shows/2008-10-glen_ellyn/photos/green_hillside_and_town_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-10-glen_ellyn/photos/green_hillside_and_town_2008.webp)
 
-<figcaption markdown="1"><em>From [Glen Ellyn Public Library, October 2008](../shows/2008-10-glen_ellyn/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Glen Ellyn Public Library, October 2008](../shows/2008-10-glen_ellyn/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3490034">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -296,7 +296,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 [![A railway loops around a blue-roofed house, a garden, and village buildings.](../assets/images/shows/2008-07-barrington/photos/village_and_railway_loop_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-07-barrington/photos/village_and_railway_loop_2008.webp)
 
-<figcaption markdown="1"><em>From [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3428225">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 

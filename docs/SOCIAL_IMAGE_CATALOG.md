@@ -80,12 +80,12 @@ Reuse the published file wherever the original appears on more than one page.
 
 ## Show photo coverage
 
-As of December 15, 2026, **141 of 174 completed public shows** have a hosted photo gallery, with
-**1,415 selected photographs** overall. **108 shows have twelve photos**, 33 have one to eleven,
-and 33 have no hosted show photographs. [Show photo selections](../data/show_media.yml).
+As of December 16, 2026, **144 of 174 completed public shows** have hosted photos, with
+**1,437 selected photographs** overall. **111 shows have twelve photos**, 33 have one to eleven,
+and 30 have no hosted show photographs. [Show photo selections](../data/show_media.yml).
 
-Each of the seventeen What We Build galleries has 36 photos. The build galleries can also draw
-from reviewed show photographs held outside the twelve-photo selections.
+Each of the 22 What We Build galleries has 36 photos. The build galleries can also draw from
+reviewed show photographs held outside the twelve-photo selections.
 [Build gallery selections](../data/build_galleries.yml).
 
 On December 2, 2026, the catalog had **1,403 hosted show photographs across 128 of 173
@@ -106,6 +106,13 @@ pages. The show pages link directly to other verified Flickr originals.
 The [NILTC Flickr group pool](https://www.flickr.com/groups/niltc/pool/) is a separate
 members-only collection. An authorized export with photo credits and album dates could help
 identify originals for the remaining shows.
+
+The private Facebook album index records dated club albums for shows such as Cantigny
+2014 and 2015, the 2015 library shows, and Brickworld 2015 and 2016. Use the club
+account to export available photos from these albums and retain the album and photo
+IDs with the files. The archived Jim Pirzyk Cantigny albums and Adam Stasiek's
+2018 Nebraska Brick Days album need the photographer's reuse permission before their
+photos can go on the site.
 
 ## Facebook show albums in the November snapshot
 
@@ -167,9 +174,10 @@ Kenn collections. The show catalog now links to those albums alongside the exist
 
 Event descriptions, contemporary announcements, and the dates captured by the camera establish
 the recovered show dates. The 2007 Cantigny and 2008 Geneva and Glen Ellyn albums have dated
-photographs from both show days. The March 2005 La Grange and March 2010 Brickworld Indy folders
-remain leads. La Grange's public dates and the club's display at Brickworld Indy still need
-confirmation. [Show catalog](../data/shows.yml), [Hosted photos](../data/show_media.yml).
+photographs from both show days. An exhibitor's notice confirms March 12 for the
+[2005 La Grange show](../site_src/shows/2005-03-all_american_railroad/index.md).
+The March 2010 Brickworld Indy folders remain leads for confirming the club's display.
+[Contemporary La Grange notice](https://chicagoswitching.com/news/2005LagrangeShow/).
 
 ## Add a photo to the site
 

@@ -20,6 +20,7 @@ Cantigny
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/station_and_city_blocks_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/station_and_city_blocks_2007.webp" alt="A long white station stands in front of colorful city buildings and parallel tracks." width="864" height="648" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853743">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -87,38 +88,47 @@ Cantigny
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/millennium_falcon_display_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/millennium_falcon_display_2007.webp" alt="The Millennium Falcon and smaller brick-built spacecraft fill a display table." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853676">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/city_skyscrapers_exhibition_overview_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/city_skyscrapers_exhibition_overview_2007.webp" alt="A wide view of the club exhibition with model skyscrapers." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853675">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/wooded_railway_landscape_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/wooded_railway_landscape_2007.webp" alt="A long section of the wooded railway landscape." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853706">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/red_and_tan_railway_buildings_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/red_and_tan_railway_buildings_2007.webp" alt="Red and tan models along tracks on a green railway table." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853714">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/sand_fortress_by_blue_water_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/sand_fortress_by_blue_water_2007.webp" alt="A sand-colored fortress beside blue brick-built water." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853727">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/oversized_minifigure_among_skyscrapers_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/oversized_minifigure_among_skyscrapers_2007.webp" alt="An oversized minifigure surrounded by model skyscrapers." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853735">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/parallel_tracks_along_layout_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/parallel_tracks_along_layout_2007.webp" alt="Parallel tracks and trains along the side of the layout." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853740">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/gray_spacecraft_by_railway_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/gray_spacecraft_by_railway_2007.webp" alt="A gray spacecraft beside a straight stretch of railway." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853752">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/gray_waterfront_building_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/gray_waterfront_building_2007.webp" alt="A gray and white building front beside blue brick-built water." width="864" height="648" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853769">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/coastline_and_sharks_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/coastline_and_sharks_2007.webp" alt="Sharks and a small yellow boat circle the cliffs on a sandy model coastline." width="864" height="648" loading="lazy"></a>
-<figcaption>A coastline made of bricks.</figcaption>
+<figcaption>A coastline made of bricks. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853710">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-12-cantigny/photos/temple_statues_2007.webp"><img src="../../assets/images/shows/2007-12-cantigny/photos/temple_statues_2007.webp" alt="Two black-and-gold statues stand on either side of steps inside a model temple." width="864" height="648" loading="lazy"></a>
-<figcaption>Inside the model temple.</figcaption>
+<figcaption>Inside the model temple. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2853759">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 </div>
 
@@ -133,6 +143,6 @@ Cantigny
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=288287) &middot; Brickshelf (Matt DeLanoy).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=288287)
 
 <!-- END GENERATED: show-photo-credit -->

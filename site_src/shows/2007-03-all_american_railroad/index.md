@@ -20,7 +20,7 @@ La Grange, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/trackside_view_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/trackside_view_2007.webp" alt="A trackside view of the brick-built railway and the display tables beside it." width="600" height="800" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2401098">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -86,47 +86,47 @@ La Grange, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_and_space_models_2007.webp" alt="Dark locomotives and small spacecraft stand beside a curve in the exhibit." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2398479">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp" alt="A tall black model of the Sears Tower in the exhibit hall." width="600" height="800" loading="lazy"></a>
-<figcaption>Chicago&#x27;s Sears Tower. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Chicago&#x27;s Sears Tower. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2401094">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/spiderman_on_skyscraper_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/spiderman_on_skyscraper_2007.webp" alt="A Spider-Man figure on the side of a tan skyscraper." width="600" height="800" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2401096">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/wooded_railway_corner_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/wooded_railway_corner_2007.webp" alt="Parallel tracks turn around a wooded corner of the display." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2398453">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/tatooine_street_scene_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/tatooine_street_scene_2007.webp" alt="Small vehicles and minifigures gather among tan domed buildings in a LEGO Tatooine display." width="720" height="540" loading="lazy"></a>
-<figcaption>A close view of Tatooine&#x27;s domed buildings. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>A close view of Tatooine&#x27;s domed buildings. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2398468">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp" alt="A red and white starfighter on display above the layout." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2398464">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/tan_desert_minifigures_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/tan_desert_minifigures_2007.webp" alt="A group of minifigures gathered in a tan model scene." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2007-03-all_american_railroad/photos/spaceballs_eagle_5_motorhome_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/spaceballs_eagle_5_motorhome_2007.webp" alt="A white brick-built motorhome with brown stripes and wings stands beside two minifigures." width="974" height="562" loading="lazy"></a>
+<figcaption>Eagle 5, the flying motorhome from Spaceballs. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2401080">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/red_roadster_city_street_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/red_roadster_city_street_2007.webp" alt="A red roadster on a street lined with shops." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2398491">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/tank_cars_and_vehicles_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/tank_cars_and_vehicles_2007.webp" alt="A row of silver tank cars beside a display of brick-built vehicles." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2398497">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_on_curves_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/locomotives_on_curves_2007.webp" alt="Model locomotives and freight cars occupy curved tracks and sidings in a rail yard." width="720" height="540" loading="lazy"></a>
-<figcaption>Curves and sidings at the yard. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Curves and sidings at the yard. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2398471">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/haunted_house_and_yard_2007.webp" alt="A green brick-built house stands behind rows of white figures in its yard." width="800" height="600" loading="lazy"></a>
-<figcaption>The haunted house. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>The haunted house. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2401082">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 

@@ -59,8 +59,8 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 <figcaption>Ship beneath the rail bridge.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-12-cantigny/photos/skyline_by_the_windows_2018.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/skyline_by_the_windows_2018.webp" alt="A model skyline stands against a wall of tall windows beneath timber ceiling beams." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Skyline by the windows.</figcaption>
+<a href="../../assets/images/shows/2018-12-cantigny/photos/delorean_time_machine_2018.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/delorean_time_machine_2018.webp" alt="A gray brick-built DeLorean time machine with exposed cables and a lightning rod sits on a city street." width="1600" height="1066" loading="lazy"></a>
+<figcaption>DeLorean time machine.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-12-cantigny/photos/angled_station_and_crossing_2018.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/angled_station_and_crossing_2018.webp" alt="A small red brick station sits between a road crossing and curving railway tracks." width="1600" height="1066" loading="lazy"></a>
@@ -71,8 +71,8 @@ Cantigny, 1S151 Winfield Road, Wheaton, IL, 60189
 <figcaption>White train rounding the curve.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-12-cantigny/photos/snowy_evergreen_woods_2018.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/snowy_evergreen_woods_2018.webp" alt="Minifigures and tiny evergreens dot a white landscape beside the track." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Snowy evergreen woods.</figcaption>
+<a href="../../assets/images/shows/2018-12-cantigny/photos/hogwarts_feast_beneath_tall_windows_2018.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/hogwarts_feast_beneath_tall_windows_2018.webp" alt="Minifigures gather around tables of food beneath tall windows in the Hogwarts Great Hall." width="1600" height="1066" loading="lazy"></a>
+<figcaption>A feast in the Hogwarts Great Hall.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-12-cantigny/photos/glowing_christmas_tree_2018.webp"><img src="../../assets/images/shows/2018-12-cantigny/photos/glowing_christmas_tree_2018.webp" alt="A lit brick-built Christmas tree stands among gifts next to a curve in the tracks." width="1600" height="1066" loading="lazy"></a>

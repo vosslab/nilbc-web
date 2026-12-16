@@ -28,7 +28,8 @@ Elgin
 
 ## Display
 
-The library's annual report recorded about 180 feet of track and buildings by 13 exhibitors.
+Gail Borden Public Library's annual report recorded about 180 feet of track and 112 buildings by 13
+builders.
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
@@ -64,8 +65,8 @@ The library's annual report recorded about 180 feet of track and buildings by 13
 <figcaption>Pool beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/crowd_in_the_square_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/crowd_in_the_square_2018.webp" alt="Minifigures fill a pale city square with storefronts and model trains along its edges." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Crowd in the city square.</figcaption>
+<a href="../../assets/images/shows/2018-11-elgin/photos/club_members_with_brick_guitars_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/club_members_with_brick_guitars_2018.webp" alt="Thirteen club members pose beneath the Northern Illinois LEGO Train Club banner and brick-built guitars." width="1600" height="1053" loading="lazy"></a>
+<figcaption>Club members with brick-built guitars.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-11-elgin/photos/steam_train_in_the_yard_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/steam_train_in_the_yard_2018.webp" alt="A black steam locomotive and silver passenger cars stand on parallel tracks." width="1600" height="1066" loading="lazy"></a>

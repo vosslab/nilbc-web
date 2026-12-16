@@ -104,7 +104,7 @@ Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-10-streamwood/photos/ferris_wheel_by_club_banner_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/ferris_wheel_by_club_banner_2024.webp" alt="A white LEGO Ferris wheel stands beside brick skyscrapers and the NILTC banner." width="1600" height="1600" loading="lazy"></a>
-<figcaption>The Ferris wheel and the club&#x27;s skyline. Credit: NILTC Discord post.</figcaption>
+<figcaption>The Navy Pier Centennial Wheel beside the club&#x27;s skyline. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-10-streamwood/photos/spider_man_on_city_facade_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/spider_man_on_city_facade_2024.webp" alt="A Spider-Man minifigure swings on a white web in front of a tan brick facade with a green roof." width="1200" height="1600" loading="lazy"></a>

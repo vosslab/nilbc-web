@@ -97,8 +97,8 @@ The Chicago Choral Artists fundraiser took place in the Grace Lutheran School gy
 <figcaption>Houses along Main Street.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/storefront_at_the_rail_crossing_2018.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/storefront_at_the_rail_crossing_2018.webp" alt="A pale corner building and street traffic sit beside parallel railway tracks." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Storefront at the rail crossing.</figcaption>
+<a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/andys_room_2018.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/andys_room_2018.webp" alt="Toy Story figures gather on the floor of a brick-built bedroom with blue walls, a bed, and a desk." width="1600" height="963" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s Andy&#x27;s Room from Toy Story 2.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-02-choral_fundraiser/photos/starfighter_on_the_grass_2018.webp"><img src="../../assets/images/shows/2018-02-choral_fundraiser/photos/starfighter_on_the_grass_2018.webp" alt="A gray starfighter with a lime-green cockpit rests on a green baseplate." width="1600" height="1066" loading="lazy"></a>

@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-03-geneva/photos/city_railway_layout_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/city_railway_layout_2007.webp" alt="Multiple rail lines curve through a dense city of tall brick-built buildings." width="720" height="540" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2369706">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -83,47 +83,47 @@ breadcrumb_parent: shows/index.md
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp" alt="Gray railway arches and rocky cliffs frame blue water below the layout." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2372558">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/dinosaur_on_rocky_path_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/dinosaur_on_rocky_path_2007.webp" alt="A brick-built dinosaur on a twisting path." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2375117">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/blue_roof_village_water_tower_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/blue_roof_village_water_tower_2007.webp" alt="A blue-roofed village beside railway curves and a water tower." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2375223">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/office_building_cutaway_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/office_building_cutaway_2007.webp" alt="An open-backed office model with rows of furnished rooms." width="600" height="800" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2375282">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/red_white_corner_building_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/red_white_corner_building_2007.webp" alt="A red and white corner building beside the exhibition track." width="600" height="800" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2375289">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/ghostbusters_ecto_1_tunnel_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/ghostbusters_ecto_1_tunnel_2007.webp" alt="A white Ghostbusters car near a tunnel entrance." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2375300">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/flowers_by_passenger_train_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/flowers_by_passenger_train_2007.webp" alt="Brick-built flowers beneath a passing passenger train." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2372484">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/station_platform_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/station_platform_2007.webp" alt="A brick-built station platform beside the railway." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2372530">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/stormtrooper_city_intersection_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/stormtrooper_city_intersection_2007.webp" alt="An overhead view of a city intersection with white-armored minifigures." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2372556">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/northern_illinois_train_at_station_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/northern_illinois_train_at_station_2007.webp" alt="A dark green railway car passes the covered platform of a brick-built station." width="720" height="540" loading="lazy"></a>
-<figcaption>A train at the station platform. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>A train at the station platform. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2372531">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-geneva/photos/blue_truck_at_loading_dock_2007.webp"><img src="../../assets/images/shows/2007-03-geneva/photos/blue_truck_at_loading_dock_2007.webp" alt="A blue truck and minifigures are parked beside a gray model loading dock." width="800" height="600" loading="lazy"></a>
-<figcaption>A delivery at the loading dock. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>A delivery at the loading dock. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2375202">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 

@@ -18,7 +18,7 @@ Westin North Shore Hotel, Wheeling, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_city_waterfront_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_city_waterfront_2011.webp" alt="A large brick-built city skyline and waterfront beneath a Northern Illinois LEGO Train Club website banner." width="1600" height="1067" fetchpriority="high"></a>
-<figcaption>City and waterfront overview.</figcaption>
+<figcaption>City and waterfront overview. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5072718">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -82,47 +82,47 @@ Westin North Shore Hotel, Wheeling, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_fantasy_harbor_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_fantasy_harbor_2011.webp" alt="A striped-sail ship, wooded fantasy village and tall buildings inside a curved railway corner." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Fantasy harbor and railway.</figcaption>
+<figcaption>Fantasy harbor and railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5072560">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_brown_vessel_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_brown_vessel_2011.webp" alt="A brown brick-built vessel with a raised cabin, chains and minifigures on blue water beside a passenger train, waterfront walls and stairs." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Vessel beside the railway.</figcaption>
+<figcaption>Vessel beside the railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071526">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp" alt="A green brick-built aircraft with twin propellers sits on a circular desert airfield." width="1600" height="864" loading="lazy"></a>
-<figcaption>Brian Williams&#x27;s Flying Wing from Raiders of the Lost Ark.</figcaption>
+<figcaption>Brian Williams&#x27;s Flying Wing from Raiders of the Lost Ark. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071729">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_wooded_village_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_wooded_village_2011.webp" alt="Timber-framed village houses among trees and pale-blue waterways beside the railway." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Wooded village.</figcaption>
+<figcaption>Wooded village. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071542">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_passenger_train_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_passenger_train_2011.webp" alt="A white passenger train and several railway tracks in front of city buildings and an elevated curve." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Passenger train through the city.</figcaption>
+<figcaption>Passenger train through the city. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071555">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp" alt="Minifigures ride a brown railcar loaded with crates beside the Brickworld display card." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Brian Williams&#x27;s Pancho Villa Train from The Young Indiana Jones Chronicles.</figcaption>
+<figcaption>Brian Williams&#x27;s Pancho Villa Train from The Young Indiana Jones Chronicles. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071731">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp" alt="Mounted minifigures charge across a tan diorama marked Saving the Wells." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Saving the Wells, a Young Indiana Jones scene built by Brian Williams.</figcaption>
+<figcaption>Saving the Wells, a Young Indiana Jones scene built by Brian Williams. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071734">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_modulex_castle_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_modulex_castle_2011.webp" alt="A tan Modulex castle with round towers, landscaped green grounds and a pale-blue moat beside the railway display." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Modulex castle.</figcaption>
+<figcaption>Modulex castle. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071738">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_cliff_harbor_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_cliff_harbor_2011.webp" alt="A large cliff-top building above a rocky harbor, a road bridge and foreground railway tracks." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Cliff-top building and harbor.</figcaption>
+<figcaption>Cliff-top building and harbor. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071754">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_city_streets_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_city_streets_2011.webp" alt="Skyscrapers, a minifigure-filled street and colorful vehicles above railway tracks beneath a partially cropped Northern Illinois LEGO Train Club banner." width="1066" height="1600" loading="lazy"></a>
-<figcaption>City streets and railway.</figcaption>
+<figcaption>City streets and railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5072517">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_palace_hotel_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_palace_hotel_2011.webp" alt="A cream-and-red Palace Hotel model with twin roof towers, lit entrances and white vehicles outside." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Palace Hotel.</figcaption>
+<figcaption>Matt De Lanoy&#x27;s Palace Hotel from The Blues Brothers. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5072527">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -134,7 +134,7 @@ Westin North Shore Hotel, Wheeling, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164)
 
 <!-- END GENERATED: show-photo-credit -->
 

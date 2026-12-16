@@ -83,8 +83,8 @@ Adam, Anna, Derek, Eric, Jason, Kerry, Mark, Matt, Neil, Rob, Roger.
 <figcaption>Railway depot. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-09-barrington/photos/ferris_wheel_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/ferris_wheel_2025.webp" alt="A LEGO model of the Navy Pier Centennial Wheel rises above a landscaped base beside city buildings and railway tracks." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: NILTC archive.</figcaption>
+<a href="../../assets/images/shows/2025-09-barrington/photos/ferris_wheel_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/ferris_wheel_2025.webp" alt="A white brick-built Ferris wheel with dark gondolas stands between a glass tower and a turreted building." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Neil Voss&#x27;s model of the Navy Pier Centennial Wheel. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-09-barrington/photos/ship_below_the_castle_2025.webp"><img src="../../assets/images/shows/2025-09-barrington/photos/ship_below_the_castle_2025.webp" alt="A brown sailing ship floats on blue bricks below a gray castle and green hills." width="1080" height="1351" loading="lazy"></a>

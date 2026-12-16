@@ -64,3 +64,7 @@ Itasca
 
 </div>
 </div>
+
+## External links
+
+- [Itasca's fall 2015 newsletter announcing the display](https://www.itasca.com/DocumentCenter/View/6958/2015-Fall-Newsletter-PDF?bidId=#page=7)

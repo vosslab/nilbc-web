@@ -18,7 +18,7 @@ Crystal Lake
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/fantasy_landscape_and_railway_viaduct_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/fantasy_landscape_and_railway_viaduct_2011.webp" alt="A LEGO fantasy landscape combines timber-framed houses, a hilltop castle, wooded slopes, waterways and an arched railway viaduct." width="1600" height="1067" fetchpriority="high"></a>
-<figcaption>Fantasy landscape and railway viaduct.</figcaption>
+<figcaption>Fantasy landscape and railway viaduct. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185909">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -83,47 +83,47 @@ Crystal Lake
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/city_below_elevated_railway_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/city_below_elevated_railway_2011.webp" alt="Tall LEGO city buildings and colorful streets stand inside curving ground-level and elevated railway tracks carrying passenger trains." width="1600" height="1066" loading="lazy"></a>
-<figcaption>City and railway section.</figcaption>
+<figcaption>City and railway section. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185902">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/waterfront_vessel_and_boats_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/waterfront_vessel_and_boats_2011.webp" alt="A large brown LEGO vessel and smaller boats occupy blue water beside gray waterfront walls and a quay." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Waterfront and boats.</figcaption>
+<figcaption>Waterfront and boats. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185896">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/waterfalls_lava_and_hillside_village_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/waterfalls_lava_and_hillside_village_2011.webp" alt="Clear LEGO waterfalls and orange lava-like streams descend a green hillside beneath timber-framed houses and castle walls." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Waterfalls and hillside village.</figcaption>
+<figcaption>Waterfalls and hillside village. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185899">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/illuminated_blue_white_storefronts_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/illuminated_blue_white_storefronts_2011.webp" alt="A blue-and-white LEGO storefront stands beside a curved facade with colorful lights, small vehicles and planted sidewalks." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Illuminated storefronts.</figcaption>
+<figcaption>Illuminated storefronts. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185904">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/red_green_corner_building_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/red_green_corner_building_2011.webp" alt="A red-and-green LEGO corner building with planted roofs and exterior steps faces a street with small vehicles." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Corner-building detail.</figcaption>
+<figcaption>Corner-building detail. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185908">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/city_intersection_and_station_roofs_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/city_intersection_and_station_roofs_2011.webp" alt="An overhead LEGO city intersection contains vehicles, minifigures and small shops beside railway station roofs." width="1600" height="1066" loading="lazy"></a>
-<figcaption>City intersection.</figcaption>
+<figcaption>City intersection. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185913">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/wind_turbines_beside_railway_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/wind_turbines_beside_railway_2011.webp" alt="White LEGO wind turbines rise over curving railway tracks, houses, greenhouses and planted landscape." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Wind turbines beside the railway.</figcaption>
+<figcaption>Wind turbines beside the railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185975">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/greenhouses_and_flowerbeds_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/greenhouses_and_flowerbeds_2011.webp" alt="LEGO greenhouses and a cottage stand among colorful flowerbeds beside railway track and a wind-turbine base." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Greenhouses and gardens.</figcaption>
+<figcaption>Greenhouses and gardens. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185976">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/diner_and_flower_gardens_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/diner_and_flower_gardens_2011.webp" alt="A colorful LEGO town street includes an EAT diner, an ACME CLONING shop, small vehicles and flower-filled gardens." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Shops and flower gardens.</figcaption>
+<figcaption>Shops and flower gardens. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185979">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/flame_sign_building_and_patio_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/flame_sign_building_and_patio_2011.webp" alt="A LEGO building with a flame-shaped sign, balconies and a fenced patio stands beside a blue multistory building." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Balconies and patio.</figcaption>
+<figcaption>Balconies and patio. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185982">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-09-crystal_lake/photos/dark_red_station_and_platforms_2011.webp"><img src="../../assets/images/shows/2011-09-crystal_lake/photos/dark_red_station_and_platforms_2011.webp" alt="A long dark-red LEGO station with a black pitched roof and platform stands beside several railway tracks." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Station and platforms.</figcaption>
+<figcaption>Station and platforms. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185996">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -137,6 +137,6 @@ Crystal Lake
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=483816) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=483816)
 
 <!-- END GENERATED: show-photo-credit -->

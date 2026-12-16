@@ -22,7 +22,7 @@ St. Charles, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout_2010.webp"><img src="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/scarecrow_fest_layout_2010.webp" alt="Brick-built towers and trains fill a display beneath the club banner." width="1152" height="864" fetchpriority="high"></a>
-<figcaption>The club layout at Scarecrow Fest.</figcaption>
+<figcaption>The club layout at Scarecrow Fest. Photo by Matt De Lanoy, <a href="https://www.flickr.com/photos/pepa_quin/5070041225/">Scarecrow Fest display</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -89,7 +89,7 @@ St. Charles, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train_2010.webp"><img src="../../assets/images/shows/2010-10-st_charles_scarecrow_fest/photos/hotel_and_passenger_train_2010.webp" alt="A yellow passenger train passes a white hotel with red roofs and a scene under an open roof." width="864" height="648" loading="lazy"></a>
-<figcaption>The hotel and rail loop.</figcaption>
+<figcaption>The hotel and rail loop. Photo by Matt De Lanoy, <a href="https://www.flickr.com/photos/pepa_quin/5070634712/">My part of the Scarecrow Fest display</a>.</figcaption>
 </figure>
 </div>
 
@@ -102,8 +102,6 @@ St. Charles, IL
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-Matt De Lanoy.
 
 <!-- END GENERATED: show-photo-credit -->

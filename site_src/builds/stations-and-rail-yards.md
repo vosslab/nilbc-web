@@ -24,7 +24,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A brick-built depot has two gables, a turret, and a long canopy over a crowded platform.](../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Roger Snow&#x27;s model of Geneva&#x27;s former Chicago and North Western depot. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Roger Snow&#x27;s model of Geneva&#x27;s former Chicago and North Western depot. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461406">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -40,7 +40,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A red-roofed LEGO station and clock tower above a crowded platform with a gray walker and minifigures.](../assets/images/shows/2011-03-geneva/photos/red_roof_station_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/red_roof_station_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4952540">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -48,7 +48,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A LEGO footbridge with black railings and brown stairs over tracks beside a crowded platform and blue-roofed buildings.](../assets/images/shows/2011-03-geneva/photos/railway_footbridge_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/railway_footbridge_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4952641">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -73,6 +73,14 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 [![A brick-built railway station with a dark roof stands beside parallel rails and a street-level crossing.](../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp){ width="1036" height="392" loading="lazy" }](../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp)
 
 <figcaption markdown="1"><em>From [Huntley Area Public Library, April 2024](../shows/2024-04-huntley/index.md). Credit: NILTC Instagram post.</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![Parallel tracks run past a blue-roofed platform, with a member visible behind the buildings.](../assets/images/shows/2026-12-glendale_heights/photos/blue_roof_platform_during_setup_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-12-glendale_heights/photos/blue_roof_platform_during_setup_2026.webp)
+
+<figcaption markdown="1"><em>From [Glenside Library, December 2026](../shows/2026-12-glendale_heights/index.md). The model platform and tracks during Friday evening setup. Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
@@ -112,7 +120,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A red and tan model depot has a long platform where minifigures wait.](../assets/images/shows/2009-11-addison/photos/brick_railway_depot_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-11-addison/photos/brick_railway_depot_2009.webp)
 
-<figcaption markdown="1"><em>From [Addison Public Library, November 2009](../shows/2009-11-addison/index.md). At the railway depot. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Addison Public Library, November 2009](../shows/2009-11-addison/index.md). At the railway depot. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4207084">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -120,7 +128,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![Minifigures stand by a footbridge over railway tracks in a brick-built village.](../assets/images/shows/2005-07-national_train_show/photos/hogsmeade_station_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-07-national_train_show/photos/hogsmeade_station_2005.webp)
 
-<figcaption markdown="1"><em>From [NMRA National Train Show, July 2005](../shows/2005-07-national_train_show/index.md). A station in Hogsmeade. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [NMRA National Train Show, July 2005](../shows/2005-07-national_train_show/index.md). A station in Hogsmeade. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1292858">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -128,7 +136,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A brick-built railway station labeled Crystal Lake.](../assets/images/shows/2007-07-national_train_show/photos/crystal_lake_station_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-07-national_train_show/photos/crystal_lake_station_2007.webp)
 
-<figcaption markdown="1"><em>From [NMRA National Train Show, July 2007](../shows/2007-07-national_train_show/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [NMRA National Train Show, July 2007](../shows/2007-07-national_train_show/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2747230">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -160,15 +168,15 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A white and green train emerges from a red and black model station.](../assets/images/shows/2005-02-geneva/photos/train_inside_subway_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-02-geneva/photos/train_inside_subway_2005.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). A train comes through the subway station. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). A train comes through the subway station. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1103957">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Railway tracks run into a brick-built red engine shed with three arched doors.](../assets/images/shows/2003-03-high_wheeler/photos/brick_engine_shed_2003.webp){ width="150" height="113" loading="lazy" }](../assets/images/shows/2003-03-high_wheeler/photos/brick_engine_shed_2003.webp)
+[![A yellow station with a black roof stands beside the tracks in the finished city layout.](../assets/images/shows/2026-12-glendale_heights/photos/yellow_station_on_the_completed_layout_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-12-glendale_heights/photos/yellow_station_on_the_completed_layout_2026.webp)
 
-<figcaption markdown="1"><em>From [High Wheeler Train Show, March 2003](../shows/2003-03-high_wheeler/index.md). Engine shed by the railway. Credit: Brian Williams / NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Glenside Library, December 2026](../shows/2026-12-glendale_heights/index.md). The station and finished railway on Dec 12. Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
@@ -176,15 +184,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A blue gantry crane spans the loading lanes beside a row of model containers.](../assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane_2006.webp){ width="955" height="668" loading="lazy" }](../assets/images/shows/2006-12-cantigny/photos/blue_cargo_crane_2006.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2006](../shows/2006-12-cantigny/index.md). A cargo crane spans the loading area. Credit: Brickshelf (Kenn).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![A blue-roofed village beside railway curves and a water tower.](../assets/images/shows/2007-03-geneva/photos/blue_roof_village_water_tower_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-03-geneva/photos/blue_roof_village_water_tower_2007.webp)
-
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2007](../shows/2007-03-geneva/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2006](../shows/2006-12-cantigny/index.md). A cargo crane spans the loading area. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2165076">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -192,7 +192,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![Model trains occupy tracks at ground level and along an elevated route.](../assets/images/shows/2008-07-barrington/photos/two_level_rail_yard_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-07-barrington/photos/two_level_rail_yard_2008.webp)
 
-<figcaption markdown="1"><em>From [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md). Trains at two levels. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md). Trains at two levels. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3429539">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -200,7 +200,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A red and yellow model building stands on gray supports beside elevated track.](../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station_2008.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). A colorful building by the elevated track. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). A colorful building by the elevated track. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3586093">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -208,7 +208,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![Figures gathered in front of a dark-roofed station.](../assets/images/shows/2009-02-lombard/photos/dark_roofed_railway_station_2009.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2009-02-lombard/photos/dark_roofed_railway_station_2009.webp)
 
-<figcaption markdown="1"><em>From [Helen Plum Library - Lombard, February 2009](../shows/2009-02-lombard/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Helen Plum Library - Lombard, February 2009](../shows/2009-02-lombard/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3703597">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -216,7 +216,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A yellow railway station and several minifigures sit on a platform beside model tracks.](../assets/images/shows/2010-03-geneva/photos/yellow_station_building_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-03-geneva/photos/yellow_station_building_2010.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2010](../shows/2010-03-geneva/index.md). A yellow railway station. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2010](../shows/2010-03-geneva/index.md). A yellow railway station. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4401936">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -224,7 +224,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![Minifigures gather along a railway platform beside a dark tiled-roof station and parallel tracks.](../assets/images/shows/2011-12-cantigny/photos/railway_station_platform_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/railway_station_platform_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Station platform. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Station platform. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5295847">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -238,9 +238,9 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 <figure markdown="1">
 
-[![Freight cars and white passenger cars occupy several parallel yard tracks.](../assets/images/shows/2018-10-tinley_park/photos/long_freight_yard_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-10-tinley_park/photos/long_freight_yard_2018.webp)
+[![A red-and-silver Santa Fe locomotive and a white passenger train stand on parallel tracks.](../assets/images/shows/2017-06-brickworld/photos/locomotives_in_rail_yard_2017.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2017-06-brickworld/photos/locomotives_in_rail_yard_2017.webp)
 
-<figcaption markdown="1"><em>From [Tinley Park Public Library, October 2018](../shows/2018-10-tinley_park/index.md). Parallel tracks in the freight yard. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld Chicago, June 2017](../shows/2017-06-brickworld/index.md). Locomotives in the club&#x27;s rail yard. Photo by Cale Leiphart, Brick Model Railroader, <a href="https://brickmodelrailroader.com/index.php/2017/06/27/brickworld-2017-event-report/#attachment_1866">IMG_3365</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/2.5/">CC BY-NC-SA 2.5</a>). Resized and converted to WebP.</em></figcaption>
 
 </figure>
 
@@ -294,9 +294,9 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 <figure markdown="1">
 
-[![Curving railway tracks pass through trees toward brick-built city buildings.](../assets/images/shows/2017-10-elk_grove_village/photos/rail_junction_through_city_2017.webp){ width="1600" height="900" loading="lazy" }](../assets/images/shows/2017-10-elk_grove_village/photos/rail_junction_through_city_2017.webp)
+[![An elevated track curves past a station with a pink roof and a blue Culver&#x27;s restaurant.](../assets/images/shows/2010-02-oak_lawn/photos/pink_roof_station_and_elevated_railway_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-02-oak_lawn/photos/pink_roof_station_and_elevated_railway_2010.webp)
 
-<figcaption markdown="1"><em>From [Elk Grove Village Public Library, October 2017](../shows/2017-10-elk_grove_village/index.md). Rail junction through the city. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Oak Lawn Public Library, February 2010](../shows/2010-02-oak_lawn/index.md). A passenger station beside the elevated railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4544513">Brickshelf (Kevin K. / ErasureMode)</a>.</em></figcaption>
 
 </figure>
 

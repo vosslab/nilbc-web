@@ -34,42 +34,51 @@ Cantigny
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/city_skyline_elevated_railway_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/city_skyline_elevated_railway_2004.webp" alt="A wide view of the city skyline and its elevated railway." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1019733">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/cantigny_visitor_center_2004.webp" alt="A light covering of snow outside the Cantigny Park visitor center." width="890" height="668" loading="lazy"></a>
-<figcaption>Cantigny Park visitor center.</figcaption>
+<figcaption>Cantigny Park visitor center. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1018039">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/giant_spider_by_curving_tracks_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/giant_spider_by_curving_tracks_2004.webp" alt="A large brick-built spider beside curving tracks." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1018112">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/green_yellow_locomotive_signal_gantry_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/green_yellow_locomotive_signal_gantry_2004.webp" alt="A green and yellow locomotive next to a signal gantry." width="779" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1019734">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/minifigures_by_tall_fireplace_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/minifigures_by_tall_fireplace_2004.webp" alt="Minifigures gathered around a tall fireplace." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1018122">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/green_victorian_house_rocky_slope_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/green_victorian_house_rocky_slope_2004.webp" alt="A green Victorian-style house atop a rocky slope." width="575" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1019736">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/snow_roof_brick_shop_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/snow_roof_brick_shop_2004.webp" alt="A small brick shop with a snow-covered roof." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1018128">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/gray_domed_museum_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/gray_domed_museum_2004.webp" alt="A grand brick-built museum with a gray dome." width="890" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1018134">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/rock_ridge_locomotive_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/rock_ridge_locomotive_2004.webp" alt="A locomotive emerging beside a sign that reads Rock Ridge." width="890" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/rock_ridge_locomotive_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/rock_ridge_locomotive_2004.webp" alt="A steam locomotive passes a sheriff minifigure beside a sign reading Welcome to Rock Ridge." width="890" height="668" loading="lazy"></a>
+<figcaption>The sheriff and railway at Rock Ridge from Blazing Saddles. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1018146">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/tower_white_platform_railway_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/tower_white_platform_railway_2004.webp" alt="A tower with a large white platform above the model railway." width="501" height="668" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1019742">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/yellow_union_pacific_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/yellow_union_pacific_2004.webp" alt="A yellow Union Pacific locomotive pulls a gray freight car on the model railway." width="640" height="480" loading="lazy"></a>
-<figcaption>Union Pacific freight.</figcaption>
+<figcaption>Union Pacific freight. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1019745">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-12-midwest_lego_train/photos/covered_newsstand_2004.webp"><img src="../../assets/images/shows/2004-12-midwest_lego_train/photos/covered_newsstand_2004.webp" alt="A green-roofed newsstand displays miniature papers and magazines." width="890" height="668" loading="lazy"></a>
-<figcaption>A model newsstand.</figcaption>
+<figcaption>A model newsstand. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1018135">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 
@@ -97,6 +106,6 @@ Cantigny
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=82977) &middot; Brickshelf (Kenn).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=82977)
 
 <!-- END GENERATED: show-photo-credit -->

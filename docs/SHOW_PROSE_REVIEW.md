@@ -43,10 +43,16 @@ four Palatine and Streamwood pages below. The counts above describe the scan bef
 
 | Priority | Pages | What to check | Disposition after review |
 | --- | --- | --- | --- |
+| Verified | `2002-03-high_wheeler` and About | The club's original history records five exhibitors and a 17-by-22-foot layout. | Keep the facts on the current site and retain the [original NILTC club history](https://niltc.org/about) as a maintainer reference. |
 | High | `2018-03-palatine`, `2022-03-streamwood`, `2024-05-palatine`, `2024-10-streamwood` | "Cityscapes and running trains filled the display." has no named source in the page. | Removed the generic sentence. |
 | Verified | `2018-03-palatine` | The host advertised approximately 200 feet of track. | Retained the attribution to the library and linked directly to [page 4 of its newsletter](https://www.palatinelibrary.org/sites/default/files/2018-02/PalatineNewsletterMarch-May-2018.pdf#page=4). |
 | Verified | `2011-12-cantigny` | The Herald counted 18 club exhibitors. | The show page links to [the original report](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/). |
-| High | `2002-06-tca_convention`, `2003-03-all_american_railroad`, `2018-11-elgin` | Verify the stated module, reduced layout, and track-footage claims against the linked club or host report. | Put a concise citation in the page's `External links` section or remove the unsupported claim. |
+| Verified | `2002-06-tca_convention` | Tim Courtney's convention report identifies the club's second show and credits three new members' modules. | Attribute the details on [About](../site_src/about/index.md) to [the original report](https://news.lugnet.com/announce/?n=1675). |
+| Verified | `2003-03-all_american_railroad` | The club's show report records four exhibitors and the use of monorail. The period show notice identifies the North Campus fieldhouse. | Link both sources from the [show page](../site_src/shows/2003-03-all_american_railroad/index.md). |
+| Verified | `2018-11-elgin` | The library reported 180 feet of track and 112 buildings by 13 builders. | Give the library's counts on the [show page](../site_src/shows/2018-11-elgin/index.md) and link its [annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17). |
+| Verified | `2016-02-dupage_history_museum` | The museum's annual report counts 773 visitors at the February show and credits Ron Szymczak's photograph. | Link the [report and photograph](https://wheatonparkdistrict.com/wp-content/uploads/DCHM-2016-Final-Annual-Report.pdf#page=9) from the show page and Show gallery. |
+| Verified | `2017-02-arlington_heights` | The library reported 6,325 visitors on Feb 11 and 12. | Attribute the count to the [library report](https://www.ahml.info/sites/default/files/2018-08/February%202017%20Board%20Packet.pdf#page=138). |
+| Verified | `2013-08-wizard_world` | The organizer's Aug 6 release lists NILTC on the Sunday Kids Day passport at the Donald E. Stephens Convention Center. | Link the [organizer's release](https://www.1888pressrelease.com/sunday-is-kids-day-at-wizard-world-chicago-comic-con-pr-484406.html) from the show page. |
 | Medium | Layout-description pages named below | Confirm the selected source revision remains the public interpretation. | Keep source-backed geometry wording compact. Remove personal, visitor, or outcome claims that the drawing cannot establish. |
 
 ## Layout-description pages

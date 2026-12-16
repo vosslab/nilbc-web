@@ -1,4 +1,5 @@
 abbey_resort:
+  path: assets/images/venues/abbey_resort_2023.webp
   title: The Abbey Resort & Avani Spa at sunset in Fontana-On-Geneva Lake, Wisconsin
   alt: The steep, glass-fronted A-frame at The Abbey Resort at sunset in Fontana, Wisconsin.
   year: 2023
@@ -10,6 +11,7 @@ abbey_resort:
   height: 1000
 
 addison_public_library:
+  path: assets/images/venues/addison_public_library_2019.webp
   title: Addison Public Library exterior
   alt: The tan brick and glass Addison Public Library seen from the street.
   year: 2019
@@ -21,6 +23,7 @@ addison_public_library:
   height: 1000
 
 ahml:
+  path: assets/images/venues/arlington_heights_memorial_library_2020.webp
   title: AHML
   alt: Arlington Heights Memorial Library street sign and the corner of its building behind tall evergreens.
   year: 2020
@@ -32,6 +35,7 @@ ahml:
   height: 1000
 
 aurora_public_library_santori_branch:
+  path: assets/images/venues/aurora_public_library_santori_branch_2018.webp
   title: Aurora Santori Public Library
   alt: Aurora Santori Public Library at the corner of River Street and Stolp Avenue in Aurora, Illinois.
   year: 2018
@@ -43,6 +47,7 @@ aurora_public_library_santori_branch:
   height: 1000
 
 bartlett_public_library_district:
+  path: assets/images/venues/bartlett_public_library_district_2019.webp
   title: Bartlett Public Library
   alt: Bartlett Public Library District building with a timber canopy over the front entrance.
   year: 2019
@@ -54,6 +59,7 @@ bartlett_public_library_district:
   height: 1000
 
 cantigny:
+  path: assets/images/venues/cantigny_2023.webp
   title: Fountain garden WIKI
   alt: Cantigny's brick Visitor Center beyond the fountain, seen from a garden path lined with purple flowers.
   year: 2023
@@ -65,6 +71,7 @@ cantigny:
   height: 841
 
 cinergy_center:
+  path: assets/images/venues/cinergy_center_2019.webp
   title: Duke Energy Convention Center, Cincinnati, OH
   alt: The Cincinnati convention center at a street corner in its Duke Energy Center era, after the 2006 expansion.
   year: 2019
@@ -76,6 +83,7 @@ cinergy_center:
   height: 1000
 
 donald_e_stephens_convention_center:
+  path: assets/images/venues/donald_e_stephens_convention_center_2009.webp
   title: Donald E. Stephens Convention Center
   alt: The Donald E. Stephens Convention Center's gray facade and Rosemont sign across North River Road.
   year: 2009
@@ -87,6 +95,7 @@ donald_e_stephens_convention_center:
   height: 1000
 
 dupage_county_historical_museum:
+  path: assets/images/venues/dupage_county_historical_museum_2011.webp
   title: Adams Memorial Library
   alt: The limestone facade and arched entrance of the DuPage County Historical Museum in Wheaton.
   year: 2011
@@ -98,6 +107,7 @@ dupage_county_historical_museum:
   height: 1000
 
 elk_grove_village_public_library:
+  path: assets/images/venues/elk_grove_village_public_library_2026.webp
   title: Elk Grove Village Public Library entrance
   alt: The entrance of Elk Grove Village Public Library in Elk Grove Village, Illinois.
   year: 2026
@@ -109,6 +119,7 @@ elk_grove_village_public_library:
   height: 1000
 
 gail_borden_public_library_elgin:
+  path: assets/images/venues/gail_borden_public_library_elgin_2012.webp
   title: Gail Borden Public Library, curve, night, Elgin, Illinois, USA
   alt: The curved entrance of Gail Borden Public Library in Elgin, lit at night.
   year: 2012
@@ -120,6 +131,7 @@ gail_borden_public_library_elgin:
   height: 520
 
 geneva_public_library:
+  path: assets/images/venues/geneva_public_library_2018.webp
   title: Geneva IL Public Library
   alt: The former Geneva Public Library entrance on James Street, under dark wood trim beside ivy-covered stone.
   year: 2018
@@ -131,6 +143,7 @@ geneva_public_library:
   height: 1000
 
 glen_ellyn_public_library:
+  path: assets/images/venues/glen_ellyn_public_library_2026.webp
   title: Glen Ellyn Public Library in Illinois, U.S. 01
   alt: A Glen Ellyn Public Library sign stands in front of the brick building and its stone entrance arches.
   year: 2026
@@ -142,6 +155,7 @@ glen_ellyn_public_library:
   height: 1000
 
 helen_plum_library_lombard:
+  path: assets/images/venues/helen_plum_library_lombard_2016.webp
   title: Helen M. Plum Memorial Library
   alt: A walkway between brick walls leads to the entrance of the former Helen M. Plum Memorial Library on West Maple Street.
   year: 2016
@@ -153,6 +167,7 @@ helen_plum_library_lombard:
   height: 1000
 
 illinois_railway_museum:
+  path: assets/images/venues/illinois_railway_museum_2003.webp
   title: Illinois Railway Museum August 2003 01
   alt: Illinois Railway Museum's entrance marquee advertises Thomas the Tank Engine on August 15, 16, 17, 23 and 24.
   year: 2003
@@ -164,6 +179,7 @@ illinois_railway_museum:
   height: 907
 
 mccormick_place:
+  path: assets/images/venues/mccormick_place_2011.webp
   title: McCormick Place Entrance Courtyard
   alt: The glass-fronted McCormick Place convention center across its entrance courtyard.
   year: 2011
@@ -175,6 +191,7 @@ mccormick_place:
   height: 1000
 
 morton_arboretum:
+  path: assets/images/venues/morton_arboretum_2022.webp
   title: Morton Arboretum Visitor Center in March 2022
   alt: The stone-and-brick entrance of the Morton Arboretum Visitor Center and its covered breezeway in Lisle, Illinois.
   year: 2022
@@ -186,6 +203,7 @@ morton_arboretum:
   height: 1000
 
 nicholas_conservatory_gardens:
+  path: assets/images/venues/nicholas_conservatory_gardens_2013.webp
   title: Nicholas Conservatory
   alt: Nicholas Conservatory across Sinnissippi Lagoon in Rockford, Illinois.
   year: 2013
@@ -197,6 +215,7 @@ nicholas_conservatory_gardens:
   height: 1000
 
 palatine_public_library:
+  path: assets/images/venues/palatine_public_library_2025.webp
   title: Palatine Public Library exterior in Illinois, US
   alt: Main entrance and red-brick facade of Palatine Public Library.
   year: 2025
@@ -208,6 +227,7 @@ palatine_public_library:
   height: 1000
 
 renaissance_schaumburg_convention_center:
+  path: assets/images/venues/renaissance_schaumburg_convention_center_2008.webp
   title: Schaumburg Renaissance Hotel and Convention Center
   alt: The convention center entrance beside its abstract sculpture in Schaumburg, Illinois.
   year: 2008
@@ -219,6 +239,7 @@ renaissance_schaumburg_convention_center:
   height: 1000
 
 schaumburg_public_library_central:
+  path: assets/images/venues/schaumburg_public_library_central_2012.webp
   title: Library
   alt: Schaumburg Central Library beyond the Town Square pond and fountain.
   year: 2012
@@ -230,6 +251,7 @@ schaumburg_public_library_central:
   height: 1000
 
 tinley_park_public_library:
+  path: assets/images/venues/tinley_park_public_library_2017.webp
   title: Tinley Park Public Library Main Entrance
   alt: Brick-and-glass front entrance of Tinley Park Public Library.
   year: 2017

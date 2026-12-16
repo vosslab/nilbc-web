@@ -15,7 +15,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![A Santa minifigure rides a red vehicle among blue and white figures.](../assets/images/shows/2008-12-cantigny/photos/santa_speeder_2008.webp){ width="864" height="648" }](../assets/images/shows/2008-12-cantigny/photos/santa_speeder_2008.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). A Santa minifigure rides a red vehicle among blue and white figures. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). A Santa minifigure rides a red vehicle among blue and white figures. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3578095">NILTC archive</a>.</em></figcaption>
 
 </figure>
 
@@ -103,7 +103,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![A snowy Christmas tree lot is strung with lights.](../assets/images/shows/2010-12-cantigny/photos/christmas_tree_lot_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-12-cantigny/photos/christmas_tree_lot_2010.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). A snowy Christmas tree lot is strung with lights. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). A snowy Christmas tree lot is strung with lights. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4792840">NILTC archive</a>.</em></figcaption>
 
 </figure>
 
@@ -117,9 +117,9 @@ Holiday scenes and winter displays from the club archive.
 
 <figure markdown="1">
 
-[![A railway passes a snowy village square with a decorated Christmas tree and presents.](../assets/images/shows/2010-12-cantigny/photos/winter_village_tree_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-12-cantigny/photos/winter_village_tree_2010.webp)
+[![A snowy model street with Lucy&#x27;s red booth, Snoopy&#x27;s doghouse, and a Christmas tree strung with lights.](../assets/images/shows/2010-12-cantigny/photos/peanuts_winter_village_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-12-cantigny/photos/peanuts_winter_village_2010.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). A railway passes a snowy village square with a decorated Christmas tree and presents. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2010](../shows/2010-12-cantigny/index.md). Scott Rzepka&#x27;s winter village with Charlie Brown, Lucy, and Snoopy. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4792836">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -127,7 +127,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![A small brick shop with a snow-covered roof.](../assets/images/shows/2004-12-midwest_lego_train/photos/snow_roof_brick_shop_2004.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2004-12-midwest_lego_train/photos/snow_roof_brick_shop_2004.webp)
 
-<figcaption markdown="1"><em>From [2nd Annual Midwest LEGO Train Show, December 2004](../shows/2004-12-midwest_lego_train/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [2nd Annual Midwest LEGO Train Show, December 2004](../shows/2004-12-midwest_lego_train/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1018128">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -135,7 +135,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![A white model steam locomotive pulls an open wagon of brightly colored pieces.](../assets/images/shows/2006-12-cantigny/photos/white_easter_train_2006.webp){ width="974" height="603" loading="lazy" }](../assets/images/shows/2006-12-cantigny/photos/white_easter_train_2006.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2006](../shows/2006-12-cantigny/index.md). A white locomotive and a colorful load. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2006](../shows/2006-12-cantigny/index.md). A white locomotive and a colorful load. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2169943">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -143,7 +143,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![A snow-covered village and evergreen trees sit inside a railway curve.](../assets/images/shows/2009-12-cantigny/photos/snowy_village_on_tracks_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-12-cantigny/photos/snowy_village_on_tracks_2009.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2009](../shows/2009-12-cantigny/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2009](../shows/2009-12-cantigny/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4236534">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -151,7 +151,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![A red sleigh carries Santa beside a Christmas tree and presents.](../assets/images/shows/2011-12-cantigny/photos/santa_sleigh_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/santa_sleigh_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). A red sleigh carries Santa beside a Christmas tree and presents. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). A red sleigh carries Santa beside a Christmas tree and presents. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296588">NILTC archive</a>.</em></figcaption>
 
 </figure>
 
@@ -159,7 +159,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![A small brick-built Christmas tree stands beside wrapped presents.](../assets/images/shows/2011-12-cantigny/photos/brick_christmas_tree_2011.webp){ width="1067" height="1600" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/brick_christmas_tree_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). A small brick-built Christmas tree stands beside wrapped presents. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). A small brick-built Christmas tree stands beside wrapped presents. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296612">NILTC archive</a>.</em></figcaption>
 
 </figure>
 
@@ -231,7 +231,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![String lights hang over a snowy Christmas tree market.](../assets/images/shows/2011-12-cantigny/photos/winter_tree_market_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/winter_tree_market_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). String lights hang over a snowy Christmas tree market. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). String lights hang over a snowy Christmas tree market. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296593">NILTC archive</a>.</em></figcaption>
 
 </figure>
 
@@ -239,7 +239,7 @@ Holiday scenes and winter displays from the club archive.
 
 [![Minifigures gather around a decorated tree in a city square.](../assets/images/shows/2011-12-cantigny/photos/decorated_tree_square_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/decorated_tree_square_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Minifigures gather around a decorated tree in a city square. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Minifigures gather around a decorated tree in a city square. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5295240">NILTC archive</a>.</em></figcaption>
 
 </figure>
 

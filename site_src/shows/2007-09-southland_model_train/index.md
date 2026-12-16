@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/show_layout_curve_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/show_layout_curve_2007.webp" alt="Several railway tracks loop around display buildings and a red-roofed structure." width="864" height="648" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2738084">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -85,47 +85,47 @@ breadcrumb_parent: shows/index.md
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/yellow_boxcar_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/yellow_boxcar_2007.webp" alt="A yellow TTX boxcar sits on the railway tracks at the show." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743285">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/red_locomotive_blue_roof_village_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/red_locomotive_blue_roof_village_2007.webp" alt="A red locomotive traveling around a blue-roofed village." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743163">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/mos_eisley_street_scene_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/mos_eisley_street_scene_2007.webp" alt="Sand-colored buildings and figures in a Mos Eisley scene." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743206">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/root_beer_stand_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/root_beer_stand_2007.webp" alt="A model root beer stand with a striped awning." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743244">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/red_tan_city_street_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/red_tan_city_street_2007.webp" alt="A city street lined with red and tan buildings." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743252">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/blue_figures_covered_wagon_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/blue_figures_covered_wagon_2007.webp" alt="Blue-uniformed minifigures beside a covered wagon and tracks." width="800" height="600" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743287">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/red_creature_railway_display_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/red_creature_railway_display_2007.webp" alt="A large red creature on a railway table surrounded by models." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2738083">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/vehicles_trackside_shop_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/vehicles_trackside_shop_2007.webp" alt="Miniature vehicles outside a brick-built shop beside the track." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2738098">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/oversized_minifigures_vehicle_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/oversized_minifigures_vehicle_2007.webp" alt="Three oversized minifigures riding a gray model vehicle." width="864" height="648" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2738112">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/brown_delivery_van_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/brown_delivery_van_2007.webp" alt="A brown model delivery van pulls alongside a handcart on a brick-built street." width="800" height="600" loading="lazy"></a>
-<figcaption>A delivery along the model street. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>A delivery along the model street. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743047">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-09-southland_model_train/photos/cutaway_potions_room_2007.webp"><img src="../../assets/images/shows/2007-09-southland_model_train/photos/cutaway_potions_room_2007.webp" alt="Minifigures and rows of colored bottles fill a brick-built potions classroom." width="800" height="600" loading="lazy"></a>
-<figcaption>Inside the potions classroom. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Inside the potions classroom. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743215">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 

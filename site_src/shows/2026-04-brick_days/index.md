@@ -137,8 +137,8 @@ Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
 <figcaption>Bridge and model cars. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-04-brick_days/photos/space_tanker_and_builder_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/space_tanker_and_builder_2026.webp" alt="Derek Rhodes stands beside his tanker and its Best Spaceship trophy." width="1204" height="1440" loading="lazy"></a>
-<figcaption>Derek Rhodes with the Hyperion Starfuel Tanker and its Best Spaceship trophy. Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2026-04-brick_days/photos/space_tanker_and_builder_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/space_tanker_and_builder_2026.webp" alt="Derek Rhodes stands beside his tanker and its Best Spaceship trophy." width="1339" height="1600" loading="lazy"></a>
+<figcaption>Derek Rhodes with the Hyperion Starfuel Tanker and its Best Spaceship trophy. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/nebraska_brick_days_club_with_award_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/nebraska_brick_days_club_with_award_2026.webp" alt="Eight people pose around a brick-built award in front of the Nebraska Brick Days backdrop." width="1127" height="843" loading="lazy"></a>

@@ -79,7 +79,7 @@ Anna, Celeste, Eric, Kerry, Mark, Neil, Roger, Stash, Steve, Susan.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-10-northbrook/photos/purple_train_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/purple_train_2026.webp" alt="A purple piano-shaped railcar bearing the words Purple Rain, with a musician minifigure standing on its raised keyboard." width="1600" height="1173" loading="lazy"></a>
-<figcaption>Prince&#x27;s Purple Rain railcar.</figcaption>
+<figcaption>A railcar inspired by Prince&#x27;s Purple Rain.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-10-northbrook/photos/northbrook_1999_railcar_2026.webp"><img src="../../assets/images/shows/2026-10-northbrook/photos/northbrook_1999_railcar_2026.webp" alt="A white railcar with large colorful 1999 numerals and party decorations, displayed on track." width="1600" height="1190" loading="lazy"></a>

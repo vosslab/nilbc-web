@@ -19,6 +19,7 @@ if (typeof viewer?.showModal === "function") {
   const photoSelector = [
     ".show-record .show-photo:not(.show-photo--flyer, .show-photo--venue) > a[href]:not(.show-video) > img",
     ":is(.build-photo-gallery, .show-photo-gallery) figure a[href] > img",
+    "a[data-photo-viewer-link][href] > img",
     "a[href] > img.editorial-photo",
   ].join(", ");
   const photos = [...document.querySelectorAll(photoSelector)].flatMap((image) => {

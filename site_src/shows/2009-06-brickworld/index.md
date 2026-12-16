@@ -18,6 +18,7 @@ Westin North Shore Hotel, Wheeling, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/airport_and_railway_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/airport_and_railway_2009.webp" alt="Curving railway tracks surround a brick-built airfield, control towers, and harbor." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4186254">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -79,38 +80,47 @@ Westin North Shore Hotel, Wheeling, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/illuminated_blue_building_2009.webp" alt="A blue modern building has a glowing purple wall beside its railway siding." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4186012">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/city_buildings_and_elevated_railway_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/city_buildings_and_elevated_railway_2009.webp" alt="Brick-built city buildings between a road and an elevated railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4185708">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/open_backed_model_interior_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/open_backed_model_interior_2009.webp" alt="A close view of people and equipment inside an open-backed brick model." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/stadium_concert_stage_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/stadium_concert_stage_2009.webp" alt="Minifigures gather in front of a concert stage with speaker stacks and spotlights." width="1600" height="1067" loading="lazy"></a>
+<figcaption>A concert stage between the stadium stands. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4185928">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/red_warehouse_by_railway_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/red_warehouse_by_railway_2009.webp" alt="A small red warehouse beside the railway." width="1600" height="1067" loading="lazy"></a>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/storefront_with_dark_awning_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/storefront_with_dark_awning_2009.webp" alt="A storefront with a dark awning near the railway layout." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/city_layout_on_bare_tables_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/city_layout_on_bare_tables_2009.webp" alt="A brick-built city and railway fill exposed wooden display tables in the convention hall." width="1600" height="1067" loading="lazy"></a>
+<figcaption>The city layout during Friday setup. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4184859">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/blue_harbor_with_ships_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/blue_harbor_with_ships_2009.webp" alt="Ships and figures in a blue model harbor." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4186318">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/green_railway_station_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/green_railway_station_2009.webp" alt="A green railway station with a pale roof." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4186352">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-06-brickworld/photos/club_layout_in_convention_ballroom_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/club_layout_in_convention_ballroom_2009.webp" alt="The club&#x27;s city and railway viewed across the convention ballroom." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp" alt="The Sears Tower rises from a miniature city with trains along the front and the club banner behind." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Roger Snow&#x27;s Sears Tower and the club railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4194567">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/rooftop_aircraft_city_layout_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/rooftop_aircraft_city_layout_2009.webp" alt="A city layout with aircraft on the roofs." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4194483">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/green_train_under_overpass_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/green_train_under_overpass_2009.webp" alt="Green model locomotives sit below an elevated railway and beside a gray road." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Green locomotives below the elevated track.</figcaption>
+<figcaption>Green locomotives below the elevated track. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4185934">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-06-brickworld/photos/blue_canal_through_city_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/blue_canal_through_city_2009.webp" alt="City streets and railway tracks border a blue model canal beside a red-and-gray arch." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A canal through the brick-built city.</figcaption>
+<figcaption>A canal through the brick-built city. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4194482">Brickshelf (Kevin K.)</a>.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2009-06-brickworld/photos/brickworld_group_2009.webp"><img src="../../assets/images/shows/2009-06-brickworld/photos/brickworld_group_2009.webp" alt="Club members pose in two rows in front of the club banner and model skyline." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Club members beside their display at Brickworld. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4195549">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -126,6 +136,6 @@ Westin North Shore Hotel, Wheeling, IL
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=389162) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=389162)
 
 <!-- END GENERATED: show-photo-credit -->

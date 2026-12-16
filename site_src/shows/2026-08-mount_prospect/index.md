@@ -112,7 +112,7 @@ Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/tower_and_ferris_wheel_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/tower_and_ferris_wheel_2026.webp" alt="A tall gray model skyscraper stands in front of a white Ferris wheel." width="1348" height="1600" loading="lazy"></a>
-<figcaption>Skyscraper and Ferris wheel. Credit: NILTC Discord post.</figcaption>
+<figcaption>A model skyscraper with the Navy Pier Centennial Wheel behind it. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp" alt="A gray brick-built shark rears over the blue water beside an angler minifigure." width="1200" height="1600" loading="lazy"></a>

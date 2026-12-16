@@ -42,8 +42,8 @@ NILTC Facebook post.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird_2021.webp"><img src="../../assets/images/shows/2021-12-cantigny/photos/brick_built_yellow_bird_2021.webp" alt="A tall yellow bird model stands on orange feet, with a striped chest and a tuft of feathers." width="1200" height="1600" loading="lazy"></a>
-<figcaption>Brick-built yellow bird.</figcaption>
+<a href="../../assets/images/shows/2021-12-cantigny/photos/purple_winged_dragon_2021.webp"><img src="../../assets/images/shows/2021-12-cantigny/photos/purple_winged_dragon_2021.webp" alt="A black and purple dragon model stands inside a curve of railway track." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Purple-winged dragon.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2021-12-cantigny/photos/layout_beneath_the_rafters_2021.webp"><img src="../../assets/images/shows/2021-12-cantigny/photos/layout_beneath_the_rafters_2021.webp" alt="Model buildings and green towers line a long display table below exposed rafters." width="1600" height="1063" loading="lazy"></a>

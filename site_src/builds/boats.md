@@ -16,7 +16,7 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![A white ship with cranes in blue brick-built water.](../assets/images/shows/2005-09-southland_model_train/photos/white_ship_harbor_cranes_2005.webp){ width="890" height="668" }](../assets/images/shows/2005-09-southland_model_train/photos/white_ship_harbor_cranes_2005.webp)
 
-<figcaption markdown="1"><em>From [Southland Model Train Show, September 2005](../shows/2005-09-southland_model_train/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Southland Model Train Show, September 2005](../shows/2005-09-southland_model_train/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1403266">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -24,7 +24,7 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![Gray railway arches and rocky cliffs frame blue water below the layout.](../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2007](../shows/2007-03-geneva/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2007](../shows/2007-03-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2372558">Brickshelf (Matt DeLanoy)</a>.</em></figcaption>
 
 </figure>
 
@@ -32,7 +32,7 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![Minifigure sailors stand by ladders and ropes aboard a brick-built ship.](../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2008](../shows/2008-03-geneva/index.md). On deck aboard the model ship. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2008](../shows/2008-03-geneva/index.md). On deck aboard the model ship. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046785">Brickshelf (Matt DeLanoy)</a>.</em></figcaption>
 
 </figure>
 
@@ -40,15 +40,15 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![A brown sailing ship has red emblem-bearing sails, projecting oars, rigging and deck figures.](../assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Red-sailed ship. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Red-sailed ship. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5295939">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Boats and a light-colored pier sit in a blue harbor bordered by town buildings.](../assets/images/shows/2008-09-arlington_heights/photos/town_harbor_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-09-arlington_heights/photos/town_harbor_2008.webp)
+[![Two white boats sit at a blue brick-built marina behind the clear display barrier.](../assets/images/shows/2008-09-arlington_heights/photos/town_harbor_during_setup_2008.webp){ width="1600" height="901" loading="lazy" }](../assets/images/shows/2008-09-arlington_heights/photos/town_harbor_during_setup_2008.webp)
 
-<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2008](../shows/2008-09-arlington_heights/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2008](../shows/2008-09-arlington_heights/index.md). Brickington&#x27;s marina before the show opened. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3427089">Kevin K. via Brickshelf</a>.</em></figcaption>
 
 </figure>
 
@@ -56,7 +56,7 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![Boats in a long blue canal beside elevated tracks.](../assets/images/shows/2010-09-arlington_heights/photos/canal_boats_and_elevated_track_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-09-arlington_heights/photos/canal_boats_and_elevated_track_2010.webp)
 
-<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2010](../shows/2010-09-arlington_heights/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2010](../shows/2010-09-arlington_heights/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4664280">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -64,7 +64,7 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![A large sailing ship with white sails, rigging, a dark hull and gray deck equipment on blue water behind railway tracks.](../assets/images/shows/2011-06-brickworld/photos/brickworld_white_sail_ship_2011.webp){ width="1066" height="1600" loading="lazy" }](../assets/images/shows/2011-06-brickworld/photos/brickworld_white_sail_ship_2011.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Sailing ship and shoreline. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Sailing ship and shoreline. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071766">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -72,7 +72,7 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![A white red-roofed structure stands on tall gray rock-like columns above blue water and small boats.](../assets/images/shows/2011-12-cantigny/photos/waterfront_rocky_structure_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/waterfront_rocky_structure_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Waterfront structure. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Waterfront structure. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296629">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -102,9 +102,9 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 <figure markdown="1">
 
-[![A brown sailing ship sits beneath a green bridge across blue water.](../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge_2018.webp)
+[![A red brick-built boat with white mooring chains sits beneath a green bridge across blue water.](../assets/images/shows/2018-10-tinley_park/photos/red_boat_beneath_green_bridge_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-10-tinley_park/photos/red_boat_beneath_green_bridge_2018.webp)
 
-<figcaption markdown="1"><em>From [Tinley Park Public Library, October 2018](../shows/2018-10-tinley_park/index.md). Sailing ship under the bridge. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [Tinley Park Public Library, October 2018](../shows/2018-10-tinley_park/index.md). Boat beneath the railway bridge. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
@@ -182,9 +182,9 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 <figure markdown="1">
 
-[![Minifigures gather around a brick-built hot tub with translucent blue water.](../assets/images/shows/2023-03-villa_park/photos/brick_built_hot_tub_2023.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2023-03-villa_park/photos/brick_built_hot_tub_2023.webp)
+[![A minifigure rowing on a blue pond near a willow tree and a footbridge.](../assets/images/shows/2022-04-brick_days/photos/rowboat_and_footbridge_2022.webp){ width="1600" height="1152" loading="lazy" }](../assets/images/shows/2022-04-brick_days/photos/rowboat_and_footbridge_2022.webp)
 
-<figcaption markdown="1"><em>From [Villa Park Public Library, March 2023](../shows/2023-03-villa_park/index.md). Brick-built hot tub. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brick Days Omaha, April 2022](../shows/2022-04-brick_days/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
@@ -200,7 +200,7 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![A minifigure boat crew aboard a blue and black ship.](../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp)
 
-<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3587612">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -216,15 +216,15 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge.](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp){ width="1600" height="819" loading="lazy" }](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp)
 
-<figcaption markdown="1"><em>From [Brick Days Omaha, April 2025](../shows/2025-04-brick_days/index.md). Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Brick Days Omaha, April 2025](../shows/2025-04-brick_days/index.md). Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village.](../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp){ width="1440" height="1089" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp)
+[![Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village.](../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp){ width="1600" height="1211" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp)
 
-<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md). Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md). Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
@@ -238,9 +238,9 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 <figure markdown="1">
 
-[![A blue brick-built pond is bordered by woods and a sandy shore.](../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp){ width="810" height="1013" loading="lazy" }](../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp)
+[![A blue brick-built pond is bordered by woods and a sandy shore.](../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp){ width="1280" height="1600" loading="lazy" }](../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp)
 
-<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, December 2025](../shows/2025-12-arlington_heights/index.md). Woodland pool. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, December 2025](../shows/2025-12-arlington_heights/index.md). Woodland pool. Credit: NILTC Discord post.</em></figcaption>
 
 </figure>
 
@@ -296,7 +296,7 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 [![A large brown LEGO vessel and smaller boats occupy blue water beside gray waterfront walls and a quay.](../assets/images/shows/2011-09-crystal_lake/photos/waterfront_vessel_and_boats_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-09-crystal_lake/photos/waterfront_vessel_and_boats_2011.webp)
 
-<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2011](../shows/2011-09-crystal_lake/index.md). Waterfront and boats. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2011](../shows/2011-09-crystal_lake/index.md). Waterfront and boats. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5185896">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 

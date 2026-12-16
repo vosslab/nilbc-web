@@ -1,11 +1,13 @@
 """Validate and render the check-in-ready show photographs and photo gallery."""
 
 from html import escape
+import hashlib
 import pathlib
 import re
 from urllib.parse import urlparse
 
 from site_hooks.shows import Show, show_media
+from site_hooks.photo_attribution import attribution_html, has_rich_attribution, validate_photo_attribution
 
 
 OPAQUE_WEBP_STEM = re.compile(
@@ -36,7 +38,8 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 	media = show_media(root)
 	image_root = root / "site_src" / "assets" / "images"
 	shows_by_id = {show.id: show for show in shows}
-	venue_ids = {show.venue_id for show in shows}
+	registered_paths: set[str] = set()
+	registered_hashes: dict[str, str] = {}
 	if image_root.exists():
 		for asset in image_root.rglob("*"):
 			if not asset.is_file():
@@ -55,15 +58,10 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 				len(relative) == 4 and relative[0] == "shows"
 				and relative[1] in shows_by_id and relative[2] == "photos"
 			)
-			venue_stem = pathlib.PurePath(relative[-1]).stem
-			venue_id, separator, venue_year = venue_stem.rpartition("_")
 			valid_venue_photo = (
 				len(relative) == 2
 				and relative[0] == "venues"
 				and relative[1].endswith(".webp")
-				and separator == "_"
-				and venue_id in venue_ids
-			and re.fullmatch(r"[1-9][0-9]{3}", venue_year) is not None
 			)
 			valid_matchstick_instruction = (
 				len(relative) == 3
@@ -93,10 +91,20 @@ def load_media(root: pathlib.Path, shows: list[Show]) -> dict:
 			path = image.get("path")
 			if not isinstance(path, str) or pathlib.Path(path).parent.as_posix() != expected:
 				raise ValueError(f"{show_id}: show image must be under `{expected}`")
-			if not (root / "site_src" / path).is_file():
+			asset = root / "site_src" / path
+			if not asset.is_file():
 				raise ValueError(f"{show_id}: missing show image `{path}`")
+			if path in registered_paths:
+				raise ValueError(f"{show_id}: repeats the registered public photo path `{path}`")
+			registered_paths.add(path)
+			with asset.open("rb") as stream:
+				digest = hashlib.file_digest(stream, "sha256").hexdigest()
+			if prior_path := registered_hashes.get(digest):
+				raise ValueError(f"{show_id}: `{path}` duplicates the public photo bytes in `{prior_path}`")
+			registered_hashes[digest] = path
 			if not isinstance(image.get("alt"), str) or not image["alt"].strip():
 				raise ValueError(f"{show_id}: describe what {image['path']} shows")
+			validate_photo_attribution(image, f"{show_id}: show image {path}")
 			if not isinstance(image.get("preserve_aspect_ratio", False), bool):
 				raise ValueError(f"{show_id}: preserve_aspect_ratio must be true or false")
 			for dimension in ("width", "height"):
@@ -123,11 +131,14 @@ def gallery_markdown(shows: list[Show], show_media: dict) -> str:
 			loading = ' loading="lazy"' if photos else ""
 			attributes = f'width="{image["width"]}" height="{image["height"]}"{loading}'
 			image_path = f"../{escape(image['path'])}"
+			caption = f"[{escape(title)}]({show_path})"
+			if has_rich_attribution(image):
+				caption += f". {attribution_html(image)}"
 			photos.append(
 				'<figure markdown="1">\n\n'
 				f"[![{escape(image['alt'])}]({image_path}){{ {attributes} }}]({image_path})\n\n"
 				'<figcaption markdown="1">\n'
-				f"[{escape(title)}]({show_path})\n"
+				f"{caption}\n"
 				'</figcaption>\n\n'
 				"</figure>"
 			)
@@ -160,6 +171,8 @@ def show_photo_regions(show_media: dict) -> dict[str, dict[str, str]]:
 			continue
 		credits = {image.get("credit") for image in images}
 		common_credit = images[0].get("credit") if len(credits) == 1 else None
+		if any(has_rich_attribution(image) for image in images):
+			common_credit = None
 		if flyer:
 			parts = {"show-photos": _show_photo(flyer, lead=True, common_credit=None, flyer=True)}
 			gallery_images = images
@@ -192,11 +205,12 @@ def _show_photo(photo: dict, lead: bool, common_credit: str | None, flyer: bool 
 		classes += " show-photo--flyer"
 	if photo.get("preserve_aspect_ratio"):
 		classes += " show-photo--preserve-aspect"
-	caption = photo.get("caption", "")
-	if photo.get("credit") and photo["credit"] != common_credit:
-		credit = f"Credit: {photo['credit']}."
-		caption = f"{caption} {credit}".strip()
-	caption_html = f"\n<figcaption>{escape(caption)}</figcaption>" if caption else ""
+	caption = escape(photo.get("caption", ""))
+	if has_rich_attribution(photo):
+		caption = f"{caption} {attribution_html(photo)}".strip()
+	elif photo.get("credit") and photo["credit"] != common_credit:
+		caption = f"{caption} Credit: {escape(photo['credit'])}.".strip()
+	caption_html = f"\n<figcaption>{caption}</figcaption>" if caption else ""
 	figure = (
 		f'<figure class="{classes}">\n<a href="{path}">'
 		f'<img src="{path}" alt="{escape(photo["alt"])}" width="{photo["width"]}" '

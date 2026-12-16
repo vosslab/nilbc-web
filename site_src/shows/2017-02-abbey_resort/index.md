@@ -28,6 +28,8 @@ Fontana, WI
 
 ## External links
 
+- [Jim Pirzyk's report and video of the track crossover tested at the Abbey](https://www.eurobricks.com/forum/forums/topic/147246-bricktracks-double-crossover/)
+
 <!-- BEGIN GENERATED: venue-photo-credit -->
 
 ### Photo credit

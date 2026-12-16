@@ -18,6 +18,7 @@ St. Charles
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/village_at_the_library_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/village_at_the_library_2008.webp" alt="A stone wall, trees, and a blue-roofed building frame a green village scene." width="720" height="540" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919881">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -81,38 +82,47 @@ St. Charles
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/orange_truck_and_pumpkins_2008.webp" alt="An orange-and-white truck stands beside minifigures and pumpkins on the layout." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919847">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/parallel_rows_of_rolling_stock_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/parallel_rows_of_rolling_stock_2008.webp" alt="Long rows of locomotives and cars on parallel tracks." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919786">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/red_and_white_model_craft_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/red_and_white_model_craft_2008.webp" alt="A red and white model craft beside gold minifigures." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919791">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/brick_animals_by_railway_curve_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brick_animals_by_railway_curve_2008.webp" alt="Brick-built animals beside a railway curve." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919808">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/black_vintage_car_on_street_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/black_vintage_car_on_street_2008.webp" alt="A black vintage car on a tan brick-built street." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919812">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/blue_storefront_below_club_sign_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/blue_storefront_below_club_sign_2008.webp" alt="A blue storefront below a Northern Illinois LEGO Train Club sign." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919822">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/office_room_cutaway_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/office_room_cutaway_2008.webp" alt="A cutaway of a brick-built room with minifigures at a desk." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919838">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/arched_window_facade_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/arched_window_facade_2008.webp" alt="A row of arched windows along a black and white facade." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919867">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/red_car_by_gray_obstacle_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/red_car_by_gray_obstacle_2008.webp" alt="A red car stopped next to a large gray obstacle." width="720" height="540" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919871">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/rope_bridge_in_canyon_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/rope_bridge_in_canyon_2008.webp" alt="A brown rope ladder leads down to a blue pool at the foot of a model cliff." width="720" height="540" loading="lazy"></a>
-<figcaption>A rope ladder in the canyon.</figcaption>
+<figcaption>A rope ladder in the canyon. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919862">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-01-st_charles/photos/brick_built_tollbooth_2008.webp"><img src="../../assets/images/shows/2008-01-st_charles/photos/brick_built_tollbooth_2008.webp" alt="Horseback minifigures gather by a model tollbooth and its sign." width="720" height="540" loading="lazy"></a>
-<figcaption>A gathering at the tollbooth.</figcaption>
+<figcaption>A gathering at the tollbooth. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2919877">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 </div>
 
@@ -127,6 +137,6 @@ St. Charles
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=294681) &middot; Brickshelf (Matt DeLanoy).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=294681)
 
 <!-- END GENERATED: show-photo-credit -->

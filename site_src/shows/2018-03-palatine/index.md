@@ -56,16 +56,16 @@ The library advertised about 200 feet of track.
 <figcaption>The green towers.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-palatine/photos/train_curve_by_the_shops_2018.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/train_curve_by_the_shops_2018.webp" alt="Parallel tracks bend beside low tan shops and a row of high-rises." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Railway around the shops.</figcaption>
+<a href="../../assets/images/shows/2018-03-palatine/photos/a_goofy_movie_minifigures_2018.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/a_goofy_movie_minifigures_2018.webp" alt="Five figures stand in a row, with Roxanne and Max at the left and Goofy in green at the center." width="1600" height="961" loading="lazy"></a>
+<figcaption>A Goofy Movie character lineup.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-03-palatine/photos/guitars_by_the_railway_2018.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/guitars_by_the_railway_2018.webp" alt="Blue and red brick-built guitars stand at the edge of the railway layout." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Brick-built guitars.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-03-palatine/photos/temple_beside_the_water_2018.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/temple_beside_the_water_2018.webp" alt="A tan temple with a tall gray roof sits amid bright blue tiles." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Temple on a blue-tiled base.</figcaption>
+<a href="../../assets/images/shows/2018-03-palatine/photos/derek_zoolander_center_2018.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/derek_zoolander_center_2018.webp" alt="The brick-built Derek Zoolander Center has a roof shaped like an open book and a courtyard bordered by water." width="1600" height="1066" loading="lazy"></a>
+<figcaption>The school from Zoolander, built by Chris Rozek and his partner.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-03-palatine/photos/courtyard_in_the_desert_town_2018.webp"><img src="../../assets/images/shows/2018-03-palatine/photos/courtyard_in_the_desert_town_2018.webp" alt="Minifigures fill a red-roofed courtyard in a sandy town beside the tracks." width="1600" height="1066" loading="lazy"></a>

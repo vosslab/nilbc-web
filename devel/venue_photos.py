@@ -11,16 +11,10 @@ from site_hooks.shows import Show
 
 
 REQUIRED_FIELDS = (
-	"title", "alt", "year", "credit", "source_url", "license", "license_url", "width", "height",
+	"path", "title", "alt", "year", "credit", "source_url", "license", "license_url", "width", "height",
 )
 LICENSE_PATTERN = re.compile(r"CC(?: BY(?:-SA)?|0) [0-9]+(?:\.[0-9]+)?(?: [A-Za-z]+)*")
-
-
-def venue_photo_asset_path(venue_id: str, photo: dict) -> pathlib.PurePosixPath:
-	"""Build the public venue-photo path from its venue identifier and capture year."""
-	filename = f"{venue_id}_{photo['year']}.webp"
-	path = pathlib.PurePosixPath("assets", "images", "venues", filename)
-	return path
+VENUE_PHOTO_DIRECTORY = pathlib.PurePosixPath("assets/images/venues")
 
 
 def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
@@ -39,7 +33,7 @@ def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 		missing = [field for field in REQUIRED_FIELDS if field not in photo]
 		if missing:
 			raise ValueError(f"{venue_id}: venue photo needs {', '.join(missing)}")
-		for field in ("title", "alt", "credit"):
+		for field in ("path", "title", "alt", "credit"):
 			if not isinstance(photo[field], str) or not photo[field].strip():
 				raise ValueError(f"{venue_id}: venue photo needs a non-empty `{field}`")
 		if type(photo["year"]) is not int or not 1000 <= photo["year"] <= 9999:
@@ -55,7 +49,11 @@ def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 		license_name = photo["license"]
 		if not isinstance(license_name, str) or not LICENSE_PATTERN.fullmatch(license_name):
 			raise ValueError(f"{venue_id}: venue photo license needs CC BY, CC BY-SA, or CC0 with a version")
-		asset_path = venue_photo_asset_path(venue_id, photo)
+		asset_path = pathlib.PurePosixPath(photo["path"])
+		if asset_path.parent != VENUE_PHOTO_DIRECTORY or asset_path.suffix != ".webp":
+			raise ValueError(f"{venue_id}: venue photo must be a WebP in `{VENUE_PHOTO_DIRECTORY}`")
+		if not asset_path.stem.endswith(f"_{photo['year']}"):
+			raise ValueError(f"{venue_id}: add the capture year {photo['year']} to `{asset_path.name}`")
 		asset = root / "site_src" / asset_path
 		if not asset.is_file():
 			raise ValueError(f"{venue_id}: missing venue photo `{asset.relative_to(root / 'site_src')}`")
@@ -64,8 +62,7 @@ def load_venue_photos(root: pathlib.Path, shows: list[Show]) -> dict[str, dict]:
 
 def venue_photo_markdown(show: Show, photo: dict) -> str:
 	"""Render the linked venue photo and identify the building in the caption."""
-	asset_path = venue_photo_asset_path(show.venue_id, photo)
-	path = escape(f"../../{asset_path}")
+	path = escape(f"../../{photo['path']}")
 	return (
 		'<figure class="show-photo show-photo--lead show-photo--venue">\n'
 		f'<a href="{path}"><img src="{path}" alt="{escape(photo["alt"])}" '

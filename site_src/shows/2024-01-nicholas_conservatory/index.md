@@ -78,7 +78,8 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 <a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks_2024.webp" alt="Doughnuts spill from a model truck onto the road beside police cars and minifigures." width="1200" height="1600" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield_2024.webp" alt="A red-and-white model aircraft sits on a gray airfield with several military aircraft behind it." width="1200" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/leveling_display_tables_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/leveling_display_tables_2024.webp" alt="Three members work beside a row of bare plywood display tables with a spirit level across the nearest top." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Leveling the tables before laying out the display.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/farm_railway_setup_2024.webp" alt="LEGO tracks run between a white house and farm plots as the club sets up the display." width="1333" height="1600" loading="lazy"></a>
@@ -86,7 +87,7 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/navy_pier_ferris_wheel_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/navy_pier_ferris_wheel_2024.webp" alt="A large white brick-built Ferris wheel with black gondolas stands beside a pink building." width="1200" height="1600" loading="lazy"></a>
-<figcaption>A brick-built Ferris wheel.</figcaption>
+<figcaption>Neil Voss&#x27;s model of the Navy Pier Centennial Wheel.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/setup_with_train_and_farm_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/setup_with_train_and_farm_2024.webp" alt="Club members arrange a LEGO railway, farm, and town scene on tables during setup." width="1600" height="1200" loading="lazy"></a>
@@ -95,6 +96,8 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
+
+[See how members set up this display](../../about/show-setup.md#from-folded-tables-to-a-ferris-wheel-at-nicholas-conservatory).
 
 ## External links
 

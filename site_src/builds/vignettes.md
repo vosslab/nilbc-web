@@ -16,15 +16,15 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Wedding minifigures gather beneath a leafy LEGO arch surrounded by yellow-and-white flowers.](../assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp){ width="640" height="480" }](../assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp)
 
-<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Garden wedding. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Garden wedding. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592989">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Large dinosaur figures crowd a brick-built Hole Foods Market, surrounded by minifigures, shopping carts, produce, and street vehicles.](../assets/images/shows/2025-12-arlington_heights/photos/arlington_dinosaurs_2025.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-12-arlington_heights/photos/arlington_dinosaurs_2025.webp)
+[![Sonic pushes a green cart full of bananas past other shoppers and a brick-built supermarket window.](../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers_2026.webp){ width="1302" height="1600" loading="lazy" }](../assets/images/shows/2026-04-wheaton/photos/supermarket_shoppers_2026.webp)
 
-<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, December 2025](../shows/2025-12-arlington_heights/index.md). Dinosaur grocery run. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Wheaton Public Library, April 2026](../shows/2026-04-wheaton/index.md). Grocery run. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
@@ -40,7 +40,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Mounted minifigures charge across a tan diorama marked Saving the Wells.](../assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Saving the Wells, a Young Indiana Jones scene built by Brian Williams. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Saving the Wells, a Young Indiana Jones scene built by Brian Williams. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5071734">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -56,7 +56,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![A green-clad minifigure leads a group of white mice across a model street.](../assets/images/shows/2007-07-national_train_show/photos/pied_piper_and_mice_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-07-national_train_show/photos/pied_piper_and_mice_2007.webp)
 
-<figcaption markdown="1"><em>From [NMRA National Train Show, July 2007](../shows/2007-07-national_train_show/index.md). The Pied Piper on the city layout. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [NMRA National Train Show, July 2007](../shows/2007-07-national_train_show/index.md). The Pied Piper on the city layout. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2747236">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -96,7 +96,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![LEGO broom-riding minifigures cross a green pitch with raised goals and colorful spectator stands.](../assets/images/shows/2003-12-midwest_lego_train/photos/flying_sports_pitch_2003.webp){ width="446" height="404" loading="lazy" }](../assets/images/shows/2003-12-midwest_lego_train/photos/flying_sports_pitch_2003.webp)
 
-<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Flying sports pitch. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Flying sports pitch. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=593814">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -104,7 +104,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Two minifigures sit at a blue cafe table beside a window.](../assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe_2004.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe_2004.webp)
 
-<figcaption markdown="1"><em>From [High Wheeler Train Show, March 2004](../shows/2004-03-high_wheeler/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [High Wheeler Train Show, March 2004](../shows/2004-03-high_wheeler/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=683564">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -112,7 +112,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Three minifigures ride a brown mine cart, with a locomotive on the track behind them.](../assets/images/shows/2008-06-brickworld/photos/indiana_jones_mine_cart_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-06-brickworld/photos/indiana_jones_mine_cart_2008.webp)
 
-<figcaption markdown="1"><em>From [Brickworld, June 2008](../shows/2008-06-brickworld/index.md). A mine cart scene from Brian Williams&#x27;s Indiana Jones Brick Adventures layout. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2008](../shows/2008-06-brickworld/index.md). A mine cart scene from Brian Williams&#x27;s Indiana Jones Brick Adventures layout. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3513356">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -120,7 +120,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Two minifigures stand beside a flask and shelves of colored bottles in a brick-built classroom.](../assets/images/shows/2005-02-geneva/photos/potions_classroom_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-02-geneva/photos/potions_classroom_2005.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). The potions classroom. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). The potions classroom. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1104020">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -128,7 +128,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Minifigures gather at long tables beneath an arched window in the Great Hall.](../assets/images/shows/2005-03-all_american_railroad/photos/great_hall_2005.webp){ width="877" height="668" loading="lazy" }](../assets/images/shows/2005-03-all_american_railroad/photos/great_hall_2005.webp)
 
-<figcaption markdown="1"><em>From [All American Railroad Show, March 2005](../shows/2005-03-all_american_railroad/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [All American Railroad Show, March 2005](../shows/2005-03-all_american_railroad/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1142680">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -136,7 +136,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![A transparent white LEGO Patronus rises from a dark forest beside a young wizard figure.](../assets/images/shows/2005-07-national_train_show/photos/patronus_by_the_lake_2005.webp){ width="954" height="668" loading="lazy" }](../assets/images/shows/2005-07-national_train_show/photos/patronus_by_the_lake_2005.webp)
 
-<figcaption markdown="1"><em>From [NMRA National Train Show, July 2005](../shows/2005-07-national_train_show/index.md). A Patronus scene beside the lake. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [NMRA National Train Show, July 2005](../shows/2005-07-national_train_show/index.md). A Patronus scene beside the lake. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1292835">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -144,7 +144,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![A family of minifigures at a green picnic table.](../assets/images/shows/2006-02-geneva/photos/family_at_green_picnic_table_2006.webp){ width="974" height="555" loading="lazy" }](../assets/images/shows/2006-02-geneva/photos/family_at_green_picnic_table_2006.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2006](../shows/2006-02-geneva/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2006](../shows/2006-02-geneva/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1613548">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -152,7 +152,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![A Spider-Man figure on the side of a tan skyscraper.](../assets/images/shows/2007-03-all_american_railroad/photos/spiderman_on_skyscraper_2007.webp){ width="600" height="800" loading="lazy" }](../assets/images/shows/2007-03-all_american_railroad/photos/spiderman_on_skyscraper_2007.webp)
 
-<figcaption markdown="1"><em>From [All American Railroad Show, March 2007](../shows/2007-03-all_american_railroad/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [All American Railroad Show, March 2007](../shows/2007-03-all_american_railroad/index.md). Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2401096">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
@@ -160,7 +160,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Four minifigures sit inside the Millennium Falcon cockpit.](../assets/images/shows/2007-04-geneva_history_center/photos/millennium_falcon_cockpit_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/millennium_falcon_cockpit_2007.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Millennium Falcon cockpit Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Millennium Falcon cockpit Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461353">Brickshelf</a>.</em></figcaption>
 
 </figure>
 
@@ -168,7 +168,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![A LEGO skeleton follows a black dog carrying a white bone past miniature trees.](../assets/images/shows/2007-09-southland_model_train/photos/skeleton_and_black_dog_with_bone_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-09-southland_model_train/photos/skeleton_and_black_dog_with_bone_2007.webp)
 
-<figcaption markdown="1"><em>From [Southland Model Train Show, September 2007](../shows/2007-09-southland_model_train/index.md). A skeleton follows a dog with a bone. Credit: NILTC Brickshelf archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Southland Model Train Show, September 2007](../shows/2007-09-southland_model_train/index.md). A skeleton follows a dog with a bone. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2743054">NILTC Brickshelf archive</a>.</em></figcaption>
 
 </figure>
 
@@ -176,15 +176,15 @@ Small brick-built scenes with minifigures from club displays.
 
 [![A white Ghostbusters car and minifigures stand outside a tan brick-built building.](../assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-10-glen_ellyn/photos/ghostbusters_street_scene_2007.webp)
 
-<figcaption markdown="1"><em>From [Glen Ellyn Public Library, October 2007](../shows/2007-10-glen_ellyn/index.md). The Ghostbusters arrive. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Glen Ellyn Public Library, October 2007](../shows/2007-10-glen_ellyn/index.md). The Ghostbusters arrive. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2778807">Brickshelf (Kenn)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![Horseback minifigures gather by a model tollbooth and its sign.](../assets/images/shows/2008-01-st_charles/photos/brick_built_tollbooth_2008.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2008-01-st_charles/photos/brick_built_tollbooth_2008.webp)
+[![Doc Brown stands on a clock-tower roof holding a cable over a brick-built town street.](../assets/images/shows/2018-06-brickworld/photos/hill_valley_clock_tower_2018.webp){ width="1600" height="900" loading="lazy" }](../assets/images/shows/2018-06-brickworld/photos/hill_valley_clock_tower_2018.webp)
 
-<figcaption markdown="1"><em>From [St. Charles Public Library, January 2008](../shows/2008-01-st_charles/index.md). A gathering at the tollbooth. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2018](../shows/2018-06-brickworld/index.md). Hill Valley clock tower scene. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
@@ -192,7 +192,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Minifigures watch a brick-built band on a blue stage.](../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-04-geneva_history_center/photos/blue_bandshell_and_audience_2008.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2008](../shows/2008-04-geneva_history_center/index.md). A performance at the blue bandshell. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2008](../shows/2008-04-geneva_history_center/index.md). A performance at the blue bandshell. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3142175">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -200,7 +200,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Minifigures fish from a dock below a wooden stairway on a gray model cliff.](../assets/images/shows/2008-04-geneva_history_center/photos/wooden_stairs_and_fishing_dock_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-04-geneva_history_center/photos/wooden_stairs_and_fishing_dock_2008.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2008](../shows/2008-04-geneva_history_center/index.md). Fishing at the foot of the cliff. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2008](../shows/2008-04-geneva_history_center/index.md). Fishing at the foot of the cliff. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3141807">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -208,7 +208,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![An open-backed LEGO Hogwarts castle reveals a Great Hall, classrooms, towers and minifigures.](../assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_cutaway_castle_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_cutaway_castle_2009.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md). A cutaway view of Hogwarts. Credit: NILTC archive (ErasureMode).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2009](../shows/2009-04-geneva_history_center/index.md). A cutaway view of Hogwarts. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4204906">NILTC archive (ErasureMode)</a>.</em></figcaption>
 
 </figure>
 
@@ -216,15 +216,15 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Woody and Bullseye stand beside a fuel pump under a yellow Shell canopy.](../assets/images/shows/2010-10-lego_kidsfest/photos/woody_and_bullseye_at_service_station_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-10-lego_kidsfest/photos/woody_and_bullseye_at_service_station_2010.webp)
 
-<figcaption markdown="1"><em>From [LEGO® Kidsfest - Chicago, October 2010](../shows/2010-10-lego_kidsfest/index.md). Woody and Bullseye at the service station. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [LEGO® Kidsfest - Chicago, October 2010](../shows/2010-10-lego_kidsfest/index.md). Woody and Bullseye at the service station. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4732479">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
 <figure markdown="1">
 
-[![LEGO Quick Stop Groceries and RST Video storefronts with minifigures, a bicycle, and a tiled sidewalk.](../assets/images/shows/2011-03-geneva/photos/quick_stop_and_video_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/quick_stop_and_video_2011.webp)
+[![The brick-built Quick Stop Groceries and RST Video storefronts have a handwritten sign on the shutter and minifigures on the sidewalk.](../assets/images/shows/2011-03-geneva/photos/quick_stop_and_video_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/quick_stop_and_video_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Quick Stop and RST Video from Clerks. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4952530">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -232,7 +232,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![A LEGO bedroom desk has a yellow top, red drawers, an articulated red lamp, stationery, small figures and a brick-built television.](../assets/images/shows/2011-04-geneva_history_center/photos/bedroom_desk_and_red_lamp_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-04-geneva_history_center/photos/bedroom_desk_and_red_lamp_2011.webp)
 
-<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). Bedroom desk. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2011](../shows/2011-04-geneva_history_center/index.md). Bedroom desk. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5010409">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 
@@ -240,7 +240,7 @@ Small brick-built scenes with minifigures from club displays.
 
 [![Woody, Jessie, Buzz Lightyear, Rex, and other Toy Story figures gather in a circular white-brick snowy scene while Bullseye stands outside.](../assets/images/shows/2011-12-cantigny/photos/toy_story_figures_in_snow_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/toy_story_figures_in_snow_2011.webp)
 
-<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Toy Story figures in a snowy scene. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Toy Story figures in a snowy scene. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296596">Brickshelf (Kevin K.)</a>.</em></figcaption>
 
 </figure>
 

@@ -25,7 +25,7 @@ Club members pose together at meetings and shows, from January 2004 onward.
 
 <figure class="editorial-figure" markdown="1">
 
-[![Six club members pose before a Northern Illinois LEGO Train Club banner and display.](../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp){ .editorial-photo width="864" height="648" loading="lazy" }](../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp)
+[![Eight club members pose before a Northern Illinois LEGO Train Club banner and display.](../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp){ .editorial-photo width="864" height="648" loading="lazy" }](../assets/images/shows/2007-06-brickworld/photos/brickworld_group_2007.webp)
 
 <figcaption markdown="1">
 
@@ -62,11 +62,25 @@ Club members pose together at meetings and shows, from January 2004 onward.
 
 <figure class="editorial-figure" markdown="1">
 
-[![Club members pose in two rows beside a Brickworld display.](../assets/images/club/brickworld_group_2009.webp){ .editorial-photo width="1600" height="1067" loading="lazy" }](../assets/images/club/brickworld_group_2009.webp)
+[![Club members pose in two rows in front of the club banner and model skyline.](../assets/images/shows/2009-06-brickworld/photos/brickworld_group_2009.webp){ .editorial-photo width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-06-brickworld/photos/brickworld_group_2009.webp)
 
 <figcaption markdown="1">
 
 *[Brickworld](../shows/2009-06-brickworld/index.md), June 2009. Source: [Brickshelf, Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.php?i=4195549)*
+
+</figcaption>
+</figure>
+
+## Chicago KidsFest, October 2010
+
+<figure class="editorial-figure" markdown="1">
+
+[![Club members pose beside a tall green brick tower at Chicago KidsFest.](../assets/images/shows/2010-10-lego_kidsfest/photos/club_members_by_green_towers_2010.webp){ .editorial-photo width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-10-lego_kidsfest/photos/club_members_by_green_towers_2010.webp)
+
+<figcaption markdown="1">
+
+*[Chicago KidsFest](../shows/2010-10-lego_kidsfest/index.md), October 2010.
+Source: [Brickshelf, Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4733671)*
 
 </figcaption>
 </figure>
@@ -110,11 +124,24 @@ Club members pose together at meetings and shows, from January 2004 onward.
 </figcaption>
 </figure>
 
+## Elgin, November 2018
+
+<figure class="editorial-figure" markdown="1">
+
+[![Thirteen club members pose beneath the Northern Illinois LEGO Train Club banner and brick-built guitars.](../assets/images/shows/2018-11-elgin/photos/club_members_with_brick_guitars_2018.webp){ .editorial-photo width="1600" height="1053" loading="lazy" }](../assets/images/shows/2018-11-elgin/photos/club_members_with_brick_guitars_2018.webp)
+
+<figcaption markdown="1">
+
+*[Gail Borden Public Library](../shows/2018-11-elgin/index.md), November 2018. Source: NILTC Facebook post.*
+
+</figcaption>
+</figure>
+
 ## Nebraska Brick Days, March 2019
 
 <figure class="editorial-figure" markdown="1">
 
-[![Six club members pose beside a brick-built award.](../assets/images/club/nebraska_brick_days_award_group_2019.webp){ .editorial-photo width="1024" height="683" loading="lazy" }](../assets/images/club/nebraska_brick_days_award_group_2019.webp)
+[![Six club members pose beside a brick-built award.](../assets/images/shows/2019-03-brick_days/photos/nebraska_brick_days_award_group_2019.webp){ .editorial-photo width="1024" height="683" loading="lazy" }](../assets/images/shows/2019-03-brick_days/photos/nebraska_brick_days_award_group_2019.webp)
 
 <figcaption markdown="1">
 
@@ -140,7 +167,7 @@ Club members pose together at meetings and shows, from January 2004 onward.
 
 <figure class="editorial-figure" markdown="1">
 
-[![Six club members pose beside a Brick Days award and club banner.](../assets/images/club/brick_days_group_2022.webp){ .editorial-photo width="1600" height="1228" loading="lazy" }](../assets/images/club/brick_days_group_2022.webp)
+[![Seven club members pose beside a Brick Days award and club banner.](../assets/images/club/brick_days_group_2022.webp){ .editorial-photo width="1600" height="1228" loading="lazy" }](../assets/images/club/brick_days_group_2022.webp)
 
 <figcaption markdown="1">
 

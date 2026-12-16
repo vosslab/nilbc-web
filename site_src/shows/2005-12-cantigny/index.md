@@ -20,7 +20,7 @@ Cantigny
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/show_room_layout_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/show_room_layout_2005.webp" alt="A wide view of the Christmas show layout with curved tracks and rows of buildings." width="720" height="540" fetchpriority="high"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1514697">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -86,47 +86,47 @@ Cantigny
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/park_fountain_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/park_fountain_2005.webp" alt="A pale brick-built fountain stands among paths in a model park." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512269">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/open_backed_building_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/open_backed_building_2005.webp" alt="An open-backed building reveals several furnished rooms and their minifigures." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1514731">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/minifigure_shop_with_plants_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/minifigure_shop_with_plants_2005.webp" alt="A brick-built shop brimming with minifigures and plants." width="847" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512303">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/gray_spacecraft_cockpit_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/gray_spacecraft_cockpit_2005.webp" alt="A view into the cockpit of a gray spacecraft." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512254">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/busy_red_building_street_corner_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/busy_red_building_street_corner_2005.webp" alt="A busy street corner with red buildings and minifigures." width="890" height="668" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512239">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/restaurant_with_blue_awnings_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/restaurant_with_blue_awnings_2005.webp" alt="A tan restaurant with blue and white awnings." width="974" height="627" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512192">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/setting_up_city_layout_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/setting_up_city_layout_2005.webp" alt="A club member sets up a railway display with brick-built skyscrapers and a blue locomotive." width="720" height="540" loading="lazy"></a>
-<figcaption>Setting up the city and railway for the Christmas show. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Setting up the city and railway for the Christmas show. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512529">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/millennium_falcon_display_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/millennium_falcon_display_2005.webp" alt="A large gray Millennium Falcon on the exhibition table." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512552">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/stormtroopers_at_city_intersection_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/stormtroopers_at_city_intersection_2005.webp" alt="Miniature vehicles and stormtroopers at a city intersection." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1514719">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/wreaths_above_layout_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/wreaths_above_layout_2005.webp" alt="A wide view of the train display below tall windows and a holiday wreath." width="720" height="540" loading="lazy"></a>
-<figcaption>The layout beneath Cantigny&#x27;s holiday decorations. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>The layout beneath Cantigny&#x27;s holiday decorations. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1514691">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2005-12-cantigny/photos/bandshell_performance_2005.webp"><img src="../../assets/images/shows/2005-12-cantigny/photos/bandshell_performance_2005.webp" alt="Minifigures gather in front of musicians on a blue-roofed model stage." width="929" height="668" loading="lazy"></a>
-<figcaption>A concert at the bandshell. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>A concert at the bandshell. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1512300">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 

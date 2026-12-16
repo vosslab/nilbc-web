@@ -35,5 +35,6 @@ breadcrumb_parent: shows/index.md
 
 ## External links
 
+- [Lombard's April 2013 newsletter announcing LEGO Train Weekend](https://www.villageoflombard.org/Archive/ViewFile/Item/62#page=15)
 - [Lombard display on YouTube](https://www.youtube.com/watch?v=m4gw5hsrzes)
 - [More of the Lombard display](https://www.youtube.com/watch?v=YV_KSkDLD9w)

@@ -32,6 +32,10 @@ Villa Park
 
 <div class="show-photo-grid">
 <figure class="show-photo">
+<a href="../../assets/images/shows/2023-03-villa_park/photos/club_banner_over_display_tables_2023.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/club_banner_over_display_tables_2023.webp" alt="The club banner hangs above display tables filled with model trains, trees, and a blue-roofed castle." width="1600" height="970" loading="lazy"></a>
+<figcaption>The club&#x27;s display at Villa Park Public Library. Credit: NILTC Facebook post.</figcaption>
+</figure>
+<figure class="show-photo">
 <a href="../../assets/images/shows/2023-03-villa_park/photos/playroom_interior_2023.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/playroom_interior_2023.webp" alt="A LEGO playroom has a colorful rug and bright sun and cloud decorations." width="1600" height="1536" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
@@ -70,10 +74,6 @@ Villa Park
 <figure class="show-photo">
 <a href="../../assets/images/shows/2023-03-villa_park/photos/food_stalls_with_striped_awnings_2023.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/food_stalls_with_striped_awnings_2023.webp" alt="Four bright striped awnings with food and drink models top a row of booths where minifigures gather." width="1600" height="1281" loading="lazy"></a>
 <figcaption>Food stalls with striped awnings. Credit: NILTC Facebook post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2023-03-villa_park/photos/city_park_and_rail_crossing_2023.webp"><img src="../../assets/images/shows/2023-03-villa_park/photos/city_park_and_rail_crossing_2023.webp" alt="A railway crosses a brick-built city street beside a park with flowers, a model tank, and a tennis court." width="1280" height="690" loading="lazy"></a>
-<figcaption>City park and railway crossing. Credit: NILTC archive.</figcaption>
 </figure>
 </div>
 

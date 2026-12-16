@@ -17,8 +17,8 @@ St. Charles
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp"><img src="../../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp" alt="A brick-built city beside a blue waterfront, with a tan tower, turquoise windows, streets, a fountain plaza, and curving railway tracks." width="1150" height="820" fetchpriority="high"></a>
-<figcaption>City, waterfront and railway detail.</figcaption>
+<a href="../../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp"><img src="../../assets/images/shows/2025-03-st_charles/photos/st_charles_city_waterfront_2025.webp" alt="A blue freight locomotive rounds the curve past a tan tower, a fountain, and a brick-built waterfront." width="1600" height="950" fetchpriority="high"></a>
+<figcaption>A freight train passes the city and waterfront.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->

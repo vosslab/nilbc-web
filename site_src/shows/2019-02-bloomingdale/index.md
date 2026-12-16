@@ -63,8 +63,8 @@ Bloomingdale
 <figcaption>Sandy town around the tracks.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/service_station_and_railway_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/service_station_and_railway_2019.webp" alt="Vehicles gather under a black and yellow service station canopy beside the railway." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Service station beside the railway.</figcaption>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/gray_and_yellow_spacecraft_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/gray_and_yellow_spacecraft_2019.webp" alt="A gray spacecraft with yellow stripes rests on a stand beside the model railway." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Gray-and-yellow spacecraft.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-02-bloomingdale/photos/civic_building_by_the_railway_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/civic_building_by_the_railway_2019.webp" alt="A red brick building with white columns and broad steps stands beside parallel railway tracks." width="1600" height="1066" loading="lazy"></a>
@@ -75,8 +75,8 @@ Bloomingdale
 <figcaption>Brick-built icy cavern.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-02-bloomingdale/photos/shops_along_the_tracks_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/shops_along_the_tracks_2019.webp" alt="Cars occupy parking spaces in front of a row of shops next to the railway." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Shops along the tracks.</figcaption>
+<a href="../../assets/images/shows/2019-02-bloomingdale/photos/camels_in_a_zoo_enclosure_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/camels_in_a_zoo_enclosure_2019.webp" alt="Two camels stand beside palm trees and a shelter as minifigures pass their enclosure." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Camels in the model zoo.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-02-bloomingdale/photos/curve_past_the_cornfield_2019.webp"><img src="../../assets/images/shows/2019-02-bloomingdale/photos/curve_past_the_cornfield_2019.webp" alt="A red-roofed building stands inside a track curve bordering a cornfield." width="1600" height="1066" loading="lazy"></a>

@@ -18,6 +18,7 @@ Crystal Lake
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/village_and_curving_tracks_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/village_and_curving_tracks_2009.webp" alt="Railway tracks curve around a blue-roofed village building and gardens." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197938">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -80,38 +81,47 @@ Crystal Lake
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/yellow_school_bus_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/yellow_school_bus_2009.webp" alt="A yellow school bus passes gardens and a red-roofed house." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197855">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/flowering_garden_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/flowering_garden_2009.webp" alt="A brick-built garden with flowering trees." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197819">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/city_intersection_overhead_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/city_intersection_overhead_2009.webp" alt="A busy brick-built city intersection viewed from above." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197834">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/gray_and_white_steep_roof_homes_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/gray_and_white_steep_roof_homes_2009.webp" alt="A row of gray and white homes with steep rooflines." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197839">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-09-crystal_lake/photos/billboard_in_flower_garden_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/billboard_in_flower_garden_2009.webp" alt="A model billboard surrounded by trees and flowers." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2009-09-crystal_lake/photos/brick_built_harry_ron_and_hermione_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/brick_built_harry_ron_and_hermione_2009.webp" alt="Large figures of Harry, Ron, and Hermione hold wands beside a model railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Harry, Ron, and Hermione. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4198569">Kevin K. via Brickshelf</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/wooded_railway_tracks_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/wooded_railway_tracks_2009.webp" alt="Parallel tracks along a wooded stretch of the layout." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197929">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/furnished_open_backed_rooms_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/furnished_open_backed_rooms_2009.webp" alt="Furnished rooms in an open-backed brick building." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/venice_library_stained_glass_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/venice_library_stained_glass_2009.webp" alt="A glowing stained-glass window in a brick-built library." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4198612">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/red_passenger_car_on_curve_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/red_passenger_car_on_curve_2009.webp" alt="A red passenger car on a railway curve." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4198620">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/flower_garden_between_buildings_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/flower_garden_between_buildings_2009.webp" alt="Beds of pink and yellow flowers fill the green space between brick-built city buildings." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A city garden.</figcaption>
+<figcaption>A city garden. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197890">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-09-crystal_lake/photos/red_and_tan_rail_depot_2009.webp"><img src="../../assets/images/shows/2009-09-crystal_lake/photos/red_and_tan_rail_depot_2009.webp" alt="A red and tan model depot has a long platform with waiting minifigures." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A depot on the model railway.</figcaption>
+<figcaption>A depot on the model railway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4197894">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -125,6 +135,6 @@ Crystal Lake
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=408481) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=408481)
 
 <!-- END GENERATED: show-photo-credit -->

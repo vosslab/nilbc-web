@@ -136,10 +136,12 @@ def _photo_html(photo: dict, index: int) -> str:
 		priority = ' fetchpriority="high"'
 	elif index >= 2:
 		priority = ' loading="lazy"'
+	url = f'../../{escape(photo["path"])}'
 	figure = (
 		'<figure class="builder-profile__photo">\n'
-		f'<img src="../../{escape(photo["path"])}" width="{photo["width"]}" height="{photo["height"]}" '
-		f'alt="{escape(photo["alt"])}"{priority}>\n'
+		f'<a href="{url}" data-photo-viewer-link>'
+		f'<img src="{url}" width="{photo["width"]}" height="{photo["height"]}" '
+		f'alt="{escape(photo["alt"])}"{priority}></a>\n'
 		f'<figcaption>{escape(photo["caption"])} '
 		f'<span class="builder-profile__credit">Photo credit &middot; {credit}</span></figcaption>\n'
 		'</figure>'

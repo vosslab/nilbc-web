@@ -18,6 +18,7 @@ Barrington
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2010-07-barrington/photos/elevated_railway_and_buildings_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/elevated_railway_and_buildings_2010.webp" alt="An elevated railway crosses in front of shops and a round brick-built tower." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4592945">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -83,38 +84,47 @@ Barrington
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/red_passenger_train_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/red_passenger_train_2010.webp" alt="A red-and-white passenger train passes buildings along parallel tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4593436">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/curving_railway_overview_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/curving_railway_overview_2010.webp" alt="A wide view of the curved railway, buildings, and model trains." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4592933">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/red_tower_by_railway_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/red_tower_by_railway_2010.webp" alt="A tall red building beside the rails." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/arkham_asylum_over_the_ravine_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/arkham_asylum_over_the_ravine_2010.webp" alt="A brick-built Arkham Asylum sits atop gray cliffs, with a bridge over the ravine and an ice cream truck by the gate." width="1600" height="859" loading="lazy"></a>
+<figcaption>Arkham Asylum above the ravine. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4592959">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/covered_bridge_and_elevated_track_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/covered_bridge_and_elevated_track_2010.webp" alt="Elevated tracks and a covered bridge over wooded brick terrain." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4592961">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/eat_sign_storefronts_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/eat_sign_storefronts_2010.webp" alt="Model storefronts including a restaurant with a red EAT sign." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4592969">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/open_backed_building_rooms_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/open_backed_building_rooms_2010.webp" alt="An open-backed building full of rooms and brick-built furniture." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4593028">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/red_and_white_airplane_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/red_and_white_airplane_2010.webp" alt="A red and white model airplane on a tan base." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4593042">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/green_railway_landscape_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/green_railway_landscape_2010.webp" alt="A green stretch of railway with buildings and figures." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4593067">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-07-barrington/photos/trackside_multistory_buildings_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/trackside_multistory_buildings_2010.webp" alt="A view down the track alongside multistory brick buildings." width="1067" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-07-barrington/photos/six_wheeled_space_rover_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/six_wheeled_space_rover_2010.webp" alt="A black brick-built rover with six tires and a bright green windshield stands among rows of minifigures." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Six-wheeled rover on the space display. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4593433">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/garage_and_flower_beds_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/garage_and_flower_beds_2010.webp" alt="A tan model garage sits behind a small red tractor and beds of flowers." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A tractor beside the flower garden.</figcaption>
+<figcaption>A tractor beside the flower garden. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4592965">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-07-barrington/photos/glowing_archway_2010.webp"><img src="../../assets/images/shows/2010-07-barrington/photos/glowing_archway_2010.webp" alt="A small glowing light sits beyond a brick-built arch and checkered floor." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A light at the end of the archway.</figcaption>
+<figcaption>A light at the end of the archway. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4593060">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -128,6 +138,6 @@ Barrington
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=440226) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=440226)
 
 <!-- END GENERATED: show-photo-credit -->

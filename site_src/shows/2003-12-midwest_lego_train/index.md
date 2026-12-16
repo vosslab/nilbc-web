@@ -34,51 +34,51 @@ Cantigny
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/town_and_railway_overview_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/town_and_railway_overview_2003.webp" alt="Parallel LEGO railway tracks pass a dense town of multistory buildings, a narrow tower, trees and a vertical LEGO sign." width="640" height="480" loading="lazy"></a>
-<figcaption>Town and railway section.</figcaption>
+<figcaption>Town and railway section. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=593798">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/engine_shed_and_yard_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/engine_shed_and_yard_2003.webp" alt="Colorful LEGO locomotives occupy curved yard tracks outside a red multi-bay engine shed with a pale-green roof." width="640" height="480" loading="lazy"></a>
-<figcaption>Engine shed and yard.</figcaption>
+<figcaption>Engine shed and yard. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=593802">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/mainline_and_recreation_area_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/mainline_and_recreation_area_2003.webp" alt="A red-and-yellow LEGO train passes fenced green recreation areas along a long railway section beside town buildings." width="640" height="480" loading="lazy"></a>
-<figcaption>Mainline and recreation area.</figcaption>
+<figcaption>Mainline and recreation area. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=593810">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/dock_and_cargo_crane_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/dock_and_cargo_crane_2003.webp" alt="Blue-and-white LEGO boats lie beside a gray dock with cargo equipment and a red crane with a yellow boom." width="640" height="480" loading="lazy"></a>
-<figcaption>Dock and cargo crane.</figcaption>
+<figcaption>Dock and cargo crane. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592966">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/city_skyline_and_tracks_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/city_skyline_and_tracks_2003.webp" alt="A dense LEGO city skyline with a tall greenish tower and blue building rises beside multiple railway tracks." width="640" height="480" loading="lazy"></a>
-<figcaption>City skyline.</figcaption>
+<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/holiday_rooftop_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/holiday_rooftop_2003.webp" alt="Santa and a brick-built Christmas tree sit beside a chimney on a model rooftop." width="640" height="480" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592971">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/star_wars_theater_queue_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/star_wars_theater_queue_2003.webp" alt="LEGO stormtroopers queue beneath a theater marquee advertising Attack of the Clones." width="640" height="480" loading="lazy"></a>
-<figcaption>Stormtroopers at the movies.</figcaption>
+<figcaption>Stormtroopers at the movies. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592988">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/curved_window_building_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/curved_window_building_2003.webp" alt="A LEGO building with curved translucent-blue upper windows and exterior stairs stands beside town roads and railway tracks." width="640" height="480" loading="lazy"></a>
-<figcaption>Curved-window building.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/red_corner_theater_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/red_corner_theater_2003.webp" alt="A red-and-white LEGO corner theater has a vertical LEGO sign, rooftop figures and a checkered entrance." width="640" height="480" loading="lazy"></a>
-<figcaption>Theater exterior.</figcaption>
+<figcaption>Curved-window building. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592983">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/green_steam_locomotive_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/green_steam_locomotive_2003.webp" alt="A dark-green-and-black LEGO steam locomotive and tender stand on curved tracks beside a semaphore signal." width="640" height="480" loading="lazy"></a>
-<figcaption>Steam locomotive.</figcaption>
+<figcaption>Steam locomotive. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=593812">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp" alt="Wedding minifigures gather beneath a leafy LEGO arch surrounded by yellow-and-white flowers." width="640" height="480" loading="lazy"></a>
-<figcaption>Garden wedding.</figcaption>
+<figcaption>Garden wedding. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592989">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/dinosaur_on_town_street_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/dinosaur_on_town_street_2003.webp" alt="A large gray LEGO dinosaur towers over minifigures beside a curved town street and a pale-blue car." width="640" height="480" loading="lazy"></a>
-<figcaption>Dinosaur in town.</figcaption>
+<figcaption>Dinosaur in town. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=592965">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/club_members_assembling_show_tables_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/club_members_assembling_show_tables_2003.webp" alt="Club members assemble wooden display tables beneath the Cantigny sign." width="640" height="480" loading="lazy"></a>
-<figcaption>Setting up the tables the evening before the first Midwest LEGO Train Show.</figcaption>
+<figcaption>Setting up the tables the evening before the first Midwest LEGO Train Show. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=593818">Brickshelf (Kenn)</a>.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2003-12-midwest_lego_train/photos/working_beside_a_model_ship_2003.webp"><img src="../../assets/images/shows/2003-12-midwest_lego_train/photos/working_beside_a_model_ship_2003.webp" alt="A club member works beside a white model ship and blue baseplates on a wooden display table." width="640" height="480" loading="lazy"></a>
+<figcaption>Setting up the waterfront display on Dec 5, 2003. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=593795">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 </div>
 
@@ -97,6 +97,6 @@ Explore [cities and skyscrapers](../../builds/cities.md) and
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=65252) &middot; Brickshelf (Kenn).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=65252)
 
 <!-- END GENERATED: show-photo-credit -->

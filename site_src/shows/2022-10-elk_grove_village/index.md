@@ -17,7 +17,7 @@ Elk Grove Village
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2022-10-elk_grove_village/photos/railway_yard_2022.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/railway_yard_2022.webp" alt="Several rows of model trains beneath the Northern Illinois LEGO Train Club banner." width="1600" height="1553" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2022-10-elk_grove_village/photos/club_banner_over_railway_2022.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/club_banner_over_railway_2022.webp" alt="The club banner hangs above a wide model railway display." width="1600" height="863" fetchpriority="high"></a>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -30,6 +30,9 @@ Elk Grove Village
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2022-10-elk_grove_village/photos/railway_yard_2022.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/railway_yard_2022.webp" alt="Several rows of model trains beneath the Northern Illinois LEGO Train Club banner." width="1600" height="1553" loading="lazy"></a>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-10-elk_grove_village/photos/zoo_bears_2022.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/zoo_bears_2022.webp" alt="Black big cats and bears occupy two brick-built zoo enclosures, with the cats on the left and the bears on the right." width="1600" height="1119" loading="lazy"></a>
 </figure>
@@ -53,9 +56,6 @@ Elk Grove Village
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-10-elk_grove_village/photos/castle_and_water_curves_2022.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/castle_and_water_curves_2022.webp" alt="A blue-roofed castle with orange trees and twin tracks curving over blue water." width="1600" height="1247" loading="lazy"></a>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2022-10-elk_grove_village/photos/pumpkin_patch_2022.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/pumpkin_patch_2022.webp" alt="A pumpkin patch and garden beside a red barn and model railway." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-10-elk_grove_village/photos/brick_house_with_porch_2022.webp"><img src="../../assets/images/shows/2022-10-elk_grove_village/photos/brick_house_with_porch_2022.webp" alt="A brown brick-built house has a dark roof, a white porch, and low hedges." width="1600" height="1200" loading="lazy"></a>

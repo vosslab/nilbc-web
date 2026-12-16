@@ -39,35 +39,43 @@ Source: [Stephen Gabriel's photos in the NILTC Brickshelf album](https://www.bri
 </figcaption>
 </figure>
 
-The club brought a larger layout to the
+Three new members' sections joined the layout for the club's second show at the
 [Train Collectors Association's national convention in St. Charles](../shows/2002-06-tca_convention/index.md)
-that June. It included Brian Williams's Chicago riverfront and Remy Evard's working Swiss
-cog railway. [Tim Courtney's convention report on LUGNET](https://news.lugnet.com/announce/?n=1675).
+that June. The display included Brian Williams's Chicago riverfront and Remy Evard's working
+Swiss cog railway. [Tim Courtney's convention report on LUGNET](https://news.lugnet.com/announce/?n=1675).
+
+In December, the club showed its first layout at [Cantigny](../shows/2002-12-cantigny/index.md)
+as part of a Train Collectors Association show. At 20 by 20 feet, it was the club's largest
+layout to date. [The club's 2002 Cantigny announcement](https://news.lugnet.com/announce/?n=1877),
+[2003 follow-up](https://news.lugnet.com/trains/org/niltc/?n=80&t=i&v=a).
 
 ### 2003 &middot; Union and Cantigny
 
 At [Day Out with Thomas](../shows/2003-08-day_out_with_thomas/index.md) in Union, the club
 set up its railway at the Illinois Railway Museum over two August weekends. Brian Williams
-built a model of the museum's Frisco 1630 steam locomotive for the show. Kenn's photographs
-show both the brick version and the full-size engine.
+displayed his model of the museum's Frisco 1630 steam locomotive. Kenn photographed both
+the brick version and the full-size engine.
 [Original show announcement on LUGNET](https://news.lugnet.com/announce/?n=2196&t=i&v=a),
 [Brian Williams's note from the show](https://news.lugnet.com/trains/org/niltc/?n=72).
 
 <figure class="editorial-figure" markdown="1">
 
-[![A brick-built Statue of Liberty and model skyscrapers in the club's exhibition tent.](../assets/images/shows/2003-08-day_out_with_thomas/photos/statue_of_liberty_skyline_2003.webp){ .editorial-photo width="640" height="480" loading="lazy" }](../assets/images/shows/2003-08-day_out_with_thomas/photos/statue_of_liberty_skyline_2003.webp)
+[![A brick-built Frisco steam locomotive with a gray smokebox and the number 1630 on its tender.](../assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp){ .editorial-photo width="640" height="480" loading="lazy" }](../assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp)
 
 <figcaption markdown="1">
 
-*[Illinois Railway Museum](../shows/2003-08-day_out_with_thomas/index.md), Union, August 2003. Source: Brickshelf (Kenn).*
+*Brian Williams's Frisco 1630 at the [Illinois Railway Museum, August 2003](../shows/2003-08-day_out_with_thomas/index.md#show-photos).
+Source: [Brickshelf, Kenn](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=490945).*
 
 </figcaption>
 </figure>
 
-The club had already displayed at [Cantigny in 2002](../shows/2002-12-cantigny/index.md).
-In December 2003, NILTC, MichLUG, and Michiana-LTC brought displays to the
-[first Midwest LEGO Train Show](../shows/2003-12-midwest_lego_train/index.md) at the park.
-[See Michiana-LTC's show announcement](https://news.lugnet.com/announce/?n=2311&t=f&v=a).
+In 2003, Ondrew Hartigan invited other clubs to display at an all-LEGO show at Cantigny.
+NILTC, MichLUG, and Michiana-LTC brought separate displays to the
+[first Midwest LEGO Train Show](../shows/2003-12-midwest_lego_train/index.md) that December.
+[See the table assembly and finished railway](show-setup.md#the-first-midwest-lego-train-show-at-cantigny).
+[Hartigan's invitation](https://news.lugnet.com/trains/org/niltc/?n=75&t=i&v=a),
+[Michiana-LTC's announcement](https://news.lugnet.com/announce/?n=2311&t=f&v=a).
 
 ### 2007 &middot; Building Geneva's landmarks
 
@@ -91,13 +99,37 @@ Source: [Brickshelf, Kenn](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461
 </figcaption>
 </figure>
 
+See more [models of Geneva buildings](../builds/cities.md) in What We Build.
+
 ### 2007&ndash;2009 &middot; Brickworld and Building in Lawndale
 
 The club exhibited at the [first Brickworld](../shows/2007-06-brickworld/index.md) in
-Wheeling. At [Brickworld in 2008](../shows/2008-06-brickworld/index.md), member Brian
+Wheeling. Matt De Lanoy called the club's [April 2008 show at the Geneva History Center](../shows/2008-04-geneva_history_center/index.md)
+the last outing for his *Star Wars* layout, Mos Pepa.
+[De Lanoy's Geneva show album](https://www.brickshelf.com/cgi-bin/gallery.php?f=339135).
+
+At [Brickworld in 2008](../shows/2008-06-brickworld/index.md), member Brian
 Williams showed his *Indiana Jones Brick Adventures* layout. It recreated 54 scenes
 from the films and television series, including the circus train and mine cart chase.
 [Brian Williams's interview in RAILBRICKS](https://brickmodelrailroader.com/wp-content/uploads/railbricks/railbricks_4_print.pdf#page=32).
+
+<figure class="editorial-figure" markdown="1">
+
+[![The Northern Illinois LEGO Train Club banner hangs above storefronts, gardens, and a model railway.](../assets/images/shows/2008-06-brickworld/photos/layout_under_club_banner_2008.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-06-brickworld/photos/layout_under_club_banner_2008.webp)
+
+<figcaption markdown="1">
+
+*The club layout at [Brickworld, June 2008](../shows/2008-06-brickworld/index.md#show-photos).
+[Kevin K. via Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3513867).*
+
+</figcaption>
+
+</figure>
+
+The organizer of the [Barrington Area Library exhibit](../shows/2008-07-barrington/index.md)
+reported more than 1,500 visitors over two days in July 2008. The exhibit included a Chicago
+skyline and scenes from *Harry Potter*, *Indiana Jones*, *Futurama*, and *Star Wars*.
+[The library organizer's recap](https://nerdgirltalking.wordpress.com/2008/07/20/legos-galore/).
 
 In 2008, Brickworld volunteers started planning Building in Lawndale, a LEGO program
 for elementary school students on Chicago's West Side. The club helped fund the
@@ -106,34 +138,62 @@ program's first season in 2009.
 
 ### 2010 &middot; Futurama in bricks
 
-In 2010, WIRED covered club member Matt De Lanoy's model of New New York from *Futurama*.
-He built it as part of the club layout. His Madison Cube Garden is visible in the
-[March 2011 Geneva gallery](../shows/2011-03-geneva/index.md#show-photos).
-[WIRED's article](https://www.wired.com/story/futurama-in-lego/),
-[Matt De Lanoy's build notes](https://www.flickr.com/photos/pepa_quin/collections/72157624217868063/).
+Matt De Lanoy started with the Planet Express building in 2008 and expanded it into a model
+of New New York from *Futurama*. He finished the layout in time for
+[Brickworld in June 2010](../shows/2010-06-brickworld/index.md) and describes it as part of
+the club's larger display. WIRED covered it later that month.
+[Matt De Lanoy's build notes](https://www.flickr.com/photos/pepa_quin/4730456558/in/album-72157624347519408/),
+[WIRED's article](https://www.wired.com/story/futurama-in-lego/).
+
+<figure class="editorial-figure" markdown="1">
+
+[![A tilted cube and the Robot Arms Apartments rise over a street, with two sewer arches below the railway.](../assets/images/shows/2010-06-brickworld/photos/futurama_new_new_york_display_2010.webp){ .editorial-photo width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-06-brickworld/photos/futurama_new_new_york_display_2010.webp)
+
+<figcaption markdown="1">
+
+*Matt De Lanoy's New New York at [Brickworld, June 2010](../shows/2010-06-brickworld/index.md#show-photos).
+Source: [Brickshelf, Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4539040).*
+
+</figcaption>
+</figure>
 
 ### 2011 &middot; A decade at Cantigny
 
-Jamie LeBlanc, then the club's president, remembered a single display and about 700
-visitors at the first Cantigny holiday show. By the
-[tenth show in 2011](../shows/2011-12-cantigny/index.md), 18 club members were exhibiting.
-They brought sections they had built and joined them into a running railway at Cantigny.
-The show featured a 9-foot Willis Tower, a model of the Cantigny visitor center,
-and Brian Williams's Indiana Jones layout. A bright blue Rickenbacker bass, also built from bricks,
-stood on display. The paper reported the following year that about 10,000 people had
-visited that weekend.
+The *Daily Herald* reported that about 700 people attended the first Cantigny holiday show.
+At the [tenth show in 2011](../shows/2011-12-cantigny/index.md), 18 club members linked their
+displays with a model railway. They brought Roger Snow's nine-foot Willis Tower, a replica
+of the Cantigny Visitor Center, Brian Williams's *Indiana Jones Brick Adventures*, and
+Chris Rozek's full-size Rickenbacker bass from the anime *FLCL*. The paper reported the
+following year that about 10,000 people had attended the 2011 show.
 [Daily Herald coverage of the tenth show](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/),
+[The club's skyscraper display guide](../standards/skyscrapers.md),
+[The Brothers Brick's photo of Rozek's model](https://www.brothers-brick.com/2011/09/14/full-size-lego-fooly-cooly-rickenbacker-4001/),
 [2012 follow-up](https://www.dailyherald.com/20121209/news/lego-fans-flock-to-cantigny-show/).
+
+<figure class="editorial-figure" markdown="1">
+
+[![A tall black brick-built tower rises nearly to the ceiling above a waterfront street.](../assets/images/shows/2011-12-cantigny/photos/roger_snow_sears_tower_2011.webp){ .editorial-photo width="661" height="1600" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/roger_snow_sears_tower_2011.webp)
+
+<figcaption markdown="1">
+
+*Roger Snow's Sears Tower at the [tenth Cantigny holiday show, December 2011](../shows/2011-12-cantigny/index.md#show-photos).
+Source: [Brickshelf, Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296614).*
+
+</figcaption>
+</figure>
 
 ### 2013&ndash;2017 &middot; Museums and libraries
 
 The [DuPage County Historical Museum](../shows/2016-02-dupage_history_museum/index.md)
 began working with the club in 2013. The museum brought in the LEGO layout to accompany
-its railroad history exhibit and permanent model railroad. In 2014 the museum also
-displayed a model of its own building by club member
-[Matt De Lanoy](../builds/builder-profiles/index.md#matt-delanoy).
+its railroad history exhibit and permanent model railroad. Proceeds from the
+[February 2014 LEGO Train Show](../shows/2014-02-dupage_history_museum/index.md) helped
+pay for a brick replica of the museum. The museum commissioned club member
+[Matt De Lanoy](../builds/builder-profiles/index.md#matt-delanoy) to build the model and
+received it on Jul 10, 2014.
 [Daily Herald museum coverage](https://www.dailyherald.com/20160218/news/lego-train-display-coming-to-dupage-museum/),
-[Wheaton Park District's account of the model](https://www.dailyherald.com/20140818/submitted-content/dupage-museum-displays-lego-replica/).
+[Museum manager Michelle Podkowa's account of the show proceeds](https://patch.com/illinois/wheaton/legor-train-show-returns-dupage-county-historical-museum-0),
+[the museum's 2014 annual report](https://wheatonparkdistrict.com/wp-content/uploads/MUSEUM-ANNUAL-REPORT-2014.pdf#page=18).
 
 <figure class="editorial-figure" markdown="1">
 
@@ -141,7 +201,8 @@ displayed a model of its own building by club member
 
 <figcaption markdown="1">
 
-*Matt De Lanoy's 2014 model of the DuPage County Historical Museum in Wheaton. Source: NILTC website.*
+*Matt De Lanoy's 2014 model of the DuPage County Historical Museum in Wheaton.
+[Photo by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/14619643672/).*
 
 </figcaption>
 </figure>
@@ -149,11 +210,16 @@ displayed a model of its own building by club member
 By 2015, public libraries hosted most of the club's shows, according to a Daily Herald
 profile of member [Roger Snow](../builds/builder-profiles/index.md#roger-snow). His
 models of the old Geneva station and Kane County Courthouse sat alongside other members'
-work in the shared display. At
-[Arlington Heights Memorial Library in 2017](../shows/2017-02-arlington_heights/index.md),
-the library told the paper that as many as 3,000 people visited the exhibit on Saturday.
-[Daily Herald profile of Roger Snow](https://www.dailyherald.com/20150601/news/meet-the-bartlett-man-who-builds-lego-replicas-of-suburban-landmarks-2/),
-[Daily Herald report from Arlington Heights](https://www.dailyherald.com/2017/02/10/lego-train-exhibit-in-arlington-heights-draws-thousands/).
+work in the shared display.
+[Daily Herald profile of Roger Snow](https://www.dailyherald.com/20150601/news/meet-the-bartlett-man-who-builds-lego-replicas-of-suburban-landmarks-2/).
+
+At the [2015 Cantigny holiday show](../shows/2015-12-cantigny/index.md), organizers collected
+new toys for Toys for Tots in place of parking fees.
+[Daily Herald show report](https://www.dailyherald.com/20151213/news/lego-fans-flock-to-cantignys-annual-show/).
+
+In February 2017, [Arlington Heights Memorial Library](../shows/2017-02-arlington_heights/index.md)
+counted 6,325 visitors across the two-day exhibit in its Hendrickson Room.
+[Arlington Heights Memorial Library's February 2017 report](https://www.ahml.info/sites/default/files/2018-08/February%202017%20Board%20Packet.pdf#page=138).
 
 ### 2018 &middot; River Forest, Nebraska Brick Days, and Elgin
 

@@ -79,7 +79,7 @@ Elk Grove Village
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2017-10-elk_grove_village/photos/derek_zoolander_center_2017.webp"><img src="../../assets/images/shows/2017-10-elk_grove_village/photos/derek_zoolander_center_2017.webp" alt="The brick-built Derek Zoolander Center for Kids Who Can&#x27;t Read Good stands beside a landscaped plaza." width="1523" height="1152" loading="lazy"></a>
-<figcaption>Derek Zoolander Center.</figcaption>
+<figcaption>The school from Zoolander, built by Chris Rozek and his partner.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2017-10-elk_grove_village/photos/rail_junction_through_city_2017.webp"><img src="../../assets/images/shows/2017-10-elk_grove_village/photos/rail_junction_through_city_2017.webp" alt="Curving railway tracks pass through trees toward brick-built city buildings." width="1600" height="900" loading="lazy"></a>
@@ -94,8 +94,8 @@ Elk Grove Village
 <figcaption>Wartime village and railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2017-10-elk_grove_village/photos/white_motorhome_and_droids_2017.webp"><img src="../../assets/images/shows/2017-10-elk_grove_village/photos/white_motorhome_and_droids_2017.webp" alt="Star Wars droids stand beside the white brick-built Spaceballs motorhome." width="1600" height="900" loading="lazy"></a>
-<figcaption>Spaceballs motorhome with Star Wars droids.</figcaption>
+<a href="../../assets/images/shows/2017-10-elk_grove_village/photos/spaceballs_eagle_5_and_figures_2017.webp"><img src="../../assets/images/shows/2017-10-elk_grove_village/photos/spaceballs_eagle_5_and_figures_2017.webp" alt="Five brick-built figures stand in front of a white motorhome with wings and brown stripes." width="1600" height="900" loading="lazy"></a>
+<figcaption>Eagle 5 from Spaceballs.</figcaption>
 </figure>
 </div>
 

@@ -76,6 +76,7 @@ Westin North Shore Hotel, Wheeling, IL
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/city_railway_with_club_banner_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/city_railway_with_club_banner_2010.webp" alt="Trains pass a curved elevated railway and skyscrapers below the club banner." width="1600" height="1067" fetchpriority="high"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4543043">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -87,38 +88,47 @@ Westin North Shore Hotel, Wheeling, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/shedd_aquarium_model_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/shedd_aquarium_model_2010.webp" alt="A white model of the Shedd Aquarium with a domed roof, a blue pool, and a path through its grounds." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4540213">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/railway_by_desert_landscape_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/railway_by_desert_landscape_2010.webp" alt="A railway line beside a brick-built desert scene." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4539907">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-06-brickworld/photos/colorful_models_by_tracks_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/colorful_models_by_tracks_2010.webp" alt="A group of brightly colored models beside parallel tracks." width="1600" height="1067" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-06-brickworld/photos/futurama_new_new_york_display_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/futurama_new_new_york_display_2010.webp" alt="A tilted cube and the Robot Arms Apartments rise over a street, with two sewer arches below the railway." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s New New York from Futurama. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4539040">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/town_garden_and_railway_curve_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/town_garden_and_railway_curve_2010.webp" alt="A town and garden spread across a railway curve." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4540014">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/waterfront_buildings_and_canal_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/waterfront_buildings_and_canal_2010.webp" alt="A waterfront with buildings, boats, and blue canals." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4540204">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/oval_railway_and_green_landscape_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/oval_railway_and_green_landscape_2010.webp" alt="A green landscape surrounded by an oval of track." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4540212">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/black_and_orange_city_truck_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/black_and_orange_city_truck_2010.webp" alt="A black and orange truck on a model city street." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4543046">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/parallel_tracks_and_trains_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/parallel_tracks_and_trains_2010.webp" alt="Several trains lined up on parallel tracks." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4543055">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/street_between_storefronts_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/street_between_storefronts_2010.webp" alt="A view at street level between brick-built storefronts." width="1067" height="1600" loading="lazy"></a>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4543060">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/club_banner_above_city_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/club_banner_above_city_2010.webp" alt="A club banner hangs above a wide view of the brick-built city and railway." width="1600" height="1067" loading="lazy"></a>
-<figcaption>The city display beneath the club banner.</figcaption>
+<figcaption>The city display beneath the club banner. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4540201">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2010-06-brickworld/photos/city_view_through_portal_2010.webp"><img src="../../assets/images/shows/2010-06-brickworld/photos/city_view_through_portal_2010.webp" alt="A dark brick-built arch frames a red building and minifigures on a city street." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A view through an arch into the city.</figcaption>
+<figcaption>A view through an arch into the city. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4543057">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 </div>
 
@@ -129,12 +139,12 @@ Westin North Shore Hotel, Wheeling, IL
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=435661)
 - [Watch on YouTube](https://www.youtube.com/watch?v=2EGj0zPVENI)
 - [Matt De Lanoy's Planet Express headquarters on Flickr](https://www.flickr.com/photos/pepa_quin/4729801909/)
-- [Planet Express photo album by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/albums/72157624347519408/)
+- [Matt De Lanoy's New New York build notes](https://www.flickr.com/photos/pepa_quin/4730456558/in/album-72157624347519408)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=435661) &middot; Brickshelf (Kevin K.).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.php?f=435661)
 
 <!-- END GENERATED: show-photo-credit -->

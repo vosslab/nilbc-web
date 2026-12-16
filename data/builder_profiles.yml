@@ -32,12 +32,13 @@
   summary: Roger's interview discusses the NeotroN Off World Mining Camp and plans for
     revisions to his Sears / Willis Tower.
   photo:
-    path: assets/images/standards/skyscrapers_display.webp
-    width: 600
-    height: 381
-    alt: A black LEGO skyscraper with twin antennas rises above a city display.
-    caption: Roger Snow's nine-foot Sears Tower in the club skyline.
-    credit: NILTC archive
+    path: assets/images/shows/2009-06-brickworld/photos/sears_tower_and_club_railway_2009.webp
+    width: 1600
+    height: 1067
+    alt: The black Sears Tower model rises above the club's city and railway.
+    caption: Roger Snow's Sears Tower and the club railway at Brickworld in June 2009.
+    credit: Brickshelf (Kevin K.)
+    source_url: https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4194567
 - id: sarah
   name: Sarah
   published: '2022-04-30'

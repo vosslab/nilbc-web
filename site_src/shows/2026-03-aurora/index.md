@@ -74,13 +74,13 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 <a href="../../assets/images/shows/2026-03-aurora/photos/candles_and_a_cake_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/candles_and_a_cake_2026.webp" alt="A white-hatted minifigure stands behind rows of candles while an armored figure holds a cake." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Candles and a cake. Credit: NILTC Facebook post.</figcaption>
 </figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/dragon_on_the_battlements_2026.webp" alt="A red LEGO dragon stands above knights and shields on the walls of a gray castle." width="1385" height="1395" loading="lazy"></a>
-<figcaption>Dragon on the battlements. Credit: NILTC Facebook post.</figcaption>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2026-03-aurora/photos/dragons_above_castle_village_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/dragons_above_castle_village_2026.webp" alt="Two red dragons perch on gray castle towers above cottages and a market street." width="970" height="1600" loading="lazy"></a>
+<figcaption>Dragons above the castle village. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp" alt="A tall gray LEGO tower rises over a crowd of minifigures beside the library windows." width="1440" height="1440" loading="lazy"></a>
-<figcaption>Tower beside the windows. Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp" alt="A tall gray LEGO tower rises over a crowd of minifigures beside the library windows." width="1600" height="1600" loading="lazy"></a>
+<figcaption>Tower beside the windows. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-03-aurora/photos/mario_and_peach_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/mario_and_peach_2026.webp" alt="LEGO Mario and Princess Peach stand on a red carpet in a gray stone room with arched alcoves and a patterned floor." width="1440" height="1440" loading="lazy"></a>

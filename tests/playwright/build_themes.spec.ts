@@ -19,6 +19,7 @@ test("the ribbon stays available across Builds and marks the current theme", asy
     "Factories & industry",
     "Cities & skyscrapers",
     "Landscapes & gardens",
+    "Farms & countryside",
     "Castles",
     "Creatures & characters",
     "Minifigure stories",
@@ -30,11 +31,19 @@ test("the ribbon stays available across Builds and marks the current theme", asy
     "Roads & vehicles",
     "Holiday",
     "Halloween",
+    "Pop culture",
     "Star Wars",
     "Harry Potter",
     "Disney & Pixar",
   ]);
   const themeUrls = themeLinks.map(({ url }) => url);
+  const overviewThemeUrls = await page
+    .locator(".builds-overview")
+    .getByRole("heading", { level: 3 })
+    .getByRole("link")
+    .evaluateAll((links) => links.map((link) => (link as HTMLAnchorElement).href));
+  const compareUrls = (left: string, right: string): number => left.localeCompare(right);
+  expect([...overviewThemeUrls].sort(compareUrls)).toEqual([...themeUrls].sort(compareUrls));
   for (const url of themeUrls) {
     await page.goto(url);
     await expect(ribbon).toBeVisible();
@@ -59,10 +68,13 @@ test("the ribbon stays available across Builds and marks the current theme", asy
 test("a visitor can follow a different theme from the same show by keyboard", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/builds/");
-  await page
-    .getByRole("navigation", { name: "Explore build themes" })
-    .getByRole("link", { name: "Cities & skyscrapers", exact: true })
-    .press("Enter");
+  const citiesHeading = page
+    .locator(".builds-overview")
+    .getByRole("heading", { level: 3, name: "Cities and skyscrapers", exact: true })
+    .getByRole("link", { name: "Cities and skyscrapers", exact: true });
+  await citiesHeading.focus();
+  await expect(citiesHeading).toBeFocused();
+  await citiesHeading.press("Enter");
   await expect(page).toHaveURL(/\/builds\/cities\/$/);
   const photo = page
     .locator(".build-photo-gallery figure")

@@ -29,6 +29,7 @@ Glen Ellyn
 ## External links
 
 - [Andy's Room display at Glen Ellyn, photographed by builder Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/6254068352/)
+- [Team Fortress 2 figures at Glen Ellyn, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/6309484922/)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

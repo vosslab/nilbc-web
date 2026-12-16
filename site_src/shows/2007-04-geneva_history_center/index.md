@@ -79,51 +79,51 @@ Geneva, IL
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp" alt="A brick-built depot has two gables, a turret, and a long canopy over a crowded platform." width="800" height="600" loading="lazy"></a>
-<figcaption>Roger Snow&#x27;s model of Geneva&#x27;s former Chicago and North Western depot. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Roger Snow&#x27;s model of Geneva&#x27;s former Chicago and North Western depot. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461406">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp" alt="Brown blades spin on a LEGO model of the Fabyan Windmill beside a desert streetscape." width="720" height="540" loading="lazy"></a>
-<figcaption>Matt DeLanoy&#x27;s model of Geneva&#x27;s Fabyan Windmill. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Matt DeLanoy&#x27;s model of Geneva&#x27;s Fabyan Windmill. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464809">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/old_unitarian_church_model_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/old_unitarian_church_model_2007.webp" alt="A white brick-built church with a square tower stands inside a curve of track." width="800" height="600" loading="lazy"></a>
-<figcaption>Geneva&#x27;s Old Unitarian Church. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Geneva&#x27;s Old Unitarian Church. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461404">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp" alt="Two shops with black awnings share a tan brick facade with red roof trim." width="800" height="600" loading="lazy"></a>
-<figcaption>The Little Owl and Flagstone Pub on Third Street in Geneva. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>The Little Owl and Flagstone Pub on State Street in Geneva. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461407">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers_2007.webp" alt="A tall black skyscraper and a red-roofed building stand inside a curve of track." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464815">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/jurassic_park_entrance_2007.webp" alt="The brick-built Jurassic Park gate stands amid dense greenery and curving track." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464884">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/colored_stage_lights_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/colored_stage_lights_2007.webp" alt="A brick-built band performs under colored stage lights and a dark teal canopy." width="800" height="600" loading="lazy"></a>
-<figcaption>Stage lights over the band. Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Stage lights over the band. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461483">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/monkey_below_rooftop_helicopter_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/monkey_below_rooftop_helicopter_2007.webp" alt="A black brick-built helicopter with red-tipped rotors sits on a tower where a monkey is climbing." width="720" height="540" loading="lazy"></a>
-<figcaption>A monkey climbs toward the rooftop helicopter. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>A monkey climbs toward the rooftop helicopter. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464840">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_towers_overview_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_towers_overview_2007.webp" alt="A view over several brick-built towers across the display." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464823">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/domed_museum_blue_tower_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/domed_museum_blue_tower_2007.webp" alt="A city block with a domed gray museum and blue skyscraper." width="720" height="540" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464847">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/rail_stock_along_wall_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/rail_stock_along_wall_2007.webp" alt="A line of locomotives and goods wagons stands alongside silver passenger cars." width="720" height="540" loading="lazy"></a>
-<figcaption>Model trains lined up for the show. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Model trains lined up for the show. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464881">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through_2007.webp" alt="A red-and-white brick-built Dairy Queen stands beside a road." width="720" height="540" loading="lazy"></a>
-<figcaption>Geneva&#x27;s Dairy Queen, built for the 2007 fundraiser. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<a href="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_dairy_queen_model_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/geneva_dairy_queen_model_2007.webp" alt="A red-and-white brick-built Dairy Queen stands beside a road." width="720" height="540" loading="lazy"></a>
+<figcaption>Geneva&#x27;s Dairy Queen, built for the 2007 fundraiser. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2464814">Brickshelf (Matt DeLanoy)</a>.</figcaption>
 </figure>
 </div>
 
