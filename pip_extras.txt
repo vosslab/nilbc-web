@@ -1,0 +1,2 @@
+# Optional Apple Photos exporter. Install on the Mac that holds the library.
+osxphotos; sys_platform == "darwin"
