@@ -35,6 +35,8 @@ Donald E. Stephens Convention Center, Rosemont, IL
 ## External links
 
 - [Ruby Rhod in the Fifth Element display, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/9524952022/)
+- [Brian Williams's Hogan's Heroes diorama, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/9492831095/)
+- [Brian Williams's guide to the diorama and its rooms](https://www.flickr.com/photos/brian_williams/9274031732/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

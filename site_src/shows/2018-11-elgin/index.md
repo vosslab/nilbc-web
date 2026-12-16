@@ -56,8 +56,8 @@ The library's annual report recorded about 180 feet of track and buildings by 13
 <figcaption>Pasture with autumn trees.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2018-11-elgin/photos/railway_curve_by_low_houses_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/railway_curve_by_low_houses_2018.webp" alt="Parallel rails bend past tan houses and taller city buildings." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Track curve outside the city.</figcaption>
+<a href="../../assets/images/shows/2018-11-elgin/photos/jungle_waterfall_and_elephant_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/jungle_waterfall_and_elephant_2018.webp" alt="A brick-built waterfall feeds a pool beside an elephant, palms, and a purple safari truck." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Jungle waterfall and elephant.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2018-11-elgin/photos/pool_beside_the_railway_2018.webp"><img src="../../assets/images/shows/2018-11-elgin/photos/pool_beside_the_railway_2018.webp" alt="Minifigures swim in a blue rectangular pool beside a double-track railway." width="1600" height="1066" loading="lazy"></a>
@@ -86,6 +86,7 @@ The library's annual report recorded about 180 feet of track and buildings by 13
 ## External links
 
 - [Library annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17)
+- [The library's Build It! exhibit archive](https://www.gailborden.info/builditlegos)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204202550/https://www.pirzyk.org/zenphoto/index.php?album=lego/northern-illinois-lego-train-club/niltc-elgin-2018)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

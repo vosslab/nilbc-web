@@ -89,8 +89,8 @@ Westin North Shore Hotel, Wheeling, IL
 <figcaption>Vessel beside the railway.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_landscape_staircase_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_landscape_staircase_2011.webp" alt="A broad staircase climbs through planted fantasy scenery beneath elevated brick-built structures." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Staircase through the scenery.</figcaption>
+<a href="../../assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp" alt="A green brick-built aircraft with twin propellers sits on a circular desert airfield." width="1600" height="864" loading="lazy"></a>
+<figcaption>Brian Williams&#x27;s Flying Wing from Raiders of the Lost Ark.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_wooded_village_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_wooded_village_2011.webp" alt="Timber-framed village houses among trees and pale-blue waterways beside the railway." width="1600" height="1066" loading="lazy"></a>
@@ -101,12 +101,12 @@ Westin North Shore Hotel, Wheeling, IL
 <figcaption>Passenger train through the city.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_railway_overview_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_railway_overview_2011.webp" alt="Long railway tracks and model trains run alongside streets and buildings across the display." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Along the railway.</figcaption>
+<a href="../../assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp" alt="Minifigures ride a brown railcar loaded with crates beside the Brickworld display card." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Brian Williams&#x27;s Pancho Villa Train from The Young Indiana Jones Chronicles.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_propeller_airplane_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_propeller_airplane_2011.webp" alt="A red-and-white propeller airplane model displayed above a tan brick-built structure." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Propeller airplane.</figcaption>
+<a href="../../assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp" alt="Mounted minifigures charge across a tan diorama marked Saving the Wells." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Saving the Wells, a Young Indiana Jones scene built by Brian Williams.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-06-brickworld/photos/brickworld_modulex_castle_2011.webp"><img src="../../assets/images/shows/2011-06-brickworld/photos/brickworld_modulex_castle_2011.webp" alt="A tan Modulex castle with round towers, landscaped green grounds and a pale-blue moat beside the railway display." width="1600" height="1066" loading="lazy"></a>
@@ -139,3 +139,5 @@ Westin North Shore Hotel, Wheeling, IL
 <!-- END GENERATED: show-photo-credit -->
 
 - [Show photo album on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=476164)
+- [BrickJournal coverage of Brian Williams's Indiana Jones layout](https://www.lego.brandls.info/ebooks/brickjournal19online.pdf#page=49)
+- [Brian Williams's Pancho Villa Train photos and construction notes](https://www.flickr.com/photos/brian_williams/albums/72157622367315865/)

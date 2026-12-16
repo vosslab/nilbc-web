@@ -14,7 +14,15 @@ Follow aircraft and airfields across the show archive.
 
 <figure markdown="1">
 
-[![A yellow-striped passenger plane with gray wings sits inside a curved model railway track.](../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp){ width="1600" height="1200" }](../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp)
+[![A green brick-built aircraft with twin propellers sits on a circular desert airfield.](../assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp){ width="1600" height="864" }](../assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp)
+
+<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Brian Williams&#x27;s Flying Wing from Raiders of the Lost Ark. Credit: Brickshelf (Kevin K.).</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A yellow-striped passenger plane with gray wings sits inside a curved model railway track.](../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp)
 
 <figcaption markdown="1"><em>From [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md). A twin-prop passenger plane inside the track curve. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
@@ -121,14 +129,6 @@ Follow aircraft and airfields across the show archive.
 [![A red and yellow brick-built biplane sits in front of its box.](../assets/images/shows/2009-03-geneva/photos/red_and_yellow_biplane_2009.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2009-03-geneva/photos/red_and_yellow_biplane_2009.webp)
 
 <figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2009](../shows/2009-03-geneva/index.md). Red and yellow biplane Credit: Brickshelf.</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![A black propeller plane and an orange LEGO biplane appear to fly above a railway curve on clear stands.](../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp)
-
-<figcaption markdown="1"><em>From [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md). Credit: NILTC archive.</em></figcaption>
 
 </figure>
 

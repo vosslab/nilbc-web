@@ -116,6 +116,7 @@ Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 
 ## External links
 
+- [The library's October 5 show photos](https://www.flickr.com/photos/pclib/albums/72177720321863625/)
 - [Library fall newsletter](https://pclib.org/sitemedia/documents/newsletters/Fall_2024.pdf)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

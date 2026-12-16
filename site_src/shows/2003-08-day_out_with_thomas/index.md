@@ -53,10 +53,12 @@ Union, IL
 <a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/theater_marquee_2003.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/theater_marquee_2003.webp" alt="A brick-built theater with a red and yellow marquee and cars outside." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/brick_built_steam_locomotive_2003.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/brick_built_steam_locomotive_2003.webp" alt="A brick-built steam locomotive on the display track." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp" alt="A brick-built Frisco steam locomotive with a gray smokebox and the number 1630 on its tender." width="640" height="480" loading="lazy"></a>
+<figcaption>Brian Williams built this model of the museum&#x27;s Frisco 1630 for the show.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/red_buildings_and_signal_2003.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/red_buildings_and_signal_2003.webp" alt="Red brick buildings alongside several tracks and a green signal." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_museum_locomotive_2003.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_museum_locomotive_2003.webp" alt="The full-size black Frisco 1630 steam locomotive at the Illinois Railway Museum." width="640" height="480" loading="lazy"></a>
+<figcaption>The museum locomotive that Williams modeled.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2003-08-day_out_with_thomas/photos/thomas_by_grass_2003.webp"><img src="../../assets/images/shows/2003-08-day_out_with_thomas/photos/thomas_by_grass_2003.webp" alt="Thomas the Tank Engine passing a grassy area at the museum." width="640" height="480" loading="lazy"></a>
@@ -84,6 +86,8 @@ Union, IL
 
 - [Brickshelf photo album by Kenn](https://www.brickshelf.com/cgi-bin/gallery.php?f=53611)
 - [Club announcement](https://news.lugnet.com/announce/?n=2196)
+- [Brian Williams's note on the Frisco 1630 and John Gerlach's Challenger](https://news.lugnet.com/trains/org/niltc/?n=72)
+- [Frisco 1630 at the Illinois Railway Museum](https://www.irm.org/player/frisco1630/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

@@ -63,6 +63,30 @@ Explore [stations and rail yards](stations-and-rail-yards.md) for the buildings 
 
 <figure markdown="1">
 
+[![A black steam locomotive with red wheels and a green tender stands before a mirror and Western minifigures.](../assets/images/shows/2012-06-brickworld/photos/wild_wild_west_steam_locomotive_2012.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2012-06-brickworld/photos/wild_wild_west_steam_locomotive_2012.webp)
+
+<figcaption markdown="1"><em>From [Brickworld, June 2012](../shows/2012-06-brickworld/index.md). Brian Williams&#x27;s Inyo locomotive from The Wild Wild West. Credit: Brickshelf (Kevin K.).</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![Minifigures ride a brown railcar loaded with crates beside the Brickworld display card.](../assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp)
+
+<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Brian Williams&#x27;s Pancho Villa Train from The Young Indiana Jones Chronicles. Credit: Brickshelf (Kevin K.).</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A brick-built Frisco steam locomotive with a gray smokebox and the number 1630 on its tender.](../assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp)
+
+<figcaption markdown="1"><em>From [Day Out with Thomas, August 2003](../shows/2003-08-day_out_with_thomas/index.md). Brian Williams built this model of the museum&#x27;s Frisco 1630 for the show. Credit: Brickshelf (Kenn).</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
 [![Freight cars, a red caboose and blue locomotives line parallel LEGO tracks beside a gray industrial building.](../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp){ width="1600" height="1575" loading="lazy" }](../assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp)
 
 <figcaption markdown="1"><em>From [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md). Credit: NILTC archive.</em></figcaption>
@@ -106,14 +130,6 @@ Explore [stations and rail yards](stations-and-rail-yards.md) for the buildings 
 [![A dark-green-and-black LEGO steam locomotive and tender stand on curved tracks beside a semaphore signal.](../assets/images/shows/2003-12-midwest_lego_train/photos/green_steam_locomotive_2003.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2003-12-midwest_lego_train/photos/green_steam_locomotive_2003.webp)
 
 <figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Steam locomotive. Credit: Brickshelf (Kenn).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![Green and silver model trains share a rail yard with a flatcar carrying gray vehicles.](../assets/images/shows/2018-02-choral_fundraiser/photos/freight_and_passenger_stock_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-02-choral_fundraiser/photos/freight_and_passenger_stock_2018.webp)
-
-<figcaption markdown="1"><em>From [Chicago Choral Artists Fundraiser Show - River Forest, IL, February 2018](../shows/2018-02-choral_fundraiser/index.md). Freight and passenger stock. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
@@ -170,14 +186,6 @@ Explore [stations and rail yards](stations-and-rail-yards.md) for the buildings 
 [![An orange locomotive stands amid freight cars on parallel tracks.](../assets/images/shows/2021-12-cantigny/photos/orange_diesel_and_freight_2021.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2021-12-cantigny/photos/orange_diesel_and_freight_2021.webp)
 
 <figcaption markdown="1"><em>From [19th Annual LEGO Christmas Show - Cantigny, December 2021](../shows/2021-12-cantigny/index.md). Orange diesel and freight cars. Credit: NILTC Facebook post.</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![Two green freight cars with block lettering round a curve in front of a gray building.](../assets/images/shows/2023-04-east_dundee/photos/green_freight_cars_2023.webp){ width="842" height="960" loading="lazy" }](../assets/images/shows/2023-04-east_dundee/photos/green_freight_cars_2023.webp)
-
-<figcaption markdown="1"><em>From [Fox River Valley Public Library - Dundee, April 2023](../shows/2023-04-east_dundee/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
@@ -250,14 +258,6 @@ Explore [stations and rail yards](stations-and-rail-yards.md) for the buildings 
 [![A red locomotive traveling around a blue-roofed village.](../assets/images/shows/2007-09-southland_model_train/photos/red_locomotive_blue_roof_village_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-09-southland_model_train/photos/red_locomotive_blue_roof_village_2007.webp)
 
 <figcaption markdown="1"><em>From [Southland Model Train Show, September 2007](../shows/2007-09-southland_model_train/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![Several freight trains lined up on parallel tracks.](../assets/images/shows/2008-09-arlington_heights/photos/freight_trains_on_parallel_tracks_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-09-arlington_heights/photos/freight_trains_on_parallel_tracks_2008.webp)
-
-<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2008](../shows/2008-09-arlington_heights/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
 
 </figure>
 

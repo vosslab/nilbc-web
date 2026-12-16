@@ -20,7 +20,7 @@ Palatine, IL
 
 <figure class="show-photo show-photo--lead show-photo--preserve-aspect">
 <a href="../../assets/images/shows/2003-03-high_wheeler/photos/thomas_the_tank_engine_2003.webp"><img src="../../assets/images/shows/2003-03-high_wheeler/photos/thomas_the_tank_engine_2003.webp" alt="A blue brick-built Thomas the Tank Engine pulls brown coaches along a railway." width="150" height="113" fetchpriority="high"></a>
-<figcaption>Thomas the Tank Engine. Credit: Brian Williams / NILTC archive.</figcaption>
+<figcaption>Remy Evard&#x27;s Thomas the Tank Engine. Credit: Brian Williams / NILTC archive.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->

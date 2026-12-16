@@ -22,6 +22,14 @@ Model interiors, cutaway rooms, and open-roof scenes from club displays.
 
 <figure markdown="1">
 
+[![The open side of a brick-built railway car reveals a workbench with glassware and a ladder to the track.](../assets/images/shows/2012-06-brickworld/photos/wild_wild_west_lab_car_interior_2012.webp){ width="1600" height="986" loading="lazy" }](../assets/images/shows/2012-06-brickworld/photos/wild_wild_west_lab_car_interior_2012.webp)
+
+<figcaption markdown="1"><em>From [Brickworld, June 2012](../shows/2012-06-brickworld/index.md). The lab car in Brian Williams&#x27;s Night of the Deadly Bricks display. Credit: Brickshelf (Kevin K.).</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
 [![An illuminated cutaway building shows three levels of rooms filled with costumed minifigures.](../assets/images/shows/2024-04-huntley/photos/illuminated_cutaway_rooms_2024.webp){ width="670" height="587" loading="lazy" }](../assets/images/shows/2024-04-huntley/photos/illuminated_cutaway_rooms_2024.webp)
 
 <figcaption markdown="1"><em>From [Huntley Area Public Library, April 2024](../shows/2024-04-huntley/index.md). Credit: NILTC Instagram post.</em></figcaption>
@@ -281,14 +289,6 @@ Model interiors, cutaway rooms, and open-roof scenes from club displays.
 [![A red LEGO engine shed frames tracks and a red-and-yellow locomotive through its open interior.](../assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp)
 
 <figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Inside Ondrew Hartigan&#x27;s engine shed. Credit: Brickshelf (remy).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![Furnished rooms in an open-backed brick building.](../assets/images/shows/2009-09-crystal_lake/photos/furnished_open_backed_rooms_2009.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2009-09-crystal_lake/photos/furnished_open_backed_rooms_2009.webp)
-
-<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2009](../shows/2009-09-crystal_lake/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

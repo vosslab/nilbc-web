@@ -8,13 +8,15 @@ trains:
   - assets/images/shows/2026-05-algonquin/photos/algonquin_steam_locomotive_2026.webp
   - assets/images/shows/2026-04-wheaton/photos/wheaton_blue_engine_2026.webp
   - assets/images/shows/2015-06-brickworld/photos/illinois_central_4026_2015.webp
+  - assets/images/shows/2012-06-brickworld/photos/wild_wild_west_steam_locomotive_2012.webp
+  - assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp
+  - assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp
   - assets/images/shows/2025-10-oswego/photos/industrial_freight_tracks_2025.webp
   - assets/images/shows/2025-09-barrington/photos/barrington_yard_2025.webp
   - assets/images/shows/2003-12-midwest_lego_train/photos/engine_shed_and_yard_2003.webp
   - assets/images/shows/2011-04-geneva_history_center/photos/red_yellow_santa_fe_locomotive_2011.webp
   - assets/images/shows/2011-12-cantigny/photos/open_railway_carriages_2011.webp
   - assets/images/shows/2003-12-midwest_lego_train/photos/green_steam_locomotive_2003.webp
-  - assets/images/shows/2018-02-choral_fundraiser/photos/freight_and_passenger_stock_2018.webp
   - assets/images/shows/2018-03-palatine/photos/passenger_train_on_the_bridge_2018.webp
   - assets/images/shows/2024-03-mount_prospect/photos/dark_blue_steam_locomotive_2024.webp
   - assets/images/shows/2018-10-tinley_park/photos/train_rounding_the_cornfield_2018.webp
@@ -22,7 +24,6 @@ trains:
   - assets/images/shows/2018-12-cantigny/photos/white_train_rounds_the_curve_2018.webp
   - assets/images/shows/2019-12-cantigny/photos/diesel_locomotives_2019.webp
   - assets/images/shows/2021-12-cantigny/photos/orange_diesel_and_freight_2021.webp
-  - assets/images/shows/2023-04-east_dundee/photos/green_freight_cars_2023.webp
   - assets/images/shows/2004-03-high_wheeler/photos/black_steam_train_over_water_2004.webp
   - assets/images/shows/2005-02-geneva/photos/train_inside_subway_2005.webp
   - assets/images/shows/2005-03-all_american_railroad/photos/shay_at_the_yard_2005.webp
@@ -32,7 +33,6 @@ trains:
   - assets/images/shows/2007-03-geneva/photos/northern_illinois_train_at_station_2007.webp
   - assets/images/shows/2007-06-brickworld/photos/red_passenger_car_steam_locomotive_2007.webp
   - assets/images/shows/2007-09-southland_model_train/photos/red_locomotive_blue_roof_village_2007.webp
-  - assets/images/shows/2008-09-arlington_heights/photos/freight_trains_on_parallel_tracks_2008.webp
   - assets/images/shows/2011-03-geneva/photos/coal_wagons_and_green_locomotive_2011.webp
   - assets/images/shows/2010-07-barrington/photos/red_passenger_train_2010.webp
   - assets/images/shows/2025-12-arlington_heights/photos/arlington_cnrail_8744_2025.webp
@@ -204,6 +204,7 @@ industries:
 landscapes:
   images:
   - assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp
+  - assets/images/shows/2018-11-elgin/photos/jungle_waterfall_and_elephant_2018.webp
   - assets/images/shows/2023-01-nicholas_conservatory/photos/colorful_flower_garden_2023.webp
   - assets/images/shows/2023-01-nicholas_conservatory/photos/oxen_on_woodland_path_2023.webp
   - assets/images/shows/2023-01-nicholas_conservatory/photos/wooden_garden_footbridge_2023.webp
@@ -238,7 +239,6 @@ landscapes:
   - assets/images/shows/2009-09-crystal_lake/photos/flowering_garden_2009.webp
   - assets/images/shows/2008-10-glen_ellyn/photos/green_hillside_and_town_2008.webp
   - assets/images/shows/2008-07-barrington/photos/village_and_railway_loop_2008.webp
-  - assets/images/shows/2008-03-geneva/photos/park_entry_by_rails_2008.webp
 castles:
   images:
   - assets/images/shows/2026-01-morton_arboretum/photos/morton_wizard_balcony_2026.webp
@@ -683,6 +683,7 @@ holiday:
   - assets/images/shows/2017-12-warrenville_lego_christmas/photos/holiday_street_2017.webp
 planes:
   images:
+  - assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp
   - assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp
   - assets/images/shows/2003-12-midwest_lego_train/photos/gray_propeller_plane_2003.webp
   - assets/images/shows/2004-12-midwest_lego_train/photos/black_helicopter_2004.webp
@@ -697,7 +698,6 @@ planes:
   - assets/images/shows/2008-12-cantigny/photos/floatplane_at_the_harbor_2008.webp
   - assets/images/shows/2008-12-cantigny/photos/harbor_planes_and_lighthouse_2008.webp
   - assets/images/shows/2009-03-geneva/photos/red_and_yellow_biplane_2009.webp
-  - assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp
   - assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles_2025.webp
   - assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp
   - assets/images/shows/2011-03-geneva/photos/air_force_hangar_2011.webp
@@ -802,7 +802,7 @@ vignettes:
   - assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp
   - assets/images/shows/2025-12-arlington_heights/photos/arlington_dinosaurs_2025.webp
   - assets/images/shows/2026-08-mount_prospect/photos/shark_crossing_city_street_2026.webp
-  - assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks_2024.webp
+  - assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp
   - assets/images/shows/2022-02-geneva/photos/fox_at_coin_machine_2022.webp
   - assets/images/shows/2007-07-national_train_show/photos/pied_piper_and_mice_2007.webp
   - assets/images/shows/2026-05-algonquin/photos/algonquin_cyclist_2026.webp
@@ -839,6 +839,7 @@ vignettes:
 interiors:
   images:
   - assets/images/shows/2017-10-elk_grove_village/photos/lamplit_western_jail_2017.webp
+  - assets/images/shows/2012-06-brickworld/photos/wild_wild_west_lab_car_interior_2012.webp
   - assets/images/shows/2024-04-huntley/photos/illuminated_cutaway_rooms_2024.webp
   - assets/images/shows/2005-02-geneva/photos/train_inside_subway_2005.webp
   - assets/images/shows/2023-03-villa_park/photos/playroom_interior_2023.webp
@@ -872,7 +873,6 @@ interiors:
   - assets/images/shows/2010-12-cantigny/photos/furnished_open_backed_building_2010.webp
   - assets/images/shows/2009-03-geneva/photos/colorful_rooms_interior_2009.webp
   - assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp
-  - assets/images/shows/2009-09-crystal_lake/photos/furnished_open_backed_rooms_2009.webp
   - assets/images/shows/2009-03-geneva/photos/ornate_cutaway_and_green_locomotive_2009.webp
 
 lights:

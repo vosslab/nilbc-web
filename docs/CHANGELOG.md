@@ -2,6 +2,21 @@
 
 ### Additions and New Features
 
+- Show Geneva's underwater display beneath the tables on Setting up a show.
+- Document the 2018 Chicago Choral Artists benefit in the club history.
+- Link Matt De Lanoy's Wizard World photo of Brian Williams's Hogan's Heroes diorama and
+  Brickmania's announcement of the 2014 First Division Museum exhibit.
+- Pair Brian Williams's Frisco 1630 model with the museum locomotive in the 2003 Union gallery.
+  Feature his Flying Wing, Pancho Villa Train, and Saving the Wells scene from 2011 Brickworld.
+  Share the models in Trains, Planes, and Minifigure stories.
+- Link to Poplar Creek Public Library's photo album for the October 2024 Streamwood show.
+- Identify Remy Evard's Thomas the Tank Engine in the 2003 High Wheeler gallery.
+- Feature Brian Williams's Wild Wild West locomotive and lab car in the 2012 Brickworld gallery,
+  Trains, and Interiors.
+- Feature the jungle waterfall in the 2018 Elgin gallery and Landscapes and gardens.
+  Describe the Elgin display on About using the library's annual report.
+- Explain how the club's track standard lets members connect display sections on site.
+- Link to Brickmania's photograph of its landing ship at the 2012 Cantigny show.
 - Feature Brian Williams's circus train and Indiana Jones layout in the 2008 Brickworld
   gallery. Add the train and mine cart to Trains and Vignettes, and document the
   Indiana Jones layout on About with his contemporary RAILBRICKS interview.
@@ -200,6 +215,9 @@
 - Link the 2017 Brickworld show to Cale Leiphart's report on the club's layout.
 
 ### Fixes and Maintenance
+
+- Replace the small December 2010 Cantigny group portrait with a 1600 × 1200 WebP from
+  Kevin K.'s original Brickshelf photograph.
 
 - Align group photos and their captions with the section headings at every screen width.
 - Link the glossary's yard definition to the Barrington freight yard photo.

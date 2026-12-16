@@ -47,9 +47,11 @@ cog railway. [Tim Courtney's convention report on LUGNET](https://news.lugnet.co
 ### 2003 &middot; Union and Cantigny
 
 At [Day Out with Thomas](../shows/2003-08-day_out_with_thomas/index.md) in Union, the club
-set up a 30-foot-square display at the Illinois Railway Museum over two August weekends.
+set up its railway at the Illinois Railway Museum over two August weekends. Brian Williams
+built a model of the museum's Frisco 1630 steam locomotive for the show. Kenn's photographs
+show both the brick version and the full-size engine.
 [Original show announcement on LUGNET](https://news.lugnet.com/announce/?n=2196&t=i&v=a),
-[Mount Prospect Public Library's account of the display](https://www.dailyherald.com/20240227/submitted-content/mount-prospect-public-library-unveils-its-colossal-magical-lego-city-march-9/).
+[Brian Williams's note from the show](https://news.lugnet.com/trains/org/niltc/?n=72).
 
 <figure class="editorial-figure" markdown="1">
 
@@ -145,11 +147,20 @@ the library told the paper that as many as 3,000 people visited the exhibit on S
 [Daily Herald profile of Roger Snow](https://www.dailyherald.com/20150601/news/meet-the-bartlett-man-who-builds-lego-replicas-of-suburban-landmarks-2/),
 [Daily Herald report from Arlington Heights](https://www.dailyherald.com/2017/02/10/lego-train-exhibit-in-arlington-heights-draws-thousands/).
 
-### 2018 &middot; Nebraska Brick Days
+### 2018 &middot; River Forest, Nebraska Brick Days, and Elgin
+
+In February, the club put on a [show to benefit Chicago Choral Artists](../shows/2018-02-choral_fundraiser/index.md)
+in the Grace Lutheran School gymnasium in River Forest.
+[Wednesday Journal event listing](https://www.oakpark.com/2018/02/13/big-week-feb-14-21/).
 
 The club brought a layout to [Nebraska Brick Days](../shows/2018-03-brick_days/index.md)
 in Council Bluffs, Iowa, where it exhibited alongside other LEGO clubs.
 [Omaha World-Herald coverage of Brick Days](https://omaha.com/lifestyles/article_1a398985-b41c-5482-89f5-e267110c41c7.html).
+
+That November, [Gail Borden Public Library](../shows/2018-11-elgin/index.md) hosted the
+club during its *Build It! with LEGO Bricks* exhibit. The library counted 112 buildings
+by 13 builders and 180 feet of track.
+[Gail Borden Public Library's annual report](https://www.gailborden.info/pdf/2018-2019_annual_report.pdf#page=17).
 
 ### 2021&ndash;2022 &middot; The holiday show returns
 

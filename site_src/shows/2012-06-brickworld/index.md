@@ -90,8 +90,8 @@ Westin North Shore Hotel, Wheeling, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout_2012.webp" alt="Several railway lines run between brick-built trees and across an elevated track." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/wild_wild_west_steam_locomotive_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/wild_wild_west_steam_locomotive_2012.webp" alt="A black steam locomotive with red wheels and a green tender stands before a mirror and Western minifigures." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Brian Williams&#x27;s Inyo locomotive from The Wild Wild West. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/club_railway_and_brick_guitar_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/club_railway_and_brick_guitar_2012.webp" alt="A blue brick-built guitar rises over a panoramic display of trains, streets, and buildings." width="1600" height="380" loading="lazy"></a>
@@ -118,8 +118,8 @@ Westin North Shore Hotel, Wheeling, IL
 <figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2012-06-brickworld/photos/long_street_beside_tracks_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/long_street_beside_tracks_2012.webp" alt="A long model street bordered by parallel tracks." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kevin K.).</figcaption>
+<a href="../../assets/images/shows/2012-06-brickworld/photos/wild_wild_west_lab_car_interior_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/wild_wild_west_lab_car_interior_2012.webp" alt="The open side of a brick-built railway car reveals a workbench with glassware and a ladder to the track." width="1600" height="986" loading="lazy"></a>
+<figcaption>The lab car in Brian Williams&#x27;s Night of the Deadly Bricks display. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/raised_railway_bridges_and_trains_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/raised_railway_bridges_and_trains_2012.webp" alt="Trains and bridges on a raised section of the railway." width="1600" height="1067" loading="lazy"></a>
@@ -140,6 +140,7 @@ Westin North Shore Hotel, Wheeling, IL
 ## External links
 
 - [Brickshelf photo album by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=530082)
+- [Brian Williams's build notes and photos of The Wild Wild West train](https://www.flickr.com/photos/brian_williams/albums/72157627515349165/)
 - [Watch on YouTube](https://www.youtube.com/watch?v=kK4vBYX63sQ)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

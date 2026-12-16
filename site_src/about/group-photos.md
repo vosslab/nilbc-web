@@ -75,7 +75,7 @@ Club members pose together at meetings and shows, from January 2004 onward.
 
 <figure class="editorial-figure" markdown="1">
 
-[![Club members pose in two rows before a decorated Christmas tree.](../assets/images/club/cantigny_group_2010.webp){ .editorial-photo width="400" height="369" loading="lazy" }](../assets/images/club/cantigny_group_2010.webp)
+[![Club members pose in front of a lit Christmas tree at Cantigny.](../assets/images/club/cantigny_group_2010.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/club/cantigny_group_2010.webp)
 
 <figcaption markdown="1">
 

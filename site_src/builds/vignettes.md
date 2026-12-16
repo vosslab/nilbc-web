@@ -38,9 +38,9 @@ Small brick-built scenes with minifigures from club displays.
 
 <figure markdown="1">
 
-[![Doughnuts spill from a model truck onto the road beside police cars and minifigures.](../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks_2024.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2024-01-nicholas_conservatory/photos/roadside_trucks_2024.webp)
+[![Mounted minifigures charge across a tan diorama marked Saving the Wells.](../assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp)
 
-<figcaption markdown="1"><em>From [Nicholas Conservatory &amp; Gardens, January 2024](../shows/2024-01-nicholas_conservatory/index.md). Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Saving the Wells, a Young Indiana Jones scene built by Brian Williams. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

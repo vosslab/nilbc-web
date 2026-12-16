@@ -22,6 +22,14 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 <figure markdown="1">
 
+[![A brick-built waterfall feeds a pool beside an elephant, palms, and a purple safari truck.](../assets/images/shows/2018-11-elgin/photos/jungle_waterfall_and_elephant_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-11-elgin/photos/jungle_waterfall_and_elephant_2018.webp)
+
+<figcaption markdown="1"><em>From [Gail Borden Public Library, November 2018](../shows/2018-11-elgin/index.md). Jungle waterfall and elephant. Credit: NILTC Facebook album.</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
 [![A LEGO garden filled with round flowers in several colors.](../assets/images/shows/2023-01-nicholas_conservatory/photos/colorful_flower_garden_2023.webp){ width="960" height="644" loading="lazy" }](../assets/images/shows/2023-01-nicholas_conservatory/photos/colorful_flower_garden_2023.webp)
 
 <figcaption markdown="1"><em>From [Nicholas Conservatory &amp; Gardens, January 2023](../shows/2023-01-nicholas_conservatory/index.md). Credit: NILTC Facebook post.</em></figcaption>
@@ -289,14 +297,6 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 [![A railway loops around a blue-roofed house, a garden, and village buildings.](../assets/images/shows/2008-07-barrington/photos/village_and_railway_loop_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-07-barrington/photos/village_and_railway_loop_2008.webp)
 
 <figcaption markdown="1"><em>From [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![Tree models flank the entrance to a model park beside the tracks.](../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails_2008.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2008-03-geneva/photos/park_entry_by_rails_2008.webp)
-
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2008](../shows/2008-03-geneva/index.md). The entrance to the park. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
 
 </figure>
 

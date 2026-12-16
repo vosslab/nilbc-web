@@ -68,6 +68,7 @@ breadcrumb_parent: shows/index.md
 - [The club's harbor and railway displays, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/10766246973/)
 - [Ray in the Fifth Element ballroom, photographed by Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/8267888618/)
 - [Brickmania's World War II landing ship](https://www.youtube.com/watch?v=_HlR_iq5Y4I)
+- [Brickmania's photograph of its landing ship at Cantigny](https://brickmaniatoys.com/2013/01/01/2012-year-in-review/cantigny2012/)
 - [Indiana Jones display](https://www.youtube.com/watch?v=uuLhlfdnL8Q)
 - [*The Fifth Element* ballroom scene](https://www.youtube.com/watch?v=WoahADDZ_mQ)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)

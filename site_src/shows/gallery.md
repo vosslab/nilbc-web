@@ -824,6 +824,7 @@ the [library show directory](library-directory.md).
 
 ## Historic public albums
 
+- [Poplar Creek Public Library, 2024](2024-10-streamwood/index.md) &middot; [October 5 show photos](https://www.flickr.com/photos/pclib/albums/72177720321863625/) by Poplar Creek Public Library District.
 - [Arlington Heights Memorial Library, 2023](2023-09-arlington_heights/index.md) &middot; [Show photos in the library's October 2023 report](https://www.ahml.info/sites/default/files/2023-10/DONE%20-%20October%202023%20Director%27s%20Report.pdf#page=11) by Arlington Heights Memorial Library.
 - [Brickworld - Chicago, 2023](2023-06-brickworld/index.md) &middot; [Photos of Roger Snow's and Chris Rozek's nominated builds](https://brickworld.com/awards-winners?eventid=23) by Brickworld.
 - [18th Annual LEGO Christmas Show - Cantigny, 2019](2019-12-cantigny/index.md) &middot; [2019 Cantigny show album](https://www.flickr.com/photos/steampoweredbricks/albums/72157712273346457/) by Cale Leiphart.

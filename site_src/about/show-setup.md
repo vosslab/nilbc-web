@@ -156,6 +156,11 @@ Source: NILTC Facebook post.*
 
 ## Connect the display
 
+Members build their sections separately and join them on the display tables. The club's
+2011 track standard specified where the rails sit and how much room trains need to pass
+bridges, tunnels, and buildings. Builders can use different themes along the same route.
+[RAILBRICKS' account of the club's track standard](https://brickmodelrailroader.com/wp-content/uploads/railbricks/RB13.pdf#page=19).
+
 <figure class="editorial-figure" markdown="1">
 
 [![Green track modules sit on worktables beside a brick-built skyscraper and the club banner.](../assets/images/shows/2024-06-brickworld/photos/track_modules_and_city_towers_2024.webp){ .editorial-photo width="824" height="700" loading="lazy" }](../assets/images/shows/2024-06-brickworld/photos/track_modules_and_city_towers_2024.webp)
@@ -240,6 +245,18 @@ Source: [Brickshelf, Kenn](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=6848
 
 *The finished layout at [Cantigny, December 2005](../shows/2005-12-cantigny/index.md).
 Source: [Brickshelf, Matt De Lanoy](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1514691).*
+
+</figcaption>
+</figure>
+
+<figure class="editorial-figure" markdown="1">
+
+[![A lit underwater scene with a submarine and coral appears through a window in the black table skirt.](../assets/images/shows/2008-03-geneva/photos/illuminated_underwater_scene_2008.webp){ .editorial-photo width="720" height="540" loading="lazy" }](../assets/images/shows/2008-03-geneva/photos/illuminated_underwater_scene_2008.webp)
+
+<figcaption markdown="1">
+
+*A display at children's eye level under the layout at [Geneva Public Library, March 2008](../shows/2008-03-geneva/index.md).
+Source: [Brickshelf, Matt De Lanoy](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=3046733).*
 
 </figcaption>
 </figure>

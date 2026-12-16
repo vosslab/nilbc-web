@@ -2815,12 +2815,12 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
-  - path: assets/images/shows/2011-06-brickworld/photos/brickworld_landscape_staircase_2011.webp
-    alt: A broad staircase climbs through planted fantasy scenery beneath elevated brick-built structures.
-    caption: Staircase through the scenery.
+  - path: assets/images/shows/2011-06-brickworld/photos/indiana_jones_flying_wing_2011.webp
+    alt: A green brick-built aircraft with twin propellers sits on a circular desert airfield.
+    caption: "Brian Williams's Flying Wing from Raiders of the Lost Ark."
     credit: Brickshelf (Kevin K.)
     width: 1600
-    height: 1066
+    height: 864
   - path: assets/images/shows/2011-06-brickworld/photos/brickworld_wooded_village_2011.webp
     alt: Timber-framed village houses among trees and pale-blue waterways beside the railway.
     caption: Wooded village.
@@ -2834,18 +2834,18 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
-  - path: assets/images/shows/2011-06-brickworld/photos/brickworld_railway_overview_2011.webp
-    alt: Long railway tracks and model trains run alongside streets and buildings across the display.
-    caption: Along the railway.
+  - path: assets/images/shows/2011-06-brickworld/photos/pancho_villa_train_2011.webp
+    alt: Minifigures ride a brown railcar loaded with crates beside the Brickworld display card.
+    caption: "Brian Williams's Pancho Villa Train from The Young Indiana Jones Chronicles."
     credit: Brickshelf (Kevin K.)
     width: 1600
-    height: 1066
-  - path: assets/images/shows/2011-06-brickworld/photos/brickworld_propeller_airplane_2011.webp
-    alt: A red-and-white propeller airplane model displayed above a tan brick-built structure.
-    caption: Propeller airplane.
+    height: 1067
+  - path: assets/images/shows/2011-06-brickworld/photos/indiana_jones_saving_the_wells_2011.webp
+    alt: Mounted minifigures charge across a tan diorama marked Saving the Wells.
+    caption: "Saving the Wells, a Young Indiana Jones scene built by Brian Williams."
     credit: Brickshelf (Kevin K.)
     width: 1600
-    height: 1066
+    height: 1067
   - path: assets/images/shows/2011-06-brickworld/photos/brickworld_modulex_castle_2011.webp
     alt: A tan Modulex castle with round towers, landscaped green grounds and a pale-blue moat beside
       the railway display.
@@ -2873,6 +2873,24 @@
     width: 1600
     height: 1066
   archive_images:
+  - path: assets/images/shows/2011-06-brickworld/photos/brickworld_landscape_staircase_2011.webp
+    alt: A broad staircase climbs through planted fantasy scenery beneath elevated brick-built structures.
+    caption: Staircase through the scenery.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2011-06-brickworld/photos/brickworld_railway_overview_2011.webp
+    alt: Long railway tracks and model trains run alongside streets and buildings across the display.
+    caption: Along the railway.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1066
+  - path: assets/images/shows/2011-06-brickworld/photos/brickworld_propeller_airplane_2011.webp
+    alt: A red-and-white propeller airplane model displayed above a tan brick-built structure.
+    caption: Propeller airplane.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1066
   - path: assets/images/shows/2011-06-brickworld/photos/brickworld_bedroom_diorama_2011.webp
     alt: A cutaway bedroom model with blue walls, a bed, shelves, desk, dresser, globe and toy figures.
     caption: Bedroom diorama.
@@ -3422,9 +3440,9 @@
     credit: NILTC Facebook album
     width: 1600
     height: 1066
-  - path: assets/images/shows/2018-11-elgin/photos/railway_curve_by_low_houses_2018.webp
-    alt: Parallel rails bend past tan houses and taller city buildings.
-    caption: Track curve outside the city.
+  - path: assets/images/shows/2018-11-elgin/photos/jungle_waterfall_and_elephant_2018.webp
+    alt: A brick-built waterfall feeds a pool beside an elephant, palms, and a purple safari truck.
+    caption: Jungle waterfall and elephant.
     credit: NILTC Facebook album
     width: 1600
     height: 1066
@@ -3455,6 +3473,13 @@
   - path: assets/images/shows/2018-11-elgin/photos/yellow_train_crosses_bridge_2018.webp
     alt: A yellow train crosses a green bridge with blue water below.
     caption: Yellow train on the green bridge.
+    credit: NILTC Facebook album
+    width: 1600
+    height: 1066
+  archive_images:
+  - path: assets/images/shows/2018-11-elgin/photos/railway_curve_by_low_houses_2018.webp
+    alt: Parallel rails bend past tan houses and taller city buildings.
+    caption: Track curve outside the city.
     credit: NILTC Facebook album
     width: 1600
     height: 1066
@@ -4112,13 +4137,15 @@
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
-  - path: assets/images/shows/2003-08-day_out_with_thomas/photos/brick_built_steam_locomotive_2003.webp
-    alt: A brick-built steam locomotive on the display track.
+  - path: assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_brick_model_2003.webp
+    alt: A brick-built Frisco steam locomotive with a gray smokebox and the number 1630 on its tender.
+    caption: "Brian Williams built this model of the museum's Frisco 1630 for the show."
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
-  - path: assets/images/shows/2003-08-day_out_with_thomas/photos/red_buildings_and_signal_2003.webp
-    alt: Red brick buildings alongside several tracks and a green signal.
+  - path: assets/images/shows/2003-08-day_out_with_thomas/photos/frisco_1630_museum_locomotive_2003.webp
+    alt: The full-size black Frisco 1630 steam locomotive at the Illinois Railway Museum.
+    caption: The museum locomotive that Williams modeled.
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
@@ -4140,6 +4167,17 @@
     width: 640
     height: 480
   archive_images:
+  - path: assets/images/shows/2003-08-day_out_with_thomas/photos/brick_built_steam_locomotive_2003.webp
+    alt: A black and gray brick-built steam locomotive on the display track.
+    caption: John Gerlach of the Greater Midwest LEGO Train Club brought his Challenger to the show.
+    credit: Brickshelf (Kenn)
+    width: 640
+    height: 480
+  - path: assets/images/shows/2003-08-day_out_with_thomas/photos/red_buildings_and_signal_2003.webp
+    alt: Red brick buildings alongside several tracks and a green signal.
+    credit: Brickshelf (Kenn)
+    width: 640
+    height: 480
   - path: assets/images/shows/2003-08-day_out_with_thomas/photos/round_model_hut_2003.webp
     alt: A round model hut beside a footpath and a white fence.
     credit: Brickshelf (Kenn)
@@ -8328,8 +8366,9 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
-  - path: assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout_2012.webp
-    alt: Several railway lines run between brick-built trees and across an elevated track.
+  - path: assets/images/shows/2012-06-brickworld/photos/wild_wild_west_steam_locomotive_2012.webp
+    alt: A black steam locomotive with red wheels and a green tender stands before a mirror and Western minifigures.
+    caption: Brian Williams's Inyo locomotive from The Wild Wild West.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
@@ -8369,11 +8408,12 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 955
-  - path: assets/images/shows/2012-06-brickworld/photos/long_street_beside_tracks_2012.webp
-    alt: A long model street bordered by parallel tracks.
+  - path: assets/images/shows/2012-06-brickworld/photos/wild_wild_west_lab_car_interior_2012.webp
+    alt: The open side of a brick-built railway car reveals a workbench with glassware and a ladder to the track.
+    caption: The lab car in Brian Williams's Night of the Deadly Bricks display.
     credit: Brickshelf (Kevin K.)
     width: 1600
-    height: 1067
+    height: 986
   - path: assets/images/shows/2012-06-brickworld/photos/raised_railway_bridges_and_trains_2012.webp
     alt: Trains and bridges on a raised section of the railway.
     credit: Brickshelf (Kevin K.)
@@ -8391,6 +8431,16 @@
     width: 1600
     height: 1067
   archive_images:
+  - path: assets/images/shows/2012-06-brickworld/photos/tracks_through_wooded_layout_2012.webp
+    alt: Several railway lines run between brick-built trees and across an elevated track.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1067
+  - path: assets/images/shows/2012-06-brickworld/photos/long_street_beside_tracks_2012.webp
+    alt: A long model street bordered by parallel tracks.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1067
   - path: assets/images/shows/2012-06-brickworld/photos/blue_swimming_pool_between_buildings_2012.webp
     alt: A small blue swimming pool surrounded by model buildings.
     credit: Brickshelf (Kevin K.)
@@ -10478,7 +10528,7 @@
   images:
   - path: assets/images/shows/2003-03-high_wheeler/photos/thomas_the_tank_engine_2003.webp
     alt: "A blue brick-built Thomas the Tank Engine pulls brown coaches along a railway."
-    caption: "Thomas the Tank Engine."
+    caption: "Remy Evard's Thomas the Tank Engine."
     credit: "Brian Williams / NILTC archive"
     width: 150
     height: 113
