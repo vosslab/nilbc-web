@@ -13,9 +13,6 @@ Grace Lutheran School gymnasium
 
 7300 Division Street, River Forest, IL 60305
 
-<!-- Venue research: Grace Lutheran School gymnasium is the likely venue based on the
-confirmed 2018 fundraiser. The club's 2016 listing records the dates and River Forest. -->
-
 </div>
 <div class="show-intro__media">
 
@@ -51,6 +48,7 @@ confirmed 2018 fundraiser. The club's 2016 listing records the dates and River F
 
 ## External links
 
+- [Chicago Choral Artists' original 2016 show flyer](https://web.archive.org/web/20160324100628/http://chicagochoralartists.org/wp-content/uploads/2016/03/CCA_lego2016-1.png)
 - [Train run on YouTube](https://www.youtube.com/watch?v=fecOJ1u_Nfo)
 - [The train run from another angle](https://www.youtube.com/watch?v=ifHQSbRlGxY)
 

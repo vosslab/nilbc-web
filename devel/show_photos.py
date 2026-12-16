@@ -122,11 +122,14 @@ def gallery_markdown(shows: list[Show], show_media: dict) -> str:
 				continue
 			loading = ' loading="lazy"' if photos else ""
 			attributes = f'width="{image["width"]}" height="{image["height"]}"{loading}'
+			image_path = f"../{escape(image['path'])}"
 			photos.append(
-				'<section markdown="1">\n\n'
-				f"## [{title}]({show_path})\n\n"
-				f"[![{image['alt']}](../{image['path']}){{ {attributes} }}]({show_path})\n\n"
-				"</section>"
+				'<figure markdown="1">\n\n'
+				f"[![{escape(image['alt'])}]({image_path}){{ {attributes} }}]({image_path})\n\n"
+				'<figcaption markdown="1">\n'
+				f"[{escape(title)}]({show_path})\n"
+				'</figcaption>\n\n'
+				"</figure>"
 			)
 		for album in show.data.get("pictures", []):
 			if not isinstance(album, dict) or not album.get("gallery"):
@@ -141,7 +144,7 @@ def gallery_markdown(shows: list[Show], show_media: dict) -> str:
 			)
 	parts = []
 	if photos:
-		parts.extend(('<div class="show-gallery" markdown="1">', *photos, "</div>"))
+		parts.extend(('<div class="show-gallery show-photo-gallery" markdown="1">', *photos, "</div>"))
 	if albums:
 		parts.extend(("## Historic public albums", "\n".join(albums)))
 	return "\n\n".join(parts) + "\n"

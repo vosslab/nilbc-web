@@ -185,6 +185,17 @@
   text-align: center;
 }
 
+.md-typeset .show-photo-viewer__caption p { margin: 0; }
+.md-typeset .show-photo-viewer__caption a {
+  color: var(--viewer-text);
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.show-photo-viewer__caption a:focus-visible {
+  outline: 2px solid #ffd080;
+  outline-offset: 2px;
+}
+
 @media (width >= 48rem) {
   .show-photo-viewer__body { padding-inline: 3.8rem; }
 }

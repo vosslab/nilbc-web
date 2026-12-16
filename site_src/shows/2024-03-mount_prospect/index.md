@@ -144,7 +144,7 @@ Andrew, Derek, Eric, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, Stash, Steve
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-03-mount_prospect/photos/three_brick_skyscrapers_2024.webp"><img src="../../assets/images/shows/2024-03-mount_prospect/photos/three_brick_skyscrapers_2024.webp" alt="Three brick-built skyscrapers with orange bands, a dark spire and a red facade stand side by side." width="1600" height="1270" loading="lazy"></a>
-<figcaption>Three towers from the club’s city skyline. Credit: NILTC Discord post.</figcaption>
+<figcaption>Three towers from the club&#x27;s city skyline. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

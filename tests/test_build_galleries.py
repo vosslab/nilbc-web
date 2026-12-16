@@ -10,8 +10,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 MODULE = runpy.run_path(str(ROOT / "devel" / "build_galleries.py"))
 
 
-def test_build_gallery_uses_show_metadata_for_its_link_and_credit() -> None:
-	"""A theme manifest stores paths only; display facts stay in show media."""
+def test_build_gallery_uses_show_metadata_in_its_caption_and_opens_the_photo() -> None:
+	"""A theme manifest stores paths only; its photo remains the primary link."""
 	show = type("Show", (), {"id": "sample", "name": "Sample Library", "start": __import__("datetime").date(2026, 1, 1)})
 	gallery = [{
 		"path": "assets/images/shows/sample/photos/display.webp", "show_id": "sample",
@@ -19,8 +19,11 @@ def test_build_gallery_uses_show_metadata_for_its_link_and_credit() -> None:
 		"credit": "Club archive", "width": 1600, "height": 1200,
 	}]
 	markdown = MODULE["gallery_markdown"](gallery, {"sample": show})
-	assert "Sample Library, January 2026" in markdown
-	assert "../shows/sample/index.md" in markdown
+	assert "[Sample Library, January 2026](../shows/sample/index.md)" in markdown
+	assert markdown.count("../shows/sample/index.md") == 1
+	assert "<figcaption markdown=\"1\">" in markdown
+	assert "##" not in markdown
+	assert "](../assets/images/shows/sample/photos/display.webp)" in markdown
 	assert "Credit: Club archive." in markdown
 	assert 'width="1600" height="1200"' in markdown
 	assert 'loading="lazy"' not in markdown
@@ -74,4 +77,5 @@ def test_build_gallery_renders_unassigned_club_photo_without_a_show_link() -> No
 	markdown = MODULE["gallery_markdown"]([image], {})
 	assert "shows/" not in markdown
 	assert "assets/images/club/character.webp" in markdown
+	assert "<section" not in markdown
 	assert "Credit: NILTC archive." in markdown

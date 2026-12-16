@@ -50,6 +50,10 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 ## Show photos
 
 <div class="show-photo-grid">
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp" alt="Club members pose behind a long display of brick-built buildings and railway scenery." width="1600" height="747" loading="lazy"></a>
+<figcaption>Club members behind the display. Credit: NILTC Discord post.</figcaption>
+</figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp" alt="Snow-covered brick-built evergreen trees around a dark river, with a pale gray railway bridge on red-brown piers and a smaller brown trestle bridge upstream." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Snowy river and railway bridges. Credit: NILTC archive.</figcaption>
@@ -85,10 +89,6 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/sports_car_lineup_2026.webp" alt="Colorful LEGO sports cars stand in two rows along a gray tiled lane." width="1440" height="1440" loading="lazy"></a>
 <figcaption>Sports car lineup. Credit: NILTC Facebook post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp" alt="Two white and blue futuristic aircraft rest on gray baseplates." width="1440" height="1440" loading="lazy"></a>
-<figcaption>White and blue model aircraft. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-03-aurora/photos/interstellar_spaceship_variations_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/interstellar_spaceship_variations_2026.webp" alt="Three rows of colorful spacecraft reinterpret one LEGO Interstellar Spaceship design." width="1200" height="1600" loading="lazy"></a>

@@ -64,15 +64,50 @@ test("a visitor can follow a different theme from the same show by keyboard", as
     .getByRole("link", { name: "Cities & skyscrapers", exact: true })
     .press("Enter");
   await expect(page).toHaveURL(/\/builds\/cities\/$/);
-  await page.getByRole("link", { name: /A dark red brick-built Japanese bookshop/ }).press("Enter");
+  const photo = page
+    .locator(".build-photo-gallery figure")
+    .filter({ has: page.getByRole("img", { name: /A dark red brick-built Japanese bookshop/ }) });
+  await expect(
+    photo.getByRole("link", { name: /A dark red brick-built Japanese bookshop/ }),
+  ).toHaveAttribute("href", /northbrook_street_2026\.webp$/);
+  await photo.getByRole("link", { name: /Northbrook Public Library, October 2026/ }).press("Enter");
   await expect(page).toHaveURL(/\/shows\/2026-10-northbrook\/$/);
   await page.getByRole("link", { name: "Halloween builds", exact: true }).press("Enter");
   await expect(page).toHaveURL(/\/builds\/halloween\/$/);
-  const firstShowLink = page.locator(".build-photo-gallery h2 a").first();
+  const firstShowLink = page.locator('.build-photo-gallery figcaption a[href*="/shows/"]').first();
   const destinationUrl = await firstShowLink.evaluate((link) => (link as HTMLAnchorElement).href);
   expect(destinationUrl).not.toContain("/shows/2026-10-northbrook/");
   await firstShowLink.press("Enter");
   await expect(page).toHaveURL(destinationUrl);
+});
+
+test("the build gallery opens the photo viewer and keeps the show link in its caption", async ({
+  browser,
+}) => {
+  const context = await browser.newContext({ javaScriptEnabled: true });
+  try {
+    const page = await context.newPage();
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/builds/cities/");
+    const opener = page.getByRole("link", { name: /A dark red brick-built Japanese bookshop/ });
+    await opener.press("Enter");
+    const viewer = page.getByRole("dialog", { name: "Photo viewer" });
+    await expect(viewer).toBeVisible();
+    await expect(viewer.getByRole("img")).toHaveAttribute("src", /northbrook_street_2026\.webp$/);
+    const showLink = viewer.getByRole("link", { name: /Northbrook Public Library, October 2026/ });
+    await expect(showLink).toHaveAttribute("href", /\/shows\/2026-10-northbrook\/$/);
+    await expect(viewer.getByRole("link", { name: "Download photo" })).toHaveAttribute(
+      "href",
+      /northbrook_street_2026\.webp$/,
+    );
+    await viewer.getByRole("button", { name: "Close photo viewer" }).press("Escape");
+    await expect(opener).toBeFocused();
+    await opener.press("Enter");
+    await showLink.press("Enter");
+    await expect(page).toHaveURL(/\/shows\/2026-10-northbrook\/$/);
+  } finally {
+    await context.close();
+  }
 });
 
 test("the build-theme ribbon keeps public photo trails keyboard reachable", async ({ browser }) => {

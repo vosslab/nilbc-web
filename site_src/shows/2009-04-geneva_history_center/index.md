@@ -80,8 +80,8 @@ Geneva, IL
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner_2009.webp" alt="A Northern Illinois LEGO Train Club show banner over the Geneva History Center entrance lists April 25 and 26." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Show banner at the entrance.</figcaption>
+<a href="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_history_center_club_group_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/geneva_history_center_club_group_2009.webp" alt="Club members pose in two rows under a Northern Illinois LEGO Train Club show banner." width="1600" height="1067" loading="lazy"></a>
+<figcaption>Club members outside the Geneva History Center.</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp" alt="A brick-built Fabyan Windmill stands beside rows of trains, including Thomas the Tank Engine." width="1600" height="814" loading="lazy"></a>
@@ -101,7 +101,7 @@ Geneva, IL
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp" alt="A brick-built Prairie-style house has layered gray roofs, red window sills, and flowers along its walls." width="1600" height="1067" loading="lazy"></a>
-<figcaption>A model of Geneva’s August Wilson House.</figcaption>
+<figcaption>A model of Geneva&#x27;s August Wilson House.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2009-04-geneva_history_center/photos/rebel_crew_beside_falcon_2009.webp"><img src="../../assets/images/shows/2009-04-geneva_history_center/photos/rebel_crew_beside_falcon_2009.webp" alt="A group of Star Wars minifigures stands beside the Millennium Falcon in a white brick-built hangar." width="1600" height="1067" loading="lazy"></a>

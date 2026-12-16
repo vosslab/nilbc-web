@@ -33,29 +33,21 @@ values, or a change in status based on show participation.
 | [Member resources](../site_src/members/index.md) | A coordinator assigns space and track placement. | Operational guidance. No published governing source found. | Confirm with show coordinators before expanding the statement into a membership requirement. |
 | [Track specifications](../site_src/standards/track-specifications.md) | Each member supplies both mainlines across their tables. | Published current standard and the direct basis for the requested new member guidance. | Add the supplied club guidance for loaner track at first shows, required personal track afterward, and table-depth examples. Do not alter the dimensions without a track lead's review. |
 
-## Unresolved membership policy
+## December 2026 source update
 
-No definitive points policy was found in the current site, the prior NILTC site, the local Discord
-export, or the published bylaws. The site should not state how points earn full membership until
-the Board supplies all of the following:
-
-- Activities that receive points.
-- Points earned for each activity.
-- Required total and any time window.
-- The exact status earned at the threshold.
-- Board approval, dues, and other conditions that still apply.
-- The owner and review date for future updates.
+The president shared an operating procedures document that covers the questions this review
+raised about participation points and onboarding. Its title page says Jan 2, 2026. The source
+copy is recorded in the local archive. Use **Onboarding New Members** to check the usual steps
+described on [Join](../site_src/join/index.md) and **Participation Points** for the scoring rules.
+The [published bylaws](../site_src/members/downloads/niltc-bylaws-v2.0.docx) remain the source for
+general eligibility and Board approval. Refer readers to the club for current dues.
 
 ## Content needed from the club
 
-The archived June 21, 2022 membership page lists $50 individual and $75 joint dues and
-describes inviting prospective members to a meeting. These are documented historical
-details. Article IV of the bylaws calls for an annual Board recommendation and supplies
-no dollar amounts. Join and FAQ now direct readers to the club for current details.
+The archived June 21, 2022 membership page records dues at the time. Ask the club for
+current rates and their effective year.
 
-- The approved membership application workflow and receiving email address.
-- Current dues and their effective year.
-- The points policy above, if it is active.
+- The receiving email address for formal applications.
 - Public-release approval, source links, and short member-authored captions for social or set-draft
   photographs.
 

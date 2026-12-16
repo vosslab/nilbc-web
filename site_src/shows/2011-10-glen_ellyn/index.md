@@ -28,7 +28,7 @@ Glen Ellyn
 
 ## External links
 
-- [Andy’s Room display at Glen Ellyn, photographed by builder Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/6254068352/)
+- [Andy's Room display at Glen Ellyn, photographed by builder Matt De Lanoy](https://www.flickr.com/photos/pepa_quin/6254068352/)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

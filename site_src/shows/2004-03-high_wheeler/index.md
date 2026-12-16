@@ -95,7 +95,8 @@ Palatine, IL
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/yellow_green_locomotive_overhead_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/yellow_green_locomotive_overhead_2004.webp" alt="A yellow and green locomotive seen from above." width="640" height="480" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2004-03-high_wheeler/photos/black_frisco_steam_locomotive_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/black_frisco_steam_locomotive_2004.webp" alt="A black Frisco steam locomotive on the exhibit track." width="640" height="480" loading="lazy"></a>
+<a href="../../assets/images/shows/2004-03-high_wheeler/photos/adjusting_the_raised_road_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/adjusting_the_raised_road_2004.webp" alt="A club member reaches beneath a raised model road above a black steam locomotive." width="640" height="480" loading="lazy"></a>
+<figcaption>Adjusting the road over the railway.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2004-03-high_wheeler/photos/model_streets_and_rail_lines_2004.webp"><img src="../../assets/images/shows/2004-03-high_wheeler/photos/model_streets_and_rail_lines_2004.webp" alt="Model streets and rail lines running through the display." width="640" height="480" loading="lazy"></a>

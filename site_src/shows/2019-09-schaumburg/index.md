@@ -73,7 +73,7 @@ breadcrumb_parent: shows/index.md
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp"><img src="../../assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp" alt="A group poses behind blue, white, and red brick-built guitars beneath the club banner." width="958" height="701" loading="lazy"></a>
-<figcaption>Three brick-built guitars, including Chris Rozek’s white Flying V. Credit: NILTC website.</figcaption>
+<figcaption>Three brick-built guitars, including Chris Rozek&#x27;s white Flying V. Credit: NILTC website.</figcaption>
 </figure>
 </div>
 

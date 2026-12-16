@@ -815,12 +815,12 @@ credited local show image at its existing path, link its image and show heading 
 keep accurate alt text and public credit, and use `breadcrumb_parent: builds/index.md` to return
 readers to Worlds we build.
 
-Keep club content and downloads on this site. Use the Board's published
-[niltc-bylaws-v2.0.docx](../site_src/members/downloads/niltc-bylaws-v2.0.docx) for eligibility and
-the application process. When the Board publishes a revision, keep its DOCX format and update
-the download links from [Join](../site_src/join/index.md) and
-[Member resources](../site_src/members/index.md). Confirm any changes to dues with the Board.
-Edit the public [display standards](../site_src/standards/index.md) as club practices change.
+Use the published [niltc-bylaws-v2.0.docx](../site_src/members/downloads/niltc-bylaws-v2.0.docx) for
+eligibility and Board approval. Use the operating procedures in `LOCAL_ONLY/` for onboarding.
+When the Board publishes revised bylaws, keep the DOCX and update the links on
+[Join](../site_src/join/index.md) and [Member resources](../site_src/members/index.md).
+Confirm current dues with the Board. Update the [display standards](../site_src/standards/index.md)
+as club practices change.
 
 ## Maintain map and ZIP data
 

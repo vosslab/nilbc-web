@@ -95,7 +95,7 @@ Cantigny
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp" alt="A green delivery ship flies above the red Planet Express headquarters in a LEGO city." width="864" height="648" loading="lazy"></a>
-<figcaption>Matt DeLanoy’s Planet Express headquarters and delivery ship. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Matt DeLanoy&#x27;s Planet Express headquarters and delivery ship. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/industrial_railway_crossing_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/industrial_railway_crossing_2008.webp" alt="Crossing train tracks around a brick-built industrial scene." width="1600" height="1200" loading="lazy"></a>
@@ -107,7 +107,7 @@ Cantigny
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp" alt="A tall brown LEGO Jawa Sandcrawler stands on a tan desert layout with Star Wars minifigures." width="864" height="648" loading="lazy"></a>
-<figcaption>Matt DeLanoy’s Jawa Sandcrawler. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Matt DeLanoy&#x27;s Jawa Sandcrawler. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-12-cantigny/photos/venice_public_library_2008.webp"><img src="../../assets/images/shows/2008-12-cantigny/photos/venice_public_library_2008.webp" alt="A model library with white columns and an illuminated window." width="864" height="648" loading="lazy"></a>
@@ -134,6 +134,7 @@ Cantigny
 - [Brickshelf photo album by Matt DeLanoy (PepaQuin)](https://www.brickshelf.com/cgi-bin/gallery.php?f=355699)
 - [Brickshelf photo album, part 2 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=356218)
 - [Brickshelf photo album, part 3 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=356219)
+- [Matt De Lanoy describes his Star Wars display](https://www.flickr.com/photos/pepa_quin/3096920352/)
 - [Club exhibitor's announcement](https://www.eurobricks.com/forum/forums/topic/19833-brickington-expands/)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 

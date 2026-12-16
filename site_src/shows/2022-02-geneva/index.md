@@ -32,6 +32,7 @@ breadcrumb_parent: shows/index.md
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-02-geneva/photos/former_geneva_library_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/former_geneva_library_2022.webp" alt="A brick-built model of the former Geneva Public Library with two minifigures beside the tracks." width="960" height="720" loading="lazy"></a>
+<figcaption>Geneva Public Library&#x27;s former James Street building.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-02-geneva/photos/trackside_vehicles_2022.webp"><img src="../../assets/images/shows/2022-02-geneva/photos/trackside_vehicles_2022.webp" alt="A lime-green sports car, a yellow off-road truck, and brick-built vans beside a railway." width="960" height="720" loading="lazy"></a>

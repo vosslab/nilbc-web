@@ -57,6 +57,7 @@ The club archive records dual loops for this layout.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-09-cary/photos/mccormick_museum_2022.webp"><img src="../../assets/images/shows/2022-09-cary/photos/mccormick_museum_2022.webp" alt="A brick-built model of the Robert R. McCormick Museum with a columned entrance." width="960" height="652" loading="lazy"></a>
+<figcaption>Robert R. McCormick Museum at Cantigny.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2022-09-cary/photos/blue_house_and_chickens_2022.webp"><img src="../../assets/images/shows/2022-09-cary/photos/blue_house_and_chickens_2022.webp" alt="Minifigures in chicken costumes on a curved road beside a blue house." width="960" height="724" loading="lazy"></a>

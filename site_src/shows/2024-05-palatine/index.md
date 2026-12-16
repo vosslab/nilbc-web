@@ -71,7 +71,7 @@ Anna, Derek, DT, Eric, Jason, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, St
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-05-palatine/photos/conjunction_junction_and_campsite_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/conjunction_junction_and_campsite_2024.webp" alt="A depot marked Conjunction Jct. stands across the tracks from a minifigure campsite among pine trees." width="634" height="610" loading="lazy"></a>
-<figcaption>Roger Snow’s Conjunction Junction depot, with a campsite beside the tracks. Credit: NILTC Discord post.</figcaption>
+<figcaption>Roger Snow&#x27;s Conjunction Junction depot, with a campsite beside the tracks. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
 <a href="../../assets/images/shows/2024-05-palatine/photos/blue_lit_cutaway_building_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/blue_lit_cutaway_building_2024.webp" alt="Blue light reveals several floors of furnished rooms and minifigures in a cutaway model building." width="547" height="937" loading="lazy"></a>

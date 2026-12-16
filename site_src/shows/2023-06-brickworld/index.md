@@ -49,7 +49,7 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 ## External links
 
 - [Conjunction Junction by Roger Snow](https://brickworld.com/bwassets/awardimg/23/2hApQ6xapUYW1189.jpg)
-- [RWB Porsche “REIWA” by Chris Rozek](https://brickworld.com/bwassets/awardimg/23/4QaZJGy7MHYN1238.jpg)
+- [RWB Porsche "REIWA" by Chris Rozek](https://brickworld.com/bwassets/awardimg/23/4QaZJGy7MHYN1238.jpg)
 - [Brickworld Chicago 2023 nominations and awards](https://brickworld.com/awards-winners?eventid=23)
 - [Watch on YouTube](https://www.youtube.com/watch?v=xtEIftUlR78)
 

@@ -99,7 +99,7 @@ Geneva, IL
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp" alt="Brown blades spin on a LEGO model of the Fabyan Windmill beside a desert streetscape." width="720" height="540" loading="lazy"></a>
-<figcaption>Matt DeLanoy’s model of Geneva’s Fabyan Windmill. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>Matt DeLanoy&#x27;s model of Geneva&#x27;s Fabyan Windmill. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-04-geneva_history_center/photos/city_towers_overview_2007.webp"><img src="../../assets/images/shows/2007-04-geneva_history_center/photos/city_towers_overview_2007.webp" alt="A view over several brick-built towers across the display." width="720" height="540" loading="lazy"></a>

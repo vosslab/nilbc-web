@@ -54,8 +54,8 @@ Schaumburg, IL
 <figcaption>A bat-themed holiday sleigh. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh_2023.webp" alt="A brown horse pulls a black sleigh with a driver and two passengers across the snow." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
+<a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/measuring_display_tables_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/measuring_display_tables_2023.webp" alt="Two club members measure across bare display tables with a level and clamps in the foreground." width="1280" height="1600" loading="lazy"></a>
+<figcaption>Measuring the display tables during Friday setup. Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_and_gold_sleigh_2023.webp"><img src="../../assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_and_gold_sleigh_2023.webp" alt="An ornate red-and-gold sleigh carries gifts past a blue pond." width="1281" height="1600" loading="lazy"></a>

@@ -53,7 +53,7 @@ breadcrumb_parent: shows/index.md
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-09-arlington_heights/photos/samus_aran_and_zero_suit_2008.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/samus_aran_and_zero_suit_2008.webp" alt="Orange-armored Samus Aran and a blue Zero Suit figure stand beneath blue Metroids in a brick-built display." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Matt DeLanoy’s Metroid display with Samus in her armor and Zero Suit. Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Matt DeLanoy&#x27;s Metroid display with Samus in her armor and Zero Suit. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-09-arlington_heights/photos/dark_green_city_scene_2008.webp"><img src="../../assets/images/shows/2008-09-arlington_heights/photos/dark_green_city_scene_2008.webp" alt="A dark green and black scene beside the tracks." width="1600" height="1200" loading="lazy"></a>

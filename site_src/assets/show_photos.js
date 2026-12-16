@@ -16,16 +16,19 @@ if (typeof viewer?.showModal === "function") {
   const download = viewer.querySelector("[data-photo-viewer-download]");
   const previous = viewer.querySelector("[data-photo-viewer-previous]");
   const next = viewer.querySelector("[data-photo-viewer-next]");
-  const photos = [
-    ...document.querySelectorAll(
-      "main .show-record .show-photo:not(.show-photo--flyer, .show-photo--venue) > a[href]:not(.show-video) > img",
-    ),
-  ].flatMap((image) => {
+  const photoSelector = [
+    ".show-record .show-photo:not(.show-photo--flyer, .show-photo--venue) > a[href]:not(.show-video) > img",
+    ":is(.build-photo-gallery, .show-photo-gallery) figure a[href] > img",
+    "a[href] > img.editorial-photo",
+  ].join(", ");
+  const photos = [...document.querySelectorAll(photoSelector)].flatMap((image) => {
     const link = image.parentElement;
     if (!(image instanceof HTMLImageElement) || !(link instanceof HTMLAnchorElement)) return [];
 
     const url = new URL(link.href, location.href);
-    return url.origin === location.origin ? [{ link, image, url }] : [];
+    if (url.origin !== location.origin || !/\.(?:webp|jpe?g|png|avif)$/i.test(url.pathname))
+      return [];
+    return [{ link, image, url, caption: link.closest("figure")?.querySelector("figcaption") }];
   });
 
   if (
@@ -46,14 +49,13 @@ if (typeof viewer?.showModal === "function") {
 
     const render = () => {
       const photo = photos[index];
-      const captionText =
-        photo.link.closest("figure")?.querySelector("figcaption")?.textContent?.trim() ?? "";
       image.alt = photo.image.alt;
       image.src = photo.url.href;
       if (!image.isConnected) stage.append(image);
       position.textContent = `${index + 1} of ${photos.length}`;
-      caption.textContent = captionText;
-      caption.hidden = !captionText;
+      const content = photo.caption?.cloneNode(true);
+      caption.replaceChildren(...(content?.childNodes ?? []));
+      caption.hidden = !caption.textContent?.trim();
       download.href = photo.url.href;
     };
 
@@ -65,7 +67,14 @@ if (typeof viewer?.showModal === "function") {
     previous.addEventListener("click", () => move(-1));
     next.addEventListener("click", () => move(1));
     viewer.addEventListener("keydown", (event) => {
-      if (photos.length < 2 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey)
+      if (
+        photos.length < 2 ||
+        caption.contains(event.target) ||
+        event.altKey ||
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey
+      )
         return;
       if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
         event.preventDefault();

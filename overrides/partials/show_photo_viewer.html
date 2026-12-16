@@ -1,4 +1,5 @@
-<dialog id="show-photo-viewer" class="show-photo-viewer" data-show-photo-viewer aria-label="Show photo viewer">
+<dialog id="show-photo-viewer" class="show-photo-viewer" data-show-photo-viewer
+    aria-label="{{ 'Show photo viewer' if has_show_photos else 'Photo viewer' }}">
   <header class="show-photo-viewer__toolbar">
     <p class="show-photo-viewer__position" data-photo-viewer-position role="status"></p>
     <a class="show-photo-viewer__control" data-photo-viewer-download aria-label="Download photo">
@@ -22,5 +23,5 @@
       <span aria-hidden="true">{% include ".icons/material/chevron-right.svg" %}</span>
     </button>
   </div>
-  <p class="show-photo-viewer__caption" data-photo-viewer-caption hidden></p>
+  <div class="show-photo-viewer__caption" data-photo-viewer-caption hidden></div>
 </dialog>

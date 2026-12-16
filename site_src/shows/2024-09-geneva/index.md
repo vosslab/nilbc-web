@@ -18,7 +18,7 @@ breadcrumb_parent: shows/index.md
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2024-09-geneva/photos/geneva_library_model_2024.webp"><img src="../../assets/images/shows/2024-09-geneva/photos/geneva_library_model_2024.webp" alt="A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands beside the railway." width="1440" height="1440" fetchpriority="high"></a>
-<figcaption>Geneva Public Library in bricks. Credit: NILTC Instagram post.</figcaption>
+<figcaption>Geneva Public Library&#x27;s Seventh Street building. Credit: NILTC Instagram post.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->

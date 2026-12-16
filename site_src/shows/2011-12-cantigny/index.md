@@ -60,8 +60,8 @@ The Daily Herald counted 18 club exhibitors.
 <figcaption>Railway sidings.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-12-cantigny/photos/railway_station_platform_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/railway_station_platform_2011.webp" alt="Minifigures gather along a railway platform beside a dark tiled-roof station and parallel tracks." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Station platform.</figcaption>
+<a href="../../assets/images/shows/2011-12-cantigny/photos/holiday_town_overview_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/holiday_town_overview_2011.webp" alt="Buildings surround a Christmas-tree plaza with wrapped gifts, minifigures, and a passing train." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Christmas-tree plaza.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-12-cantigny/photos/red_roof_station_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/red_roof_station_2011.webp" alt="A cream station with tiered red roofs stands beside platform figures, conifer trees and railway tracks." width="1600" height="1066" loading="lazy"></a>
@@ -76,16 +76,16 @@ The Daily Herald counted 18 club exhibitors.
 <figcaption>Overhead lamps in the underground village.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2011-12-cantigny/photos/pale_castle_and_hall_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/pale_castle_and_hall_2011.webp" alt="A large pale castle-like complex has blue pointed roofs, an arched entrance and a long dark-roofed hall beside railway tracks." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Pale towers and hall.</figcaption>
+<a href="../../assets/images/shows/2011-12-cantigny/photos/indiana_jones_adventure_display_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/indiana_jones_adventure_display_2011.webp" alt="An Indiana Jones Brick Adventures sign rises above tan ruins and a railway." width="1600" height="1066" loading="lazy"></a>
+<figcaption>Indiana Jones Brick Adventures.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-12-cantigny/photos/castle_and_timbered_village_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/castle_and_timbered_village_2011.webp" alt="A white castle and timbered village occupy wooded rocky slopes within railway tracks." width="1600" height="1066" loading="lazy"></a>
 <figcaption>Castle landscape.</figcaption>
 </figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp" alt="A brown sailing ship has red emblem-bearing sails, projecting oars, rigging and deck figures." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Red-sailed ship.</figcaption>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2011-12-cantigny/photos/blue_electric_guitar_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/blue_electric_guitar_2011.webp" alt="A bright blue brick-built bass guitar with a white pickguard stands upright on a display table." width="1066" height="1600" loading="lazy"></a>
+<figcaption>Brick-built Rickenbacker bass.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-12-cantigny/photos/stone_viaduct_and_ravine_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/stone_viaduct_and_ravine_2011.webp" alt="A gray arched viaduct spans a rocky green ravine and waterway with two orange boats carrying toy figures." width="1600" height="1066" loading="lazy"></a>
@@ -111,6 +111,7 @@ The Daily Herald counted 18 club exhibitors.
 
 - [Watch on YouTube](https://www.youtube.com/watch?v=561rFrU10Fo)
 - [Daily Herald show coverage](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)
+- [Daily Herald's 2012 follow-up with the previous show's attendance](https://www.dailyherald.com/20121209/news/lego-fans-flock-to-cantigny-show/)
 - [Club president Jamie LeBlanc's interview on ABC 7 News](https://www.youtube.com/watch?v=ORXohdnQA_g)
 - [Cantigny](https://cantigny.org/plan-your-visit/location/)
 - [Show photo album on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126)

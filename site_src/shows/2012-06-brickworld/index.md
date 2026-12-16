@@ -95,11 +95,11 @@ Westin North Shore Hotel, Wheeling, IL
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/club_railway_and_brick_guitar_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/club_railway_and_brick_guitar_2012.webp" alt="A blue brick-built guitar rises over a panoramic display of trains, streets, and buildings." width="1600" height="380" loading="lazy"></a>
-<figcaption>The club’s railway layout with a brick-built guitar. Credit: NILTC website.</figcaption>
+<figcaption>The club&#x27;s railway layout with a brick-built guitar. Credit: NILTC website.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp" alt="A glowing green curved track curls around a round brick-built tower under blacklight." width="1600" height="1067" loading="lazy"></a>
-<figcaption>Roger Snow’s NeotroN Off World Mining Camp. Credit: Brickshelf (Kevin K.).</figcaption>
+<figcaption>Roger Snow&#x27;s NeotroN Off World Mining Camp. Credit: Brickshelf (Kevin K.).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2012-06-brickworld/photos/storefront_street_with_minifigures_2012.webp"><img src="../../assets/images/shows/2012-06-brickworld/photos/storefront_street_with_minifigures_2012.webp" alt="Minifigures on a street lined with brick-built storefronts." width="1600" height="1067" loading="lazy"></a>

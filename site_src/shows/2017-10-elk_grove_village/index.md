@@ -17,7 +17,7 @@ Elk Grove Village
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2017-10-elk_grove_village/photos/klx_towers_and_club_banner_2017.webp"><img src="../../assets/images/shows/2017-10-elk_grove_village/photos/klx_towers_and_club_banner_2017.webp" alt="Kevin Koehler’s green KLX Towers rise above the display in front of the club banner." width="1600" height="900" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2017-10-elk_grove_village/photos/klx_towers_and_club_banner_2017.webp"><img src="../../assets/images/shows/2017-10-elk_grove_village/photos/klx_towers_and_club_banner_2017.webp" alt="Kevin Koehler&#x27;s green KLX Towers rise above the display in front of the club banner." width="1600" height="900" fetchpriority="high"></a>
 <figcaption>Kevin Koehler&#x27;s KLX Towers at the club display.</figcaption>
 </figure>
 

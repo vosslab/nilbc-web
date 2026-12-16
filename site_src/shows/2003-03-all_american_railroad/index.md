@@ -90,7 +90,7 @@ La Grange, IL
 <div class="show-photo-grid">
 <figure class="show-photo show-photo--preserve-aspect">
 <a href="../../assets/images/shows/2003-03-all_american_railroad/photos/club_layout_visitors_2003.webp"><img src="../../assets/images/shows/2003-03-all_american_railroad/photos/club_layout_visitors_2003.webp" alt="Visitors look across the green tracks, raised railway, and buildings on the club display." width="150" height="113" loading="lazy"></a>
-<figcaption>Visitors beside the club’s railway. The club archive preserves this view as a thumbnail.</figcaption>
+<figcaption>Visitors beside the club&#x27;s railway. The club archive preserves this view as a thumbnail.</figcaption>
 </figure>
 </div>
 

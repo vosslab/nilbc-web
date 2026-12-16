@@ -28,7 +28,7 @@ Elgin
 
 ## Display
 
-The library’s annual report recorded about 180 feet of track and buildings by 13 exhibitors.
+The library's annual report recorded about 180 feet of track and buildings by 13 exhibitors.
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 

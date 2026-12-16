@@ -2,6 +2,34 @@
 
 ### Additions and New Features
 
+- Feature the club banner, a raised flight deck, and Matt De Lanoy's Echo Base hangar
+  in the 2008 Cantigny gallery.
+- Link to Matt De Lanoy's dated photograph of his 2014 Cantigny display.
+- Feature both Geneva Public Library buildings, Kane County's Third Street Courthouse, the
+  McCormick Museum, Shedd Aquarium, and the Sears Tower in Cities and skyscrapers.
+- Show club members measuring the display tables at Brickworld Holiday Joy in 2023 and adjusting
+  the raised road at High Wheeler in 2004 on Setting up a show and the two show galleries.
+- Feature the Christmas-tree plaza, Indiana Jones display, and brick-built Rickenbacker bass
+  in the 2011 Cantigny gallery, with details from the Daily Herald in the club history.
+- Feature the posed club portrait in the March 2026 Aurora show gallery and Group Photos.
+- Add Shmuel Erens's photograph of Jim Pirzyk's locomotive and its exhibit card to the June 2015
+  Brickworld gallery.
+- Link the Cantigny and Addison setup-photo credits to the original Brickshelf photographs.
+- Broaden the June 2025 Brickworld gallery with the club's snow palace, winter street,
+  Kevin Koehler's KLX Towers, and Matt De Lanoy's playable Sudoku board.
+- Credit the 2002 High Wheeler photo on About and source the 2011 Cantigny attendance
+  estimate to the following year's Daily Herald report.
+- Use the president's operating procedures to explain the usual path to membership and the
+  work members do to set up a show.
+- Expand the club history with sourced reporting on Brickworld, Building in Lawndale,
+  museum and library exhibits, Nebraska Brick Days, and the return to Cantigny.
+- Show the completed 2005 Cantigny layout in the setup photo sequence, link Eric
+  Wackerfuss's account of the club's early display tables, and pair a Joliet planning
+  photo with the display photographed in the same room.
+- Add Kevin K.'s posed April 2009 Geneva History Center portrait to Group photos
+  and the Geneva show gallery.
+- Open gallery and editorial photos in the fullscreen viewer. Link to related shows from captions.
+- Show how members unpack small models and track sections at Nicholas Conservatory.
 - Give posed club portraits and candid show setup their own pages, and refocus About on
   documented club history. Keep exact dates compact and use month and year for general dates.
 - Add the first Villa Park April 2025 gallery photo from Friday setup and share it on Setting
@@ -17,9 +45,8 @@
   Identify the cliffs and forest in the later Downers Grove exhibit photo.
 - Feature the Fabyan Windmill and the August Wilson House in the 2009 Geneva History Center
   gallery. Share the house photo with Cities.
-- Identify the club’s railway in the 2019 Brickworld gallery using the companion photograph
+- Identify the club's railway in the 2019 Brickworld gallery using the companion photograph
   of the trackside club sign.
-- Add a candid photo of work on the club layout at Brickworld 2014 to the show gallery and About.
 
 - Link credited show photos from Cantigny in 2013 and 2015, Oak Lawn in 2014, Arlington
   Heights in 2020, and the club's mosaics at Brickworld 2013.
@@ -37,51 +64,51 @@
 - Add Lights and glow to What We Build with 36 photos, including eight newly selected archive
   images of model lighting and light effects. Share the 2007 Geneva stage and the 2011 Cantigny
   underground village with their show galleries.
-- Feature a verified 2014 photo of Kevin Koehler’s Prairie-style houses in Cities and on his
+- Feature a verified 2014 photo of Kevin Koehler's Prairie-style houses in Cities and on his
   builder profile.
-- Add Matt De Lanoy’s 2014 DuPage County Historical Museum model to Cities.
-- Recover Chris Rozek’s Battle of Heartlake panorama and the club’s Metra locomotive for
+- Add Matt De Lanoy's 2014 DuPage County Historical Museum model to Cities.
+- Recover Chris Rozek's Battle of Heartlake panorama and the club's Metra locomotive for
   the 2016 Brickworld show gallery.
-- Feature Matt De Lanoy’s Springfield panorama in the 2014 Brickworld show gallery.
+- Feature Matt De Lanoy's Springfield panorama in the 2014 Brickworld show gallery.
 - Feature a dated 2012 panorama of the club railway and brick-built guitar at Brickworld.
 - Identify the 2026 Nebraska Brick Days group portrait and share one dated photo across the
   show gallery and About.
 - Keep the Ferris wheel photo with its January 2024 Nicholas Conservatory show and file
-  the February reposts as copies of that original. Add the Morton Arboretum exhibit’s
+  the February reposts as copies of that original. Add the Morton Arboretum exhibit's
   photographed capacity sign to the February show.
 - Share a 2005 Cantigny setup photograph across the show gallery and About.
 - Share a 2011 Cantigny photo of two members beside a sailing ship across the show gallery and
   About.
-- Identify Brian Williams’s illuminated Hogan’s Heroes diorama in the 2014 Brickworld archive.
-- Credit Roger Snow’s blacklight railway at Brick Days Omaha 2026 and add a second builder’s
+- Identify Brian Williams's illuminated Hogan's Heroes diorama in the 2014 Brickworld archive.
+- Credit Roger Snow's blacklight railway at Brick Days Omaha 2026 and add a second builder's
   illuminated townhouse to the show gallery. Feature a Cantigny Snoopy photo in Holiday.
-- Feature the club’s bat-themed sleigh and snowy railway in the 2023 and 2024 Holiday Joy
+- Feature the club's bat-themed sleigh and snowy railway in the 2023 and 2024 Holiday Joy
   galleries.
-- Link to the builder’s photos of Union Pacific Big Boy 4017 at the March 2017 Geneva show.
+- Link to the builder's photos of Union Pacific Big Boy 4017 at the March 2017 Geneva show.
 - Add Stations and rail yards to What We Build with 36 photos of passenger facilities,
   freight yards, and railway equipment.
 - Add a setup photo of a New Haven caboose to the 2016 Cantigny show gallery.
 - Complete the September 2024 Geneva show gallery with two dated club Discord photos.
 - Recover the first hosted photo of the club display at Crystal Lake Public Library in September
   2013 and file the original under the correct show.
-- Add Kevin K.’s photo of club members assembling a skyscraper at Addison in 2009 to the show
+- Add Kevin K.'s photo of club members assembling a skyscraper at Addison in 2009 to the show
   gallery and About.
-- Add a photo from the club’s 2019 picnic to About and file the eight original photos together
+- Add a photo from the club's 2019 picnic to About and file the eight original photos together
   in the Facebook archive.
 - Correct the description of the club photo featuring three brick-built guitars.
-- Date the club’s guitar portrait to September 2019 at Schaumburg and share the verified
-  photograph across the show gallery, About, and Chris Rozek’s builder profile.
+- Date the club's guitar portrait to September 2019 at Schaumburg and share the verified
+  photograph across the show gallery, About, and Chris Rozek's builder profile.
 - Remove the unused Disney Family Christmas export from the public assets and retain the source
   photograph in the local archive.
-- Document how to verify that convention photos depict the club’s work and name public WebPs
+- Document how to verify that convention photos depict the club's work and name public WebPs
   using the subject and verified capture year.
 - Register the 48 December 2026 Glendale Heights Discord originals in the local photo manifest
   and verify both captions for each file.
-- Reconnect Kenn’s overhead city photo from the 2003 What Will You Make? event to its verified
+- Reconnect Kenn's overhead city photo from the 2003 What Will You Make? event to its verified
   Brickshelf original.
-- Feature Kenn’s photo of Union Pacific 4373 on the trestle in the 2005 National Train Show and
+- Feature Kenn's photo of Union Pacific 4373 on the trestle in the 2005 National Train Show and
   Trains galleries.
-- Share Kenn’s 2006 Cantigny photo of club members at work on the show page and About.
+- Share Kenn's 2006 Cantigny photo of club members at work on the show page and About.
 - Link the 2013 DuPage show photos, the 2014 DuPage flyer, and Adam Stasiek's 2018 Brick Days
   convention photo collection. Identify the Brick Days collection as covering multiple exhibitors.
 - Link the Elk Grove Village library's 2017 show announcement and Terry Erickson's photo of
@@ -93,61 +120,61 @@
 - Bring Chicago LEGO KidsFest 2010 to twelve photographs of the club exhibit.
 - Link to Matt De Lanoy's original photographs for St. Charles Scarecrow Fest 2010, Cary and
   Cantigny 2012, Brickworld, Crystal Lake, and Wizard World 2013, and Oak Lawn 2014.
-- Link to Matt De Lanoy’s photo of his Andy’s Room display at Glen Ellyn Public Library in 2011.
+- Link to Matt De Lanoy's photo of his Andy's Room display at Glen Ellyn Public Library in 2011.
 - Recover a photo of the illuminated city towers at Cantigny in December 2016.
 - Add a club portrait from Brickworld 2024 to the show gallery and About.
 - Complete the Brickworld 2024 gallery with a club photo of the track modules and city towers
   on the exhibit worktables.
 - Add Shmuel Erens's photo of Jim Pirzyk's City of New Orleans locomotive to Brickworld 2015
   and What We Build, and link to Pirzyk's build notes.
-- Add three of Shmuel Erens’s photos of the club’s railway at Brickworld 2015, including the
+- Add three of Shmuel Erens's photos of the club's railway at Brickworld 2015, including the
   City of New Orleans observation car and the Railway Express Agency loading scene.
 - Add a photo of club members at their display table at the 2017 Warrenville Christmas Show
   to About.
 - Add a dated detail of three club-built skyscrapers to the March 2024 Mount Prospect gallery.
-- Add Roger Snow’s Conjunction Junction depot, the neighboring campsite, and a lighted
+- Add Roger Snow's Conjunction Junction depot, the neighboring campsite, and a lighted
   cutaway building to the May 2024 Palatine show gallery.
-- Link to Adam Stasiek’s photo of the club’s Union Pacific SD70 at Brick Days Omaha 2018.
+- Link to Adam Stasiek's photo of the club's Union Pacific SD70 at Brick Days Omaha 2018.
 - Record the February 2026 Schaumburg social reposts as crops of the original club photo.
-- Match a 2015 Facebook crop to Matt De Lanoy’s original 2013 Brickworld layout photograph.
+- Match a 2015 Facebook crop to Matt De Lanoy's original 2013 Brickworld layout photograph.
 - Add the 2024 Mount Prospect skyscraper detail to Cities in place of a second view of the
   same waterfront modules.
-- Link directly to Cale Leiphart’s photograph of the club’s rail yard at Brickworld 2017.
-- Add Kenn’s photo of club members setting up the first Midwest LEGO Train Show in 2003
+- Link directly to Cale Leiphart's photograph of the club's rail yard at Brickworld 2017.
+- Add Kenn's photo of club members setting up the first Midwest LEGO Train Show in 2003
   to the show gallery and About.
-- Show a builder adjusting the club’s purple-domed tower at Brickworld 2024 alongside a
+- Show a builder adjusting the club's purple-domed tower at Brickworld 2024 alongside a
   night view of the completed model.
 - Show the club setting up its beachfront at Brickworld Holiday Joy 2023, and add the setup
   and January 2023 set-draft photos to About.
-- Link to Rob Klingberg’s photos of Jim Pirzyk’s Eiffel Tower at Brickworld 2016.
-- Add the club’s sandcastle photo to the November 2025 Tinley Park gallery after matching it
+- Link to Rob Klingberg's photos of Jim Pirzyk's Eiffel Tower at Brickworld 2016.
+- Add the club's sandcastle photo to the November 2025 Tinley Park gallery after matching it
   to the beachfront display in a dated show photograph.
-- Add Shmuel Erens’s photo of Illinois Central baggage car 1831 and its platform guitarist
+- Add Shmuel Erens's photo of Illinois Central baggage car 1831 and its platform guitarist
   to the Brickworld 2015 and Minifigure Stories galleries.
 - Add a May 2024 Palatine club portrait to About.
-- Add a close-up of the club’s domed tower to the May 2024 Palatine gallery and link the
-  Daily Herald’s coverage of the library show.
+- Add a close-up of the club's domed tower to the May 2024 Palatine gallery and link the
+  Daily Herald's coverage of the library show.
 - Share the About portraits with the Palatine 2024 and Brick Days Omaha 2018 and 2025 show
   galleries using their existing photo files.
 - Recover a detail of the brick-built rooftop creatures at the Geneva History Center show in
   March 2016.
 - Add a March 2024 Nebraska Brick Days group portrait to the show gallery and About.
 - Share the 2007 Brickworld group portrait with the first Brickworld show gallery.
-- Recover a view of the club’s Metra cars and moving freight at Nebraska Brick Days 2018.
-- Feature Matt DeLanoy’s model of Geneva’s Fabyan Windmill in the Cities build gallery.
+- Recover a view of the club's Metra cars and moving freight at Nebraska Brick Days 2018.
+- Feature Matt DeLanoy's model of Geneva's Fabyan Windmill in the Cities build gallery.
 - Add a canal ship, White Castle, and Art Deco tower to the September 2010 Arlington Heights gallery.
 - Verify the club displays in selected Brickworld and Nebraska Brick Days build photos and record the supporting sources.
-- Add the club’s Flor Hotel pool scene to the 2024 Nebraska Brick Days and Cities galleries.
+- Add the club's Flor Hotel pool scene to the 2024 Nebraska Brick Days and Cities galleries.
 - Reconnect 23 published show photos to the verified originals in the local archive.
-- Share Kenn’s 2003 Day Out with Thomas photo of club members at the railway on the show page and
+- Share Kenn's 2003 Day Out with Thomas photo of club members at the railway on the show page and
   About. Recover a second view of the club layout at the 2003 All American Railroad Show.
-- Add the city setup photo to the 2003 What Will You Make? event page. Feature the club’s
+- Add the city setup photo to the 2003 What Will You Make? event page. Feature the club's
   Barrington passenger plane and Glenside rooftop spider in What We Build.
 - Identify the winged motorhome in the 2010 Oak Lawn gallery and name its photo accordingly.
-- Credit Jim Pirzyk for the club’s cornfield at Nebraska Brick Days 2019 and link to the
+- Credit Jim Pirzyk for the club's cornfield at Nebraska Brick Days 2019 and link to the
   award report.
 - Credit Sarah Kesteloot for the dragons at Nebraska Brick Days 2019 and verify the waterfront
-  skyline against the club’s display photos.
+  skyline against the club's display photos.
 - Recover a rail yard photo from Palatine and two city scenes from Streamwood from dated
   club Discord originals.
 - Link to Brickworld's photos of Roger Snow's and Chris Rozek's 2023 nominees. Add the
@@ -156,6 +183,13 @@
 
 ### Fixes and Maintenance
 
+- Link the glossary's yard definition to the Barrington freight yard photo.
+- Remove a different club's 2014 Brickworld setup photo and feature Brian Williams's
+  verified barracks diorama in the show gallery.
+- Restore the original name tags in posed group portraits, brighten the March 2026 Aurora
+  portrait, and link Brickshelf credits to their original photographs.
+- Confirm Grace Lutheran School gymnasium as the venue for the May 2016 fundraiser
+  and link the organizer's archived flyer.
 - Recover the 2019 Mount Prospect gallery and add source-verified photos to other individual
   show pages. Choose varied views of the displays and keep the public gallery to twelve photos
   where the archive supports that many. Display the 2017 Lake Zurich table plan as a show layout.
@@ -165,31 +199,31 @@
   Check public WebP filenames during content generation.
 - Add verified capture years to show and venue photograph filenames and dated show video stills.
 - Record the December 15 show and What We Build gallery coverage in the photo catalog guide.
-- Correct the 2019 Brickworld archive notes to credit the GayFOLs display and Ben Pitchford’s
+- Correct the 2019 Brickworld archive notes to credit the GayFOLs display and Ben Pitchford's
   Teenage Mutant Ninja Turtles model.
 - Replace two unattributed National Train Show build photos with R2-D2 and a rooftop helicopter
-  from the club’s Geneva displays. Add the helicopter to the 2007 Geneva History Center gallery.
+  from the club's Geneva displays. Add the helicopter to the 2007 Geneva History Center gallery.
 - Recover a photo of brick-built city facades from the first Cantigny show in 2002.
 - Display the surviving 2002 Cantigny and 2003 High Wheeler thumbnails at their original
   proportions.
 - Recover the first photo for the 2003 All American Railroad Show from the original club website.
-- Recover three photos for Brickworld 2015, including Chris Rozek’s Hatsune Miku mosaic and the
+- Recover three photos for Brickworld 2015, including Chris Rozek's Hatsune Miku mosaic and the
   brick-built Brick Booty coin pusher.
 - Keep the Gungan display photo from Brick Days Omaha 2026 in the private archive. The source
   does not identify its builder.
 - Date the Nebraska Brick Days award portrait on About with a verified 2019 club photo.
 - Add spacecraft photos from the 2003 Day Out with Thomas and 2009 Southland Model Train Show to Space.
-- Add Roger Snow’s NeotroN Off World Mining Camp to Brickworld 2012 and Space, retaining the
+- Add Roger Snow's NeotroN Off World Mining Camp to Brickworld 2012 and Space, retaining the
   replaced Brickworld layout view in the show archive.
 - Add Matt DeLanoy's Planet Express headquarters to Space and five of his builds to Star Wars.
   Feature Falcon Escape on the Brickworld 2007 show page and Planet Express and the Jawa
   Sandcrawler on the Cantigny 2008 show page.
 - Recover the first gallery photo for the October 2014 Crystal Lake Public Library show.
-- Add Kenn’s Hundred Acre Express to Disney and Pixar, and bring Star Wars to 36 photos with
+- Add Kenn's Hundred Acre Express to Disney and Pixar, and bring Star Wars to 36 photos with
   a Tatooine street scene and a close view of the Rebel crew. Show the desk and bedside details of
-  Matt DeLanoy’s Toy Story bedroom in Disney and Pixar. Add a Metroid display and Kevin K.’s
+  Matt DeLanoy's Toy Story bedroom in Disney and Pixar. Add a Metroid display and Kevin K.'s
   futuristic cargo train to Space.
-- Complete Disney and Pixar’s 36-photo gallery with a club-posted Tinker Bell engine and two
+- Complete Disney and Pixar's 36-photo gallery with a club-posted Tinker Bell engine and two
   distinct Hundred Acre Express cars, keeping all three as standalone builds without unsupported
   show assignments.
 - Add model photos to the Mount Prospect 2024, Tinley Park 2025, and Morton Arboretum 2026 galleries.
@@ -199,9 +233,9 @@
 - Bring Space to 36 photos with Brian Williams's moon landing film set, library-show spacecraft,
   and models from science fiction. Add the moon landing set and spacecraft to their show galleries.
 - Verify club-display and builder attribution for convention photos used in What We Build.
-  Center individual convention galleries on the club's exhibits. Credit Jim Pirzyk’s illuminated
+  Center individual convention galleries on the club's exhibits. Credit Jim Pirzyk's illuminated
   Eiffel Tower at Brickworld 2016. Remove guest models, including the Brickworld WALL-E exhibits
-  and Qantas Airbus, from the club’s build galleries.
+  and Qantas Airbus, from the club's build galleries.
 - Credit Derek Rhodes's Hyperion Starfuel Tanker at Brick Days 2026 and feature Anna Nothnagel's
   haunted mansion at Brickworld 2026. Feature the club's Modulex castle at Brickworld 2011.
   Record the club-display evidence for retained convention photos.

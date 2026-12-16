@@ -13,9 +13,9 @@ See the [show schedule](shows/index.md) for the next place to see a display, or 
 
 ## How do I join?
 
-Builders age 18 and older can [start a membership inquiry](join/inquiry.md) about what they like to build. The bylaws
-require an application process and Board approval. See [Join the club](join/index.md) for
-membership details. Families and young builders are welcome at public shows.
+Builders 18 and older can [start a membership inquiry](join/inquiry.md). New members usually
+start by meeting the club and taking part in shows. See [Join the club](join/index.md) for the
+steps. Families and young builders are welcome at public shows.
 
 ## Is everything made from LEGO?
 
@@ -37,9 +37,16 @@ The displays include original models, often called [MOCs](glossary/index.md#moc)
 LEGO sets. Explore [what members build](builds/index.md).
 Try arranging a small idea yourself at the [2&times;4 brick table](builds/brick-table.md).
 
+<figure class="editorial-figure" markdown="1">
+
 [![A red brick-built Canadian Pacific locomotive numbered 7309 on display track.](assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp)
+
+<figcaption markdown="1">
 *[Canadian Pacific 7309 at Ela Area Public Library, September 2026](shows/2026-09-lake_zurich/index.md).
 Photo: NILTC archive.*
+</figcaption>
+
+</figure>
 
 ## How are the trains powered?
 

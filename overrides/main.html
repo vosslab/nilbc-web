@@ -2,6 +2,8 @@
 
 {% set has_show_photos = page and '<div class="show-record">' in page.content
   and '<figure class="show-photo' in page.content %}
+{% set has_photo_viewer = page and (has_show_photos or 'build-photo-gallery' in page.content
+  or 'show-photo-gallery' in page.content or 'editorial-photo' in page.content) %}
 
 {% block extrahead %}
   {{ super() }}
@@ -98,7 +100,7 @@
   {% if page and page.meta.show_sequence %}
     {{ show_sequence(page.meta.show_sequence, "bottom") }}
   {% endif %}
-  {% if has_show_photos %}
+  {% if has_photo_viewer %}
     {% include "partials/show_photo_viewer.html" %}
   {% endif %}
 {% endblock %}
@@ -123,7 +125,7 @@
   {% if page and "show-video" in page.content %}
     <script src="{{ 'assets/show_video.js' | url }}" defer></script>
   {% endif %}
-  {% if has_show_photos %}
+  {% if has_photo_viewer %}
     <script src="{{ 'assets/show_photos.js' | url }}" defer></script>
   {% endif %}
 {% endblock %}

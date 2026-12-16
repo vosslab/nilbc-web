@@ -75,20 +75,21 @@ def gallery_markdown(gallery: list[dict], shows_by_id: dict) -> str:
 		if show_title is None:
 			show_title = show.name
 		title = f"{show_title}, {show.start.strftime('%B %Y')}"
+		caption_parts = [f"From [{escape(title)}]({show_path})."]
 		caption = image.get("caption", "")
+		if caption:
+			caption_parts.append(escape(caption))
 		credit = image.get("credit")
 		if credit:
-			caption = f"{caption} Credit: {credit}.".strip()
+			caption_parts.append(f"Credit: {escape(credit)}.")
 		attributes = f'width="{image["width"]}" height="{image["height"]}"'
 		if index:
 			attributes += ' loading="lazy"'
 		figure = (
-			'<section markdown="1">\n\n'
-			f"## [{escape(title)}]({show_path})\n\n"
 			"<figure markdown=\"1\">\n\n"
-			f"[![{escape(image['alt'])}](../{escape(image['path'])}){{ {attributes} }}]({show_path})\n\n"
-			f"<figcaption><em>{escape(caption)}</em></figcaption>\n\n"
-			"</figure>\n\n</section>"
+			f"[![{escape(image['alt'])}](../{escape(image['path'])}){{ {attributes} }}](../{escape(image['path'])})\n\n"
+			f"<figcaption markdown=\"1\"><em>{' '.join(caption_parts)}</em></figcaption>\n\n"
+			"</figure>"
 		)
 		figures.append(figure)
 	return '<div class="show-gallery build-photo-gallery" markdown="1">\n\n' + "\n\n".join(figures) + "\n\n</div>\n"
@@ -101,8 +102,8 @@ def _club_figure(image: dict, index: int) -> str:
 		attributes += ' loading="lazy"'
 	caption = f"{image['caption']} Credit: {image['credit']}."
 	return (
-		'<section markdown="1">\n\n<figure markdown="1">\n\n'
+		'<figure markdown="1">\n\n'
 		f"[![{escape(image['alt'])}](../{escape(image['path'])}){{ {attributes} }}](../{escape(image['path'])})\n\n"
-		f"<figcaption><em>{escape(caption)}</em></figcaption>\n\n"
-		"</figure>\n\n</section>"
+		f"<figcaption markdown=\"1\"><em>{escape(caption)}</em></figcaption>\n\n"
+		"</figure>"
 	)

@@ -18,7 +18,7 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp"><img src="../../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp" alt="Rows of glowing windows show through the green brick-built skyscraper frames against the dark convention hall." width="672" height="841" fetchpriority="high"></a>
-<figcaption>Kevin Koehler’s KLX Towers after dark. Credit: NILTC Instagram post.</figcaption>
+<figcaption>Kevin Koehler&#x27;s KLX Towers after dark. Credit: NILTC Instagram post.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->

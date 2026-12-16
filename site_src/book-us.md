@@ -10,9 +10,16 @@ museums, conventions, and community events.
 
 [Ask about booking an exhibit](mailto:niltc.contact@gmail.com?subject=Exhibit%20invitation){ .md-button .md-button--primary }
 
+<figure class="editorial-figure" markdown="1">
+
 [![A busy brick-built harbor at the September 2025 Barrington Area Library show.](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp){ .editorial-photo width="1600" height="1200" }](assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp)
+
+<figcaption markdown="1">
 *[Whales in the harbor at Barrington Area Library, September 2025](shows/2025-09-barrington/index.md).
 Photo: NILTC archive.*
+</figcaption>
+
+</figure>
 
 ## Room and loading requirements
 

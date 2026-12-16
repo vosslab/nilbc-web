@@ -90,7 +90,7 @@ La Grange, IL
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp" alt="A tall black model of the Sears Tower in the exhibit hall." width="600" height="800" loading="lazy"></a>
-<figcaption>Credit: Brickshelf (Kenn).</figcaption>
+<figcaption>Chicago&#x27;s Sears Tower. Credit: Brickshelf (Kenn).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/spiderman_on_skyscraper_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/spiderman_on_skyscraper_2007.webp" alt="A Spider-Man figure on the side of a tan skyscraper." width="600" height="800" loading="lazy"></a>
@@ -102,7 +102,7 @@ La Grange, IL
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/tatooine_street_scene_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/tatooine_street_scene_2007.webp" alt="Small vehicles and minifigures gather among tan domed buildings in a LEGO Tatooine display." width="720" height="540" loading="lazy"></a>
-<figcaption>A close view of Tatooine’s domed buildings. Credit: Brickshelf (Matt DeLanoy).</figcaption>
+<figcaption>A close view of Tatooine&#x27;s domed buildings. Credit: Brickshelf (Matt DeLanoy).</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp"><img src="../../assets/images/shows/2007-03-all_american_railroad/photos/red_white_starfighter_2007.webp" alt="A red and white starfighter on display above the layout." width="720" height="540" loading="lazy"></a>

@@ -70,10 +70,10 @@ images embedded in documents are outside the scan.
 
 ## Select photos for the website
 
-Confirm the photo’s event, its photographer or source, and the basis for website reuse.
+Confirm the photo's event, its photographer or source, and the basis for website reuse.
 For Brickworld, Brick Days, and other shared exhibitions, verify the featured model or
-display against a builder’s own description, an identifiable club exhibit, or another dated
-source that identifies the club’s work. Record that evidence in the private
+display against a builder's own description, an identifiable club exhibit, or another dated
+source that identifies the club's work. Record that evidence in the private
 `photo_publication_decisions.jsonl`. Use a descriptive WebP filename and include the year
 when the capture date or exact event is known, as in `green_steam_locomotive_2024.webp`.
 Reuse the published file wherever the original appears on more than one page.

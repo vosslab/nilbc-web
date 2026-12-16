@@ -102,15 +102,15 @@ Derek, DT, Kerry, Roger, Scott H., Stash, Steve, Susan.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp" alt="A gray LEGO industrial cutaway with a glowing green column, yellow-railed platforms, pipes, minifigures, and a raised grated walkway." width="1600" height="887" loading="lazy"></a>
-<figcaption>The club’s illuminated industrial cutaway. Credit: NILTC archive.</figcaption>
+<figcaption>The club&#x27;s illuminated industrial cutaway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp" alt="A long gray LEGO spacecraft with four rounded tanks, a yellow truss frame, dense pipework, and smaller models displayed behind it." width="1600" height="897" loading="lazy"></a>
-<figcaption>Derek Rhodes’s Hyperion Starfuel Tanker. Credit: NILTC archive.</figcaption>
+<figcaption>Derek Rhodes&#x27;s Hyperion Starfuel Tanker. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp" alt="Spacecraft models on raised stands beside curving model railway track and ribbed hoops, illuminated in blue-violet light with bright green and orange details." width="1251" height="1600" loading="lazy"></a>
-<figcaption>Roger Snow’s space railway under blacklight. Credit: NILTC archive.</figcaption>
+<figcaption>Roger Snow&#x27;s space railway under blacklight. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-04-brick_days/photos/rear_window_diorama_2026.webp"><img src="../../assets/images/shows/2026-04-brick_days/photos/rear_window_diorama_2026.webp" alt="An open-backed LEGO apartment with a checkerboard floor faces a tan building in a Rear Window diorama." width="1198" height="1320" loading="lazy"></a>

@@ -28,6 +28,8 @@ original-resolution collection; visitors who want the fine details can come to t
   of the same photograph. Different display sizes or a `srcset` do not justify extra files.
 - Direct-image viewing opens the same bounded WebP. Store source originals in the local archive.
   Fit the existing page design with CSS display sizing rather than additional encoded renditions.
+- Link a gallery or editorial photograph to its own image. Use its caption for show and source
+  links. The fullscreen viewer enhances the image link when JavaScript is available.
 - Use one ordinary canonical filename, such as `station_scene.webp`, without display-role or
   known resolution-rendition suffixes such as `_thumb`, `_grid`, `_lead`, or `_full`. A lone
   `_grid` file is not exempt. Grid is a display layout, not an asset type.
@@ -81,9 +83,10 @@ This hypothetical record describes one canonical image exported from a larger so
   use a compact date such as `Dec 15, 2023`.
 - On [Group photos](../site_src/about/group-photos.md), present dated, posed photographs in
   chronological order. Select frames with at least six recognizable faces and documented
-  club membership. File candid photographs of on-site setup under
-  [Setting up a show](../site_src/about/show-setup.md).
+  club membership. Keep members' name tags visible in these posed photos. File candid
+  photographs of on-site setup under [Setting up a show](../site_src/about/show-setup.md).
 - Use short, accurate public source credits such as "NILTC Facebook post" or "NILTC archive."
+  Link Brickshelf and Flickr credits for group portraits to the original photo when available.
   Preserve required photographer and license credits. Record archive uploaders in the photo
   catalog's source comments. Keep original post links and private identifiers in local media records.
 - Keep the existing once-on-page-load photo-variety preference, not timed autoplay. This policy
@@ -113,6 +116,9 @@ existing generated photo regions.
   the local archive.
 - At conventions with multiple exhibitors, center show galleries on the club's display. Label
   wide photos of the convention floor as event context when they help document the club's visit.
+- Verify the club's connection to each convention photo, including photos from members'
+  albums. Use a club marker in the frame, a source that credits the specific display, or
+  a distinctive model or layout section matched to a documented club photo.
 - Use convention photos in What We Build when a member identifies the model as their work, the
   model is part of a documented club display, or an exhibit record credits the club or a member.
   Record that evidence alongside the original. A club photographer or club social post establishes

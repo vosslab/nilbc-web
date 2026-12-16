@@ -19,14 +19,14 @@ to browse them by theme.
 
 <figure class="builder-profile__photo">
 <img src="../../assets/images/builders/matt-delanoy.jpg" width="1024" height="662" alt="A gray LEGO castle with blue roofs and orange trees beside a moat." fetchpriority="high">
-<figcaption>Château Guillard - South side <span class="builder-profile__credit">Photo credit &middot; <a href="https://www.flickr.com/photos/pepa_quin/51699768576/">Matt De Lanoy</a> &middot; <a href="https://creativecommons.org/licenses/by-nd/2.0/">CC BY-ND 2.0</a></span></figcaption>
+<figcaption>Chateau Guillard - South side <span class="builder-profile__credit">Photo credit &middot; <a href="https://www.flickr.com/photos/pepa_quin/51699768576/">Matt De Lanoy</a> &middot; <a href="https://creativecommons.org/licenses/by-nd/2.0/">CC BY-ND 2.0</a></span></figcaption>
 </figure>
 
 ## Matt DeLanoy { #matt-delanoy }
 
 <time datetime="2022-01-10">January 10, 2022</time>
 
-Matt's interview discusses Château Guillard, its trees, and a future forest scene.
+Matt's interview discusses Chateau Guillard, its trees, and a future forest scene.
 
 <a href="https://www.facebook.com/NILTC/posts/pfbid0tyCoMmxZ2T5fZg57673kCPRRLVbgFuLWqe3t2sFsa8DrQzNEAmoqVyDqTqrL2QAtl">Read the original Facebook post</a>
 
@@ -70,7 +70,7 @@ JIM's interview discusses LEGO versions of the Eiffel Tower, Chicago's Prudentia
 
 <figure class="builder-profile__photo">
 <img src="../../assets/images/club/prairie_style_houses_2014.webp" width="900" height="600" alt="Two tan brick-built houses have broad, low roofs and front gardens. One has a stairway to its porch." loading="lazy">
-<figcaption>Kevin Koehler’s Prairie-style houses, photographed in 2014. <span class="builder-profile__credit">Photo credit &middot; NILTC website</span></figcaption>
+<figcaption>Kevin Koehler&#x27;s Prairie-style houses, photographed in 2014. <span class="builder-profile__credit">Photo credit &middot; NILTC website</span></figcaption>
 </figure>
 
 ## Kevin Koehler { #kevin-koehler }

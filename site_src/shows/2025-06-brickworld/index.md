@@ -71,6 +71,22 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 
 <div class="show-photo-grid">
 <figure class="show-photo">
+<a href="../../assets/images/shows/2025-06-brickworld/photos/snow_palace_with_lit_courtyard_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/snow_palace_with_lit_courtyard_2025.webp" alt="Turquoise light shines through a white model palace with domed towers and snowy walls." width="1600" height="1000" loading="lazy"></a>
+<figcaption>Snow palace with a lit courtyard. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-06-brickworld/photos/brick_built_sudoku_board_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/brick_built_sudoku_board_2025.webp" alt="A large brick-built Sudoku board stands beside numbered pieces and a sign explaining the rules." width="1600" height="840" loading="lazy"></a>
+<figcaption>Matt De Lanoy&#x27;s playable Sudoku board. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2025-06-brickworld/photos/red_convertible_on_the_winter_main_street_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/red_convertible_on_the_winter_main_street_2025.webp" alt="A red convertible passes blue storefronts and snow-covered evergreen trees beneath the club banner." width="921" height="1600" loading="lazy"></a>
+<figcaption>A red convertible on the winter display&#x27;s main street. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2025-06-brickworld/photos/green_towers_with_skybridges_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/green_towers_with_skybridges_2025.webp" alt="Two tall brick-built towers with green frames and gold spires are joined by enclosed walkways." width="1132" height="1600" loading="lazy"></a>
+<figcaption>Kevin Koehler&#x27;s KLX Towers. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/multicolored_animal_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/multicolored_animal_2025.webp" alt="A large multicolored brick-built animal stands among rows of smaller figures beside curved railway tracks." width="1440" height="813" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
@@ -79,23 +95,11 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp" alt="A close-up of a medieval LEGO cottage with a reddish-brown tiled roof, timber framing, and gray stonework." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
-</figure>
-<figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/village_market_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/village_market_2025.webp" alt="Striped market stalls and minifigure shoppers fill a wooded LEGO village square." width="1440" height="1089" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/livestock_pen_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/livestock_pen_2025.webp" alt="LEGO cattle and a pink pig stand in a fenced pen beneath a yellow tree beside a blue-roofed building." width="1440" height="1089" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
-</figure>
-<figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/two_masted_ship_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/two_masted_ship_2025.webp" alt="A brown two-masted LEGO ship sits in blue water beside a wooded bank." width="1440" height="1085" loading="lazy"></a>
-<figcaption>Credit: NILTC Facebook post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp" alt="Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village." width="1440" height="1089" loading="lazy"></a>
 <figcaption>Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
@@ -109,10 +113,6 @@ Adam, Anna, Celeste, Derek, DT, Kerry, Kevin K., Leslie, Lisa, Mark, Matt, Micha
 <figure class="show-photo">
 <a href="../../assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp" alt="A green-faced minifigure with a sword rides a large black spider in a brick-built forest." width="1440" height="1089" loading="lazy"></a>
 <figcaption>Spider-riding swordsman. Credit: NILTC Facebook post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/fish_at_the_market_stall_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/fish_at_the_market_stall_2025.webp" alt="A large gray model fish sits on a counter beside a minifigure under a red tiled roof." width="1440" height="1085" loading="lazy"></a>
-<figcaption>Fish at a market stall. Credit: NILTC Facebook post.</figcaption>
 </figure>
 </div>
 

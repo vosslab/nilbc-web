@@ -123,11 +123,11 @@ Council Bluffs, IA
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/white_dragon_runner_up_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/white_dragon_runner_up_2019.webp" alt="A white brick-built dragon stands among red flowers beside its Nebraska Brick Days 2019 runner-up award." width="1600" height="846" loading="lazy"></a>
-<figcaption>Sarah Kesteloot’s dragons earned a runner-up award.</figcaption>
+<figcaption>Sarah Kesteloot&#x27;s dragons earned a runner-up award.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp" alt="Railway tracks curve past a dense yellow brick-built cornfield, farm buildings, and a Best Landscaping award." width="1600" height="779" loading="lazy"></a>
-<figcaption>Jim Pirzyk’s cornfield, which won Brick Model Railroader’s Best Landscaping award.</figcaption>
+<figcaption>Jim Pirzyk&#x27;s cornfield, which won Brick Model Railroader&#x27;s Best Landscaping award.</figcaption>
 </figure>
 </div>
 
@@ -137,7 +137,7 @@ Council Bluffs, IA
 
 - [Brick Days event listing](https://www.lolugclub.org/events/list/?tribe-bar-date=2018-08-01)
 - [Archived photo album on Pirzyk.org](https://web.archive.org/web/20231204204224/https://www.pirzyk.org/zenphoto/index.php?album=lego/nebraska-brick-days-2019)
-- [Brick Model Railroader’s event report and awards](https://brickmodelrailroader.com/index.php/2019/04/30/nebraska-brick-days-2019-event-report/)
+- [Brick Model Railroader's event report and awards](https://brickmodelrailroader.com/index.php/2019/04/30/nebraska-brick-days-2019-event-report/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

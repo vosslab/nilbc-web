@@ -116,7 +116,7 @@ Mount Prospect
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2019-04-mount_prospect/photos/church_and_county_courthouse_2019.webp"><img src="../../assets/images/shows/2019-04-mount_prospect/photos/church_and_county_courthouse_2019.webp" alt="A white church and the brick-built Kane County Courthouse stand beside a street with model vehicles." width="1600" height="1363" loading="lazy"></a>
-<figcaption>Church and county courthouse.</figcaption>
+<figcaption>Kane County&#x27;s Third Street Courthouse in Geneva.</figcaption>
 </figure>
 </div>
 

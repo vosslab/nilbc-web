@@ -78,7 +78,7 @@ Anna, Celeste, Derek, Jason, Jim, Kerry, Leslie, Matt, Neil, Stash, Steve, Susan
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-06-brickworld/photos/purple_haunted_mansion_2026.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/purple_haunted_mansion_2026.webp" alt="Skeletons and figures fill the windows and rounded purple towers of a brick-built mansion." width="1080" height="1440" loading="lazy"></a>
-<figcaption>Anna Nothnagel’s haunted mansion.</figcaption>
+<figcaption>Anna Nothnagel&#x27;s haunted mansion.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-06-brickworld/photos/blossoms_beside_the_house_2026.webp"><img src="../../assets/images/shows/2026-06-brickworld/photos/blossoms_beside_the_house_2026.webp" alt="A pink flowering tree stands next to a blue timber-framed house with a dark tiled roof and a small garden." width="1440" height="1080" loading="lazy"></a>

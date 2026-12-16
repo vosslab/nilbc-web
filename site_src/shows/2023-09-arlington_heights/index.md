@@ -29,7 +29,7 @@ breadcrumb_parent: shows/index.md
 ## External links
 
 - [Arlington Heights Memorial Library](https://www.ahml.info/)
-- [Show photos in the library’s October 2023 report](https://www.ahml.info/sites/default/files/2023-10/DONE%20-%20October%202023%20Director%27s%20Report.pdf#page=11)
+- [Show photos in the library's October 2023 report](https://www.ahml.info/sites/default/files/2023-10/DONE%20-%20October%202023%20Director%27s%20Report.pdf#page=11)
 
 <!-- BEGIN GENERATED: venue-photo-credit -->
 

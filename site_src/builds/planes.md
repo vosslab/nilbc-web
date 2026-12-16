@@ -12,509 +12,293 @@ Follow aircraft and airfields across the show archive.
 
 <div class="show-gallery build-photo-gallery" markdown="1">
 
-<section markdown="1">
-
-## [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md)
-
 <figure markdown="1">
 
-[![A yellow-striped passenger plane with gray wings sits inside a curved model railway track.](../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp){ width="1600" height="1200" }](../shows/2008-07-barrington/index.md)
+[![A yellow-striped passenger plane with gray wings sits inside a curved model railway track.](../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp){ width="1600" height="1200" }](../assets/images/shows/2008-07-barrington/photos/yellow_striped_twin_prop_plane_2008.webp)
 
-<figcaption><em>A twin-prop passenger plane inside the track curve. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md). A twin-prop passenger plane inside the track curve. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md)
-
 <figure markdown="1">
 
-[![A gray brick-built propeller plane sits on a green display base.](../assets/images/shows/2003-12-midwest_lego_train/photos/gray_propeller_plane_2003.webp){ width="640" height="480" loading="lazy" }](../shows/2003-12-midwest_lego_train/index.md)
+[![A gray brick-built propeller plane sits on a green display base.](../assets/images/shows/2003-12-midwest_lego_train/photos/gray_propeller_plane_2003.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2003-12-midwest_lego_train/photos/gray_propeller_plane_2003.webp)
 
-<figcaption><em>Gray propeller plane Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Gray propeller plane Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [2nd Annual Midwest LEGO Train Show, December 2004](../shows/2004-12-midwest_lego_train/index.md)
-
 <figure markdown="1">
 
-[![A black brick-built helicopter is displayed against a green backdrop.](../assets/images/shows/2004-12-midwest_lego_train/photos/black_helicopter_2004.webp){ width="890" height="668" loading="lazy" }](../shows/2004-12-midwest_lego_train/index.md)
+[![A black brick-built helicopter is displayed against a green backdrop.](../assets/images/shows/2004-12-midwest_lego_train/photos/black_helicopter_2004.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2004-12-midwest_lego_train/photos/black_helicopter_2004.webp)
 
-<figcaption><em>Black helicopter Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [2nd Annual Midwest LEGO Train Show, December 2004](../shows/2004-12-midwest_lego_train/index.md). Black helicopter Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md)
-
 <figure markdown="1">
 
-[![A red helicopter flies above a brick-built city skyline.](../assets/images/shows/2005-02-geneva/photos/helicopter_over_the_city_2005.webp){ width="890" height="668" loading="lazy" }](../shows/2005-02-geneva/index.md)
+[![A red helicopter flies above a brick-built city skyline.](../assets/images/shows/2005-02-geneva/photos/helicopter_over_the_city_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-02-geneva/photos/helicopter_over_the_city_2005.webp)
 
-<figcaption><em>Helicopter over the city Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). Helicopter over the city Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md)
-
 <figure markdown="1">
 
-[![A gray twin-engine brick-built airplane hangs over a city display.](../assets/images/shows/2005-02-geneva/photos/twin_engine_plane_over_the_city_2005.webp){ width="974" height="580" loading="lazy" }](../shows/2005-02-geneva/index.md)
+[![A gray twin-engine brick-built airplane hangs over a city display.](../assets/images/shows/2005-02-geneva/photos/twin_engine_plane_over_the_city_2005.webp){ width="974" height="580" loading="lazy" }](../assets/images/shows/2005-02-geneva/photos/twin_engine_plane_over_the_city_2005.webp)
 
-<figcaption><em>Twin-engine plane over the city Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, February 2005](../shows/2005-02-geneva/index.md). Twin-engine plane over the city Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Downers Grove Public Library, November 2026](../shows/2026-11-downers_grove/index.md)
-
 <figure markdown="1">
 
-[![Jet models stand beside a yellow terminal with multiple railway tracks in the foreground.](../assets/images/shows/2026-11-downers_grove/photos/airfield_by_the_tracks_2026.webp){ width="1600" height="889" loading="lazy" }](../shows/2026-11-downers_grove/index.md)
+[![Jet models stand beside a yellow terminal with multiple railway tracks in the foreground.](../assets/images/shows/2026-11-downers_grove/photos/airfield_by_the_tracks_2026.webp){ width="1600" height="889" loading="lazy" }](../assets/images/shows/2026-11-downers_grove/photos/airfield_by_the_tracks_2026.webp)
 
-<figcaption><em>Airfield by the tracks. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Downers Grove Public Library, November 2026](../shows/2026-11-downers_grove/index.md). Airfield by the tracks. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md)
-
 <figure markdown="1">
 
-[![A black brick-built helicopter with red-tipped rotors sits on a tower where a monkey is climbing.](../assets/images/shows/2007-04-geneva_history_center/photos/monkey_below_rooftop_helicopter_2007.webp){ width="720" height="540" loading="lazy" }](../shows/2007-04-geneva_history_center/index.md)
+[![A black brick-built helicopter with red-tipped rotors sits on a tower where a monkey is climbing.](../assets/images/shows/2007-04-geneva_history_center/photos/monkey_below_rooftop_helicopter_2007.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/monkey_below_rooftop_helicopter_2007.webp)
 
-<figcaption><em>A monkey climbs toward the rooftop helicopter. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). A monkey climbs toward the rooftop helicopter. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [St. Charles Public Library, January 2008](../shows/2008-01-st_charles/index.md)
-
 <figure markdown="1">
 
-[![Brick-built aircraft stand on an airfield inside a model railway loop.](../assets/images/shows/2008-01-st_charles/photos/aircraft_on_the_airfield_2008.webp){ width="720" height="540" loading="lazy" }](../shows/2008-01-st_charles/index.md)
+[![Brick-built aircraft stand on an airfield inside a model railway loop.](../assets/images/shows/2008-01-st_charles/photos/aircraft_on_the_airfield_2008.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2008-01-st_charles/photos/aircraft_on_the_airfield_2008.webp)
 
-<figcaption><em>Aircraft on the airfield Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [St. Charles Public Library, January 2008](../shows/2008-01-st_charles/index.md). Aircraft on the airfield Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Algonquin Area Public Library, May 2026](../shows/2026-05-algonquin/index.md)
-
 <figure markdown="1">
 
-[![A blue-and-yellow brick-built Blue Angels jet numbered 3, with cockpit canopy and landing gear, on a gray display base.](../assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026.webp){ width="1600" height="1155" loading="lazy" }](../shows/2026-05-algonquin/index.md)
+[![A blue-and-yellow brick-built Blue Angels jet numbered 3, with cockpit canopy and landing gear, on a gray display base.](../assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026.webp){ width="1600" height="1155" loading="lazy" }](../assets/images/shows/2026-05-algonquin/photos/algonquin_jet_2026.webp)
 
-<figcaption><em>Blue and yellow, from the nose to the tail. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Algonquin Area Public Library, May 2026](../shows/2026-05-algonquin/index.md). Blue and yellow, from the nose to the tail. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Morton Arboretum, January 2026](../shows/2026-01-morton_arboretum/index.md)
-
 <figure markdown="1">
 
-[![Detail of an orange brick-built heavy-lift helicopter with a glazed cockpit, black-and-white rotor blades, suspended cargo, and model railway tracks alongside.](../assets/images/shows/2026-01-morton_arboretum/photos/morton_helicopter_detail_2026.webp){ width="1600" height="902" loading="lazy" }](../shows/2026-01-morton_arboretum/index.md)
+[![Detail of an orange brick-built heavy-lift helicopter with a glazed cockpit, black-and-white rotor blades, suspended cargo, and model railway tracks alongside.](../assets/images/shows/2026-01-morton_arboretum/photos/morton_helicopter_detail_2026.webp){ width="1600" height="902" loading="lazy" }](../assets/images/shows/2026-01-morton_arboretum/photos/morton_helicopter_detail_2026.webp)
 
-<figcaption><em>Heavy-lift helicopter detail. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Morton Arboretum, January 2026](../shows/2026-01-morton_arboretum/index.md). Heavy-lift helicopter detail. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md)
-
 <figure markdown="1">
 
-[![A white brick-built seaplane rests on blue water near a dock.](../assets/images/shows/2008-07-barrington/photos/seaplane_on_the_water_2008.webp){ width="1600" height="1200" loading="lazy" }](../shows/2008-07-barrington/index.md)
+[![A white brick-built seaplane rests on blue water near a dock.](../assets/images/shows/2008-07-barrington/photos/seaplane_on_the_water_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-07-barrington/photos/seaplane_on_the_water_2008.webp)
 
-<figcaption><em>Seaplane on the water Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2008](../shows/2008-07-barrington/index.md). Seaplane on the water Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![A brick-built floatplane sits on blue water beside a harbor.](../assets/images/shows/2008-12-cantigny/photos/floatplane_at_the_harbor_2008.webp){ width="1600" height="1200" loading="lazy" }](../shows/2008-12-cantigny/index.md)
+[![A brick-built floatplane sits on blue water beside a harbor.](../assets/images/shows/2008-12-cantigny/photos/floatplane_at_the_harbor_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/floatplane_at_the_harbor_2008.webp)
 
-<figcaption><em>Floatplane at the harbor Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Floatplane at the harbor Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![Two brick-built seaplanes sit beside a lighthouse and harbor buildings.](../assets/images/shows/2008-12-cantigny/photos/harbor_planes_and_lighthouse_2008.webp){ width="864" height="648" loading="lazy" }](../shows/2008-12-cantigny/index.md)
+[![Two brick-built seaplanes sit beside a lighthouse and harbor buildings.](../assets/images/shows/2008-12-cantigny/photos/harbor_planes_and_lighthouse_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/harbor_planes_and_lighthouse_2008.webp)
 
-<figcaption><em>Harbor planes and lighthouse Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Harbor planes and lighthouse Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva Public Library - James Street, March 2009](../shows/2009-03-geneva/index.md)
-
 <figure markdown="1">
 
-[![A red and yellow brick-built biplane sits in front of its box.](../assets/images/shows/2009-03-geneva/photos/red_and_yellow_biplane_2009.webp){ width="1600" height="1200" loading="lazy" }](../shows/2009-03-geneva/index.md)
+[![A red and yellow brick-built biplane sits in front of its box.](../assets/images/shows/2009-03-geneva/photos/red_and_yellow_biplane_2009.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2009-03-geneva/photos/red_and_yellow_biplane_2009.webp)
 
-<figcaption><em>Red and yellow biplane Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2009](../shows/2009-03-geneva/index.md). Red and yellow biplane Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md)
-
 <figure markdown="1">
 
-[![A black propeller plane and an orange LEGO biplane appear to fly above a railway curve on clear stands.](../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp){ width="1600" height="1200" loading="lazy" }](../shows/2025-10-oswego/index.md)
+[![A black propeller plane and an orange LEGO biplane appear to fly above a railway curve on clear stands.](../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-10-oswego/photos/planes_over_the_railway_2025.webp)
 
-<figcaption><em>Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md). Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md)
-
 <figure markdown="1">
 
-[![Brick-built jets and propeller planes stand on a gray airfield beside white and yellow ground vehicles.](../assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles_2025.webp){ width="1600" height="1200" loading="lazy" }](../shows/2025-10-oswego/index.md)
+[![Brick-built jets and propeller planes stand on a gray airfield beside white and yellow ground vehicles.](../assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles_2025.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-10-oswego/photos/airfield_jets_and_ground_vehicles_2025.webp)
 
-<figcaption><em>Jets and service vehicles on the airfield. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md). Jets and service vehicles on the airfield. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md)
-
 <figure markdown="1">
 
-[![Two white and blue futuristic aircraft rest on gray baseplates.](../assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp){ width="1440" height="1440" loading="lazy" }](../shows/2026-03-aurora/index.md)
+[![Two white and blue futuristic aircraft rest on gray baseplates.](../assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp)
 
-<figcaption><em>White and blue model aircraft. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). White and blue model aircraft. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md)
-
 <figure markdown="1">
 
-[![A gray LEGO U.S. AIR FORCE hangar with an open entrance, guardhouse, fenced checkpoint, and miniature vehicles.](../assets/images/shows/2011-03-geneva/photos/air_force_hangar_2011.webp){ width="1600" height="1066" loading="lazy" }](../shows/2011-03-geneva/index.md)
+[![A gray LEGO U.S. AIR FORCE hangar with an open entrance, guardhouse, fenced checkpoint, and miniature vehicles.](../assets/images/shows/2011-03-geneva/photos/air_force_hangar_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-03-geneva/photos/air_force_hangar_2011.webp)
 
-<figcaption><em>Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2011](../shows/2011-03-geneva/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Cantigny, December 2011](../shows/2011-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![A green twin-engine model airplane sits on a tan landing area among palm trees, fences and minifigures.](../assets/images/shows/2011-12-cantigny/photos/green_airplane_2011.webp){ width="1600" height="1066" loading="lazy" }](../shows/2011-12-cantigny/index.md)
+[![A green twin-engine model airplane sits on a tan landing area among palm trees, fences and minifigures.](../assets/images/shows/2011-12-cantigny/photos/green_airplane_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/green_airplane_2011.webp)
 
-<figcaption><em>Airplane and palms. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Airplane and palms. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Mount Prospect Public Library, March 2024](../shows/2024-03-mount_prospect/index.md)
-
 <figure markdown="1">
 
-[![Colorful model aircraft on stands line a runway between the train tracks and tall LEGO buildings.](../assets/images/shows/2024-03-mount_prospect/photos/aircraft_by_railway_2024.webp){ width="545" height="341" loading="lazy" }](../shows/2024-03-mount_prospect/index.md)
+[![Colorful model aircraft on stands line a runway between the train tracks and tall LEGO buildings.](../assets/images/shows/2024-03-mount_prospect/photos/aircraft_by_railway_2024.webp){ width="545" height="341" loading="lazy" }](../assets/images/shows/2024-03-mount_prospect/photos/aircraft_by_railway_2024.webp)
 
-<figcaption><em>Credit: NILTC Instagram post.</em></figcaption>
+<figcaption markdown="1"><em>From [Mount Prospect Public Library, March 2024](../shows/2024-03-mount_prospect/index.md). Credit: NILTC Instagram post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Nicholas Conservatory &amp; Gardens, January 2024](../shows/2024-01-nicholas_conservatory/index.md)
-
 <figure markdown="1">
 
-[![A red-and-white model aircraft sits on a gray airfield with several military aircraft behind it.](../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield_2024.webp){ width="1200" height="1600" loading="lazy" }](../shows/2024-01-nicholas_conservatory/index.md)
+[![A red-and-white model aircraft sits on a gray airfield with several military aircraft behind it.](../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield_2024.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2024-01-nicholas_conservatory/photos/model_airfield_2024.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Nicholas Conservatory &amp; Gardens, January 2024](../shows/2024-01-nicholas_conservatory/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md)
-
 <figure markdown="1">
 
-[![A red and white model airplane on a tan base.](../assets/images/shows/2010-07-barrington/photos/red_and_white_airplane_2010.webp){ width="1600" height="1067" loading="lazy" }](../shows/2010-07-barrington/index.md)
+[![A red and white model airplane on a tan base.](../assets/images/shows/2010-07-barrington/photos/red_and_white_airplane_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-07-barrington/photos/red_and_white_airplane_2010.webp)
 
-<figcaption><em>Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md)
-
 <figure markdown="1">
 
-[![A gray brick-built biplane is displayed with other models.](../assets/images/shows/2010-07-barrington/photos/gray_biplane_2010.webp){ width="1600" height="1067" loading="lazy" }](../shows/2010-07-barrington/index.md)
+[![A gray brick-built biplane is displayed with other models.](../assets/images/shows/2010-07-barrington/photos/gray_biplane_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-07-barrington/photos/gray_biplane_2010.webp)
 
-<figcaption><em>Gray biplane Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, July 2010](../shows/2010-07-barrington/index.md). Gray biplane Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Arlington Heights Memorial Library, September 2010](../shows/2010-09-arlington_heights/index.md)
-
 <figure markdown="1">
 
-[![A red and white brick-built seaplane sits above a railway display.](../assets/images/shows/2010-09-arlington_heights/photos/red_and_white_seaplane_2010.webp){ width="1600" height="1067" loading="lazy" }](../shows/2010-09-arlington_heights/index.md)
+[![A red and white brick-built seaplane sits above a railway display.](../assets/images/shows/2010-09-arlington_heights/photos/red_and_white_seaplane_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-09-arlington_heights/photos/red_and_white_seaplane_2010.webp)
 
-<figcaption><em>Red and white seaplane Credit: Brickshelf.</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2010](../shows/2010-09-arlington_heights/index.md). Red and white seaplane Credit: Brickshelf.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva Public Library - James Street, March 2008](../shows/2008-03-geneva/index.md)
-
 <figure markdown="1">
 
-[![A colorful brick-built hangar and tower beside the track.](../assets/images/shows/2008-03-geneva/photos/colorful_hangar_and_control_tower_2008.webp){ width="720" height="540" loading="lazy" }](../shows/2008-03-geneva/index.md)
+[![A colorful brick-built hangar and tower beside the track.](../assets/images/shows/2008-03-geneva/photos/colorful_hangar_and_control_tower_2008.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2008-03-geneva/photos/colorful_hangar_and_control_tower_2008.webp)
 
-<figcaption><em>Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2008](../shows/2008-03-geneva/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [16th Annual LEGO Christmas Show - Warrenville, IL, December 2017](../shows/2017-12-warrenville_lego_christmas/index.md)
-
 <figure markdown="1">
 
-[![Passenger planes sit at gates beside a runway and a control tower on a brick-built airport display.](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/model_airport_2017.webp){ width="1600" height="1066" loading="lazy" }](../shows/2017-12-warrenville_lego_christmas/index.md)
+[![Passenger planes sit at gates beside a runway and a control tower on a brick-built airport display.](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/model_airport_2017.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/model_airport_2017.webp)
 
-<figcaption><em>Model airport and runway. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [16th Annual LEGO Christmas Show - Warrenville, IL, December 2017](../shows/2017-12-warrenville_lego_christmas/index.md). Model airport and runway. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Crystal Lake Public Library, October 2014](../shows/2014-10-crystal_lake/index.md)
-
 <figure markdown="1">
 
-[![A brick-built red jet with a long black-and-silver engine sits above a LEGO layout.](../assets/images/shows/2014-10-crystal_lake/photos/red_jet_display_2014.webp){ width="1088" height="444" loading="lazy" }](../shows/2014-10-crystal_lake/index.md)
+[![A brick-built red jet with a long black-and-silver engine sits above a LEGO layout.](../assets/images/shows/2014-10-crystal_lake/photos/red_jet_display_2014.webp){ width="1088" height="444" loading="lazy" }](../assets/images/shows/2014-10-crystal_lake/photos/red_jet_display_2014.webp)
 
-<figcaption><em>Red jet at the Crystal Lake Public Library show. Credit: Northern Illinois LEGO Train Club archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Crystal Lake Public Library, October 2014](../shows/2014-10-crystal_lake/index.md). Red jet at the Crystal Lake Public Library show. Credit: Northern Illinois LEGO Train Club archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [20th Annual LEGO Christmas Show - Cantigny, December 2022](../shows/2022-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![A small white plane with red markings sits by a dark-roofed hangar.](../assets/images/shows/2022-12-cantigny/photos/airplane_by_hangar_2022.webp){ width="1600" height="956" loading="lazy" }](../shows/2022-12-cantigny/index.md)
+[![A small white plane with red markings sits by a dark-roofed hangar.](../assets/images/shows/2022-12-cantigny/photos/airplane_by_hangar_2022.webp){ width="1600" height="956" loading="lazy" }](../assets/images/shows/2022-12-cantigny/photos/airplane_by_hangar_2022.webp)
 
-<figcaption><em>Airplane by the hangar. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [20th Annual LEGO Christmas Show - Cantigny, December 2022](../shows/2022-12-cantigny/index.md). Airplane by the hangar. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Nicholas Conservatory &amp; Gardens, January 2023](../shows/2023-01-nicholas_conservatory/index.md)
-
 <figure markdown="1">
 
-[![A yellow propeller plane sits on a runway beside the model railway.](../assets/images/shows/2023-01-nicholas_conservatory/photos/yellow_propeller_plane_2023.webp){ width="960" height="756" loading="lazy" }](../shows/2023-01-nicholas_conservatory/index.md)
+[![A yellow propeller plane sits on a runway beside the model railway.](../assets/images/shows/2023-01-nicholas_conservatory/photos/yellow_propeller_plane_2023.webp){ width="960" height="756" loading="lazy" }](../assets/images/shows/2023-01-nicholas_conservatory/photos/yellow_propeller_plane_2023.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Nicholas Conservatory &amp; Gardens, January 2023](../shows/2023-01-nicholas_conservatory/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Nicholas Conservatory &amp; Gardens, January 2024](../shows/2024-01-nicholas_conservatory/index.md)
-
 <figure markdown="1">
 
-[![A dark blue propeller plane with bent wings and white star markings sits on a gray model airfield.](../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane_2024.webp){ width="1600" height="1200" loading="lazy" }](../shows/2024-01-nicholas_conservatory/index.md)
+[![A dark blue propeller plane with bent wings and white star markings sits on a gray model airfield.](../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane_2024.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane_2024.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Nicholas Conservatory &amp; Gardens, January 2024](../shows/2024-01-nicholas_conservatory/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva Public Library - Seventh Street, September 2024](../shows/2024-09-geneva/index.md)
-
 <figure markdown="1">
 
-[![A gray model plane with yellow wings and a blue tail sits on a runway near other brick-built aircraft.](../assets/images/shows/2024-09-geneva/photos/yellow_model_plane_2024.webp){ width="1440" height="1440" loading="lazy" }](../shows/2024-09-geneva/index.md)
+[![A gray model plane with yellow wings and a blue tail sits on a runway near other brick-built aircraft.](../assets/images/shows/2024-09-geneva/photos/yellow_model_plane_2024.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2024-09-geneva/photos/yellow_model_plane_2024.webp)
 
-<figcaption><em>Yellow wings on the runway. Credit: NILTC Instagram post.</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - Seventh Street, September 2024](../shows/2024-09-geneva/index.md). Yellow wings on the runway. Credit: NILTC Instagram post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md)
-
 <figure markdown="1">
 
-[![An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains.](../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp){ width="1600" height="1600" loading="lazy" }](../shows/2025-10-oswego/index.md)
+[![An orange brick-built helicopter suspends a large jack-o-lantern-faced cylinder on a platform hanging from chains.](../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp){ width="1600" height="1600" loading="lazy" }](../assets/images/shows/2025-10-oswego/photos/oswego_helicopter_2025.webp)
 
-<figcaption><em>Heavy lift. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Oswego Public Library, October 2025](../shows/2025-10-oswego/index.md). Heavy lift. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md)
-
 <figure markdown="1">
 
-[![Gray, white, and green brick-built helicopters and a blue-and-white aircraft on a large gray-and-black tarmac beside railway tracks.](../assets/images/shows/2025-09-barrington/photos/barrington_aircraft_2025.webp){ width="1600" height="1200" loading="lazy" }](../shows/2025-09-barrington/index.md)
+[![Gray, white, and green brick-built helicopters and a blue-and-white aircraft on a large gray-and-black tarmac beside railway tracks.](../assets/images/shows/2025-09-barrington/photos/barrington_aircraft_2025.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-09-barrington/photos/barrington_aircraft_2025.webp)
 
-<figcaption><em>On the airfield. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md). On the airfield. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Arlington Heights Memorial Library, September 2008](../shows/2008-09-arlington_heights/index.md)
-
 <figure markdown="1">
 
-[![A white-and-red brick-built floatplane is tied up beside a wooden dock and a striped lighthouse.](../assets/images/shows/2008-09-arlington_heights/photos/red_and_white_floatplane_2008.webp){ width="1600" height="1200" loading="lazy" }](../shows/2008-09-arlington_heights/index.md)
+[![A white-and-red brick-built floatplane is tied up beside a wooden dock and a striped lighthouse.](../assets/images/shows/2008-09-arlington_heights/photos/red_and_white_floatplane_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-09-arlington_heights/photos/red_and_white_floatplane_2008.webp)
 
-<figcaption><em>Floatplane at the harbor. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2008](../shows/2008-09-arlington_heights/index.md). Floatplane at the harbor. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![A blue-and-white model airliner stands near a service truck and ground crew at a brick-built airport.](../assets/images/shows/2008-12-cantigny/photos/blue_and_white_airliner_2008.webp){ width="864" height="648" loading="lazy" }](../shows/2008-12-cantigny/index.md)
+[![A blue-and-white model airliner stands near a service truck and ground crew at a brick-built airport.](../assets/images/shows/2008-12-cantigny/photos/blue_and_white_airliner_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/blue_and_white_airliner_2008.webp)
 
-<figcaption><em>Airliner on the apron. Credit: Matt DeLanoy.</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Airliner on the apron. Credit: Matt DeLanoy.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Southland Model Train Show, September 2007](../shows/2007-09-southland_model_train/index.md)
-
 <figure markdown="1">
 
-[![A silver model airship rests on stands above two small brick-built aircraft.](../assets/images/shows/2007-09-southland_model_train/photos/silver_airship_and_planes_2007.webp){ width="800" height="600" loading="lazy" }](../shows/2007-09-southland_model_train/index.md)
+[![A silver model airship rests on stands above two small brick-built aircraft.](../assets/images/shows/2007-09-southland_model_train/photos/silver_airship_and_planes_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-09-southland_model_train/photos/silver_airship_and_planes_2007.webp)
 
-<figcaption><em>Airship and aircraft display. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Southland Model Train Show, September 2007](../shows/2007-09-southland_model_train/index.md). Airship and aircraft display. Credit: Brickshelf (Kenn).</em></figcaption>
 
 </figure>
-
-</section>
 
 </div>
 

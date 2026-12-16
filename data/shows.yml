@@ -987,7 +987,7 @@ events:
   - url: https://web.archive.org/web/20231204204224/https://www.pirzyk.org/zenphoto/index.php?album=lego/nebraska-brick-days-2019
     title: Archived photo album on Pirzyk.org
   - url: https://brickmodelrailroader.com/index.php/2019/04/30/nebraska-brick-days-2019-event-report/
-    title: Event report with Jim Pirzyk’s cornfield module
+    title: Event report with Jim Pirzyk's cornfield module
     credit: Brick Model Railroader
 - id: 2019-02-bloomingdale
   venue: bloomingdale_public_library
@@ -1046,7 +1046,7 @@ events:
   end_date: '2018-03-11'
   pictures:
   - url: https://www.flickr.com/photos/stash2sixx/26890853918/
-    title: The club’s Union Pacific SD70 at Brick Days
+    title: The club's Union Pacific SD70 at Brick Days
     credit: Adam Stasiek
     gallery: true
   - url: https://www.flickr.com/photos/stash2sixx/albums/72157664595927747/
@@ -1089,7 +1089,7 @@ events:
     credit: Cale Leiphart
     gallery: true
   - url: https://www.flickr.com/photos/steampoweredbricks/34749962623/
-    title: Locomotives in the club’s Brickworld rail yard
+    title: Locomotives in the club's Brickworld rail yard
     credit: Cale Leiphart
     gallery: true
   - url: https://www.flickr.com/photos/51480565@N03/34627241533/
@@ -1158,12 +1158,11 @@ events:
     title: Kevin Koehler's KLX Towers at the NILTC exhibit
     credit: Terry Erickson
   - url: https://forum.brickstuff.com/t/63l4hx/eiffel-tower-10181#m2lvmx
-    title: Jim Pirzyk’s illuminated Eiffel Tower at World of Lights
+    title: Jim Pirzyk's illuminated Eiffel Tower at World of Lights
     credit: Rob Klingberg
 - id: 2016-05-choral_fundraiser
   name: Chicago Choral Artists Fundraiser - River Forest
   archive_name: Chicago Choral Artists Fundraiser
-  # Likely venue based on the 2018 edition. The 2016 listing names only River Forest.
   venue: grace_lutheran_school_gymnasium
   event_type: Community Event
   start_date: '2016-05-14'
@@ -1387,7 +1386,7 @@ events:
   start_date: '2011-12-10'
   end_date: '2011-12-11'
   members_exhibiting: 18
-  notes: The club recorded more than 10,800 visitors. [Daily Herald show coverage](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/)
+  notes: The Daily Herald reported about 10,000 visitors in its [2012 follow-up](https://www.dailyherald.com/20121209/news/lego-fans-flock-to-cantigny-show/).
   pictures:
   - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=491126
     title: Cantigny show album

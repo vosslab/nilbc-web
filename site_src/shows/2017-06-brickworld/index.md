@@ -40,8 +40,8 @@ Schaumburg, IL, 60173
 
 ## External links
 
-- [Locomotives in the club’s rail yard, photo by Cale Leiphart](https://www.flickr.com/photos/steampoweredbricks/34749962623/)
-- [Cale Leiphart’s report on the NILTC layout and other train displays](https://brickmodelrailroader.com/index.php/2017/06/27/brickworld-2017-event-report/)
+- [Locomotives in the club's rail yard, photo by Cale Leiphart](https://www.flickr.com/photos/steampoweredbricks/34749962623/)
+- [Cale Leiphart's report on the NILTC layout and other train displays](https://brickmodelrailroader.com/index.php/2017/06/27/brickworld-2017-event-report/)
 - [LEGO City Airport at Brickworld 2017, photo by Chris Rozek](https://www.flickr.com/photos/51480565@N03/34627241533/)
 - [Derek Zoolander Center for Kids Who Can't Read Good at Brickworld 2017, photo by Chris Rozek](https://www.flickr.com/photos/51480565@N03/35228707872/)
 

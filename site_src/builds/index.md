@@ -25,13 +25,20 @@ I'll need a slightly grander one for my tail.
 
 ## Trains and rail yards { #trains }
 
-![A red brick-built Canadian Pacific locomotive on display track.](../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp){ .editorial-photo width="1600" height="1200" }
+<figure class="editorial-figure" markdown="1">
+
+[![A red brick-built Canadian Pacific locomotive on display track.](../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp){ .editorial-photo width="1600" height="1200" }](../assets/images/shows/2026-09-lake_zurich/photos/ela_locomotive_2026.webp)
+
+<figcaption markdown="1">
+The Canadian Pacific locomotive at [Ela Area Public Library, September 2026](../shows/2026-09-lake_zurich/index.md).
+</figcaption>
+
+</figure>
 
 Shared track lets locomotives and [rolling stock](../glossary/index.md#rolling-stock) travel through
 a changing landscape. Explore [trains](trains.md) and
-[stations and rail yards](stations-and-rail-yards.md). The club’s
-[track specifications](../standards/track-specifications.md) help the pieces meet. See the
-[Lake Zurich locomotive](../shows/2026-09-lake_zurich/index.md) in its full display.
+[stations and rail yards](stations-and-rail-yards.md). The club's
+[track specifications](../standards/track-specifications.md) help the pieces meet.
 [Scott Hoffmeyer](builder-profiles/index.md#scott-hoffmeyer) shares how he balances train detail
 and durability.
 
@@ -41,7 +48,15 @@ and durability.
 
 ## Bridges and tunnels
 
-![A purple passenger train crosses a red truss bridge above several railway tracks.](../assets/images/shows/2014-06-brickworld/photos/purple_train_on_red_truss_bridge_2014.webp){ .editorial-photo width="1600" height="1067" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![A purple passenger train crosses a red truss bridge above several railway tracks.](../assets/images/shows/2014-06-brickworld/photos/purple_train_on_red_truss_bridge_2014.webp){ .editorial-photo width="1600" height="1067" loading="lazy" }](../assets/images/shows/2014-06-brickworld/photos/purple_train_on_red_truss_bridge_2014.webp)
+
+<figcaption markdown="1">
+From [Brickworld, June 2014](../shows/2014-06-brickworld/index.md).
+</figcaption>
+
+</figure>
 
 Follow the tracks across [bridges and tunnels](bridges-and-tunnels.md), from towering trestles to
 the passages hidden beneath a city street.
@@ -52,7 +67,15 @@ the passages hidden beneath a city street.
 
 ## Factories and industry
 
-![A brick-built factory cutaway with glowing green machinery, yellow railings, and pipes.](../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![A brick-built factory cutaway with glowing green machinery, yellow railings, and pipes.](../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp)
+
+<figcaption markdown="1">
+From [Brick Days Omaha, April 2026](../shows/2026-04-brick_days/index.md).
+</figcaption>
+
+</figure>
 
 [Factories and industry](industries.md) brings together docks, refineries, mills,
 cranes, and the machinery inside.
@@ -63,12 +86,19 @@ cranes, and the machinery inside.
 
 ## Cities and landmarks { #cities }
 
-![A brick-built Japanese bookshop beside flower stands and an elevated railway.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![A brick-built Japanese bookshop beside flower stands and an elevated railway.](../assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-10-northbrook/photos/northbrook_street_2026.webp)
+
+<figcaption markdown="1">
+The Japanese bookshop at [Northbrook Public Library, October 2026](../shows/2026-10-northbrook/index.md).
+</figcaption>
+
+</figure>
 
 Builders create city blocks, familiar local places, and street scenes. Browse
 [city and skyscraper photos](cities.md), start with the
-[collaborative skyscraper guide](../standards/skyscrapers.md), or see a street beside elevated
-track at [Northbrook Public Library](../shows/2026-10-northbrook/index.md).
+[collaborative skyscraper guide](../standards/skyscrapers.md).
 [Roger Snow](builder-profiles/index.md#roger-snow) describes revising his Sears / Willis Tower.
 
 </section>
@@ -77,11 +107,18 @@ track at [Northbrook Public Library](../shows/2026-10-northbrook/index.md).
 
 ## Landscapes and gardens
 
-![Railway tracks curve around a brick-built cornfield beside a farmhouse and rows of sunflowers.](../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp){ .editorial-photo width="1600" height="779" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![Railway tracks curve around a brick-built cornfield beside a farmhouse and rows of sunflowers.](../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp){ .editorial-photo width="1600" height="779" loading="lazy" }](../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp)
+
+<figcaption markdown="1">
+Jim Pirzyk's cornfield at [Brick Days Omaha, March 2019](../shows/2019-03-brick_days/index.md).
+</figcaption>
+
+</figure>
 
 The scenery changes as the trains pass farms, woods, and flower beds. Explore
-[landscapes and gardens](landscapes.md), including Jim Pirzyk’s cornfield from
-[Nebraska Brick Days 2019](../shows/2019-03-brick_days/index.md).
+[landscapes and gardens](landscapes.md) for more of these scenes.
 
 </section>
 
@@ -89,10 +126,18 @@ The scenery changes as the trains pass farms, woods, and flower beds. Explore
 
 ## Castles { #castles }
 
-![A blue-roofed hall beside gray castle battlements and a livestock yard.](../assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026.webp){ .editorial-photo width="1193" height="1600" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![A blue-roofed hall beside gray castle battlements and a livestock yard.](../assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026.webp){ .editorial-photo width="1193" height="1600" loading="lazy" }](../assets/images/shows/2026-09-lake_zurich/photos/ela_castle_2026.webp)
+
+<figcaption markdown="1">
+The castle courtyard at [Ela Area Public Library, September 2026](../shows/2026-09-lake_zurich/index.md).
+</figcaption>
+
+</figure>
 
 Castles, animals, and characters appear alongside the trains. Browse the [castle theme](castles.md)
-for more scenes and stories, then see a [castle courtyard at Lake Zurich](../shows/2026-09-lake_zurich/index.md).
+for more scenes and stories.
 Builders contributing a compatible shared module can use the separate [Castle Collab guide](../castle.md).
 
 </section>
@@ -101,7 +146,15 @@ Builders contributing a compatible shared module can use the separate [Castle Co
 
 ## Creatures and characters { #creatures }
 
-![Colorful brick-built animals in a woodland display.](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp){ .editorial-photo width="1600" height="1188" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![Colorful brick-built animals in a woodland display.](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp){ .editorial-photo width="1600" height="1188" loading="lazy" }](../assets/images/shows/2026-05-algonquin/photos/algonquin_animals_2026.webp)
+
+<figcaption markdown="1">
+From [Algonquin Public Library, May 2026](../shows/2026-05-algonquin/index.md).
+</figcaption>
+
+</figure>
 
 See [creatures and characters](creatures.md) for animals, dragons, and figures.
 The [castle theme](castles.md)
@@ -114,10 +167,18 @@ modules that will join that shared display.
 
 ## Minifigure stories
 
-![Wedding minifigures gather beneath a leafy arch surrounded by flowers.](../assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp){ .editorial-photo width="640" height="480" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![Wedding minifigures gather beneath a leafy arch surrounded by flowers.](../assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp){ .editorial-photo width="640" height="480" loading="lazy" }](../assets/images/shows/2003-12-midwest_lego_train/photos/garden_wedding_2003.webp)
+
+<figcaption markdown="1">
+From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md).
+</figcaption>
+
+</figure>
 
 Look between the buildings and beside the tracks for weddings, street musicians, and the occasional
-shark. Explore [Minifigure stories](vignettes.md) for close-ups from across the club’s shows.
+shark. Explore [Minifigure stories](vignettes.md) for close-ups from across the club's shows.
 
 </section>
 
@@ -125,7 +186,15 @@ shark. Explore [Minifigure stories](vignettes.md) for close-ups from across the 
 
 ## Inside the models
 
-![Warm lights illuminate a brick-built jail with a barred cell, chairs, and a black stove.](../assets/images/shows/2017-10-elk_grove_village/photos/lamplit_western_jail_2017.webp){ .editorial-photo width="1600" height="900" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![Warm lights illuminate a brick-built jail with a barred cell, chairs, and a black stove.](../assets/images/shows/2017-10-elk_grove_village/photos/lamplit_western_jail_2017.webp){ .editorial-photo width="1600" height="900" loading="lazy" }](../assets/images/shows/2017-10-elk_grove_village/photos/lamplit_western_jail_2017.webp)
+
+<figcaption markdown="1">
+From [Elk Grove Village Public Library, October 2017](../shows/2017-10-elk_grove_village/index.md).
+</figcaption>
+
+</figure>
 
 Look [inside the models](interiors.md) for furnished apartments, shop counters, and cutaway rooms.
 
@@ -135,7 +204,15 @@ Look [inside the models](interiors.md) for furnished apartments, shop counters, 
 
 ## Lights and glow
 
-![Rows of lights glow through the green frames of Kevin Koehler's brick-built KLX Towers.](../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp){ .editorial-photo width="672" height="841" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![Rows of lights glow through the green frames of Kevin Koehler's brick-built KLX Towers.](../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp){ .editorial-photo width="672" height="841" loading="lazy" }](../assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp)
+
+<figcaption markdown="1">
+From [Brickworld - Chicago, June 2024](../shows/2024-06-brickworld/index.md).
+</figcaption>
+
+</figure>
 
 See how club builders use [lights and glow](lights.md) to light station platforms, give a campfire
 its flicker, and make a railway shine under blacklight.
@@ -146,7 +223,15 @@ its flicker, and make a railway shine under blacklight.
 
 ## Screen and story { #screen }
 
-![White, red, and black brick-built spacecraft on display stands.](../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp){ .editorial-photo width="1200" height="1600" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![White, red, and black brick-built spacecraft on display stands.](../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp){ .editorial-photo width="1200" height="1600" loading="lazy" }](../assets/images/shows/2026-09-lake_zurich/photos/ela_spacecraft_2026.webp)
+
+<figcaption markdown="1">
+From [Ela Area Public Library, September 2026](../shows/2026-09-lake_zurich/index.md).
+</figcaption>
+
+</figure>
 
 Explore [space](space.md), [Star Wars](star-wars.md), [Harry Potter](harry-potter.md), and
 [Disney &amp; Pixar](disney.md), or meet the builders in the
@@ -160,11 +245,18 @@ Explore [space](space.md), [Star Wars](star-wars.md), [Harry Potter](harry-potte
 
 ## Seasonal displays
 
-![A brick-built winter fair with striped market stalls and a red sleigh.](../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![A brick-built winter fair with striped market stalls and a red sleigh.](../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-12-arlington_heights/photos/arlington_winter_market_2025.webp)
+
+<figcaption markdown="1">
+The winter fair at [Arlington Heights Memorial Library, December 2025](../shows/2025-12-arlington_heights/index.md).
+</figcaption>
+
+</figure>
 
 Snowy streets, lights, and market stalls change the scenery at [holiday displays](holiday.md).
-Explore [Halloween scenes](halloween.md) for a different season, or visit the
-[2025 Arlington Heights show](../shows/2025-12-arlington_heights/index.md) to see the winter fair.
+Explore [Halloween scenes](halloween.md) for a different season.
 
 </section>
 
@@ -172,7 +264,15 @@ Explore [Halloween scenes](halloween.md) for a different season, or visit the
 
 ## Boats and wheels
 
-![A minifigure boating party beside a tan LEGO boat.](../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }
+<figure class="editorial-figure" markdown="1">
+
+[![A minifigure boating party beside a tan LEGO boat.](../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp)
+
+<figcaption markdown="1">
+From [Northbrook Public Library, October 2026](../shows/2026-10-northbrook/index.md).
+</figcaption>
+
+</figure>
 
 Follow [boats and water](boats.md) from shore to ship, or browse [roads and vehicles](vehicles.md)
 for cars, trucks, and construction vehicles.

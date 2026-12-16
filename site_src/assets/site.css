@@ -629,25 +629,26 @@ body[data-md-color-scheme="slate"] .site-theme-dark { display: none; }
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
   gap: 1rem;
 }
-.show-gallery > section {
-  display: grid;
-  grid-row: span 2;
-  grid-template-rows: subgrid;
-  row-gap: .35rem;
-  align-items: start;
-}
-.md-typeset .show-gallery h2 { margin: 0; font-size: 1rem; }
 .md-typeset .show-gallery p { margin: 0; }
-.md-typeset .build-photo-gallery figure {
+.md-typeset .show-gallery > figure,
+.md-typeset .editorial-figure {
   margin: 0;
   text-align: start;
 }
-.md-typeset .build-photo-gallery figcaption {
+.md-typeset .editorial-figure + .editorial-figure { margin-block-start: 1rem; }
+.md-typeset :is(.show-gallery, .editorial-figure) a:has(> img) {
+  display: block;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+}
+.md-typeset :is(.show-gallery > figure, .editorial-figure) figcaption {
   margin-block-start: .35rem;
   color: var(--nilbc-muted);
   font-size: .78rem;
   line-height: 1.35;
+  text-align: start;
 }
+.md-typeset :is(.show-gallery > figure, .editorial-figure) figcaption p { margin: 0; }
 
 .builder-profiles {
   display: grid;

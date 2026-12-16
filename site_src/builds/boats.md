@@ -12,509 +12,293 @@ Ships, harbors, fountains, streams, and waterborne scenes from club displays.
 
 <div class="show-gallery build-photo-gallery" markdown="1">
 
-<section markdown="1">
-
-## [Southland Model Train Show, September 2005](../shows/2005-09-southland_model_train/index.md)
-
 <figure markdown="1">
 
-[![A white ship with cranes in blue brick-built water.](../assets/images/shows/2005-09-southland_model_train/photos/white_ship_harbor_cranes_2005.webp){ width="890" height="668" }](../shows/2005-09-southland_model_train/index.md)
+[![A white ship with cranes in blue brick-built water.](../assets/images/shows/2005-09-southland_model_train/photos/white_ship_harbor_cranes_2005.webp){ width="890" height="668" }](../assets/images/shows/2005-09-southland_model_train/photos/white_ship_harbor_cranes_2005.webp)
 
-<figcaption><em>Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Southland Model Train Show, September 2005](../shows/2005-09-southland_model_train/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva Public Library - James Street, March 2007](../shows/2007-03-geneva/index.md)
-
 <figure markdown="1">
 
-[![Gray railway arches and rocky cliffs frame blue water below the layout.](../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp){ width="720" height="540" loading="lazy" }](../shows/2007-03-geneva/index.md)
+[![Gray railway arches and rocky cliffs frame blue water below the layout.](../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2007-03-geneva/photos/rail_bridge_over_water_2007.webp)
 
-<figcaption><em>Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2007](../shows/2007-03-geneva/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Geneva Public Library - James Street, March 2008](../shows/2008-03-geneva/index.md)
-
 <figure markdown="1">
 
-[![Minifigure sailors stand by ladders and ropes aboard a brick-built ship.](../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp){ width="720" height="540" loading="lazy" }](../shows/2008-03-geneva/index.md)
+[![Minifigure sailors stand by ladders and ropes aboard a brick-built ship.](../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2008-03-geneva/photos/climbing_the_ships_rigging_2008.webp)
 
-<figcaption><em>On deck aboard the model ship. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2008](../shows/2008-03-geneva/index.md). On deck aboard the model ship. Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Cantigny, December 2011](../shows/2011-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![A brown sailing ship has red emblem-bearing sails, projecting oars, rigging and deck figures.](../assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp){ width="1600" height="1066" loading="lazy" }](../shows/2011-12-cantigny/index.md)
+[![A brown sailing ship has red emblem-bearing sails, projecting oars, rigging and deck figures.](../assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp)
 
-<figcaption><em>Red-sailed ship. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Red-sailed ship. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Arlington Heights Memorial Library, September 2008](../shows/2008-09-arlington_heights/index.md)
-
 <figure markdown="1">
 
-[![Boats and a light-colored pier sit in a blue harbor bordered by town buildings.](../assets/images/shows/2008-09-arlington_heights/photos/town_harbor_2008.webp){ width="864" height="648" loading="lazy" }](../shows/2008-09-arlington_heights/index.md)
+[![Boats and a light-colored pier sit in a blue harbor bordered by town buildings.](../assets/images/shows/2008-09-arlington_heights/photos/town_harbor_2008.webp){ width="864" height="648" loading="lazy" }](../assets/images/shows/2008-09-arlington_heights/photos/town_harbor_2008.webp)
 
-<figcaption><em>Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2008](../shows/2008-09-arlington_heights/index.md). Credit: Brickshelf (Matt DeLanoy).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Arlington Heights Memorial Library, September 2010](../shows/2010-09-arlington_heights/index.md)
-
 <figure markdown="1">
 
-[![Boats in a long blue canal beside elevated tracks.](../assets/images/shows/2010-09-arlington_heights/photos/canal_boats_and_elevated_track_2010.webp){ width="1600" height="1067" loading="lazy" }](../shows/2010-09-arlington_heights/index.md)
+[![Boats in a long blue canal beside elevated tracks.](../assets/images/shows/2010-09-arlington_heights/photos/canal_boats_and_elevated_track_2010.webp){ width="1600" height="1067" loading="lazy" }](../assets/images/shows/2010-09-arlington_heights/photos/canal_boats_and_elevated_track_2010.webp)
 
-<figcaption><em>Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, September 2010](../shows/2010-09-arlington_heights/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Brickworld, June 2011](../shows/2011-06-brickworld/index.md)
-
 <figure markdown="1">
 
-[![A large sailing ship with white sails, rigging, a dark hull and gray deck equipment on blue water behind railway tracks.](../assets/images/shows/2011-06-brickworld/photos/brickworld_white_sail_ship_2011.webp){ width="1066" height="1600" loading="lazy" }](../shows/2011-06-brickworld/index.md)
+[![A large sailing ship with white sails, rigging, a dark hull and gray deck equipment on blue water behind railway tracks.](../assets/images/shows/2011-06-brickworld/photos/brickworld_white_sail_ship_2011.webp){ width="1066" height="1600" loading="lazy" }](../assets/images/shows/2011-06-brickworld/photos/brickworld_white_sail_ship_2011.webp)
 
-<figcaption><em>Sailing ship and shoreline. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2011](../shows/2011-06-brickworld/index.md). Sailing ship and shoreline. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Cantigny, December 2011](../shows/2011-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![A white red-roofed structure stands on tall gray rock-like columns above blue water and small boats.](../assets/images/shows/2011-12-cantigny/photos/waterfront_rocky_structure_2011.webp){ width="1600" height="1066" loading="lazy" }](../shows/2011-12-cantigny/index.md)
+[![A white red-roofed structure stands on tall gray rock-like columns above blue water and small boats.](../assets/images/shows/2011-12-cantigny/photos/waterfront_rocky_structure_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/waterfront_rocky_structure_2011.webp)
 
-<figcaption><em>Waterfront structure. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Waterfront structure. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [16th Annual LEGO Christmas Show - Warrenville, IL, December 2017](../shows/2017-12-warrenville_lego_christmas/index.md)
-
 <figure markdown="1">
 
-[![Brown sailing ships moor beside the gray walls and blue-roofed towers of a brick-built castle.](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/castle_harbor_2017.webp){ width="1600" height="1066" loading="lazy" }](../shows/2017-12-warrenville_lego_christmas/index.md)
+[![Brown sailing ships moor beside the gray walls and blue-roofed towers of a brick-built castle.](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/castle_harbor_2017.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2017-12-warrenville_lego_christmas/photos/castle_harbor_2017.webp)
 
-<figcaption><em>Sailing ships at the castle harbor. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [16th Annual LEGO Christmas Show - Warrenville, IL, December 2017](../shows/2017-12-warrenville_lego_christmas/index.md). Sailing ships at the castle harbor. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Chicago Choral Artists Fundraiser Show - River Forest, IL, February 2018](../shows/2018-02-choral_fundraiser/index.md)
-
 <figure markdown="1">
 
-[![A minifigure paddles a red kayak through a brick-built stream.](../assets/images/shows/2018-02-choral_fundraiser/photos/red_kayak_2018.webp){ width="1600" height="1066" loading="lazy" }](../shows/2018-02-choral_fundraiser/index.md)
+[![A minifigure paddles a red kayak through a brick-built stream.](../assets/images/shows/2018-02-choral_fundraiser/photos/red_kayak_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-02-choral_fundraiser/photos/red_kayak_2018.webp)
 
-<figcaption><em>Red kayak. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [Chicago Choral Artists Fundraiser Show - River Forest, IL, February 2018](../shows/2018-02-choral_fundraiser/index.md). Red kayak. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Tinley Park Public Library, October 2018](../shows/2018-10-tinley_park/index.md)
-
 <figure markdown="1">
 
-[![Brick-built buildings line a waterside boardwalk with palm trees, minifigures, and a red kayak propped at a doorway.](../assets/images/shows/2018-10-tinley_park/photos/boardwalk_and_kayak_2018.webp){ width="1600" height="1066" loading="lazy" }](../shows/2018-10-tinley_park/index.md)
+[![Brick-built buildings line a waterside boardwalk with palm trees, minifigures, and a red kayak propped at a doorway.](../assets/images/shows/2018-10-tinley_park/photos/boardwalk_and_kayak_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-10-tinley_park/photos/boardwalk_and_kayak_2018.webp)
 
-<figcaption><em>Boardwalk and kayak. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [Tinley Park Public Library, October 2018](../shows/2018-10-tinley_park/index.md). Boardwalk and kayak. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Tinley Park Public Library, October 2018](../shows/2018-10-tinley_park/index.md)
-
 <figure markdown="1">
 
-[![A brown sailing ship sits beneath a green bridge across blue water.](../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge_2018.webp){ width="1600" height="1066" loading="lazy" }](../shows/2018-10-tinley_park/index.md)
+[![A brown sailing ship sits beneath a green bridge across blue water.](../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-10-tinley_park/photos/sailing_ship_under_the_bridge_2018.webp)
 
-<figcaption><em>Sailing ship under the bridge. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [Tinley Park Public Library, October 2018](../shows/2018-10-tinley_park/index.md). Sailing ship under the bridge. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [17th Annual LEGO Christmas Show - Cantigny, December 2018](../shows/2018-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![A brown sailing ship rests on a blue base beneath a green bridge.](../assets/images/shows/2018-12-cantigny/photos/ship_under_the_rail_bridge_2018.webp){ width="1600" height="1066" loading="lazy" }](../shows/2018-12-cantigny/index.md)
+[![A brown sailing ship rests on a blue base beneath a green bridge.](../assets/images/shows/2018-12-cantigny/photos/ship_under_the_rail_bridge_2018.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2018-12-cantigny/photos/ship_under_the_rail_bridge_2018.webp)
 
-<figcaption><em>Ship beneath the rail bridge. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [17th Annual LEGO Christmas Show - Cantigny, December 2018](../shows/2018-12-cantigny/index.md). Ship beneath the rail bridge. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [18th Annual LEGO Christmas Show - Cantigny, December 2019](../shows/2019-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![Trees, paths, and low brick-built walls surround several blue pools.](../assets/images/shows/2019-12-cantigny/photos/garden_pools_2019.webp){ width="1600" height="1066" loading="lazy" }](../shows/2019-12-cantigny/index.md)
+[![Trees, paths, and low brick-built walls surround several blue pools.](../assets/images/shows/2019-12-cantigny/photos/garden_pools_2019.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2019-12-cantigny/photos/garden_pools_2019.webp)
 
-<figcaption><em>Garden pools. Credit: NILTC Facebook album.</em></figcaption>
+<figcaption markdown="1"><em>From [18th Annual LEGO Christmas Show - Cantigny, December 2019](../shows/2019-12-cantigny/index.md). Garden pools. Credit: NILTC Facebook album.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Nebraska Brick Days, July 2021](../shows/2021-07-brick_days/index.md)
-
 <figure markdown="1">
 
-[![Penguins perch on white ice above blue water inside a glass-fronted model habitat.](../assets/images/shows/2021-07-brick_days/photos/ice_and_snow_diorama_2021.webp){ width="828" height="621" loading="lazy" }](../shows/2021-07-brick_days/index.md)
+[![Penguins perch on white ice above blue water inside a glass-fronted model habitat.](../assets/images/shows/2021-07-brick_days/photos/ice_and_snow_diorama_2021.webp){ width="828" height="621" loading="lazy" }](../assets/images/shows/2021-07-brick_days/photos/ice_and_snow_diorama_2021.webp)
 
-<figcaption><em>Penguins in a model habitat. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Nebraska Brick Days, July 2021](../shows/2021-07-brick_days/index.md). Penguins in a model habitat. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Poplar Creek Public Library, March 2022](../shows/2022-03-streamwood/index.md)
-
 <figure markdown="1">
 
-[![A round fountain ringed by gray sculptures, pink flowers, and visitors.](../assets/images/shows/2022-03-streamwood/photos/fountain_sculptures_2022.webp){ width="1528" height="1600" loading="lazy" }](../shows/2022-03-streamwood/index.md)
+[![A round fountain ringed by gray sculptures, pink flowers, and visitors.](../assets/images/shows/2022-03-streamwood/photos/fountain_sculptures_2022.webp){ width="1528" height="1600" loading="lazy" }](../assets/images/shows/2022-03-streamwood/photos/fountain_sculptures_2022.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Poplar Creek Public Library, March 2022](../shows/2022-03-streamwood/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Brick Days Omaha, April 2022](../shows/2022-04-brick_days/index.md)
-
 <figure markdown="1">
 
-[![A brick-built aquarium with a black octopus, yellow fish, pink coral, and a model train visible through the side.](../assets/images/shows/2022-04-brick_days/photos/coral_reef_aquarium_display_2022.webp){ width="1600" height="1202" loading="lazy" }](../shows/2022-04-brick_days/index.md)
+[![A brick-built aquarium with a black octopus, yellow fish, pink coral, and a model train visible through the side.](../assets/images/shows/2022-04-brick_days/photos/coral_reef_aquarium_display_2022.webp){ width="1600" height="1202" loading="lazy" }](../assets/images/shows/2022-04-brick_days/photos/coral_reef_aquarium_display_2022.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brick Days Omaha, April 2022](../shows/2022-04-brick_days/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Arlington Heights Memorial Library, December 2025](../shows/2025-12-arlington_heights/index.md)
-
 <figure markdown="1">
 
-[![A white-and-blue brick-built sailboat with a tan sail and cargo rests on blue water beside a brown dock and dense green trees.](../assets/images/shows/2025-12-arlington_heights/photos/arlington_sailboat_2025.webp){ width="900" height="1600" loading="lazy" }](../shows/2025-12-arlington_heights/index.md)
+[![A white-and-blue brick-built sailboat with a tan sail and cargo rests on blue water beside a brown dock and dense green trees.](../assets/images/shows/2025-12-arlington_heights/photos/arlington_sailboat_2025.webp){ width="900" height="1600" loading="lazy" }](../assets/images/shows/2025-12-arlington_heights/photos/arlington_sailboat_2025.webp)
 
-<figcaption><em>Woodland harbor. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, December 2025](../shows/2025-12-arlington_heights/index.md). Woodland harbor. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Cary Area Public Library, September 2022](../shows/2022-09-cary/index.md)
-
 <figure markdown="1">
 
-[![A white arched bridge over a blue stream between two green banks.](../assets/images/shows/2022-09-cary/photos/white_arch_bridge_2022.webp){ width="960" height="910" loading="lazy" }](../shows/2022-09-cary/index.md)
+[![A white arched bridge over a blue stream between two green banks.](../assets/images/shows/2022-09-cary/photos/white_arch_bridge_2022.webp){ width="960" height="910" loading="lazy" }](../assets/images/shows/2022-09-cary/photos/white_arch_bridge_2022.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Cary Area Public Library, September 2022](../shows/2022-09-cary/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Nicholas Conservatory &amp; Gardens, January 2023](../shows/2023-01-nicholas_conservatory/index.md)
-
 <figure markdown="1">
 
-[![Three small boats float in a rectangular pond framed by orange trees.](../assets/images/shows/2023-01-nicholas_conservatory/photos/boats_and_autumn_trees_2023.webp){ width="960" height="638" loading="lazy" }](../shows/2023-01-nicholas_conservatory/index.md)
+[![Three small boats float in a rectangular pond framed by orange trees.](../assets/images/shows/2023-01-nicholas_conservatory/photos/boats_and_autumn_trees_2023.webp){ width="960" height="638" loading="lazy" }](../assets/images/shows/2023-01-nicholas_conservatory/photos/boats_and_autumn_trees_2023.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Nicholas Conservatory &amp; Gardens, January 2023](../shows/2023-01-nicholas_conservatory/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Bartlett Public Library District, February 2023](../shows/2023-02-bartlett/index.md)
-
 <figure markdown="1">
 
-[![A sailboat with cream sails crosses blue water beside a landscaped shore.](../assets/images/shows/2023-02-bartlett/photos/lakeside_sailboat_2023.webp){ width="1286" height="1600" loading="lazy" }](../shows/2023-02-bartlett/index.md)
+[![A sailboat with cream sails crosses blue water beside a landscaped shore.](../assets/images/shows/2023-02-bartlett/photos/lakeside_sailboat_2023.webp){ width="1286" height="1600" loading="lazy" }](../assets/images/shows/2023-02-bartlett/photos/lakeside_sailboat_2023.webp)
 
-<figcaption><em>Credit: NILTC Instagram post.</em></figcaption>
+<figcaption markdown="1"><em>From [Bartlett Public Library District, February 2023](../shows/2023-02-bartlett/index.md). Credit: NILTC Instagram post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Villa Park Public Library, March 2023](../shows/2023-03-villa_park/index.md)
-
 <figure markdown="1">
 
-[![Minifigures gather around a brick-built hot tub with translucent blue water.](../assets/images/shows/2023-03-villa_park/photos/brick_built_hot_tub_2023.webp){ width="1200" height="1600" loading="lazy" }](../shows/2023-03-villa_park/index.md)
+[![Minifigures gather around a brick-built hot tub with translucent blue water.](../assets/images/shows/2023-03-villa_park/photos/brick_built_hot_tub_2023.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2023-03-villa_park/photos/brick_built_hot_tub_2023.webp)
 
-<figcaption><em>Brick-built hot tub. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Villa Park Public Library, March 2023](../shows/2023-03-villa_park/index.md). Brick-built hot tub. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Morton Arboretum, February 2024](../shows/2024-02-morton_arboretum/index.md)
-
 <figure markdown="1">
 
-[![Snow-covered trees surround a brick-built watermill beside a dark stream and railway.](../assets/images/shows/2024-02-morton_arboretum/photos/snowy_watermill_and_stream_2024.webp){ width="864" height="1042" loading="lazy" }](../shows/2024-02-morton_arboretum/index.md)
+[![Snow-covered trees surround a brick-built watermill beside a dark stream and railway.](../assets/images/shows/2024-02-morton_arboretum/photos/snowy_watermill_and_stream_2024.webp){ width="864" height="1042" loading="lazy" }](../assets/images/shows/2024-02-morton_arboretum/photos/snowy_watermill_and_stream_2024.webp)
 
-<figcaption><em>Snowy watermill and stream. Credit: NILTC Instagram post.</em></figcaption>
+<figcaption markdown="1"><em>From [Morton Arboretum, February 2024](../shows/2024-02-morton_arboretum/index.md). Snowy watermill and stream. Credit: NILTC Instagram post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md)
-
 <figure markdown="1">
 
-[![A minifigure boat crew aboard a blue and black ship.](../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp){ width="1600" height="1200" loading="lazy" }](../shows/2008-12-cantigny/index.md)
+[![A minifigure boat crew aboard a blue and black ship.](../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp)
 
-<figcaption><em>Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Cantigny Christmas Show, December 2008](../shows/2008-12-cantigny/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Brickworld - Chicago, June 2024](../shows/2024-06-brickworld/index.md)
-
 <figure markdown="1">
 
-[![A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies.](../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp){ width="1440" height="1080" loading="lazy" }](../shows/2024-06-brickworld/index.md)
+[![A red-and-black LEGO race boat with fluorescent lime propellers stands beside two Brickworld 2024 competition trophies.](../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp){ width="1440" height="1080" loading="lazy" }](../assets/images/shows/2024-06-brickworld/photos/racing_boat_and_trophies_2024.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2024](../shows/2024-06-brickworld/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Brick Days Omaha, April 2025](../shows/2025-04-brick_days/index.md)
-
 <figure markdown="1">
 
-[![A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge.](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp){ width="1600" height="819" loading="lazy" }](../shows/2025-04-brick_days/index.md)
+[![A brown LEGO ship with red shields on its hull passes a gray castle and a stone bridge.](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp){ width="1600" height="819" loading="lazy" }](../assets/images/shows/2025-04-brick_days/photos/ship_at_castle_2025.webp)
 
-<figcaption><em>Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Brick Days Omaha, April 2025](../shows/2025-04-brick_days/index.md). Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md)
-
 <figure markdown="1">
 
-[![Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village.](../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp){ width="1440" height="1089" loading="lazy" }](../shows/2025-06-brickworld/index.md)
+[![Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village.](../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp){ width="1440" height="1089" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp)
 
-<figcaption><em>Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md). Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md)
-
 <figure markdown="1">
 
-[![A brown sailing ship floats on blue bricks below a gray castle and green hills.](../assets/images/shows/2025-09-barrington/photos/ship_below_the_castle_2025.webp){ width="1080" height="1351" loading="lazy" }](../shows/2025-09-barrington/index.md)
+[![A brown sailing ship floats on blue bricks below a gray castle and green hills.](../assets/images/shows/2025-09-barrington/photos/ship_below_the_castle_2025.webp){ width="1080" height="1351" loading="lazy" }](../assets/images/shows/2025-09-barrington/photos/ship_below_the_castle_2025.webp)
 
-<figcaption><em>Sailing ship below the castle. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md). Sailing ship below the castle. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Arlington Heights Memorial Library, December 2025](../shows/2025-12-arlington_heights/index.md)
-
 <figure markdown="1">
 
-[![A blue brick-built pond is bordered by woods and a sandy shore.](../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp){ width="810" height="1013" loading="lazy" }](../shows/2025-12-arlington_heights/index.md)
+[![A blue brick-built pond is bordered by woods and a sandy shore.](../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp){ width="810" height="1013" loading="lazy" }](../assets/images/shows/2025-12-arlington_heights/photos/woodland_pool_2025.webp)
 
-<figcaption><em>Woodland pool. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Arlington Heights Memorial Library, December 2025](../shows/2025-12-arlington_heights/index.md). Woodland pool. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Morton Arboretum, January 2026](../shows/2026-01-morton_arboretum/index.md)
-
 <figure markdown="1">
 
-[![A white sailboat on a turquoise LEGO waterway beside dense green and yellow woodland, a gray rocky crag, parallel railway tracks, and blue viaduct arches.](../assets/images/shows/2026-01-morton_arboretum/photos/morton_woodland_waterway_2026.webp){ width="1200" height="1600" loading="lazy" }](../shows/2026-01-morton_arboretum/index.md)
+[![A white sailboat on a turquoise LEGO waterway beside dense green and yellow woodland, a gray rocky crag, parallel railway tracks, and blue viaduct arches.](../assets/images/shows/2026-01-morton_arboretum/photos/morton_woodland_waterway_2026.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2026-01-morton_arboretum/photos/morton_woodland_waterway_2026.webp)
 
-<figcaption><em>Woodland waterway and viaduct. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Morton Arboretum, January 2026](../shows/2026-01-morton_arboretum/index.md). Woodland waterway and viaduct. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md)
-
 <figure markdown="1">
 
-[![A gray LEGO watermill with a red wheel sits beside dark water and snow-covered trees.](../assets/images/shows/2026-03-aurora/photos/snowy_watermill_2026.webp){ width="1440" height="1440" loading="lazy" }](../shows/2026-03-aurora/index.md)
+[![A gray LEGO watermill with a red wheel sits beside dark water and snow-covered trees.](../assets/images/shows/2026-03-aurora/photos/snowy_watermill_2026.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/snowy_watermill_2026.webp)
 
-<figcaption><em>Snowy watermill. Credit: NILTC Facebook post.</em></figcaption>
+<figcaption markdown="1"><em>From [Aurora Public Library - Santori Branch, March 2026](../shows/2026-03-aurora/index.md). Snowy watermill. Credit: NILTC Facebook post.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Wheaton Public Library, April 2026](../shows/2026-04-wheaton/index.md)
-
 <figure markdown="1">
 
-[![A tan-and-brown brick-built sailboat named Eloise with white sails, black rigging, and two minifigures on blue brick water.](../assets/images/shows/2026-04-wheaton/photos/wheaton_eloise_2026.webp){ width="1520" height="1600" loading="lazy" }](../shows/2026-04-wheaton/index.md)
+[![A tan-and-brown brick-built sailboat named Eloise with white sails, black rigging, and two minifigures on blue brick water.](../assets/images/shows/2026-04-wheaton/photos/wheaton_eloise_2026.webp){ width="1520" height="1600" loading="lazy" }](../assets/images/shows/2026-04-wheaton/photos/wheaton_eloise_2026.webp)
 
-<figcaption><em>Eloise under sail. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Wheaton Public Library, April 2026](../shows/2026-04-wheaton/index.md). Eloise under sail. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Northbrook Public Library, October 2026](../shows/2026-10-northbrook/index.md)
-
 <figure markdown="1">
 
-[![Hat-wearing minifigures with brown paddles gather beside a white doorway and a tan boat on green brick terrain.](../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp){ width="1600" height="1200" loading="lazy" }](../shows/2026-10-northbrook/index.md)
+[![Hat-wearing minifigures with brown paddles gather beside a white doorway and a tan boat on green brick terrain.](../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-10-northbrook/photos/northbrook_boating_2026.webp)
 
-<figcaption><em>Boating party. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Northbrook Public Library, October 2026](../shows/2026-10-northbrook/index.md). Boating party. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Downers Grove Public Library, November 2026](../shows/2026-11-downers_grove/index.md)
-
 <figure markdown="1">
 
-[![Snow-covered evergreens and railway tracks surround a dark stream and a model watermill.](../assets/images/shows/2026-11-downers_grove/photos/snowy_watermill_2026.webp){ width="1600" height="1200" loading="lazy" }](../shows/2026-11-downers_grove/index.md)
+[![Snow-covered evergreens and railway tracks surround a dark stream and a model watermill.](../assets/images/shows/2026-11-downers_grove/photos/snowy_watermill_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-11-downers_grove/photos/snowy_watermill_2026.webp)
 
-<figcaption><em>Watermill in the snow. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Downers Grove Public Library, November 2026](../shows/2026-11-downers_grove/index.md). Watermill in the snow. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md)
-
 <figure markdown="1">
 
-[![A white-and-blue brick-built yacht on blue water with minifigures, an orca, a gray whale, a dolphin, and a shark beside a railway and street.](../assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp){ width="1600" height="1200" loading="lazy" }](../shows/2025-09-barrington/index.md)
+[![A white-and-blue brick-built yacht on blue water with minifigures, an orca, a gray whale, a dolphin, and a shark beside a railway and street.](../assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2025-09-barrington/photos/barrington_harbor_2025.webp)
 
-<figcaption><em>Whales in the harbor. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md). Whales in the harbor. Credit: NILTC archive.</em></figcaption>
 
 </figure>
 
-</section>
-
-<section markdown="1">
-
-## [Crystal Lake Public Library, September 2011](../shows/2011-09-crystal_lake/index.md)
-
 <figure markdown="1">
 
-[![A large brown LEGO vessel and smaller boats occupy blue water beside gray waterfront walls and a quay.](../assets/images/shows/2011-09-crystal_lake/photos/waterfront_vessel_and_boats_2011.webp){ width="1600" height="1066" loading="lazy" }](../shows/2011-09-crystal_lake/index.md)
+[![A large brown LEGO vessel and smaller boats occupy blue water beside gray waterfront walls and a quay.](../assets/images/shows/2011-09-crystal_lake/photos/waterfront_vessel_and_boats_2011.webp){ width="1600" height="1066" loading="lazy" }](../assets/images/shows/2011-09-crystal_lake/photos/waterfront_vessel_and_boats_2011.webp)
 
-<figcaption><em>Waterfront and boats. Credit: Brickshelf (Kevin K.).</em></figcaption>
+<figcaption markdown="1"><em>From [Crystal Lake Public Library, September 2011](../shows/2011-09-crystal_lake/index.md). Waterfront and boats. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
-
-</section>
 
 </div>
 

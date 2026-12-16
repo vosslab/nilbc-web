@@ -131,8 +131,8 @@ Council Bluffs, IA
 ## External links
 
 - [Brick Days newsletter](https://www.lolugclub.org/wp-content/uploads/2018/01/Nebraska-Brick-Days-Newsletter.pdf)
-- [Adam Stasiek’s photo of the club’s Union Pacific SD70](https://www.flickr.com/photos/stash2sixx/26890853918/)
-- [Adam Stasiek’s convention photos from multiple exhibitors](https://www.flickr.com/photos/stash2sixx/albums/72157664595927747/)
+- [Adam Stasiek's photo of the club's Union Pacific SD70](https://www.flickr.com/photos/stash2sixx/26890853918/)
+- [Adam Stasiek's convention photos from multiple exhibitors](https://www.flickr.com/photos/stash2sixx/albums/72157664595927747/)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

@@ -713,21 +713,21 @@
   images:
   - path: assets/images/shows/2016-06-brickworld/photos/paris_night_2016.webp
     alt: A brick-built Eiffel Tower strung with white lights rises above a plaza of Parisian buildings at night.
-    caption: Jim Pirzyk’s illuminated Eiffel Tower.
+    caption: Jim Pirzyk's illuminated Eiffel Tower.
     credit: NILTC
     width: 900
     height: 600
     gallery: true
   - path: assets/images/shows/2016-06-brickworld/photos/battle_of_heartlake_2016.webp
     alt: Colorful dragons and vehicles flank a row of buildings across a brick-built canal and sandy terrain.
-    caption: Chris Rozek’s Battle of Heartlake display.
+    caption: Chris Rozek's Battle of Heartlake display.
     credit: Chris Rozek / NILTC website
     width: 1600
     height: 500
     preserve_aspect_ratio: true
   - path: assets/images/shows/2016-06-brickworld/photos/metra_locomotive_2016.webp
     alt: A blue and orange brick-built Metra locomotive with red and white stripes on the nose.
-    caption: The club’s brick-built Metra locomotive.
+    caption: The club's brick-built Metra locomotive.
     credit: NILTC website
     width: 900
     height: 600
@@ -1165,21 +1165,21 @@
   - path: assets/images/shows/2026-04-brick_days/photos/brick_days_illuminated_industrial_cutaway_2026.webp
     alt: A gray LEGO industrial cutaway with a glowing green column, yellow-railed platforms, pipes, minifigures,
       and a raised grated walkway.
-    caption: The club’s illuminated industrial cutaway.
+    caption: The club's illuminated industrial cutaway.
     credit: NILTC archive
     width: 1600
     height: 887
   - path: assets/images/shows/2026-04-brick_days/photos/brick_days_space_tanker_2026.webp
     alt: A long gray LEGO spacecraft with four rounded tanks, a yellow truss frame, dense pipework, and
       smaller models displayed behind it.
-    caption: Derek Rhodes’s Hyperion Starfuel Tanker.
+    caption: Derek Rhodes's Hyperion Starfuel Tanker.
     credit: NILTC archive
     width: 1600
     height: 897
   - path: assets/images/shows/2026-04-brick_days/photos/brick_days_space_railway_lighting_2026.webp
     alt: Spacecraft models on raised stands beside curving model railway track and ribbed hoops, illuminated
       in blue-violet light with bright green and orange details.
-    caption: Roger Snow’s space railway under blacklight.
+    caption: Roger Snow's space railway under blacklight.
     credit: NILTC archive
     width: 1251
     height: 1600
@@ -1234,7 +1234,7 @@
   archive_images:
   - path: assets/images/shows/2026-04-brick_days/photos/blacklight_train_2026.webp
     alt: A bright green model train blurs past a ribbed tunnel beneath blue and violet lights, with spacecraft overhead.
-    caption: A train on Roger Snow’s space railway.
+    caption: A train on Roger Snow's space railway.
     credit: NILTC Facebook post
     width: 1320
     height: 938
@@ -1267,6 +1267,32 @@
     width: 1600
     height: 733
     gallery: true
+  - path: assets/images/shows/2025-06-brickworld/photos/snow_palace_with_lit_courtyard_2025.webp
+    alt: Turquoise light shines through a white model palace with domed towers and snowy walls.
+    caption: Snow palace with a lit courtyard.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1000
+  - path: assets/images/shows/2025-06-brickworld/photos/brick_built_sudoku_board_2025.webp
+    alt: A large brick-built Sudoku board stands beside numbered pieces and a sign explaining the rules.
+    caption: Matt De Lanoy's playable Sudoku board.
+    credit: NILTC Discord post
+    width: 1600
+    height: 840
+  - path: assets/images/shows/2025-06-brickworld/photos/red_convertible_on_the_winter_main_street_2025.webp
+    alt: A red convertible passes blue storefronts and snow-covered evergreen trees beneath the club banner.
+    caption: A red convertible on the winter display's main street.
+    credit: NILTC Discord post
+    width: 921
+    height: 1600
+    preserve_aspect_ratio: true
+  - path: assets/images/shows/2025-06-brickworld/photos/green_towers_with_skybridges_2025.webp
+    alt: Two tall brick-built towers with green frames and gold spires are joined by enclosed walkways.
+    caption: Kevin Koehler's KLX Towers.
+    credit: NILTC Discord post
+    width: 1132
+    height: 1600
+    preserve_aspect_ratio: true
   - path: assets/images/shows/2025-06-brickworld/photos/multicolored_animal_2025.webp
     alt: A large multicolored brick-built animal stands among rows of smaller figures beside curved railway tracks.
     credit: NILTC Facebook post
@@ -1277,18 +1303,8 @@
     credit: NILTC Facebook post
     width: 1440
     height: 1089
-  - path: assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp
-    alt: A close-up of a medieval LEGO cottage with a reddish-brown tiled roof, timber framing, and gray stonework.
-    credit: NILTC Facebook post
-    width: 1440
-    height: 1089
   - path: assets/images/shows/2025-06-brickworld/photos/village_market_2025.webp
     alt: Striped market stalls and minifigure shoppers fill a wooded LEGO village square.
-    credit: NILTC Facebook post
-    width: 1440
-    height: 1089
-  - path: assets/images/shows/2025-06-brickworld/photos/livestock_pen_2025.webp
-    alt: LEGO cattle and a pink pig stand in a fenced pen beneath a yellow tree beside a blue-roofed building.
     credit: NILTC Facebook post
     width: 1440
     height: 1089
@@ -1297,11 +1313,6 @@
     credit: NILTC Facebook post
     width: 1440
     height: 1085
-  - path: assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp
-    alt: Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village.
-    credit: NILTC Facebook post
-    width: 1440
-    height: 1089
   - path: assets/images/shows/2025-06-brickworld/photos/flowering_castle_wall_2025.webp
     alt: White flowering vines climb a gray LEGO castle wall with battlements and a bridge over its blue moat.
     credit: NILTC Facebook post
@@ -1315,6 +1326,22 @@
   - path: assets/images/shows/2025-06-brickworld/photos/swordsman_riding_spider_2025.webp
     alt: A green-faced minifigure with a sword rides a large black spider in a brick-built forest.
     caption: Spider-riding swordsman.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1089
+  archive_images:
+  - path: assets/images/shows/2025-06-brickworld/photos/medieval_cottage_2025.webp
+    alt: A close-up of a medieval LEGO cottage with a reddish-brown tiled roof, timber framing, and gray stonework.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1089
+  - path: assets/images/shows/2025-06-brickworld/photos/livestock_pen_2025.webp
+    alt: LEGO cattle and a pink pig stand in a fenced pen beneath a yellow tree beside a blue-roofed building.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1089
+  - path: assets/images/shows/2025-06-brickworld/photos/village_well_2025.webp
+    alt: Minifigures wash clothes in tubs beside a roofed stone trough in a LEGO village.
     credit: NILTC Facebook post
     width: 1440
     height: 1089
@@ -1336,6 +1363,13 @@
     width: 1600
     height: 900
     gallery: true
+  - path: assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp
+    alt: Club members pose behind a long display of brick-built buildings and railway scenery.
+    caption: Club members behind the display.
+    credit: NILTC Discord post
+    width: 1600
+    height: 747
+    preserve_aspect_ratio: true
   - path: assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp
     alt: Snow-covered brick-built evergreen trees around a dark river, with a pale gray railway bridge
       on red-brown piers and a smaller brown trestle bridge upstream.
@@ -1392,12 +1426,6 @@
     credit: NILTC Facebook post
     width: 1440
     height: 1440
-  - path: assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp
-    alt: Two white and blue futuristic aircraft rest on gray baseplates.
-    caption: White and blue model aircraft.
-    credit: NILTC Facebook post
-    width: 1440
-    height: 1440
   - path: assets/images/shows/2026-03-aurora/photos/interstellar_spaceship_variations_2026.webp
     alt: "Three rows of colorful spacecraft reinterpret one LEGO Interstellar Spaceship design."
     caption: "Interstellar Spaceship variations inspired by different LEGO themes."
@@ -1405,6 +1433,12 @@
     width: 1200
     height: 1600
   archive_images:
+  - path: assets/images/shows/2026-03-aurora/photos/white_model_aircraft_2026.webp
+    alt: Two white and blue futuristic aircraft rest on gray baseplates.
+    caption: White and blue model aircraft.
+    credit: NILTC Facebook post
+    width: 1440
+    height: 1440
   - path: assets/images/shows/2026-03-aurora/photos/figures_on_checkerboard_floor_2026.webp
     alt: Brick-built figures and furniture stand on a black-and-white tiled floor.
     caption: Checkerboard floor scene.
@@ -2221,9 +2255,9 @@
     width: 1600
     height: 1066
     gallery: false
-  - path: assets/images/shows/2011-12-cantigny/photos/railway_station_platform_2011.webp
-    alt: Minifigures gather along a railway platform beside a dark tiled-roof station and parallel tracks.
-    caption: Station platform.
+  - path: assets/images/shows/2011-12-cantigny/photos/holiday_town_overview_2011.webp
+    alt: Buildings surround a Christmas-tree plaza with wrapped gifts, minifigures, and a passing train.
+    caption: Christmas-tree plaza.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -2249,10 +2283,9 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
-  - path: assets/images/shows/2011-12-cantigny/photos/pale_castle_and_hall_2011.webp
-    alt: A large pale castle-like complex has blue pointed roofs, an arched entrance and a long dark-roofed
-      hall beside railway tracks.
-    caption: Pale towers and hall.
+  - path: assets/images/shows/2011-12-cantigny/photos/indiana_jones_adventure_display_2011.webp
+    alt: An Indiana Jones Brick Adventures sign rises above tan ruins and a railway.
+    caption: Indiana Jones Brick Adventures.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -2264,12 +2297,13 @@
     width: 1600
     height: 1066
     gallery: false
-  - path: assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp
-    alt: A brown sailing ship has red emblem-bearing sails, projecting oars, rigging and deck figures.
-    caption: Red-sailed ship.
+  - path: assets/images/shows/2011-12-cantigny/photos/blue_electric_guitar_2011.webp
+    alt: A bright blue brick-built bass guitar with a white pickguard stands upright on a display table.
+    caption: Brick-built Rickenbacker bass.
     credit: Brickshelf (Kevin K.)
-    width: 1600
-    height: 1066
+    width: 1066
+    height: 1600
+    preserve_aspect_ratio: true
     gallery: false
   - path: assets/images/shows/2011-12-cantigny/photos/stone_viaduct_and_ravine_2011.webp
     alt: A gray arched viaduct spans a rocky green ravine and waterway with two orange boats carrying
@@ -2514,10 +2548,10 @@
     width: 1600
     height: 1066
     gallery: false
-  - path: assets/images/shows/2011-12-cantigny/photos/indiana_jones_adventure_display_2011.webp
-    alt: An Indiana Jones Brick Adventures mosaic sign rises above a tan architectural display and surrounding
-      railway.
-    caption: Adventure display.
+  - path: assets/images/shows/2011-12-cantigny/photos/pale_castle_and_hall_2011.webp
+    alt: A large pale castle-like complex has blue pointed roofs, an arched entrance and a long dark-roofed
+      hall beside railway tracks.
+    caption: Pale towers and hall.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -2529,10 +2563,9 @@
     width: 1600
     height: 1066
     gallery: false
-  - path: assets/images/shows/2011-12-cantigny/photos/holiday_town_overview_2011.webp
-    alt: Model streets and buildings surround a Christmas-tree plaza with oversized presents, figures
-      and a foreground train.
-    caption: Holiday town.
+  - path: assets/images/shows/2011-12-cantigny/photos/railway_station_platform_2011.webp
+    alt: Minifigures gather along a railway platform beside a dark tiled-roof station and parallel tracks.
+    caption: Station platform.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -2697,12 +2730,12 @@
     width: 1600
     height: 1066
     gallery: false
-  - path: assets/images/shows/2011-12-cantigny/photos/blue_electric_guitar_2011.webp
-    alt: A tall blue-and-white brick-built stringed-instrument model rests upright on a black stand.
-    caption: Blue instrument model.
+  - path: assets/images/shows/2011-12-cantigny/photos/red_sailed_ship_2011.webp
+    alt: A brown sailing ship has red emblem-bearing sails, projecting oars, rigging and deck figures.
+    caption: Red-sailed ship.
     credit: Brickshelf (Kevin K.)
-    width: 1066
-    height: 1600
+    width: 1600
+    height: 1066
     gallery: false
   - path: assets/images/shows/2011-12-cantigny/photos/red_hot_rod_2011.webp
     alt: A red model car with white wheels has exposed engine components in its front compartment.
@@ -3649,7 +3682,7 @@
     height: 1066
   - path: assets/images/shows/2019-09-schaumburg/photos/club_members_with_brick_guitars_2019.webp
     alt: A group poses behind blue, white, and red brick-built guitars beneath the club banner.
-    caption: Three brick-built guitars, including Chris Rozek’s white Flying V.
+    caption: Three brick-built guitars, including Chris Rozek's white Flying V.
     credit: NILTC website
     width: 958
     height: 701
@@ -3881,7 +3914,7 @@
     height: 341
   - path: assets/images/shows/2024-03-mount_prospect/photos/three_brick_skyscrapers_2024.webp
     alt: Three brick-built skyscrapers with orange bands, a dark spire and a red facade stand side by side.
-    caption: Three towers from the club’s city skyline.
+    caption: Three towers from the club's city skyline.
     credit: NILTC Discord post
     width: 1600
     height: 1270
@@ -3890,7 +3923,7 @@
   - path: assets/images/shows/2024-06-brickworld/photos/illuminated_green_towers_2024.webp
     alt: Rows of glowing windows show through the green brick-built skyscraper frames against the dark convention
       hall.
-    caption: Kevin Koehler’s KLX Towers after dark.
+    caption: Kevin Koehler's KLX Towers after dark.
     credit: NILTC Instagram post
     width: 672
     height: 841
@@ -3970,7 +4003,7 @@
   - path: assets/images/shows/2024-09-geneva/photos/geneva_library_model_2024.webp
     alt: A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands
       beside the railway.
-    caption: Geneva Public Library in bricks.
+    caption: Geneva Public Library's Seventh Street building.
     credit: NILTC Instagram post
     width: 1440
     height: 1440
@@ -4195,8 +4228,9 @@
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
-  - path: assets/images/shows/2004-03-high_wheeler/photos/black_frisco_steam_locomotive_2004.webp
-    alt: A black Frisco steam locomotive on the exhibit track.
+  - path: assets/images/shows/2004-03-high_wheeler/photos/adjusting_the_raised_road_2004.webp
+    alt: A club member reaches beneath a raised model road above a black steam locomotive.
+    caption: Adjusting the road over the railway.
     credit: Brickshelf (Kenn)
     width: 640
     height: 480
@@ -4228,6 +4262,11 @@
     width: 640
     height: 480
   archive_images:
+  - path: assets/images/shows/2004-03-high_wheeler/photos/black_frisco_steam_locomotive_2004.webp
+    alt: A black Frisco steam locomotive on the exhibit track.
+    credit: Brickshelf (Kenn)
+    width: 640
+    height: 480
   - path: "assets/images/shows/2004-03-high_wheeler/photos/high_wheeler_layout_plan.webp"
     alt: "Color-coded track plan with a loop around two open areas and a switching yard in the center."
     caption: "Original planning drawing for the club display."
@@ -4892,8 +4931,8 @@
     width: 890
     height: 668
   - path: assets/images/shows/2005-09-southland_model_train/photos/stormtroopers_at_the_caf_2005.webp
-    alt: "Stormtroopers sit at an outdoor café table."
-    caption: "Stormtroopers at the café"
+    alt: "Stormtroopers sit at an outdoor cafe table."
+    caption: "Stormtroopers at the cafe"
     credit: "Brickshelf"
     width: 890
     height: 668
@@ -5563,6 +5602,7 @@
     height: 540
   - path: assets/images/shows/2007-03-all_american_railroad/photos/sears_tower_layout_2007.webp
     alt: A tall black model of the Sears Tower in the exhibit hall.
+    caption: Chicago's Sears Tower.
     credit: Brickshelf (Kenn)
     width: 600
     height: 800
@@ -5578,7 +5618,7 @@
     height: 540
   - path: assets/images/shows/2007-03-all_american_railroad/photos/tatooine_street_scene_2007.webp
     alt: Small vehicles and minifigures gather among tan domed buildings in a LEGO Tatooine display.
-    caption: A close view of Tatooine’s domed buildings.
+    caption: A close view of Tatooine's domed buildings.
     credit: Brickshelf (Matt DeLanoy)
     width: 720
     height: 540
@@ -5666,7 +5706,7 @@
     height: 600
   - path: assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp
     alt: Brown blades spin on a LEGO model of the Fabyan Windmill beside a desert streetscape.
-    caption: Matt DeLanoy’s model of Geneva’s Fabyan Windmill.
+    caption: Matt DeLanoy's model of Geneva's Fabyan Windmill.
     credit: Brickshelf (Matt DeLanoy)
     width: 720
     height: 540
@@ -5971,7 +6011,7 @@
     width: 800
     height: 600
   - path: assets/images/shows/2007-09-southland_model_train/photos/glowing_fireplace_visitor_2007.webp
-    alt: A minifigure leans toward a person’s face in the glowing red bricks of a fireplace.
+    alt: A minifigure leans toward a person's face in the glowing red bricks of a fireplace.
     caption: A visitor appears in the fireplace.
     credit: Brickshelf (Kenn)
     width: 800
@@ -6614,7 +6654,7 @@
     height: 1200
   - path: assets/images/shows/2008-09-arlington_heights/photos/samus_aran_and_zero_suit_2008.webp
     alt: Orange-armored Samus Aran and a blue Zero Suit figure stand beneath blue Metroids in a brick-built display.
-    caption: Matt DeLanoy’s Metroid display with Samus in her armor and Zero Suit.
+    caption: Matt DeLanoy's Metroid display with Samus in her armor and Zero Suit.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
@@ -6727,8 +6767,9 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
-  - path: assets/images/shows/2008-12-cantigny/photos/yellow_village_house_2008.webp
-    alt: A yellow house with a red roof stands by a garden and a white freight car.
+  - path: assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp
+    alt: Minifigures on a service gantry work beside the Millennium Falcon above a white hangar floor.
+    caption: The maintenance crew in Matt De Lanoy's Echo Base hangar.
     credit: Brickshelf (Matt DeLanoy)
     width: 864
     height: 648
@@ -6737,14 +6778,15 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
-  - path: assets/images/shows/2008-12-cantigny/photos/harbor_and_railway_overview_2008.webp
-    alt: A view down the exhibition room with rail lines alongside a blue harbor.
+  - path: assets/images/shows/2008-12-cantigny/photos/club_banner_above_the_display_2008.webp
+    alt: The Northern Illinois LEGO Train Club banner hangs above model buildings, a railway, and a blue airliner.
+    caption: The club banner above the model railway.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
   - path: assets/images/shows/2008-12-cantigny/photos/planet_express_headquarters_2008.webp
     alt: A green delivery ship flies above the red Planet Express headquarters in a LEGO city.
-    caption: Matt DeLanoy’s Planet Express headquarters and delivery ship.
+    caption: Matt DeLanoy's Planet Express headquarters and delivery ship.
     credit: Brickshelf (Matt DeLanoy)
     width: 864
     height: 648
@@ -6753,14 +6795,15 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
-  - path: assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp
-    alt: A minifigure boat crew aboard a blue and black ship.
-    credit: Brickshelf (Kevin K.)
-    width: 1600
-    height: 1200
+  - path: assets/images/shows/2008-12-cantigny/photos/flight_deck_above_the_city_2008.webp
+    alt: An exhibitor stands behind a raised aircraft platform above brick-built city rooftops.
+    caption: A raised flight deck over the city.
+    credit: Brickshelf (Matt DeLanoy)
+    width: 864
+    height: 648
   - path: assets/images/shows/2008-12-cantigny/photos/jawa_sandcrawler_2008.webp
     alt: A tall brown LEGO Jawa Sandcrawler stands on a tan desert layout with Star Wars minifigures.
-    caption: Matt DeLanoy’s Jawa Sandcrawler.
+    caption: Matt DeLanoy's Jawa Sandcrawler.
     credit: Brickshelf (Matt DeLanoy)
     width: 864
     height: 648
@@ -6799,12 +6842,21 @@
     credit: "NILTC Brickshelf archive"
     width: 1600
     height: 1200
-  - path: assets/images/shows/2008-12-cantigny/photos/falcon_maintenance_scene_2008.webp
-    alt: "Minifigures work beneath the Millennium Falcon on a raised platform."
-    caption: "Falcon maintenance scene"
-    credit: "Brickshelf"
+  - path: assets/images/shows/2008-12-cantigny/photos/yellow_village_house_2008.webp
+    alt: A yellow house with a red roof stands by a garden and a white freight car.
+    credit: Brickshelf (Matt DeLanoy)
     width: 864
     height: 648
+  - path: assets/images/shows/2008-12-cantigny/photos/harbor_and_railway_overview_2008.webp
+    alt: A view down the exhibition room with rail lines alongside a blue harbor.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2008-12-cantigny/photos/blue_ship_and_boat_crew_2008.webp
+    alt: A minifigure boat crew aboard a blue and black ship.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2008-12-cantigny/photos/floatplane_at_the_harbor_2008.webp
     alt: "A brick-built floatplane sits on blue water beside a harbor."
     caption: "Floatplane at the harbor"
@@ -7001,13 +7053,12 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
-  - path: assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner_2009.webp
-    alt: A Northern Illinois LEGO Train Club show banner over the Geneva History Center entrance lists April 25
-      and 26.
+  - path: assets/images/shows/2009-04-geneva_history_center/photos/geneva_history_center_club_group_2009.webp
+    alt: Club members pose in two rows under a Northern Illinois LEGO Train Club show banner.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
-    caption: Show banner at the entrance.
+    caption: Club members outside the Geneva History Center.
   - path: assets/images/shows/2009-04-geneva_history_center/photos/fabyan_windmill_and_rail_yard_2009.webp
     alt: A brick-built Fabyan Windmill stands beside rows of trains, including Thomas the Tank Engine.
     caption: The Fabyan Windmill beside the rail yard.
@@ -7037,7 +7088,7 @@
     height: 1067
   - path: assets/images/shows/2009-04-geneva_history_center/photos/august_wilson_house_2009.webp
     alt: A brick-built Prairie-style house has layered gray roofs, red window sills, and flowers along its walls.
-    caption: A model of Geneva’s August Wilson House.
+    caption: A model of Geneva's August Wilson House.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
@@ -7065,6 +7116,13 @@
     width: 1600
     height: 1067
   archive_images:
+  - path: assets/images/shows/2009-04-geneva_history_center/photos/geneva_show_banner_2009.webp
+    alt: A Northern Illinois LEGO Train Club show banner over the Geneva History Center entrance lists April 25
+      and 26.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1067
+    caption: Show banner at the entrance.
   - path: assets/images/shows/2009-04-geneva_history_center/photos/hogwarts_cutaway_castle_2009.webp
     alt: "An open-backed LEGO Hogwarts castle reveals a Great Hall, classrooms, towers and minifigures."
     caption: "A cutaway view of Hogwarts."
@@ -8239,14 +8297,14 @@
     height: 1067
   - path: assets/images/shows/2012-06-brickworld/photos/club_railway_and_brick_guitar_2012.webp
     alt: A blue brick-built guitar rises over a panoramic display of trains, streets, and buildings.
-    caption: The club’s railway layout with a brick-built guitar.
+    caption: The club's railway layout with a brick-built guitar.
     credit: NILTC website
     width: 1600
     height: 380
     preserve_aspect_ratio: true
   - path: assets/images/shows/2012-06-brickworld/photos/neotron_mining_camp_blacklight_2012.webp
     alt: A glowing green curved track curls around a round brick-built tower under blacklight.
-    caption: Roger Snow’s NeotroN Off World Mining Camp.
+    caption: Roger Snow's NeotroN Off World Mining Camp.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
@@ -8320,7 +8378,7 @@
     height: 1067
   - path: assets/images/shows/2014-06-brickworld/photos/springfield_town_panorama_2014.webp
     alt: A panoramic brick-built Springfield includes the Kwik-E-Mart, Krusty Burger, and a railway.
-    caption: Matt De Lanoy’s Springfield on the NILTC layout.
+    caption: Matt De Lanoy's Springfield on the NILTC layout.
     credit: Matt De Lanoy / NILTC website
     width: 1600
     height: 446
@@ -8345,12 +8403,6 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1067
-  - path: assets/images/shows/2014-06-brickworld/photos/adjusting_the_club_city_layout_2014.webp
-    alt: A builder works under a lamp beside the model railway while a person holding a camera watches.
-    caption: Working on the club’s city layout.
-    credit: Brickshelf (Kevin K.)
-    width: 1600
-    height: 1305
   - path: assets/images/shows/2014-06-brickworld/photos/tall_red_apartment_building_2014.webp
     alt: A tall red apartment building surrounded by model streets.
     credit: Brickshelf (Kevin K.)
@@ -8373,8 +8425,14 @@
     height: 1067
   - path: assets/images/shows/2014-06-brickworld/photos/fake_moon_landing_stage_2014.webp
     alt: "A brick-built film stage contains astronauts, a blue Earth backdrop, and a camera rig."
-    caption: "Brian Williams’s Fake Moon Landing Stage."
+    caption: "Brian Williams's Fake Moon Landing Stage."
     credit: "Brickshelf (Kevin K.)"
+    width: 1600
+    height: 1067
+  - path: assets/images/shows/2014-06-brickworld/photos/hogans_heroes_barracks_cutaway_2014.webp
+    alt: A LEGO cutaway reveals lit barracks and furnished rooms beneath a brick-built camp.
+    caption: Brian Williams's Hogan's Heroes diorama.
+    credit: "NILTC archive (ErasureMode)"
     width: 1600
     height: 1067
   archive_images:
@@ -8388,12 +8446,6 @@
     alt: A red-and-silver locomotive passes a row of colorful model stores and delivery trucks.
     caption: A train passes the storefronts.
     credit: Brickshelf (Kevin K.)
-    width: 1600
-    height: 1067
-  - path: assets/images/shows/2014-06-brickworld/photos/hogans_heroes_barracks_cutaway_2014.webp
-    alt: A LEGO cutaway reveals lit barracks and furnished rooms beneath a brick-built camp.
-    caption: Brian Williams’s Hogan’s Heroes diorama.
-    credit: "NILTC archive (ErasureMode)"
     width: 1600
     height: 1067
   - path: assets/images/shows/2014-06-brickworld/photos/ghostbusters_ecto_1_2014.webp
@@ -8412,6 +8464,7 @@
     gallery: true
   - path: assets/images/shows/2022-02-geneva/photos/former_geneva_library_2022.webp
     alt: A brick-built model of the former Geneva Public Library with two minifigures beside the tracks.
+    caption: Geneva Public Library's former James Street building.
     credit: NILTC Facebook post
     width: 960
     height: 720
@@ -8707,6 +8760,7 @@
     height: 682
   - path: assets/images/shows/2022-09-cary/photos/mccormick_museum_2022.webp
     alt: A brick-built model of the Robert R. McCormick Museum with a columned entrance.
+    caption: Robert R. McCormick Museum at Cantigny.
     credit: NILTC Facebook post
     width: 960
     height: 652
@@ -8900,7 +8954,8 @@
   images:
   - path: assets/images/shows/2025-05-joliet/photos/winter_watermill_2025.webp
     alt: A LEGO railway curves past snow-covered evergreens, a watermill and a brown trestle, with passenger cars in the background.
-    credit: NILTC archive
+    caption: A watermill and winter railway in the club layout.
+    credit: NILTC Discord post
     width: 1600
     height: 969
     gallery: true
@@ -9207,11 +9262,12 @@
     credit: NILTC Instagram post
     width: 1280
     height: 1600
-  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh_2023.webp
-    alt: A brown horse pulls a black sleigh with a driver and two passengers across the snow.
-    credit: NILTC Facebook post
-    width: 1600
-    height: 1200
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/measuring_display_tables_2023.webp
+    alt: Two club members measure across bare display tables with a level and clamps in the foreground.
+    caption: Measuring the display tables during Friday setup.
+    credit: NILTC Instagram post
+    width: 1280
+    height: 1600
   - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_and_gold_sleigh_2023.webp
     alt: An ornate red-and-gold sleigh carries gifts past a blue pond.
     credit: NILTC Instagram post
@@ -9240,6 +9296,11 @@
     width: 1280
     height: 1600
   archive_images:
+  - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/horse_drawn_sleigh_2023.webp
+    alt: A brown horse pulls a black sleigh with a driver and two passengers across the snow.
+    credit: NILTC Facebook post
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2023-12-brickworld_holiday_joy/photos/red_sleigh_and_reindeer_2023.webp
     alt: A brick-built reindeer pulls a red sleigh with gifts on a snowy base.
     caption: Red sleigh and reindeer.
@@ -9379,7 +9440,7 @@
     preserve_aspect_ratio: true
   - path: assets/images/shows/2024-05-palatine/photos/conjunction_junction_and_campsite_2024.webp
     alt: A depot marked Conjunction Jct. stands across the tracks from a minifigure campsite among pine trees.
-    caption: Roger Snow’s Conjunction Junction depot, with a campsite beside the tracks.
+    caption: Roger Snow's Conjunction Junction depot, with a campsite beside the tracks.
     credit: NILTC Discord post
     width: 634
     height: 610
@@ -9446,7 +9507,7 @@
     height: 1080
   - path: assets/images/shows/2026-06-brickworld/photos/purple_haunted_mansion_2026.webp
     alt: Skeletons and figures fill the windows and rounded purple towers of a brick-built mansion.
-    caption: Anna Nothnagel’s haunted mansion.
+    caption: Anna Nothnagel's haunted mansion.
     credit: NILTC Facebook post
     width: 1080
     height: 1440
@@ -9745,13 +9806,13 @@
     height: 760
   - path: assets/images/shows/2019-03-brick_days/photos/white_dragon_runner_up_2019.webp
     alt: "A white brick-built dragon stands among red flowers beside its Nebraska Brick Days 2019 runner-up award."
-    caption: "Sarah Kesteloot’s dragons earned a runner-up award."
+    caption: "Sarah Kesteloot's dragons earned a runner-up award."
     credit: "NILTC Facebook post"
     width: 1600
     height: 846
   - path: assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp
     alt: "Railway tracks curve past a dense yellow brick-built cornfield, farm buildings, and a Best Landscaping award."
-    caption: "Jim Pirzyk’s cornfield, which won Brick Model Railroader’s Best Landscaping award."
+    caption: "Jim Pirzyk's cornfield, which won Brick Model Railroader's Best Landscaping award."
     credit: "NILTC Facebook post"
     width: 1600
     height: 779
@@ -10186,8 +10247,8 @@
     width: 960
     height: 720
   - path: assets/images/shows/2019-06-brickworld/photos/club_railway_beside_woodland_2019.webp
-    alt: "Model trains round a curve on the club’s layout beside a brick-built woodland."
-    caption: "The club’s railway during setup."
+    alt: "Model trains round a curve on the club's layout beside a brick-built woodland."
+    caption: "The club's railway during setup."
     credit: "NILTC Facebook post"
     width: 960
     height: 720
@@ -10255,7 +10316,7 @@
     height: 1200
   - path: assets/images/shows/2019-04-mount_prospect/photos/church_and_county_courthouse_2019.webp
     alt: "A white church and the brick-built Kane County Courthouse stand beside a street with model vehicles."
-    caption: "Church and county courthouse."
+    caption: "Kane County's Third Street Courthouse in Geneva."
     credit: "NILTC Facebook post"
     width: 1600
     height: 1363
@@ -10271,7 +10332,7 @@
     height: 375
   - path: assets/images/shows/2003-03-all_american_railroad/photos/club_layout_visitors_2003.webp
     alt: "Visitors look across the green tracks, raised railway, and buildings on the club display."
-    caption: "Visitors beside the club’s railway. The club archive preserves this view as a thumbnail."
+    caption: "Visitors beside the club's railway. The club archive preserves this view as a thumbnail."
     credit: "Brian Williams / NILTC archive"
     preserve_aspect_ratio: true
     width: 150
@@ -10281,38 +10342,45 @@
   images:
   - path: assets/images/shows/2015-06-brickworld/photos/illuminated_chicago_skyline_2015.webp
     alt: "The brick-built Sears Tower and neighboring Chicago buildings glow in a dark exhibition hall."
-    caption: "The club’s Chicago skyline with its lights on."
+    caption: "The club's Chicago skyline with its lights on."
     credit: "NILTC archive"
     width: 900
     height: 600
   - path: assets/images/shows/2015-06-brickworld/photos/illinois_central_4026_2015.webp
     alt: An orange-and-brown brick-built Illinois Central locomotive numbered 4026 on model railway tracks.
-    caption: Jim Pirzyk’s Illinois Central 4026 leads his City of New Orleans train.
+    caption: Jim Pirzyk's Illinois Central 4026 leads his City of New Orleans train.
     credit: Shmuel Erens via Flickr (CC0)
     width: 1024
     height: 768
+  - path: assets/images/shows/2015-06-brickworld/photos/city_of_new_orleans_exhibit_card_2015.webp
+    alt: A Brickworld exhibit card in front of the brick-built Illinois Central locomotive names its creator, Jim Pirzyk.
+    caption: The City of New Orleans exhibit card and a side view of the locomotive.
+    credit: Shmuel Erens via Flickr (CC0)
+    width: 941
+    height: 406
+    preserve_aspect_ratio: true
   - path: assets/images/shows/2015-06-brickworld/photos/hatsune_miku_mosaic_2015.webp
     alt: "A brick mosaic depicts Hatsune Miku with blue hair, pink ribbons and a blue tie."
-    caption: "Chris Rozek’s Hatsune Miku mosaic."
+    caption: "Chris Rozek's Hatsune Miku mosaic."
     credit: "NILTC archive"
     width: 800
     height: 1200
 
   - path: assets/images/shows/2015-06-brickworld/photos/brick_booty_coin_pusher_2015.webp
     alt: "A blue and white Brick Booty sign tops a black LEGO coin pusher with a pirate fort visible through the glass."
-    caption: "Scott’s Brick Booty coin pusher."
+    caption: "Scott's Brick Booty coin pusher."
     credit: "NILTC archive"
     width: 666
     height: 1180
   - path: assets/images/shows/2015-06-brickworld/photos/illinois_central_roundhouse_2015.webp
     alt: Brown Illinois Central passenger cars and a black locomotive sit beside a red brick-built roundhouse.
-    caption: The club’s Illinois Central trains beside the roundhouse.
+    caption: The club's Illinois Central trains beside the roundhouse.
     credit: Shmuel Erens via Flickr (CC0)
     width: 1024
     height: 768
   - path: assets/images/shows/2015-06-brickworld/photos/city_of_new_orleans_observation_car_2015.webp
     alt: A brown-and-orange brick-built passenger car with curved rear windows sits beside a raised platform.
-    caption: The observation car on Jim Pirzyk’s City of New Orleans.
+    caption: The observation car on Jim Pirzyk's City of New Orleans.
     credit: Shmuel Erens via Flickr (CC0)
     width: 1024
     height: 768
@@ -10325,7 +10393,7 @@
     preserve_aspect_ratio: true
   - path: assets/images/shows/2015-06-brickworld/photos/railway_express_mail_loading_2015.webp
     alt: Minifigures with a red hand truck load tan sacks beside a Railway Express Agency car.
-    caption: Jim Pirzyk’s Railway Express Agency loading scene.
+    caption: Jim Pirzyk's Railway Express Agency loading scene.
     credit: Shmuel Erens via Flickr (CC0)
     width: 1024
     height: 768
@@ -10368,7 +10436,7 @@
   title: Elk Grove Village Public Library
   images:
   - path: assets/images/shows/2017-10-elk_grove_village/photos/klx_towers_and_club_banner_2017.webp
-    alt: Kevin Koehler’s green KLX Towers rise above the display in front of the club banner.
+    alt: Kevin Koehler's green KLX Towers rise above the display in front of the club banner.
     caption: Kevin Koehler's KLX Towers at the club display.
     credit: NILTC Facebook post
     width: 1600
