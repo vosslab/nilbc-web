@@ -110,9 +110,9 @@ Small brick-built scenes with minifigures from club displays.
 
 <figure markdown="1">
 
-[![A giant black spider faces minifigures among trees and webs in the railway display.](../assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods_2004.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods_2004.webp)
+[![Three minifigures ride a brown mine cart, with a locomotive on the track behind them.](../assets/images/shows/2008-06-brickworld/photos/indiana_jones_mine_cart_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-06-brickworld/photos/indiana_jones_mine_cart_2008.webp)
 
-<figcaption markdown="1"><em>From [All American Railroad Show, March 2004](../shows/2004-03-all_american_railroad/index.md). A spider encounter in the woods. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2008](../shows/2008-06-brickworld/index.md). A mine cart scene from Brian Williams&#x27;s Indiana Jones Brick Adventures layout. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

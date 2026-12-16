@@ -844,6 +844,8 @@ the [library show directory](library-directory.md).
 - [Geneva History Center, 2011](2011-04-geneva_history_center/index.md) &middot; [Geneva History Center show album](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=471573) by ErasureMode.
 - [Geneva Public Library - James Street, 2011](2011-03-geneva/index.md) &middot; [Geneva library show album](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=467285) by ErasureMode.
 - [Brickworld, 2010](2010-06-brickworld/index.md) &middot; [Planet Express album](https://www.flickr.com/photos/pepa_quin/albums/72157624347519408/) by Matt De Lanoy. He built this model for the club display.
+- [Train Collectors Association National Convention, 2002](2002-06-tca_convention/index.md) &middot; [Brickshelf photo album](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798) by Remy Evard.
+- [High Wheeler Train Show, 2002](2002-03-high_wheeler/index.md) &middot; [Saturday and Sunday photo albums](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13042) by Northern Illinois LEGO Train Club.
 
 <!-- END GENERATED: show-gallery -->
 

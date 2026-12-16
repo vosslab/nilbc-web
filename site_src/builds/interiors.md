@@ -184,7 +184,7 @@ Model interiors, cutaway rooms, and open-roof scenes from club displays.
 
 [![Open floors of a black-framed LEGO station reveal white rooms, yellow doors, platforms and trains at its base.](../assets/images/shows/2002-06-tca_convention/photos/station_building_interior_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/station_building_interior_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Station interior. Credit: Brickshelf (remy).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Inside Brian Williams&#x27;s Union Station model. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 
@@ -280,7 +280,7 @@ Model interiors, cutaway rooms, and open-roof scenes from club displays.
 
 [![A red LEGO engine shed frames tracks and a red-and-yellow locomotive through its open interior.](../assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Inside the engine shed. Credit: Brickshelf (remy).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Inside Ondrew Hartigan&#x27;s engine shed. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 

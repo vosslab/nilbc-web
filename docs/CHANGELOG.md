@@ -2,6 +2,22 @@
 
 ### Additions and New Features
 
+- Feature Brian Williams's circus train and Indiana Jones layout in the 2008 Brickworld
+  gallery. Add the train and mine cart to Trains and Vignettes, and document the
+  Indiana Jones layout on About with his contemporary RAILBRICKS interview.
+- Correct the submarine's filename and caption in the 2008 Brickworld gallery.
+- Document the club's first two shows from 2002 reports, name the builds in their
+  galleries, and feature the Chicago riverfront. Link to both days of the High Wheeler
+  photo archive, an aisle view of the layout, and a close view of the working Swiss cog railway.
+  Include both shows in the historic public albums list.
+- Add the 2024 Palatine Library centennial exhibit and its Sunday sensory hour to About.
+- Document the 2007 Geneva History Center fundraiser on About and feature the club's
+  models of the old Geneva depot, the Unitarian Church, and the Little Owl and Flagstone Pub.
+- Share the depot photo with Stations and rail yards and the storefront photo with Cities
+  and skyscrapers.
+- Follow the Glenside Library display from bare tables and unpacking to the finished railway
+  on Setting up a show and in the 12-photo show gallery.
+- Link to Terry Erickson's wider coverage of the club's 2016 Brickworld exhibit.
 - Feature Chris Rozek's Nyan Cat mosaic and Heartlake City diorama and a view of the
   club's harbor in the 2012 Brickworld gallery.
 - Feature the club banner, a raised flight deck, and Matt De Lanoy's Echo Base hangar

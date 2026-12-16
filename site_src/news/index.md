@@ -396,6 +396,15 @@ uses the club's former name, Northern Illinois LEGO Train Club (NILTC).
 <a href="https://www.dailyherald.com/2008/01/05/lego-exhibit-urges-participants-to-use-their-imaginations/" aria-label="Open the original: LEGO exhibit urges participants to use their imaginations">Open the original</a>
 </footer>
 </article>
+<article class="press-card">
+<h4>Brick by brick: Geneva History Center builds on past for future</h4>
+<p class="press-card__byline">Daily Herald &middot; <time datetime="2007-04-20">April 20, 2007</time></p>
+<p>Club show listing: Geneva History Center, Geneva · April 21 - 22, 2007.</p>
+<footer class="press-card__links">
+<a href="../shows/2007-04-geneva_history_center/">Explore Geneva History Center (April 2007)</a>
+<a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2471150" aria-label="Open the original: Brick by brick: Geneva History Center builds on past for future">Open the original</a>
+</footer>
+</article>
 </div>
 
 ## Local guides

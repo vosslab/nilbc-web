@@ -27,7 +27,7 @@ trains:
   - assets/images/shows/2005-02-geneva/photos/train_inside_subway_2005.webp
   - assets/images/shows/2005-03-all_american_railroad/photos/shay_at_the_yard_2005.webp
   - assets/images/shows/2005-07-national_train_show/photos/union_pacific_4373_on_trestle_2005.webp
-  - assets/images/shows/2005-09-southland_model_train/photos/black_steam_locomotive_red_rods_2005.webp
+  - assets/images/shows/2008-06-brickworld/photos/dunn_and_duffy_circus_train_2008.webp
   - assets/images/shows/2006-03-all_american_railroad/photos/passenger_trains_on_parallel_tracks_2006.webp
   - assets/images/shows/2007-03-geneva/photos/northern_illinois_train_at_station_2007.webp
   - assets/images/shows/2007-06-brickworld/photos/red_passenger_car_steam_locomotive_2007.webp
@@ -41,6 +41,7 @@ trains:
 stations-and-rail-yards:
   images:
   - assets/images/shows/2026-10-northbrook/photos/northbrook_depot_2026.webp
+  - assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp
   - assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp
   - assets/images/shows/2011-03-geneva/photos/red_roof_station_2011.webp
   - assets/images/shows/2011-03-geneva/photos/railway_footbridge_2011.webp
@@ -64,7 +65,6 @@ stations-and-rail-yards:
   - assets/images/shows/2008-07-barrington/photos/two_level_rail_yard_2008.webp
   - assets/images/shows/2008-12-cantigny/photos/colorful_elevated_station_2008.webp
   - assets/images/shows/2009-02-lombard/photos/dark_roofed_railway_station_2009.webp
-  - assets/images/shows/2009-03-geneva/photos/covered_railside_platform_2009.webp
   - assets/images/shows/2010-03-geneva/photos/yellow_station_building_2010.webp
   - assets/images/shows/2011-12-cantigny/photos/railway_station_platform_2011.webp
   - assets/images/shows/2018-04-oak_lawn/photos/freight_yard_and_factory_2018.webp
@@ -122,6 +122,7 @@ cities:
   - assets/images/shows/2026-01-morton_arboretum/photos/morton_railway_town_2026.webp
   - assets/images/shows/2019-04-mount_prospect/photos/church_and_county_courthouse_2019.webp
   - assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp
+  - assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp
   - assets/images/shows/2003-12-midwest_lego_train/photos/city_skyline_and_tracks_2003.webp
   - assets/images/shows/2004-03-all_american_railroad/photos/towers_and_street_intersection_2004.webp
   - assets/images/shows/2024-03-mount_prospect/photos/three_brick_skyscrapers_2024.webp
@@ -139,7 +140,6 @@ cities:
   - assets/images/shows/2026-03-aurora/photos/window_side_tower_2026.webp
   - assets/images/shows/2008-06-brickworld/photos/elevated_tracks_between_skyscrapers_2008.webp
   - assets/images/shows/2002-06-tca_convention/photos/dark_town_tower_2002.webp
-  - assets/images/shows/2003-12-midwest_lego_train/photos/tan_corner_building_2003.webp
   - assets/images/shows/2011-06-brickworld/photos/brickworld_palace_hotel_2011.webp
   - assets/images/shows/2018-03-palatine/photos/temple_beside_the_water_2018.webp
   - assets/images/shows/2018-04-oak_lawn/photos/desert_town_courtyard_2018.webp
@@ -811,7 +811,7 @@ vignettes:
   - assets/images/shows/2026-09-lake_zurich/photos/ela_market_2026.webp
   - assets/images/shows/2003-12-midwest_lego_train/photos/flying_sports_pitch_2003.webp
   - assets/images/shows/2004-03-high_wheeler/photos/minifigure_cafe_2004.webp
-  - assets/images/shows/2004-03-all_american_railroad/photos/spider_in_the_woods_2004.webp
+  - assets/images/shows/2008-06-brickworld/photos/indiana_jones_mine_cart_2008.webp
   - assets/images/shows/2005-02-geneva/photos/potions_classroom_2005.webp
   - assets/images/shows/2005-03-all_american_railroad/photos/great_hall_2005.webp
   - assets/images/shows/2005-07-national_train_show/photos/patronus_by_the_lake_2005.webp

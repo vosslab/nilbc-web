@@ -22,6 +22,14 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 <figure markdown="1">
 
+[![A brick-built depot has two gables, a turret, and a long canopy over a crowded platform.](../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp)
+
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). Roger Snow&#x27;s model of Geneva&#x27;s former Chicago and North Western depot. Credit: Brickshelf (Kenn).</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
 [![An orange BNSF gantry crane above container wagons, with Metra coaches and tank cars on parallel tracks.](../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp){ width="720" height="540" loading="lazy" }](../assets/images/shows/2025-09-barrington/photos/barrington_gantry_2025.webp)
 
 <figcaption markdown="1"><em>From [Barrington Area Library, September 2025](../shows/2025-09-barrington/index.md). Intermodal gantry crane. Credit: NILTC archive.</em></figcaption>
@@ -128,7 +136,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A red LEGO engine shed frames tracks and a red-and-yellow locomotive through its open interior.](../assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Inside the engine shed. Credit: Brickshelf (remy).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Inside Ondrew Hartigan&#x27;s engine shed. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 
@@ -144,7 +152,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 [![A tall yellow LEGO gantry crane straddles tracks and freight containers among locomotives and wagons.](../assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Intermodal crane. Credit: Brickshelf (remy).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Ondrew Hartigan and Tim Courtney&#x27;s working intermodal crane. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 
@@ -201,14 +209,6 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 [![Figures gathered in front of a dark-roofed station.](../assets/images/shows/2009-02-lombard/photos/dark_roofed_railway_station_2009.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2009-02-lombard/photos/dark_roofed_railway_station_2009.webp)
 
 <figcaption markdown="1"><em>From [Helen Plum Library - Lombard, February 2009](../shows/2009-02-lombard/index.md). Credit: Brickshelf (Kevin K.).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![A wide striped canopy stands beside the railway, with white skeleton figures on the neighboring street.](../assets/images/shows/2009-03-geneva/photos/covered_railside_platform_2009.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2009-03-geneva/photos/covered_railside_platform_2009.webp)
-
-<figcaption markdown="1"><em>From [Geneva Public Library - James Street, March 2009](../shows/2009-03-geneva/index.md). A street scene beside the railway. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

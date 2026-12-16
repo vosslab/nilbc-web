@@ -1600,7 +1600,7 @@
     height: 1066
 2002-06-tca_convention:
   title: Train Collectors Association National Convention
-  source_url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798
+  source_url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798
   images:
   - path: assets/images/shows/2002-06-tca_convention/photos/station_and_town_section_2002.webp
     alt: A red LEGO station and platform border railway tracks, with trees, town streets and a white police
@@ -1612,56 +1612,56 @@
     gallery: true
   - path: assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp
     alt: A red LEGO engine shed frames tracks and a red-and-yellow locomotive through its open interior.
-    caption: Inside the engine shed.
+    caption: Inside Ondrew Hartigan's engine shed.
     credit: Brickshelf (remy)
     width: 800
     height: 600
   - path: assets/images/shows/2002-06-tca_convention/photos/red_engine_shed_exterior_2002.webp
     alt: A red LEGO engine shed with white window grids and stepped black roofs stands beside railway
       tracks.
-    caption: Engine-shed exterior.
+    caption: Ondrew Hartigan's engine shed and transfer table.
     credit: Brickshelf (remy)
     width: 800
     height: 600
   - path: assets/images/shows/2002-06-tca_convention/photos/refinery_and_railway_2002.webp
     alt: Red-and-white LEGO refinery tanks and pipes stand behind tracks, locomotives and small service
       vehicles.
-    caption: Refinery and railway.
+    caption: James Jakimow's oil refinery.
     credit: Brickshelf (remy)
     width: 800
     height: 600
   - path: assets/images/shows/2002-06-tca_convention/photos/mountain_railway_chalet_2002.webp
     alt: A LEGO chalet stands beside railway tracks below a gray viaduct, rocky mountainside and blue
       waterfall.
-    caption: Mountain railway scene.
+    caption: A chalet on Remy Evard's Swiss railway module.
     credit: Brickshelf (remy)
     width: 800
     height: 600
   - path: assets/images/shows/2002-06-tca_convention/photos/multistory_town_building_2002.webp
     alt: A LEGO multistory building with gray arches, yellow wall panels, red-and-white windows and street-level
       vehicles.
-    caption: Multistory town building.
+    caption: One of Stephen Gabriel's town buildings.
     credit: Brickshelf (remy)
     width: 800
     height: 600
-  - path: assets/images/shows/2002-06-tca_convention/photos/dark_town_tower_2002.webp
-    alt: A tall dark LEGO tower with green horizontal floor bands rises above trees, paths and street
-      vehicles.
-    caption: Town tower.
+  - path: assets/images/shows/2002-06-tca_convention/photos/riverfront_railway_buildings_2002.webp
+    alt: A tall black LEGO building with a lower colonnade borders blue water with a boat beside an elevated
+      railway and green bridge.
+    caption: Brian Williams's Union Station and Chicago riverfront.
     credit: Brickshelf (remy)
-    width: 600
-    height: 800
+    width: 800
+    height: 600
   - path: assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp
     alt: A tall yellow LEGO gantry crane straddles tracks and freight containers among locomotives and
       wagons.
-    caption: Intermodal crane.
+    caption: Ondrew Hartigan and Tim Courtney's working intermodal crane.
     credit: Brickshelf (remy)
     width: 800
     height: 600
   - path: assets/images/shows/2002-06-tca_convention/photos/town_street_crane_2002.webp
     alt: A gray-and-white LEGO crane stands beside a tan town building, minifigures, vehicles and railway
       tracks.
-    caption: Crane beside the town street.
+    caption: Tim Courtney's Zacktron Rental crane.
     credit: Brickshelf (remy)
     width: 800
     height: 600
@@ -1680,7 +1680,7 @@
     height: 600
   - path: assets/images/shows/2002-06-tca_convention/photos/town_street_buildings_2002.webp
     alt: Red and gray LEGO buildings face a street with white lamps, minifigures and small vehicles.
-    caption: Town street.
+    caption: More of Stephen Gabriel's town buildings.
     credit: Brickshelf (remy)
     width: 800
     height: 600
@@ -1688,17 +1688,17 @@
   - path: assets/images/shows/2002-06-tca_convention/photos/station_building_interior_2002.webp
     alt: Open floors of a black-framed LEGO station reveal white rooms, yellow doors, platforms and trains
       at its base.
-    caption: Station interior.
+    caption: Inside Brian Williams's Union Station model.
     credit: Brickshelf (remy)
     width: 800
     height: 600
-  - path: assets/images/shows/2002-06-tca_convention/photos/riverfront_railway_buildings_2002.webp
-    alt: A tall black LEGO building with a lower colonnade borders blue water with a boat beside an elevated
-      railway and green bridge.
-    caption: Riverfront buildings and railway.
+  - path: assets/images/shows/2002-06-tca_convention/photos/dark_town_tower_2002.webp
+    alt: A tall dark LEGO tower with green horizontal floor bands rises above trees, paths and street
+      vehicles.
+    caption: One of Stephen Gabriel's town buildings.
     credit: Brickshelf (remy)
-    width: 800
-    height: 600
+    width: 600
+    height: 800
   - path: assets/images/shows/2002-06-tca_convention/photos/elevated_railway_through_town_2002.webp
     alt: Curving elevated LEGO railway track on white supports passes a blue building and a dark tower
       above a town street.
@@ -2285,7 +2285,7 @@
     height: 1067
   - path: assets/images/shows/2011-12-cantigny/photos/indiana_jones_adventure_display_2011.webp
     alt: An Indiana Jones Brick Adventures sign rises above tan ruins and a railway.
-    caption: Indiana Jones Brick Adventures.
+    caption: Brian Williams's Indiana Jones Brick Adventures layout.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1066
@@ -5677,6 +5677,30 @@
   title: Geneva History Center
   source_url: https://www.brickshelf.com/cgi-bin/gallery.php?f=249356
   images:
+  - path: assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp
+    alt: A brick-built depot has two gables, a turret, and a long canopy over a crowded platform.
+    caption: Roger Snow's model of Geneva's former Chicago and North Western depot.
+    credit: Brickshelf (Kenn)
+    width: 800
+    height: 600
+  - path: assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp
+    alt: Brown blades spin on a LEGO model of the Fabyan Windmill beside a desert streetscape.
+    caption: Matt DeLanoy's model of Geneva's Fabyan Windmill.
+    credit: Brickshelf (Matt DeLanoy)
+    width: 720
+    height: 540
+  - path: assets/images/shows/2007-04-geneva_history_center/photos/old_unitarian_church_model_2007.webp
+    alt: A white brick-built church with a square tower stands inside a curve of track.
+    caption: Geneva's Old Unitarian Church.
+    credit: Brickshelf (Kenn)
+    width: 800
+    height: 600
+  - path: assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp
+    alt: Two shops with black awnings share a tan brick facade with red roof trim.
+    caption: The Little Owl and Flagstone Pub on Third Street in Geneva.
+    credit: Brickshelf (Kenn)
+    width: 800
+    height: 600
   - path: assets/images/shows/2007-04-geneva_history_center/photos/city_skyscrapers_2007.webp
     alt: A tall black skyscraper and a red-roofed building stand inside a curve of track.
     credit: Brickshelf (Matt DeLanoy)
@@ -5699,34 +5723,13 @@
     credit: Brickshelf (Matt DeLanoy)
     width: 720
     height: 540
-  - path: assets/images/shows/2007-04-geneva_history_center/photos/camper_van_campsite_2007.webp
-    alt: A white camper van alongside a miniature campsite.
-    credit: Brickshelf (Kenn)
-    width: 800
-    height: 600
-  - path: assets/images/shows/2007-04-geneva_history_center/photos/fabyan_windmill_2007.webp
-    alt: Brown blades spin on a LEGO model of the Fabyan Windmill beside a desert streetscape.
-    caption: Matt DeLanoy's model of Geneva's Fabyan Windmill.
-    credit: Brickshelf (Matt DeLanoy)
-    width: 720
-    height: 540
   - path: assets/images/shows/2007-04-geneva_history_center/photos/city_towers_overview_2007.webp
     alt: A view over several brick-built towers across the display.
     credit: Brickshelf (Matt DeLanoy)
     width: 720
     height: 540
-  - path: assets/images/shows/2007-04-geneva_history_center/photos/red_black_skyscraper_2007.webp
-    alt: A tall red and black brick-built tower.
-    credit: Brickshelf (Matt DeLanoy)
-    width: 720
-    height: 960
   - path: assets/images/shows/2007-04-geneva_history_center/photos/domed_museum_blue_tower_2007.webp
     alt: A city block with a domed gray museum and blue skyscraper.
-    credit: Brickshelf (Matt DeLanoy)
-    width: 720
-    height: 540
-  - path: assets/images/shows/2007-04-geneva_history_center/photos/city_street_cutaway_2007.webp
-    alt: A cutaway street scene with stacked rooms and display windows.
     credit: Brickshelf (Matt DeLanoy)
     width: 720
     height: 540
@@ -5737,12 +5740,27 @@
     width: 720
     height: 540
   - path: assets/images/shows/2007-04-geneva_history_center/photos/fast_food_drive_through_2007.webp
-    alt: A red-roofed model restaurant stands beside a narrow street and miniature signs.
-    caption: A restaurant along the model street.
+    alt: A red-and-white brick-built Dairy Queen stands beside a road.
+    caption: Geneva's Dairy Queen, built for the 2007 fundraiser.
     credit: Brickshelf (Matt DeLanoy)
     width: 720
     height: 540
   archive_images:
+  - path: assets/images/shows/2007-04-geneva_history_center/photos/camper_van_campsite_2007.webp
+    alt: A white camper van alongside a miniature campsite.
+    credit: Brickshelf (Kenn)
+    width: 800
+    height: 600
+  - path: assets/images/shows/2007-04-geneva_history_center/photos/red_black_skyscraper_2007.webp
+    alt: A tall red and black brick-built tower.
+    credit: Brickshelf (Matt DeLanoy)
+    width: 720
+    height: 960
+  - path: assets/images/shows/2007-04-geneva_history_center/photos/city_street_cutaway_2007.webp
+    alt: A close view of the Flagstone Pub storefront, its awning, and the lamps outside.
+    credit: Brickshelf (Matt DeLanoy)
+    width: 720
+    height: 540
   - path: "assets/images/shows/2007-04-geneva_history_center/photos/geneva_history_center_layout_plan.webp"
     alt: "Color-coded plan with a perimeter railway, a small enclosed oval, and several sidings."
     caption: "Original planning drawing for the club display."
@@ -6470,18 +6488,21 @@
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
-  - path: assets/images/shows/2008-06-brickworld/photos/gray_train_by_blue_water_2008.webp
-    alt: A long gray train beside blue water and sailing ships.
+  - path: assets/images/shows/2008-06-brickworld/photos/submarine_and_sailing_ship_2008.webp
+    alt: A gray submarine sits in blue water in front of a sailing ship with striped sails.
+    caption: A submarine and sailing ship in the harbor.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
-  - path: assets/images/shows/2008-06-brickworld/photos/yellow_vehicle_at_street_intersection_2008.webp
-    alt: A yellow vehicle next to a black street intersection.
+  - path: assets/images/shows/2008-06-brickworld/photos/indiana_jones_brick_adventures_2008.webp
+    alt: An Indiana Jones Brick Adventures sign stands over a LEGO display with a train, a bridge, and a riverboat.
+    caption: Brian Williams's Indiana Jones Brick Adventures layout.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
-  - path: assets/images/shows/2008-06-brickworld/photos/elevated_railway_curve_by_buildings_2008.webp
-    alt: Trains on an elevated curve beside model buildings.
+  - path: assets/images/shows/2008-06-brickworld/photos/dunn_and_duffy_circus_train_2008.webp
+    alt: A black steam locomotive numbered 484 pulls a red circus train car across an elevated curve.
+    caption: Brian Williams's Dunn & Duffy Flying Circus train.
     credit: Brickshelf (Kevin K.)
     width: 1600
     height: 1200
@@ -6503,6 +6524,23 @@
     width: 1600
     height: 1200
   archive_images:
+  - path: assets/images/shows/2008-06-brickworld/photos/indiana_jones_mine_cart_2008.webp
+    alt: Three minifigures ride a brown mine cart, with a locomotive on the track behind them.
+    caption: A mine cart scene from Brian Williams's Indiana Jones Brick Adventures layout.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2008-06-brickworld/photos/yellow_vehicle_at_street_intersection_2008.webp
+    alt: A yellow vehicle next to a black street intersection.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2008-06-brickworld/photos/elevated_railway_curve_by_buildings_2008.webp
+    alt: A model locomotive and red circus cars cross an elevated curve beside buildings.
+    caption: A wider view of Brian Williams's Dunn & Duffy Flying Circus train.
+    credit: Brickshelf (Kevin K.)
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2008-06-brickworld/photos/magical_creatures_by_the_lake_2008.webp
     alt: "White winged LEGO creatures cross a green hillside above a blue lakeside scene and a small boat."
     caption: "Magical creatures by the lake."
@@ -10108,6 +10146,24 @@
     credit: "NILTC archive"
     width: 1600
     height: 1200
+  - path: assets/images/shows/2026-12-glendale_heights/photos/lining_up_bare_display_tables_2026.webp
+    alt: Club members line up bare wooden tables in the library's community room.
+    caption: Setting out the tables on Dec 11.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2026-12-glendale_heights/photos/unpacking_models_beside_the_display_2026.webp
+    alt: Members work beside a blue-roofed model building, open boxes, and a hand truck.
+    caption: Unpacking models on Dec 11.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2026-12-glendale_heights/photos/yellow_station_on_the_completed_layout_2026.webp
+    alt: A yellow station with a black roof stands beside the tracks in the finished city layout.
+    caption: The station and finished railway on Dec 12.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2026-12-glendale_heights/photos/purple_roof_tower_2026.webp
     alt: "A tan brick building with a purple-roofed tower and colorful figures."
     caption: "A colorful tower and tiled roof."
@@ -10126,12 +10182,6 @@
     credit: "NILTC archive"
     width: 1200
     height: 1600
-  - path: assets/images/shows/2026-12-glendale_heights/photos/giant_spider_2026.webp
-    alt: "A large brick-built spider on the roof of a small building."
-    caption: "A giant spider on a rooftop."
-    credit: "NILTC archive"
-    width: 1200
-    height: 1600
   - path: assets/images/shows/2026-12-glendale_heights/photos/santa_over_city_2026.webp
     alt: "Santa and reindeer fly above a group of brick-built city buildings."
     caption: "Santa flies over the city."
@@ -10141,12 +10191,6 @@
   - path: assets/images/shows/2026-12-glendale_heights/photos/winter_village_2026.webp
     alt: "A snowy village with a small train, decorated buildings, and holiday figures."
     caption: "A snowy holiday village."
-    credit: "NILTC archive"
-    width: 1600
-    height: 1200
-  - path: assets/images/shows/2026-12-glendale_heights/photos/canoe_figures_2026.webp
-    alt: "Three minifigures stand together in a red canoe."
-    caption: "A trio in a red canoe."
     credit: "NILTC archive"
     width: 1600
     height: 1200
@@ -10168,6 +10212,19 @@
     credit: "NILTC archive"
     width: 1600
     height: 1200
+  archive_images:
+  - path: assets/images/shows/2026-12-glendale_heights/photos/giant_spider_2026.webp
+    alt: "A large brick-built spider on the roof of a small building."
+    caption: "A giant spider on a rooftop."
+    credit: "NILTC archive"
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2026-12-glendale_heights/photos/canoe_figures_2026.webp
+    alt: "Three minifigures stand together in a red canoe."
+    caption: "A trio in a red canoe."
+    credit: "NILTC archive"
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2026-12-glendale_heights/photos/holiday_street_stand_2026.webp
     alt: "Two minifigures sit at a holiday-decorated stand beside a city street."
     caption: "A holiday street stand."
@@ -10176,77 +10233,69 @@
     height: 1200
 
 2002-03-high_wheeler:
+  source_url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13127
   images:
   - path: assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp
-    alt: "A red and yellow locomotive passes a blue bridge beside a brick-built street."
-    caption: "A red and yellow locomotive passes a blue bridge beside a brick-built street."
-    credit: "NILTC archive"
+    alt: A red, silver, and yellow locomotive passes a blue bridge beside a brick-built street.
+    caption: Stephen Gabriel's Santa Fe Super Chief.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/station_and_crossing_2002.webp
-    alt: "Railway tracks cross a road beside a small station and a red and yellow locomotive."
-    caption: "Railway tracks cross a road beside a small station and a red and yellow locomotive."
-    credit: "NILTC archive"
+    alt: Railway tracks cross a road beside a small station and a red and yellow locomotive.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/city_blocks_2002.webp
-    alt: "A brick-built city block with multistory buildings, storefronts, and a street."
-    caption: "A brick-built city block with multistory buildings, storefronts, and a street."
-    credit: "NILTC archive"
+    alt: A brick-built city block with multistory buildings, storefronts, and a street.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/yellow_flatbed_load_2002.webp
-    alt: "A yellow flatbed railcar carries a gray container past a brick-built engine house."
-    caption: "A yellow flatbed railcar carries a gray container past a brick-built engine house."
-    credit: "NILTC archive"
+    alt: A yellow flatbed railcar carries a gray container past a brick-built engine house.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/red_corner_building_2002.webp
-    alt: "A red and white corner building rises above a model street."
-    caption: "A red and white corner building rises above a model street."
-    credit: "NILTC archive"
+    alt: A red and white corner building rises above a model street.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/arched_city_building_2002.webp
-    alt: "A brick-built building with a row of arches and upper windows."
-    caption: "A brick-built building with a row of arches and upper windows."
-    credit: "NILTC archive"
+    alt: A brick-built building with a row of arches and upper windows.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/blue_bridge_and_city_2002.webp
-    alt: "A blue railway bridge and freight cars in front of a brick-built city."
-    caption: "A blue railway bridge and freight cars in front of a brick-built city."
-    credit: "NILTC archive"
+    alt: A blue railway bridge and freight cars in front of a brick-built city.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/red_engine_house_2002.webp
-    alt: "A red and white brick-built engine house stands beside a locomotive and tracks."
-    caption: "A red and white brick-built engine house stands beside a locomotive and tracks."
-    credit: "NILTC archive"
+    alt: A red and white brick-built engine house stands beside a locomotive and tracks.
+    caption: Ondrew Hartigan's engine shed.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/buildings_above_arches_2002.webp
-    alt: "Black and blue buildings rise above a row of gray arches."
-    caption: "Black and blue buildings rise above a row of gray arches."
-    credit: "NILTC archive"
+    alt: Black and blue buildings rise above a row of gray arches.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/yellow_building_and_street_2002.webp
-    alt: "A yellow and gray building beside a brick-built street and railway."
-    caption: "A yellow and gray building beside a brick-built street and railway."
-    credit: "NILTC archive"
+    alt: A yellow and gray building beside a brick-built street and railway.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/freight_cars_2002.webp
-    alt: "Green and white freight cars and a silver tank car on parallel tracks."
-    caption: "Green and white freight cars and a silver tank car on parallel tracks."
-    credit: "NILTC archive"
+    alt: Green and white freight cars and a silver tank car on parallel tracks.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
   - path: assets/images/shows/2002-03-high_wheeler/photos/passenger_train_and_buildings_2002.webp
-    alt: "Passenger cars pass colorful brick-built buildings and a red fire truck."
-    caption: "Passenger cars pass colorful brick-built buildings and a red fire truck."
-    credit: "NILTC archive"
+    alt: Passenger cars pass colorful brick-built buildings and a red fire truck.
+    caption: The LEGO Metroliner passes through town.
+    credit: Stephen Gabriel via NILTC Brickshelf
     width: 430
     height: 281
 

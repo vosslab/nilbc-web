@@ -80,7 +80,7 @@ Factories, mills, construction sites, and the docks and cranes that move their c
 
 [![A red LEGO engine shed with white window grids and stepped black roofs stands beside railway tracks.](../assets/images/shows/2002-06-tca_convention/photos/red_engine_shed_exterior_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/red_engine_shed_exterior_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Engine-shed exterior. Credit: Brickshelf (remy).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Ondrew Hartigan&#x27;s engine shed and transfer table. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 
@@ -176,7 +176,7 @@ Factories, mills, construction sites, and the docks and cranes that move their c
 
 [![Red-and-white LEGO refinery tanks and pipes stand behind tracks, locomotives and small service vehicles.](../assets/images/shows/2002-06-tca_convention/photos/refinery_and_railway_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/refinery_and_railway_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Refinery and railway. Credit: Brickshelf (remy).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). James Jakimow&#x27;s oil refinery. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 
@@ -280,7 +280,7 @@ Factories, mills, construction sites, and the docks and cranes that move their c
 
 [![A tall yellow LEGO gantry crane straddles tracks and freight containers among locomotives and wagons.](../assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Intermodal crane. Credit: Brickshelf (remy).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Ondrew Hartigan and Tim Courtney&#x27;s working intermodal crane. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 
@@ -288,7 +288,7 @@ Factories, mills, construction sites, and the docks and cranes that move their c
 
 [![A gray-and-white LEGO crane stands beside a tan town building, minifigures, vehicles and railway tracks.](../assets/images/shows/2002-06-tca_convention/photos/town_street_crane_2002.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/town_street_crane_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Crane beside the town street. Credit: Brickshelf (remy).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Tim Courtney&#x27;s Zacktron Rental crane. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 

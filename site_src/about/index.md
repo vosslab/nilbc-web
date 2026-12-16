@@ -22,10 +22,10 @@ invitation included people who wanted to build the towns around the tracks.
 
 Five members brought a 17-by-22-foot layout to the
 [High Wheeler Train Show](../shows/2002-03-high_wheeler/index.md) at Harper College in
-Palatine in March 2002. The club later recorded that three members joined after that show.
-The Train Collectors Association invited the club to display at its
-[national convention in St. Charles](../shows/2002-06-tca_convention/index.md) that June.
-[Read a member's first-show report on LUGNET](https://news.lugnet.com/events/?n=589).
+Palatine in March 2002. When a section was missing, Ondrew Hartigan and Brian Williams
+extended the tracks at the corners and built bridges from LEGO ZNAP pieces to close the gaps.
+Eric Wackerfuss joined the club at the show and photographed the display.
+[Tim Courtney's first-show report on LUGNET](https://news.lugnet.com/announce/?n=1545).
 
 <figure class="editorial-figure" markdown="1">
 
@@ -34,10 +34,15 @@ The Train Collectors Association invited the club to display at its
 <figcaption markdown="1">
 
 *[High Wheeler Train Show](../shows/2002-03-high_wheeler/index.md), March 2002.
-Source: [NILTC Brickshelf album](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13007).*
+Source: [Stephen Gabriel's photos in the NILTC Brickshelf album](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=132799).*
 
 </figcaption>
 </figure>
+
+The club brought a larger layout to the
+[Train Collectors Association's national convention in St. Charles](../shows/2002-06-tca_convention/index.md)
+that June. It included Brian Williams's Chicago riverfront and Remy Evard's working Swiss
+cog railway. [Tim Courtney's convention report on LUGNET](https://news.lugnet.com/announce/?n=1675).
 
 ### 2003 &middot; Union and Cantigny
 
@@ -62,12 +67,39 @@ In December 2003, NILTC, MichLUG, and Michiana-LTC brought displays to the
 [first Midwest LEGO Train Show](../shows/2003-12-midwest_lego_train/index.md) at the park.
 [See Michiana-LTC's show announcement](https://news.lugnet.com/announce/?n=2311&t=f&v=a).
 
+### 2007 &middot; Building Geneva's landmarks
+
+For the club's [first show at the Geneva History Center](../shows/2007-04-geneva_history_center/index.md),
+the center supplied old and recent photographs so members could build local landmarks.
+Roger Snow built the old Chicago and North Western depot, and Matt DeLanoy built the Fabyan
+Windmill. The show raised funds for the center and opened its railroad exhibit, *Home on the 5:05*.
+[Daily Herald coverage, archived on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2471150),
+[article continuation](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2471522),
+[Matt DeLanoy's account on LUGNET](https://news.lugnet.com/announce/moc/?n=3907).
+
+<figure class="editorial-figure" markdown="1">
+
+[![A brick-built depot has two gables, a turret, and a long canopy over a crowded platform.](../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp){ .editorial-photo width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/roger_snow_old_geneva_depot_2007.webp)
+
+<figcaption markdown="1">
+
+*Roger Snow's model of the old Geneva depot at the [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md).
+Source: [Brickshelf, Kenn](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2461406).*
+
+</figcaption>
+</figure>
+
 ### 2007&ndash;2009 &middot; Brickworld and Building in Lawndale
 
 The club exhibited at the [first Brickworld](../shows/2007-06-brickworld/index.md) in
-Wheeling. A year later, volunteers at Brickworld started planning Building in
-Lawndale, a LEGO program for elementary school students on Chicago's West Side.
-The club helped fund the program's first season in 2009.
+Wheeling. At [Brickworld in 2008](../shows/2008-06-brickworld/index.md), member Brian
+Williams showed his *Indiana Jones Brick Adventures* layout. It recreated 54 scenes
+from the films and television series, including the circus train and mine cart chase.
+[Brian Williams's interview in RAILBRICKS](https://brickmodelrailroader.com/wp-content/uploads/railbricks/railbricks_4_print.pdf#page=32).
+
+In 2008, Brickworld volunteers started planning Building in Lawndale, a LEGO program
+for elementary school students on Chicago's West Side. The club helped fund the
+program's first season in 2009.
 [Karl Paulsen's account in BrickJournal](https://www.lego.brandls.info/ebooks/brickjournal11online.pdf#page=64).
 
 ### 2011 &middot; A decade at Cantigny
@@ -76,8 +108,8 @@ Jamie LeBlanc, then the club's president, remembered a single display and about 
 visitors at the first Cantigny holiday show. By the
 [tenth show in 2011](../shows/2011-12-cantigny/index.md), 18 club members were exhibiting.
 They brought sections they had built and joined them into a running railway at Cantigny.
-The Daily Herald described a 9-foot Willis Tower, a model of the Cantigny visitor center,
-and Indiana Jones scenes. A bright blue Rickenbacker bass, also built from bricks,
+The show featured a 9-foot Willis Tower, a model of the Cantigny visitor center,
+and Brian Williams's Indiana Jones layout. A bright blue Rickenbacker bass, also built from bricks,
 stood on display. The paper reported the following year that about 10,000 people had
 visited that weekend.
 [Daily Herald coverage of the tenth show](https://www.dailyherald.com/20111210/news/record-crowd-expected-for-annual-lego-train-show/),
@@ -122,15 +154,20 @@ in Council Bluffs, Iowa, where it exhibited alongside other LEGO clubs.
 ### 2021&ndash;2022 &middot; The holiday show returns
 
 The club's [Cantigny show returned in 2021](../shows/2021-12-cantigny/index.md).
-Visitors could bring new toys for Toys for Tots at the show. Before the
-[20th Cantigny holiday show in 2022](../shows/2022-12-cantigny/index.md), Jamie LeBlanc
-told the Naperville Sun he expected about 40 people to contribute.
+Visitors could bring new toys for Toys for Tots. The club held its
+[20th Cantigny holiday show in 2022](../shows/2022-12-cantigny/index.md).
 [Daily Herald coverage of the return](https://www.dailyherald.com/20211205/news/lego-train-show-brings-holiday-cheer-to-cantigny/),
 [Naperville Sun coverage of the 20th show](https://www.chicagotribune.com/2022/11/29/lego-train-show-returns-to-cantigny/).
 
-### 2025 &middot; A quieter hour at the library
+### 2024&ndash;2025 &middot; Sensory hours at library shows
 
-At the [Tinley Park exhibit](../shows/2025-11-tinley_park/index.md), the library
+The club's [May 2024 exhibit](../shows/2024-05-palatine/index.md) opened Palatine
+Library's centennial celebrations. The library set aside the first hour on Sunday
+for visitors who registered for its sensory hour.
+[Palatine Library's spring newsletter](https://static1.squarespace.com/static/5163522ce4b09de45a30cc05/t/6a3aff6050386d725fd6ad74/1782251388872/Mar-May%2B2024%2BPLD%2BNewsletter#page=3),
+[Daily Herald photo coverage](https://www.dailyherald.com/20240505/news/see-what-your-neighbors-are-up-to-in-the-week-in-pictures-photo-gallery/).
+
+At the [Tinley Park exhibit](../shows/2025-11-tinley_park/index.md) in 2025, the library
 set aside an hour on Sunday with dimmed lights and limited registration before
 the show opened to everyone.
 [Tinley Park Public Library's fall newsletter](https://www.tplibrary.org/app/uploads/2025/08/Fall-2025-Newsletter_for-website.pdf#page=9).

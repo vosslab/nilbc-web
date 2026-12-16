@@ -94,13 +94,16 @@ Wheeling, IL
 <a href="../../assets/images/shows/2008-06-brickworld/photos/blue_black_building_with_roof_machinery_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/blue_black_building_with_roof_machinery_2008.webp" alt="A blue and black building with machinery on its roof." width="1600" height="1200" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/gray_train_by_blue_water_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/gray_train_by_blue_water_2008.webp" alt="A long gray train beside blue water and sailing ships." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/submarine_and_sailing_ship_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/submarine_and_sailing_ship_2008.webp" alt="A gray submarine sits in blue water in front of a sailing ship with striped sails." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A submarine and sailing ship in the harbor.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/yellow_vehicle_at_street_intersection_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/yellow_vehicle_at_street_intersection_2008.webp" alt="A yellow vehicle next to a black street intersection." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/indiana_jones_brick_adventures_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/indiana_jones_brick_adventures_2008.webp" alt="An Indiana Jones Brick Adventures sign stands over a LEGO display with a train, a bridge, and a riverboat." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Brian Williams&#x27;s Indiana Jones Brick Adventures layout.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2008-06-brickworld/photos/elevated_railway_curve_by_buildings_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/elevated_railway_curve_by_buildings_2008.webp" alt="Trains on an elevated curve beside model buildings." width="1600" height="1200" loading="lazy"></a>
+<a href="../../assets/images/shows/2008-06-brickworld/photos/dunn_and_duffy_circus_train_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/dunn_and_duffy_circus_train_2008.webp" alt="A black steam locomotive numbered 484 pulls a red circus train car across an elevated curve." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Brian Williams&#x27;s Dunn &amp; Duffy Flying Circus train.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2008-06-brickworld/photos/elevated_tracks_between_skyscrapers_2008.webp"><img src="../../assets/images/shows/2008-06-brickworld/photos/elevated_tracks_between_skyscrapers_2008.webp" alt="Elevated tracks between red and tan skyscrapers." width="1600" height="1200" loading="lazy"></a>
@@ -123,6 +126,8 @@ Wheeling, IL
 - [Brickshelf photo album, part 2 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=349916)
 - [Brickshelf photo album, part 3 by Kevin K. (ErasureMode)](https://www.brickshelf.com/cgi-bin/gallery.php?f=349917)
 - [Event information from the host](https://news.lugnet.com/announce/?n=3752)
+- [RAILBRICKS photo coverage of the train displays](https://brickmodelrailroader.com/wp-content/uploads/railbricks/railbricks_4_print.pdf#page=16)
+- [Brian Williams on his Indiana Jones layout in RAILBRICKS](https://brickmodelrailroader.com/wp-content/uploads/railbricks/railbricks_4_print.pdf#page=32)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 

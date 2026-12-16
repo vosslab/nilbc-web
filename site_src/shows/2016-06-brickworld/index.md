@@ -48,6 +48,7 @@ Schaumburg, IL, 60173
 
 - [Brickworld convention photos on Pirzyk.org](https://web.archive.org/web/20230324180423/https://www.pirzyk.org/zenphoto/index.php?album=lego/brickworld-chicago/brickworld-chicago-2016)
 - [Terry Erickson's photo of Kevin Koehler's KLX Towers at the NILTC exhibit](https://www.terryerickson.com/lego/bw_2016_nitc12.jpg)
+- [More of the club's exhibit in Terry Erickson's Brickworld photo album](https://www.terryerickson.com/?go=legobw2016)
 - [Rob Klingberg's photos of Jim Pirzyk's Eiffel Tower at World of Lights](https://forum.brickstuff.com/t/63l4hx/eiffel-tower-10181#m2lvmx)
 
 <!-- BEGIN GENERATED: show-photo-credit -->

@@ -63,6 +63,14 @@ For shared-city dimensions and street connections, see the
 
 <figure markdown="1">
 
+[![Two shops with black awnings share a tan brick facade with red roof trim.](../assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp){ width="800" height="600" loading="lazy" }](../assets/images/shows/2007-04-geneva_history_center/photos/little_owl_and_flagstone_pub_2007.webp)
+
+<figcaption markdown="1"><em>From [Geneva History Center, April 2007](../shows/2007-04-geneva_history_center/index.md). The Little Owl and Flagstone Pub on Third Street in Geneva. Credit: Brickshelf (Kenn).</em></figcaption>
+
+</figure>
+
+<figure markdown="1">
+
 [![A dense LEGO city skyline with a tall greenish tower and blue building rises beside multiple railway tracks.](../assets/images/shows/2003-12-midwest_lego_train/photos/city_skyline_and_tracks_2003.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2003-12-midwest_lego_train/photos/city_skyline_and_tracks_2003.webp)
 
 <figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). City skyline. Credit: Brickshelf (Kenn).</em></figcaption>
@@ -193,15 +201,7 @@ For shared-city dimensions and street connections, see the
 
 [![A tall dark LEGO tower with green horizontal floor bands rises above trees, paths and street vehicles.](../assets/images/shows/2002-06-tca_convention/photos/dark_town_tower_2002.webp){ width="600" height="800" loading="lazy" }](../assets/images/shows/2002-06-tca_convention/photos/dark_town_tower_2002.webp)
 
-<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). Town tower. Credit: Brickshelf (remy).</em></figcaption>
-
-</figure>
-
-<figure markdown="1">
-
-[![A tan-framed LEGO corner building has dark wall panels, red-and-white windows and minifigures beside curved streetlamps.](../assets/images/shows/2003-12-midwest_lego_train/photos/tan_corner_building_2003.webp){ width="640" height="480" loading="lazy" }](../assets/images/shows/2003-12-midwest_lego_train/photos/tan_corner_building_2003.webp)
-
-<figcaption markdown="1"><em>From [1st Midwest LEGO Train Show, December 2003](../shows/2003-12-midwest_lego_train/index.md). Corner building. Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Train Collectors Association National Convention, June 2002](../shows/2002-06-tca_convention/index.md). One of Stephen Gabriel&#x27;s town buildings. Credit: Brickshelf (remy).</em></figcaption>
 
 </figure>
 

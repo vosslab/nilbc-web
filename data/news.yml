@@ -297,6 +297,13 @@
     path: "shows/2008-01-st_charles/index.md"
     label: "Explore the January 2008 St. Charles show"
 
+- kind: article
+  outlet: Daily Herald
+  title: 'Brick by brick: Geneva History Center builds on past for future'
+  url: https://www.brickshelf.com/cgi-bin/gallery.cgi?i=2471150
+  date: '2007-04-20'
+  show: 2007-04-geneva_history_center
+
 - kind: guide
   outlet: Chicago Parent
   title: LEGO-themed experiences for Chicagoland kids

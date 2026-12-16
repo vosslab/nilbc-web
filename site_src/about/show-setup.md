@@ -66,6 +66,18 @@ Source: NILTC Instagram post.*
 </figcaption>
 </figure>
 
+<figure class="editorial-figure" markdown="1">
+
+[![Club members line up bare wooden tables in the library's community room.](../assets/images/shows/2026-12-glendale_heights/photos/lining_up_bare_display_tables_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-12-glendale_heights/photos/lining_up_bare_display_tables_2026.webp)
+
+<figcaption markdown="1">
+
+*Setting out the tables at [Glenside Library, Dec 11, 2026](../shows/2026-12-glendale_heights/index.md).
+Source: NILTC Discord post.*
+
+</figcaption>
+</figure>
+
 ## Bring in supplies and unpack
 
 <figure class="editorial-figure" markdown="1">
@@ -75,6 +87,18 @@ Source: NILTC Instagram post.*
 <figcaption markdown="1">
 
 *Friday setup at [Villa Park Public Library, Apr 25, 2025](../shows/2025-04-villa_park/index.md).
+Source: NILTC Discord post.*
+
+</figcaption>
+</figure>
+
+<figure class="editorial-figure" markdown="1">
+
+[![Members work beside a blue-roofed model building, open boxes, and a hand truck.](../assets/images/shows/2026-12-glendale_heights/photos/unpacking_models_beside_the_display_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-12-glendale_heights/photos/unpacking_models_beside_the_display_2026.webp)
+
+<figcaption markdown="1">
+
+*Unpacking models at [Glenside Library, Dec 11, 2026](../shows/2026-12-glendale_heights/index.md).
 Source: NILTC Discord post.*
 
 </figcaption>
@@ -227,6 +251,18 @@ Source: [Brickshelf, Matt De Lanoy](https://www.brickshelf.com/cgi-bin/gallery.c
 <figcaption markdown="1">
 
 *The watermill and winter railway in the same room at the [Joliet Public Library show, May 2025](../shows/2025-05-joliet/index.md).
+Source: NILTC Discord post.*
+
+</figcaption>
+</figure>
+
+<figure class="editorial-figure" markdown="1">
+
+[![A yellow station with a black roof stands beside the tracks in the finished city layout.](../assets/images/shows/2026-12-glendale_heights/photos/yellow_station_on_the_completed_layout_2026.webp){ .editorial-photo width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-12-glendale_heights/photos/yellow_station_on_the_completed_layout_2026.webp)
+
+<figcaption markdown="1">
+
+*The station and finished railway at [Glenside Library, Dec 12, 2026](../shows/2026-12-glendale_heights/index.md).
 Source: NILTC Discord post.*
 
 </figcaption>

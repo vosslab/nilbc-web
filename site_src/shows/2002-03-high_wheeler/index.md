@@ -71,8 +71,8 @@ Palatine, IL
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp" alt="A red and yellow locomotive passes a blue bridge beside a brick-built street." width="430" height="281" fetchpriority="high"></a>
-<figcaption>A red and yellow locomotive passes a blue bridge beside a brick-built street.</figcaption>
+<a href="../../assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp" alt="A red, silver, and yellow locomotive passes a blue bridge beside a brick-built street." width="430" height="281" fetchpriority="high"></a>
+<figcaption>Stephen Gabriel&#x27;s Santa Fe Super Chief.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -92,47 +92,38 @@ The club's first public display measured 17 by 22 feet and included work from 5 
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/station_and_crossing_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/station_and_crossing_2002.webp" alt="Railway tracks cross a road beside a small station and a red and yellow locomotive." width="430" height="281" loading="lazy"></a>
-<figcaption>Railway tracks cross a road beside a small station and a red and yellow locomotive.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/city_blocks_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/city_blocks_2002.webp" alt="A brick-built city block with multistory buildings, storefronts, and a street." width="430" height="281" loading="lazy"></a>
-<figcaption>A brick-built city block with multistory buildings, storefronts, and a street.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/yellow_flatbed_load_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/yellow_flatbed_load_2002.webp" alt="A yellow flatbed railcar carries a gray container past a brick-built engine house." width="430" height="281" loading="lazy"></a>
-<figcaption>A yellow flatbed railcar carries a gray container past a brick-built engine house.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/red_corner_building_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/red_corner_building_2002.webp" alt="A red and white corner building rises above a model street." width="430" height="281" loading="lazy"></a>
-<figcaption>A red and white corner building rises above a model street.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/arched_city_building_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/arched_city_building_2002.webp" alt="A brick-built building with a row of arches and upper windows." width="430" height="281" loading="lazy"></a>
-<figcaption>A brick-built building with a row of arches and upper windows.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/blue_bridge_and_city_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/blue_bridge_and_city_2002.webp" alt="A blue railway bridge and freight cars in front of a brick-built city." width="430" height="281" loading="lazy"></a>
-<figcaption>A blue railway bridge and freight cars in front of a brick-built city.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/red_engine_house_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/red_engine_house_2002.webp" alt="A red and white brick-built engine house stands beside a locomotive and tracks." width="430" height="281" loading="lazy"></a>
-<figcaption>A red and white brick-built engine house stands beside a locomotive and tracks.</figcaption>
+<figcaption>Ondrew Hartigan&#x27;s engine shed.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/buildings_above_arches_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/buildings_above_arches_2002.webp" alt="Black and blue buildings rise above a row of gray arches." width="430" height="281" loading="lazy"></a>
-<figcaption>Black and blue buildings rise above a row of gray arches.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/yellow_building_and_street_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/yellow_building_and_street_2002.webp" alt="A yellow and gray building beside a brick-built street and railway." width="430" height="281" loading="lazy"></a>
-<figcaption>A yellow and gray building beside a brick-built street and railway.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/freight_cars_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/freight_cars_2002.webp" alt="Green and white freight cars and a silver tank car on parallel tracks." width="430" height="281" loading="lazy"></a>
-<figcaption>Green and white freight cars and a silver tank car on parallel tracks.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-03-high_wheeler/photos/passenger_train_and_buildings_2002.webp"><img src="../../assets/images/shows/2002-03-high_wheeler/photos/passenger_train_and_buildings_2002.webp" alt="Passenger cars pass colorful brick-built buildings and a red fire truck." width="430" height="281" loading="lazy"></a>
-<figcaption>Passenger cars pass colorful brick-built buildings and a red fire truck.</figcaption>
+<figcaption>The LEGO Metroliner passes through town.</figcaption>
 </figure>
 </div>
 
@@ -140,13 +131,15 @@ The club's first public display measured 17 by 22 feet and included work from 5 
 
 ## External links
 
-- [Brickshelf photo album by the club](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13007)
-- [Show announcement](https://news.lugnet.com/trains/org/niltc/?n=20)
+- [Saturday and Sunday photo albums from the NILTC Brickshelf archive](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13042)
+- [A view of the layout from the aisle, photographed by Stephen Gabriel](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=132793)
+- [Tim Courtney's show report](https://news.lugnet.com/announce/?n=1545)
+- [Joel Kuester's notes on the layout](https://news.lugnet.com/events/?n=589)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-NILTC archive.
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13127) &middot; Stephen Gabriel via NILTC Brickshelf.
 
 <!-- END GENERATED: show-photo-credit -->

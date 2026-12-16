@@ -89,35 +89,35 @@ The map marks the former resort site. The resort closed in 2020.
 <div class="show-photo-grid">
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/engine_shed_interior_2002.webp" alt="A red LEGO engine shed frames tracks and a red-and-yellow locomotive through its open interior." width="800" height="600" loading="lazy"></a>
-<figcaption>Inside the engine shed.</figcaption>
+<figcaption>Inside Ondrew Hartigan&#x27;s engine shed.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/red_engine_shed_exterior_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/red_engine_shed_exterior_2002.webp" alt="A red LEGO engine shed with white window grids and stepped black roofs stands beside railway tracks." width="800" height="600" loading="lazy"></a>
-<figcaption>Engine-shed exterior.</figcaption>
+<figcaption>Ondrew Hartigan&#x27;s engine shed and transfer table.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/refinery_and_railway_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/refinery_and_railway_2002.webp" alt="Red-and-white LEGO refinery tanks and pipes stand behind tracks, locomotives and small service vehicles." width="800" height="600" loading="lazy"></a>
-<figcaption>Refinery and railway.</figcaption>
+<figcaption>James Jakimow&#x27;s oil refinery.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/mountain_railway_chalet_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/mountain_railway_chalet_2002.webp" alt="A LEGO chalet stands beside railway tracks below a gray viaduct, rocky mountainside and blue waterfall." width="800" height="600" loading="lazy"></a>
-<figcaption>Mountain railway scene.</figcaption>
+<figcaption>A chalet on Remy Evard&#x27;s Swiss railway module.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/multistory_town_building_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/multistory_town_building_2002.webp" alt="A LEGO multistory building with gray arches, yellow wall panels, red-and-white windows and street-level vehicles." width="800" height="600" loading="lazy"></a>
-<figcaption>Multistory town building.</figcaption>
+<figcaption>One of Stephen Gabriel&#x27;s town buildings.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2002-06-tca_convention/photos/dark_town_tower_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/dark_town_tower_2002.webp" alt="A tall dark LEGO tower with green horizontal floor bands rises above trees, paths and street vehicles." width="600" height="800" loading="lazy"></a>
-<figcaption>Town tower.</figcaption>
+<a href="../../assets/images/shows/2002-06-tca_convention/photos/riverfront_railway_buildings_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/riverfront_railway_buildings_2002.webp" alt="A tall black LEGO building with a lower colonnade borders blue water with a boat beside an elevated railway and green bridge." width="800" height="600" loading="lazy"></a>
+<figcaption>Brian Williams&#x27;s Union Station and Chicago riverfront.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/intermodal_gantry_crane_2002.webp" alt="A tall yellow LEGO gantry crane straddles tracks and freight containers among locomotives and wagons." width="800" height="600" loading="lazy"></a>
-<figcaption>Intermodal crane.</figcaption>
+<figcaption>Ondrew Hartigan and Tim Courtney&#x27;s working intermodal crane.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/town_street_crane_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/town_street_crane_2002.webp" alt="A gray-and-white LEGO crane stands beside a tan town building, minifigures, vehicles and railway tracks." width="800" height="600" loading="lazy"></a>
-<figcaption>Crane beside the town street.</figcaption>
+<figcaption>Tim Courtney&#x27;s Zacktron Rental crane.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/railway_yard_rolling_stock_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/railway_yard_rolling_stock_2002.webp" alt="Colorful LEGO locomotives, passenger cars and freight wagons fill parallel railway-yard tracks." width="800" height="600" loading="lazy"></a>
@@ -129,7 +129,7 @@ The map marks the former resort site. The resort closed in 2020.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2002-06-tca_convention/photos/town_street_buildings_2002.webp"><img src="../../assets/images/shows/2002-06-tca_convention/photos/town_street_buildings_2002.webp" alt="Red and gray LEGO buildings face a street with white lamps, minifigures and small vehicles." width="800" height="600" loading="lazy"></a>
-<figcaption>Town street.</figcaption>
+<figcaption>More of Stephen Gabriel&#x27;s town buildings.</figcaption>
 </figure>
 </div>
 
@@ -138,12 +138,12 @@ The map marks the former resort site. The resort closed in 2020.
 ## External links
 
 - [Club report](https://news.lugnet.com/announce/?n=1675)
-- [Show photo album](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798)
+- [Remy Evard's working Swiss cog railway on Brickshelf](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=203696)
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
 ### Photo credit
 
-[Original club photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798) &middot; Brickshelf (remy).
+[Original club photos](https://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798) &middot; Brickshelf (remy).
 
 <!-- END GENERATED: show-photo-credit -->

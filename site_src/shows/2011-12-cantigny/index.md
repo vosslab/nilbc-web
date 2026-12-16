@@ -77,7 +77,7 @@ The Daily Herald counted 18 club exhibitors.
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-12-cantigny/photos/indiana_jones_adventure_display_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/indiana_jones_adventure_display_2011.webp" alt="An Indiana Jones Brick Adventures sign rises above tan ruins and a railway." width="1600" height="1066" loading="lazy"></a>
-<figcaption>Indiana Jones Brick Adventures.</figcaption>
+<figcaption>Brian Williams&#x27;s Indiana Jones Brick Adventures layout.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2011-12-cantigny/photos/castle_and_timbered_village_2011.webp"><img src="../../assets/images/shows/2011-12-cantigny/photos/castle_and_timbered_village_2011.webp" alt="A white castle and timbered village occupy wooded rocky slopes within railway tracks." width="1600" height="1066" loading="lazy"></a>

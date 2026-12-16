@@ -215,9 +215,9 @@ Explore [stations and rail yards](stations-and-rail-yards.md) for the buildings 
 
 <figure markdown="1">
 
-[![A black steam locomotive with red driving rods.](../assets/images/shows/2005-09-southland_model_train/photos/black_steam_locomotive_red_rods_2005.webp){ width="890" height="668" loading="lazy" }](../assets/images/shows/2005-09-southland_model_train/photos/black_steam_locomotive_red_rods_2005.webp)
+[![A black steam locomotive numbered 484 pulls a red circus train car across an elevated curve.](../assets/images/shows/2008-06-brickworld/photos/dunn_and_duffy_circus_train_2008.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2008-06-brickworld/photos/dunn_and_duffy_circus_train_2008.webp)
 
-<figcaption markdown="1"><em>From [Southland Model Train Show, September 2005](../shows/2005-09-southland_model_train/index.md). Credit: Brickshelf (Kenn).</em></figcaption>
+<figcaption markdown="1"><em>From [Brickworld, June 2008](../shows/2008-06-brickworld/index.md). Brian Williams&#x27;s Dunn &amp; Duffy Flying Circus train. Credit: Brickshelf (Kevin K.).</em></figcaption>
 
 </figure>
 

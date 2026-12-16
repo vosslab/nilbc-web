@@ -86,9 +86,9 @@ Trestles, road bridges, drawbridges, footbridges, and tunnels from club displays
 
 <figure markdown="1">
 
-[![A red and yellow locomotive passes a blue bridge beside a brick-built street.](../assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp){ width="430" height="281" loading="lazy" }](../assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp)
+[![A red, silver, and yellow locomotive passes a blue bridge beside a brick-built street.](../assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp){ width="430" height="281" loading="lazy" }](../assets/images/shows/2002-03-high_wheeler/photos/locomotive_by_bridge_2002.webp)
 
-<figcaption markdown="1"><em>From [High Wheeler Train Show, March 2002](../shows/2002-03-high_wheeler/index.md). A red and yellow locomotive passes a blue bridge beside a brick-built street. Credit: NILTC archive.</em></figcaption>
+<figcaption markdown="1"><em>From [High Wheeler Train Show, March 2002](../shows/2002-03-high_wheeler/index.md). Stephen Gabriel&#x27;s Santa Fe Super Chief. Credit: Stephen Gabriel via NILTC Brickshelf.</em></figcaption>
 
 </figure>
 

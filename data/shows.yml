@@ -1670,6 +1670,7 @@ events:
   start_date: '2008-06-21'
   end_date: '2008-06-22'
   host_url: https://news.lugnet.com/announce/?n=3752
+  notes: '[RAILBRICKS photo coverage](https://brickmodelrailroader.com/wp-content/uploads/railbricks/railbricks_4_print.pdf#page=16)'
   pictures:
   - url: https://www.brickshelf.com/cgi-bin/gallery.php?f=349915
     title: Brickshelf photo album, part 1
@@ -2041,15 +2042,31 @@ events:
   end_date: '2002-06-29'
   notes: '[Club report](https://news.lugnet.com/announce/?n=1675)'
   pictures:
-  - url: http://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=20798
+    title: Brickshelf photo album
+    credit: Remy Evard
+    gallery: true
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?i=203696
+    title: Remy Evard's working Swiss cog railway
+    credit: Brickshelf (remy)
 - id: 2002-03-high_wheeler
   name: High Wheeler Train Show
   venue: harper_college
   start_date: '2002-03-02'
   end_date: '2002-03-03'
   members_exhibiting: 5
-  notes: The club's first public display measured 17 by 22 feet. [Show announcement](https://news.lugnet.com/trains/org/niltc/?n=20).
+  notes: >-
+    The club's first public display measured 17 by 22 feet.
+    [Tim Courtney's show report](https://news.lugnet.com/announce/?n=1545) and
+    [Joel Kuester's notes on the layout](https://news.lugnet.com/events/?n=589).
   pictures:
   - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13007
     title: Brickshelf photo album
     credit: Northern Illinois LEGO Train Club
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?i=132793
+    title: A view of the layout from the aisle
+    credit: Stephen Gabriel via NILTC Brickshelf
+  - url: https://www.brickshelf.com/cgi-bin/gallery.cgi?f=13042
+    title: Saturday and Sunday photo albums
+    credit: Northern Illinois LEGO Train Club
+    gallery: true
