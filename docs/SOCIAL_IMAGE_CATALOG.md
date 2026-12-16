@@ -61,9 +61,11 @@ records. Pass `--folder photos/SOURCE/YYYY/SHOW-ID` to run inference on one show
 publish the full catalog. Use `--inventory-only` to scan paths and hashes without inference or
 `--export-only` to refresh the JSON Lines file from saved progress.
 
-The scan covers loose images and links to files within the archive. It renders SVGs and
-describes the first frame of animated images. If a JPEG fails to decode, both models and OCR
-can use its embedded camera preview. These records carry `analysis_source: exif_thumbnail`,
+The scan covers loose images and links to files within the archive. When `LOCAL_ONLY/photos/`
+links to a separate photo library, the catalog follows that directory and keeps the same
+`photos/...` paths. It renders SVGs and describes the first frame of animated images.
+If a JPEG fails to decode, both models and OCR can use its embedded camera preview.
+These records carry `analysis_source: exif_thumbnail`,
 the preview dimensions, and the original decode error. The archive keeps the original file.
 Images packed in ZIP or TAR files and
 images embedded in documents are outside the scan.
@@ -80,9 +82,9 @@ Reuse the published file wherever the original appears on more than one page.
 
 ## Show photo coverage
 
-As of December 16, 2026, **144 of 174 completed public shows** have hosted photos, with
-**1,437 selected photographs** overall. **111 shows have twelve photos**, 33 have one to eleven,
-and 30 have no hosted show photographs. [Show photo selections](../data/show_media.yml).
+See [SHOW_PHOTO_GAPS.md](SHOW_PHOTO_GAPS.md) for verified shortfalls against the
+24-original archive target. Find the website's photo selections in
+[show_media.yml](../data/show_media.yml).
 
 Each of the 22 What We Build galleries has 36 photos. The build galleries can also draw from
 reviewed show photographs held outside the twelve-photo selections.
@@ -91,8 +93,7 @@ reviewed show photographs held outside the twelve-photo selections.
 On December 2, 2026, the catalog had **1,403 hosted show photographs across 128 of 173
 completed public shows**. **94 shows had at least 12 photographs**, and **45 had no hosted
 show photographs**. Some of those pages have a venue image, display diagram, video, or external
-album. [shows.yml](../data/shows.yml),
-[show_media.yml](../data/show_media.yml), [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
+album. [shows.yml](../data/shows.yml), [show_media.yml](../data/show_media.yml).
 
 The December 2 refresh added 299 photos to 94 shows, including eight first galleries. It
 used the new downloads of 3,470 Facebook photos and 820 club Instagram photos, along with
@@ -163,7 +164,7 @@ the exact event, and privacy. Start with the library shows.
 | [Brickworld Chicago, June 2026](../site_src/shows/2026-06-brickworld/index.md) | 39 |
 
 Prior reviews record specific exclusions for Brick Days 2024 and Villa Park 2025. Exact-event
-photo evidence is needed before using those frames. [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
+photo evidence is needed before using those frames. [SHOW_PHOTO_GAPS.md](SHOW_PHOTO_GAPS.md).
 
 ## Brickshelf show archive
 

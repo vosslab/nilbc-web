@@ -129,6 +129,15 @@ existing generated photo regions.
   Confirm the occurrence through a named on-site post, a dated event album, or a distinctive
   venue or layout match backed by capture-date evidence. Keep off-site preparation photos in
   the local archive.
+- Aim to collect 24 distinct photographs per show in `LOCAL_ONLY/photos/`. Keep the
+  best available source file for each photograph. Prefer the highest-quality complete
+  frame with useful original metadata. Preserve every download's provenance and
+  alternate file hashes in the manifest.
+- Count photographs that document the show or its on-site setup. Keep plans, promotions,
+  and reference images as supporting material.
+- Choose the best twelve eligible photographs for each website gallery. Publish a smaller gallery
+  when fewer photographs meet the evidence and publication criteria. Keep the other originals
+  in the archive. Use [SHOW_PHOTO_GAPS.md](SHOW_PHOTO_GAPS.md) for event photo needs.
 - At conventions with multiple exhibitors, center show galleries on the club's display. Label
   wide photos of the convention floor as event context when they help document the club's visit.
 - Verify the club's connection to each convention photo, including photos from members'
@@ -141,9 +150,9 @@ existing generated photo regions.
 - Publish only appropriate public source links and approved public credits. Keep private source
   identifiers, discussions, member requests, original private filenames, and local source URLs
   out of public documentation, metadata, and pages.
-- Keep retained source originals, full-resolution archives, and surplus material in ignored
-  `LOCAL_ONLY/` storage or existing read-only archives, outside Git and deployment. Preserve the
-  source record when exporting selected images as public WebPs.
+- Store the retained source file for each photograph in ignored `LOCAL_ONLY/` storage or an
+  existing read-only archive, outside Git and deployment. Preserve its source record when
+  exporting a public WebP.
 
 ## Legacy migration status
 

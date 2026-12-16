@@ -60,16 +60,35 @@ def stat_signature(stat: os.stat_result) -> tuple[int, int, int, int, int]:
 
 
 #============================================
-def archive_paths(archive: pathlib.Path) -> Iterator[pathlib.Path]:
-	"""Walk physical directories and include image file symlinks as paths."""
+def archive_paths(archive: pathlib.Path, *, include_linked_photos: bool = False) -> Iterator[pathlib.Path]:
+	"""Walk image paths, including the archive's linked photo root when requested."""
 	def raise_walk_error(error: OSError) -> None:
 		raise error
 
-	for folder, _, filenames in os.walk(archive, onerror=raise_walk_error):
-		for filename in filenames:
-			image = pathlib.Path(folder) / filename
-			if image.suffix.lower() in IMAGE_SUFFIXES:
-				yield image
+	roots = [archive]
+	photos = archive / 'photos'
+	if include_linked_photos and photos.is_symlink():
+		roots.append(photos)
+	for root in roots:
+		for folder, _, filenames in os.walk(root, onerror=raise_walk_error):
+			for filename in filenames:
+				image = pathlib.Path(folder) / filename
+				if image.suffix.lower() in IMAGE_SUFFIXES:
+					yield image
+
+
+#============================================
+def resolve_archive_path(archive: pathlib.Path, path: pathlib.Path) -> pathlib.Path:
+	"""Resolve a catalog path within the archive or its linked photo root."""
+	if not path.is_relative_to(archive):
+		raise ValueError('Expected a path within the archive')
+	source = path.resolve(strict=True)
+	if source.is_relative_to(archive):
+		return source
+	photos = archive / 'photos'
+	if path.is_relative_to(photos) and source.is_relative_to(photos.resolve(strict=True)):
+		return source
+	raise ValueError('Expected a path within the archive or its linked photo root')
 
 
 #============================================
@@ -79,12 +98,12 @@ def refresh_inventory(database: sqlite3.Connection, archive: pathlib.Path) -> No
 		'SELECT stamp, sha256 FROM files WHERE sha256 IS NOT NULL'
 	)}
 	rows = []
-	for image in archive_paths(archive):
+	for image in archive_paths(archive, include_linked_photos=True):
 		path = image.relative_to(archive).as_posix()
 		try:
-			source = image.resolve(strict=True)
-			if not source.is_relative_to(archive) or not source.is_file():
-				raise ValueError('Expected an image file inside the archive')
+			source = resolve_archive_path(archive, image)
+			if not source.is_file():
+				raise ValueError('Expected an image file')
 			stamp = json.dumps(stat_signature(source.stat()))
 			digest = known.get(stamp)
 			if digest is None:
@@ -232,8 +251,8 @@ def describe_inventory(
 		for count, row in enumerate(pending, start=1):
 			previous = json.loads(row['result'] or '{}')
 			try:
-				source = (archive / row['path']).resolve(strict=True)
-				if not source.is_relative_to(archive) or row['stamp'] != json.dumps(stat_signature(source.stat())):
+				source = resolve_archive_path(archive, archive / row['path'])
+				if row['stamp'] != json.dumps(stat_signature(source.stat())):
 					continue
 				result = prepare_frame(source, frame)
 				if row['stamp'] != json.dumps(stat_signature(source.stat())):
@@ -304,9 +323,16 @@ def main() -> None:
 	if args.folder is not None:
 		if args.inventory_only or args.export_only or args.check_intake is not None:
 			parser.error('--folder is available when generating captions')
-		folder = (archive / args.folder).resolve()
-		if not folder.is_dir() or not folder.is_relative_to(archive):
+		folder = pathlib.Path(os.path.abspath(archive / args.folder))
+		try:
+			resolved = resolve_archive_path(archive, folder)
+		except (OSError, RuntimeError, ValueError):
 			parser.error('--folder must be an existing directory within the archive')
+		if not resolved.is_dir():
+			parser.error('--folder must be an existing directory within the archive')
+		photos = archive / 'photos'
+		if not (photos.is_symlink() and folder.is_relative_to(photos)):
+			folder = resolved
 		if folder != archive:
 			folder_prefix = folder.relative_to(archive).as_posix() + '/'
 	if args.check_intake is not None:

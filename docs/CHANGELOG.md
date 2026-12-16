@@ -2,6 +2,20 @@
 
 ### Additions and New Features
 
+- Keep one best-quality source file per photograph in the local archive, with
+  alternate hashes and source receipts in the manifest.
+- Track each confirmed show photo gap against the 24-original archive target.
+  Keep website gallery selections in the show media catalog.
+- Add [SHOW_PHOTO_GAPS.md](SHOW_PHOTO_GAPS.md) for missing event photos and keep
+  venue exteriors and layout drawings in their own inventories.
+- Add Discord photos to the Joliet, Tinley Park, Schaumburg, and Mount Prospect
+  show galleries.
+- Set a target of 24 distinct originals per show in the local archive and select the best
+  twelve for the website. Refresh the venue photo and show layout gap inventories.
+- Check recent archive coverage against the original images and clarify what counts
+  toward the 24-photo archive target.
+- Keep catalog paths and captions current when `LOCAL_ONLY/photos/` links to a separate
+  photo library. Update archive coverage after the latest Discord imports.
 - Attribute the About page's Futurama and 2011 Cantigny details to their sources
   and document the 2015 Cantigny toy drive. Record which albums can supply
   missing show photos once the club has access or reuse permission.

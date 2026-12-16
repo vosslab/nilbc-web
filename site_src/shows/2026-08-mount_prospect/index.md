@@ -17,8 +17,8 @@ Mount Prospect
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp" alt="A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature city of red, cream and gray towers and tree-lined streets." width="1600" height="1200" fetchpriority="high"></a>
-<figcaption>Spacecraft above the model city. Credit: NILTC archive.</figcaption>
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/industrial_layout_overview_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/industrial_layout_overview_2026.webp" alt="An overhead view of a large LEGO industrial layout with yellow structures, machinery, track, and vehicles." width="1600" height="1200" fetchpriority="high"></a>
+<figcaption>Industrial layout overview. Credit: NILTC Discord post.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -103,32 +103,48 @@ Celeste, Chris, Derek, Eric, Kerry, Mark, Neil, Rob, Roger, Stash, Steve, Susan.
 
 <div class="show-photo-grid">
 <figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/green_storefront_and_striped_awning_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/green_storefront_and_striped_awning_2026.webp" alt="A green brick-built storefront with red window flowers, a banana sign, and a pink striped awning." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Green storefront with a striped awning. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp" alt="A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature city of red, cream and gray towers and tree-lined streets." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Spacecraft above the model city. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/galactic_city_spaceport_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/galactic_city_spaceport_2026.webp" alt="A LEGO Galactic City spaceport with a purple sign, track, spacecraft mural, and clustered buildings." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Galactic City spaceport. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/red_and_gold_storefront_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/red_and_gold_storefront_2026.webp" alt="A red-and-gold two-story LEGO storefront with black awnings, flowered landscaping, and minifigures." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Two-story storefront. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/city_railway_overview_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/city_railway_overview_2026.webp" alt="An overhead view of a LEGO city with streets, buildings, landscaping, and railway tracks." width="1200" height="1600" loading="lazy"></a>
+<figcaption>City and railway overview. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp" alt="A gray toy shark through open white doors in a red-and-tan LEGO building, beside a ladder, hat-wearing minifigures, a brown fence and a small cream-colored animal." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Shark at the doorway. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp" alt="A gray toy shark beside three teal LEGO booths and a mechanical-limbed figure, with a purple building, green baseplates and parallel railway tracks behind them." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Shark and teal booths beside the railway. Credit: NILTC archive.</figcaption>
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/tudor_house_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/tudor_house_2026.webp" alt="A LEGO Tudor-style house with a black-and-white roof, green landscaping, and a paved road." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Tudor-style house. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/farmyard_and_timbered_house_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/farmyard_and_timbered_house_2026.webp" alt="A LEGO farmyard with animals and trees beside a half-timbered house under construction." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Farmyard beside a timbered house. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/timbered_house_under_construction_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/timbered_house_under_construction_2026.webp" alt="A LEGO half-timbered house under construction with an exposed wood frame, trees, and minifigures." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Timbered house under construction. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2026-08-mount_prospect/photos/tower_and_ferris_wheel_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/tower_and_ferris_wheel_2026.webp" alt="A tall gray model skyscraper stands in front of a white Ferris wheel." width="1348" height="1600" loading="lazy"></a>
 <figcaption>A model skyscraper with the Navy Pier Centennial Wheel behind it. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp" alt="A gray brick-built shark rears over the blue water beside an angler minifigure." width="1200" height="1600" loading="lazy"></a>
-<figcaption>A shark surprises an angler. Credit: NILTC Discord post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2026-08-mount_prospect/photos/shark_by_japanese_storefronts_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/shark_by_japanese_storefronts_2026.webp" alt="A brick-built shark with blue feet stands by Japanese-style storefronts and a flower stall." width="1600" height="1200" loading="lazy"></a>
-<figcaption>Shark among the storefronts. Credit: NILTC Discord post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2026-08-mount_prospect/photos/shark_crossing_city_street_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/shark_crossing_city_street_2026.webp" alt="A gray shark figure with blue feet crosses a brick-built street between a red car and minifigures." width="1600" height="918" loading="lazy"></a>
-<figcaption>Shark crossing the street. Credit: NILTC Discord post.</figcaption>
-</figure>
-<figure class="show-photo">
-<a href="../../assets/images/shows/2026-08-mount_prospect/photos/green_dinosaur_and_shark_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/green_dinosaur_and_shark_2026.webp" alt="Two brick-built animals, a lime-green dinosaur and a shark on blue feet, face one another." width="1600" height="1202" loading="lazy"></a>
-<figcaption>Dinosaur meets shark. Credit: NILTC Discord post.</figcaption>
+<a href="../../assets/images/shows/2026-08-mount_prospect/photos/black_alien_figure_2026.webp"><img src="../../assets/images/shows/2026-08-mount_prospect/photos/black_alien_figure_2026.webp" alt="A black LEGO alien figure with a rounded head and long limbs on a bright green display base." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Black alien figure. Credit: NILTC Discord post.</figcaption>
 </figure>
 </div>
 

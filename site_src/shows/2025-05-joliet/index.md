@@ -45,6 +45,51 @@ Anna, Derek, DT, Eric, Jason, Mark, Matt, Neil, Roger, Scott H., Steve, Susan.
 
 <!-- END GENERATED: show-layout -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/illuminated_skyscraper_model_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/illuminated_skyscraper_model_2025.webp" alt="Tall gray LEGO skyscraper model with illuminated windows on a display table." width="1200" height="1600" loading="lazy"></a>
+<figcaption>An illuminated skyscraper model.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/geisel_library_model_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/geisel_library_model_2025.webp" alt="Illuminated LEGO model of Geisel Library with two project information cards." width="839" height="1600" loading="lazy"></a>
+<figcaption>A LEGO model of Geisel Library.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/courtyard_railway_model_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/courtyard_railway_model_2025.webp" alt="Overhead view of a detailed LEGO courtyard with a fountain, buildings, and railway track." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A courtyard scene with a railway track.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/minifigure_formation_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/minifigure_formation_2025.webp" alt="Bear-costumed LEGO minifigures arranged in rows around a brown log." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A display of bear-costumed minifigures.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/go_kart_race_course_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/go_kart_race_course_2025.webp" alt="Colorful LEGO go-karts and small vehicles on a blue race course." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A miniature race course.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/brick_spheres_display_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/brick_spheres_display_2025.webp" alt="Colorful spherical LEGO constructions beside a black-and-white vehicle." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Colorful spherical LEGO constructions.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/joliet_show_room_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/joliet_show_room_2025.webp" alt="A large display room with LEGO train layouts and models." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A shared display room with a large train layout and models.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/soccer_ball_display_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/soccer_ball_display_2025.webp" alt="A large LEGO soccer ball and a white LEGO cleat on a green display base." width="1200" height="1600" loading="lazy"></a>
+<figcaption>A soccer-themed model.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-05-joliet/photos/railway_and_sphere_2025.webp"><img src="../../assets/images/shows/2025-05-joliet/photos/railway_and_sphere_2025.webp" alt="Curving LEGO railway track beside a blue structure and a purple spiked sphere." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A railway scene beside a spherical model.</figcaption>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [Joliet Public Library - Ottawa Street Branch](https://jolietlibrary.org/hours-locations/)

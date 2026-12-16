@@ -323,10 +323,10 @@ Exampleville
 ```
 
 The calendar highlights exact dates in each recorded range. Keep editorial story text in Markdown.
-After the intro and authored information, put the generated photo gallery before `## External
-links`; include its region whenever the show has multiple photos. Put applicable photo-credit
-regions under `## External links` at the page bottom. Run the local collection generator to check
-image paths and metadata. Commit the Markdown, catalog, and images together.
+For shows with multiple photos, put the generated gallery before `## External links`. Put
+photo credits under `## External links`. Run the collection generator to check paths and metadata.
+Update [SHOW_PHOTO_GAPS.md](SHOW_PHOTO_GAPS.md) when a review changes the number of verified
+archive originals for a show. Commit website Markdown, catalog, and image changes together.
 
 The show template puts dates, visitor hours, the venue locator, and directions in a shared
 infobox. Exact dates from the catalog also supply the expandable calendar. A month-only listing
@@ -466,8 +466,8 @@ A later regional correction can still change that layout: reconcile it with the 
 tracing, rather than ignoring the correction or treating its crop as the complete show.
 
 See [SHOW_LAYOUT_GAPS.md](SHOW_LAYOUT_GAPS.md) for reviewed recovery limits and the evidence needed
-for excluded shows. Photo coverage is tracked separately in
-[VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md); a lead image does not supply a missing diagram.
+for missing diagrams. Find show photograph needs in [SHOW_PHOTO_GAPS.md](SHOW_PHOTO_GAPS.md)
+and building exterior leads in [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
 
 Keep one latest logical layout per show. Its Modules and numbered Tables packing views can sit
 side by side on one sheet or in separate attachments. Retain both necessary views of that same

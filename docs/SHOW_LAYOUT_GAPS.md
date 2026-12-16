@@ -1,41 +1,22 @@
 # Show layout gaps
 
-This checkpoint covers recovered diagrams, selected-source corrections, and concrete exclusions,
-not every show in [shows.yml](../data/shows.yml). Photo leads are a separate task in
-[VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md). Follow
-[SITE_MAINTENANCE.md](SITE_MAINTENANCE.md#layout-diagrams) for source selection, interpretation,
-privacy, and independent agent review.
+This inventory covers show layout diagrams, including the plans based on Roger Snow's
+selected drawings. It records what the sources establish about table footprints,
+track routes, and display assignments. Follow
+[SITE_MAINTENANCE.md](SITE_MAINTENANCE.md#layout-diagrams) for source selection and review.
+Find event photo needs in [SHOW_PHOTO_GAPS.md](SHOW_PHOTO_GAPS.md) and building exteriors
+in [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md).
 
-## Coverage checkpoint
+## Current coverage
 
-The November 29, 2026 combined local checkpoint and isolated build contain **31 layout YAML files,
-31 matching SVGs, and 31 show-page layout regions** across 154 catalog shows. The earlier
-29-layout acceptance snapshot is historical: Morton 2026 and Ela 2026 add two schematics;
-the complete Nicholas 2024 two-room rebuild replaces an existing diagram.
+As of December 16, 2026, **31 of the 174 public shows listed in Past Shows** have a
+layout diagram. Each has a tracked YAML source, a generated SVG, and an embed on its
+show page. The diagrams depict planned arrangements. Furniture placement, installed
+track, and changes made during setup need their own evidence. [shows.yml](../data/shows.yml).
 
-The final generator `--check`, planner-asset check, strict isolated build, code checks, and
-2,856 pytest checks pass. The final maintained browser run passes all 17 contracts. Earlier
-compact-search failures reproduced on both current and unchanged prior builds remain recorded,
-not fixed by that green run. Accepted diagram/source reviews and earlier broad desktop/phone
-evidence remain unchanged and are reused.
-All 154 current built venue cards match their source projection, and all 19 upcoming addresses
-and date fields match the accepted frozen follow-on. See
-[page_visual_survey_after.md](active_plans/audits/page_visual_survey_after.md) for exact coverage.
+## Reviewed recovery outcomes
 
-Source acceptance, local rendered verification, and deployment are distinct. The accepted
-drawings support planned arrangements, not certified installed furniture or as-built track.
-Current live history/full-thread completeness remains unpassed. The original bounded
-29-layout source/build/browser checkpoint and frozen BEFORE inventory remain historical
-evidence, not current totals. This writer ran no commit or deployment; external Git progress
-superseded the original boundary, and its explicitly coordinated descendant is preserved.
-Photo variety preserves every diagram and its credits. The requested November 2026 Downers Grove
-live-source photo pull remains blocked by unavailable current source access, separately from its
-existing drawing-backed diagram.
-
-## Recovery outcomes
-
-Each event ID links to its public show page. Accepted rows describe the supported interpretation;
-excluded rows close this batch with a specific evidence gap, not a human-response dependency.
+Each row links to the show and describes the geometry supported by the source.
 
 | Public show ID | Layout coverage | Supported scope or exclusion |
 | --- | --- | --- |
@@ -53,8 +34,7 @@ excluded rows close this batch with a specific evidence gap, not a human-respons
 
 ## Existing diagram corrections
 
-These six additional YAML corrections preserve the distinction between display assignments and
-physical surfaces. They do not resolve the selected-source limitations noted alongside them.
+These six corrections record display assignments and physical surfaces separately.
 
 | Public show ID | Accepted correction | Remaining qualification |
 | --- | --- | --- |
@@ -75,12 +55,26 @@ Other retained diagrams have specific limits:
 - [2026-10-northbrook](../site_src/shows/2026-10-northbrook/index.md): the selected source is
   retained, but missing selected/post-selection context prevents source-history clearance.
 
+## Other published layouts
+
+These ten layouts complete the 31-source inventory. Follow the same evidence standards
+when revising them.
+
+- [2024-02-morton_arboretum](../site_src/shows/2024-02-morton_arboretum/index.md)
+- [2024-04-huntley](../site_src/shows/2024-04-huntley/index.md)
+- [2024-05-palatine](../site_src/shows/2024-05-palatine/index.md)
+- [2024-09-geneva](../site_src/shows/2024-09-geneva/index.md)
+- [2024-10-streamwood](../site_src/shows/2024-10-streamwood/index.md)
+- [2025-01-morton_arboretum](../site_src/shows/2025-01-morton_arboretum/index.md)
+- [2025-09-barrington](../site_src/shows/2025-09-barrington/index.md)
+- [2025-11-tinley_park](../site_src/shows/2025-11-tinley_park/index.md)
+- [2025-12-arlington_heights](../site_src/shows/2025-12-arlington_heights/index.md)
+- [2026-03-aurora](../site_src/shows/2026-03-aurora/index.md)
+
 ## Recovery boundaries
 
-Roger's selected diagrams govern the interpretation; space requests remain requests. Neither
-establishes an installed arrangement. Castle Collab does not submit space requests, so an absent
-request is expected and not applicable, not a gap. Read its supported geometry and credits from
-the drawing.
+Use Roger's selected diagrams for the planned arrangement. Castle Collab geometry
+and credits come from the drawing.
 
 Keep Modules allocations separate from physical Tables surfaces. Preserve full member-supplied
 tables, including those marked with a red X, and all diagram-supported detached exhibits. Keep
@@ -95,3 +89,13 @@ from display areas. Keep the implementation small under
 
 Retain one latest logical source set with its necessary complementary views; keep source
 attachments, source records, and unresolved interpretation notes private.
+
+## Verify diagram coverage
+
+Match the show IDs in `data/show_layouts/` to their SVGs in
+`site_src/assets/images/shows/` and the embeds on the show pages.
+
+```bash
+source source_me.sh && python3 devel/generate_content.py --check
+source source_me.sh && pytest tests/test_show_layouts.py tests/test_show_page_markdown.py -q
+```

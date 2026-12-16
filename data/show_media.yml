@@ -1110,10 +1110,42 @@
     credit: NILTC Instagram post
     width: 1271
     height: 1380
-
+  - path: assets/images/shows/2025-11-tinley_park/photos/red_brick_built_horse_2025.webp
+    alt: A red brick-built horse with multicolored round details stands on a white baseplate.
+    caption: Red brick-built horse.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-11-tinley_park/photos/spacecraft_timeline_display_2025.webp
+    alt: Brick-built spacecraft on labeled display stands include Unitron 1994, Mars Mission 2007 and
+      Blacktron 1987.
+    caption: Spacecraft timeline display.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-11-tinley_park/photos/batman_face_mosaic_2025.webp
+    alt: A black LEGO mosaic of Batman's face is set in a white grid and a black frame.
+    caption: Batman face mosaic.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
 2026-08-mount_prospect:
   title: Mount Prospect Public Library
   images:
+  - path: assets/images/shows/2026-08-mount_prospect/photos/industrial_layout_overview_2026.webp
+    alt: An overhead view of a large LEGO industrial layout with yellow structures, machinery, track,
+      and vehicles.
+    caption: Industrial layout overview.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2026-08-mount_prospect/photos/green_storefront_and_striped_awning_2026.webp
+    alt: A green brick-built storefront with red window flowers, a banana sign, and a pink striped awning.
+    caption: Green storefront with a striped awning.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp
     alt: A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature
       city of red, cream and gray towers and tree-lined streets.
@@ -1121,7 +1153,24 @@
     credit: NILTC archive  # Archive uploader: Kerry
     width: 1600
     height: 1200
-    gallery: true
+  - path: assets/images/shows/2026-08-mount_prospect/photos/galactic_city_spaceport_2026.webp
+    alt: A LEGO Galactic City spaceport with a purple sign, track, spacecraft mural, and clustered buildings.
+    caption: Galactic City spaceport.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2026-08-mount_prospect/photos/red_and_gold_storefront_2026.webp
+    alt: A red-and-gold two-story LEGO storefront with black awnings, flowered landscaping, and minifigures.
+    caption: Two-story storefront.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2026-08-mount_prospect/photos/city_railway_overview_2026.webp
+    alt: An overhead view of a LEGO city with streets, buildings, landscaping, and railway tracks.
+    caption: City and railway overview.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
   - path: assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_doorway_2026.webp
     alt: A gray toy shark through open white doors in a red-and-tan LEGO building, beside a ladder, hat-wearing
       minifigures, a brown fence and a small cream-colored animal.
@@ -1129,44 +1178,49 @@
     credit: NILTC archive  # Archive uploader: Kerry
     width: 1200
     height: 1600
-  - path: assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_shark_booths_2026.webp
-    alt: A gray toy shark beside three teal LEGO booths and a mechanical-limbed figure, with a purple
-      building, green baseplates and parallel railway tracks behind them.
-    caption: Shark and teal booths beside the railway.
-    credit: NILTC archive  # Archive uploader: Roger S.
+  - path: assets/images/shows/2026-08-mount_prospect/photos/tudor_house_2026.webp
+    alt: A LEGO Tudor-style house with a black-and-white roof, green landscaping, and a paved road.
+    caption: Tudor-style house.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2026-08-mount_prospect/photos/farmyard_and_timbered_house_2026.webp
+    alt: A LEGO farmyard with animals and trees beside a half-timbered house under construction.
+    caption: Farmyard beside a timbered house.
+    credit: NILTC Discord post
     width: 1600
     height: 1200
-
+  - path: assets/images/shows/2026-08-mount_prospect/photos/timbered_house_under_construction_2026.webp
+    alt: A LEGO half-timbered house under construction with an exposed wood frame, trees, and minifigures.
+    caption: Timbered house under construction.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
   - path: assets/images/shows/2026-08-mount_prospect/photos/tower_and_ferris_wheel_2026.webp
     alt: "A tall gray model skyscraper stands in front of a white Ferris wheel."
     caption: A model skyscraper with the Navy Pier Centennial Wheel behind it.
     credit: "NILTC Discord post"
     width: 1348
     height: 1600
+  - path: assets/images/shows/2026-08-mount_prospect/photos/black_alien_figure_2026.webp
+    alt: A black LEGO alien figure with a rounded head and long limbs on a bright green display base.
+    caption: Black alien figure.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  archive_images:
   - path: assets/images/shows/2026-08-mount_prospect/photos/shark_leaping_by_angler_2026.webp
     alt: "A gray brick-built shark rears over the blue water beside an angler minifigure."
     caption: "A shark surprises an angler."
     credit: "NILTC Discord post"
     width: 1200
     height: 1600
-  - path: assets/images/shows/2026-08-mount_prospect/photos/shark_by_japanese_storefronts_2026.webp
-    alt: "A brick-built shark with blue feet stands by Japanese-style storefronts and a flower stall."
-    caption: "Shark among the storefronts."
-    credit: "NILTC Discord post"
-    width: 1600
-    height: 1200
   - path: assets/images/shows/2026-08-mount_prospect/photos/shark_crossing_city_street_2026.webp
     alt: "A gray shark figure with blue feet crosses a brick-built street between a red car and minifigures."
     caption: "Shark crossing the street."
     credit: "NILTC Discord post"
     width: 1600
     height: 918
-  - path: assets/images/shows/2026-08-mount_prospect/photos/green_dinosaur_and_shark_2026.webp
-    alt: "Two brick-built animals, a lime-green dinosaur and a shark on blue feet, face one another."
-    caption: "Dinosaur meets shark."
-    credit: "NILTC Discord post"
-    width: 1600
-    height: 1202
 2024-12-brickworld_holiday_joy:
   title: Brickworld Holiday Joy
   images:
@@ -1273,7 +1327,6 @@
     credit: NILTC archive  # Archive uploader: Kerry
     width: 1600
     height: 1200
-
   - path: assets/images/shows/2026-02-schaumburg/photos/tea_table_2026.webp
     alt: "A pink-robed minifigure stands beside a tea table in a green landscape."
     caption: "A tea table in the wooded landscape."
@@ -1298,6 +1351,34 @@
     credit: NILTC Discord post
     width: 1600
     height: 1132
+  - path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_multicolor_train_rows_2026.webp
+    alt: Rows of LEGO trains on parallel tracks, including a red locomotive, Thomas the Tank Engine,
+      and colorful freight cars.
+    caption: A railway display with locomotives and freight cars.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_blue_white_spaceship_2026.webp
+    alt: White LEGO spaceship with a transparent blue cockpit, red engine accents, and swept wings on
+      a black display base.
+    caption: White and blue spaceship model.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_woodland_market_stalls_2026.webp
+    alt: LEGO woodland market with red-striped stalls, crates of produce, a baker's cart, and armored
+      minifigures.
+    caption: Woodland market detail.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2026-02-schaumburg/photos/schaumburg_seaside_resort_2026.webp
+    alt: LEGO seaside resort with white buildings, a marina, small boats, a red-and-white lighthouse,
+      and sandy beaches.
+    caption: Seaside resort and marina.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
 2026-04-brick_days:
   title: Brick Days Omaha
   images:
@@ -10694,6 +10775,60 @@
     width: 1600
     height: 969
     gallery: true
+  - path: assets/images/shows/2025-05-joliet/photos/illuminated_skyscraper_model_2025.webp
+    alt: Tall gray LEGO skyscraper model with illuminated windows on a display table.
+    caption: An illuminated skyscraper model.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-05-joliet/photos/geisel_library_model_2025.webp
+    alt: Illuminated LEGO model of Geisel Library with two project information cards.
+    caption: A LEGO model of Geisel Library.
+    credit: NILTC Discord post
+    width: 839
+    height: 1600
+  - path: assets/images/shows/2025-05-joliet/photos/courtyard_railway_model_2025.webp
+    alt: Overhead view of a detailed LEGO courtyard with a fountain, buildings, and railway track.
+    caption: A courtyard scene with a railway track.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-05-joliet/photos/minifigure_formation_2025.webp
+    alt: Bear-costumed LEGO minifigures arranged in rows around a brown log.
+    caption: A display of bear-costumed minifigures.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-05-joliet/photos/go_kart_race_course_2025.webp
+    alt: Colorful LEGO go-karts and small vehicles on a blue race course.
+    caption: A miniature race course.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-05-joliet/photos/brick_spheres_display_2025.webp
+    alt: Colorful spherical LEGO constructions beside a black-and-white vehicle.
+    caption: Colorful spherical LEGO constructions.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-05-joliet/photos/joliet_show_room_2025.webp
+    alt: A large display room with LEGO train layouts and models.
+    caption: A shared display room with a large train layout and models.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-05-joliet/photos/soccer_ball_display_2025.webp
+    alt: A large LEGO soccer ball and a white LEGO cleat on a green display base.
+    caption: A soccer-themed model.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-05-joliet/photos/railway_and_sphere_2025.webp
+    alt: Curving LEGO railway track beside a blue structure and a purple spiked sphere.
+    caption: A railway scene beside a spherical model.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
 2023-01-nicholas_conservatory:
   images:
   - path: assets/images/shows/2023-01-nicholas_conservatory/photos/railway_town_below_club_banner_2023.webp

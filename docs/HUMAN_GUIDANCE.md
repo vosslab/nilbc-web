@@ -37,7 +37,8 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   to promote upcoming ones.
 - Use the exact Facebook post dates to find candidates and raise the confidence bar for
   matching photos to a show.
-- I want at least ten photos on every show page.
+- Aim for 24 distinct photo originals per show in the local archive and select the best twelve
+  for the website when the source material supports it.
 - The Brickshelf photo mirror contains photographs from three club members. We can use those
   photographs on the club website without reuse restrictions.
 - Include an event in Past shows when we set up a club display. Use classes for activities

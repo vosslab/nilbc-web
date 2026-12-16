@@ -52,7 +52,7 @@ the [library show directory](library-directory.md).
 
 <figure markdown="1">
 
-[![A white LEGO spacecraft with orange accents, a dark cockpit and magenta details above a miniature city of red, cream and gray towers and tree-lined streets.](../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-08-mount_prospect/photos/mount_prospect_spacecraft_city_2026.webp)
+[![An overhead view of a large LEGO industrial layout with yellow structures, machinery, track, and vehicles.](../assets/images/shows/2026-08-mount_prospect/photos/industrial_layout_overview_2026.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2026-08-mount_prospect/photos/industrial_layout_overview_2026.webp)
 
 <figcaption markdown="1">
 [Mount Prospect Public Library, August 2026](2026-08-mount_prospect/index.md)

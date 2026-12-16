@@ -77,6 +77,22 @@ Anna, Derek, DT, Jason, Kerry, Mark, Matt, Neil, Rob, Roger, Stash, Susan, Tyler
 <a href="../../assets/images/shows/2026-02-schaumburg/photos/trains_and_characters_on_show_whiteboard_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/trains_and_characters_on_show_whiteboard_2026.webp" alt="Marker drawings of trains, Batman, and green monsters fill a whiteboard." width="1600" height="1132" loading="lazy"></a>
 <figcaption>Drawings on the whiteboard during the show. Credit: NILTC Discord post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_multicolor_train_rows_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_multicolor_train_rows_2026.webp" alt="Rows of LEGO trains on parallel tracks, including a red locomotive, Thomas the Tank Engine, and colorful freight cars." width="1600" height="1200" loading="lazy"></a>
+<figcaption>A railway display with locomotives and freight cars. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_blue_white_spaceship_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_blue_white_spaceship_2026.webp" alt="White LEGO spaceship with a transparent blue cockpit, red engine accents, and swept wings on a black display base." width="1600" height="1200" loading="lazy"></a>
+<figcaption>White and blue spaceship model. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_woodland_market_stalls_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_woodland_market_stalls_2026.webp" alt="LEGO woodland market with red-striped stalls, crates of produce, a baker&#x27;s cart, and armored minifigures." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Woodland market detail. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_seaside_resort_2026.webp"><img src="../../assets/images/shows/2026-02-schaumburg/photos/schaumburg_seaside_resort_2026.webp" alt="LEGO seaside resort with white buildings, a marina, small boats, a red-and-white lighthouse, and sandy beaches." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Seaside resort and marina. Credit: NILTC Discord post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

@@ -81,6 +81,18 @@ Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 <a href="../../assets/images/shows/2025-11-tinley_park/photos/sandcastle_with_blue_creature_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/sandcastle_with_blue_creature_2025.webp" alt="A small blue creature peeks out of a brick-built sandcastle beside a minifigure." width="1271" height="1380" loading="lazy"></a>
 <figcaption>A tiny visitor in the sandcastle. Credit: NILTC Instagram post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/red_brick_built_horse_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/red_brick_built_horse_2025.webp" alt="A red brick-built horse with multicolored round details stands on a white baseplate." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Red brick-built horse. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/spacecraft_timeline_display_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/spacecraft_timeline_display_2025.webp" alt="Brick-built spacecraft on labeled display stands include Unitron 1994, Mars Mission 2007 and Blacktron 1987." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Spacecraft timeline display. Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/batman_face_mosaic_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/batman_face_mosaic_2025.webp" alt="A black LEGO mosaic of Batman&#x27;s face is set in a white grid and a black frame." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Batman face mosaic. Credit: NILTC Discord post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
