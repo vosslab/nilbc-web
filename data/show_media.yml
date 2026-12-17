@@ -975,6 +975,12 @@
     credit: NILTC Discord post
     width: 1200
     height: 1600
+  - path: assets/images/shows/2024-10-streamwood/photos/library_display_2024.webp
+    alt: "A model railway fills part of a library meeting room."
+    credit: NILTC archive
+    width: 1570
+    height: 883
+
 
 2025-01-morton_arboretum:
   title: Morton Arboretum
@@ -1482,6 +1488,22 @@
     width: 1600
     height: 950
     gallery: true
+  - path: assets/images/shows/2025-03-st_charles/photos/minifigure_parade_2025.webp
+    alt: "A line of minifigures stands between colorful models on a blue base."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2025-03-st_charles/photos/snowy_railway_2025.webp
+    alt: "Snow-covered trees surround a curved model railway and a winter scene."
+    credit: NILTC archive
+    width: 1600
+    height: 968
+  - path: assets/images/shows/2025-03-st_charles/photos/colorful_sphere_2025.webp
+    alt: "A multicolored brick-built sphere stands above geometric models."
+    credit: NILTC archive
+    width: 1444
+    height: 1600
+
 
 2025-06-brickworld:
   title: Brickworld - Chicago
@@ -10758,6 +10780,23 @@
     credit: NILTC Discord post
     width: 1284
     height: 918
+  - path: assets/images/shows/2025-04-brick_days/photos/geometric_models_2025.webp
+    alt: "A multicolored sphere and geometric brick models stand on a display table."
+    caption: "Geometric models during Friday setup."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-04-brick_days/photos/castle_collaboration_2025.webp
+    alt: "A castle, stone bridge and ships fill a blue-water scene at Brick Days."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-04-brick_days/photos/snowy_railway_and_helicopter_2025.webp
+    alt: "A helicopter rests in a snowy scene inside a curved railway track."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+
 2025-04-villa_park:
   images:
   - path: assets/images/shows/2025-04-villa_park/photos/boxes_and_hand_truck_during_setup_2025.webp
@@ -10766,6 +10805,17 @@
     credit: NILTC Discord post
     width: 1600
     height: 1045
+  - path: assets/images/shows/2025-04-villa_park/photos/colorful_sphere_display_2025.webp
+    alt: "A multicolored sphere stands above smaller geometric models."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-04-villa_park/photos/gray_tower_2025.webp
+    alt: "A tall gray brick-built tower rises above a landscaped display."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+
 2025-05-joliet:
   images:
   - path: assets/images/shows/2025-05-joliet/photos/winter_watermill_2025.webp
@@ -10829,6 +10879,17 @@
     credit: NILTC Discord post
     width: 1600
     height: 1200
+  - path: assets/images/shows/2025-05-joliet/photos/figures_beside_railway_2025.webp
+    alt: "Minifigures stand beside curving railway tracks on green baseplates."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-05-joliet/photos/layout_in_library_hall_2025.webp
+    alt: "The club's display fills a library hall beneath its arched ceiling."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+
 2023-01-nicholas_conservatory:
   images:
   - path: assets/images/shows/2023-01-nicholas_conservatory/photos/railway_town_below_club_banner_2023.webp
@@ -11296,6 +11357,44 @@
     credit: NILTC Instagram post
     width: 334
     height: 824
+  - path: assets/images/shows/2024-04-huntley/photos/city_skyline_2024.webp
+    alt: "Tall model buildings rise behind a waterfront and railway."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-04-huntley/photos/rail_yard_2024.webp
+    alt: "Rows of model locomotives and freight cars fill the rail yard."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-04-huntley/photos/railway_curve_2024.webp
+    alt: "Parallel railway tracks curve around a model city scene."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-04-huntley/photos/shops_by_the_tracks_2024.webp
+    alt: "A row of shops and vehicles lines a model street beside railway tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-04-huntley/photos/colorful_sphere_and_railway_2024.webp
+    alt: "A colorful brick-built sphere stands beside railway tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-04-huntley/photos/colorful_character_mosaics_2024.webp
+    alt: "Colorful brick-built character mosaics stand behind the railway."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2024-04-huntley/photos/aircraft_display_2024.webp
+    alt: "Model aircraft stand on a gray display beside the railway."
+    caption: Club members beside the display on Sunday morning.
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+
+
 2024-05-palatine:
   images:
   - path: assets/images/shows/2024-05-palatine/photos/pig_truck_2024.webp
@@ -11345,6 +11444,12 @@
     width: 547
     height: 937
     preserve_aspect_ratio: true
+  - path: assets/images/shows/2024-05-palatine/photos/ferris_wheel_2024.webp
+    alt: "A white brick-built Ferris wheel rises above a railway display."
+    credit: NILTC archive
+    width: 708
+    height: 1180
+
 2024-03-brick_days:
   images:
   - path: assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball_2024.webp
@@ -12595,3 +12700,191 @@
     width: 113
     height: 84
     preserve_aspect_ratio: true
+2017-02-arlington_heights:
+  images:
+  - path: assets/images/shows/2017-02-arlington_heights/photos/tower_over_layout_2017.webp
+    alt: "A tall brick-built tower rises above the display in the library."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2017-02-arlington_heights/photos/medieval_display_2017.webp
+    alt: "Minifigures gather beside a wooded brick-built scene."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2017-02-arlington_heights/photos/wooden_siege_engine_2017.webp
+    alt: "A brick-built wooden siege engine among minifigures."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2017-02-arlington_heights/photos/wooded_medieval_scene_2017.webp
+    alt: "A wooded medieval scene with minifigures and a building."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2017-02-arlington_heights/photos/large_gray_tank_2017.webp
+    alt: "A large gray brick-built tank stands on a green display base."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2017-02-arlington_heights/photos/brick_built_guitars_2017.webp
+    alt: "Two brick-built electric guitars stand side by side."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2017-02-arlington_heights/photos/vehicles_beside_railway_2017.webp
+    alt: "Model vehicles stand beside parallel railway tracks."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2017-02-arlington_heights/photos/toy_room_scene_2017.webp
+    alt: "A brick-built room contains toys, shelves and minifigures beside the railway."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2017-02-arlington_heights/photos/city_street_2017.webp
+    alt: "Model vehicles travel along a city street between tall buildings."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2017-02-arlington_heights/photos/gray_tower_2017.webp
+    alt: "A gray brick-built tower has a blue roof and a spire."
+    credit: NILTC archive
+    width: 1195
+    height: 1600
+  - path: assets/images/shows/2017-02-arlington_heights/photos/building_cutaway_2017.webp
+    alt: "An open brick-built building shows rooms with minifigures."
+    credit: NILTC archive
+    width: 1195
+    height: 1600
+2023-09-arlington_heights:
+  images:
+  - path: assets/images/shows/2023-09-arlington_heights/photos/wind_turbine_and_trains_2023.webp
+    alt: "A white wind turbine rises above a railway curve and landscaped scenery."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2023-09-arlington_heights/photos/city_railway_yard_2023.webp
+    alt: "Railway tracks curve around city buildings and a model train yard."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2023-09-arlington_heights/photos/pizza_restaurant_2023.webp
+    alt: "A red-roofed pizza restaurant and model vehicles line a city street."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-arlington_heights/photos/freight_trains_2023.webp
+    alt: "Freight locomotives and cars line up on parallel tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-arlington_heights/photos/gardens_by_railway_2023.webp
+    alt: "Houses and gardens line the railway."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-arlington_heights/photos/autumn_woodland_2023.webp
+    alt: "Colorful autumn trees surround a wooded model scene."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-arlington_heights/photos/bridge_and_city_2023.webp
+    alt: "A gray truss bridge crosses tracks in front of tall city buildings."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-arlington_heights/photos/station_and_towers_2023.webp
+    alt: "A dark-roofed station stands before tall brick-built buildings."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-arlington_heights/photos/domed_civic_building_2023.webp
+    alt: "A domed civic building overlooks a crowded model scene."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-arlington_heights/photos/freight_cars_in_yard_2023.webp
+    alt: "Colorful freight cars stand on parallel yard tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-arlington_heights/photos/colorful_horse_collection_2023.webp
+    alt: "Rows of colorful brick-built horses fill a white display base."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2023-09-arlington_heights/photos/city_and_gardens_2023.webp
+    alt: "A train passes city buildings and a garden beside the tracks."
+    caption: Club members beside the layout on Sunday morning.
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+
+2023-09-downers_grove:
+  images:
+  - path: assets/images/shows/2023-09-downers_grove/photos/houses_and_city_2023.webp
+    alt: "A neighborhood of brick-built houses and city buildings lines the tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2023-09-downers_grove/photos/soccer_ball_model_2023.webp
+    alt: "A brick-built soccer ball and small models stand on a green base."
+    caption: "Models during Friday setup."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2023-09-downers_grove/photos/trees_and_garden_2023.webp
+    alt: "Trees and small figures fill a landscaped model garden beside the tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-downers_grove/photos/woodland_by_railway_2023.webp
+    alt: "A wooded scene with colorful trees stands beside railway tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-downers_grove/photos/crowded_model_hall_2023.webp
+    alt: "A crowded brick-built hall stands beside railway tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-downers_grove/photos/purple_tower_and_train_2023.webp
+    alt: "A purple tower stands inside a curved railway track."
+    credit: NILTC archive
+    width: 1200
+    height: 1600
+  - path: assets/images/shows/2023-09-downers_grove/photos/city_street_and_railway_2023.webp
+    alt: "Multistory city buildings and small vehicles stand behind railway tracks."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-downers_grove/photos/freight_train_and_city_2023.webp
+    alt: "A freight train passes city buildings beside the club banner."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-downers_grove/photos/locomotives_at_display_2023.webp
+    alt: "Locomotives stand on parallel tracks beneath the club banner."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-downers_grove/photos/brick_built_characters_2023.webp
+    alt: "Large brick-built characters stand beside the railway."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-downers_grove/photos/lighted_cutaway_building_2023.webp
+    alt: "A lighted cutaway building shows several floors of rooms."
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2023-09-downers_grove/photos/railway_setup_2023.webp
+    alt: "Members prepare the railway and landscaped city display."
+    caption: "Models during Friday setup."
+    credit: NILTC archive
+    width: 1600
+    height: 1200

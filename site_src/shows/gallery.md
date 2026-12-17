@@ -332,6 +332,26 @@ the [library show directory](library-directory.md).
 
 <figure markdown="1">
 
+[![A neighborhood of brick-built houses and city buildings lines the tracks.](../assets/images/shows/2023-09-downers_grove/photos/houses_and_city_2023.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2023-09-downers_grove/photos/houses_and_city_2023.webp)
+
+<figcaption markdown="1">
+[Downers Grove Public Library, September 2023](2023-09-downers_grove/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A white wind turbine rises above a railway curve and landscaped scenery.](../assets/images/shows/2023-09-arlington_heights/photos/wind_turbine_and_trains_2023.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2023-09-arlington_heights/photos/wind_turbine_and_trains_2023.webp)
+
+<figcaption markdown="1">
+[Arlington Heights Memorial Library, September 2023](2023-09-arlington_heights/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
 [![An overhead view of a lighted rooftop patio shows striped umbrellas above the city street.](../assets/images/shows/2023-04-east_dundee/photos/rooftop_patio_2023.webp){ width="732" height="960" loading="lazy" }](../assets/images/shows/2023-04-east_dundee/photos/rooftop_patio_2023.webp)
 
 <figcaption markdown="1">
@@ -606,6 +626,16 @@ the [library show directory](library-directory.md).
 
 <figcaption markdown="1">
 [Brickworld Chicago, June 2017](2017-06-brickworld/index.md). Photo by Jim Trottier, <a href="https://commons.wikimedia.org/wiki/File:Brickworld_IMG_20170617_143036_%2835204108582%29.jpg">IMG_20170617_143036</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>). Resized and converted to WebP.
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A tall brick-built tower rises above the display in the library.](../assets/images/shows/2017-02-arlington_heights/photos/tower_over_layout_2017.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2017-02-arlington_heights/photos/tower_over_layout_2017.webp)
+
+<figcaption markdown="1">
+[Arlington Heights Memorial Library, February 2017](2017-02-arlington_heights/index.md)
 </figcaption>
 
 </figure>

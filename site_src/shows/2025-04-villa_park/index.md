@@ -18,7 +18,7 @@ Villa Park
 
 <figure class="show-photo show-photo--lead">
 <a href="../../assets/images/shows/2025-04-villa_park/photos/boxes_and_hand_truck_during_setup_2025.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/boxes_and_hand_truck_during_setup_2025.webp" alt="Two people work beside cardboard boxes and a hand truck in the library meeting room." width="1600" height="1045" fetchpriority="high"></a>
-<figcaption>Boxes and a hand truck during Friday setup.</figcaption>
+<figcaption>Boxes and a hand truck during Friday setup. Credit: NILTC Discord post.</figcaption>
 </figure>
 
 <!-- END GENERATED: show-photos -->
@@ -47,14 +47,23 @@ Anna, Celeste, Derek, DT, Jason, Kerry, Lisa, Mark, Matt, Michael, Neil, Roger, 
 
 <!-- BEGIN GENERATED: show-photo-gallery -->
 
+## Show photos
 
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-villa_park/photos/colorful_sphere_display_2025.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/colorful_sphere_display_2025.webp" alt="A multicolored sphere stands above smaller geometric models." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-villa_park/photos/gray_tower_2025.webp"><img src="../../assets/images/shows/2025-04-villa_park/photos/gray_tower_2025.webp" alt="A tall gray brick-built tower rises above a landscaped display." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+</div>
 
 <!-- END GENERATED: show-photo-gallery -->
 
 <!-- BEGIN GENERATED: show-photo-credit -->
 
-### Photo credit
 
-NILTC Discord post.
 
 <!-- END GENERATED: show-photo-credit -->

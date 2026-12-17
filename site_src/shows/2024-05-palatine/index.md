@@ -77,6 +77,10 @@ Anna, Derek, DT, Eric, Jason, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, St
 <a href="../../assets/images/shows/2024-05-palatine/photos/blue_lit_cutaway_building_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/blue_lit_cutaway_building_2024.webp" alt="Blue light reveals several floors of furnished rooms and minifigures in a cutaway model building." width="547" height="937" loading="lazy"></a>
 <figcaption>Behind the walls of a lighted model building. Credit: NILTC Discord post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-05-palatine/photos/ferris_wheel_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/ferris_wheel_2024.webp" alt="A white brick-built Ferris wheel rises above a railway display." width="708" height="1180" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

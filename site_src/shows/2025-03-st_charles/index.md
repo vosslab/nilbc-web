@@ -100,6 +100,24 @@ Derek, Jason, Kevin K., Lisa, Mark, Michael, Neil, Roger, Scott H.
 
 <!-- END GENERATED: show-calendar -->
 
+<!-- BEGIN GENERATED: show-photo-gallery -->
+
+## Show photos
+
+<div class="show-photo-grid">
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-03-st_charles/photos/minifigure_parade_2025.webp"><img src="../../assets/images/shows/2025-03-st_charles/photos/minifigure_parade_2025.webp" alt="A line of minifigures stands between colorful models on a blue base." width="1200" height="1600" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-03-st_charles/photos/snowy_railway_2025.webp"><img src="../../assets/images/shows/2025-03-st_charles/photos/snowy_railway_2025.webp" alt="Snow-covered trees surround a curved model railway and a winter scene." width="1600" height="968" loading="lazy"></a>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-03-st_charles/photos/colorful_sphere_2025.webp"><img src="../../assets/images/shows/2025-03-st_charles/photos/colorful_sphere_2025.webp" alt="A multicolored brick-built sphere stands above geometric models." width="1444" height="1600" loading="lazy"></a>
+</figure>
+</div>
+
+<!-- END GENERATED: show-photo-gallery -->
+
 ## External links
 
 - [St. Charles Public Library](https://www.scpld.org/)

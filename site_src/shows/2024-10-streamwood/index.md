@@ -110,6 +110,10 @@ Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 <a href="../../assets/images/shows/2024-10-streamwood/photos/spider_man_on_city_facade_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/spider_man_on_city_facade_2024.webp" alt="A Spider-Man minifigure swings on a white web in front of a tan brick facade with a green roof." width="1200" height="1600" loading="lazy"></a>
 <figcaption>Spider-Man swings past the rooftops. Credit: NILTC Discord post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/library_display_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/library_display_2024.webp" alt="A model railway fills part of a library meeting room." width="1570" height="883" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

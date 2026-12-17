@@ -1,3 +1,15 @@
+## 2026-12-17
+
+### Additions and New Features
+
+- Set preferred and acceptable photo aspect ratios, with an exception for meaningful panoramas.
+- Crop the Streamwood library photo closer to the club display.
+- Crop the Palatine Ferris wheel photo and lightly blur a child's face; identify
+  club members in the Huntley and Arlington Heights Sunday-morning galleries.
+- Add 54 distinct archive photographs to ten show galleries, including new
+  galleries for Arlington Heights in 2017 and 2023 and Downers Grove in 2023.
+  Keep the original photos and their event evidence in the local archive.
+
 ## 2026-12-16
 
 ### Additions and New Features
@@ -179,6 +191,12 @@
 
 ### Fixes and Maintenance
 
+- Add 42 captioned Apple Photos from Joliet, Villa Park, St. Charles, and Brick
+  Days to the local show archive. Record 34 visually matched alternate copies and update
+  the show photo gaps; Joliet now reaches the archive target.
+- Convert 269 HEIC and 35 Canon CR3 show-photo candidates to full-resolution
+  local WebP copies. Preserve the originals, capture information, processing
+  profile, verification records, and contact sheets.
 - Rotate the December 2-14 changelog entries into
   [CHANGELOG-2026-12b.md](CHANGELOG-2026-12b.md).
 

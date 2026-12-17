@@ -45,10 +45,20 @@ original-resolution collection; visitors who want the fine details can come to t
 
 ## Dimensions and encoding
 
+- For the final photo crop, prefer width-to-height ratios from **9:16 through 16:9**.
+  Ratios from **1:2 through 2:1**, inclusive, are acceptable when they suit the subject.
+  Reject photos outside that acceptable range unless they qualify as a panorama below.
+- Make an exception for an intentionally panoramic photograph when its unusually wide or tall
+  frame conveys a scene that a tighter crop would diminish, such as a wide view of the empty
+  Brickworld room. Select these individually for their content; an extreme crop alone does not
+  make a photo a useful panorama. Preserve the full panoramic composition in presentation.
+- Crop thoughtfully around the subject and consider visitor privacy. Do not crop away important
+  context or identifiable details merely to reach the preferred range. Keep the source original
+  intact in the archive.
 - Measure the final encoded image: `max(width, height)` must be at most 1600 pixels. Resize a
   larger source proportionally so its longest edge is 1600 pixels.
 - Preserve aspect ratio, correct orientation, and the existing intended crop. Do not stretch,
-  rotate a portrait into landscape, or impose a new crop merely to meet the size limit.
+  rotate a portrait into landscape, or impose a new crop merely to meet the pixel-size limit.
 - Keep smaller originals at their available dimensions. Neither 1280 nor 1600 pixels is a minimum
   for every photo. Do not upscale, synthesize detail, or use AI enhancement to reach the target.
 - Export from the best available authorized source-quality image rather than repeatedly applying
