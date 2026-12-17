@@ -2,6 +2,11 @@
 
 ### Additions and New Features
 
+- Add 2021–2023 show photo gaps and copyable messages for the missing coverage.
+- Add five Apple Photos from Brick Days 2025 to complete its 12-photo website gallery.
+- Group photo gaps by website coverage, prepare notification-friendly messages, and update the Villa Park count.
+- Update show photo gaps with the Discord-era archive review status and website coverage.
+- Sort confirmed show photo gaps by show date.
 - Audit photo aspect ratios, reframe 23 existing photos, and record exceptions and follow-up.
 
 - Set photo aspect ratios with exceptions for panoramas and particularly tall buildings.

@@ -1,56 +1,80 @@
 # Show photo gaps
 
-Use this list to collect **24 distinct originals per show** for the local photo
-archive. Count photographs from the exact show or its on-site setup, with one
-original per exposure. Keep plans, flyers, and off-site preparation as
-supporting material. Record the show, date, and photographer or source when
-known. [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md#sources-rights-and-privacy).
+Copy a message into Discord to ask for photos. These shows fall short of our
+goal of **24 distinct photos per show** in the collection. We aim to publish
+12 per show on the website.
 
-## Confirmed archive gaps
+The counts describe the distinct photos identified in the material reviewed,
+including the archive and Apple Photos intake. Additional photos may be found
+later. Each exposure counts once; plans, flyers, off-site preparation and
+unverified exhibits at shared conventions do not count. Website counts include
+the lead photo and gallery. A photo in the corpus is not necessarily ready for
+publication; see [PHOTO_IMAGE_POLICY.md](PHOTO_IMAGE_POLICY.md#sources-rights-and-privacy).
 
-The December 2026 review covered shows from March 22, 2025 onward. All twelve
-completed 2026 shows reach the archive target. The table lists the reviewed
-shows that still need originals.
+## Fewer than 12 photos on the website
 
-| Show | Verified archive photos | More to reach 24 | Photos to look for |
-| --- | ---: | ---: | --- |
-| [Villa Park, April 2025](../site_src/shows/2025-04-villa_park/index.md) | 10 | 14 | More views of the installed layout on April 26-27 and on-site setup. |
-| [Brick Days Omaha, April 2025](../site_src/shows/2025-04-brick_days/index.md) | 13 | 11 | More views of the club's exhibits on April 5-6, especially the castle collaboration and other club builds. |
-| [St. Charles, March 2025](../site_src/shows/2025-03-st_charles/index.md) | 10 | 14 | More wide views and details of the library display on March 22-23. |
+### 2025-04-villa_park
 
-The Apple Photos export also contains unrelated or supporting images, so its
-folder totals are not show photo counts.
+We have 9 photos from Villa Park 2025 in the club collection, with 3 on the website. More views of the layout or setup would help.
 
-## Review older shows
+### 2025-03-st_charles
 
-Archive counts before March 22, 2025 still need review. Start with the canonical
-files in `LOCAL_ONLY/photos/manifest.jsonl` and confirm what each image depicts
-using the photos and source records. A show folder can also contain flyers,
-plans, or photos posted in the channel from another event. Search
-`LOCAL_ONLY/photos/needs_sorting/` when a date or photographer gives a lead.
-Add a row once the archive count is verified.
+We have 10 photos from St. Charles 2025 in the club collection, with 4 on the website. Wide shots and details of the library display would be welcome.
 
-The Apple Photos review added 11 verified originals for Arlington Heights in
-February 2017 and 12 each for Arlington Heights and Downers Grove in September
-2023. These are minimum counts until the rest of each archive has been reviewed.
-Seven additional Huntley 2024 originals are also filed and published.
+### 2024-10-streamwood
 
-- Check older and newer shows at the same venue separately, such as
-  [Downers Grove in September 2023](../site_src/shows/2023-09-downers_grove/index.md) and
-  [Downers Grove in November 2026](../site_src/shows/2026-11-downers_grove/index.md).
-- At shared conventions such as
-  [Brick Days in March 2024](../site_src/shows/2024-03-brick_days/index.md) and
-  [Brickworld in June 2024](../site_src/shows/2024-06-brickworld/index.md),
-  verify that a photo documents the club's participation or display.
-- The display photo circulated ahead of
-  [Villa Park in April 2025](../site_src/shows/2025-04-villa_park/index.md)
-  depicts the previous show. File it with that occurrence.
+We have 8 photos from Streamwood 2024 in the club collection, with 5 on the website. Additional display or setup photos would help fill the gap.
 
-## Website gallery selections
+### 2024-05-palatine
 
-The website aims to publish 12 eligible photos per show. Joliet publishes
-12 selected photos and has 31 verified archive photos.
-[show_media.yml](../data/show_media.yml).
+We have 10 photos from Palatine 2024 in the club collection, with 9 on the website. More views of the display or setup would be welcome.
+
+### 2024-03-brick_days
+
+We have 3 photos of our Brick Days Omaha 2024 exhibits in the club collection, with all 3 on the website. We're looking for more of our builds or setup.
+
+### 2023-06-brickworld
+
+We have 11 photos of the empty hall from Brickworld 2023, but none of our display in the reviewed collection or on the website. Photos of the club's exhibits and setup would help document the show.
+
+### 2023-04-brick_days
+
+We haven't identified photos of our Brick Days Omaha 2023 exhibits in the collection or on the website. Photos of our builds or setup would help document the show.
+
+### 2021-10-tinley_park
+
+We haven't identified photos from Tinley Park 2021 in the collection or on the website. Views of the display and setup would help document the show.
+
+## 12 photos on the website
+
+### 2025-04-brick_days
+
+We have 13 photos of our Brick Days Omaha 2025 exhibits in the club collection, with 12 on the website. We're especially looking for the castle collaboration and other club builds.
+
+### 2024-03-mount_prospect
+
+We have 13 photos from Mount Prospect 2024 in the club collection, with 12 on the website. Additional display or setup photos would help round out the collection.
+
+### 2024-02-morton_arboretum
+
+We have 20 photos from Morton Arboretum in February 2024 in the club collection, with 12 on the website. More views of the display or setup would help complete the collection.
+
+### 2022-06-brickworld
+
+We have 13 photos of the club's Brickworld 2022 display in the collection, with 12 on the website. More views of our exhibits or setup would help fill out the collection.
+
+### 2021-07-brick_days
+
+We have 13 photos of our Brick Days Omaha 2021 exhibits in the collection, with 12 on the website. More views of the club's builds or setup would be welcome.
+
+The other completed shows from 2021 through December 2026 have at least 24
+identified photos in the reviewed collection and 12 published photos. There
+are no shows listed from March through December 2020. The source records for
+the 2021–2023 and 2024–January 2025 reviews are in
+`LOCAL_ONLY/catalog/show_archive_review_2021_2023.jsonl` and
+`LOCAL_ONLY/catalog/show_archive_review_2024_2025.jsonl`. Website selections
+are in [show_media.yml](../data/show_media.yml). Shows before March 2020 are
+outside this review.
 
 See [VENUE_PHOTO_GAPS.md](VENUE_PHOTO_GAPS.md) for building exteriors and
 [SHOW_LAYOUT_GAPS.md](SHOW_LAYOUT_GAPS.md) for display plans.

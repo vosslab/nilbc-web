@@ -72,6 +72,26 @@ Mark, Neil, Roger, Scott.
 <a href="../../assets/images/shows/2025-04-brick_days/photos/snowy_railway_and_helicopter_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/snowy_railway_and_helicopter_2025.webp" alt="A helicopter rests in a snowy scene inside a curved railway track." width="1600" height="1200" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-brick_days/photos/godzilla_during_setup_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/godzilla_during_setup_2025.webp" alt="A builder works beside a green Godzilla and a yellow LEGO building." width="1600" height="1251" loading="lazy"></a>
+<figcaption>Setting up Godzilla and the city buildings. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-brick_days/photos/geometric_models_and_soccer_ball_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/geometric_models_and_soccer_ball_2025.webp" alt="A brick-built soccer ball and colorful geometric models sit on a display table." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo show-photo--preserve-aspect">
+<a href="../../assets/images/shows/2025-04-brick_days/photos/brick_days_exhibition_hall_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/brick_days_exhibition_hall_2025.webp" alt="A panoramic view across the Brick Days exhibition hall from beside the club&#x27;s display." width="1600" height="654" loading="lazy"></a>
+<figcaption>The Brick Days exhibition hall, seen from the club&#x27;s display. Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-brick_days/photos/castle_and_bridge_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/castle_and_bridge_2025.webp" alt="A LEGO ship sails past a gray castle and stone bridge on blue water." width="1600" height="800" loading="lazy"></a>
+<figcaption>Credit: NILTC archive.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2025-04-brick_days/photos/visitors_by_snowy_railway_2025.webp"><img src="../../assets/images/shows/2025-04-brick_days/photos/visitors_by_snowy_railway_2025.webp" alt="People stand beside a snowy LEGO railway display with trees and a trestle." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Visitors beside the snowy railway. Credit: NILTC archive.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

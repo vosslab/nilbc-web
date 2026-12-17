@@ -10796,6 +10796,35 @@
     credit: NILTC archive
     width: 1600
     height: 1200
+  - path: assets/images/shows/2025-04-brick_days/photos/godzilla_during_setup_2025.webp
+    alt: A builder works beside a green Godzilla and a yellow LEGO building.
+    caption: Setting up Godzilla and the city buildings.
+    credit: NILTC archive
+    width: 1600
+    height: 1251
+  - path: assets/images/shows/2025-04-brick_days/photos/geometric_models_and_soccer_ball_2025.webp
+    alt: A brick-built soccer ball and colorful geometric models sit on a display table.
+    credit: NILTC archive
+    width: 1600
+    height: 1200
+  - path: assets/images/shows/2025-04-brick_days/photos/brick_days_exhibition_hall_2025.webp
+    alt: A panoramic view across the Brick Days exhibition hall from beside the club's display.
+    caption: The Brick Days exhibition hall, seen from the club's display.
+    credit: NILTC archive
+    width: 1600
+    height: 654
+    preserve_aspect_ratio: true
+  - path: assets/images/shows/2025-04-brick_days/photos/castle_and_bridge_2025.webp
+    alt: A LEGO ship sails past a gray castle and stone bridge on blue water.
+    credit: NILTC archive
+    width: 1600
+    height: 800
+  - path: assets/images/shows/2025-04-brick_days/photos/visitors_by_snowy_railway_2025.webp
+    alt: People stand beside a snowy LEGO railway display with trees and a trestle.
+    caption: Visitors beside the snowy railway.
+    credit: NILTC archive
+    width: 1600
+    height: 1200
 
 2025-04-villa_park:
   images:
