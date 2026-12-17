@@ -262,7 +262,7 @@ Trestles, road bridges, drawbridges, footbridges, and tunnels from club displays
 
 <figure markdown="1">
 
-[![A brown railway viaduct with rounded arches stands above blue water.](../assets/images/shows/2006-03-high_wheeler/photos/brown_railway_viaduct_over_water_2006.webp){ width="720" height="312" loading="lazy" }](../assets/images/shows/2006-03-high_wheeler/photos/brown_railway_viaduct_over_water_2006.webp)
+[![A brown railway viaduct with rounded arches stands above blue water.](../assets/images/shows/2006-03-high_wheeler/photos/brown_railway_viaduct_over_water_2006.webp){ width="720" height="369" loading="lazy" }](../assets/images/shows/2006-03-high_wheeler/photos/brown_railway_viaduct_over_water_2006.webp)
 
 <figcaption markdown="1"><em>From [High Wheeler Train Show, March 2006](../shows/2006-03-high_wheeler/index.md). Four arches on a railway viaduct. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1660326">Brickshelf (Matt DeLanoy)</a>.</em></figcaption>
 

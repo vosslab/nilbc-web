@@ -56,7 +56,7 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Stash, St
 
 <div class="show-photo-grid">
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore_2024.webp" alt="A gray tower rises above a rocky green shoreline and blue model water dotted with orange plants." width="436" height="960" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore_2024.webp" alt="A gray tower rises above a rocky green shoreline and blue model water dotted with orange plants." width="492" height="960" loading="lazy"></a>
 </figure>
 <figure class="show-photo">
 <a href="../../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane_2024.webp"><img src="../../assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane_2024.webp" alt="A dark blue propeller plane with bent wings and white star markings sits on a gray model airfield." width="1600" height="1200" loading="lazy"></a>

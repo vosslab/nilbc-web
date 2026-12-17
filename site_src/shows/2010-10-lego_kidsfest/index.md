@@ -57,7 +57,7 @@ Chicago, IL
 <figcaption>The railway winds through the city. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4732474">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2010-10-lego_kidsfest/photos/passenger_trains_in_rail_yard_2010.webp"><img src="../../assets/images/shows/2010-10-lego_kidsfest/photos/passenger_trains_in_rail_yard_2010.webp" alt="Several LEGO passenger trains stand in a broad multi-track rail yard." width="1600" height="674" loading="lazy"></a>
+<a href="../../assets/images/shows/2010-10-lego_kidsfest/photos/passenger_trains_in_rail_yard_2010.webp"><img src="../../assets/images/shows/2010-10-lego_kidsfest/photos/passenger_trains_in_rail_yard_2010.webp" alt="Several LEGO passenger trains stand in a broad multi-track rail yard." width="1600" height="821" loading="lazy"></a>
 <figcaption>Passenger trains in the rail yard. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4732475">Brickshelf (Kevin K.)</a>.</figcaption>
 </figure>
 <figure class="show-photo">

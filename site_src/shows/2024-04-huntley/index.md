@@ -58,11 +58,11 @@ Anna, Derek, DT, Jason, Joel, Kerry, Lisa, Mark, Michael, Neil, Roger, Scott R.,
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp" alt="A brick-built railway station with a dark roof stands beside parallel rails and a street-level crossing." width="1036" height="392" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp" alt="A brick-built railway station with a dark roof stands beside parallel rails and a street-level crossing." width="1036" height="532" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-04-huntley/photos/tower_with_spire_2024.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/tower_with_spire_2024.webp" alt="A gray LEGO tower topped by a thin spire extends toward the library ceiling." width="334" height="824" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-04-huntley/photos/tower_with_spire_2024.webp"><img src="../../assets/images/shows/2024-04-huntley/photos/tower_with_spire_2024.webp" alt="A gray LEGO tower topped by a thin spire extends toward the library ceiling." width="422" height="824" loading="lazy"></a>
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">

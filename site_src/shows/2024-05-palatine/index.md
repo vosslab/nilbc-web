@@ -54,11 +54,11 @@ Anna, Derek, DT, Eric, Jason, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, St
 <figcaption>Credit: NILTC Instagram post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-05-palatine/photos/flor_hotel_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/flor_hotel_2024.webp" alt="A black sign reading Flor Hotel sits above rows of small windows on a white LEGO facade." width="1600" height="753" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-05-palatine/photos/flor_hotel_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/flor_hotel_2024.webp" alt="A black sign reading Flor Hotel sits above rows of small windows on a white LEGO facade." width="1600" height="820" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2024-05-palatine/photos/palatine_multi_track_train_yard_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/palatine_multi_track_train_yard_2024.webp" alt="LEGO models of Thomas the Tank Engine and the Hogwarts Express stand among trains in a multi-track yard." width="1600" height="763" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-05-palatine/photos/palatine_multi_track_train_yard_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/palatine_multi_track_train_yard_2024.webp" alt="LEGO models of Thomas the Tank Engine and the Hogwarts Express stand among trains in a multi-track yard." width="1600" height="821" loading="lazy"></a>
 <figcaption>Thomas and the Hogwarts Express share the rail yard. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">
@@ -66,7 +66,7 @@ Anna, Derek, DT, Eric, Jason, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, St
 <figcaption>A high five beside the club display. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
-<a href="../../assets/images/shows/2024-05-palatine/photos/domed_tower_with_gargoyles_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/domed_tower_with_gargoyles_2024.webp" alt="A gray brick-built tower with narrow arched windows, gargoyles, and a bird perched on its domed roof." width="555" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2024-05-palatine/photos/domed_tower_with_gargoyles_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/domed_tower_with_gargoyles_2024.webp" alt="A gray brick-built tower with narrow arched windows, gargoyles, and a bird perched on its domed roof." width="820" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">

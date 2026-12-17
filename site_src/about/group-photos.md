@@ -206,7 +206,7 @@ Source: [Brickshelf, Kevin K.](https://www.brickshelf.com/cgi-bin/gallery.cgi?i=
 
 <figure class="editorial-figure" markdown="1">
 
-[![Club members pose behind a display of LEGO creations in Aurora.](../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp){ .editorial-photo width="1600" height="747" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp)
+[![Club members pose behind a display of LEGO creations in Aurora.](../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp){ .editorial-photo width="1600" height="821" loading="lazy" }](../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp)
 
 <figcaption markdown="1">
 

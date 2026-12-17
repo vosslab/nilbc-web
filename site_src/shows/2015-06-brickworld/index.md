@@ -37,7 +37,7 @@ Schaumburg, IL, 60173
 <figcaption>Jim Pirzyk&#x27;s Illinois Central 4026 leads his City of New Orleans train. Credit: Shmuel Erens via Flickr (CC0).</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
-<a href="../../assets/images/shows/2015-06-brickworld/photos/city_of_new_orleans_exhibit_card_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/city_of_new_orleans_exhibit_card_2015.webp" alt="A Brickworld exhibit card in front of the brick-built Illinois Central locomotive names its creator, Jim Pirzyk." width="941" height="406" loading="lazy"></a>
+<a href="../../assets/images/shows/2015-06-brickworld/photos/city_of_new_orleans_exhibit_card_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/city_of_new_orleans_exhibit_card_2015.webp" alt="A Brickworld exhibit card in front of the brick-built Illinois Central locomotive names its creator, Jim Pirzyk." width="941" height="482" loading="lazy"></a>
 <figcaption>The City of New Orleans exhibit card and a side view of the locomotive. Credit: Shmuel Erens via Flickr (CC0).</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
@@ -45,7 +45,7 @@ Schaumburg, IL, 60173
 <figcaption>Chris Rozek&#x27;s 60-by-40-inch Hatsune Miku mosaic. Credit: Pascal via Wikimedia Commons (CC0).</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
-<a href="../../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp" alt="A LEGO Springfield street includes Krusty Burger, Kwik-E-Mart, the Android&#x27;s Dungeon, and Moe&#x27;s Tavern." width="1600" height="753" loading="lazy"></a>
+<a href="../../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp" alt="A LEGO Springfield street includes Krusty Burger, Kwik-E-Mart, the Android&#x27;s Dungeon, and Moe&#x27;s Tavern." width="1600" height="821" loading="lazy"></a>
 <figcaption>Matt De Lanoy&#x27;s Springfield USA, with Krusty Burger and the Kwik-E-Mart. Credit: Pascal via Wikimedia Commons (CC0).</figcaption>
 </figure>
 <figure class="show-photo">
@@ -69,7 +69,7 @@ Schaumburg, IL, 60173
 <figcaption>The observation car on Jim Pirzyk&#x27;s City of New Orleans. Credit: Shmuel Erens via Flickr (CC0).</figcaption>
 </figure>
 <figure class="show-photo show-photo--preserve-aspect">
-<a href="../../assets/images/shows/2015-06-brickworld/photos/illinois_central_baggage_car_and_guitarist_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/illinois_central_baggage_car_and_guitarist_2015.webp" alt="A minifigure with a guitar stands beside brown-and-orange Illinois Central baggage car 1831." width="720" height="269" loading="lazy"></a>
+<a href="../../assets/images/shows/2015-06-brickworld/photos/illinois_central_baggage_car_and_guitarist_2015.webp"><img src="../../assets/images/shows/2015-06-brickworld/photos/illinois_central_baggage_car_and_guitarist_2015.webp" alt="A minifigure with a guitar stands beside brown-and-orange Illinois Central baggage car 1831." width="720" height="369" loading="lazy"></a>
 <figcaption>A guitarist on the platform beside baggage car 1831. Credit: Shmuel Erens via Flickr (CC0).</figcaption>
 </figure>
 <figure class="show-photo">

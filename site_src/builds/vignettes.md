@@ -246,7 +246,7 @@ Small brick-built scenes with minifigures from club displays.
 
 <figure markdown="1">
 
-[![A minifigure with a guitar stands beside brown-and-orange Illinois Central baggage car 1831.](../assets/images/shows/2015-06-brickworld/photos/illinois_central_baggage_car_and_guitarist_2015.webp){ width="720" height="269" loading="lazy" }](../assets/images/shows/2015-06-brickworld/photos/illinois_central_baggage_car_and_guitarist_2015.webp)
+[![A minifigure with a guitar stands beside brown-and-orange Illinois Central baggage car 1831.](../assets/images/shows/2015-06-brickworld/photos/illinois_central_baggage_car_and_guitarist_2015.webp){ width="720" height="369" loading="lazy" }](../assets/images/shows/2015-06-brickworld/photos/illinois_central_baggage_car_and_guitarist_2015.webp)
 
 <figcaption markdown="1"><em>From [Brickworld, June 2015](../shows/2015-06-brickworld/index.md). A guitarist on the platform beside baggage car 1831. Credit: Shmuel Erens via Flickr (CC0).</em></figcaption>
 

@@ -76,7 +76,7 @@
     caption: Castle farm.
     credit: NILTC archive  # Archive uploader: Yash
     width: 1600
-    height: 672
+    height: 821
 2026-10-northbrook:
   title: Northbrook Public Library
   images:
@@ -1088,13 +1088,13 @@
   - path: assets/images/shows/2025-11-tinley_park/photos/white_colonnade_2025.webp
     alt: White LEGO columns and a balustrade frame a view along a black-tiled model gallery.
     credit: NILTC archive
-    width: 679
+    width: 821
     height: 1600
   - path: assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks_2025.webp
     alt: A tall pink and gray LEGO building and a green brick-built Godzilla stand beside model railway tracks.
     credit: NILTC archive
     width: 1600
-    height: 668
+    height: 820
   - path: assets/images/shows/2025-11-tinley_park/photos/technic_figure_and_officer_2025.webp
     alt: A seated blue Technic figure and a minifigure in a blue cap and police uniform stand out against a tan LEGO plaza.
     credit: NILTC archive
@@ -1514,7 +1514,7 @@
     caption: NILTC's collaborative castle display.
     credit: NILTC archive  # Archive uploader: PepaQuin
     width: 1600
-    height: 733
+    height: 821
     gallery: true
   - path: assets/images/shows/2025-06-brickworld/photos/snow_palace_with_lit_courtyard_2025.webp
     alt: Turquoise light shines through a white model palace with domed towers and snowy walls.
@@ -1617,7 +1617,7 @@
     caption: Club members behind the display.
     credit: NILTC Discord post
     width: 1600
-    height: 747
+    height: 821
     preserve_aspect_ratio: true
   - path: assets/images/shows/2026-03-aurora/photos/aurora_snowy_river_bridges_2026.webp
     alt: Snow-covered brick-built evergreen trees around a dark river, with a pale gray railway bridge
@@ -2709,7 +2709,7 @@
     credit: Brickshelf (Kevin K.)
     source_url: https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296603
     width: 1600
-    height: 784
+    height: 821
   - path: assets/images/shows/2011-12-cantigny/photos/passenger_carriage_interior_2011.webp
     alt: An open-roof gray railway carriage reveals furnished compartments beside a blue locomotive and
       brown coach.
@@ -5420,7 +5420,7 @@
     alt: A yellow Union Pacific train on the display tracks.
     credit: Brickshelf (Kenn)
     source_url: https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1292841
-    width: 974
+    width: 630
     height: 323
   - path: assets/images/shows/2005-07-national_train_show/photos/honeydukes_sweets_shop_2005.webp
     alt: Minifigures pass a brick-built sweets shop decorated with red and white spirals.
@@ -5999,7 +5999,7 @@
     credit: Brickshelf (Matt DeLanoy)
     source_url: https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1660326
     width: 720
-    height: 312
+    height: 369
 2006-03-all_american_railroad:
   title: All American Railroad Show
   source_url: https://www.brickshelf.com/cgi-bin/gallery.php?f=175337
@@ -11261,7 +11261,7 @@
   - path: assets/images/shows/2024-01-nicholas_conservatory/photos/tower_on_rocky_shore_2024.webp
     alt: A gray tower rises above a rocky green shoreline and blue model water dotted with orange plants.
     credit: NILTC Facebook post
-    width: 436
+    width: 492
     height: 960
   - path: assets/images/shows/2024-01-nicholas_conservatory/photos/folded_wing_plane_2024.webp
     alt: A dark blue propeller plane with bent wings and white star markings sits on a gray model airfield.
@@ -11351,11 +11351,11 @@
     alt: A brick-built railway station with a dark roof stands beside parallel rails and a street-level crossing.
     credit: NILTC Instagram post
     width: 1036
-    height: 392
+    height: 532
   - path: assets/images/shows/2024-04-huntley/photos/tower_with_spire_2024.webp
     alt: A gray LEGO tower topped by a thin spire extends toward the library ceiling.
     credit: NILTC Instagram post
-    width: 334
+    width: 422
     height: 824
   - path: assets/images/shows/2024-04-huntley/photos/city_skyline_2024.webp
     alt: "Tall model buildings rise behind a waterfront and railway."
@@ -11412,13 +11412,13 @@
     alt: A black sign reading Flor Hotel sits above rows of small windows on a white LEGO facade.
     credit: NILTC archive
     width: 1600
-    height: 753
+    height: 820
   - path: assets/images/shows/2024-05-palatine/photos/palatine_multi_track_train_yard_2024.webp
     alt: LEGO models of Thomas the Tank Engine and the Hogwarts Express stand among trains in a multi-track yard.
     caption: Thomas and the Hogwarts Express share the rail yard.
     credit: NILTC Discord post
     width: 1600
-    height: 763
+    height: 821
   - path: assets/images/shows/2024-05-palatine/photos/palatine_club_members_high_five_2024.webp
     alt: Two club members in white jackets high-five in front of the club banner.
     caption: A high five beside the club display.
@@ -11428,7 +11428,7 @@
   - path: assets/images/shows/2024-05-palatine/photos/domed_tower_with_gargoyles_2024.webp
     alt: A gray brick-built tower with narrow arched windows, gargoyles, and a bird perched on its domed roof.
     credit: NILTC Discord post
-    width: 555
+    width: 820
     height: 1600
     preserve_aspect_ratio: true
   - path: assets/images/shows/2024-05-palatine/photos/conjunction_junction_and_campsite_2024.webp
@@ -11469,7 +11469,7 @@
     caption: A group portrait beside a Brick Days trophy.
     credit: NILTC Discord post
     width: 1600
-    height: 650
+    height: 1370
     preserve_aspect_ratio: true
 2026-06-brickworld:
   images:
@@ -11656,7 +11656,7 @@
     caption: The club's city and railway display in the gym.
     credit: NILTC Facebook post
     width: 1600
-    height: 762
+    height: 821
     gallery: true
     preserve_aspect_ratio: true
 2016-02-dupage_history_museum:
@@ -11676,7 +11676,7 @@
     caption: Railway beside town and farm displays.
     credit: NILTC Facebook post
     width: 1600
-    height: 687
+    height: 820
     gallery: true
     preserve_aspect_ratio: true
   - path: assets/images/shows/2016-03-geneva_history_center/photos/creatures_on_city_rooftops_2016.webp
@@ -11693,7 +11693,7 @@
     caption: Gas station and storefronts beside the railway.
     credit: NILTC Facebook post
     width: 1600
-    height: 654
+    height: 821
     gallery: true
     preserve_aspect_ratio: true
 2018-03-brick_days:
@@ -11852,7 +11852,7 @@
     caption: "Jim Pirzyk's cornfield, which won Brick Model Railroader's Best Landscaping award."
     credit: "NILTC Facebook post"
     width: 1600
-    height: 779
+    height: 820
   archive_images:
   - path: assets/images/shows/2019-03-brick_days/photos/railway_curve_and_cornfield_2019.webp
     alt: Railway tracks curve between a red-roofed building and long rows of yellow crops.
@@ -12031,7 +12031,7 @@
     credit: Brickshelf (Kevin K.)
     source_url: https://www.brickshelf.com/cgi-bin/gallery.cgi?i=4732475
     width: 1600
-    height: 674
+    height: 821
   - path: assets/images/shows/2010-10-lego_kidsfest/photos/hockey_arena_beside_the_railway_2010.webp
     alt: LEGO spectators fill a brick-built hockey arena next to railway tracks.
     caption: A packed hockey arena beside the tracks.
@@ -12519,7 +12519,7 @@
     caption: The City of New Orleans exhibit card and a side view of the locomotive.
     credit: Shmuel Erens via Flickr (CC0)
     width: 941
-    height: 406
+    height: 482
     preserve_aspect_ratio: true
   - path: assets/images/shows/2015-06-brickworld/photos/hatsune_miku_mosaic_2015.webp
     alt: A full view of the blue-haired Hatsune Miku brick mosaic mounted on an easel.
@@ -12533,7 +12533,7 @@
     caption: Matt De Lanoy's Springfield USA, with Krusty Burger and the Kwik-E-Mart.
     credit: Pascal via Wikimedia Commons (CC0)
     width: 1600
-    height: 753
+    height: 821
     preserve_aspect_ratio: true
   - path: assets/images/shows/2015-06-brickworld/photos/lard_lad_donuts_2015.webp
     alt: A LEGO Lard Lad statue holds a giant donut beside a miniature Springfield railway.
@@ -12570,7 +12570,7 @@
     caption: A guitarist on the platform beside baggage car 1831.
     credit: Shmuel Erens via Flickr (CC0)
     width: 720
-    height: 269
+    height: 369
     preserve_aspect_ratio: true
   - path: assets/images/shows/2015-06-brickworld/photos/railway_express_mail_loading_2015.webp
     alt: Minifigures with a red hand truck load tan sacks beside a Railway Express Agency car.

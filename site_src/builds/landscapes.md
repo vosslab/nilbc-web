@@ -14,7 +14,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 <figure markdown="1">
 
-[![Railway tracks curve past a dense yellow brick-built cornfield, farm buildings, and a Best Landscaping award.](../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp){ width="1600" height="779" }](../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp)
+[![Railway tracks curve past a dense yellow brick-built cornfield, farm buildings, and a Best Landscaping award.](../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp){ width="1600" height="820" }](../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp)
 
 <figcaption markdown="1"><em>From [Brick Days Omaha, March 2019](../shows/2019-03-brick_days/index.md). Jim Pirzyk&#x27;s cornfield, which won Brick Model Railroader&#x27;s Best Landscaping award. Credit: NILTC Facebook post.</em></figcaption>
 
@@ -222,7 +222,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 <figure markdown="1">
 
-[![Railway tracks curve around a brick-built town with a red barn and a white wind turbine at one end.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp){ width="1600" height="687" loading="lazy" }](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp)
+[![Railway tracks curve around a brick-built town with a red barn and a white wind turbine at one end.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp){ width="1600" height="820" loading="lazy" }](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp)
 
 <figcaption markdown="1"><em>From [Geneva History Center, March 2016](../shows/2016-03-geneva_history_center/index.md). Railway beside town and farm displays. Credit: NILTC Facebook post.</em></figcaption>
 
@@ -270,7 +270,7 @@ Brick-built gardens, farms, woods, waterways, and outdoor scenes from club displ
 
 <figure markdown="1">
 
-[![A barn, fenced livestock pen, and rows of crops stand in front of gray castle walls along the track.](../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp){ width="1600" height="672" loading="lazy" }](../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp)
+[![A barn, fenced livestock pen, and rows of crops stand in front of gray castle walls along the track.](../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp){ width="1600" height="821" loading="lazy" }](../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp)
 
 <figcaption markdown="1"><em>From [Downers Grove Public Library, November 2026](../shows/2026-11-downers_grove/index.md). Castle farm. Credit: NILTC archive.</em></figcaption>
 

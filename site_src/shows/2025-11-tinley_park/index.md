@@ -58,11 +58,11 @@ Derek, Kerry, Mark, Matt, Roger, Scott R., Stash, Susan, Tyler.
 <figcaption>Colorful plaza detail. Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade_2025.webp" alt="White LEGO columns and a balustrade frame a view along a black-tiled model gallery." width="679" height="1600" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/white_colonnade_2025.webp" alt="White LEGO columns and a balustrade frame a view along a black-tiled model gallery." width="821" height="1600" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks_2025.webp" alt="A tall pink and gray LEGO building and a green brick-built Godzilla stand beside model railway tracks." width="1600" height="668" loading="lazy"></a>
+<a href="../../assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks_2025.webp"><img src="../../assets/images/shows/2025-11-tinley_park/photos/godzilla_by_the_tracks_2025.webp" alt="A tall pink and gray LEGO building and a green brick-built Godzilla stand beside model railway tracks." width="1600" height="820" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
 <figure class="show-photo">

@@ -137,7 +137,7 @@ Anna, Chris, Derek, DT, Jason, Kerry, Mark, Matt, Roger, Scott H., Scott R., Sta
 <figcaption>Quidditch pitch with its cliff and forest scenery.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp" alt="A barn, fenced livestock pen, and rows of crops stand in front of gray castle walls along the track." width="1600" height="672" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp"><img src="../../assets/images/shows/2026-11-downers_grove/photos/castle_farm_2026.webp" alt="A barn, fenced livestock pen, and rows of crops stand in front of gray castle walls along the track." width="1600" height="821" loading="lazy"></a>
 <figcaption>Castle farm.</figcaption>
 </figure>
 </div>

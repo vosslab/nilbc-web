@@ -172,7 +172,7 @@ the [library show directory](library-directory.md).
 
 <figure markdown="1">
 
-[![A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC.](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp){ width="1600" height="733" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp)
+[![A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC.](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp){ width="1600" height="821" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp)
 
 <figcaption markdown="1">
 [Brickworld - Chicago, June 2025](2025-06-brickworld/index.md)
@@ -652,7 +652,7 @@ the [library show directory](library-directory.md).
 
 <figure markdown="1">
 
-[![Beneath the club banner and basketball hoops, model railway tracks circle a city with tall green towers.](../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp){ width="1600" height="762" loading="lazy" }](../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp)
+[![Beneath the club banner and basketball hoops, model railway tracks circle a city with tall green towers.](../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp){ width="1600" height="821" loading="lazy" }](../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp)
 
 <figcaption markdown="1">
 [Chicago Choral Artists Fundraiser - River Forest, May 2016](2016-05-choral_fundraiser/index.md)
@@ -662,7 +662,7 @@ the [library show directory](library-directory.md).
 
 <figure markdown="1">
 
-[![A brick-built gas station and a row of storefronts face a busy street running alongside parallel railway tracks.](../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp){ width="1600" height="654" loading="lazy" }](../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp)
+[![A brick-built gas station and a row of storefronts face a busy street running alongside parallel railway tracks.](../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp){ width="1600" height="821" loading="lazy" }](../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp)
 
 <figcaption markdown="1">
 [Oak Lawn Public Library, April 2016](2016-04-oak_lawn/index.md)
@@ -672,7 +672,7 @@ the [library show directory](library-directory.md).
 
 <figure markdown="1">
 
-[![Railway tracks curve around a brick-built town with a red barn and a white wind turbine at one end.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp){ width="1600" height="687" loading="lazy" }](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp)
+[![Railway tracks curve around a brick-built town with a red barn and a white wind turbine at one end.](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp){ width="1600" height="820" loading="lazy" }](../assets/images/shows/2016-03-geneva_history_center/photos/tracks_past_town_and_farm_2016.webp)
 
 <figcaption markdown="1">
 [Geneva History Center, March 2016](2016-03-geneva_history_center/index.md)

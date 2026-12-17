@@ -85,7 +85,7 @@ Brick-built castles, medieval harbors, gardens, and fantasy scenes from club dis
 
 <figure markdown="1">
 
-[![A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC.](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp){ width="1600" height="733" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp)
+[![A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC.](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp){ width="1600" height="821" loading="lazy" }](../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp)
 
 <figcaption markdown="1"><em>From [Brickworld - Chicago, June 2025](../shows/2025-06-brickworld/index.md). NILTC&#x27;s collaborative castle display. Credit: NILTC archive.</em></figcaption>
 

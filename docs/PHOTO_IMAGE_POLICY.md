@@ -47,11 +47,15 @@ original-resolution collection; visitors who want the fine details can come to t
 
 - For the final photo crop, prefer width-to-height ratios from **9:16 through 16:9**.
   Ratios from **1:2 through 2:1**, inclusive, are acceptable when they suit the subject.
-  Reject photos outside that acceptable range unless they qualify as a panorama below.
+  Reject photos outside that acceptable range unless they qualify for an exception below.
 - Make an exception for an intentionally panoramic photograph when its unusually wide or tall
   frame conveys a scene that a tighter crop would diminish, such as a wide view of the empty
   Brickworld room. Select these individually for their content; an extreme crop alone does not
   make a photo a useful panorama. Preserve the full panoramic composition in presentation.
+- Also allow a portrait as narrow as **9:23** for a very tall building or tower when the
+  photograph is intended to convey its height. Include enough lateral context to show the
+  model in its surroundings. Review the composition individually and preserve the full frame
+  in presentation.
 - Crop thoughtfully around the subject and consider visitor privacy. Do not crop away important
   context or identifiable details merely to reach the preferred range. Keep the source original
   intact in the archive.

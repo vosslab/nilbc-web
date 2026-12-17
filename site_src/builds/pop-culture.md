@@ -119,7 +119,7 @@ and a *StarCraft II* battlefield.
 
 <figure markdown="1">
 
-[![A LEGO Springfield street includes Krusty Burger, Kwik-E-Mart, the Android&#x27;s Dungeon, and Moe&#x27;s Tavern.](../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp){ width="1600" height="753" loading="lazy" }](../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp)
+[![A LEGO Springfield street includes Krusty Burger, Kwik-E-Mart, the Android&#x27;s Dungeon, and Moe&#x27;s Tavern.](../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp){ width="1600" height="821" loading="lazy" }](../assets/images/shows/2015-06-brickworld/photos/springfield_krusty_burger_and_kwik_e_mart_2015.webp)
 
 <figcaption markdown="1"><em>From [Brickworld, June 2015](../shows/2015-06-brickworld/index.md). Matt De Lanoy&#x27;s Springfield USA, with Krusty Burger and the Kwik-E-Mart. Credit: Pascal via Wikimedia Commons (CC0).</em></figcaption>
 

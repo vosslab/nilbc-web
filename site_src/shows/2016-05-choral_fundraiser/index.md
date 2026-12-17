@@ -31,7 +31,7 @@ Grace Lutheran School gymnasium
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead show-photo--preserve-aspect">
-<a href="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp"><img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp" alt="Beneath the club banner and basketball hoops, model railway tracks circle a city with tall green towers." width="1600" height="762" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp"><img src="../../assets/images/shows/2016-05-choral_fundraiser/photos/gymnasium_city_layout_2016.webp" alt="Beneath the club banner and basketball hoops, model railway tracks circle a city with tall green towers." width="1600" height="821" fetchpriority="high"></a>
 <figcaption>The club&#x27;s city and railway display in the gym.</figcaption>
 </figure>
 

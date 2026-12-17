@@ -17,7 +17,7 @@ Renaissance Schaumburg Convention Center, 1551 N. Thoreau Drive, Schaumburg, IL,
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead">
-<a href="../../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp" alt="A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC." width="1600" height="733" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp"><img src="../../assets/images/shows/2025-06-brickworld/photos/brickworld_castle_woodland_2025.webp" alt="A gray brick-built castle tower and bridge beside blue water, dense woodland, winding paths, and medieval minifigures; the display card credits Members of NILTC." width="1600" height="821" fetchpriority="high"></a>
 <figcaption>NILTC&#x27;s collaborative castle display. Credit: NILTC archive.</figcaption>
 </figure>
 

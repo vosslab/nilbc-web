@@ -66,7 +66,7 @@ Cinergy Center
 <figcaption>Union Pacific 4373 on the trestle. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1297533">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2005-07-national_train_show/photos/yellow_union_pacific_train_2005.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/yellow_union_pacific_train_2005.webp" alt="A yellow Union Pacific train on the display tracks." width="974" height="323" loading="lazy"></a>
+<a href="../../assets/images/shows/2005-07-national_train_show/photos/yellow_union_pacific_train_2005.webp"><img src="../../assets/images/shows/2005-07-national_train_show/photos/yellow_union_pacific_train_2005.webp" alt="A yellow Union Pacific train on the display tracks." width="630" height="323" loading="lazy"></a>
 <figcaption>Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=1292841">Brickshelf (Kenn)</a>.</figcaption>
 </figure>
 <figure class="show-photo">

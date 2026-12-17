@@ -2,7 +2,9 @@
 
 ### Additions and New Features
 
-- Set preferred and acceptable photo aspect ratios, with an exception for meaningful panoramas.
+- Audit photo aspect ratios, reframe 23 existing photos, and record exceptions and follow-up.
+
+- Set photo aspect ratios with exceptions for panoramas and particularly tall buildings.
 - Crop the Streamwood library photo closer to the club display.
 - Crop the Palatine Ferris wheel photo and lightly blur a child's face; identify
   club members in the Huntley and Arlington Heights Sunday-morning galleries.

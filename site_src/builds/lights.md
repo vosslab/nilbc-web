@@ -86,7 +86,7 @@ Lit scenes, blacklight displays, and illuminated models from club shows.
 
 <figure markdown="1">
 
-[![Lamps light the waiting passengers beneath the long dark roof of a model railway station.](../assets/images/shows/2011-12-cantigny/photos/lamplit_station_platform_2011.webp){ width="1600" height="784" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/lamplit_station_platform_2011.webp)
+[![Lamps light the waiting passengers beneath the long dark roof of a model railway station.](../assets/images/shows/2011-12-cantigny/photos/lamplit_station_platform_2011.webp){ width="1600" height="821" loading="lazy" }](../assets/images/shows/2011-12-cantigny/photos/lamplit_station_platform_2011.webp)
 
 <figcaption markdown="1"><em>From [Cantigny, December 2011](../shows/2011-12-cantigny/index.md). Lights under the station canopy. Photo by <a href="https://www.brickshelf.com/cgi-bin/gallery.cgi?i=5296603">Brickshelf (Kevin K.)</a>.</em></figcaption>
 

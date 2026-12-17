@@ -17,7 +17,7 @@ Oak Lawn
 <!-- BEGIN GENERATED: show-photos -->
 
 <figure class="show-photo show-photo--lead show-photo--preserve-aspect">
-<a href="../../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp"><img src="../../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp" alt="A brick-built gas station and a row of storefronts face a busy street running alongside parallel railway tracks." width="1600" height="654" fetchpriority="high"></a>
+<a href="../../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp"><img src="../../assets/images/shows/2016-04-oak_lawn/photos/tracks_beside_storefronts_2016.webp" alt="A brick-built gas station and a row of storefronts face a busy street running alongside parallel railway tracks." width="1600" height="821" fetchpriority="high"></a>
 <figcaption>Gas station and storefronts beside the railway.</figcaption>
 </figure>
 

@@ -70,7 +70,7 @@ Brick-built depots, platforms, engine sheds, freight yards, and railway equipmen
 
 <figure markdown="1">
 
-[![A brick-built railway station with a dark roof stands beside parallel rails and a street-level crossing.](../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp){ width="1036" height="392" loading="lazy" }](../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp)
+[![A brick-built railway station with a dark roof stands beside parallel rails and a street-level crossing.](../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp){ width="1036" height="532" loading="lazy" }](../assets/images/shows/2024-04-huntley/photos/station_and_crossing_2024.webp)
 
 <figcaption markdown="1"><em>From [Huntley Area Public Library, April 2024](../shows/2024-04-huntley/index.md). Credit: NILTC Instagram post.</em></figcaption>
 

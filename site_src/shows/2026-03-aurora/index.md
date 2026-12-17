@@ -51,7 +51,7 @@ Anna, Derek, Jason, Mark, Matt, Michael, Neil, Roger, Scott H., Susan, Tyler.
 
 <div class="show-photo-grid">
 <figure class="show-photo show-photo--preserve-aspect">
-<a href="../../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp" alt="Club members pose behind a long display of brick-built buildings and railway scenery." width="1600" height="747" loading="lazy"></a>
+<a href="../../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp"><img src="../../assets/images/shows/2026-03-aurora/photos/aurora_club_group_2026.webp" alt="Club members pose behind a long display of brick-built buildings and railway scenery." width="1600" height="821" loading="lazy"></a>
 <figcaption>Club members behind the display. Credit: NILTC Discord post.</figcaption>
 </figure>
 <figure class="show-photo">

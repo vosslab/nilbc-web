@@ -126,7 +126,7 @@ Council Bluffs, IA
 <figcaption>Sarah Kesteloot&#x27;s dragons earned a runner-up award. Credit: NILTC Facebook post.</figcaption>
 </figure>
 <figure class="show-photo">
-<a href="../../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp" alt="Railway tracks curve past a dense yellow brick-built cornfield, farm buildings, and a Best Landscaping award." width="1600" height="779" loading="lazy"></a>
+<a href="../../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp"><img src="../../assets/images/shows/2019-03-brick_days/photos/cornfield_best_landscaping_2019.webp" alt="Railway tracks curve past a dense yellow brick-built cornfield, farm buildings, and a Best Landscaping award." width="1600" height="820" loading="lazy"></a>
 <figcaption>Jim Pirzyk&#x27;s cornfield, which won Brick Model Railroader&#x27;s Best Landscaping award. Credit: NILTC Facebook post.</figcaption>
 </figure>
 </div>
