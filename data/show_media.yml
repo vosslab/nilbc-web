@@ -980,6 +980,48 @@
     credit: NILTC archive
     width: 1570
     height: 883
+  - path: assets/images/shows/2024-10-streamwood/photos/brick_street_motorcycle_scene_2024.webp
+    alt: A red motorcycle and cars pass a brick-built city street with flowers and trees.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2024-10-streamwood/photos/ice_castle_display_2024.webp
+    alt: A white and blue brick-built ice castle stands on a snowy base.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2024-10-streamwood/photos/space_shuttle_display_2024.webp
+    alt: A gray space shuttle with black wings rests on a display base.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2024-10-streamwood/photos/banana_costumed_minifigures_2024.webp
+    alt: Minifigures in banana costumes stand beside a yellow brick-built banana.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2024-10-streamwood/photos/city_railway_and_high_rises_2024.webp
+    alt: A model railway runs between brick-built high-rises and a city street.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2024-10-streamwood/photos/green_steam_locomotive_2024.webp
+    alt: A dark green steam locomotive leads a passenger train past the club display.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2024-10-streamwood/photos/brick_built_dragon_2024.webp
+    alt: A red and green brick-built dragon rises above a fantasy display.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+    gallery: true
 
 
 2025-01-morton_arboretum:
@@ -11478,6 +11520,24 @@
     credit: NILTC archive
     width: 708
     height: 1180
+  - path: assets/images/shows/2024-05-palatine/photos/palatine_blue_aircraft_2024.webp
+    alt: A blue brick-built aircraft rests on a gray display base.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2024-05-palatine/photos/octan_charge_model_shop_2024.webp
+    alt: A brick-built storefront marked Octan Charge stands among other display models.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+    gallery: true
+  - path: assets/images/shows/2024-05-palatine/photos/colorful_brick_spacecraft_2024.webp
+    alt: A colorful brick-built spacecraft is displayed on a white base.
+    credit: NILTC Discord post
+    width: 1200
+    height: 1600
+    gallery: true
 
 2024-03-brick_days:
   images:
@@ -11500,6 +11560,24 @@
     width: 1600
     height: 1370
     preserve_aspect_ratio: true
+  - path: assets/images/shows/2024-03-brick_days/photos/brick_days_railway_display_2024.webp
+    alt: A model railway and LEGO city fill a display table at Brick Days.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2024-03-brick_days/photos/blue_lit_railway_display_2024.webp
+    alt: A blue-lit model railway winds through a nighttime city display.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1200
+    gallery: true
+  - path: assets/images/shows/2024-03-brick_days/photos/flor_hotel_and_high_rise_2024.webp
+    alt: Brick-built Flor Hotel and a tall pink building stand beside the railway.
+    credit: NILTC Discord post
+    width: 1600
+    height: 1322
+    gallery: true
 2026-06-brickworld:
   images:
   - path: assets/images/shows/2026-06-brickworld/photos/freight_yard_2026.webp

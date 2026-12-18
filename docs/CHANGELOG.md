@@ -16,6 +16,11 @@
 - Add 54 distinct archive photographs to ten show galleries, including new
   galleries for Arlington Heights in 2017 and 2023 and Downers Grove in 2023.
   Keep the original photos and their event evidence in the local archive.
+- Add 57 Discord photos to the 2024 Brick Days, Palatine, and Streamwood folders
+  and record their attachment metadata in the photo manifest. Run local captioning
+  and OCR for all 57; 55 catalog records are complete and two are partial.
+- Expand the 2024 Palatine and Streamwood website galleries to 12 photos each,
+  add three eligible Brick Days photos, and update the show-photo gap counts.
 
 ## 2026-12-16
 

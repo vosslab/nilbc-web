@@ -21,17 +21,9 @@ We have 9 photos from Villa Park 2025 in the club collection, with 3 on the webs
 
 We have 10 photos from St. Charles 2025 in the club collection, with 4 on the website. Wide shots and details of the library display would be welcome.
 
-### 2024-10-streamwood
-
-We have 8 photos from Streamwood 2024 in the club collection, with 5 on the website. Additional display or setup photos would help fill the gap.
-
-### 2024-05-palatine
-
-We have 10 photos from Palatine 2024 in the club collection, with 9 on the website. More views of the display or setup would be welcome.
-
 ### 2024-03-brick_days
 
-We have 3 photos of our Brick Days Omaha 2024 exhibits in the club collection, with all 3 on the website. We're looking for more of our builds or setup.
+We have 10 photos of our Brick Days Omaha 2024 exhibits in the club collection, with 6 on the website. More views of our builds or setup would help bring the gallery to 12.
 
 ### 2023-06-brickworld
 

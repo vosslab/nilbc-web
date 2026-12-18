@@ -114,6 +114,34 @@ Derek, DT, Jason, Joel, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, Steve.
 <a href="../../assets/images/shows/2024-10-streamwood/photos/library_display_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/library_display_2024.webp" alt="A model railway fills part of a library meeting room." width="1570" height="883" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/brick_street_motorcycle_scene_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/brick_street_motorcycle_scene_2024.webp" alt="A red motorcycle and cars pass a brick-built city street with flowers and trees." width="1600" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/ice_castle_display_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/ice_castle_display_2024.webp" alt="A white and blue brick-built ice castle stands on a snowy base." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/space_shuttle_display_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/space_shuttle_display_2024.webp" alt="A gray space shuttle with black wings rests on a display base." width="1600" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/banana_costumed_minifigures_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/banana_costumed_minifigures_2024.webp" alt="Minifigures in banana costumes stand beside a yellow brick-built banana." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/city_railway_and_high_rises_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/city_railway_and_high_rises_2024.webp" alt="A model railway runs between brick-built high-rises and a city street." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/green_steam_locomotive_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/green_steam_locomotive_2024.webp" alt="A dark green steam locomotive leads a passenger train past the club display." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-10-streamwood/photos/brick_built_dragon_2024.webp"><img src="../../assets/images/shows/2024-10-streamwood/photos/brick_built_dragon_2024.webp" alt="A red and green brick-built dragon rises above a fantasy display." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

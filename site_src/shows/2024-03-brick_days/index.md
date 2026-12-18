@@ -58,6 +58,18 @@ Kerry (Hotel and Beach), Mark (Dala), Rob, Roger (Space), Stash (Hotel and Beach
 <a href="../../assets/images/shows/2024-03-brick_days/photos/nebraska_brick_days_group_portrait_2024.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/nebraska_brick_days_group_portrait_2024.webp" alt="Club members and fellow exhibitors pose beside a brick-built trophy in front of the Nebraska Brick Days backdrop." width="1600" height="1370" loading="lazy"></a>
 <figcaption>A group portrait beside a Brick Days trophy. Credit: NILTC Discord post.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/brick_days_railway_display_2024.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/brick_days_railway_display_2024.webp" alt="A model railway and LEGO city fill a display table at Brick Days." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/blue_lit_railway_display_2024.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/blue_lit_railway_display_2024.webp" alt="A blue-lit model railway winds through a nighttime city display." width="1600" height="1200" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-03-brick_days/photos/flor_hotel_and_high_rise_2024.webp"><img src="../../assets/images/shows/2024-03-brick_days/photos/flor_hotel_and_high_rise_2024.webp" alt="Brick-built Flor Hotel and a tall pink building stand beside the railway." width="1600" height="1322" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->

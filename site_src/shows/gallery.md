@@ -242,6 +242,76 @@ the [library show directory](library-directory.md).
 
 <figure markdown="1">
 
+[![A red motorcycle and cars pass a brick-built city street with flowers and trees.](../assets/images/shows/2024-10-streamwood/photos/brick_street_motorcycle_scene_2024.webp){ width="1600" height="1600" loading="lazy" }](../assets/images/shows/2024-10-streamwood/photos/brick_street_motorcycle_scene_2024.webp)
+
+<figcaption markdown="1">
+[Poplar Creek Public Library, October 2024](2024-10-streamwood/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A white and blue brick-built ice castle stands on a snowy base.](../assets/images/shows/2024-10-streamwood/photos/ice_castle_display_2024.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2024-10-streamwood/photos/ice_castle_display_2024.webp)
+
+<figcaption markdown="1">
+[Poplar Creek Public Library, October 2024](2024-10-streamwood/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A gray space shuttle with black wings rests on a display base.](../assets/images/shows/2024-10-streamwood/photos/space_shuttle_display_2024.webp){ width="1600" height="1600" loading="lazy" }](../assets/images/shows/2024-10-streamwood/photos/space_shuttle_display_2024.webp)
+
+<figcaption markdown="1">
+[Poplar Creek Public Library, October 2024](2024-10-streamwood/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![Minifigures in banana costumes stand beside a yellow brick-built banana.](../assets/images/shows/2024-10-streamwood/photos/banana_costumed_minifigures_2024.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2024-10-streamwood/photos/banana_costumed_minifigures_2024.webp)
+
+<figcaption markdown="1">
+[Poplar Creek Public Library, October 2024](2024-10-streamwood/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A model railway runs between brick-built high-rises and a city street.](../assets/images/shows/2024-10-streamwood/photos/city_railway_and_high_rises_2024.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2024-10-streamwood/photos/city_railway_and_high_rises_2024.webp)
+
+<figcaption markdown="1">
+[Poplar Creek Public Library, October 2024](2024-10-streamwood/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A dark green steam locomotive leads a passenger train past the club display.](../assets/images/shows/2024-10-streamwood/photos/green_steam_locomotive_2024.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2024-10-streamwood/photos/green_steam_locomotive_2024.webp)
+
+<figcaption markdown="1">
+[Poplar Creek Public Library, October 2024](2024-10-streamwood/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A red and green brick-built dragon rises above a fantasy display.](../assets/images/shows/2024-10-streamwood/photos/brick_built_dragon_2024.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2024-10-streamwood/photos/brick_built_dragon_2024.webp)
+
+<figcaption markdown="1">
+[Poplar Creek Public Library, October 2024](2024-10-streamwood/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
 [![A white brick-built model of Geneva Public Library, with layered roofs and garden terraces, stands beside the railway.](../assets/images/shows/2024-09-geneva/photos/geneva_library_model_2024.webp){ width="1440" height="1440" loading="lazy" }](../assets/images/shows/2024-09-geneva/photos/geneva_library_model_2024.webp)
 
 <figcaption markdown="1">
@@ -272,6 +342,36 @@ the [library show directory](library-directory.md).
 
 <figure markdown="1">
 
+[![A blue brick-built aircraft rests on a gray display base.](../assets/images/shows/2024-05-palatine/photos/palatine_blue_aircraft_2024.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2024-05-palatine/photos/palatine_blue_aircraft_2024.webp)
+
+<figcaption markdown="1">
+[Palatine Public Library, May 2024](2024-05-palatine/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A brick-built storefront marked Octan Charge stands among other display models.](../assets/images/shows/2024-05-palatine/photos/octan_charge_model_shop_2024.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2024-05-palatine/photos/octan_charge_model_shop_2024.webp)
+
+<figcaption markdown="1">
+[Palatine Public Library, May 2024](2024-05-palatine/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A colorful brick-built spacecraft is displayed on a white base.](../assets/images/shows/2024-05-palatine/photos/colorful_brick_spacecraft_2024.webp){ width="1200" height="1600" loading="lazy" }](../assets/images/shows/2024-05-palatine/photos/colorful_brick_spacecraft_2024.webp)
+
+<figcaption markdown="1">
+[Palatine Public Library, May 2024](2024-05-palatine/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
 [![Three-story LEGO buildings line a city block with a red car, fire escapes and a pale green mansard roof.](../assets/images/shows/2024-04-huntley/photos/city_street_2024.webp){ width="972" height="554" loading="lazy" }](../assets/images/shows/2024-04-huntley/photos/city_street_2024.webp)
 
 <figcaption markdown="1">
@@ -283,6 +383,36 @@ the [library show directory](library-directory.md).
 <figure markdown="1">
 
 [![A brick-built wheelchair basketball game takes place on a tan court with white lines and a clear backboard.](../assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball_2024.webp){ width="1080" height="1081" loading="lazy" }](../assets/images/shows/2024-03-brick_days/photos/wheelchair_basketball_2024.webp)
+
+<figcaption markdown="1">
+[Brick Days Omaha, March 2024](2024-03-brick_days/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A model railway and LEGO city fill a display table at Brick Days.](../assets/images/shows/2024-03-brick_days/photos/brick_days_railway_display_2024.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2024-03-brick_days/photos/brick_days_railway_display_2024.webp)
+
+<figcaption markdown="1">
+[Brick Days Omaha, March 2024](2024-03-brick_days/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![A blue-lit model railway winds through a nighttime city display.](../assets/images/shows/2024-03-brick_days/photos/blue_lit_railway_display_2024.webp){ width="1600" height="1200" loading="lazy" }](../assets/images/shows/2024-03-brick_days/photos/blue_lit_railway_display_2024.webp)
+
+<figcaption markdown="1">
+[Brick Days Omaha, March 2024](2024-03-brick_days/index.md)
+</figcaption>
+
+</figure>
+
+<figure markdown="1">
+
+[![Brick-built Flor Hotel and a tall pink building stand beside the railway.](../assets/images/shows/2024-03-brick_days/photos/flor_hotel_and_high_rise_2024.webp){ width="1600" height="1322" loading="lazy" }](../assets/images/shows/2024-03-brick_days/photos/flor_hotel_and_high_rise_2024.webp)
 
 <figcaption markdown="1">
 [Brick Days Omaha, March 2024](2024-03-brick_days/index.md)

@@ -81,6 +81,18 @@ Anna, Derek, DT, Eric, Jason, Kerry, Mark, Matt, Michael, Neil, Roger, Stash, St
 <a href="../../assets/images/shows/2024-05-palatine/photos/ferris_wheel_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/ferris_wheel_2024.webp" alt="A white brick-built Ferris wheel rises above a railway display." width="708" height="1180" loading="lazy"></a>
 <figcaption>Credit: NILTC archive.</figcaption>
 </figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-05-palatine/photos/palatine_blue_aircraft_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/palatine_blue_aircraft_2024.webp" alt="A blue brick-built aircraft rests on a gray display base." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-05-palatine/photos/octan_charge_model_shop_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/octan_charge_model_shop_2024.webp" alt="A brick-built storefront marked Octan Charge stands among other display models." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
+<figure class="show-photo">
+<a href="../../assets/images/shows/2024-05-palatine/photos/colorful_brick_spacecraft_2024.webp"><img src="../../assets/images/shows/2024-05-palatine/photos/colorful_brick_spacecraft_2024.webp" alt="A colorful brick-built spacecraft is displayed on a white base." width="1200" height="1600" loading="lazy"></a>
+<figcaption>Credit: NILTC Discord post.</figcaption>
+</figure>
 </div>
 
 <!-- END GENERATED: show-photo-gallery -->
